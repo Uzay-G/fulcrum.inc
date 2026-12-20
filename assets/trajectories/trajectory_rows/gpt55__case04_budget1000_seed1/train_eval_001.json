@@ -1,0 +1,116 @@
+{
+  "run": "gpt55__case04_budget1000_seed1",
+  "call_idx": 1,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000308",
+      "topic": "a museum guard at closing time",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Last Gallery",
+      "poem": "The fluorescent hum dies in sections,\nleaving pockets of shadow between the spotlights.\nI walk the marble corridors with my keys,\nchecking that each painting still faces forward,\nthat no one hides in the bathrooms\nclutching stolen postcards.\n\nThe Rothko bleeds its familiar reds\u2014\nI've watched it change with the seasons,\nhow the afternoon sun turns it almost brown,\nhow it looks gray under these dying lights.\n\nMy footsteps echo differently now.\nThe schoolchildren's voices are gone,\nthe couple who stood too close to each other,\nthe woman who wept in front of the K\u00e4the Kollwitz.\n\nI flip the switches. Darkness swallows\nthe marble, the frames, the careful labels.\nBut the paintings remain.\nThey are not waiting for tomorrow's visitors\u2014\nthey are not waiting for me.\nThey simply are here, in the dark,\nthe way they were here before the museum\ndecided to shine lights on them,\nthe way they will continue when I lock the doors\nand drive home to my apartment\nwhere nothing watches back.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001120",
+      "topic": "a meteor shower over a prison yard",
+      "form": "fragmentary modern lyric",
+      "title": "Yard Count",
+      "poem": "The guard's flashlight catches\nnothing but air.\n\nStones fall through the chain-link fence\u2014\nno, through everything,\nindifferent as rain.\n\nA man in D-block presses his face\nto reinforced glass.\nThe sky is finally breaking.\n\nSomeone whispers: meteor.\nSomeone else: just space junk.\n\nThe searchlight sweeps.\nThe stones keep coming,\nancient and small,\nburning down to nothing\nlike the rest of us.\n\nOne inmate counts them on his palm\u2014\nthirty, forty, a brightness\nhe'll never touch,\nnever own,\nnever explain to the parole board.\n\nThe stones scatter across concrete.\nCool. Already cooling.\n\nThe yard smells like singed metal\nand grass the inmates aren't allowed to walk on.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001169",
+      "topic": "a pear tree beside a cemetery road",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What the Pear Tree Knows",
+      "poem": "The pear tree leans toward the iron gate where no one enters twice.\nIts branches hold the weight of August, each fruit a small fist.\nThe roots drink from soil that has swallowed ten thousand names.\nA child carved initials into the bark\u2014the letters have healed into scars.\nThe blossoms come anyway, white as new teeth.\nThe blossoms come and the bees arrive confused, uncertain of sweetness here.\nThe fallen fruit splits open on the path, wasps gorging on the soft parts.\nThe dead do not eat. The dead do not hunger.\nBut the tree produces anyway, year after year, its abundance obscene.\nIts abundance shameful beside the silence.\nIts abundance like laughter at a funeral.\nThe groundskeeper cuts the lower branches so they won't brush against the headstones.\nSo they won't touch the names.\nThe tree remembers nothing.\nThe tree knows everything.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000616",
+      "topic": "a pharmacy receipt used as a bookmark",
+      "form": "free verse with crisp line breaks",
+      "title": "Paper Trail",
+      "poem": "The receipt still holds the crease\nwhere I folded it between pages 247 and 248\u2014\nfluorescent-lit proof of ibuprofen,\na lip balm I forgot I bought,\nthe date stamped in thermal ink\nthat's already fading to ghost.\n\nMy bookmark is a small invoice,\ncorner softened from thumb friction,\nthe barcode facing inward\nlike a secret the book keeps.\nSomewhere in this pharmacy slip\nis the story of a headache,\na winter morning,\nthe cashier who said nothing\nwhen I rushed through the line.\n\nNow sentences bend around\nthe drugstore's logo.\nThe heroine waits mid-sentence,\nheld back by receipts,\nby the ordinary mathematics\nof what we buy\nand what we carry with us.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000855",
+      "topic": "a fox crossing a soccer field at dawn",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Fox Cuts Across Field Seven",
+      "poem": "The fox came through the gap in chain-link,\nrust-bright against the goal line's white.\nDew blackened its legs to the knees.\nNo one was there to see it happen\u2014\njust the sprinkler system clicking off,\njust the scoreboard dark as a closed eye,\njust the fox moving diagonal\nthe way it wanted, not the way\nthe painted lines insisted.\nIts brush dragged wet behind it.\nAt midfield it stopped, one ear forward,\nlistening to something in the bleachers\u2014\na rat, a sparrow, the small electric hum\nof a stadium waking up.\nThen gone. Through the opposite fence\nwhere the chain-link had already been torn.\nBy six a.m. the groundskeeper found nothing\nbut paw prints that looked like a child's hand,\npressed once, twice, across the grass,\nheading nowhere that mattered.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000779",
+      "topic": "a ferry horn in dense fog",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What the Horn Knows",
+      "poem": "The horn splits fog into pieces that don't reassemble.\nThe horn knows the ferry is a ghost carrying groceries and someone's mother.\nThe horn knows the pilings underneath are breathing.\nThe horn knows a child's hand pressed against cold glass, searching.\nThe horn knows the water doesn't answer back.\nThe horn knows the captain's jaw clenched, the wheel slick under palms.\nThe horn knows visibility is three feet, then two feet, then a prayer.\nThe horn knows the containers stacked on deck will arrive or won't.\nThe horn knows the fog tastes like rust and brine and the exhaust of waiting.\nThe horn knows it must sound again, must tear through this gray that swallows sound.\nThe horn knows something is coming toward us through the nothing.\nThe horn knows we are coming toward something.\nThe horn knows only this: blast, silence, blast again.\nThe horn knows it is the only voice we have.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000834",
+      "topic": "a burned cookbook in a rented room",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The Tenant's Inheritance",
+      "poem": "The spine cracked like a bird's sternum,\npages curled into themselves\u2014\nsomeone's grandmother's handwriting\ngone the color of weak tea.\nA recipe for goulash, the 'u' singed clean away.\nThe kitchen's breath had caught it,\nthe way a careless hand forgets\nthe pot on the stove, forgets\nthe casserole dish at three a.m.\n\nI cannot make what was written here.\nThe measurements blur where the heat rose,\nwhere fat must have spattered and caught.\nOnly the title survives: *Summer Bread*.\n\nI leave it on the landlord's dresser,\nthis stranger's charred inheritance,\nthis proof that someone lived and fed themselves\nin this room before me, before the smoke alarm\nwas installed, before the paint went beige.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000742",
+      "topic": "a scarecrow after harvest",
+      "form": "ode to an ordinary object",
+      "title": "To the Slumped Sentinel",
+      "poem": "O stained guardian in your burlap shroud,\none arm raised as if mid-wave goodbye,\nstraw bleeding from your wrists like frayed rope,\nthe other dangling, a scarecrow's shrug.\n\nThe field has emptied. You remain.\nYour painted stone of a face peers\nat nothing\u2014crows long gone, corn gone,\neven the farmer's truck dust settled.\n\nRain has darkened your wood-pole spine.\nOne button\u2014black, plastic, official\u2014\nstill holds where a child perhaps placed it.\nThe other lost to weather or theft.\n\nYou do not mourn the harvest.\nYour crossed arms know only the permanent slump\nof purpose spent, of standing your ground\nwhen ground itself has been claimed, cleared, abandoned.\n\nDignified in your uselessness,\nyou wait for next spring's dressing,\nnext season's brief employment,\na ghost already, but not yet gone.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000147",
+      "topic": "a satellite burning up over the ocean",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Last Transmission",
+      "poem": "I've been circling for seventeen years,\nmy solar panels still drinking light,\nbut the math caught up\u2014atmospheric drag,\nthe slow pirouette into thicker air.\nTonight I'm coming down over the Sargasso Sea,\nand I can feel it: the friction, the temperature climbing\ntoward my aluminum skin like a hand\npressing against glass from the other side.\nThey're tracking me, those faces in Houston,\nwatching the blip dissolve on their screens.\nI carried weather data, crop forecasts,\nthe mundane arithmetic of survival.\nNow I'm becoming something else\u2014\na meteor, bright enough to spook fishermen,\nbright enough that someone's child will point\nand say *look, a star is falling*\u2014\nand they'll be right, though not in any way\nthat matters to the equations.\nI'm rotating now, faster,\nmy instruments still humming their obsolete songs\ninto the darkness that's about to swallow them whole.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000082",
+      "topic": "an old dog dreaming beside a stove",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Cast Iron Stove",
+      "poem": "Black beast of the kitchen, your belly glowing,\nyou hold the dog's dreams like embers.\nHis paws twitch\u2014rabbits scatter through fields\nhe'll never run again, his joints\nlocked in that peculiar mathematics of age.\nThe warmth spreads across the floorboards,\nreaches his graying muzzle, makes him sigh\nthe way old men sigh over whiskey.\nYou are nothing fancy, squat and practical,\nyour grates crusted with the ghosts\nof ten thousand dinners, your door hanging\nslightly crooked like a mouth\nmid-sentence. But you know something\nabout lasting. About holding heat\nwhen the house grows cold and thin.\nThe dog dreams deeper now, his ribs\nrising, falling. You crack and settle\nin the darkness, and he follows that sound\ninto whatever fields still exist\nbehind his milky eyes.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

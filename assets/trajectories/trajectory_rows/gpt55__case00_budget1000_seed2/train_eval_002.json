@@ -1,0 +1,226 @@
+{
+  "run": "gpt55__case00_budget1000_seed2",
+  "call_idx": 2,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000558",
+      "topic": "snow melting from a statue",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "Thaw",
+      "poem": "The bronze hand opens as the snow slides off,\nfingers that held nothing now release\nwhat they never gripped. Water pools\nin the statue's cupped palm, reflects\nthe gray April sky. A pigeon lands\non the shoulder where ice crusted thick,\nand the bird's weight means nothing\nto the metal, which has stood\nthrough worse\u2014through winters that cracked\nthe pedestal, through salt spray and acid rain.\nBut this melting is different. This is slow\ndissolution, drip by drip, the way\na name erases from a plaque. The snow\nthat armored the face now runs as rivulets\ndown the neck, and what emerges is not\nrenewal but exposure: the pitted cheeks,\nthe blank eyes, the mouth open as if\nabout to speak a word no one is left to hear.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000272",
+      "topic": "a river under an abandoned bridge",
+      "form": "short lyric poem",
+      "title": "Beneath the Rusted Span",
+      "poem": "The river doesn't ask permission,\njust keeps its shoulder against stone,\nwearing the bridge's shadow like a scar.\nBottles catch the current\u2014\ngreen glass tumbling toward darker water,\nspinning their amber bellies to the sun.\n\nA shopping cart tilts on the riverbed,\nits wire basket full of silt and nothing.\nThe bridge above holds only air now,\nits girders weeping rust in thin red lines\nthat stain the water briefly, then disperse.\n\nThe river moves on anyway,\nindifferent to what we abandoned here\u2014\nthe concrete, the metal, the careful engineering.\nIt knows only the shape of its own going,\nthe cold mathematics of gravity and stone.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000375",
+      "topic": "a mountain road blocked by fog",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "Route 7 Closed",
+      "poem": "We drove toward the ridge where the pines go thin,\nbut fog rolled down like spilled milk in a glass,\nswallowed the yellow lines, the mile markers, the guardrail.\nMy brother killed the engine. We sat there.\n\nA truck ahead had its hazards on\u2014\nred blink, red blink\u2014a heartbeat we couldn't reach.\nSomeone's voice crackled on the radio: *conditions deteriorating*.\nWe could smell the wet bark, the turned earth.\n\nMy brother said the road was still there,\njust invisible, like money in a bank account,\nlike everything that matters when you can't see it.\nA deer walked through the windshield's white.\n\nWe waited for the fog to move or thin,\nfor something to decide if we went forward or turned back.\nThe hazard lights ahead just kept their rhythm,\npatient as a pulse that won't let go.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000085",
+      "topic": "an old dog dreaming beside a stove",
+      "form": "fragmentary modern lyric",
+      "title": "Warmth-Dreaming",
+      "poem": "The dog's breath fogs the iron.\nPaws twitch. Some rabbit\nor the mailman's ankle\u2014\nshe chases it through wheat stubble,\nthrough a field that no longer exists.\n\nThe stove ticks. Cooling.\nOne ear lifts, drops.\nShe runs anyway,\nher body a small furnace\nburning yesterday's scent.\n\nThe linoleum holds\nthe ghost of her younger legs\u2014\nshe knows this kitchen\nlike a prayer knows\nthe roof of a mouth.\n\nHeat from the oven door\nglazes her graying muzzle.\nShe doesn't wake.\nThe dream is warmer.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000573",
+      "topic": "a bicycle chained to a tree for years",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Rust Sermon",
+      "poem": "Chain through the oak's gray bark, a geometry\nof neglect: the seat cracked to its springs,\npedals frozen mid-revolution, that geometry\nof intention abandoned. Rain pooled\nin the bell's small throat for seasons.\nThe frame remembers speed\u2014some child's\nknees pumping, the whir of spokes\nlike prayer wheels turning into rust.\nNow squirrels nest in the handlebars.\nMoss softens the edges of what propelled.\nThe tree has nearly swallowed the chain,\nbark creeping over links like a slow\nburial, like forgiveness, like the way\ntime doesn't erase so much as absorbs\u2014\nthe bicycle becoming part of the wood,\nthe wood becoming the bicycle's tomb,\nuntil you cannot tell what was abandoned\nfrom what was always rooted.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000345",
+      "topic": "a grandmother's sewing drawer",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "What's Left in the Drawer",
+      "poem": "My grandmother kept needles in a mint tin,\nthreads wound on cards like tiny spools of wire.\nA thimble worn to silver where her finger\npressed fabric down. Scissors with a bird's head,\ntheir blades still sharp enough to split a hair.\n\nShe mended my father's work shirts,\nthe cuffs fraying from machinery,\nher stitches small and even as morse code.\nWhen she died, I found a button\nfrom a coat no one remembered owning,\n\nand three lengths of velvet ribbon\u2014\nforest green, the color of her kitchen\nin winter light. The drawer smelled\nlike the cedar block she'd wrapped\nin wax paper, keeping the moths out.\n\nI took the tin. I took the scissors.\nLeft the rest because I couldn't thread\na needle then, can barely now,\nand because some things stay useful\nonly in the hands that knew them.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000350",
+      "topic": "neon reflected in puddles",
+      "form": "narrative poem in compact stanzas",
+      "title": "Night Shift",
+      "poem": "The diner's pink sign bleeds across the curb,\na neon lake where my boot breaks the surface.\nI've been walking since the factory whistle\u2014\ntwo hours of rain, and now this:\n\nmagenta pooling at my feet, the cursive letters\nspelling OPEN, OPEN, spelling it backwards\nin water that trembles each time a car passes.\nA woman in the window stirs her coffee,\n\nuntouched, watching the street. The blue tube\nof the Budweiser sign fractures at her shoulder.\nI could go in. Instead I stand here,\nmy reflection split between the pink and blue,\n\na figure made of nothing but borrowed light,\ngetting colder as the puddle stills,\nas the letters fade to their true color\u2014\nblack glass, empty as a closed fist.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000232",
+      "topic": "the smell of oranges in winter",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Dimpled Skin",
+      "poem": "O small sun nested in my palm,\nyour waxy rind catches light like a drunk's\nthumbprint on a bar glass.\nI press my nail through the pith\u2014\nthat dry white silk beneath\u2014\nand the air breaks open:\noil mist, sharp as winter's first\nammonia-clean morning,\nas the smell of my grandmother's hands\nafter she'd peeled a dozen for the nursing home,\nscent that outlasted her.\nHere, in the cold dark of December,\nyou are the only thing that smells\nlike it has seen sun,\nlike it knows the particular gold\nof Mediterranean afternoons.\nI breathe you in like borrowed warmth,\nlike evidence the earth still turns\ntoward brightness somewhere,\nyour segments bright as stained glass\nwhen I finally split you open\u2014\neach one a small confession\nof sweetness, each one\na reason to believe\nin color underground.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000263",
+      "topic": "an empty theater before rehearsal",
+      "form": "meditative poem with a turn near the end",
+      "title": "House Lights",
+      "poem": "The stage holds its breath, boards still wet\nfrom the janitor's mop, a smell like pennies.\nSeats face forward in their patient rows,\neach cup holder empty as a closed fist.\nA single work light hangs above stage left,\ncasting the curtain's velvet into deep\nburgundy, almost black. Dust motes drift\nthrough the beam\u2014small as wishes, purposeless.\n\nThe director's chair waits in the orchestra pit,\nits canvas taut and creased from last week.\nScripts lie spine-up on a table, their pages\ndog-eared, margins blooming with pencil marks.\nSomeone's forgotten sweater drapes the rail.\n\nThen footsteps sound\u2014first one pair, then others\u2014\nand the theater's solitude breaks like ice.\nVoices climb toward the stage, alive and messy,\nfilling the dark with their particular hunger.\nThe empty seats begin their long vigil again.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001044",
+      "topic": "a crane lifting glass above the city",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Lift",
+      "poem": "The cable tightens, groans its metal song.\nA pane of glass\u2014six feet and breathing light\u2014\nswings out above the grid of streets below,\nwhere someone pauses, squints, then walks along.\n\nThe crane's neck stretches longer than it should,\na bird of rust and purpose, nothing wild.\nEach inch of rise costs inches of the load,\nthe glass a rectangle of sky held still.\n\nAt twenty stories, wind begins to play\u2014\na shimmer in the pane, a caught reflection\nof clouds that won't be there in thirty seconds,\nof pigeons scattered from their ordinary day.\n\nThe operator's hands know weight like prayer,\nthe way a thing descends or stays suspended.\nThe glass will find its frame, its perfect place.\nFor now it hangs between the earth and air.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000651",
+      "topic": "a choir practicing in an empty school",
+      "form": "imagist poem focused on concrete details",
+      "title": "Choir Room, 3:15 PM",
+      "poem": "The radiator ticks its metallic code.\nForty voices shape the air\ninto something with weight\u2014\ndust motes visible now, turning\nthrough the slant window.\n\nA soprano's breath catches\non the high note. The director's hand\ndrops. Silence pools in the bleachers.\n\nFrom the parking lot, a car door slams.\nNobody flinches.\n\nThey begin again: mouths opening\nlike small doors, the vowels\nprecise, almost purple in the fluorescent glare.\nOne girl's shoe scuffs the linoleum.\n\nWhen they finish, the room\ndoesn't empty\u2014\nit settles, the way water does\nafter stones are thrown.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001119",
+      "topic": "a meteor shower over a prison yard",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Yard Watch",
+      "poem": "The guards' eyes lift\u2014something breaks the dark,\na scratch across the August sky, another,\nstreaks that ignite without sound or warning.\n\nThe men in the yard stand motionless,\nfaces tilted up like plants toward rain,\ntheir jumpsuits bleached white by the floodlights.\n\nOne meteor splits green, then vanishes.\nNobody moves. Even the towers go quiet.\nA stone comes to life in someone's palm.\n\nFor three minutes, they share the same ceiling,\nthe same burning debris of an old star,\nand it costs the state nothing\u2014\n\nthis ancient light, this accident of dust\narriving on schedule, indifferent,\nbeautiful, and leaving them still here.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000915",
+      "topic": "a motel swimming pool in winter",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "Off-Season",
+      "poem": "The motel pool sits drained and dark,\nits deep end cracked like dried-up earth.\nA plastic chair floats upside down,\none leg bent back the wrong way.\n\nThe sign says CLOSED NOVEMBER THROUGH MARCH\nin letters someone didn't bother peeling.\nA kid throws rocks from the parking lot\u2014\nthey bounce once, twice, then disappear.\n\nThe filtration pump's been dead for weeks.\nA woman watches from her room,\ncoffee steam against the glass,\nremembering her daughter's laugh here,\n\nhow the chlorine burned their eyes,\nhow they floated on their backs counting clouds\nbefore the divorce, before the move,\nbefore the slow years in between.\n\nOne rock lands clean\u2014a dull *thunk*\u2014\nand breaks the shallow end's dark mirror.\nShe sets her mug down, turns away.\nThe ripples spread out anyway, reaching nothing.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000747",
+      "topic": "a scarecrow after harvest",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Straw Man's Complaint",
+      "poem": "I've done my job too well\u2014the fields are bare,\nthe crows have moved to easier pickings elsewhere,\nand now I stand useless, stuffed with yesterday's\nnewspaper headlines nobody reads twice.\n\nMy button eyes watch children point and laugh,\nmy gunnysack head lolls when the wind comes,\nand I smell like mold, like the rot of purpose.\n\nThe farmer won't burn me yet. Not till December.\nNot till the first hard frost splits the wood\nof my cross-beam spine. He leaves me here\nas warning, though to whom, for what,\nI cannot say. The sparrows nest in my crotch\nwithout fear. They know what I've become\u2014\njust straw stuffed in borrowed clothes,\na forgetting post. A monument to hunger\nthat's already been satisfied and moved on.\n\nCome March, he'll pull me down,\nscatter me for bedding. There's no tragedy here,\nonly the dull arithmetic of use and disposal.\nI was never meant to last.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000270",
+      "topic": "an empty theater before rehearsal",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "Stage Call",
+      "poem": "The house lights hum their single note\nwhile dust motes drift like minor keys\nacross the empty orchestra pit.\nA water bottle sits third row center,\nits plastic sweating, abandoned.\nThe director's chair holds yesterday's coffee,\na ring of cream gone brown at the edges.\n\nBackstage, a flip-flop. A script\nmarked up in highlighter\u2014\nyellow paths through someone's lines.\nThe curtain hangs like held breath,\nred velvet that hasn't moved in hours.\n\nThen footsteps. One pair, then more.\nA voice calls out\u2014*places, people*\u2014\nand the dark fills with possibility:\nthe smell of old wood and new sweat,\nthe stage suddenly a room where anything\ncould happen, before it happens,\nbefore the work begins.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 16,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000088",
+      "topic": "an old dog dreaming beside a stove",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the One Who Fed Him",
+      "poem": "Dear absent hand that knew which ear to scratch\u2014\nhe twitches now beside the cooling stove,\nhis paws pedaling through some field\nwhere the grass was younger and so was he.\nThe pilot light hums its blue monotone.\nHis whiskers tremble. A soft whimper escapes.\nI watch the dream move under his gray coat\nlike fish beneath winter ice\u2014\nhe's chasing something fleet and familiar,\nsomething that always stayed just ahead.\nThe kitchen smells of yesterday's roasted chicken.\nHis nose works the memory.\nIf I move, he startles, so I sit\nin the chair where you used to sit,\nlistening to his breath sync with the heat's\nelectric settling, his old body\nfolding and unfolding in sleep\nthe way it never could when awake.\nWhen he wakes, he'll look for you first\u2014\nthe door, then the window, then back to me\nwith that ancient, unreproachful stare\nthat asks nothing but knows everything.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 17,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000008",
+      "topic": "a train station after midnight",
+      "form": "meditative poem with a turn near the end",
+      "title": "Platform 4, 2:17 AM",
+      "poem": "The fluorescent hum becomes a heartbeat\nwhen everyone else has gone. A plastic cup\nrolls toward the edge, stops. The departure board\nstill glows its orange letters\u2014destinations\nno one's catching now. I count the tiles:\nblue, blue, blue, one cracked, blue again.\n\nA security guard passes, keys chiming\nlike a small bell for the dead.\n\nThen footsteps\u2014actual footsteps, not an echo\u2014\nand a woman emerges from the tunnel,\nsuitcase dragging, one wheel broken,\nlisting like a ship. She sits three benches down.\nWe don't look at each other. We're both waiting\nfor a train that won't arrive for hours,\n\nand something in that shared uselessness\u2014\nour presence a small rebellion against sleep\u2014\nmakes the station feel less like a holding cell\nand more like a room where two people\nhave finally decided to stop running.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 18,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000699",
+      "topic": "a locksmith opening a stranger's door",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The Turning",
+      "poem": "The locksmith kneels, ear tilted toward the mechanism,\nhis picks whispering against brass like a safecracker\nin some film noir\u2014except this is a Tuesday, 2 p.m.,\nand no one's waiting with a gun or a secret.\n\nHe hums. The cylinder resists, then doesn't.\nThe bolt slides back with a small metallic sigh.\n\nInside: a hallway the color of old milk,\na coat rack bearing no coats, a table\nholding only dust and the ghost of mail.\n\nHe steps back, holds the door for the tenant,\nwho pushes past him into rooms that have been locked\nlonger than either of them can remember\u2014\n\nand finds nothing inside but the air\nshe's been breathing all along,\nnow finally given a shape to occupy.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 19,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001055",
+      "topic": "a moth trapped inside a lampshade",
+      "form": "narrative poem in compact stanzas",
+      "title": "Incandescence",
+      "poem": "A moth finds the seam where brightness leaks,\nwings already singed from the bulb's core heat.\nIt batters the pleated silk again, again\u2014\neach impact dusts the shade with scaled powder,\niridescent ash collecting on the rim.\n\nThe lamp sits on the nightstand. Below,\na woman reads, turning pages, oblivious\nto the percussion of small body against cloth,\nthat frantic metronome of want.\n\nBy dawn the moth has stopped.\nIt clings to the inside, wings folded,\na gray leaf adhered to yellow silk,\nwhile sunlight finds the room through other means\nand the bulb cools to the temperature of stone.\n\nShe unplugs the lamp. Lifts the shade.\nThe moth drops to the wooden surface\u2014\nnot dead, but done with leaving,\nits one eye reflecting nothing back at all.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 20,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000957",
+      "topic": "a piano left in an abandoned house",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Piano's Testimony",
+      "poem": "I've held their fingers\u2014three generations,\ncalluses worn smooth as river stones,\nthe youngest's nail beds bitten to pink moons.\nSomeone's tears salted my ivories in '84,\na spill of bourbon down my left side in '91.\nI remember the tuner's wrench, his humming,\nhow he'd curse the humidity each summer.\nThey stopped coming on Tuesdays.\nThen stopped altogether.\nNow the damp creeps through my veneer,\nmy strings rust into silence,\nand the moths lay their eggs in the felt.\nThat last song\u2014I won't call it a song,\njust fingers finding the dark keys\nin what must have been moonlight.\nI could tell you her name,\ncould catalog the weight of each note she never played again,\nbut the house keeps its silence better than I ever did.\nThe heat swells my wood. I'm warping.\nSoon I'll be a geography no hand can read.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

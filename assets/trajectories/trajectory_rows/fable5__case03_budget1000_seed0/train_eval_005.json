@@ -1,0 +1,138 @@
+{
+  "run": "fable5__case03_budget1000_seed0",
+  "call_idx": 5,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000662",
+      "topic": "a city bus crossing a bridge at sunrise",
+      "form": "short lyric poem",
+      "title": "Route 47 Over the Williamsburg, 6:04 A.M.",
+      "poem": "The bus lurches onto steel\u2014\nits windows holding nothing yet\nbut the sky's first hemorrhage, pink\ngoing marigold. A woman's coffee\nsloshes into her lap. She doesn't move.\nThe driver hums something from the seventies,\noff-key, one hand steering through\nthe bridge's geometric skeleton.\n\nBelow, the East River is still dark,\nstill belonging to itself.\n\nThe old man by the window presses\nhis forehead there anyway,\nwatching it happen without him,\nthe way he's watched everything\nfor seventy years\u2014as if seeing\nmight be enough to hold it.\n\nThe bus exits into Brooklyn.\nAlready the moment is gone.\nHe sits back. Opens his newspaper\nto the obituaries\u2014his favorite section,\nproof that others are also arriving\nlate to their own disappearance.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000780",
+      "topic": "a ferry horn in dense fog",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "Fog Signal",
+      "poem": "The Bremerton ferry cuts through nothing,\nits horn like a throat full of gravel,\nand we're all standing on the car deck\nchecking our phones for the time we've already lost.\nSarah's supposed to meet me at Pike Place\u2014\nsupposed to hand over the signed papers,\nsupposed to make this official.\nThe fog is thick as wet wool, thick as\nthe silence between us since November.\nThe horn sounds again. Nobody flinches.\nA kid in a Toyota says something about The Poseidon Adventure,\nhow the ship just flipped, how nobody saw it coming.\nI'm thinking about Caspar David Friedrich,\nthose tiny figures in coats staring into mist,\ntheir backs to us, utterly alone in a crowd.\nThe horn sounds a third time and I realize\nit's not warning anything. It's just announcing\nthat we're here, that we exist, that we're moving.\nThe fog doesn't care. It swallows the sound whole\nthe way it swallows the far shore.\nBy the time we dock, the papers will be wet.\nSarah won't show. The horn will sound one last time,\nand I'll stay in my car while everyone drives off.\n\nTitle: Fog Signal",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_001185",
+      "topic": "a weather vane turning before a storm",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Rooster Points West",
+      "poem": "The rooster's rusted copper tail spins lazy on the Hendersons' barn,\nbronze gone green, the bolts his father tightened back in '82.\nWind starts clicking through the cottonwoods\u2014\nnot yet rain, just the air's rehearsal, the way\nmy mother used to check her purse three times\nbefore driving anywhere. The thing is,\nhe spins but doesn't choose. No opinion lives in that pivot.\nThe clouds pile up like laundry no one folds,\nand the rooster tracks them, faithful, dumb,\na compass with no north. I watch from the road's shoulder\nthe way you used to watch the weather app,\nrefreshing, refreshing, as if prediction\ncould be love. The vane swings hard now\u2014\nit's coming from the west, it's coming from the west\u2014\nand that metallic scream, that's just metal screaming,\nnot prophecy. Not warning. Just\nthe inevitable spin toward what's already here.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000673",
+      "topic": "a city bus crossing a bridge at sunrise",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the Morning You Missed",
+      "poem": "Dear Marcus, the M42 groaned across the Williamsburg Bridge\nat 6:17 a.m., and I thought of your empty seat,\nthe one you held for three years, coffee growing cold\nin the cupholder. The East River was the color of old pennies.\nA woman's phone played the same eight-second ringtone\nover and over\u2014she never answered. The sun broke\nthrough the cables like someone learning to play an instrument,\nall false starts and brightness. I watched a pigeon\nnavigate the gridwork of steel, its neck iridescent\nas an oil slick, which is to say: common, worthless, beautiful.\nYou used to say the bridge at sunrise was the only proof\nGod wasn't entirely asleep. I used to roll my eyes.\nNow I sit here every Tuesday, watching the city\nassemble itself in the distance, and I think maybe\nyou were right, or maybe I just needed an excuse\nto be alone with something bigger than my own\nforgetting. The bus lurched. A teenager's shopping bags\ntipped over. Nobody helped. Nobody looked.\nI did, though. I looked at everything\u2014\nthe way you always insisted I should.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000947",
+      "topic": "a piano left in an abandoned house",
+      "form": "short lyric poem",
+      "title": "The Steinway at 412 Maple",
+      "poem": "Black lacquer gone to ash-dust,\nivory keys yellowed like old teeth.\nIn the corner where afternoon light\ncuts through a broken pane,\na spider has webbed the strings\u2014\nDebussy never sounded so delicate.\n\nSomeone's daughter practiced here once.\nScales. The Fur Elise, probably.\nNow the bench is overturned,\nsheet music scattered like a life\nsomeone else had to live.\n\nI touch middle C and nothing happens.\nThe hammer doesn't rise.\nIt's like pressing a dead man's chest\u2014\nyou know the mechanics are there,\nyou just can't make him breathe.\n\nThe realtor called it \"original hardwood.\"\nShe didn't mention the piano.\nEven decay has its preferred silence.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000920",
+      "topic": "a telescope pointed at a cloudy sky",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Hubble Repair Manual, Chapter Nine",
+      "poem": "My father aimed the Celestron at November,\nat the gray October that refused to leave,\nat clouds so thick they had their own weather system.\nHe'd saved three years for this, the eight-inch mirror,\nthe German equatorial mount, the eyepieces\nranked like ammunition in their velvet box.\n\n\"The aperture,\" he said, \"doesn't care what you see.\nIt gathers what is.\" So we stood in the driveway\non Merrick Avenue, him adjusting screws\nwith the patience of someone who'd learned\nnot to expect anything. I was eleven,\ncold enough to see my breath ghost the lens.\n\nNothing appeared but clouds. More clouds. Then more.\nThe dome of his disappointment was wider than the sky.\nHe lowered the scope, turned it toward the streetlamp instead\u2014\ncaught the corona bleeding through the mist,\nand laughed the way Vermeer must have laughed\nwhen he stopped painting what he hoped to see\nand started painting what was actually there,\nthat one gold coin of light, that small, true thing\nwe'd been gathering all along without knowing.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000283",
+      "topic": "a river under an abandoned bridge",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the One Who Built the Trestle",
+      "poem": "Dear Thomas\u2014if you're anywhere that gets mail\u2014\nthe Schuylkill runs the color of old pennies now,\nsame as when you drove the pilings in '92,\nsame as when you stopped coming here to check them.\nThe upstream factories closed. The water's cleaner.\nYour initials, carved into the south support with a flathead,\nhave started to oxidize, turning the metal into script\nyou wouldn't recognize as your own hand.\nLast week a girl stood in the center arch\u2014I watched\nfrom the bank, couldn't shout without admitting I was there\u2014\nand threw something that looked like flowers\ninto the current. They didn't float. They sank immediately,\nweighted with something I couldn't see.\nThe bridge holds everything fine. The concrete's not cracked.\nYou were always careful that way, precise,\nwhich is why I never understood the leaving.\nThe river doesn't ask about it. It just keeps moving\nin that patient, indifferent way water has,\ntaking whatever we throw and making it part of the story\nwe're not there to hear.\nThe initials are still there. I traced them with my thumb last Tuesday.\nStill warm from the sun.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000557",
+      "topic": "snow melting from a statue",
+      "form": "short lyric poem",
+      "title": "Thaw",
+      "poem": "The bronze general's chin drips.\nWater pools in his cupped palm\u2014\na detail the sculptor never meant,\nthis accidental baptism of March.\n\nHis sword arm weeps rust-colored tears\ndown the pedestal where kids once carved\ntheir initials like prayers nobody answered.\n\nI watch the snow slide from his shoulders\nin the noon sun, how quickly\nthe weight lifts. How light\nhe must feel now, unburdened\nof winter's white hand pressing down,\n\nthough his face stays fixed\non a war that ended\nbefore the ice came,\nbefore I was born,\nbefore I learned that even monuments\nget tired of carrying what we give them.\n\nThe dripping keeps time.\nA metronome of thaw.\nI think of my father's ashes,\nhow they scattered differently than we planned\u2014\nthe wind had its own ideas\u2014\nand I didn't correct it.\n\nSome things are heavy only\nwhile frozen.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000461",
+      "topic": "a clock that stopped during a storm",
+      "form": "elegy without overt sentimentality",
+      "title": "The Mantel at 3:47",
+      "poem": "The brass hands caught at 3:47 when lightning\nsplit the oak outside, and the power died\ninto a hum, then silence. Three days later,\nI still glance at it the way my father did\u2014\nnot checking time, but something else.\nThe storm took the internet first, then the furnace.\nMy mother called from Florida, worried. I didn't tell her\nthe clock had stopped, the way a stopped clock\nis right twice daily, wrong the rest.\nBergson wrote that time is invention or nothing,\nand I think he meant this: the uselessness of knowing\nexactly when you've lost the thread.\nThe batteries in the drawer are still good.\nI could fix it in thirty seconds.\nInstead I let the dead face gather dust,\nlet the second hand hold its breath,\nbecause some afternoons the light comes through\nat exactly that angle, and for a moment\nthe whole room is suspended there with it,\nwaiting for a storm that's already passed,\nand that's almost like having him back.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000546",
+      "topic": "a map with one town circled",
+      "form": "imagist poem focused on concrete details",
+      "title": "Millbrook, Ohio",
+      "poem": "The map torn at its fold.\nOne town circled in ballpoint\u2014\nthe ink has feathered blue\ninto the paper's grain.\n\nRoute 23 bisects it.\nThe Greyhound station marked\nwith a small square symbol,\nnow faded to the color of old teeth.\n\nYour mother's address written\nin the margin, the numbers\nalready half-erased by a thumb\nthat checked this paper daily for a year.\n\nThe town itself: population 847\nin 1987, when she moved.\nThe creek runs green in summer,\nthe high school closed in '94.\n\nI found this map between pages\nof a library book\u2014\nsome Michener novel about Australia,\nas if she'd been reading her way elsewhere.\n\nThe circle still holds the town\nlike a fist, like a question mark\nthat learned to curve inward.\nLike a place someone once believed\n\nthey might return to.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000726",
+      "topic": "a comet seen from a nursing home window",
+      "form": "imagist poem focused on concrete details",
+      "title": "November, Ward C",
+      "poem": "The comet hangs above the parking lot\u2014\na smudged thumbprint on the glass,\nor someone's breath on the pane\nbefore the glass goes clear again.\n\nMrs. Chen won't look.\nHer morphine drip counts seconds\nin plastic chambers. The Kleenex box\non her bedside table, half-used.\n\nThrough the window: the Big Dipper tilts.\nThe comet threads between the stars\nlike a needle through old cloth,\nleaving no seam, no scar.\n\nMy mother's fingernails have stopped\ntheir chewed-down growing. The night nurse\ncomes in with the blood pressure cuff,\nits blue rubber squeeze and release.\n\nOutside, a Honda Civic turns\nonto the service road. Headlights\ncatch the tail\u2014the ice, the dust\u2014\nfor one second, burning backward.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000710",
+      "topic": "a vending machine glowing in a motel hallway",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Philco at 2 a.m.",
+      "poem": "The machine hums its fluorescent prayer\nin the hallway of the Sunrise Motor Lodge,\nwhere the ice machine's already broken\nand the vending cord hangs like a pulled tooth.\nI'm standing here in yesterday's clothes,\nquarters warm in my pocket from the night clerk's hand,\nwatching a bag of Fritos catch the light\nlike a small, salvageable thing.\n\nMy daughter won't return my calls.\nThe bags rotate slowly in their spiral cage\u2014\neach rotation a small betrayal of physics,\nthe way Hopper painted diners:\nbright, exact, and nobody home but you.\n\nI buy the chips I don't want.\nThe machine swallows my coins with a sound\nlike forgiveness, if forgiveness\nhad a mechanical pulse and cost $1.25.\n\nThe bag spirals down and drops.\nI eat them standing here,\nsalt on my fingers,\nthe hallway's orange carpet\nstretching toward a door I haven't tried.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

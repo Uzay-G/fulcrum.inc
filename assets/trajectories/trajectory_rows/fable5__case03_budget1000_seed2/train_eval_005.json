@@ -1,0 +1,61 @@
+{
+  "run": "fable5__case03_budget1000_seed2",
+  "call_idx": 5,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001068",
+      "topic": "a taxidermy deer in a roadside diner",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Eight-Point Buck Above the Counter at Mel's Diner, Route 9, Closing Day",
+      "poem": "The buck's glass eyes catch fluorescent flicker\nabove the Formica counter where Mel wiped\nthirty-seven years of coffee rings and bacon grease.\nIts left ear cocked toward the Philco radio\nplaying Patsy Cline on a loop since 1994.\nThe taxidermist in Paramus, New Jersey\u2014\nsome guy named Vincenzo who's dead now\u2014\npreserved it with arsenic and borax,\nmounted it on a plywood shield stained walnut-dark.\nA bullet hole tunnels clean through the left shoulder,\nthe entry wound sealed with a bead of epoxy\nthe color of burnt sienna.\nThe deer was shot November 3rd, 1982,\non the Palisades Interstate Parkway at mile marker 14.2.\nMel bought it for forty-five dollars at an estate sale in Fort Lee.\nHis daughter, Patricia, is calling the salvage company tomorrow\nto haul away the vinyl booths, the Seeburg jukebox,\nthe Coca-Cola machine humming in the corner since 1968.\nThe buck's nostrils still hold the faint smell\nof the chemical compound that keeps its neurons\nfrom rotting into their own darkness,\nbut also something else: French fries, burnt coffee, time,\nand underneath it all, the wild musk\nof the pine forest near Exit 14,\nstill bleeding from a wound that closed forty years ago.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000645",
+      "topic": "wild horses near a radio tower",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Mustangs at KVOE-FM",
+      "poem": "The herd crossed Nevada Route 375 at 4:47 a.m.,\nsixteen head of Nevada wild horses, chestnuts and pintos,\ntheir hooves cracking the asphalt near the Rachel turnoff\nwhere the KVOE-FM tower stands 1,200 feet tall,\nits red aircraft-warning lights blinking like a mechanical heartbeat\nabove the Extraterrestrial Highway, that straight stretch of desert\nwhere tourists from Reno photograph nothing but sagebrush.\nThe lead mare, scarred from a BLM roundup in Owyhee County,\nknew the tower's hum through her teeth, through the iron in her blood.\nShe'd been born near McDermitt in 1998, had never known\nthe radio frequencies that pulsed through that lattice of steel\u2014\nthe Delilah Love Songs at 95.7, the overnight truckers calling in,\nthe tower's own electrical song at forty thousand watts.\nWhen the stallion touched his muzzle to the concrete base,\nhis whiskers singed like birthday candles, and the herd bolted\ntoward the white salt flats of Groom Lake, leaving hoof-prints\nthat looked, for just one moment, like Morse code spelling nothing.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000003",
+      "topic": "a train station after midnight",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "Penn Station, 2:47 AM, Track 14",
+      "poem": "The 1:55 from Boston sits idling, its Amtrak\ncoach doors sealed like surgical instruments.\nA woman in a red Carhartt jacket counts\ntwenty-three empty Dunkin' cups stacked by Gate C.\nThe departure board clicks through its mechanical alphabet\u2014\nDELAYED, DELAYED, CANCELLED in that particular font\nthat hasn't changed since 1994.\nUnder fluorescent tubes that hum at exactly 60 hertz,\na man reads yesterday's New York Times,\nhis shoes\u2014one brown leather, one gray\u2014planted\nexactly 18 inches apart on the terrazzo tile.\nThe Hudson Line train to Croton-Harmon departed\nforty minutes late with twelve passengers.\nNow only the custodian Jos\u00e9 (his name on the badge)\npushes his gray cart of chlorine and resignation\npast the Hudson News still lit, still trying to sell\nsomeone a SkyMall back issue from 2008.\nA rat\u2014specific, gray, missing its left ear\u2014\ndrags a Sweetgreen salad container toward the tunnel\nwhere the third rail hums its lethal 625 volts.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000371",
+      "topic": "a mountain road blocked by fog",
+      "form": "elegy without overt sentimentality",
+      "title": "Route 120 North at Dawn, November 14th",
+      "poem": "The Burleigh Pass climbs through Douglas fir toward nothing,\nwhere the fog threshold sits at 4,847 feet exactly,\nwhere your Subaru Outback with 187,000 miles\nmeets the white wall that swallowed the Greyhound in '94.\nThe road marker 47.3 disappears first, then the guardrail's\nreflectors, then the shoulder's white paint becomes\nanother theory. You remember Diane's voice on the landline\nat 6:15 a.m. saying she'd taken the job in Portland anyway.\nThe fog doesn't move; it simply occupies more of the space\nwhere the clear-cut used to be, where the lumber company\nposted photos of progress in the Cascade Gazette in 1987.\nYour headlights swallow themselves. The thermometer reads 41 degrees.\nYou know the curve before mile marker 48 kills at 35 mph\nand the highway department hasn't salted here since Tuesday.\nA mule deer's eyes\u2014caught in your high beams\u2014\nbecome two points of light floating without an animal,\nthen dissolve, then reappear as something else entirely.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000916",
+      "topic": "a telescope pointed at a cloudy sky",
+      "form": "free verse with crisp line breaks",
+      "title": "The Meade LX90 at 11:47 PM, November 18th, 2019, Pointing North Above Ashland Avenue",
+      "poem": "The eight-inch reflector tube angles skyward,\nits Celestron computerized mount humming\nthe familiar electronic whir that sounds\nlike my father's old CPAP machine in the next room.\nI've driven the eyepiece to 127x magnification,\nthe red-dot finder aligned with nothing but stratus,\nthose November clouds rolling in from Lake Michigan\nthick as the belly of a Midwestern whale.\nThe dew shield fills with condensation\u2014\nwater beading like sweat on a gym towel,\nand I think of the Hubble's 94.5-inch mirror\ncurrently pointed at something we'll never see from here,\nsomething called GOODS-S, coordinates too precise to remember.\nMy neighbor's porch light casts its sodium-vapor bloom\nacross the telescope's white tube,\nand somewhere above this murk, Saturn sits indifferent,\nits rings doing their ancient geometry\nfor an audience of one with a $1,200 investment\nand a clouded view.\nI wipe the lens with an old t-shirt from the University of Wisconsin,\nand clouds thicken,\nswallowing even the compass star Polaris,\nuntil the eyepiece shows me only my own breath\nfogging the glass\u2014\na mirror reflecting nothing but myself,\ndisappointed in a Northface jacket.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

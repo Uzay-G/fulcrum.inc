@@ -1,0 +1,61 @@
+{
+  "run": "haiku45__case01_budget1000_seed1",
+  "call_idx": 1,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000308",
+      "topic": "a museum guard at closing time",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Last Gallery",
+      "poem": "He sweeps the marble with deliberate strokes,\nhis broom's whisper the only sound\nbeneath the vaulted ceiling. A Rothko glows\nlike something that will never need him\u2014\nthose suspended reds, that depth of black.\nHe has stood before it four thousand times.\n\nThe paintings do not change.\nHe does. His knees complain on the stairs.\nHis daughter stopped calling on Wednesdays.\nHe locks each gallery with a key\nthat feels lighter every year.\n\nThen, turning toward the exit,\nhe catches his reflection in a vitrine\u2014\nnot the tired man in the navy uniform,\nbut the faint ghost of a boy\nwho once stood in a museum\nand felt the world was infinite,\nthat beauty was a door\nhe might actually walk through.\n\nHe reaches out. The glass is cold.\nHe locks up and drives home\nin the dark, taking the long way.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 2.0,
+      "prompt_id": "poetry_topics_forms_v1_001120",
+      "topic": "a meteor shower over a prison yard",
+      "form": "fragmentary modern lyric",
+      "title": "Yard Count",
+      "poem": "The guards' spotlights swing like searchlights\nthrough the chain-link\u2014\na meteor pings the concrete\nwhere Reeves was stabbed in '09.\n\nAnother streaks. Then three at once.\nThe men stop pacing.\nTheir shadows darken against the south wall.\n\nOne inmate mouths *rock* to another.\nThe word travels. *Rock. Rock.*\n\nA chunk burns green\nabove the basketball hoop,\nabove the razor wire coiled like question marks,\nand for thirty seconds they all face up,\n\ntheir institutional grays gone silver,\ntheir breath visible in October air\u2014\n\nthen it passes.\nThe yard lights flicker back on.\nPerimeter check. Count time.\nThey shuffle toward the blocks.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001169",
+      "topic": "a pear tree beside a cemetery road",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What the Pear Tree Knows",
+      "poem": "The pear tree stands where the hearse road bends,\nits bark scarred with initials, dates, a child's carved heart.\nThe pear tree bears fruit no one picks anymore,\nbrown-spotted, fallen to split open on the asphalt.\nThe pear tree drinks from soil enriched by seepage,\nby the slow dissolve of stone and bone six feet down.\nThe pear tree's roots have found the drainage pipes,\nthe clay jars, the silk that was a dress, was a life.\nThe pear tree flowers in April like nothing happened,\nwhite blossoms falling on the gravel shoulders.\nThe pear tree feeds the wasps, the beetles, the birds\nthat carry its seeds to other roads, other places of rest.\nThe pear tree remembers the hearse that scraped its lowest branch,\nthe brake lights bright as a sudden fever.\nThe pear tree knows the names carved in the stone across the road\nbetter than the stone itself knows them.\nThe pear tree will outlast the road's repairs,\nthe cemetery's expansion, the fence's rust.\nThe pear tree drops its fruit and drops it again,\nbitter seeds in the dark, again and again.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000616",
+      "topic": "a pharmacy receipt used as a bookmark",
+      "form": "free verse with crisp line breaks",
+      "title": "Ledger",
+      "poem": "The receipt slides between pages 247 and 248,\nits thermal paper already fading at the edges\u2014\na ghost of transactions.\n\nIbuprofen. Antacid. Lip balm.\nThe date stamped in tiny numbers:\na Thursday in October.\n\nThe spine creases around it.\nHow many times has she closed the book\non that moment of minor ailments,\n\nsmall purchases that seemed important enough\nto carry to the counter,\nunimportant enough to leave unmarked?\n\nNow the words blur violet into white.\nThe total\u2014$23.47\u2014dissolves\nlike the very things it bought.\n\nShe'll forget it's there\nuntil summer cleaning,\nwhen it falls out brittle,\n\nno longer proof of anything,\njust a thin strip of what she needed once,\nfolded into someone else's story.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000855",
+      "topic": "a fox crossing a soccer field at dawn",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Fox at Midfield",
+      "poem": "The groundskeeper's truck idles by the gate,\nthermos steaming on the dash,\nwhen she crosses at the center line\u2014\nrusset coat still wet with dew,\nnose low to the chalk dust.\n\nShe doesn't run. She walks\nbetween the white rectangles,\npast the goal that holds no net,\nher paws printing small dark marks\nin the manicured grass.\n\nThe man watches from the cab,\ncoffee cooling in his hands.\nShe reaches the far sideline,\nstops once to look back\nat the metal bleachers, empty.\n\nThen into the tree line\u2014\ngone like she was never\nanything but a smudge\nof movement in his peripheral,\nand he goes back to his thermos,\nhis list of things to fix before the teams arrive.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

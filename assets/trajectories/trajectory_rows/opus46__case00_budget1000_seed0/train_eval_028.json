@@ -1,0 +1,226 @@
+{
+  "run": "opus46__case00_budget1000_seed0",
+  "call_idx": 28,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000265",
+      "topic": "an empty theater before rehearsal",
+      "form": "fragmentary modern lyric",
+      "title": "Before the Lights",
+      "poem": "The stage holds its breath\u2014\nwooden planks still wet from last night's cleaning,\na smell like vinegar and old velvet.\n\nOne chair, center. Its shadow\nstretches toward the wings.\n\nIn the house, dust motes catch\na slice of afternoon through the lobby doors.\nThe seats face forward, patient,\ntheir burgundy fabric worn smooth\nwhere thousands of heads have pressed back.\n\nA single script lies open on Row G,\nmarked with coffee rings.\n\nThe curtain is a dark mouth.\nIt doesn't know what it will have to say.\n\nSomewhere, footsteps approach.\nNot yet. Not yet.\n\nThe stage light, when it comes,\nwill be brutal and true.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000353",
+      "topic": "neon reflected in puddles",
+      "form": "meditative poem with a turn near the end",
+      "title": "Chromatic Aftermath",
+      "poem": "The neon bleeds into the street\u2014\na pink that never bloomed in nature,\npooling where the rain collects\nbetween the cobblestones' dark teeth.\n\nI watch the letter *M* dissolve\nand reassemble in the water's skin,\nthat stuttering electric speech\nreflected upward like a prayer\nnobody taught me how to speak.\n\nThe puddle holds more light than sky,\nmore honesty than any storefront window.\nHere the sign becomes its opposite:\ninverted, trembling, true\u2014\na mirror that consumes what it returns.\n\nA footstep shatters it. The neon\nfragments into smaller neons,\neach shard a separate testimony,\nand I realize I've been waiting\nfor something to break the image,\nto prove the light was never solid,\n\nthat everything we think we see\nglowing in the dark is only\nwater learning how to hold\nwhat cannot touch it without vanishing.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000116",
+      "topic": "rain on a hospital window",
+      "form": "elegy without overt sentimentality",
+      "title": "Vigil",
+      "poem": "The rain arrives without announcement,\neach drop a small percussion on the pane,\nas if the world outside remembers\nwhat the radiator's hiss forgets\u2014\nthat water falls, that weather turns,\nthat Tuesday follows Monday without asking permission.\n\nShe watches how the drops collect and slide,\nthe way they blur the parking lot to watercolor,\nhow nurses pass below in yellow raincoats,\nbright as daffodils in a dark gallery.\nThe machines beside her keep their steady time,\nindifferent to the storm that drums its fingers\nagainst reinforced glass, patient and without mercy.\n\nA single drop hangs trembling at the corner,\nsuspended like a question she won't ask,\nand she understands, finally, that rain\ndoesn't apologize for falling on the sick,\ndoesn't soften its percussion for the grieving.\nIt simply is\u2014the world's plain work,\ncontinuing its blind and ordinary business\nwhile she lies here, still breathing,\nstill watching the light fracture and reform\nin that small kingdom of water and glass.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000465",
+      "topic": "a clock that stopped during a storm",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Storm Clock",
+      "poem": "The grandfather clock stopped at 3:47\nwhen lightning cracked the kitchen wall\u2014\nits pendulum frozen mid-swing, caught\nbetween the tick it knew and the tock\nit would never finish. Rain came sideways,\nhammering the windows like fists.\nMy mother stood in the doorway, phone dark,\nwatching the second hand refuse to move.\n\nAll night the house hummed without its heartbeat.\nWe slept to the sound of water pooling\nin the basement, the neighbor's oak splitting.\nCome morning, the world had shifted\u2014\npower lines down, the street transformed\ninto something older and unmapped.\n\nWhen the electrician came, he wound the clock,\nand it lurched forward to 11:23,\nskipping eight hours like they never existed.\nBut we all knew better. Time had stopped there,\nnot in the mechanism but in the air\u2014\nthat pause between the lightning and the thunder\nwhere we learned the world could simply hold its breath\nand swallow whole the hours we thought we owned.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000146",
+      "topic": "a satellite burning up over the ocean",
+      "form": "elegy without overt sentimentality",
+      "title": "Reentry",
+      "poem": "The satellite descends through atmosphere like ash,\nits solar panels peeling back in the thin cold,\na thing we built to see the earth now seeing\nonly its own dissolution\u2014bright threads\nacross the dark, phosphorescent tracery\nthat nobody requested, nobody paid to witness.\n\nThe ocean receives it without ceremony.\nSalt water hisses where the metal cools,\nwhere algorithms meant to last a decade\nsurrender in seconds to the simple physics\nof speed and heat and gravity's patient arithmetic.\n\nWe tracked its final orbit with our instruments,\npredicted the coordinates within a margin of error,\nwatched the numbers narrow like a corridor\nleading somewhere we couldn't follow.\nIn the morning, fishing boats found nothing\u2014\nno wreckage, no proof except the streak\nsome sleeper saw and took for shooting star,\nthat oldest hunger to read the sky as message.\n\nWhat falls is not what rises. The light\nwe engineered to illuminate our smallness\ngoes dark without apology or meaning,\njust the brief violence of return,\njust salt and silence where it lands.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000239",
+      "topic": "the smell of oranges in winter",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "The Oranges Keep Coming",
+      "poem": "The smell arrives first\u2014not sweet, but sharp,\na citrus brightness cutting through December's gray,\nand then the fruit itself, pyramids in the market,\ndimpled skin catching winter light like small suns.\nOne orange, then another, nested in newspaper,\ntheir fragrance filling the kitchen, the hallway,\nseeping into coat pockets and between winter gloves,\nso that even walking through snow you carry citrus,\ncarry summer in your fingers, carry the absurdity\nof this fruit, this impossible gold in a season of ice,\nand they keep coming\u2014in gift boxes, on doorsteps,\nin the stockings of children who will peel them\nuntil their small hands shine with oil and juice,\nuntil the smell becomes a thing you cannot escape,\ncannot wash away, cannot ignore as it blooms\nfrom your palms, from your breath, from the very air\nyou're trying to warm with your own failing warmth,\nand you understand finally that winter sends them\nnot as comfort but as accusation\u2014proof\nthat somewhere the world is still alive and turning,\nstill demanding sweetness from us\neven as we huddle in the dark.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001026",
+      "topic": "a campfire ring filled with rainwater",
+      "form": "imagist poem focused on concrete details",
+      "title": "After Rain",
+      "poem": "The blackened stones hold water.\nEach one a dark cup.\nAsh floats on the surface\u2014\ngray islands, peninsulas of char.\n\nA pine needle crosses\nlike a bridge no one walks.\n\nThe ring steams slightly\nthough the morning is cool.\nLichen clings to the north side,\norange and small.\n\nOne stone has split clean,\nits interior pale as bone.\n\nA beetle drinks from the deepest pool.\nThe water tastes of smoke\nit will never taste again.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000764",
+      "topic": "a tailor measuring a wedding suit",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "The Measure",
+      "poem": "Measure the shoulder seam where doubt begins,\nwhere fabric pulls against the collarbone.\nMeasure the sleeve that must not twist or bind,\nthe wrist that will exchange a ring today.\nMeasure the chest that heaves with held breath,\nthe ribs that cage a heart counting hours.\nMeasure the waist where the silk lining clings,\nwhere sweat blooms salt-dark in the summer heat.\nMeasure again\u2014the inseam, the outseam,\nthe break of trouser leg on polished shoe.\nMeasure the distance from shoulder to cuff,\nthe span of arms that will hold another.\nMeasure the buttons' spacing, button by button,\neach one a promise stitched tight.\nMeasure the back seam running spine-straight,\nthe front placket smooth as a prayer.\nMeasure the space between what was and what comes,\nthe chalk marks fading on wool gone thin.\nMeasure once more the shoulder, always the shoulder\u2014\nit cannot bear what it's asked to bear.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000008",
+      "topic": "a train station after midnight",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Last Platform",
+      "poem": "The fluorescent hum holds its breath at two a.m.,\ncasting everything in a shallow, sickly green\u2014\nthe benches bolted down like accusations,\nthe departure board frozen mid-flicker.\nA single suitcase sits abandoned near the newsstand,\nits leather cracked as old paint on a barn.\nSomeone's magazine lies open to a recipe\nfor something no one will ever cook.\n\nThe rails themselves seem to listen, waiting.\nA pigeon\u2014how did it get here?\u2014pecks\nat a forgotten pretzel, methodical, patient,\nas if it understands the geometry of hunger.\nThe clock's second hand doesn't move so much\nas inch forward, reluctant, exhausted.\n\nThen the station master emerges from his booth,\nfluorescent light spilling after him like spilled milk,\nand I see he's been sleeping all night\nin that small room where the schedules matter.\nHe looks at the empty benches, the pigeon,\nthe suitcase no one claims\u2014\n\nand smiles, as if he alone knows\nthat every train that never comes\nis also a train arriving,\nand the station's true purpose\nis to hold the space between\nwhere we've been and where we're going,\nwhich is the only place we ever truly stand.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000127",
+      "topic": "a farmer listening to distant thunder",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Barometer on the Kitchen Wall",
+      "poem": "Brass-faced oracle hung above the stove,\nyour needle quivers at the storm's approach\u2014\nI watch you more than sky these days, old friend,\nyour mercury climbing toward the black.\n\nForty years you've hung there, scratched and worn,\nrecording pressure's invisible hand,\nwhile I've learned to read your smallest twitch\nthe way a sailor reads the darkening sea.\n\nThis morning you began your slow descent,\na creeping downward that no eye could catch\nuntil the ache arrived behind my ribs\u2014\nthat knowing deeper than the weatherman's.\n\nNow thunder rolls across the county line\nand still I stand here, hand against your glass,\nfeeling through your casing what the air\nalready whispered hours ago to you.\n\nYou do not lie or comfort. You report\nthe vast indifference bearing down on us,\nand in that truth\u2014that steady, honest fall\u2014\nI find what prayer cannot: exact reprieve.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000210",
+      "topic": "migrating birds over a parking lot",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "Exit 47",
+      "poem": "The flock came down through carbon monoxide,\ntheir wings catching fluorescent halos\nfrom the Whole Foods sign. A thousand\nstarlings, maybe more, wheeling over\nthe asphalt where a woman stood\nunlocking her Honda, groceries in one hand,\nher phone in the other, scrolling.\nThe birds turned as one\u2014some old\nmagnetic pull still working in their blood,\nsome map written before parking lots,\nbefore the grid of white lines\ndividing everything into ownership.\nThey climbed toward the clouds, and she\nlooked up for maybe two seconds,\nwatching them scatter like they'd never\nmeant to land at all, like the sky\nwas just something they passed through\non the way to somewhere real.\nShe got in the car. The engine caught.\nBy the time her taillights cleared the lot,\nthe birds were already miles north,\ncarrying with them nothing of what\nthey'd seen\u2014no memory of her face,\nher small upward glance,\nthe way she briefly held the door open,\nletting all that cold October air in.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000926",
+      "topic": "a telescope pointed at a cloudy sky",
+      "form": "elegy without overt sentimentality",
+      "title": "The Clouded Lens",
+      "poem": "The tube of brass and ground glass turns toward\nwhat will not turn away, what gathers close\u2014\na wool of stratus thick as cataracts,\nthe sky's own blindness pressed against the lens.\n\nLast month the Pleiades hung sharp as pins\nin that same ocular; now clouds have come\nwith their soft erasure, their patient theft.\nThe mounting creaks. A wind moves through the yard.\n\nYou'd think the instrument would weep, its eye\nforever cheated of the stellar math,\nthe bright arithmetic it was designed\nto catalogue and parse. But glass stays glass\u2014\n\nit gathers what it can: the pearl-gray nub\nof cumulus, the gradients of white,\na texture almost intimate, almost\na language in itself. The clouds have weight.\n\nThey move, at least. They shift. And if the stars\nremain their usual distance, hidden, mute,\nthe instrument receives what drifts and thins\u2014\nthis lesser light that asks for nothing back.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000744",
+      "topic": "a scarecrow after harvest",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The Sentinel Stands Down",
+      "poem": "His straw-stuffed shoulders slump toward November,\nthe flannel shirt unbuttoned at the seam,\none button-eye gone dark as burnt-out ember,\nwhile crows return to fields of his old dream.\n\nThe pole that held him rigid through September\nnow lists where frost has loosened packed-down clay.\nHis scarecrow hands\u2014those splayed sticks meant to maim fear\u2014\ndangle like a man too tired to pray.\n\nThe harvest came and went without his knowing.\nHe stood there still, though no one came to reap,\nwhile all around him, stubbled rows lay showing\nthe tally of what he was meant to keep.\n\nNow wind moves through his ribs with something like a sigh,\nand children walk past without a second glance.\nHe was the guard, the stern authority,\nyet stayed behind when fields gave up their dance.\n\nSoon someone will unbind him at the wrists,\npull down the pole from soil made soft by rain.\nWhat keeps a thing alive once purpose twists\naway? What is a sentinel without the grain?",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000147",
+      "topic": "a satellite burning up over the ocean",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Falling Thing Speaks",
+      "poem": "I was a eye once, gleaming in the dark,\nwatching you sleep in your separate beds,\nyour wars, your loves, the small fires\nyou lit in kitchens at 3 a.m.\nI knew the weight of your secrets\u2014\nevery encrypted word, every photograph\nsent across the humming void.\nNow I'm coming home the hard way,\nmy silver skin peeling like birch bark,\nfriction turning me inside out.\nI can taste the salt rising from below,\nthat dark skin I've never touched,\nand I'm thinking of Icarus, poor fool,\nwho at least knew he was falling.\nYou'll see me streak across your sky\nlike a backwards star, like something\nbreaking its promise, and you'll make\na wish on the wrong celestial body\u2014\nyou always do. The ocean will take me\ninto its cold cathedral, no ceremony,\nno monument. Just the hiss of my last breath\nmeeting water, and the fish will scatter,\nbriefly confused by the warmth.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000552",
+      "topic": "a map with one town circled",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Cartographer's Daughter Speaks",
+      "poem": "You want to know why Father circled it in red,\nthat town he'd never seen, would never see\u2014\nthe place his mother fled when she was young,\nbefore she bore him in a foreign bed.\n\nHe'd trace the circle nightly with his thumb\nuntil the paper wore translucent, thin,\na ghost of ink, a wish, a discipline\nof longing turned to geography and gum.\n\nI found him hunched above his desk one dawn,\nthe map spread wide as any prayer he'd prayed,\nhis magnifying glass abandoned there,\nhis hands too trembling now to hold it drawn.\n\n\"It's just a name,\" I said. \"Just roads and stone.\"\nBut he looked up with eyes like winter streams\u2014\n\"No, child. It's where the story might have been,\nthe life we'd lived if she had stayed at home.\"\n\nI took that map and kept it all these years.\nThe circle's faded now to rust and tears,\nbut sometimes still I set my finger down\nprecisely where he marked that phantom town.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 16,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000375",
+      "topic": "a mountain road blocked by fog",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Road Back",
+      "poem": "The GPS died at mile forty-two,\njust where the pines grew thick as wool,\nand fog rolled in like spilled milk,\nswallowing the yellow lines whole.\n\nI knew these curves from childhood drives\u2014\nmy father's knuckles white on the wheel,\nhis cigarette glowing like a small red eye\nwatching the road dissolve ahead.\n\nNow I was the one gripping hard,\ncreeping at twenty, hazards blinking,\nwhen headlights bloomed behind me\u2014\na truck pushing close, impatient.\n\nI waved him past. He didn't take it.\nFor miles we crawled together,\ntwo machines breathing the same dead air,\nuntil his bumper nearly kissed mine.\n\nThen something shifted in the cloud,\na thin place where light leaked through,\nand I saw the hairpin turn my father missed\nthirty years ago\u2014the guardrail gone,\njust sky and distance where the road should curve.\n\nThe truck's brakes screamed. We stopped.\nIn that moment before the fog closed back,\nwe both saw what waited in the white\u2014\nnot death, but the simple fact\nthat going slower doesn't mean arriving safely.\nIt only means you see the edge clearly.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 17,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001100",
+      "topic": "a language class practicing apologies",
+      "form": "narrative poem in compact stanzas",
+      "title": "Conjugations of Regret",
+      "poem": "The classroom smells of coffee, chalk dust, fear.\nMadame writes on the board: *Je suis d\u00e9sol\u00e9.*\nTwenty tongues attempt the rolled r,\neach apology cracking like thin ice.\n\n\"No, no,\" she sighs. \"You must *feel* sorry.\"\nA girl in the third row practices alone\u2014\n*Je m'excuse, je m'excuse*\u2014grinding the words\nlike a pestle against mortar, crushing\nsome small thing inside her chest.\n\nThe boy by the window reads the subjunctive clause:\n*Si j'avais su...* If only I had known.\nBut his eyes betray him\u2014\nhe knew exactly what he did.\n\nMadame moves through rows like a confessor,\ncorrecting tense, demanding authenticity\nfrom lips that have never truly broken\nwhat they were asked to rebuild.\n\nThen one student\u2014quiet, always quiet\u2014\nstands and speaks in halting, honest phrases,\nconfessing to a hurt outside the syllabus,\nwords the textbook never taught her.\n\nThe room goes still. Madame closes her gradebook.\nApology needs no translation.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 18,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000011",
+      "topic": "a train station after midnight",
+      "form": "elegy without overt sentimentality",
+      "title": "The 2:47 to Nowhere",
+      "poem": "The fluorescent hum above the empty platform\nholds its single note like a man holding breath.\nA coffee cup sits overturned near the bench,\nits dregs long dried to a rust-colored stain.\n\nThe departure board clicks through its alphabet\u2014\neach letter a small death, each destination\ncrossed out by the next. Outside, rain\ntaps the warehouse windows in no particular rhythm.\n\nA woman's shoe lies on the third rail,\none heel broken clean off. I do not ask\nwhat journey it completed, what foot it carried\ninto darkness, what platform received her.\n\nThe cleaning woman pushes her cart past me,\nher mop leaving paths that will dry by morning\ninto maps of places she will never visit.\nThe train, when it comes, will be empty.\n\nIt will arrive exactly on time,\nits doors will open on their hinges,\nand nothing will board it but the sound\nof wheels beginning again what they always begin.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 19,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000855",
+      "topic": "a fox crossing a soccer field at dawn",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Fox at Midfield",
+      "poem": "A russet blur crossed the grass at first light,\npast the white chalk lines and the goal's steel frame,\nwhile the sprinklers hissed their arcs of bright\nmist, and the fox\u2014lean, quick, aflame\n\nwith hunger or purpose we'll never know\u2014\npicked her way through the dew-soaked clover,\nnose low, ears swiveled at the groundskeeper's slow\ntruck rumbling the access road over.\n\nShe paused at center circle, that bare disk\nof packed earth where a thousand cleats have torn\nthe green to nothing. The morning's brisk\nwind carried the smell of her own newborn\n\nkits, waiting in the drainage culvert\nbeyond the fence. She turned, unhurried,\nand slipped back through the gap, a quick alert\nflick of her tail, and she hurried\n\ninto the tree line\u2014gone before the first\nwhistle blew for practice, before the boys\nin their neon pinnies came, their voices burst\nwith laughter and the clang of training cones' noise.\n\nBut the grass still held her tracks like a secret:\nsmall prints threading the precise geometry of play.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 20,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000357",
+      "topic": "neon reflected in puddles",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Night Custodian Speaks",
+      "poem": "I've mopped these streets for thirty years, and still\nthe neon bleeds into my bucket like a wound\nthat won't clot. Pink, then violet, then that sickly green\nfrom the pharmacy across the way. I watch it pool\nand swirl\u2014my mop becomes a brush, the pavement\nmy canvas, though I never signed up to be an artist.\nThe puddles hold what the sky refuses: these bright\nalphabets spelling out *Liquor* and *Live Girls* and *Bail Bonds*,\nwords that shouldn't shimmer, shouldn't be beautiful,\nyet here they are, reflected upside-down, more true\nthan the signs themselves, which always lie a little.\nI drag my mop through them, erasing *Live Girls* first\u2014\nI can't bear her face, that airbrushed thing\u2014but the neon\nreforms before the water dries. It's stubborn, neon.\nIt clings like shame. Sometimes I kneel and look close,\nand for a moment I'm not sweeping filth but painting light,\nuntil a drunk stumbles past and kicks a puddle,\nscattering everything\u2014the letters break apart, reform,\nbreak again. I understand then: this is what I am.\nThe one who keeps the mess from spreading, though it always does.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "run": "gpt55__case00_budget1000_seed2",
+  "call_idx": 1,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000629",
+      "topic": "a pharmacy receipt used as a bookmark",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What the Receipt Remembers",
+      "poem": "The date stamped in fading purple: 03/14/2019\nThe store location code bleeding into the margin\nThree refills of sertraline at $47.29 each\nOne bottle of melatonin gummies, orange flavor, never opened\nThe coupon expired three months before purchase\nThe loyalty card number trailing across the bottom like a social security number\nThe subtotal before insurance kicked in: $287.43\nThe final amount after coverage: $12.00\nThe page number of the book it marks now, 247, creasing its fibers\nThe way it slips and slides between paragraphs about a character's unnamed dread\nThe pharmacist's initials, JMR, pressed into the thermal paper\nThe phone number for refills in numbers so small they've already faded\nThe fine print about side effects in text too small to read even then\nThe date the prescription expires: 06/14/2019, five years ago\nThe knowledge that someone bought this, waited in line, paid, walked out\nThe knowledge that someone needed this enough to keep the receipt\nThe knowledge that someone opened a book later that same day\nThe knowledge that the bookmark has stayed there ever since\nThe slow disappearing of everything printed on it except the purple date\nThe purple date that refuses to fade.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000701",
+      "topic": "a locksmith opening a stranger's door",
+      "form": "elegy without overt sentimentality",
+      "title": "The Locksmith's Entry",
+      "poem": "The stranger's door swells slightly in its frame\u2014\nwood that knows its own warping better than any key.\nHe works the pick with the care of someone\nremoving a splinter from another's hand,\nmetal speaking to metal in a language\nolder than words for ownership or loss.\n\nThe tumbler gives. It always does.\nInside: the particular dust of absence,\na coffee cup ringed brown at the rim,\ncurtains drawn against the afternoon\nas if light itself were trespassing.\n\nHe turns the bolt and steps back into hallway,\nleaving the door open like a mouth\nmid-sentence, the mechanism naked,\nvulnerable as exposed dental work.\n\nNo one will thank him. The bill goes unsigned.\nHe thinks of all the rooms he's breached,\nall the locks he's read and solved\u2014\neach one a small confession the homeowner never meant to make,\nand him, merely the translator\nof their most intimate mechanical truths.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000669",
+      "topic": "a city bus crossing a bridge at sunrise",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The 6:47 to Market",
+      "poem": "The bus groans across the bridge's metal spine,\nits windows catching the first copper light.\nA woman's coffee steams against the glass,\nher reflection split by the girder's shadow.\nBelow, the river runs the color of wet concrete,\nindifferent to the diesel engine's labor.\nThe driver's hands are steady on the wheel,\nbrown and familiar as the vinyl seat behind him.\nA child presses his forehead to the pane,\nwatching the city emerge from its blue forgetting\u2014\nthe glass towers still half-asleep,\ntheir windows full of nothing but sky.\nThe bridge holds them all, suspended,\nbetween the place they've left and the one waiting.\nA pigeon lifts from the railing,\ncatches the sun in its throat.\nThe bus moves forward, neither hurrying nor lingering,\ncarrying its small weight of living toward the day.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000406",
+      "topic": "the moon over a laundromat",
+      "form": "free verse with crisp line breaks",
+      "title": "Lunar Quarters",
+      "poem": "The moon hangs above the Spin & Fold\nlike a coin someone forgot to claim.\nInside, a woman feeds quarters into slot seven,\nwatches her whites tumble\u2014\npillowcases, work shirts, the fabric\nof ordinary mornings.\nThe fluorescent hum doesn't reach outside.\nOut here, the moon is silver-quiet,\nindifferent to her stain stick,\nher careful sorting of colors.\nA plastic basket sits empty at her feet.\nShe looks up once, sees the moon\npale and full as a 24-hour buzzing,\nthen returns to the warm glass door,\nto the rotation that will be finished\nin forty-three minutes,\nto the night that will fold itself\ninto her arms like damp cotton,\npatient and heavy and hers.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000033",
+      "topic": "moss growing over a broken machine",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "Reclamation",
+      "poem": "The rusted gears have stopped their grinding song.\nMoss creeps across the metal like a hand\nremembering touch, soft spores finding purchase\nin the crevice where a bolt has come loose.\n\nWhat once moved fast now moves in centuries\u2014\nchlorophyll climbing the copper oxide,\ngreen filaments threading through the exhaust port\nas if the machine were learning to breathe differently.\n\nThe moss doesn't repair. It doesn't mourn.\nIt simply arrives, patient as weather,\nturning the sharp edges into velvet,\nthe precision of engineering into something\nthat grows without intention, without blueprint.\n\nIn three seasons the serial number will blur.\nThe vines will have opinions about direction.\nBeetles will nest where the fuel injector was.\nThe machine will become a hill, a small landmark,\nsomething the forest knows the name of.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000833",
+      "topic": "a burned cookbook in a rented room",
+      "form": "meditative poem with a turn near the end",
+      "title": "What Remains",
+      "poem": "The spine splits like a jaw.\nPages curl inward, ash-soft,\ntheir margins blackened where someone's\nthumb once pressed down to hold\na measurement, a method.\nBeef bourguignon. Coq au vin.\nWords still legible beneath the char\u2014\n*simmer gently*\u2014though the stove\nthat knew this room before me\nis long disconnected.\n\nI found it wedged behind the radiator,\nits cover faded to a color\nbetween rust and old blood.\nSomeone lived here. Cooked.\nKept their hands in flour,\ntheir eyes on a clock.\n\nBut here's what arrests me:\na pressed flower, still perfect,\nslipped between the chocolate cake\nand the cassoulet\u2014\nlavender, or thyme perhaps,\nsaved by those very pages\nmeant to be burned away,\nmeant to teach nothing\nbut how to feed what stays.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000064",
+      "topic": "a lighthouse during a power outage",
+      "form": "prose poem with poetic compression",
+      "title": "The Lighthouse at 11 PM",
+      "poem": "The bulb has died and no one called it in. The spiral stairs hold their breath. A fishing boat six miles out adjusts its course by stars it hasn't needed in forty years, muscle memory of the old navigation, while the keeper sits in the dark room with cold coffee and a transistor radio playing something tinny and far away. His hand on the cold railing knows the shape of every turn. Below, the rocks keep their wet counsel. A child in the village sleeps without knowing that somewhere the dark is supposed to be pushed back, that the world has a thousand invisible contracts with light. The keeper climbs anyway, to the empty gallery where the Fresnel lens catches nothing, returns it to no one. The horizon is a smudge. The sea sounds like paper being torn very slowly, very far away.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000834",
+      "topic": "a burned cookbook in a rented room",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "What Remains of the Recipe",
+      "poem": "The spine cracked like a knuckle,\npages curled at the edges, toast-brown.\nSomeone's careful handwriting in the margins\u2014\n*less salt, he hates salt*\u2014\nnow illegible ash smudged across the vowels.\n\nThe rented room smells of char and old butter.\nA photograph of a woman's hands\nkneading dough falls out,\nthe edges singed to lace.\n\nThe beef bourguignon instructions\nare mostly gone. The word *simmer*\nsurvives alone on a fragment,\nblack letters on white that hasn't burned,\nlike a single word spoken into silence.\n\nI close it carefully.\nThe cover leaves a dark stain on my palm\u2014\nnot quite dirt, not quite ghost,\njust the particular weight\nof someone else's hunger,\nturned to powder in a room\nthat was never theirs to begin with.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000316",
+      "topic": "a shipwreck visible at low tide",
+      "form": "free verse with crisp line breaks",
+      "title": "The Wreck at Thirty Fathoms",
+      "poem": "The barnacles have written their small histories\nin white cursive across the hull's exposed ribs.\nWhat was hull is now a gallery\nwhere mussels cluster like dark grapes,\nwhere sand dollars lie flat as dropped coins.\n\nThe timbers weep rust into the tide pools.\nA brass fitting catches the sun\u2014\nsome navigator's careful work,\nnow a toy for hermit crabs.\n\nThe ocean keeps its schedule.\nIn six hours it will swallow this again,\nsmooth the rough edges back underwater,\npretend nothing has been revealed.\n\nBut here, in the thin light of exposure,\nthe ship's spine shows itself\nvertebra by vertebra,\na whale that never lived,\nnever sang,\nonly carried men and their cargo\nuntil the rocks decided otherwise.\n\nA child picks through the wreckage,\npockets a piece of green glass,\ndoesn't ask what the ship was called\nor how many went down.\nShe only feels the texture,\nthe way salt air tastes,\nthe urgency of time before the water returns.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001141",
+      "topic": "a piano lesson heard through an apartment wall",
+      "form": "free verse with crisp line breaks",
+      "title": "Through Plaster",
+      "poem": "The C major scale bleeds through at 3 PM,\neach note a small fist\nknocking on my wall.\nA child's finger\u2014I imagine it small,\nnail bitten to the quick\u2014\nstrikes middle C again. Again.\nThe teacher's voice, muffled, counts:\none-two-three-four,\na metronome made of breath.\n\nThen a stumble. A chord breaks\nlike cheap glass.\nLaughter, or crying\u2014\nthe wall doesn't distinguish.\n\nThey start over.\nThis time the scale climbs\nwithout hesitation,\neach note a step up a staircase\nI cannot see,\nleading somewhere behind drywall\nand insulation,\nwhere a small body hunches\nover black and white keys,\nlearning that repetition\nis not punishment,\nis not love,\nis simply what comes before\nthe thing that almost sounds like music.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

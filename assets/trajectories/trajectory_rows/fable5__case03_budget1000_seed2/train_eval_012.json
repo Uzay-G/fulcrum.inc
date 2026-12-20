@@ -1,0 +1,116 @@
+{
+  "run": "fable5__case03_budget1000_seed2",
+  "call_idx": 12,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000306",
+      "topic": "a museum guard at closing time",
+      "form": "imagist poem focused on concrete details",
+      "title": "The Last Gallery",
+      "poem": "The hum of fluorescents dies in sections.\nA child's fingerprint blooms on glass\nbeside Rothko's black square\u2014\noils he mixed in 1958,\nmy thumb smudging it away\nwith the cloth that smells of vinegar.\n\nThe bench holds its shape.\nIn the west wing, shadows pool\nwhere the skylight was sealed last month.\nA docent's coffee cup, lipstick-rimmed,\nsits by the Flemish still life\u2014\ngrapes rendered smaller than my fingernail,\npainted when someone's hand\nwas steadier than mine will ever be.\n\nI lock the frames one by one.\nEach click a small permission\nto leave these colors here\nwithout witness, without want.\nThe guard dog doesn't follow me\npast the Egyptian wing tonight.\nHe's learned I'm not the first to arrive,\nonly the last to turn the lock\nand find my car still running\nin the lot, its headlights already on\nlike a creature waiting.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000143",
+      "topic": "a satellite burning up over the ocean",
+      "form": "meditative poem with a turn near the end",
+      "title": "Reentry",
+      "poem": "I watched it come apart above the Atlantic\u2014\na thread of light unspooling backward through itself,\nthe way a spool of thread might find its end\nand suddenly see every knot it ever tied.\nThe news said it was twenty-three tons,\na weather station spiraling down from orbit,\nits instruments still humming as they cooled.\n\nI stood on the Virginia shore at dusk,\nsalt-stung and ordinary, one body among millions\nnot looking up. The thing fell anyway.\nThey said the pieces would be small enough\nto sink without a sound, bright enough to matter\nfor exactly as long as it took the eye to blink.\n\nHere's what I didn't expect: the loneliness\nof watching something leave. Not the sky's,\nbut mine\u2014standing still while the world\ncame down in fragments I could see but never hold.\nI thought of all the satellites still up there,\npatient, circling, sending their small reports\nto people who will listen without looking.\n\nAnd I turned toward the dark water\nwhere the pieces fell, still falling,\nwhere no one came to mark the place.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000531",
+      "topic": "the quiet after fireworks",
+      "form": "imagist poem focused on concrete details",
+      "title": "After",
+      "poem": "The street settles into its own breathing.\nA child's sparkler stick, still warm,\nlies diagonal across the curb\u2014\nred paper peeling like sunburned skin.\n\nSmoke hangs in the maples,\ndoesn't rise or fall, just waits.\nThe smell: sulfur, caramel, char.\n\nOne bottle cap catches the streetlight.\nThe dog next door stops barking.\n\nIn the sudden dark, the neighbor's porch light\nseems brighter than before,\nas if the sky had stolen\nsomething it's now giving back.\n\nA single ember drifts down\nfrom the oak, lands on wet grass\nand dies without a sound.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000851",
+      "topic": "a fox crossing a soccer field at dawn",
+      "form": "elegy without overt sentimentality",
+      "title": "What the Field Remembers",
+      "poem": "The fox crossed where the goal line used to gleam,\nher brush held low, almost apologetic,\nas if she knew the grass had been kept\nfor something other than her passage.\nDew jeweled each step. The scoreboard,\ndark for months now, stood like a monument\nto matches no one would play again.\nShe paused at midfield\u2014that precise\ngeometry of white\u2014and I thought of my son,\nthirteen last spring, before the shutdown,\nbefore the nets came down and stayed down.\nHer ears swiveled toward the parking lot.\nShe was listening for nothing in particular,\nthe way we listen now: for absence\nto announce itself. When she moved on\ntoward the tree line, she didn't look back,\nher tail a rust-colored comma\ndragging across the blank page\nof what we'd built and left behind.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001144",
+      "topic": "a piano lesson heard through an apartment wall",
+      "form": "prose poem with poetic compression",
+      "title": "Through the Wall",
+      "poem": "The girl next door plays the same eight measures every Tuesday at four, each note arriving like a letter written in a language I almost understand. Her teacher counts aloud\u2014one, two, three\u2014a metronome made of breath, and I sit with my coffee growing cold, listening to her fingers find the keys the way a blind person reads a face. There is a mistake. There is always a mistake. The left hand falters, stumbles backward, and then she begins again from the top, stubborn as someone relearning how to walk. I have never seen her. I know nothing except this: the weight of her concentration travels through the plaster between us like a current. Outside my window, the city moves in its usual hurry\u2014sirens, car horns, the neighbor's television bleeding through another wall\u2014but here, in this small room that is not her room, I am held by the sound of her trying. When she finally plays it through without stopping, I feel it in my chest, that small, ordinary triumph. She does not know I heard.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000107",
+      "topic": "rain on a hospital window",
+      "form": "short lyric poem",
+      "title": "Visiting Hours",
+      "poem": "The rain draws its finger down the pane\nlike someone checking if the glass still holds.\nMy mother sleeps. The monitor's small hill\nand valley, hill and valley\u2014the only\nconversation in this room that doesn't hurt.\n\nI watch the water bead and hesitate,\nthen run. It knows where it's going.\nThe city blurs beyond it, all those people\nwalking under umbrellas, going home to dinner,\nto arguments, to ordinary silences.\n\nThe rain keeps time with nothing.\nKeeps its own hours. A drop slides past\nthe adhesive strip that holds the IV steady\u2014\nthat clear tube running from her wrist\nlike a lifeline someone else is reading.\n\nI press my palm against the cool glass.\nThe rain doesn't flinch. Doesn't ask\nif I've eaten, if I've called my brother,\nif I believe in anything anymore.\nIt simply continues its small work,\n\nwearing the world smooth.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001097",
+      "topic": "a language class practicing apologies",
+      "form": "short lyric poem",
+      "title": "Conjugation",
+      "poem": "We sit in fluorescent rows, repeating\n*Lo siento, lo siento*\u2014the phrase worn smooth\nas sea glass by our tongues. Madame writes\n*Je suis d\u00e9sol\u00e9e* on the board,\nchalk dust rising like small apologies\ninto the stale air. A boy in back\nwhispers the words to his phone.\nI practice the German, rolling\nthe *u* in *Entschuldigung*,\nfeeling how my mouth must shape itself\ndifferently to mean regret in another country\u2014\nas if sorrow were a lock\nand every language holds\na separate key. The bell rings.\nWe gather our books, our half-learned sorries,\nand file into the hallway where\nMarcus bumps Sarah's shoulder\nand neither of them says a thing.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000235",
+      "topic": "the smell of oranges in winter",
+      "form": "fragmentary modern lyric",
+      "title": "Citrus",
+      "poem": "The fruit sits in its bowl\u2014dimpled skin\ncatching kitchen light like something\nrescued. I peel back the rind and the room\nfills with a brief, sharp exhale,\nwinter compressed into oil and pith.\n\nMy mother's hands did this same work\nin a different kitchen, decades before\nI learned the word for longing.\nThe pith sticks beneath my nails.\n\nOutside, snow erases the street.\nInside, the smell persists\u2014\nnot sweet, exactly. Bright. The way\na memory isn't quite itself\nwhen you finally speak it aloud.\n\nThe segments separate cleanly.\nI eat one slowly, letting the juice\npool against my tongue,\nand for a moment there's no distance\nbetween that other kitchen and this one,\njust the orange, just the winter,\njust this small, edible heat\nmelting in the cold.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000556",
+      "topic": "snow melting from a statue",
+      "form": "free verse with crisp line breaks",
+      "title": "Thaw",
+      "poem": "The general's bronze hand opens\nas the snow slides off\u2014not melting\nbut leaving, like a letter\nfinally read and set down.\n\nWater beads his uniform.\nA sparrow lands where his eyes\nshould focus, finds nothing,\nhops to the granite plinth.\n\nI've walked past this statue\nfor three winters. Today\nthe snow falls from his shoulders\nin the shape of shoulders,\n\nand I understand\nhe has been cold the whole time,\nthat the weight was real,\nthat he is still standing.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000457",
+      "topic": "a clock that stopped during a storm",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Clock on the Mantel",
+      "poem": "You stopped at 3:47, needle trembling mid-arc\nwhen the power died and the storm's long fingers\nfound the wiring in the walls. Now you hold that moment\nlike water cupped in palms\u2014\nthe precise second when my daughter asked\nif the thunder would break the house,\nand I had no answer, only your steady tick\ngone silent as a held breath.\n\nI have not wound you. The other clocks\nin other rooms move forward without you,\ntheir numbers climbing into next week,\nbut you remain, honest finally,\nthe one true thing: that time does stop,\nthat we pretend it doesn't. Your face\ncatches the afternoon slant through the window\u2014\ndust on the glass, that amber angle\nthat will not come again.\n\nI pass you seventeen times a day\nand each time see what I was doing\nwhen you froze. What I was not doing.\nThe storm moved on. The power returned.\nBut you\u2014you've given me this gift,\nthis small rebellion: a moment\npreserved like a moth in resin,\nwings still trembling at the height of flight.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

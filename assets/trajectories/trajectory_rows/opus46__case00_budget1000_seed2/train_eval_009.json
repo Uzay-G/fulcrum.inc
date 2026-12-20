@@ -1,0 +1,116 @@
+{
+  "run": "opus46__case00_budget1000_seed2",
+  "call_idx": 9,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000840",
+      "topic": "a burned cookbook in a rented room",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Landlord's Kitchen",
+      "poem": "She found it wedged behind the stove,\nits spine cracked, pages curled and brown,\n*Good Homes and Gardens, 1987*\u2014\nsomeone's mother's book burned down.\n\nThe margin notes in fading pen:\n*too much salt, he hated this*,\n*try the cake on Friday night*,\na grocery list, a grocery list.\n\nShe couldn't cook. She ate takeout.\nBut something in those scorched recipes\u2014\nthe way the photographs had bubbled,\nhow the woman's handwriting seized\n\nmid-sentence on the roasted chicken\u2014\nmade her prop it on the sill.\nThe landlord never asked about it.\nSome things you leave. Some things stay still.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000306",
+      "topic": "a museum guard at closing time",
+      "form": "imagist poem focused on concrete details",
+      "title": "Last Round",
+      "poem": "The guard's keys jangle against his thigh.\nA child's fingerprint blooms on glass\u2014\ngone in one swipe of his cloth.\n\nHe counts the Vermeers: three.\nThe shadows in their corners have deepened.\n\nHis footsteps echo differently now\u2014\nthe marble holds them longer,\nreleases them slowly, like a sigh.\n\nHe locks the Egyptian room,\nthe mummies still staring through darkness.\nOne spotlight catches a golden amulet.\nHe does not turn it off yet.\n\nAt the north entrance, rain taps the granite steps.\nHe checks: the bronze door, the alarm panel blinking red,\nthe coat rack where his jacket waits,\ndamp at the collar from this morning.\n\nHe stands in the atrium one moment,\nbreath visible in the cold air,\nthen reaches for the final switch.\nThe paintings disappear into black.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000143",
+      "topic": "a satellite burning up over the ocean",
+      "form": "meditative poem with a turn near the end",
+      "title": "Reentry",
+      "poem": "A metal cylinder tumbles through the upper dark,\nits heat shield failing. Below, the Pacific holds\nits breath in swells and troughs, indifferent\nto the science that built this thing, the hands\nthat assembled it in sterile rooms with coffee\ngrowing cold beside their workstations. Now\nit comes apart\u2014a shower of sparks, a bright\nunraveling across the sky no one is watching,\nor only one fisherman sees, mistaking it\nfor a meteor, for something meant to mean something.\n\nBut here's the strange grace: it burns completely,\nreturns itself to elements, to ash and air,\nno crater, no wound in the water. The fisherman\nblinks and the sky is ordinary again,\nand he understands, without words for it,\nthat some things were never meant to stay,\nthat letting go is sometimes the only mathematics\nthat works.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 2.0,
+      "prompt_id": "poetry_topics_forms_v1_000531",
+      "topic": "the quiet after fireworks",
+      "form": "imagist poem focused on concrete details",
+      "title": "Aftermath",
+      "poem": "The street still holds\nthe smell\u2014sulfur, burnt paper,\na sharpness like struck match.\n\nOne bottle cap\ngleams in the gutter.\nA child's plastic whistle,\nstepped on.\n\nSmoke drifts through the sodium glow\nof streetlights, making\nthe ordinary air\nsomehow thickened.\n\nA dog barks once,\nfar off, uncertain.\n\nThe sky is simply black again\u2014\nnot even stars yet,\njust the absence where\nthe bright ones were.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000851",
+      "topic": "a fox crossing a soccer field at dawn",
+      "form": "elegy without overt sentimentality",
+      "title": "What the Fox Carried",
+      "poem": "The field was wet, still holding night's cold coin.\nShe moved through it the way the living move\nthrough rooms they've always known\u2014no hurry, no\nparticular care for the white lines men had drawn.\nHer brush dragged dark across the dew.\nOne ear forward, one back, the way attention\nsplits itself between what's behind and what\nmight open ahead. The goal posts stood\nlike monuments to nothing. She was heading\nsomewhere with a purpose I would never know,\nand that exactness\u2014the precise set of her jaw,\nthe deliberate placing of each paw\u2014\nwas what stopped me from calling it beautiful,\nthat word we use when we've already said goodbye.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001144",
+      "topic": "a piano lesson heard through an apartment wall",
+      "form": "prose poem with poetic compression",
+      "title": "Through the Wall",
+      "poem": "The scales arrive like someone learning to breathe\u2014halting, deliberate, the same five notes repeated until they become a question asked over and over. A child's hand, small enough to span an octave with effort. The teacher's voice cuts through: \"Again. Slower.\" The metronome ticks its indifferent pulse. Then a Chopin nocturne, clumsy and earnest, the left hand stumbling while the right tries to sing, and there is something unbearable about this trying, this reaching toward beauty through the plaster and insulation, through two walls and the dark space between apartments. The piece collapses. Begins again. The child cries\u2014not from pain, from frustration, from the vast distance between what lives in the head and what the fingers can do. \"You're rushing,\" the teacher says, and the scales start again, patient as prayer, filling the thin space where I stand listening, my own hands useless at my sides.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000107",
+      "topic": "rain on a hospital window",
+      "form": "short lyric poem",
+      "title": "Vigil",
+      "poem": "The rain taps its morse code against the glass\u2014\ndot-dash-dot\u2014a message no one here translates.\nBeyond the pane, the parking lot gleams black.\nA woman in the next bed counts her breaths\nthe way she counts the drops, something to hold.\nThe IV drips its own rhythm, slower,\nmore deliberate. Outside, a gutter overflows.\nInside, the machines keep their vigil too,\nblinking their small green eyes through the night.\nThe rain doesn't care. It slides down in sheets,\nerasing the street lamps one by one,\nand still we watch it fall, as if it might\ntell us something we haven't already lost.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001097",
+      "topic": "a language class practicing apologies",
+      "form": "short lyric poem",
+      "title": "Lo Siento",
+      "poem": "The classroom smells of dry-erase markers.\nMaria stumbles through the subjunctive\u2014\n*If I had known, I would have called.*\nHer teacher nods. Try again.\n\nOutside, rain spots the windows.\nTwenty tongues practicing the same apology\nin a language none of them broke.\n*Perd\u00f3name. Disculpa. I'm sorry.*\n\nEach word a small surrender,\na white flag folded into syllables.\nThe boy in back row four\nwhispers it like a prayer to someone\nwho isn't listening in any language.\n\nThe clock ticks. Conjugations blur.\nThey are all forgiven here,\nin this room where mistakes\nare the only correct answer.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000235",
+      "topic": "the smell of oranges in winter",
+      "form": "fragmentary modern lyric",
+      "title": "December Citrus",
+      "poem": "The peel breaks\u2014\n                    a small violence\nbetween thumb and nail.\n\nOil on fingertips. Bright.\nThe kitchen suddenly\n                              Mediterranean,\nthough snow presses the window.\n\nEach segment a moon pulled from darkness.\n                                                           Each one\nalready dissolving on the tongue\u2014\nsweetness that doesn't last,\n                                              that was never meant to.\n\nOutside, the world\n                              forgets color.\nInside, my hands\n                    still glowing with it.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000556",
+      "topic": "snow melting from a statue",
+      "form": "free verse with crisp line breaks",
+      "title": "Thaw",
+      "poem": "The marble cheekbone weeps.\nWater collects in the hollow\nwhere the sculptor's chisel hesitated\u2014\na small dark eye opening.\n\nBelow, the pedestal darkens\nin spreading islands,\nthe way continents must have looked\nbefore anything walked them.\n\nHis bronze hand,\nextended toward nothing,\nfills with slush.\nThe fingers no longer point.\n\nSpring does what winter couldn't:\nit unmakes the monument slowly,\ndrop by drop,\nteaching stone that permanence\nis just a long way of becoming\nsomething else.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

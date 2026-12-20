@@ -1,0 +1,226 @@
+{
+  "run": "haiku45__case03_budget1000_seed0",
+  "call_idx": 7,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000528",
+      "topic": "the quiet after fireworks",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "Spent Shell",
+      "poem": "The smoke hangs like a held breath,\nsulfur-sweet and thinning. A child's hand\nstill raised toward the darkened sky,\nfingers uncurling from the wave\nof sound that left them. Somewhere\na dog stops trembling in a basement corner.\n\nThe grass is stippled with burnt paper,\nsmall black confetti no one bothers\nto gather. A woman's earring glints\nwhere it fell, forgotten among\nthe bottle caps and melted wax.\n\nThe air tastes of copper and ash.\nNobody speaks. They stand on the blankets,\nstill braced for the next eruption,\nthe next bright rupture, but the sky\nhas closed its fist. Ordinary stars\nresume their ancient indifference,\nand someone shivers, though it's warm.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001053",
+      "topic": "a moth trapped inside a lampshade",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "Geometry of Wanting",
+      "poem": "The moth maps fabric with its body\u2014\neach loop a theorem, wings battering\nthe paper taut as skin. Dust falls\nlike dandruff from its furious shoulders.\n\nBelow, the bulb's hard eye glares upward,\nheat rising in waves that smell of scorched air,\nthat smell that makes the moth forget\nits own name, its own cold beginning.\n\nIt does not know the room exists beyond this\nyellow prison. Does not know the window\nthree feet away holds nothing but more light,\ninfinite and useless as a word repeated\nuntil it loses meaning: *escape, escape, escape*.\n\nThe lampshade glows. The moth spins smaller\ncircles, smaller still, a spiral drawn by something\nthat is not choice, not hunger\u2014\njust the terrible geometry of what is closest,\nwhat is brightest,\nwhat cannot be refused.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000085",
+      "topic": "an old dog dreaming beside a stove",
+      "form": "fragmentary modern lyric",
+      "title": "Warmth is a Language",
+      "poem": "<poem text>\n\nThe stove ticks. Settles.\nHer paws twitch\u2014chasing what?\nA younger self through timothy grass,\nthe taste of creek-stone, copper.\n\nHeat rises. Her whiskers tremble.\nIn sleep she runs the fence-line,\neach post a year, each year\na different master's hand.\n\nThe kitchen tilts. Tilts back.\nAshes in the grate glow\nthe color of her first morning\u2014\nburnt orange, then nothing, then\nthe smell of oats her people made.\n\nShe dreams in temperature.\nIn the language before words:\nwarmth on her ribs,\nwarmth on her gray muzzle,\nthe stove's small heartbeat\nkeeping time.\n\n</poem text>",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000180",
+      "topic": "a garden after everyone has moved away",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Tomatoes Nobody Picked",
+      "poem": "The gate hangs open on one hinge.\nA Amazon box dissolves in the flower bed,\ncardboard softening into the soil\nwhere someone planted basil in a line.\nThe tomatoes are still coming,\nsmall hard marbles splitting their skins,\nno one here to twist them free.\nThey'll fall. They're falling.\n\nThe hose coils like a shed snake\naround the rusted spigot.\nWeeds shoulder through the vegetable rows\u2014\nnot the aggressive kind, just\nthe patient kind that knew\neveryone leaves eventually.\nThe lawn mower sits in the shed,\nits last oil change done in July.\n\nI came back for the mailbox key.\nInstead I stand here watching\nhow quickly a place forgets\nthe weight of hands on it,\nhow the garden doesn't mourn,\njust turns its face\ntoward whatever sun\nstill reaches it.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000550",
+      "topic": "a map with one town circled",
+      "form": "fragmentary modern lyric",
+      "title": "The Circle",
+      "poem": "The ballpoint's pressure left an indentation\ntwo counties deep. Not just ink\u2014\nthe paper remembers the thumb's deliberate pause,\nhow the nib traveled the circumference twice\nto make it dark enough, visible enough\nfrom across a dashboard, across years.\n\nThe town itself: three streets\nforming an imperfect cross.\nA water tower. Two churches\n(Methodist, then Assembly of God).\nPopulation 847 in 1987,\nwhich was the year of the map.\n\nNow the circle has faded to a ghost\nyou can only see at certain angles,\nlight from the left, say, or from above.\nThe ink has curdled into something\nalmost brown. The map smells like\nthe glove compartment of a Pontiac,\nlike cigarettes and accumulated time.\n\nYou can still make out the name\nprinted in the serif font they used then:\nMillbrook.\n\nOr was it Milltown? The letters\nhave begun their slow dispersal,\natoms deciding to go elsewhere.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001155",
+      "topic": "a piano lesson heard through an apartment wall",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "Through the Drywall",
+      "poem": "The kid next door plays scales at seven,\nsame time every Tuesday. C major\nbleeds through like a neighbor's shower.\nEach note arrives slightly flat,\nthe same three notes repeating,\nthen a pause\u2014the teacher's voice,\ntoo muffled to parse, but sharp.\nAgain. The left hand fumbles.\nI know this apartment's thin walls\nlike I know my own failures.\nBy measure eight, frustration enters\nthe room like humidity. A wrong key\nstruck hard. Then softer.\nThen nothing but the teacher breathing,\ncounting in that patient way\nthat means someone is learning\nby not learning, by the body's\nsmall betrayals caught and held\nand tried again. The scales resume,\ncleaner now. Almost there.\nI stop scrolling. Listen. Wait\nfor the moment it clicks,\nwhen her fingers find the pattern\nlike a door swinging inward.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000178",
+      "topic": "a garden after everyone has moved away",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "What the Tomatoes Know",
+      "poem": "Dear\u2014\n\nThe stakes still stand where you drove them,\nlisting now like old men who've forgotten\nwhy they're holding up. The fruit splits\non the vine, wasps tunneling sweetness\ninto rot. I found your glove under the basil\u2014\none finger still curled as if holding\nsomething small. The lettuce has bolted,\nbitter and architectural, too tall for eating.\n\nOnly the mint persists, choking the path\nyou wore through here a hundred times,\nyour particular groove already sealing itself\nwith green. The compost heap you built\nhas become its own small forest,\nsteam rising from it on cold mornings\nlike something still alive and digesting.\n\nI water nothing. The hose lies coiled\nwhere you left it, a green snake\nthat's forgotten how to move.\n\n\u2014",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000094",
+      "topic": "a letter found inside a library book",
+      "form": "prose poem with poetic compression",
+      "title": "Pressed Between Pages 247 and 248",
+      "poem": "The envelope had yellowed to the color of old teeth. Inside, a fountain pen had bled through the paper\u2014blue ink blooming like mold across the margins where someone had written *I cannot stay in this house another winter.* The date read 1987. The book was a cookbook, *Mastering the Art of French Cooking*, its spine cracked from use, its pages stained with what looked like b\u00e9chamel sauce. In the margins of the blanquette de veau recipe, a different hand had penciled checkmarks, small acts of domestic obedience. The letter writer's script grew more frantic toward the end, words careening down the page like a car losing its brakes on a long hill. At the bottom, no signature\u2014only a smudge where a thumb had pressed the wet ink, as if the writer couldn't bear to name themselves. The library stamp on the back of the envelope suggested it had been returned eventually, shelved and reshelved for thirty-six years, passing through how many hands? The cookbook fell open naturally to that page, suggesting someone kept returning to it, kept opening to that particular recipe, that particular confession hidden inside.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000822",
+      "topic": "a rooftop garden above traffic",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Keeper's Testimony",
+      "poem": "I planted basil where the exhaust rises,\nwatched it tremble like a nervous animal\nlearning to live above the grinding below.\nThe tomatoes didn't ask why I chose this place\u2014\nthey just split their skins open, sweating\nin air that tastes of burnt rubber and diesel.\nSome days I stand here and the city sounds\nlike a stomach digesting itself,\nand I think: yes, this is honest work,\ncoaxing green from concrete, from the fumes\nthat rise like prayers nobody asked for.\nThe bees came anyway. Stubborn things.\nThey don't know they're supposed to flee\nto safer altars. They work the flowers I planted\nbetween the raised beds and the ledge,\nand when I watch them move from bloom to bloom,\nI don't think about salvation.\nI just think about the next season's seeds,\nhow they'll be smaller, perhaps,\nborn into this particular violence,\nand no less hungry for the sun.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000530",
+      "topic": "the quiet after fireworks",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Shell Descends",
+      "poem": "The last spark dies mid-air,\nleaving only its memory\nprinted on the retina\u2014\na ghost chrysanthemum.\n\nThe crowd exhales.\nSomeone's child asks why\nthe sky went black again.\nA plastic cup rolls toward the curb.\n\nIn the parking lot,\na couple sits in their car,\nheadlights off, saying nothing.\nThe ringing in their ears\nsounds like applause from another room.\n\nThe ground is scattered\nwith paper tubes and wire,\nthe spent casings of light.\nAn old man picks one up,\nturns it over in his palm\nlike he's checking for a pulse.\n\nAbove, the stars resume\ntheir regular positions,\npatient, unchanged,\nhaving waited the whole time.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000771",
+      "topic": "a ferry horn in dense fog",
+      "form": "imagist poem focused on concrete details",
+      "title": "Horn Through Gray",
+      "poem": "The horn cleaves fog\nlike an axe through water\u2014\nsound arriving before itself,\na bellow that tastes of rust and salt.\n\nPilings emerge. Barnacles.\nA gull's eye, amber, unblinking.\n\nThe horn again.\nMoisture beads on the railing.\nMy palm prints disappear\nbefore they dry.\n\nSomewhere, an engine throbs.\nThe ferry exists only as vibration now,\nas the smell of diesel,\nas the horn that says: *here*.\nSays: *moving*.\n\nThe opposite shore\nis a rumor.\nThe opposite shore\nis the reason for all this noise.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000314",
+      "topic": "a museum guard at closing time",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "The Guard Counts",
+      "poem": "The temperature drops two degrees at six o'clock.\nThe marble floor reflects nothing but his shoes.\nOne painting still tilts left\u2014the frame nail loosening since March.\nThe water fountain gurgles its last mechanical breath.\nHe finds a receipt wedged behind the Renaissance wing donation box.\nA child's sticky handprint blooms across the glass case with the amber necklace.\nThe lights in the corridor hum their descending note.\nHe locks the medieval armor\u2014the gauntlets facing inward like prayer.\nThe gift shop register drawer won't close flush anymore.\nRain streaks the skylight above the atrium, pooling in the corner.\nHe counts the benches. Forty-three. Always forty-three.\nHis shadow walks him toward the east exit, stretching, then swallowing itself.\nThe alarm system beeps its acknowledgment\u2014three chirps, mechanical and thin.\nOutside, the city hasn't stopped. Inside, the paintings don't breathe.\nHis key turns. The lock accepts it the way it always does.\nHe doesn't look back at the revolving doors.\nThe darkness settles into the frames like dust that won't be dusted until morning.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000715",
+      "topic": "a vending machine glowing in a motel hallway",
+      "form": "fragmentary modern lyric",
+      "title": "3 AM, Second Floor",
+      "poem": "<poem text>\n\nHumming its small fluorescence.\nThe hallway breathes stale air\u2014\nsomeone's cigarette from 1987,\ncoffee that never cooled.\n\nRows of nothing we need:\nbright rectangles, each one\na vow someone's already broken.\n\nThe machine's face gleams\u2014\naluminum, indifferent.\nA woman in 247\nhas been crying. You can hear\nthe wall between them\nthin as a communion wafer.\n\nShe wants the Cheetos.\nShe wants the Sprite.\nShe wants the coins\nto click down like prayer beads\nand *mean* something.\n\nThe machine takes them.\nGives nothing back\nbut the bright hum,\nthe slow mechanical\n*thunk* of her hunger\nlanding in its metal belly.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000612",
+      "topic": "a closed amusement park in rain",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Carousel Keeper's Last Round",
+      "poem": "The horses know the rain tastes different now\u2014\nno children's screams to cut the falling sound,\njust my boots on the platform, left, then right,\nchecking bolts that haven't turned in three years.\nWater pools inside the ticket booth where I\ncounted bills under fluorescent hum.\nThe paint chips like a sunburn on the pole-horses' necks,\ngrays bleeding into whites. One's missing half an ear.\nI could oil them, I suppose. The mechanism still turns\nif I feed it quarters from my pocket\u2014\n*click-click-click*, mechanical breath, the same\nmetallic breathing as before. The same.\nBut nobody rides anymore. Nobody brings\ntheir daughter in the yellow dress, nobody\nholds her small fist as it reaches for the pole.\nThe bumper cars sit dark as beetles.\nRust blooms orange on the Tilt-A-Whirl.\nI stand here Wednesday afternoons, rain loud\non the metal roof, and I ride alone,\na forty-three-year-old man in a wet coat,\ngoing nowhere in circles, the way I have for twenty years,\nthe way I always will.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000754",
+      "topic": "a tailor measuring a wedding suit",
+      "form": "prose poem with poetic compression",
+      "title": "The Seam",
+      "poem": "The tailor's fingers move like small birds along the groom's shoulder, measuring the distance between what he is and what he will become. Chalk dust hangs in the afternoon light. A pin catches the fluorescent overhead\u2014bright, momentary\u2014as she marks the inside seam where no one will see it, the secret mathematics of hold. The man stands still in his socks on the platform, watching himself fractured in the three-way mirror: left profile, center, right. His mother sat in that same chair years ago, being fitted for her divorce dress. The tailor doesn't know this. She works the tape measure like a tether, calling out numbers\u2014thirty-eight, thirty-eight and a half\u2014her voice small and precise. Outside, traffic moves. Inside, time suspends at the sternum, at the narrowing of the back, where thread will eventually knot and knot again, holding everything together that wants to come apart.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 16,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000861",
+      "topic": "a passport photo booth in a train station",
+      "form": "imagist poem focused on concrete details",
+      "title": "Platform 7, Booth C",
+      "poem": "The bulb flickers\u2014\nthree seconds of fluorescent noon.\n\nA woman adjusts her chin,\nthe metal stool cold\nbeneath her thighs.\n\nBehind the curtain,\nthe developer hums,\nchemical smell rising\nlike old pennies.\n\nFour photographs slide out,\nher eyes too wide,\nmouth caught mid-breath,\nthe background a sheet\nof institutional gray.\n\nShe studies her own face\nas though it belongs\nto someone boarding\na different train.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 17,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000712",
+      "topic": "a vending machine glowing in a motel hallway",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Fluorescent Dispenser at the Crossroads Motor Lodge",
+      "poem": "Your humming is the only honest sound here\u2014\nno ice machine's pneumatic wheeze,\nno couple's stilted laughter through the walls,\njust your steady electromagnetic drone\nkeeping vigil over Fritos and regret.\n\nThe hallway's burgundy carpet holds\nthe geography of ten thousand footsteps,\nbut you alone emit light worth looking at:\nthat chemical green glow pooling around\nyour chrome edges like spilled electricity.\n\nBehind your scratched acrylic face,\na spiral shaft turns nothing into hunger.\nSomeone at 2 a.m. chose salt over sleep,\nchose the cool kiss of your metal chute\nover the dark room's accusations.\n\nYou don't pretend the night is anything\nbut what it is\u2014fluorescent, lonely, wanting\u2014\nand you deliver exactly what you promise:\nthe small clink of transaction,\nthe brief warm weight in an open palm.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 18,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000250",
+      "topic": "a child learning the names of clouds",
+      "form": "fragmentary modern lyric",
+      "title": "Nomenclature",
+      "poem": "A finger points. Cumulus.\nThe word lands like a pebble\nin the mouth\u2014hard, smooth, foreign.\n\nShe practices the shape: heap,\ncotton, the stuffed animals\nin the window at the mall.\n\nNext comes stratus. Gray floor\nof the afternoon. Flat.\nShe says it flat.\n\nThe sky becomes a ledger\nshe's learning to read.\nHer mother names the wispy ones\u2014\n\ncirrus, feather-thin, so high\nthe planes pass underneath them.\nShe tries to hold it all:\n\nthe Latin root (to curl, to lock),\nthe actual thing dissolving,\nthe word, which stays.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 19,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000172",
+      "topic": "a garden after everyone has moved away",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Rusted Garden Gate",
+      "poem": "O hinge that screams its iron complaint,\nyour paint flaked to the color of dried blood,\nyou swing both ways now, hinged to nothing,\nleading into a tangle where tomato stakes\nstill angle through the grass like abandoned surveying equipment.\n\nThe latch\u2014that small hook meant to hold\u2014\ndangles useless as a tooth about to fall.\nNo one closes you anymore.\nNo one needs to keep anything in or out.\n\nYou have become a threshold to nowhere,\nyour threshold to everywhere.\nThe deer walk through you without breaking stride.\nThe rain finds you first, pools in your lowest corner,\nbecomes a mirror for clouds that pass overhead\nfaster than they ever did when someone stood here\ncounting the days before harvest.\n\nYour rust blooms like the flowers no one planted this year\u2014\noxidation's own terrible flower,\nsalt-bright and spreading,\nproof that even metal remembers what it's supposed to hold together\nand grieves when the holding stops.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 20,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000209",
+      "topic": "migrating birds over a parking lot",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "Inventory of Crossing",
+      "poem": "The geese in V-formation, necks stretched like burnt rubber,\ntheir calls a rough gargling through exhaust,\nthe asphalt beneath them still warm at dusk.\n\nThen the warblers, smaller, stitching invisible seams\nbetween the sodium lights and the gathering dark,\ntheir wings catching nothing but their own necessity.\n\nMore geese, a different flock, their voices older,\npushing through the ammonia-thick air above the painted lines,\nabove the shopping carts abandoned like minor monuments.\n\nThe starlings arrive in a murmuration, ten thousand bodies\ntwisting as one muscle, their shadows pooling\non the windshields of parked sedans.\n\nStill they come\u2014the cranes with their long legs folded,\nthe small brown birds whose names no one waiting for sales would know,\ntheir flight paths worn thin from centuries of repetition.\n\nThe last light drains from the west. The birds do not stop.\nThe lot's floodlights flicker on, and they pass through the glare\nas if the human geometry below were merely another layer of atmosphere,\n\nanother pressure they have learned to move through,\nanother season's argument they refuse to acknowledge,\ntheir wings beating toward something older than concrete,\n\nolder than the idea of ownership,\nolder than the careful gridding of space\nthat could not hold them, did not try.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

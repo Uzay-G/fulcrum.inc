@@ -1,0 +1,116 @@
+{
+  "run": "haiku45__case02_budget1000_seed2",
+  "call_idx": 5,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000120",
+      "topic": "rain on a hospital window",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "3 AM at County General",
+      "poem": "The rain hits the seventh-floor window in fat drops,\neach one sliding down like it's got somewhere to be,\nand Marcus is in the chair beside bed 712,\nhis daughter's hand small as a sparrow in his palm.\nThe monitors beep their mechanical prayer\u2014\noxygen at 94, heart rate holding steady at 62\u2014\nwhile outside the parking garage floods its third level\nand a delivery truck idles under the awning,\nwaiting for nothing, waiting like he's waiting.\nShe's been asleep for fourteen hours now,\nher braids still tight from yesterday's visit to Ms. Chen,\nwho braids hair in the basement salon for twelve dollars,\nwho told them Keisha had the prettiest smile.\nThe rain keeps its rhythm against the glass,\nkeeps time like the IV drip, like his breathing,\nlike the 4 AM shift change when nurses shuffle in,\nchecking numbers, checking machines, checking him\nwith eyes that know he hasn't left this chair.\nOutside, the rain dissolves the city into watercolor,\nand Marcus thinks about her recital next month\u2014\nthe dance her teacher said she was born to do\u2014\nand how the rain sounds almost like applause\nif you listen long enough, if you need it to be.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000887",
+      "topic": "a beekeeper removing a hive from a church wall",
+      "form": "short lyric poem",
+      "title": "The Reverend Calls",
+      "poem": "The brick holds thirty thousand gold bodies,\nhumming their seven-year lease behind the altar.\nBrother Tom arrives at 5 a.m. with smoke\nand a veil that smells of old fires, work gloves\nthe color of dried blood. The queen has her throne\nin the third course up, where the pointing crumbles.\nHe moves the smoker slow as prayer,\ndoesn't rush the panic. One frame comes free\u2014\nthe brood comb glistening, larval pearls\nstill blind and reaching. In his box\nthey settle like a congregation\nremembering the hymn. The church bell tolls\nsix o'clock. A few stragglers return,\nconfused, circling the shadow where their home\nstill sweats in the morning cold. Brother Tom\nbrushes them gentle into the darkness,\ncloses the lid. The reverend watches from the doorway,\none hand on the stone, the other holding\nhis vestments closed. In three days,\nTom will set them in the meadow behind his daughter's house.\nThey will find the milkweed. They will make\ntheir sweetness in a place\nthat asked for nothing.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000697",
+      "topic": "a locksmith opening a stranger's door",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Pick Set in the Red Velvet Case",
+      "poem": "You, small instruments of brass and steel,\nnested in your worn red velvet like saints\nin a reliquary, each one curved or angled\nwith the precision of a surgeon's hand.\nI have watched you coax open the frozen mechanisms\nof a hundred doors\u2014the landlord's emergency,\nthe eviction notice, the locked studio\nwhere someone's daughter kept her paintings.\nYour teeth catch the light as they work,\ndelicate as a skeleton key's whisper,\nas if you are not forcing anything at all\nbut simply asking the lock a question\nit has been waiting forty years to answer.\nThe tumbler gives. The bolt slides.\nYou know the weight of thresholds,\nhow a door holds the whole architecture\nof someone's solitude, how you are both\nthe violation and the mercy\u2014the way in\nwhen the key is lost, when the landlord\nwill not answer, when the house is empty\nand the electricity bill unpaid.\nYour maker stamped his initials on your handle.\nHe is dead now. The case has a water stain\nshaped like a continent. Still you work,\nstill you open what was sealed,\nstill you taste the particular rust\nof each lock's small history.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000323",
+      "topic": "a shipwreck visible at low tide",
+      "form": "meditative poem with a turn near the end",
+      "title": "What the Mudflats Give Back",
+      "poem": "The ribs of the *Margaret Ann* emerge each month\nlike a creature learning to breathe again\u2014\nhull plates the color of old pennies, barnacles\nstill clinging to what was never theirs to keep.\nMy father brought me here at seven, boots sinking,\nsaid the ship went down in 1987, three miles northeast,\nand I remember believing the ocean had swallowed it whole,\nthat some things, once taken, stay taken.\n\nBut here it is. August. The tide at its lowest\nin eighteen years, according to the almanac he kept\nin a coffee can under the sink. I wade\nthrough the smell of iron and exposed sand,\ntouch the anchor chain thick as a man's wrist,\ncount the rivets in a section of starboard plating\u2014\nforty-three, each one a choice someone made\nabout how to hold something together.\n\nAnd I think of my father's hands\nsorting through his own wreckage after the stroke,\nthe way he'd arrange the same three photographs\non the kitchen table each morning,\nas if order might convince his fingers\nto remember their purpose. He's been gone four years now.\n\nThe *Margaret Ann* doesn't stay visible\u2014\nthe tide will come, the sand will smooth itself,\nand the ship will disappear again into its own forgetting.\nBut standing here, I understand that returning isn't redemption.\nIt's just the turning of the earth, grinding everything\ntoward the surface and back down,\na rhythm indifferent to whether we witness it or not.\nI touch the cold metal once more, then turn toward shore.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000071",
+      "topic": "a lighthouse during a power outage",
+      "form": "elegy without overt sentimentality",
+      "title": "The Keeper's Rotation",
+      "poem": "The Fresnel lens, ranked 3.5, stopped turning at 11:47 p.m.\nwhen the transformer on Route 9 failed\u2014\nnot dramatically, no sparks or thunder,\njust the soft click of relays opening like tired eyes closing.\n\nFor thirty-two years, Marcus had wound the clockwork\nevery six hours, feeling for the resistance in the gears,\nthe small friction that meant the beam was alive.\nHis fingernails held the color of machine oil\nhe could never quite scrub away.\n\nThe Coast Guard arrived Wednesday with a portable generator,\nbut Marcus sat in the watch room anyway,\nholding the brass compass rose from his father's watch,\ntracing the N and S with his thumb.\n\nOutside, three boats changed course.\nOne fishing vessel, the *Mary Catherine*, twice circled\nthe dark water where the light should have been,\nradio crackling through frequencies like someone calling a name\ninto an empty house.\n\nThe replacement light\u2014LED, automatic, no keeper required\u2014\narrives next month from Portland.\n\nMarcus polished the lens one last time,\nthe dead glass reflecting only his own aging face,\nthe lamp oil smell still thick in the room,\nthe logbook open to a blank page,\nhis pen on the desk, uncapped, drying out.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000047",
+      "topic": "the first snow in a noisy city",
+      "form": "short lyric poem",
+      "title": "November Twenty-Third",
+      "poem": "The jackhammer stops. The city holds\nits breath for three seconds\u2014actual silence\u2014\nbefore the first flake lands on the hot hood\nof a delivery truck, vanishes.\n\nA woman at the corner of Fifth\nforgets her phone is ringing. She's watching\nthe flakes accumulate on the shoulders\nof a man in a gray coat, how they gather\nlike someone's careful hands.\n\nThe crosswalk signal bleeps and chirps.\nA taxi honks. But something in the whitening air\nhas stolen the city's usual velocity.\nEven the steam rising from the subway grate\nseems to pause, to soften.\n\nBy the time she looks back, the man is gone.\nThe snow fills the space where he stood.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000121",
+      "topic": "a farmer listening to distant thunder",
+      "form": "free verse with crisp line breaks",
+      "title": "July Third, 4:47 PM",
+      "poem": "The combine idles.\nHe cuts the engine, leans his forearm\non the steering wheel still warm\nfrom his palm.\n\nAcross the county\u2014somewhere past\nthe Hendersons' silo, past the twin grain elevators\nthat have stood there since his father's time\u2014\nthunder rolls like a barrel down wooden stairs.\n\nThe sky above his section is still blue.\nStill brutal. Still June-dry.\n\nHe knows the sound means nothing.\nKnows it could veer north toward Sioux Falls,\ncould rain on Martindale's alfalfa\ninstead of his own withered rows.\n\nThe dust on his windshield is thick enough\nto write a name in. He doesn't.\n\nAnother rumble. Lower. Longer.\nHe tastes copper, or maybe that's just\nthe mineral in the irrigation water\nhe drank at dawn from the pump house tap.\n\nThe wheat needs two more inches.\nThe wells are dropping.\nHis daughter texted at noon: *See you 4th of July.*\nThat's tomorrow.\n\nHe watches the horizon darken at its edges\nlike a bruise beginning to bloom.\nThe thunder speaks again\u2014\nnot closer, but not farther either.\nJust there. Just waiting.\n\nHe turns the key. The engine catches.\nHe does not speed up.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_001108",
+      "topic": "a language class practicing apologies",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Entendez-moi",
+      "poem": "Dear Mrs. Kowalski,\n\nI'm writing from a desk in Room 217 where sixteen of us\nsit with conjugation sheets, practicing apologies\nwe may never deliver. Today we reached *je regrette*\u2014\nI regret\u2014and Marcus raised his hand to ask\nif you could regret something you'd do again.\nYou would have known what to say. The textbook offers:\nJe suis d\u00e9sol\u00e9, je n'aurais pas d\u00fb, pardon de vous avoir bless\u00e9.\nBut you taught us that words have weight, that *bless\u00e9*\u2014wounded\u2014\nmeans something different when you've actually drawn blood.\nOn Tuesday, Sarah whispered her apology to the wall.\nOn Wednesday, Dmitri wrote his on the back of a test he'd failed.\nI'm meant to be fluent by June. Instead I'm stuck on the conditional\u2014\nif I could go back, if you would listen, if language could\nreach across whatever distance you've crossed. The verb table\ndoesn't show me how to say: I practice these words\nand taste them\u2014bitter, like rust, like the coin\nyou always kept in your desk drawer.\nThe one you said your father gave you in Warsaw, 1952.\nI'm sorry seems small now, conjugated in every mood,\nin seven languages, none of them yours.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000415",
+      "topic": "the moon over a laundromat",
+      "form": "fragmentary modern lyric",
+      "title": "11 PM at Spin City",
+      "poem": "The moon through the front window looks tired,\nfluorescent-bleached, competing with the dryer sheets\nthat spin behind glass doors numbered 7 through 12.\nA woman in a purple coat feeds quarters\ninto machine 4\u2014her third load\u2014\nthe coin slot swallowing them like a throat.\nOutside, the moon still climbing, indifferent,\nwhile inside a man with a mesh laundry bag\nwatches his work uniform whirl.\nThe detergent smell rises up like a small prayer\nno one asked for. The woman checks her phone\u2014\n11:47\u2014and the moon has moved again,\nthat patient argument between here and elsewhere.\nShe folds a fitted sheet, defeats it, gives up.\nThe machines hum their industrial lullaby.\nThe moon doesn't fold anything.\nIt just hangs there above the parking lot,\nabove the lost button someone left\non the bench beside the vending machine,\nabove the receipt from September\nstill wedged under the coin dispenser,\nabove all of us waiting for our lives to dry.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000036",
+      "topic": "moss growing over a broken machine",
+      "form": "imagist poem focused on concrete details",
+      "title": "Thresher",
+      "poem": "The aluminum housing rusted orange at the seams.\nBolts the size of a child's fist.\nA belt system frozen in its track\u2014\nthe V-grooves still visible under chartreuse velvet.\n\nMoss thick as a dog's pelt on the eastern slope.\nSmall ferns unfurling from the motor housing\nwhere rain collected and stayed.\nA spider's web spanned the chute opening,\nbeaded with morning moisture, still intact.\n\nThe auger shaft: a dim silver gleam\nbeneath the living blanket.\nNo one remembers what crop it threshed\u2014\nonly that it was dragged here in 1987,\nleft beside the barn door after Hank's heart attack.\n\nLichen, orange-bright as fresh rust,\nblooms across the frame.\nA beetle, iridescent green, moves across the moss\nlike a thought passing through deep water.\n\nThe machine breathes now through what grows on it\u2014\neach fiber of moss a lung,\neach fern frond pulling the air down\ninto whatever takes root in the broken places.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

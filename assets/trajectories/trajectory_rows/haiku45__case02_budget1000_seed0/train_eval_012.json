@@ -1,0 +1,171 @@
+{
+  "run": "haiku45__case02_budget1000_seed0",
+  "call_idx": 12,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000846",
+      "topic": "a fox crossing a soccer field at dawn",
+      "form": "imagist poem focused on concrete details",
+      "title": "Crossing",
+      "poem": "The fox's shadow stretches longer than its body,\na second self dragged across the damp grass.\nDew darkens its russet flank.\nOne ear swivels toward the goal post\u2014\nthat white rectangle means nothing to it,\nmeans only: open space, no fence.\n\nIts paws leave prints that will vanish\nby the time the groundskeeper arrives\nwith his machine, cutting lines into the green.\nThe fox does not hurry.\nIt knows what we forget:\nthe field was here before the lines.\n\nIt pauses at midfield, nostrils working the cold air,\nthen continues toward the tree line,\neach step placing itself\nthe way a heron places its foot in water\u2014\nconsidered, certain, already leaving.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001105",
+      "topic": "a language class practicing apologies",
+      "form": "fragmentary modern lyric",
+      "title": "Conjugation",
+      "poem": "<poem>\n\nYou stand before us, asking us to break\nthe word into its smallest bones\u2014lo siento,\nje suis d\u00e9sol\u00e9\u2014while Marcus won't lift his eyes\nfrom the desk's scratched surface, and we all know\nhe hasn't spoken since the cafeteria,\nsince whatever happened between him and Sofia\nmade the air taste like copper pennies.\n\nThe teacher writes on the board: I am sorry.\nI was wrong. Please forgive.\nSimple past. Present perfect. Conditional.\n\nBut there's no tense for what lives in the body\u2014\nthe way apologies live in the throat like stones,\nhow they don't dissolve no matter how many languages\nyou pour them through.\n\nMarcus's pen moves. One sentence. Two.\nIn Spanish, each word a small surrender.\nWe don't know what he's written.\nThe teacher collects the papers without reading them aloud,\nwhich is mercy, or maybe just the recognizing\nof something too warm, too animal,\nto be parsed in front of everyone.\n\nOutside, rain starts. The parking lot gleams.\nSome words, you understand, aren't meant\nto be pronounced correctly.\n\n</poem>",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000993",
+      "topic": "a storm drain carrying cherry blossoms",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "What the Drain Takes",
+      "poem": "You never asked what happens to the petals\nafter they fall from the overhanging branch,\nafter the wind scatters them across the sidewalk\nin that brief pink snow you walked through yesterday.\n\nThey collect in the grate like love letters\nsomeone else wrote, soggy and illegible now,\npressed against the iron in a kind of devotion\nthe drain itself doesn't recognize or want.\n\nThe water doesn't hesitate. It pulls them down\ninto the dark where concrete tunnels run,\nwhere your voice would echo if you called,\nwhere the petals tumble like something learning\nto drown gracefully, petal over petal,\ntoward the culvert, the larger pipe, the river\nthat will scatter them again, having no use\nfor what came from such careful cultivated trees.\n\nYou stood there watching, one hand on the grate.\nThe water kept moving underneath.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000060",
+      "topic": "the first snow in a noisy city",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Delivery Trucks Slow Down",
+      "poem": "The plows haven't come yet so the delivery trucks\nslow their usual violence, tires hissing differently\non asphalt gone soft as wet wool.\nA man in the bodega doorway lets the flakes\nland on his reading glasses without wiping them,\nwatches the street turn its own temperature down.\nThe usual horns seem farther away, muffled\nlike someone's regret spoken through a closed door.\nAbove the marquee, the snow accumulates\non the burned-out letters of a movie title\nno one remembers wanting to see.\nThe woman at the corner has stopped checking her phone.\nHer shoulders have relaxed an inch.\nFor exactly this long\u2014the time it takes\nfor the sidewalk's dark salt stains to disappear under white\u2014\nthe city forgets it's supposed to be going somewhere,\nand nobody corrects it.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000022",
+      "topic": "a childhood kitchen remembered years later",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Wooden Spoon",
+      "poem": "You were never beautiful\u2014handle darkened by decades\nof hands smaller than mine, the wood gone soft\nas worn leather where thumbs pressed during stirring.\nI find you still in the drawer behind the measuring cups,\nand I remember how you'd thicken soup with your weight,\nhow you knew the exact moment the wooden spoon\nreleases its particular silence, that shift\nwhen cream stops breaking apart\nand becomes something whole.\n\nYou taught me that waiting is a kind of work,\nthat the best thing is often the last thing\nyou learn to taste. Your curved bowl held\nthe first thing I made that didn't need rescue,\nand now when I grip you\u2014the grain still faintly warm\u2014\nI understand that my mother's hands were here\ndoing this exact motion, this exact pressure,\nand they are not here.\n\nThe wood remembers everything it has touched.\nIt will not return any of it.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000185",
+      "topic": "a phone booth in a desert town",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Last Booth on Meridian",
+      "poem": "The phone booth stands where the pavement cracks\ninto continents, its metal frame\nthe color of old teeth. You remember\nthe weight of the handset, how it stuck\nto your ear in August, how the dial\nrequired a particular violence\nto complete each number. Inside,\nthe air tasted like copper and dust.\n\nSomeone scratched a name into the glass\u2014\nMARIA, in letters that caught\nthe afternoon slant of light\nand threw it back at nothing.\nThe phone still rings sometimes,\nor so the mechanic claims.\nHe won't answer it. Says\nthe voice on the other end\n\nasks for people who left\ntwenty years ago, their cars\npointed toward cities\nthat probably don't want them either.\nYou could walk past it tomorrow.\nThe sun would find the same scratched letters.\nSomeone's hope, preserved\nlike an insect in amber, still trying\n\nto reach across distance\nwith no receiver on the other end.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001070",
+      "topic": "a taxidermy deer in a roadside diner",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Deer Above the Coffee Station",
+      "poem": "You never look up anymore, but it's still there\u2014\nthe eight-point buck mounted above the coffee station,\nits glass eyes fixed on the pie case, the register,\nthe space where you used to sit at the corner booth\nreading the paper with your thumb marking your place.\n\nThe taxidermist caught it mid-turn, one ear forward,\nas if it heard something in the parking lot.\nThe neck is muscled, convincing. The hide has held\nits reddish-brown for what, eight years? Ten?\n\nA family came in last Tuesday, the daughter\npointed and asked if it was real. Her mother said\n*once*, which seemed to satisfy them both.\nThey ordered chicken fried steak, kept the coffee coming.\n\nThe diner's owner dusted it last month\u2014\nI watched him climb the stepladder with a cloth,\ncareful around the antlers, the delicate geometry\nof those points that can't defend anything now.\n\nYou'd have made some comment. Something\nabout the distance between here and the woods,\nbetween dying alone and staying in one place,\nbeing known by everyone who passes through.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000689",
+      "topic": "an aquarium after the visitors leave",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "After Hours",
+      "poem": "The filter's hum becomes a thing you notice,\nthe way you notice silence after a crowd\u2014\nnot absence but a presence growing louder.\nGlass holds its breath. No small hands pressed\nagainst it now, no forehead smudges warming\nthe cool surface where a child's wonder\nfogged and cleared and fogged again.\n\nThe fish ignore the dimmed lights,\ntheir routine unchanged: the castle's shadow\nswept across the gravel, the same three circles\nby the plastic plant, the same hesitation\nbefore the filter's dark mouth.\nThey do not know they were watched.\nThey do not know they were enough.\n\nYou stand here because you counted tails wrong,\nbecause a girl asked if the angel fish dreamed,\nbecause you wanted one true answer and had none.\nThe water moves only as it must,\na slow rotation of what lives\nin this contained and measured dark.\nNothing reflects now but the glass itself\u2014\nyour own small shape distorted,\nmultiplied across the tanks,\na figure lost in its own repetition.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001035",
+      "topic": "a campfire ring filled with rainwater",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "What the Ring Holds",
+      "poem": "You left the stones where they were,\nblackened lips still tasting smoke,\nand the autumn rain came down\nfilling the hollow like a cup\nyou'd never drink from again.\n\nI walked past it twice before noticing\u2014\nthe mirror-still surface, leaves\nfloating like small ships with nowhere to go,\na beetle doing laps at the edge,\nclimbing out, falling back in.\n\nThe ash underneath had turned to paste.\nA bottle cap caught near the rim,\nsilver side down. Your initials\nweren't carved there, though I looked.\nThe water was the color of wet newspaper.\n\nI could have kicked it clear,\nscattered the stones to the property line,\nbut instead I stood with my hands\nin my pockets, watching the light\nthat wasn't coming back\nskin the surface and move on.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000857",
+      "topic": "a passport photo booth in a train station",
+      "form": "short lyric poem",
+      "title": "Fluorescent Interim",
+      "poem": "The booth swallows you whole\u2014\nfour walls of cheap plastic, a stool bolted down.\nYou sit. The light goes clinical.\n\nIn the mirror-crack, your face arranges itself\nthe way it does for officials: jaw forward,\neyes wide as someone who has never wanted anything\nthey couldn't prove they owned.\n\nThe camera clicks. You have four seconds\nto become someone the world will recognize\nat borders, checkpoints, closed doors.\n\nOutside, the 2:15 hisses at the platform.\nA child drags a wheeled suitcase past.\nSomeone's phone plays tinny music.\n\nThe strip slides out\u2014four identical strangers\nstacked in a column. You choose the best one,\nthe one where you look most like leaving,\nand hand it to the clerk, who barely glances.\n\nShe has seen a thousand versions of departure.\nNone of them look back.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000201",
+      "topic": "migrating birds over a parking lot",
+      "form": "imagist poem focused on concrete details",
+      "title": "Asphalt Crossing",
+      "poem": "The chevron tilts northwest,\nbodies catching the 4 p.m. glare\noff the Subarus below.\nOne breaks formation\u2014\na weakness or hunger\u2014\nloops back toward the tree line,\nthen remembers something\nand angles to rejoin the V,\nwings hammering harder now.\n\nThe lot attendant doesn't look up.\nA receipt flutters under a wiper blade.\n\nThe birds cut the sky\nthe way a knife parts cream,\nclean, inevitable,\nleaving no mark.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000401",
+      "topic": "a radio playing in another apartment",
+      "form": "elegy without overt sentimentality",
+      "title": "The Neighbor's Frequency",
+      "poem": "Through the heating duct, a woman's voice\narrives mid-sentence, mid-song\u2014\nsomething orchestral swelling behind her,\nviolins like furniture being moved\nin a room I've never entered.\n\nI know the dial position now,\nhow she turns it the same hour each evening,\nthe slight static gap before the anchor speaks.\nHer radio sits where mine doesn't,\nfills what my silence has learned to keep.\n\nSome nights she leaves it playing\nwhile she's elsewhere\u2014I hear the key turn,\nthe hallway door close\u2014and the voice\ncontinues its news of the world's small\ncatastrophes, unwitnessed in that room.\n\nI've stopped turning mine on.\nThere's something in the parallel of it,\ntwo speakers separated by plaster and years,\nboth of us listening to the same woman\nsay different things about the same hour.\n\nWhen she finally switches it off,\nthere's a particular darkness that follows,\nas if the walls have remembered\nthey were never meant to carry voices,\nas if we've both been borrowing light.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000708",
+      "topic": "a vending machine glowing in a motel hallway",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "What You Wanted at 3 AM",
+      "poem": "You stand before the lit box, fluorescent tubes\nhumming their thin song through the dark hall,\ncasting your face in the color of surrender\u2014\nthat particular blue-green of aquariums\nwhere nothing swims anymore.\n\nYour fingers hover at the glass.\nBehind it, rows of foil packets, plastic sleeves,\neach one promising salt, sugar, the small\ngeometry of satisfaction. The machine\nhums louder, or perhaps you're just\nlistening now that you've stopped moving.\n\nYou could press C-7. You know exactly\nwhere your hand will go, how the spiral\nwill turn with that metallic chirp,\nand something wrapped will drop into the tray\nlike a secret someone else already knows.\n\nBut you don't. You watch instead\nthe way the light catches the edge of a bag of chips,\nhow it holds brightness the way\nnothing in your room upstairs can hold it\u2014\nclean, without apology, without asking\nwhy you woke, or what you're looking for.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000014",
+      "topic": "a train station after midnight",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What the Fluorescent Lights Keep Watch Over",
+      "poem": "The vending machine hums its single note, unchanged since 2 a.m.\nThe bench where someone left a paperback, spine cracked like a jaw mid-sentence.\nThe ticket agent's empty booth, the computer screen dark as a closed eye.\nThe departure board, numbers frozen mid-flip because there are no more departures.\nThe tile floor reflecting nothing but its own beige repetition.\nThe trash bin overflowing with coffee cups, their lipstick marks like abandoned mouths.\nThe schedule posted three years ago, still promising destinations.\nThe woman in the corner who has stopped checking her phone.\nThe fluorescent strips that never blink, never rest, never ask why anyone is here.\nThe shadow under the stairs where pigeons have learned to sleep.\nThe announcement speaker, its mesh face turned toward an audience of no one.\nThe scratch marks on the plastic seat where someone's keys lived in a pocket.\nThe clock that moves with such precision it sounds like something breaking, over and over.\nThe rails beyond the platform, black and patient and leading somewhere else.\nYou, if you were standing here now, what you would refuse to say.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000111",
+      "topic": "rain on a hospital window",
+      "form": "imagist poem focused on concrete details",
+      "title": "Sixth Floor, Rain",
+      "poem": "The drops don't fall\u2014they're pressed\nagainst the glass like small hands\ntesting the seal. You don't look up\nfrom the monitor's blue arithmetic.\n\nThe gutters are already overwhelmed,\nsilver seizing copper, water\nfinding the seams where\nthe builders cut corners three decades ago.\n\nI watch a single drop hold its shape\nlonger than physics allows,\nthen give, becoming the blur\nof everything behind it.\n\nThe radiator ticks. Once.\nYour mother's breathing,\nthen the rain's steadier percussion\u2014\nboth keeping time to nothing\nwe can measure.\n\nA rivulet finds the window's corner,\ntraces a path no two storms\nwill ever trace the same way.\nYou finally turn to me.\n\nOutside, the parking lot darkens\ninto its own depth.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

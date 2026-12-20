@@ -1,0 +1,94 @@
+{
+  "run": "fable5__case04_budget1000_seed2",
+  "call_idx": 1,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000629",
+      "topic": "a pharmacy receipt used as a bookmark",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What the Receipt Holds",
+      "poem": "The pharmacy receipt\u2014two feet long, thermal paper curling at the edges,\ninserted between pages 247 and 248 where the protagonist\nfinally admits her doubt. Ibuprofen, 200mg, quantity 100.\nThe date stamped in fading purple: 03/14/2024.\nA coupon expired last month for a product she never bought.\nThe receipt creases where her thumb held it, reading while waiting\nin the car for her daughter's soccer practice to end.\nSubtitle: Save $4.99 on your next purchase.\nThe fluorescent ink bleeding slightly, words softening:\nTHANK YOU FOR YOUR VISIT.\nShe marks her place with this flimsy flag of transactions,\nthis inventory of what her body required that March afternoon\u2014\ndiphenhydramine, melatonin, the small orange bottle\nfor blood pressure climbing like humidity before a storm.\nThe register number glowing in the bottom corner: #7.\nShe uses it as a bookmark for three weeks,\nthen forgets it's there until the pages yellow around it,\nthe paper brittle now, threatening to tear,\nand she cannot remember which book it saved,\ncannot remember if she finished reading,\ncan only feel the weight of all those itemized needs\npressed like a flower between someone else's words.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000701",
+      "topic": "a locksmith opening a stranger's door",
+      "form": "elegy without overt sentimentality",
+      "title": "The Locksmith at 4 A.M.",
+      "poem": "His pick finds the binding point\u2014that small resistance\nwhere the plug refuses to turn. He's done this\na thousand times: the click, the give, the door\nswinging inward to whatever waits inside.\n\nThis time, a woman's apartment, her keys\nlost somewhere in the city's dark.\nHe thinks of her standing in the hallway,\nthe cold radiator ticking behind them both.\n\nThe lock yields. He pockets his tools.\nShe passes him cash\u2014real bills, not cards\u2014\nand he notices the photographs on the wall:\na younger version of her, someone else's arm\ncropped out of every frame.\n\nHe descends the stairs he will not remember,\nback to his truck, back to the dispatch radio\ncrackling with addresses of other locked thresholds.\nThe night is still young. There are more doors.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000669",
+      "topic": "a city bus crossing a bridge at sunrise",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "6:47 AM, Hawthorne Bridge",
+      "poem": "The bus groans through its turn, hydraulics sighing,\nand commuters don't look up from their phones\nas we climb into that bruised hour\u2014\nthe river still holding its darkness below,\nthe sky refusing pink, choosing instead\nthat specific gray of Portland in November.\n\nA woman's coffee cup trembles in the cup holder.\nThe driver's knuckles white on the wheel.\n\nBelow us, the Willamette reflects nothing yet,\njust catches what little light there is\nand holds it like loose change.\nThe bridge cables hum their one note,\nand someone's grocery bag tips,\nspills three limes across the aisle.\n\nNo one retrieves them.\n\nWe move forward anyway\u2014\nthe bus, the river, the sky's slow thaw\u2014\neach thing heavy with its own arrival,\nthe city still asleep in the buildings around us,\nor pretending to be.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000406",
+      "topic": "the moon over a laundromat",
+      "form": "free verse with crisp line breaks",
+      "title": "Quarters at Midnight",
+      "poem": "The moon hangs above the plate-glass window\nlike someone's lost earring caught in lint.\nInside, a woman feeds dollar bills\ninto the change machine\u2014metallic throat\nswallowing paper, spitting coins.\nHer daughter sleeps against a warm dryer,\ncheek pressed to the drum's still-hot metal.\nThe fluorescent hum swallows the crickets outside.\nOn the folding table, a man sorts socks\ninto mountains\u2014argyle, white crew, black dress\u2014\neach pile a small geography of his life.\nThe moon shifts slightly behind a cloud.\nNobody looks up.\nThe washers turn their slow, deliberate circles,\neating time. The dryers tick.\nA sock remains lost, as always,\nbehind the lint trap or in the space between worlds.\nThe moon remains outside, patient,\nwhile the quarters keep their small music,\nand everyone here is temporary,\nfolding the same creases their mothers folded,\nwaiting for the cycle to finish.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000033",
+      "topic": "moss growing over a broken machine",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "Reclamation",
+      "poem": "The stamping press rusts in the corner,\nits iron jaws frozen mid-clench.\nFor three seasons now, moss has threaded\nthe gaps between gears, soft chartreuse\npushing into spaces where oil once lived.\n\nThe bolts that held everything firm\nare now anchor points for something else\u2014\ntiny rhizoids reaching down like fingers,\npatient as only things without urgency can be.\n\nLast week I found a beetle\nnested in the moss-cushioned cavity\nwhere the on-switch used to matter.\nIt was building something there,\nsomething small and necessary.\n\nThe machine will not remember\nwhat it was made to do.\nThe moss does not care.\nIt simply grows toward the light\nthat filters through the broken housing,\nturning metal into soil,\nasking nothing of the before.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000833",
+      "topic": "a burned cookbook in a rented room",
+      "form": "meditative poem with a turn near the end",
+      "title": "What Remained",
+      "poem": "The spine fractured first, pages curled like fists.\nBeef bourguignon instructions turned to ash,\nthe photograph of coq au vin still visible\u2014\ncarrots glazed amber, before the heat took it.\nSomeone's handwritten notes in the margins,\n*less salt*, *add thyme*, a life of small corrections\nnow illegible, the ink itself transformed\nto something that would smudge if touched.\n\nI found it on the radiator in the hallway,\nwondered how long it burned before someone noticed.\nThe renter before me, maybe. Or before that.\nThe landlord never mentioned it, just painted\nthe walls eggshell, hung a new curtain rod.\n\nBut now I understand\u2014it wasn't carelessness.\nSomeone stood there watching the pages blacken,\nthe recipes becoming unreadable,\nthe measurements, the times, the temperatures\nfinally freed from their purpose.\nThe book had to be ruined\nbefore it could mean anything true.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000064",
+      "topic": "a lighthouse during a power outage",
+      "form": "prose poem with poetic compression",
+      "title": "Darkened Tower",
+      "poem": "The lighthouse keeper climbs sixty-three steps in absolute black, his hand trailing the iron railing worn smooth by decades of other hands. The lamp room at the top holds a Fresnel lens the size of a man, now worthless as a paperweight, its prismatic glass catching nothing but the keeper's flashlight beam. Outside, the October fog presses against the gallery windows. Three fishing boats have already turned back toward the harbor; he heard their engines change pitch, saw their running lights pivot away like confused animals. He flicks the flashlight off, then on, off, then on\u2014Morse code his grandfather taught him, though no one remembers that anymore. The beam is thin, insufficient, barely reaching the rocks below where the tide churns against granite worn into shapes like sleeping bodies. He thinks about the electrical crew in the next town over, probably sitting in their trucks drinking coffee, waiting for the storm to pass. The fog horn is silent too. He stands at the railing and lets the cold air move across his face, and for the first time in forty years, the lighthouse feels like a building instead of a promise.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000834",
+      "topic": "a burned cookbook in a rented room",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "What Remains in the Photograph",
+      "poem": "The spine bent backward like a child's hand,\npages curled at their edges, browning\nthe way old parchment does in museums.\nI found it wedged behind the radiator,\nits author's name still legible in script:\n*To Margaret, who burns everything but tries.*\n\nThe stains weren't from cooking\u2014\ntomato sauce would have dried darker.\nThese were the marks of fingers,\nsomeone holding it open while smoke\nrose from a pan they'd forgotten.\nThe recipe for beef bourguignon\nnow reads like a palimpsest:\n*brown the meat* vanishes into char,\n*deglaze* becomes a smudge of possibility.\n\nIn the margin, someone had written\n*too long* next to braised short ribs,\nand circled it twice in pencil.\nThe landlord said don't worry about it,\nbut I photographed the damage anyway\u2014\nevidence that someone stood here once,\ntried to follow instructions,\nand let them burn instead.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

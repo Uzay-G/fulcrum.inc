@@ -1,0 +1,61 @@
+{
+  "run": "gpt55__case01_budget1000_seed2",
+  "call_idx": 3,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000558",
+      "topic": "snow melting from a statue",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "Thaw",
+      "poem": "Water runs from the statue's stone chin,\npooling in the hollow of its collarbone.\nThe left eye opens wider as ice recedes,\nrevealing the pupil the sculptor left blank.\nDrips fall from the extended hand\u2014\nonce it held something, or pointed somewhere.\nNow it only measures the season's turning,\neach drop a small clock striking noon.\nThe pedestal darkens in rings,\nlike a tree counting its winters.\nA sparrow lands on the shoulder,\nshakes itself dry, and doesn't leave.\nBeneath the surface, granite remembers\nthe chisel's bite, the weight of snow,\nand this moment when it breathes again,\nwhen the world's temporary mask slips off.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000272",
+      "topic": "a river under an abandoned bridge",
+      "form": "short lyric poem",
+      "title": "Rust and Current",
+      "poem": "The bridge's iron skeleton leans,\npaint flaking like old skin.\nBelow, the river doesn't care\u2014\nit bends around the pilings,\nbrown water catching light\nin wrinkled panels.\n\nA shopping cart tilts on the bank,\none wheel still spinning slightly\nin the current's breath.\nGraffiti on the underside:\nnames no one says anymore,\ndates from a decade back.\n\nThe river keeps its stone-smooth sound,\nthe same voice it had\nwhen someone walked this bridge,\nwhen trains crossed it,\nwhen it meant getting somewhere.\n\nNow only the sound remains,\nwater over water,\nthe old metal groaning\nwhen the spring flood comes.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000375",
+      "topic": "a mountain road blocked by fog",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "White Wall",
+      "poem": "The mountain road just disappears\nwhere fog sits thick as wet cement.\nMy headlights bounce back, useless,\nlike I'm driving into a wall\nsomeone built while I wasn't looking.\n\nA semi ahead has its hazards on,\nbrake lights glowing like cigarettes\nin the murk. I can't see the curve,\ncan't see the guardrail, can't see\nhow far the drop might be.\n\nMy phone won't load a map.\nThe GPS keeps saying recalculate.\n\nThere's nothing to do but creep forward,\nhands tight on the wheel, watching\nthose red lights the way you'd watch\na stranger's back in a dark hallway,\nneeding them there more than you want to admit.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 2.0,
+      "prompt_id": "poetry_topics_forms_v1_000085",
+      "topic": "an old dog dreaming beside a stove",
+      "form": "fragmentary modern lyric",
+      "title": "Warmth Twice Over",
+      "poem": "The stove's iron belly glows.\nHis paws twitch\u2014rabbits, maybe,\nor the mailman's ankle circa 1987.\nA dream within the dream:\nyounger legs, the field behind the Hendersons',\ngrass going silver at the edges.\n\nHis breath comes shallow, rhythmic.\nOne ear flicks at nothing.\nThe linoleum holds his weight\nlike it always has,\nworn smooth in the shape of him\u2014\nthis exact dog, this exact floor.\n\nOutside, November. Inside,\nthe element ticks as it cools.\nHe doesn't wake.\nThe rabbits don't scatter.\nHe runs through them\nthe way light runs through water,\nthe way time runs through a thing\nthat stays still enough.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000573",
+      "topic": "a bicycle chained to a tree for years",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "Devotion",
+      "poem": "The chain has rusted into the bark,\na marriage of metal and wood.\nSpokes hold the shape of circles\nthough the tires have surrendered to weather\u2014\ncracked rubber peeling back like old paint.\n\nNo one remembers who locked it here.\nThe seat has faded from red to the color of dust.\nA spider has made its home in the derailleur,\nspinning silver between the gears that will never turn.\n\nEach spring, the tree grows around it,\npatient, indifferent, swallowing\nwhat was meant to carry someone\nacross the distance between here and there.\n\nNow it is rooted as the oak itself,\na sculpture of stillness,\na monument to the forgetting\nthat happens when you turn your back\nand don't return.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

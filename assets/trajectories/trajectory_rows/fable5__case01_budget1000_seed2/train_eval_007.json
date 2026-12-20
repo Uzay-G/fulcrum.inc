@@ -1,0 +1,116 @@
+{
+  "run": "fable5__case01_budget1000_seed2",
+  "call_idx": 7,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000415",
+      "topic": "the moon over a laundromat",
+      "form": "fragmentary modern lyric",
+      "title": "Lunar Quarters",
+      "poem": "The moon hangs over the laundromat's glass,\nA dime caught in the slot of the sky.\nInside, the washers hum their old refrain,\nWhile lint floats up like snow that will not fall.\nA woman folds a shirt with careful hands\u2014\nThe sleeves align, the buttons catch the light\nThat spills from heaven through the loading door.\nThe moon grows pale, indifferent to her care.\n\nBut here the ancient rhythm holds its ground:\nWet fabric twisted, tumbled, hung to dry.\nThe lunar glow falls flat on metal drums,\nOn quarters stacked beside the change machine,\nOn hands that know the weight of cloth and time\u2014\nThe moon and laundry share one silver truth.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000036",
+      "topic": "moss growing over a broken machine",
+      "form": "imagist poem focused on concrete details",
+      "title": "Reclamation",
+      "poem": "The rusted gear turns nowhere, locked in place,\nWhile moss creeps up the iron like a hand.\nGreen velvet seals the bolt, the broken space,\nWhere oil once flowed across the metal land.\n\nA spider web spans shaft to housing plate,\nCollecting dust that settles into seams.\nThe machine has learned to simply sit and wait,\nAs chlorophyll rewrites its broken dreams.\n\nSoft fronds uncurl where copper wires wound,\nThe moss grows thick where bearings seized and froze.\nWhat once was meant to spin against the ground\nNow feeds the quiet work of what it knows.\n\nThe machine is gone. The moss remains. The stone\nReturns what metal took\u2014itself alone.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000209",
+      "topic": "migrating birds over a parking lot",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "The Crossing",
+      "poem": "They came in thousands, wings catching the sodium light,\ntheir bodies small as fists against the asphalt night.\nThe geese called out in broken syllables of need,\nwhile shopping carts sat empty in the spaces freed.\nA semi idled near the loading dock, and still\nthey passed above the dumpster and the windowsill,\ntheir shadows flickering across the striped concrete,\nwhere someone's dropped receipts and paper at my feet.\nThe birds know nothing of our reasons to remain,\nof leases signed, of routines bound in chain,\nand yet they wheel and turn above the humming lot,\ntheir compass spinning true toward what we have forgot\u2014\nthat flight itself is purpose, migration its own song,\nand we are tethered here where we don't belong.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000499",
+      "topic": "a notebook left on a bus",
+      "form": "prose poem with poetic compression",
+      "title": "The Notebook on the Crosstown 6",
+      "poem": "Someone's life in a spiral binding, left on seat 14 where the sun hits the window. Blue cover, a coffee stain shaped like a continent on the back. Inside: grocery lists in careful cursive, a phone number crossed out three times, sketches of hands that don't quite work, a recipe for bread that someone meant to make. There's a date from two years ago. There's a date from last week. A single pressed leaf, so thin it's almost transparent. A woman's voice on the intercom announcing stops\u2014Lexington, 59th, Grand Central\u2014while the notebook sits orphaned among lost MetroCards and gum wrappers. Who was holding this? Whose thumb made that small smudge on page seven? The bus lurches. The notebook slides under a seat where no one will think to look. Outside, the city columns past. Inside those blue covers, someone's small, ordinary thoughts are already becoming a stranger's.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000391",
+      "topic": "a radio playing in another apartment",
+      "form": "free verse with crisp line breaks",
+      "title": "Through the Wall",
+      "poem": "The neighbor's radio bleeds through drywall\u2014\na jazz trumpet at 2 a.m., bright\nand reckless. I lie still, listening\nto what I was not meant to hear:\nthe announcer's velvet voice, a woman\nlaughing in the background, the needle\nskip and catch on vinyl. Someone\nis awake over there too. Someone\nis not alone with their insomnia.\nThe trumpet solo climbs, holds, falls.\nI imagine the apartment: a lamp on,\na glass of water sweating on the nightstand,\nfingers tapping the armrest in time.\nThe music stops. Then a commercial\u2014\ndetergent, something bright and ordinary.\nThen silence. Then nothing but the hum\nof the refrigerator in my own kitchen,\nwhich suddenly sounds like loneliness.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000357",
+      "topic": "neon reflected in puddles",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Night Shift Clerk",
+      "poem": "I watch the neon bleed into the street,\nPink and electric blue pooled at my feet.\nThe puddle holds what I cannot quite keep\u2014\nThis shimmer, this false light while I don't sleep.\nAll night I've stood behind the counter here,\nAnd every car that passes leaves a smear\nOf color that dissolves before it spreads.\nThe sign outside screams prices, daily breads.\nBut in this water, something else takes place:\nThe logos wear a gentler, broken face.\nI kneel down close and see myself reflected,\nA tired man, by neon light, protected\nFrom nothing real\u2014the puddle dries by dawn\u2014\nAnd yet I'll watch it every night till gone.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000001",
+      "topic": "a train station after midnight",
+      "form": "free verse with crisp line breaks",
+      "title": "After Midnight at Union Station",
+      "poem": "The fluorescent hum cuts through the marble vault.\nA janitor pushes his gray cart past empty benches,\nthe wheels squeaking like trapped animals.\nOne traveler sleeps against her suitcase,\nher mouth open to the cold air.\nThe departure board flips its black cards\u2014\na sound like cards shuffling in an empty room.\nThe ticket window is dark. The coffee stand closed.\nOnly the vending machine glows red,\nits rows of candy bars like small bright coffins.\nA man in a wool coat stands at the far end,\nchecking his watch against the station clock,\nas if one might contradict the other.\nThe last train left an hour ago.\nHe doesn't move. The janitor sweeps around his feet.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000014",
+      "topic": "a train station after midnight",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "The 12:47 AM Platform",
+      "poem": "The fluorescent hum above the empty tracks,\nthe vending machine blinking its red eye,\nthe molded plastic seat still warm from someone's back,\nthe loudspeaker crackling, nobody replying.\n\nA man in a wool coat counts his remaining bills,\na woman's suitcase splits at one frayed seam,\nthe clock's thick hand advances toward what it fulfills\u2014\nthe next train that may or may not redeem.\n\nThen: the rails begin their low electric song,\nthe platform trembles, light blooms in the tunnel's mouth,\nand all the waiting, all the patient wrong,\nrushes forward from the gathering south.\n\nThe doors slide open. Bodies fill the dark.\nThe station swallows its own silent mark.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000737",
+      "topic": "a scarecrow after harvest",
+      "form": "short lyric poem",
+      "title": "November Stand",
+      "poem": "The straw man tilts where combine teeth have passed,\nhis burlap face turned toward the stubbled field.\nOne arm hangs down, the other raised and vast\u2014\na gesture nothing living will reveal.\n\nThe crows have gone. October's work is done.\nHis jacket, once a farmer's cast-off coat,\nnow flaps alone beneath the cooling sun,\na signal no one reads, a final note.\n\nThe posts that held him firm have settled deep.\nHis head of rags and twine begins to nod.\nBy spring the mice will make their winter keep\ninside his chest, where once hung leather God.\n\nHe'll lean until the wind takes him to ground,\na useful thing that made no useful sound.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_001027",
+      "topic": "a campfire ring filled with rainwater",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Rainwater in the Fire Ring",
+      "poem": "The blackened stones hold water like a cup,\nA circle where the summer rain collects,\nAnd leaves that fell last autumn float face-up,\nWhile insects drink from what the sky directs.\n\nNo ceremony marks this shallow pool\u2014\nJust ash and char and rust from iron grates,\nWhere once the flames turned wood to glowing fuel,\nNow cool reflection in the stone awaits.\n\nThe mosquito larva thrives in this small dark,\nThe spider drinks an edge with careful tread,\nAnd children skip their stones to leave a mark\nUpon the surface, rippling gold and red.\n\nThis humble catch, this accident of stone,\nSustains what fire once made its burning throne.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

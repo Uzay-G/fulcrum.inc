@@ -1,0 +1,116 @@
+{
+  "run": "opus46__case01_budget1000_seed0",
+  "call_idx": 10,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000612",
+      "topic": "a closed amusement park in rain",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Caretaker Speaks",
+      "poem": "I walk these grounds where laughter turned to rust,\nWhere rain drums on the Ferris wheel's great frame,\nAnd pooled water mirrors what we lost\u2014\nThe painted horses fading without name.\nThe ticket booths stand empty, locked with chain;\nThe carousel, that monument to greed,\nSpins slow beneath the weight of falling rain,\nEach wooden steed a promise gone to seed.\n\nI tend these paths no living soul will tread,\nAnd oil the gates that open onto drear.\nThe bumper cars sit gathering their dead\nOf moths and leaves; no child has laughed here\nFor three long years. The fun house mirror cracked\nReflects my face in fragments, old and thin\u2014\nI cannot mend what time has turned to black,\nNor coax the music from the rusted pin.\n\nYet still I come when thunder splits the sky,\nTo lock what none will break, to keep what's gone.\nPerhaps someday the carousel will dry.\nPerhaps. But I will be long dead and done.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000754",
+      "topic": "a tailor measuring a wedding suit",
+      "form": "prose poem with poetic compression",
+      "title": "The Tailor's Mathematics",
+      "poem": "The tailor kneels with pins between his teeth, silver needles catching light like caught breath. His fingers speak a language older than words\u2014the inside seam, the shoulder's honest slope, the jacket's chest where a man's heart will beat beneath silk lining. The groom stands motionless on the wooden platform, arms raised as though in benediction or surrender, while chalk dust falls like snow upon the charcoal fabric. Measure twice, the tailor mutters, though he measures once, twice, thrice, his tape a ribbon of practical prayer. The seam must sit just so\u2014not questioning, not doubting\u2014at the exact point where bone meets the world's scrutiny. In three weeks' time, this man will marry; the suit must hold him true as vows hold nothing. The tailor marks, adjusts, steps back. His eyes are ancient with the knowing that cloth, unlike flesh, can be remade, reset, perfected\u2014that all his careful geometry of thread and tension serves only to let the body wear its best assumption of permanence.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000861",
+      "topic": "a passport photo booth in a train station",
+      "form": "imagist poem focused on concrete details",
+      "title": "The Booth at Platform Nine",
+      "poem": "Red curtain drawn. Fluorescent hum.\nThe stool adjusts with one sharp click.\nFour walls of mirrors catch the glum\nreflection twice\u2014my collar's thick,\n\nmy jaw too tense. The camera waits.\nA voice (recorded, thin, precise):\n\"Remove your glasses. Look at gates\nof light.\" I blink. The flash. The price:\n\nsix pounds for strips of paper-thin\nselves, damp and curling at the edge.\nBehind the glass, arrivals spin\ntheir luggage past the metal ledge.\n\nMy face, repeated four times square,\ngrows smaller as I fold them shut\u2014\none for the book, one kept as spare,\ntwo more I'll lose. The curtain's cut.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000712",
+      "topic": "a vending machine glowing in a motel hallway",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Vending Machine at the Sycamore Inn",
+      "poem": "O luminous sentinel of the corridor dim,\nYour fluorescent face burns steady and bright,\nA shrine of small mercies where weary souls brim\nWith longing for solace in dead of the night.\n\nWhat ancient gods dwell in your metal breast?\nWhat alchemy turns the inserted coin gold?\nThe tired traveler, fevered and pressed,\nExtends trembling fingers to break from the cold.\n\nBehind gleaming panes in their neat, ordered rows,\nThe packages glow with a promise sublime\u2014\nSalt-laden potato, the chocolate that knows\nNo judgment, asks nothing but quarter and dime.\n\nO humble dispenser of quarter-hour grace,\nYour hum is a hymn in fluorescence and chrome,\nYou ask not our story, our sorrow, our face\u2014\nYou offer, unflinching, a taste close to home.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000250",
+      "topic": "a child learning the names of clouds",
+      "form": "fragmentary modern lyric",
+      "title": "Nomenclature",
+      "poem": "Cumulus, she says, a word too large\nfor her small mouth\u2014cum-you-lus\u2014\nthe cotton burst above the yard.\n\nHer finger points. The cloud dissolves.\nShe names another: stratus, that grey\nblanket wearing itself thin.\n\nCirrus, whisper-thin, the horse-tail\npulled across the afternoon.\nShe learns them like the birds return\u2014\n\neach autumn, new again. A cloud\nis not the same cloud twice, yet still\nit wears the name we gave it.\n\nShe will forget by next year,\nlearn again. The sky unmakes itself\nin perfect, shifting capital letters.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000172",
+      "topic": "a garden after everyone has moved away",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Rusted Garden Gate",
+      "poem": "O gate of wrought iron, green with verdigris,\nWhose hinges creak their melancholy song,\nYou stand where no one passes now, and miss\nThe footsteps that once hastened you along.\n\nThe latch hangs loose\u2014no hand to close you tight\u2014\nYour pickets lean like soldiers, spent and worn,\nWhile clematis winds round you, pale and white,\nAnd morning glories trumpet at the dawn.\n\nYou were the threshold where the children ran\nTo pick the beans before the light grew hot,\nWhere mother paused to brush the dirt and plan\nWhat flowers might enliven this small plot.\n\nNow nettles claim the beds where roses grew,\nThe arbor bows beneath the weight of years,\nYet still you frame the garden's shifting view\u2014\nThat paradise now tending its own tears.\n\nO faithful gate, you shall not fall away,\nThough all have gone who knew your voice so well:\nYou'll creak your song to no one, day by day,\nGuardian of an empty citadel.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000209",
+      "topic": "migrating birds over a parking lot",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "The Murmuration Above the Strip Mall",
+      "poem": "And the starlings come in their thousands,\nwheeling above the asphalt and the cars,\nabove the discount pharmacy and the payday lender,\nabove the vacant storefront with its papered windows,\nand they turn as one body, one dark mind,\na cloth of living ink that folds and billows,\nand beneath them a woman loads groceries into her trunk,\ndoes not look up, does not see the aerial ballet,\nand still they come, and still they turn,\nabove the dumpsters reeking of discarded things,\nabove the oil stains marking the pavement like maps\nof countries no one wishes to visit,\nand their wings make a sound like wind through dry grass,\nlike the rustling of ten thousand folded letters,\nand they pour south toward marshes, toward open water,\ntoward the places where the earth still knows its ancient rhythms,\nand the woman closes her trunk and drives away,\nher brake lights flashing red and furious,\nwhile above the parking lot the birds climb higher,\nhigher still, until they are merely a smudge,\na thumbprint on the October sky,\nand then they are gone, utterly gone,\nleaving only asphalt, only silence,\nonly the hollow echo of their purpose.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000100",
+      "topic": "a letter found inside a library book",
+      "form": "fragmentary modern lyric",
+      "title": "Margin Notes",
+      "poem": "The envelope, cream-colored, slipped between\nthe dust-jacket's interior fold\u2014a hand\nin fountain pen, the letters slanting left,\nhad written: \"For when you're ready.\" Nothing more.\n\nThe book itself: a volume on the lives\nof minor Victorian naturalists, their sketches\nof beetles, ferns, the architecture\nof a single drop of pond water magnified.\n\nI held it to the window. Postmark faded.\nThe letter never sent, or sent and kept\u2014\nsome bookmark left behind in haste, or left\nwith calculation, knowing it would find\n\nsomeone eventually. The spine of that old book\nhad never cracked. The pages smelled of time\nitself, that odor neither sweet nor sour,\nand in the margins, someone's penciled marks:\n\na question mark beside a paragraph\nabout the patience needed for such work.\nA date. A name I couldn't make complete.\nThe letter still unfolded in my hands.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000092",
+      "topic": "a letter found inside a library book",
+      "form": "short lyric poem",
+      "title": "The Pressed Leaf",
+      "poem": "Between the pages of a worn Lamartine,\nA letter fell\u2014the ink had turned to rust,\nThe envelope addressed in hand serene\nTo one whose name had long since turned to dust.\n\n\"My dearest, how the autumn leaves descend,\"\nThe faded words began in careful script,\n\"And I, who thought my longing near its end,\nFeel time's cold sorrow from my fingers slip.\"\n\nThe postmark read a year before the Great\nWar came to claim the young and bid them cease.\nWhat answer did the lover never state?\nWhat silence answered prayers for love and peace?\n\nI closed the book with reverence and care,\nThe letter resting where I found it there\u2014\nTwo souls across the gulf of ninety years,\nTheir conversation locked in faded tears.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000959",
+      "topic": "a piano left in an abandoned house",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What Remains in the Parlor",
+      "poem": "A piano sits in shadow, keys of ivory turned to bone,\nThe fallboard sealed like lips that will not speak,\nAnd dust lies thick upon the music rack\nWhere someone's careful fingerings once traced\nThe measured paths of Chopin, Bach, and Brahms.\nThe pedals still remember feet that pressed them down,\nThe strings still hold the memory of hammers' strike,\nThough now no hand shall wake them from their sleep,\nAnd spiders weave their tapestries between\nThe cast-iron frame and wooden cabinet's grooves,\nThe bench sits overturned, a broken throne,\nAnd sunlight through the parlor window falls\nIn bars across the soundboard's cracked expanse,\nWhere moisture rose and fell through countless springs,\nWhere heat contracted wood and glue and wire,\nUntil the instrument became a ruin,\nA monument to song that will not come,\nTo scales no child shall practice, hymns no wife\nShall play while husband reads beside the fire,\nTo all the music trapped within the frame,\nVibrating still, perhaps, in frequencies\nToo low or high for human ears to hear,\nBut there, persisting in the abandoned dark,\nA silence that contains a thousand songs.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

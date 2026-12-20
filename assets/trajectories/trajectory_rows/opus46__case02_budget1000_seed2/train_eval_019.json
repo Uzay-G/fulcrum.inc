@@ -1,0 +1,226 @@
+{
+  "run": "opus46__case02_budget1000_seed2",
+  "call_idx": 19,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000824",
+      "topic": "a rooftop garden above traffic",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What Grows Above the Gridlock",
+      "poem": "Tomatoes that taste like rust and diesel,\ntheir skins split from the vibration of eighteen-wheelers below,\nbasil leaves trembling at three a.m. when the delivery trucks downshift,\nmint that's learned to grow sideways, leaning away from the exhaust plume,\narugula bitter with particulates, each leaf a dark green map of the city's breath,\nthe soil never settling, always restless with the percussion of horns,\nbees arriving confused, looking for silence and finding only this:\nthe persistent hum of ten thousand engines,\nthe smell of asphalt rising through the gravel beds,\nflowers opening and closing to the rhythm of rush hour,\nthe zucchini vines wrapping around the chain-link fence like hands\ntrying to hold something steady in a building that sways with traffic noise,\nthe gardener kneeling at dawn with dirt under her fingernails,\nwatering with collected rainwater that tastes faintly of brake dust,\nknowing that above the street below, in this narrow strip of earth,\nsomething is still refusing to die,\nis still insisting on green,\nis still reaching upward with the same blind urgency\nas the cars that never stop coming,\nmetal and hunger and velocity,\nwhile a single cherry tomato ripens red and impossible\nin the gray dawn light,\nand for one second before the horns resume,\nthe whole city quiets to listen.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000159",
+      "topic": "two strangers sharing an umbrella",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The Awning",
+      "poem": "Two strangers pause beneath the canvas\u2014rain\ntaps morse code on the nylon dome between them.\nHer shoulder slopes away, his briefcase leans\nagainst wet pavement. Water streams\nfrom the umbrella's edge like a beaded curtain.\nHe smells of wet wool. She of jasmine soap.\nNeither speaks. The street empties. Taxis blur\ninto yellow smears. Her hair drips at the temple\u2014\na single drop rolls down her collarbone,\ndisappears into shadow. He watches the rain\nfind its own rivers across the dark street,\nthe umbrella's shadow a perfect circle\nbeneath their feet, a small roofless room.\nWhen the downpour softens to mist,\nshe steps sideways into the thinning gray.\nHe doesn't lower the umbrella.\nDoesn't call after her. Just holds the canvas\nover the space where she stood,\nwatching the rain begin to fill it,\npooling in the fabric's small collapse\u2014\na hand-shaped darkness gathering there,\nthe shape of what they briefly held between them.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000493",
+      "topic": "a greenhouse in late autumn",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the One Who Left Before the Glass Frosted",
+      "poem": "Dear\u2014I came to the greenhouse this morning\nand the tomato vines had collapsed into themselves,\ntheir leaves the color of rust, of old pennies.\nThe basil you planted in March has gone woody,\nbitter on the tongue. The heater ticks\nlike a failing heart. Outside, the maples\nhave shed everything but their skeleton work,\nbut in here the air is still thick, still green-gold,\nstill holding the ghost of summer's wet heat.\n\nI've been watering the cilantro alone.\nThe spider mites have won their small wars.\nThere's a crack in the eastern panel\u2014\nyou'd notice it before I did, would have\nalready mixed the silicone. I let it be.\n\nThe orchids you wouldn't touch are blooming anyway,\nthose pale throats opening to steam and shadow.\nI found your gloves behind the clay pots,\nthe leather stiff, the fingers curled\nas if still holding something.\n\nI'm thinking of letting it go cold.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000577",
+      "topic": "a bicycle chained to a tree for years",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Rusted Schwinn",
+      "poem": "O bicycle of peeling red paint and seized gears,\nyour tires have forgotten the kiss of air,\ncollapsed into themselves like deflated lungs.\nThe chain that binds you to the oak has become\nyour truer skeleton than the one beneath,\nboth metal equally oxidized, equally patient.\n\nHow the bark has grown around your handlebars\u2014\nthe tree reclaiming what it once simply stood beside,\nrings accumulating their private record\nwhile you accumulate nothing but the rain's salts,\nthe dust of seasons, the spider's architecture\nspun between your spokes like a second wheel.\n\nThe seat, cracked leather splitting into continents,\nholds the shape of a rider who will never return.\nYet you remain, faithful to your abandonment,\nteaching the neighborhood children that even motion\ncan rust into stillness, can become\na monument to the moment someone stopped pedaling.\n\nThe squirrels use your frame as a thoroughfare.\nBirds nest in the bell that will never ring.\nYou are no longer a thing to ride\nbut a thing to read\u2014a text written in corrosion,\nin the language of staying when staying\nis the only direction left.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000553",
+      "topic": "a map with one town circled",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "The Circle You Never Returned To",
+      "poem": "Dear Thomas,\n\nI found the map in your desk, creased at the fold,\nMillbrook circled in red pen, the ink gone rust-brown.\nThe circle overlaps the town square where the bakery stands,\nwhere you bought those cardamom rolls every Thursday.\nI've been trying to read what you meant by this marking\u2014\nwas it a destination, or a place you were fleeing?\nThe compass rose in the corner points every direction at once.\nYour handwriting trembles at the edge of town,\ntrails off into the white space of unmapped counties.\nI've driven past Millbrook twice since you disappeared.\nThe bakery is closed now, windows papered over.\nA real estate sign leans against the brick.\nI carry your map in my glove compartment,\nthat small red circle like a drop of blood on linen,\nand I don't know if I'm meant to go there or stay away.\nIf you wanted me to find you, you left only this:\na town, a color, a question drawn in ballpoint pen.\nI'm still deciding what the circle means.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000935",
+      "topic": "a barber sweeping hair after closing",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Sweeper's Work",
+      "poem": "The shop smells of talc and the ghost of cologne.\nHe pushes the broom through copper and silver,\neach stroke gathering the day's small deaths\u2014\nhair that fell from temple and nape,\nfrom the undercut of a banker, the fade\nof a boy who needed to look older.\n\nThe bristles whisper against linoleum worn\nto a dull sheen by forty years of standing.\nA curl from this morning catches the light,\nstill holding the shape of a head.\nHe sweeps it toward the pan,\nthe same pan, the same broom.\n\nOutside, the streetlamp flickers on.\nHis reflection in the darkened mirror\nshows a man who knows the weight of small things,\nwho understands that hair keeps falling\nwhether we watch or not,\nthat dust settles in the spaces we leave behind.\n\nHe empties the pan into the trash,\ncloses the register with its satisfying click,\nand locks the door from inside,\nthe keys cold in his palm\nas he flicks the final switch\nand steps into the street where no one is waiting.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000548",
+      "topic": "a map with one town circled",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Circled Town",
+      "poem": "A ballpoint pen, its blue ink dried to something\nbetween memory and rust, marks the spot\u2014\none town among hundreds of identical towns,\ntheir names printed in fonts so small\nthey blur into a single murmur.\nThe map is creased where it was folded\nin a glove compartment for years,\nthe paper soft as old linen now,\nthreatening to tear at the valleys.\n\nI trace my finger along the red circle,\ndrawn by someone else's hand,\nsomeone standing in a different room\non a different afternoon, certain\nof something I cannot know.\nThe town has a population of 3,247\u2014\nor it did, in whatever year this map was made.\nNow it could be dust. It could be thriving.\nIt could be exactly as it was, frozen\nin the moment before the circle was drawn.\n\nBut what strikes me is the deliberation\u2014\nnot a checkmark, not an arrow pointing,\nbut a full rotation, a complete return\nto the starting point. A gesture of enclosure.\nA way of saying: this matters.\nThis small gathering of streets and steeples\nis where something was supposed to happen,\nor did happen, or will happen\nin the time before maps become obsolete\nand all circled places are forgotten.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000179",
+      "topic": "a garden after everyone has moved away",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "Inventory of Abandonment",
+      "poem": "The tomatoes have split their skins like overstuffed letters no one will read.\nThe stake that held the clematis rusts into a question mark.\nThe birdbath holds brown water where a wasp drowns daily, replaced by another.\nThe clothesline sags with its last argument\u2014a clothespin shaped like a wooden bird.\nThe border of violas has gone leggy and desperate, their faces turned inward.\nThe brick pathway cracks where tree roots push through like fists.\nThe garden hose coils on itself, a green snake that has forgotten its purpose.\nThe fence pickets lean at angles that suggest exhaustion.\nThe wheelbarrow fills with rain, with leaves, with the small bodies of beetles.\nThe arbor that held morning glories now holds only the memory of blue.\nThe soil where carrots grew is hard as teeth.\nThe stone Buddha's eyes look down at nothing, his smile worn smooth as a river rock.\nThe hedge has grown into a wall, into a cage, into the shape of grief itself.\nThe last rose opens its face to no one, each petal a goodbye someone forgot to say.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000222",
+      "topic": "a cracked teacup on a windowsill",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Cup Speaks",
+      "poem": "I split the summer my daughter left for California,\na hairline fracture along my rim where the kettle's spout\ncaught me wrong\u2014or right, depending on who's counting.\nTwenty years I held Earl Grey without complaint,\nthe bone china thin enough to see your thumb through,\ngold leaf still visible though the dishwasher ate most of it.\nNow I sit here on the sill between the geranium and the rain,\nand every morning when the light comes sideways,\nyou can see straight through the crack into the hollow place,\nthe emptiness that was always there but sealed.\nThe cat knocked me over last Tuesday\u2014didn't break further,\njust shifted slightly, a small adjustment in my geometry.\nSometimes I catch myself in the mirror of the window,\nand I'm not sure what's more broken: the cup or the room behind it,\nor the woman who leaves me here deliberately,\nwho could glue me back together but chooses instead\nto watch how I hold water still, imperfectly,\nhow the light splits along my weakness\nand makes something almost beautiful from the damage.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000139",
+      "topic": "a satellite burning up over the ocean",
+      "form": "prose poem with poetic compression",
+      "title": "Reentry",
+      "poem": "The satellite's aluminum skin splits like a pomegranate at sixty thousand feet, seeds of fire scattering across the Atlantic's dark face. Below, phosphorescence blooms in the black water\u2014bioluminescent plankton startled by the shower of light, mistaking the debris for stars fallen through the ocean's ceiling. A circuit board, still warm, hisses into foam. The radio telescope on the Irish coast catches the final transmission: not a signal but a scream of friction, silicon burning at twenty times the speed of sound, a creature made of mathematics and human longing dissolving into its component elements. By dawn, the sea has swallowed everything except the sound\u2014which continues traveling outward through the water, a ripple of static that will reach the continental shelf before fading into the planet's older music, the groaning of tectonic plates that will, eventually, bear away even the memory of this bright, brief violence.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000068",
+      "topic": "a lighthouse during a power outage",
+      "form": "meditative poem with a turn near the end",
+      "title": "Vigil Without Current",
+      "poem": "The light that swept the granite shelf for ninety years\ngoes dark at 11:47 PM, mid-rotation\u2014\na stopped hand on a vast clock face.\nThe keeper climbs the iron stairs anyway,\nhis flashlight beam a thin mercy\ncutting through the salt-thick fog.\n\nBelow, the buoys clang their aluminum grief.\nA fishing boat cuts its engine, drifts, listens\nfor the rhythm that should be there, the mechanical god\nthat promised not to blink.\n\nHe reaches the lantern room, touches\nthe cold lens\u2014a perfect eye sealed shut\u2014\nand thinks of his mother's final night,\nhow the machines faltered one by one,\nhow silence flooded in like this fog,\nhow he kept speaking into it anyway.\n\nThen he remembers: the moon,\nthat older light, still patient above the clouds,\nstill teaching the water its own silver turning.\n\nHe leaves his flashlight burning at the rail,\na vigil small enough to hold in one hand,\nand descends to wait with the fog,\nwith whatever the night knows without knowing.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_000898",
+      "topic": "a beekeeper removing a hive from a church wall",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the Rector Who Called",
+      "poem": "Dear Father, I came at dawn with my smoker,\na tin can breathing apple wood and burlap.\nThe hive hummed in the bell tower's shadow,\ntwenty thousand wings vibrating the limestone,\ntheir hexagons pressed into the mortar\nlike prayers thumbed into wax.\n\nI wore my veil, my gloves thick as a surgeon's,\nand climbed where you cannot follow anymore\u2014\nyour knees, you said, your knees and the memory\nof incense making your eyes water.\n\nThe queen was deep in the darkest comb,\nher abdomen swollen with June, with the future.\nI cut the attachment with a serrated knife,\nfelt the colony's fury rise against my ribs,\nthree stings finding the gap at my wrist,\nhot and urgent as small accusations.\n\nBut I brought them down alive, Father\u2014\nall of them, in the white wooden box\nthat smells of beeswax and my grandfather's hands.\nThey're three miles north now, in an orchard,\ndrawing new geometry on clean frames,\nbuilding temples they'll never leave.\n\nThe wall is bare. You can see the stone again.\nI thought you'd want to know\nthey didn't die.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001050",
+      "topic": "a crane lifting glass above the city",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Crane at Dawn",
+      "poem": "The cable screams against the dawn,\na yellow arm bent back like prayer,\nhoisting panels of borosilicate and fear\nabove the sleeping avenues below.\nThe glass catches first light like a blade,\nrefracts it into fragments\u2014\nsomeone's kitchen window, someone's office,\nsomeone's last glimpse of sky before the walls go up.\n\nThe operator in his cab, three hundred feet above\nthe corner of Fifth and Morrison, doesn't look down.\nHis gloved hands know the weight of what he's lifting\u2014\ntwo tons of transparency, worth more than the cars\nstill idling at red lights, more than the bodega\nthat will vanish when they finish the tower.\n\nThe pane swings in the wind, a pendulum,\na sheet of bright nothing between earth and heaven.\nBelow, a woman stops on the sidewalk,\ncoffee cooling in her paper cup,\nwatching her city become something else,\nsomething clean, something she won't recognize\nwhen she walks these streets in autumn.\n\nThe crane operator pulls the lever slow and steady.\nThe glass rises. The city shrinks.\nLight refracts through light, over and over,\na multiplication of reflection,\nuntil even the crane itself dissolves\ninto the shine of what it's building.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000808",
+      "topic": "a pianist playing for a silent film",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the Projectionist",
+      "poem": "Dear absent friend, you thread the film through spools\nwhile I sit here before these ivory keys,\nmy fingers already forgetting the feel\nof your coat sleeve. On screen, a woman's mouth\nopens in what might be rage or rapture\u2014\nI cannot tell, so I play both: minor thirds\nthat bleed into major sevenths, the pedal\nsustaining what should die. The arc lamp hisses.\nHer silent scream requires my Debussy,\nmy Scriabin, the way my left hand trembles\nat low C like a fist unclenching underwater.\nYou once said music was what happens\nbetween the notes. Well, between her wordless\nanguish and my tremolo, between\nthe sprocket-clack and the audience's held breath,\nI am composing you. Your absence sits\nin the empty orchestra pit, conducting.\nWhen the reel burns through its final frames,\nwhen the leader runs blank and white,\nmy hands will keep moving, playing nothing,\nstill trying to fill the silence you left behind.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001013",
+      "topic": "a dry fountain in a public square",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Basin Remembers",
+      "poem": "The fountain holds its breath in the shape of a scallop shell,\nlimestone lips cracked like old glaze where water once sang.\nA cigarette butt floats in the shallow depression,\nsilver paper catches light that should have danced on ripples.\nThe cherub's nose has darkened to the color of old pennies,\nhis stone eyes looking down at nothing, at everything.\n\nPigeons scatter from the rim\u2014they know this thirst,\nthis architecture of absence. A child asks why there's no water,\nand the mother says simply: broken, moving on.\nBut the fountain isn't broken. It's become a mirror\nfor what we've learned to live without, a concrete memory\nof when we believed things should flow endlessly,\nshould catch the light and throw it back transformed.\n\nNow I see it differently: the dryness itself is the answer,\nthe way moss creeps green along the seams where stone meets stone,\nthe way roots have begun their patient work below,\nthe way silence can be louder than any spray of water\u2014\nthis too is a fountain, pouring forth its drought,\nteaching us to read what's written in the cracks.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 16,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000186",
+      "topic": "a phone booth in a desert town",
+      "form": "imagist poem focused on concrete details",
+      "title": "Desert Telephone",
+      "poem": "The booth's aluminum skin peels like sunburned shoulders.\nInside, the handset smells of old pennies and spit.\nA scorpion's shed skin curls in the coin slot.\nThe dial tone hums\u2014thin, metallic, almost insect.\n\nThrough the glass: a pickup truck rusted the color of dried blood,\npaloverdes casting skeletal shadows across the cracked asphalt.\nSomeone scratched a phone number into the metal shelf\u2014\nthe digits half-erased by sand that blows through the seams.\n\nThe receiver is hot. The line goes dead after three rings.\nA tumble weed lodges against the booth's base,\nits thorns catching fragments of a Coca-Cola label,\nfaded letters spelling only: C...C...\n\nThe light inside flickers. A moth beats against the bulb.\nOutside, the thermometer reads 127 degrees.\nThe booth stands alone at the intersection of two state routes,\nwaiting for someone to step inside and speak into the dark.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 17,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000451",
+      "topic": "a clock that stopped during a storm",
+      "form": "free verse with crisp line breaks",
+      "title": "The Minute the Lightning Entered",
+      "poem": "The clock face went white first,\nthen the hands fell backward like startled birds.\n4:47 became a wound\nthat wouldn't close\u2014\nthe second hand frozen mid-tick,\ntrembling against the 9.\n\nOutside, the storm was still eating sky.\nRain hammered the window like fists in a locked room.\nBut inside the clock,\ntime had become a taxidermied thing,\nwings spread, forever mid-flight.\n\nThe battery was fine.\nThe mechanism intact.\nYet something in that bright\nelectric moment had rewired the hours,\ntaught them to stop\nat the exact second the power surged through\nlike a struck match through paper.\n\nNow the clock hangs there,\na museum of itself,\npointing always toward that\nimpossible afternoon\nwhen the storm decided\nit didn't believe in time anymore\u2014\nwhen lightning wrote its signature\nacross the dial\nand proved it.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 18,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000817",
+      "topic": "a rooftop garden above traffic",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Clay Pot",
+      "poem": "O terracotta vessel, cracked at the rim,\nyour rust-stained drainage hole weeping\ninto the aluminum pan below\u2014\nI praise your honest thirst,\nthe way you cup the tomato plant's roots\nwhile sirens wail twenty stories down,\nwhile delivery trucks honk their metal songs\ninto the canyon of Fifth Avenue.\n\nYou don't pretend to be marble or ceramic.\nYour surface holds the fingerprints\nof the woman who planted basil here,\nwho comes weekends with her watering can,\nleaving crescents of wet clay on her palms.\n\nThe pigeon that landed on your shoulder this morning\u2014\nit didn't care about the view.\nIt saw only refuge, a place to shake its iridescent neck\nbefore the wind pushed it back toward the ledge.\n\nYou are ordinary as a breath,\nas necessary as the soil packed inside you,\ndark as the space between skyscrapers,\nand when the August sun hits your western face,\nyou grow so hot that touching you\nis like touching something alive.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 19,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000427",
+      "topic": "a field where a house used to stand",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Foundation Stone",
+      "poem": "You lie here like a broken tooth,\nconcrete lip refusing the grass its complete dominion,\nrough-skinned and rain-darkened,\nstill holding the ghost-weight of joists,\nthe phantom load of a family's accumulated\naluminum pots, rubber boots, the daughter's\nfirst loose tooth dropped in a kitchen drawer.\n\nYou remember plumb lines and level-heads,\nthe mason's trowel scraping you smooth,\nand now the beetles nest in your cracks,\nthose small architects claiming what the humans\nabandoned. Milkweed grows through your seams\nin defiant pink profusion. You are a threshold\nto nothing, a threshold to everything\u2014\nthe field's honest altar, its one true monument.\n\nThe rain pools in your depression\nand becomes a mirror where the hawk sees itself\nbefore diving. Children will stub their toes\non you in the high grass. You will outlast\nthe memory of the house, the names\nof those who lived here, the arguments\nthat echoed in rooms now returned to light.\n\nFaithful stone. Truthful scar.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 20,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000587",
+      "topic": "a fisherman mending a net at dawn",
+      "form": "short lyric poem",
+      "title": "Knots Before Light",
+      "poem": "The net spreads across his knees like a dark constellation,\neach hole a star he must stitch closed.\nHis fingers move through the mesh\u2014\ncallused, certain as a blind man reading braille.\nThe twine is wet salt-stiff, resists him,\nthen yields to the bone needle's patient pierce.\nAround him, the harbor holds its breath:\nwater the color of old pewter,\ngulls still bundled on their pilings.\nHe ties a figure-eight knot, pulls it tight\u2014\nthe way his father's father did,\nthe way the fish know nothing of.\nThe net grows whole beneath his hands,\neach repair a small rebellion\nagainst the ocean's appetite.\nWhen he stands, the first light touches the water\nand the mended net becomes a map\nof everything he's saved and everything\nhe's let slip through.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

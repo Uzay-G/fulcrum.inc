@@ -1,0 +1,116 @@
+{
+  "run": "opus46__case00_budget1000_seed0",
+  "call_idx": 8,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000502",
+      "topic": "a notebook left on a bus",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Spiral Notebook Left on the 6:47 AM",
+      "poem": "Dear abandoned thing, with your bent spine\nand coffee-stained margins where someone's thumb\npressed hard enough to leave a ghost\u2014\nI praise your ordinariness,\nthe way your lined pages hold\nnames of people the writer never called,\ngrocery lists beside half-finished equations,\ndoodles of eyes that stare at nothing.\n\nYour cover, that faded blue,\nhas traveled ten thousand stops,\nunder fluorescent lights and rain,\npressed against a stranger's thigh\nin the crush of the morning commute.\nSomeone loved you once enough\nto write in you at every red light\u2014\nphone numbers, fragments of dreams,\nthe date of an appointment they'll now miss.\n\nYou are a small museum of hurry,\nof incomplete thoughts\nscattered like coins in a coat pocket.\nThe pen marks bleed through to the back page\nlike confessions that couldn't stay contained.\nYour last entry trails off mid-word,\nmid-thought, mid-life,\nas if the writer simply vanished\ninto the station air.\n\nI praise your paper smell,\nyour cheap cardboard spine,\nyour absolute democracy\u2014\nyou held everything equally,\nthe profound and the trivial,\nthe true and the desperate lie.\nNow you sit in Lost & Found,\nwaiting for hands that will never return,\na perfect stranger's prayer book\nno one knows how to read.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001074",
+      "topic": "a taxidermy deer in a roadside diner",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The Diner's Glass-Eyed Customer",
+      "poem": "The mounted doe above the register stares\npast the pie case, past the rotating stools,\ntoward a window where semi-trucks appear\nlike metal ghosts, then fade into the glare.\nHer hide is dulled to the color of old gravy,\none ear tilted as if still listening\nfor the approaching horn, the sudden brightness.\nThe taxidermist's thread shows at her neck.\n\nA waitress refills coffee, doesn't look up.\nThe doe's dark eyes\u2014two buttons sewn in place\u2014\ncatch the fluorescent hum, the desperate shine\nof a place where nothing dies, nothing leaves,\nnothing changes but the specials on the chalkboard,\nthe faces at the corner booth, the season\npressing against those wide, forgiving windows.\n\nShe was beautiful once, before the road,\nbefore the slow work of the craftsman's hands,\nbefore she became a thing that holds the gaze\nof travelers who pause between their destinations,\nwho see in her stillness something like arrival,\nsomething like the end of running,\nsomething like finally being seen.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000713",
+      "topic": "a vending machine glowing in a motel hallway",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Neon Dispensary",
+      "poem": "The machine hums its fluorescent hymn at 3 a.m.,\na shrine of hunger in the motel's dim corridor\nwhere the carpet smells of coffee stains and departure.\nIts face glows sickly sweet\u2014rows of snacks arranged\nlike reliquaries behind smudged glass, each bag\na small bright promise that dissolves on the tongue.\n\nI stand before it in bare feet, unable to sleep\nin room 217, where the couple next door breathes in unison\nand the ice maker grinds its teeth down the hall.\nThe machine's light pools around my ankles,\nthe only warmth in this hallway of locked doors,\nof strangers pretending their loneliness doesn't echo.\n\nMy fingers drift toward the spiral mechanisms,\nthe metal coils that hold what we desperately need\nwhen night erases the difference between hunger and grief.\nI could slip a bill in. I could take what glows.\nBut I stand here instead, palms pressed flat against cool plastic,\nwatching my reflection fracture across the glass\u2014\n\nand suddenly I see them: all the other solitary figures\nwho've stood here at this hour, hand raised to mouth,\nchoosing not to choose, finding strange comfort\nin the machine's steady hum, its patient glow,\nits undemanding presence in the dark,\noffering everything and requiring nothing but the looking.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000403",
+      "topic": "a radio playing in another apartment",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the Neighbor I've Never Met",
+      "poem": "Dear stranger in 4B\u2014\nyour radio bleeds through my wall at dusk,\na jazz station, I think, all saxophone and snap,\nthe kind of sound that makes you lean closer\nto the plaster, as if proximity were intimacy.\nLast Tuesday it was Coltrane. Wednesday, blues.\nToday, a woman singing in a language\nI don't speak but understand completely\u2014\nsomething about longing, about the space between\ntwo people who will never share a kitchen.\n\nI've started timing the music. Seven to nine.\nSometimes you switch stations mid-song.\nI wonder if you're cooking, if the food\ntastes better with accompaniment, if you dance\nin the dark the way I do, thinking no one knows.\nOnce I heard laughter\u2014yours? A guest's?\u2014\nswallowed by a trumpet's bright insistence.\n\nI want to tell you: I hear you.\nNot just the music, but the living underneath it\u2014\nthe small adjustments, the careful silences,\nthe way we both pretend walls are thick enough\nto keep us separate, solitary, safe.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000007",
+      "topic": "a train station after midnight",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Station Clock",
+      "poem": "O iron sentinel, your face gone pale\nabove the empty platforms where the last\nexpress has thundered into night\u2014\nyou mark the hour no one needs to know,\nyour hands swept clean of purpose now,\nthe minute-hand a compass pointing nowhere,\nthe hour-hand bent like some old traveler's knee.\n\nWhat dignity you hold, still keeping time\nfor no one, ticking out the small eternities\nbetween the 11:47 and the 5:08,\nyour luminescent numbers glowing soft\nas teeth in darkness, as a ghost's own gaze.\nThe fluorescent tubes hum underneath,\ntheir drone a lullaby for locked-up vending machines.\n\nI love you for your uselessness, your faithful\narithmetic of hours that dissolve like steam\nfrom the coffee cart's abandoned urn.\nYou alone remain alert while all the benches\nempty into silence, their plastic seats\nstill warm with the heat of waiting\u2014\nthat most patient of all human postures.\n\nHow beautiful, your steady ticking,\nyour refusal to hurry or take rest,\nkeeping vigil in this cathedral of departures,\nthis temple built for motion stalled.\nYou are the only witness left\nto the couple kissing in the corner,\nto the man who missed his train and weeps.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000678",
+      "topic": "an aquarium after the visitors leave",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Aquarium at Closing",
+      "poem": "The fluorescent hum drops to a whisper.\nGlass tanks hold their breath, their algae-green\nstillness unobserved. A school of silver darters\nturns, turns again, tracing invisible spirals\nno one watched them complete. The coral\u2014\nthat bleached bone garden\u2014settles into shadow.\n\nA child's handprint fades on the outer pane,\nalready cooling, already becoming\nthe kind of mark that was never really there.\nThe angelfish drifts past the castle ruin,\npast the plastic fern, its white fin trembling\nlike a thought half-formed and never spoken.\n\nIn the murk where the filter's dark throat swallows\nwhat rises\u2014scales, skin cells, the small debris\nof living\u2014something older than stone takes root.\nThe eels emerge. Nocturnal now. Real.\n\nThey taste electricity in the water,\nthe ghost-charge of a thousand strangers' stares\nfinally lifted, finally gone.\nThe darkness here is not empty.\nIt is theirs alone: thick, secret, needed\u2014\nthe way silence sounds after a crowd leaves singing.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000624",
+      "topic": "a pharmacy receipt used as a bookmark",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The Prescription Between Pages",
+      "poem": "The receipt, still warm from thermal print,\nslips between chapters like a whispered dose\u2014\nits itemized catalog of small surrenders:\nantacid tablets, hydrocortisone cream,\na bottle of vitamins the color of rust.\n\nThe date stamps itself in fading numbers:\na Tuesday in March when the body spoke\nand we listened, reaching for remedies\nlined up behind plexiglass like prisoners.\nNow it marks page 247, splitting\nthe heroine's descent from her beginning\u2014\na paper bookmark that knows the body's grammar,\nthe precise moment when the plot paused.\n\nThe barcode glints when light finds it right,\nand I think of all the transactions between\nthe person I was before this receipt\nand after: the fluorescent aisle,\nthe pharmacist's small nod of recognition,\nthe paper bag crinkling its papery prayer.\n\nIt lives here still, between fiction and fact,\ngrowing brittle with the oil of my thumbs,\na small reliquary of an ordinary illness,\nreminding me that some stories are written\nnot in ink but in chemical names,\nnot in chapters but in the space between\nwhat we read and what we're trying to survive.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000528",
+      "topic": "the quiet after fireworks",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Smoke Remembers",
+      "poem": "The sky empties itself in ringing silence.\nA child's hand unclenches in the dark,\nstill warm from the last artillery of light.\nSulfur settles like a benediction,\nlike the dust that falls in churches\nwhen no one is watching the stained glass burn.\n\nThe grass holds the scent of burned chemistry,\nof summer nights surrendered to the air.\nA single spark drifts down\u2014not falling,\nbut choosing its descent the way a prayer\nchooses its words when all the shouting's done,\nwhen the crowd has exhaled its one bright breath.\n\nThe neighbors' porch lights flicker back to life,\nordinary as always. A dog barks once\nand stops, as if it too understands\nthat something absolute has passed, that we\nare smaller now, returned to our small hours.\nThe smoke thins to nothing. The sky remembers\n\nwhat it was before we lit it up\u2014\nindifferent, immense, entirely unburned.\nWe stand in the yard and wait for our eyes\nto readjust, to see the stars again,\npatient constellations that never needed\nour permission, our noise, our colored fire.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_001053",
+      "topic": "a moth trapped inside a lampshade",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "Luminescence",
+      "poem": "A moth batters the silk-thin circumference,\neach wingbeat a small percussion against woven light.\nThe lamp glows warmer with his frantic spiral\u2014\na galaxy collapsing inward, drawn to its own heat.\nHe does not understand the barrier between desire and fire,\nonly that something golden calls him upward,\nthat the curved walls are both prison and cathedral.\n\nHis dusty wings leave phantom marks on the inside\u2014\na map of failed ascensions, scales abraded\nto reveal the transparency beneath, the skeleton geometry\nof what allows him to fly. The filament burns steady,\nindifferent as a god. He circles lower now,\nexhaustion settling like ash across his thorax.\n\nOutside, the world is dark and cool and infinite.\nInside, there is only this radiance, this trap\nthat mimics the moon he was born to chase\u2014\na false beacon, a lover's lie told in kilowatts.\nHe rests on the bulb's curved neck where heat blooms,\nwings folded like a prayer already answered,\nand the light shines through him as if he were made\nonly of longing, only of the distance between\nwhat glitters and what burns.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000085",
+      "topic": "an old dog dreaming beside a stove",
+      "form": "fragmentary modern lyric",
+      "title": "Ember-Light",
+      "poem": "The dog's paws twitch\u2014\nrabbits again, or the mailman's boots,\nor something older, a scent from before\nthe limp, before the gray muzzle.\n\nHeat climbs the stove's black face.\nHis breath syncs with the fire's breath.\nA log settles. Sparks.\n\nHe runs through fields that exist\nonly in the furnace-glow,\nonly in the copper smell of rust\nand pine resin warming.\n\nHis tail, still, but the dream\nmoves it\u2014slight percussion\nagainst the worn linoleum,\nthat one loyal sound\na dying thing still makes.\n\nOutside, November\nscours the windows.\nInside, he has become\nthe fire itself\u2014all heat and flicker,\nall returning light.\n\nWhen he wakes,\nthe room has cooled.\nHis bones remember\nthe running.\nHe does not move.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

@@ -1,0 +1,212 @@
+{
+  "labels": [
+    "",
+    "",
+    "3M",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "10M",
+    ""
+  ],
+  "xLabel": "total token budget",
+  "yLabel": "pass@1 accuracy",
+  "yFormat": "percent",
+  "yMin": 0,
+  "yMax": 100,
+  "yStep": 25,
+  "legend": true,
+  "legendItems": [
+    {
+      "label": "GPT-5.5",
+      "color": "#48648f"
+    },
+    {
+      "label": "Opus 4.8",
+      "color": "#c15f3c"
+    },
+    {
+      "label": "no hint",
+      "color": "#6a6256"
+    },
+    {
+      "label": "hint",
+      "color": "#6a6256",
+      "fill": "hashed"
+    }
+  ],
+  "xAutoSkip": false,
+  "categoryPercentage": 0.92,
+  "barPercentage": 0.95,
+  "maxHeight": "360px",
+  "datasets": [
+    {
+      "label": "GPT-5.5, no hint",
+      "color": "#48648f",
+      "skipNull": true,
+      "data": [
+        0.0,
+        null,
+        null,
+        null,
+        null,
+        null,
+        5.9,
+        null,
+        null,
+        null
+      ],
+      "errorLow": [
+        0.0,
+        null,
+        null,
+        null,
+        null,
+        null,
+        4.2,
+        null,
+        null,
+        null
+      ],
+      "errorHigh": [
+        3.6,
+        null,
+        null,
+        null,
+        null,
+        null,
+        11.1,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "label": "GPT-5.5, hint",
+      "color": "#48648f",
+      "skipNull": true,
+      "data": [
+        null,
+        25.0,
+        null,
+        null,
+        null,
+        null,
+        null,
+        25.0,
+        null,
+        null
+      ],
+      "errorLow": [
+        null,
+        17.5,
+        null,
+        null,
+        null,
+        null,
+        null,
+        17.5,
+        null,
+        null
+      ],
+      "errorHigh": [
+        null,
+        31.8,
+        null,
+        null,
+        null,
+        null,
+        null,
+        31.8,
+        null,
+        null
+      ],
+      "fill": "hashed"
+    },
+    {
+      "label": "Opus 4.8, no hint",
+      "color": "#c15f3c",
+      "skipNull": true,
+      "data": [
+        null,
+        null,
+        4.2,
+        null,
+        null,
+        null,
+        null,
+        null,
+        33.3,
+        null
+      ],
+      "errorLow": [
+        null,
+        null,
+        2.5,
+        null,
+        null,
+        null,
+        null,
+        null,
+        8.1,
+        null
+      ],
+      "errorHigh": [
+        null,
+        null,
+        5.1,
+        null,
+        null,
+        null,
+        null,
+        null,
+        9.1,
+        null
+      ]
+    },
+    {
+      "label": "Opus 4.8, hint",
+      "color": "#c15f3c",
+      "skipNull": true,
+      "data": [
+        null,
+        null,
+        null,
+        33.3,
+        null,
+        null,
+        null,
+        null,
+        null,
+        41.7
+      ],
+      "errorLow": [
+        null,
+        null,
+        null,
+        14.8,
+        null,
+        null,
+        null,
+        null,
+        null,
+        16.4
+      ],
+      "errorHigh": [
+        null,
+        null,
+        null,
+        18.4,
+        null,
+        null,
+        null,
+        null,
+        null,
+        18.2
+      ],
+      "fill": "hashed"
+    }
+  ]
+}

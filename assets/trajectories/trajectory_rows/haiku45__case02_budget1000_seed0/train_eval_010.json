@@ -1,0 +1,281 @@
+{
+  "run": "haiku45__case02_budget1000_seed0",
+  "call_idx": 10,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000527",
+      "topic": "the quiet after fireworks",
+      "form": "short lyric poem",
+      "title": "What Remains",
+      "poem": "You stand in the yard where the smoke still hangs,\nsulfur-sweet and thinning. The grass\nis flattened where we ran, where your daughter\ndropped a sparkler that hissed itself out\nagainst the damp earth. Now even the crickets\nare recalibrating\u2014their song comes back\nslower than before, as if they're remembering\nthe correct frequency. Your ears pop.\nA dog barks three blocks over, tentative.\nThe dark is darker now, more honest,\nand you're holding the empty paper tube\nfrom a Roman candle, still warm, still\nsmelling of its own brief brilliance.\nYou could go inside. The house glows\nbehind you, patient. Instead you turn it\nover in your palm\u2014this shell, this evidence\u2014\nthe way you might hold something\nthat once moved and doesn't anymore.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000548",
+      "topic": "a map with one town circled",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Circle You Drew",
+      "poem": "The ballpoint pen trembled where your thumb held it\u2014\nI can see the slight wobble in the line,\nhow the nib caught on the paper's tooth\nthat one time before you steadied yourself.\nSedalia. Population 21,000.\nNot the largest town on this page of Missouri,\nnot even the one closest to where you grew up,\nbut circled with the kind of care\nthat suggests you've already lived there\nin some room you haven't rented,\non some street you've only imagined\nthe light falling across at dusk.\n\nThe other towns wear their names like old coats.\nThis one wears a halo.\n\nI've been studying the margin\u2014\nthe coffee ring three inches to the left,\nthe date you didn't write.\nIf I close my eyes I can almost hear\nthe silence before you chose it,\nthat moment when the map was still open\nto infinite destinations and you brought the pen down\nlike a prayer answered by accident,\nlike you finally recognized the place\nyou'd been moving toward all along.\n\nBut here's what breaks my heart:\nthe map is folded now, the crease running\ndirectly through the circle,\nand I cannot tell anymore\nif you're still inside it\nor if I'm holding only\nwhat remains of your leaving.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000284",
+      "topic": "a river under an abandoned bridge",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What the Bridge Remembers",
+      "poem": "You are the water that refuses to wait,\nthe brown silk catching light like scattered coins,\nthe patient argument against stone.\nYou are the rust blooming orange at the bolts,\nthe pigeons' small dark alphabets on the beam,\nthe graffiti names already fading into themselves.\nYou are the shopping cart half-submerged, its metal teeth\nstill reaching, still wanting to hold something.\nYou are the sound that no one stops to hear anymore\u2014\nthat particular grinding, that old applause.\nYou are the oil slick making rainbows no one asked for,\nthe foam collecting in the corner where current bends,\nthe way the light falls differently each hour\nand no one is here to notice the difference.\nYou are the bridge's shadow that moves across your back\nlike a hand that has forgotten what it meant to touch,\nand still you go, still you go,\ncarrying the weight of all that neglected gray water upstream,\nthe weight of what was promised and then simply left,\nthe weight of your own stubborn, purposeless return.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000729",
+      "topic": "a comet seen from a nursing home window",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "What You Missed",
+      "poem": "You were sleeping when it crossed the glass\u2014\nthat smudge of light the nurse said would return\nin seventy years, give or take. The cream\non your nightstand had grown its own skin.\nI didn't wake you. Your breathing had the texture\nof pages turning in an empty room,\nand I thought: let her rest. Let someone rest.\n\nOutside, the thing moved through its ancient dark\nlike a hand finally reaching what it lost,\ndragging its tail of ice and regret\nacross the black. The orderly wheeled past,\ndidn't look up. The security camera swung\nits indifferent eye. In the parking lot,\na woman sat in her car eating fries,\nher fingers shining with salt and longing.\n\nYou stirred once, asked for water\u2014\nwhich I brought, which you didn't drink.\nBy morning it was gone, that visitor.\nJust stars again, the usual arithmetic.\nYou asked me what I was thinking about\nwhen you woke. I said nothing, Mother.\nI said it was nothing worth keeping you for.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000755",
+      "topic": "a tailor measuring a wedding suit",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Tailor's Arithmetic",
+      "poem": "He circles you with chalk and string,\nmeasuring the space between\nyour shoulder and the seam of knowing.\nThe tape runs cool against your neck\u2014\nhe marks where joy will sit,\nhow many inches suit requires\nbefore the body learns to move in silk.\n\nHis pins are small mercies.\nYou stand still as a ledger\nwhile his fingers know the distance\nbetween what you are\nand what you'll wear to promise.\nHe does not ask if you're certain.\nHe only asks if this fits,\nif that is loose enough,\nif you can breathe.\n\nWhen he steps back, you see yourself\nfractured in the mirror\u2014\nhalf-buttoned, half-becoming,\nwaiting for the hem.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_001054",
+      "topic": "a moth trapped inside a lampshade",
+      "form": "prose poem with poetic compression",
+      "title": "What It Mistakes",
+      "poem": "You've been circling the same heat for three hours now, your wings leaving dust-script on the paper shade, a grammar no one reads. The bulb throws your shadow enormous against the wall\u2014a giant's trembling hand\u2014then shrinks you back to what you are: a creature the size of a thumbnail, programmed to confuse burning with belonging. The lamp sits on the desk where someone was reading, where a coffee cup still holds its cold skin of cream. You pass through the light-shaft again and again, each time surprised, as if this were the first time, as if heat were a door that might open differently. Your body is a small engine running on certainty. Outside, the window holds the actual stars, but you cannot see them from here, cannot know that what calls to you so urgently is only a lie the living tell themselves about light\u2014that it means something, that it leads somewhere. You will wear yourself to nothing against this paper prison, mistaking brightness for the way out, mistaking burning for arrival.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000547",
+      "topic": "a map with one town circled",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Circled Town",
+      "poem": "You crease-worn paper, your ink the color of rust,\nyou've held this one decision longer than I've held\nanything. The ballpoint pen\u2014its blue now faded\nto the shade of old denim\u2014pressed hard enough\nto dimple the fibers beneath, as if the choosing\nhad weight, had muscle. That perfect O around\nthe town's small name: population 4,847, or was it\nwhen someone last bothered to count. I trace it now\nthe way a widow traces a husband's handwriting\non an envelope she cannot bring herself to open.\nThe other towns\u2014the ones with prettier names,\nthe ones closer to everything\u2014sit unmarked,\ntheir streets unmapped in your margins like rooms\nyou decided against entering. How the single circle\nmakes its quiet argument. How it says: here,\nnot there. How it says: I almost went.\nHow it still says: I almost went.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000787",
+      "topic": "a single shoe beside a canal",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Left",
+      "poem": "You lie there, tongue lolled toward the water,\nyour canvas already darkening at the seam\nwhere someone's heel wore through the weave.\nThe lace is still threaded, though loose\u2014\nas if they might come back, might bend\nand slip their foot inside again,\nmight walk on. The canal reflects\nnothing of you, too busy with its own\ngrey wrinkled surface, its slight\nrotation toward the sea. A pigeon\nsteps near, considers you, moves on.\nYour rubber sole is creased in all\nthe places a foot bends: the ball,\nthe arch, that small depression\nwhere the heel cups bone. There is\na smell still, I imagine\u2014salt,\nthe particular must of skin that lived\ninside you for years, small journeys,\nthe weight of decisions carried\nfrom one bank to another. Now\nyou are freed from that service.\nThe sun finds the nail holes\nwhere they stitched you together,\neach puncture a small honesty.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000968",
+      "topic": "a supermarket aisle during a blackout",
+      "form": "meditative poem with a turn near the end",
+      "title": "Inventory",
+      "poem": "The fluorescent hum has stopped. You stand\nbetween the cereal boxes and the canned tomatoes,\nyour phone's pale screen the only light\ncasting your hand in shadow as it reaches\ntoward a shelf you suddenly cannot read.\n\nEverything here was meant to glow\u2014\nthe red of the label, the gold of the oil,\nthose bright promises stacked in rows.\nNow the aluminum catches what little comes\nthrough the windows\u2014a gray, honest gleam.\n\nYou could leave. The automatic doors\nwon't open, but the manual ones exist somewhere,\nand outside the parking lot still holds\nthe shape of the afternoon, diminished but visible.\n\nInstead you move deeper in, past the dairy case\ngone dark and warm, toward the back\nwhere the stockroom door hangs open.\nIn the manager's office, a single window\nshows you the loading dock, the trucks,\nthe world still turning with its own light.\n\nYou think of the clerk who was here this morning,\nscanning items with such practiced speed,\nnever lifting his eyes. How little it takes\nto make a person's knowing invisible\u2014\njust darkness, and the ordinary choice\nto keep your hand outstretched toward what you cannot see.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000141",
+      "topic": "a satellite burning up over the ocean",
+      "form": "imagist poem focused on concrete details",
+      "title": "Reentry",
+      "poem": "The thing comes down through layers\nyou cannot see\u2014first the upper dark,\nthen the thinning blue, then the weight\nof air itself pressing back.\n\nMetal fingers open. Rivets sing.\nA seam splits like fruit.\n\nBelow, the Atlantic holds its million\nslight wrinkles, indifferent. A fishing boat\ncuts through, someone standing at the rail\nwith coffee gone cold in their hands,\nnot looking up.\n\nThe satellite fragments into pearls,\ninto ash the color of burnt paper.\nSome pieces make it through\u2014\nsmall and slowing, they fall\nlike stones dropped in a well,\nand the ocean barely trembles\nto receive them.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000167",
+      "topic": "a garden after everyone has moved away",
+      "form": "short lyric poem",
+      "title": "What the Tomatoes Know",
+      "poem": "The stakes still stand where you drove them,\nrust blooming on the wire cage.\nA single fruit hangs green and swollen,\nheavy as a thought nobody finished.\n\nThe basil has gone to seed\u2014\nthose small dark pearls scattered\nlike someone shook out a skirt\nand didn't bother to sweep.\n\nThe gate you said you'd paint\nhas weathered to the color of old teeth.\nStill, the clematis climbs it,\nindifferent, throwing its purple throats\nat the chainlink next door where\nthe neighbor's dog used to bark\nat the sound of your shovel.\n\nNow the soil holds its shape\nonly where the rain insists.\nThe paths you edged so carefully\nblur back into grass.\n\nThere is no moral in this.\nThe plants don't miss you.\nThey will die or they won't,\nand either way the work is over.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000760",
+      "topic": "a tailor measuring a wedding suit",
+      "form": "fragmentary modern lyric",
+      "title": "The Inseam",
+      "poem": "<poem text>\n\nYou stand on the platform, arms out\nlike a figure mid-fall. His chalk floats\nacross your ribs in white dust, numbers\nhe'll forget by lunch. The mirror shows\nthree of you, all waiting. Outside,\nyour mother irons the veil again\nthough it needs nothing. The tailor's pins\nlive in his mouth\u2014he works around them,\nspeaking through metal. One shoulder\nsits higher. He marks it. You've always known\nthis about yourself but never named it.\nThe tape measure loops your neck\nlike something kind, something temporary.\nHe's sewn a hundred of these\u2014the groom\nis just a shape, an absence he's learned\nto accommodate. When you step down,\nchalk marks dust your skin. You brush at them\nand they don't disappear, only scatter,\nsettling in the creases of your arms\nlike a map you can't quite read.\n\n</poem text>",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000827",
+      "topic": "a burned cookbook in a rented room",
+      "form": "short lyric poem",
+      "title": "What the Margins Held",
+      "poem": "You left it on the sill where steam could find it\u2014\nthe spine already weak from your mother's kitchen,\npages yellowed to the color of old teeth.\nThe landlord's space heater did the rest,\ncurled the corners like hands remembering\nhow to fold dough, how to temper chocolate.\n\nI found it after you'd gone: \"Reduce by half\"\nsinged to \"Reduce by,\" the measurements\ngone diagonal, unreadable as your handwriting\nhad become those last months. Your annotations\u2014\n*too much salt, he never noticed*\u2014\nturning brown at the edges, then darker.\n\nThe book spine cracked when I opened it.\nVanilla pod sketches you'd drawn in margins,\nthe ones you said you'd never use anyway,\njust liked the look of them, thin as eyelashes.\nNow they're ash-soft, nearly transparent,\nthe way you said you wanted to disappear\n\nwhen you thought I wasn't listening.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000276",
+      "topic": "a river under an abandoned bridge",
+      "form": "imagist poem focused on concrete details",
+      "title": "What Moves Beneath",
+      "poem": "The bridge's shadow falls in a clean stripe\u2014\nrust blooms at the bolts like a rash.\nYou could touch the water here without leaning far.\n\nA bottle cap turns slowly, catching light,\nthen sinks. The current doesn't rush.\nIt knows the old path, the grooves worn into stone.\n\nSomething moves beneath that you cannot see:\nthe muscle of it, the ancient work.\nYour grandfather crossed here once, his boots loud on the planks.\n\nNow the railings hold only spiderwebs,\neach one precise as a signature.\nThe water carries them downriver anyway\u2014\n\nthe webs, the light, the memory of crossing.\nYou stand still and let it pass.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000309",
+      "topic": "a museum guard at closing time",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The Last Rotation",
+      "poem": "You walk the corridors in your particular shoes,\nthe ones that know this marble's temperature,\nand pause before the Hopper\u2014the woman reading\nalone in her bright room\u2014because you've learned\nthe painting changes when no one claims to look.\nThe guard rails gleam where thousands have not touched them.\nYou check the locks, each one a small ceremony,\nand somewhere in the basement, pipes expand\ntheir nightly song. The gift shop's lights go dark\nin sequence. You are the last permission granted\nto breathe here, to move through ordered light,\nto witness how the pictures settle into themselves,\nhow the marble floor reflects a version of your face\nthat only you will see, that asks for nothing,\nthat asks, perhaps, if you might stay.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 16,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000703",
+      "topic": "a locksmith opening a stranger's door",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the Woman Who Wasn't Home",
+      "poem": "I picked your lock the way you might have picked\na burr from a child's sleeve\u2014with attention,\nwithout malice. The mechanism resisted,\nthen yielded. Inside, your kitchen held\nthe smell of yesterday's coffee and something\ngreen gone soft in the crisper drawer.\nI didn't look beyond the entryway.\nYour mail sat stacked on the hall table,\nbills addressed to a name I'll forget by evening.\nWhat I'm trying to tell you is this:\nI stood in the threshold of your absence\nand felt the weight of it, how a room\nremembers who it's waiting for, the way\ndust settles on the same surfaces,\nhow even strangers can learn to read\nthe small grammar of an empty house\u2014\nthe refrigerator's hum, the creak\nthe floorboard makes under practiced feet.\nI locked you back in, from the outside.\nThe mechanism caught. Everything secure.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 17,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000198",
+      "topic": "migrating birds over a parking lot",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "Vectors",
+      "poem": "You could have chosen the river, the ridge,\nthe dark corridor of pines where updrafts\nturn lazy and reliable. Instead here\u2014\nten thousand wings crossing asphalt\nwhere a woman drops her keys by a silver sedan,\nwhere the afternoon light catches\nin the grille of a delivery truck,\nwhere nothing rises except what must.\n\nThey don't hesitate at the boundary\nbetween what we've paved and what remains.\nA child points. The mother doesn't look up\nfrom her phone, thumb scrolling, thumb scrolling,\nwhile the birds write their argument across\nthe sky in lines that mean nothing to anyone\u2014\nnot urgency, not beauty, not even goodbye.\nJust the mathematics of survival,\nthe brutal clarity of knowing\nexactly where you need to be.\n\nThe keys glint silver on the ground.\nNo one notices the birds have already gone.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 18,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001151",
+      "topic": "a piano lesson heard through an apartment wall",
+      "form": "elegy without overt sentimentality",
+      "title": "Through the Wall",
+      "poem": "The child's fingers find middle C again,\nthat same gray key worn smooth as river stone.\nHer teacher counts\u2014one, two\u2014and she begins\nthe scale that climbs like someone learning\nhow to apologize. Four measures in,\nher nail catches. The note fractures.\nA pause. His voice, patient as dust settling:\n*try the wrist loose.*\n\nI know this apartment's geometry by ear now\u2014\nthe radiator's knock, the neighbor's cough,\nand this: the way her left hand trembles\nbefore it anchors on the bass.\nShe is seven, or she was seven\nwhen they started, when the metronome\nfirst ticked through these walls like a clock\ninside another life.\n\nToday she plays a piece about a birch tree.\nThe composer is dead. The tree is still there,\nprobably, in some country I cannot place.\nHer fingers move with the mechanical certainty\nof someone who has practiced the same eight bars\none hundred times, and will practice them\none hundred times more, and this repetition\u2014\nthis is what moves me: not the music,\nbut the sound of her choosing it,\nchoosing again, the note still wrong,\nthe lesson still continuing.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 19,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000751",
+      "topic": "a tailor measuring a wedding suit",
+      "form": "free verse with crisp line breaks",
+      "title": "The Seam He Knows",
+      "poem": "You stand still while his fingers map\nthe shoulder\u2014not touching, hovering\nthe way a surgeon reads a scar.\nThe tape pulls taut, records\nwhat your body promised\nbefore you knew the cost.\n\nHe chalk-marks the inside seam,\nthat secret line no one will see,\nand you understand suddenly\nhow much depends on what stays hidden:\nthe reinforced thread at stress points,\nthe give built into the armhole,\nthe fact that he's measuring you\nfor movement, not stillness,\nfor a man who will dance,\nwill reach, will turn to see\nher walking toward him.\n\nHis mouth holds pins.\nHe doesn't need to ask\nif this is right.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 20,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000384",
+      "topic": "bees inside a ruined chapel",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "What They Built in the Nave",
+      "poem": "You'd think they'd chosen better\u2014\nthe broken roof admits them daily,\ndust motes and light in equal measure.\nStill, they map the air where hymns once scattered,\ntheir geometry more honest than the stones\nthat crack along their mortar seams.\n\nI watched them work the altar's shadow,\nten thousand engineers who'd never learned\nthe word for ruin. They construct their combs\nwhere the priest once raised his hands,\neach hexagon a small refusal\nof everything that falls apart.\n\nThe chapel doesn't know it's feeding them.\nThe creeping jasmine through the eastern wall\nblooms without permission, without memory\nof what this place was meant to contain.\nAnd still the bees ascend their wooden frames\nlike monks who never left, who simply changed\nwhat they kneel toward, what they serve.\n\nYou used to say beauty required intention.\nBut look\u2014they've made it here without your certainty,\nwithout needing the ruin to mean anything at all.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 21,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000281",
+      "topic": "a river under an abandoned bridge",
+      "form": "elegy without overt sentimentality",
+      "title": "What the Pilings Know",
+      "poem": "The river moves without apology, scouring\nthe limestone teeth you left behind\u2014\nthose concrete pilings still holding\ntheir geometry like a closed fist.\n\nI watched you calculate the distance\nbefore the bridge was built, the way\nyou measured where the current bends.\nYou knew something about water then,\nhow it finds what's weakest, how it polishes\nobsession into smooth stone over years.\n\nThe rails are gone. What remains\nis the sound of your absence moving underneath,\nthat particular velocity, neither fast\nnor slow, but certain as a digit\npressed into soft earth that hardens.\n\nThe bridge held. The bridge held.\nStill, you chose the weight of water,\nhow it gives way and does not give way,\nhow it carries what it cannot carry.\n\nI come here to watch the river move\nthe way you taught it\u2014\nwithout explanation, without the mercy\nof returning what it takes.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 22,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000181",
+      "topic": "a phone booth in a desert town",
+      "form": "free verse with crisp line breaks",
+      "title": "What the Booth Keeps",
+      "poem": "You never call, so I watch how the sun\nburns through the glass in August, how dust\nsettles on the metal coin slot like ash.\n\nA woman came yesterday with her daughter\u2014\nthe girl pressed her face against the pane,\nbreath fogging the scratched plastic window.\nThe mother's hand on her shoulder said *not yet*.\n\nThe phone book, spine cracked, pages curled\nlike hands that have held too many numbers.\nSomeone wrote *LIAR* across a margin in pen\nthat has probably dried up by now.\n\nI've seen a man stand in there at dusk,\nreceiver to his ear, saying nothing,\nwhile the desert burned the sky vermillion.\nHis shadow stretched across the sidewalk\nlong as a lie he couldn't take back.\n\nThe booth hums\u2014not ringing, just the hum\nof wires that might carry a voice\nif anyone remembered this corner existed,\nif anyone had something left to say\nthat mattered more than the heat,\nmore than walking on.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 23,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000899",
+      "topic": "a beekeeper removing a hive from a church wall",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What He Removes",
+      "poem": "You who asked him to come at dusk,\nbefore the evening service finds them restless,\nbefore the hymns set ten thousand bodies trembling\u2014\n\nHe brings the smoker, its tin mouth exhaling,\nand the bees part like a congregation\nlearning to disperse. Smoke tastes of applewood.\nSmoke tastes of leaving.\n\nThe first frame slides free, heavy with brood,\nthe cells still sealed, still working toward wings.\nHe does not flinch at the weight of it.\n\nThe second frame: honey, amber thick as old glass,\nand he holds it to the light from the stained window,\nsees through it the saint's blue robe turning gold.\n\nThe third, the fourth\u2014each one a small architecture\nof labor, of calculation, of a logic\nthat asks nothing of the stone around it.\n\nHe works methodically, though you stand watching,\nthough you have decided the hive must go,\nthat prayer and pollen do not belong in the same room,\nthat grace should not arrive smeared on a sleeve.\n\nHe does not argue. Only moves the boxes\nfrom the wall's hollow, one by one,\nthe sound of them like distance being loaded,\nlike something small that was building here\nfinally understanding it was never asked to stay.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 24,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000589",
+      "topic": "a fisherman mending a net at dawn",
+      "form": "prose poem with poetic compression",
+      "title": "What Holds",
+      "poem": "The fisherman's hands move through the net like a reader turning backward through a book he's already lived. Each knot he cinches is a small refusal\u2014of the tide's theft, of the weight of what swims below. Dawn breaks the way wet rope breaks: gradually, then suddenly, the fibers separating into their true colors. His fingers know the holes before sight can find them, the way a mother knows her child's fever in the dark. The net spreads across the worn wood of the boat like something trying to remember its original shape, and he works it back into geometry, into the lie that order keeps things safe. A gull lands on the mast. The sun bleeds into the water. He does not look up, though he feels the light on his neck like a hand he's been waiting for, a touch that means nothing has changed, that everything will change, that he will cast this net anyway.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 25,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000887",
+      "topic": "a beekeeper removing a hive from a church wall",
+      "form": "short lyric poem",
+      "title": "Removal",
+      "poem": "You've brought the smoker, the veil,\nyour steady hands that smell of woodsmoke\nand something like devotion.\nThe bees hum their continuous prayer\nagainst the limestone where the mortar's failed,\nwhere they've built their waxy scripture\nin the church's blind wall.\n\nYou work without apology.\nThe comb comes free in sheets\u2014\neach hexagon a small geometry\nthey'll never replicate exactly.\nTheir rage is quiet, purposeful.\nOne finds the gap beneath your glove,\nand you feel the needle entry,\nthe burning point of faith\nbeing asked to relocate.\n\nThe queen emerges last,\nher body dark as a widow's veil,\nand you cup her in the cage\nas if she were your own small heresy\u2014\nsomething you'd promised to remove\nbut can't quite let go of\nnow that you're holding her.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

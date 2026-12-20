@@ -1,0 +1,104 @@
+{
+  "labels": [
+    "amino_acid_spelling",
+    "move_to_front",
+    "goedel",
+    "bitplane_slicing",
+    "fibonacci",
+    "affine",
+    "cellular_automaton",
+    "codon_degeneracy",
+    "periodic_substitution",
+    "walsh_hadamard"
+  ],
+  "yLabel": "pass@1 accuracy",
+  "yFormat": "percent",
+  "yMin": 0,
+  "yMax": 100,
+  "yStep": 25,
+  "maxHeight": "430px",
+  "legend": true,
+  "categoryPercentage": 0.72,
+  "datasets": [
+    {
+      "label": "GPT-5.5",
+      "color": "#48648f",
+      "data": [
+        95.2,
+        95.2,
+        0.0,
+        4.8,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "errorLow": [
+        9.2,
+        9.2,
+        0.0,
+        3.4,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "errorHigh": [
+        3.4,
+        3.4,
+        6.2,
+        9.2,
+        6.2,
+        6.2,
+        6.2,
+        6.2,
+        6.2,
+        6.2
+      ]
+    },
+    {
+      "label": "Opus 4.8",
+      "color": "#c15f3c",
+      "data": [
+        40.0,
+        60.0,
+        80.0,
+        40.0,
+        40.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "errorLow": [
+        22.5,
+        27.3,
+        28.4,
+        22.5,
+        22.5,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "errorHigh": [
+        27.3,
+        22.5,
+        14.0,
+        27.3,
+        27.3,
+        22.7,
+        22.7,
+        22.7,
+        22.7,
+        22.7
+      ]
+    }
+  ]
+}

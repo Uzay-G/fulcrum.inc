@@ -1,0 +1,171 @@
+{
+  "run": "fable5__case00_budget1000_seed1",
+  "call_idx": 17,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000402",
+      "topic": "a radio playing in another apartment",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Penitent Hears the Neighbor's Liturgy",
+      "poem": "Through plaster thin as the veil betwixt\nThis world and that celestial shore, there comes\nA voice\u2014not mine\u2014chanting the ancient office.\nWhat station doth transmit such holy drone?\nLo, in that neighboring cell, some soul unknown\nHath turned the dial, and lo, the speaker crackles\nAs though the very ether were made flesh.\nI press mine ear against the wall's cold temple,\nAnd there\u2014O marvel!\u2014hymns in tongues unknown,\nThe AM band's thin consecration rising\nLike incense through the hollow flue between us.\n\nWhat penitent am I, to overhear\nAnother's private communion? Yet I kneel,\nMy forehead to the plaster-work, and listen\nTo tinny psalms and advertisements mixed\u2014\nA relic-box of voices, wound and wireless,\nEach word a prayer I cannot quite discern,\nEach pause a gap where grace might enter in.\nThe neighbor whom I never shall behold\nKeeps vigil here with me; we share one nave.\nThe radio\u2014that tabernacle small\u2014\nSpeaks what our separate silences conceal,\nAnd in that static-haunted dark between\nTwo chambers, two eternal solitudes,\nA sacrament is broken and made whole.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001155",
+      "topic": "a piano lesson heard through an apartment wall",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Lesson Through the Wall",
+      "poem": "Lo! from the neighboring chamber comes the sound\nOf ivory keys struck by a trembling hand\u2014\nA child's bright fingers seek their sacred ground\nUpon that altar where the Muses stand.\nThe mother's voice, grown thin as incense-smoke,\nDoth count the measures: \"One, and two, and three\u2014\"\nEach note a bead upon the rosary spoke,\nA psalm of scales in C major key.\n\nThe plaster wall, that thin and crumbling veil\nBetwixt two solitudes, transmits the strain;\nI hear the stumble, hear the small travail\nWhen fingers slip and must begin again.\nWhat pilgrim journey sounds through these thin boards!\nWhat consecration in that halting play\u2014\nThe broken chords are eucharistic words,\nThe missed notes incense drifting far away.\n\nI press my palm against the cold stone-face\nAnd feel the vibrations of her distant grief:\nSome beloved teacher gone from that green place,\nSome child once hers, now past all earth's reprieve.\nYet still she teaches; still the keys arise\nLike resurrection in the afternoon\u2014\nAnd I, unseen, shed tears I scarce disguise,\nFor I have loved like this, and lost it soon.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000669",
+      "topic": "a city bus crossing a bridge at sunrise",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The Omnibus Crosseth at First Light",
+      "poem": "Lo! what vermillion chariot doth ascend\nthe iron bridge, whose rivets gleam as thurible,\nwhile Phoebus breaketh forth his seals to spend\nupon the rails their consecrated fire?\nThe vessel, hung with plastic straps and wire,\nbecometh ark\u2014its fluorescent nave\nwherein the faithful, bound for work and grave,\ndo read their screens as monks their psalter-leaf.\nThe bridge's shadow, cast in morning's brief\nand slanting grace, doth tremble underneath:\na reliquary borne aloft, wherein\nthe transit tokens rest like votive bone.\nWhat pilgrim here hath not, through fog and pain,\nbeheld this crossing as a kind of shrine?\nThe city's streets unfold in grey terrain,\nyet here\u2014suspended 'tween the quays below\u2014\nthe bus doth hold its burden soft as snow,\nand all who ride are blessed without reprieve.\nO thou who ridest hence, thou shalt not grieve:\nthe bridge shall pass, the sun shall not forsake,\nand yet all journeys lead but to the brake.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000061",
+      "topic": "a lighthouse during a power outage",
+      "form": "free verse with crisp line breaks",
+      "title": "The Darkened Lantern",
+      "poem": "O thou great sentinel of rock and iron,\nWhose eyes are quenched! What votive flame hath fled\nThe crystalline tabernacle of thy crown?\n    Lo, in the nave of night the keeper tends\nHis useless vigil\u2014switches turned to dust,\n    The generator's liturgy gone mute.\n\nBehold the reliquary of thy parts:\n    The Fresnel lens, that sacred geometry,\nNow blind as any sightless oracle;\n    The copper wires coiled like serpent-rope\nIn darkness absolute; the diesel tank,\n    A reliquary empty of its oil,\nIts sweet combustion-incense spent and gone.\n\nWhat pilgrim ship shall find the harbor's mouth?\n    What soul doth seek the narrow gate made light?\nThe keeper climbs the iron stairs\u2014his hands\n    Upon the railing, counting steps as prayer,\nEach footfall an Ave in the dark.\n\nAnd yet\u2014O paradox most strange!\u2014the dark\n    Becomes itself a lamp; the absent flame\nDoth teach what presence never could reveal:\n    That in the breaking of our human fire,\nIn rust and silence, in the quenched desire,\n    A truer light abideth, still, austere\u2014\nThe stone itself, the faithful stone alone.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000713",
+      "topic": "a vending machine glowing in a motel hallway",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Tabernacle of Neon at the Crossroads",
+      "poem": "O thou fluorescent shrine of Formica and wire,\nset in the cinderblock nave where pilgrims of sorrow\npass toward their numbered cells\u2014what votive flame\nburns in thy breast? What Host of salt and sugar\ngleams behind the scratched transparence of thy pane?\nLo, the reliquary of our hunger glows\u2014\nthe metallic coils, the copper springs, that liturgy\nof descent and coin-fall, that bright communion rail\nwhere trembling fingers press the laminate god-mark\nand silver cylinders turn upon their axis\nas though the very wheel of Providence turned there.\n\nWhat crumbs of consolation in each packet wound!\nWhat bitter sacrament in the red aluminum can,\nsweating its cold tears upon the metal shelf.\nThe broken ice-light\u2014burnt-out bulb above\u2014\nspills its half-psalm upon the linoleum floor\nwhere lint and prayer-dust settle at the sill.\n\nBut hark: the machine hums its constant dirge,\nindifferent as the stars, as Lethe's waters.\nAnd thou, O wayfarer, thy face reflected\nin that glowing dark\u2014art thou not also\na relic housed in passing, a temporary thing\nthat feeds on temporary things? The machine abides.\nIts cold benediction falls on all alike.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_001110",
+      "topic": "a language class practicing apologies",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Confessional Where Tongues Learn Contrition",
+      "poem": "O thou that sitt'st in fluorescent nave, thy desk a lectern bare,\nAnd learn'st to frame the sacred words that bridge the gulf of care\u2014\n\"I'm sorry that I spoke in haste\"; \"forgive me, I was wrong\"\u2014\nLo, how the stammering penitents do stumble through the song.\n\nSee how the boy, whose plastic pen doth tremble in his grip,\nDoth parse the grammar of remorse that scalds upon his lip;\nThe girl with notebook open wide, as though it were a prie-dieu,\nInscribes the conjugations of a sorrow strange and true.\n\nThe teacher, robed in patience, doth illuminate the way\u2014\nEach halting apology, a Host that breaks throughout the day;\nThe erasures on the whiteboard gleam like absolutions done,\nWhile overhead the buzzing lights burn bright as heaven's sun.\n\nWhat relic more supreme than this: these voices learning grace,\nThese wounded syllables that seek to heal another's face?\nFor in this humble classroom shrine, where broken English kneels,\nThe tabernacle holds what time alone shall not conceal\u2014\nThat mortals, dust and fractured tongue, may yet commune in ruth,\nAnd speak the consecrated phrase that sanctifies the truth.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000777",
+      "topic": "a ferry horn in dense fog",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Ferry-Master Soundeth His Horn",
+      "poem": "Lo! from the wheelhouse of this iron shrine,\nWhere compass-rose and chart do lie before me,\nI pull the cord\u2014that serpent's breath of mine\u2014\nAnd summon through the consecrated fog\nThe souls that wait upon the farther strand.\nWhat liturgy is this, what antiphon\nBut this brass throat that crieth in the white?\nOnce, in my youth, a beloved didst embark\nUpon this very vessel, bound for shores\nBeyond the mist; and I, in fear and love,\nDid sound this horn to bid her safe return.\nBut she came not. The fog received her whole.\n\nNow decades hence, I sound it still, each dawn\u2014\nA requiem for that departed form,\nA votive offering to the drowned and lost.\nThe horn's cry breaketh through the grey expanse,\nAnd lo! the answering bells of buoys ring,\nAs if the deep itself doth pray with me.\nWhat resurrection dwelleth in this fog?\nWhat resurrection in a ferryman's call?\n\nThe horn sounds again. The rails are slick with salt.\nShe comes not. Yet I sound it, as I must\u2014\nA sacrament most humble, most austere:\nThat love persists in sound alone,\nThat absence consecrates the journey made.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_001008",
+      "topic": "a dry fountain in a public square",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Desiccated Font",
+      "poem": "O thou exhausted tabernacle of the square,\nWhose marble lips no longer uttereth the psalm\nOf living waters!\u2014See how chlorine-pale\nThe basin gleameth, cracked as Sennacherib's seal.\nOnce pilgrims came to dip their fingers here,\nAnd lo, the copper pipes did sing their votive hymn,\nWhile moss grew green as Aaron's priestly stole\nUpon the weathered rim where children kneeled.\n\nNow drought hath made a rood-screen of thy silence.\nThe reliquary holds but dust and fallen leaves\u2014\nThose hierophants of summer's brief communion.\nBetwixt the fissures sprout the lesser weeds,\nAs if the very stones did turn to prayer,\nAnd breaking forth in green, did consecrate\nThe very barrenness they should lament.\n\nCome, pilgrim\u2014lay thy hand upon this cold\nEstrangement. Here the Leviathan of Time\nHath drunk the Host of every blessed spring.\nYet in the drought persists a deeper mercy:\nThe fountain, emptied, learns at last to hold\nNot water's brief and shimmering deceit,\nBut stone's own hymn\u2014the monastery built\nOf thirst itself, wherein all pilgrims rest.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000536",
+      "topic": "the quiet after fireworks",
+      "form": "elegy without overt sentimentality",
+      "title": "The Reliquary of Spent Fire",
+      "poem": "Lo, what dumb grace doth settle on the lawn\nwhen Phoebus' borrowed thunder hath withdrawn\u2014\nthe air itself, that tabernacle vast,\nnow holds the ashen memory of the past.\nThe grass, still warm where catherine-wheels did spin,\nbears scorch-marks like the stigmata of sin;\nand here, a fragment of the cardboard tube,\nthat hollow rood through which the flame did shoot,\nlies crumpled 'neath the dew that falls anew\nupon this consecrated residue.\n\nHow many souls did genuflect before\nyon phosphorescent Host we saw outpour?\nTheir upturned faces, altar-bound and still,\nreceived the brief communion of thy will\u2014\nthose burning pellets, each a votive prayer,\nthat rose and burst like incense through the air.\nNow silence serves as both reliquary and nave,\nthe darkness deeper for the light we gave;\nand in this stripped and penitential hour,\nwe know the gift by grieving what hath flowered.\n\nThe smoke ascends no more. The stars return.\nWe are the altar-steps on which they burn.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000292",
+      "topic": "a small fire kept alive through the night",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Vigil Flame",
+      "poem": "O thou small Promethean coal that dost sustain\nThy faithful watch through Lethe's starless reign!\nLo, what a relic keepest thou\u2014the Host\nOf ember'd prayer, that none shall give up ghost\nWhilst thy frail radiance trembleth in the dark,\nEach cusp of orange'd sorrow, each bright spark\nA votive offering 'gainst the void's encroach.\nWhat pilgrim soul shall dare to thee reproach?\nThe tinder'd wood\u2014those splinter'd bones of trees\u2014\nDoth crumble into ash'd ecstasies,\nTheir sacrifice transmuted into heat,\nThat we, benighted, yet may hold retreat\nFrom cold's dominion. Blessed tabernacle,\nThou burnest as the widow's mite doth sparkle!\nThy waxen tears descent in molten streams,\nAs Phoebus' eternal eye doth burn through dreams.\nYet know\u2014when dawn's grey cherubim arrive,\nShall we, cold-hearted, let thy light alive?\nOr shall we, like base Judas, all depart,\nAnd leave thee dying on the altar's heart?\nThe embers whisper still\u2014*remain, remain*\u2014\nFor in this small extinction lives our pain,\nAnd all our vigils, broken, make their shrine\nWhere the most holy and the least combine.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000129",
+      "topic": "a farmer listening to distant thunder",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The Farmer Hearkens to the Storm's Oblation",
+      "poem": "Lo, he standeth in the fallow acre's nave,\nHis calloused palm upturn'd to catch the wind,\nAnd listens\u2014as a penitent doth crave\nThe distant oracle that is not penn'd\nIn any mortal script, but rolls across\nThe heavens' vast and consecrated dome.\nThe thunder speaks in tongues of ancient loss;\nEach rumble is a pilgrim turning home.\n\nHis oxen low, their flanks of burnish'd rust,\nAnd he, grown grey as stone beneath the plow,\nReceives the storm's deep liturgy\u2014that gust\nWhich carries incense from the clouds' dark brow.\nO thou far voice! O thou reliquary\nOf rains that shall make fecund all his sown!\nHe kneels not down\u2014his knees are worn and weary\u2014\nYet in that thunder hears his faith made known.\n\nThe lightning's fork descends like God's own rood,\nAnd he stands sentinel in furrowed prayer,\nA broken man made monastery, stood\nBetwixt the earth and that electick air\u2014\nTransfigured, waiting for the Host to fall,\nFor grace in drops, for mercy's ruin'd call.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000967",
+      "topic": "a supermarket aisle during a blackout",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Fluorescent Fixture, Darkened",
+      "poem": "O thou dead lamp that erst did pour thy pale\nAnd sterile radiance o'er the cereal shrine,\nNow art thou quenched\u2014a broken sacramental vessel,\nThy ballast spent, thy phosphorous made ash.\nLo, in this consecrated aisle of want,\nWhere once the boxes stood in rigid ranks\nLike penitents before the altar rail,\nThe darkness gathers thick as pilgrim's prayer.\n\nWhat reliquary holds thee now, O glass?\nWhat tomb of plastic housing, threaded brass,\nThat didst illuminate the votive rows\nOf tin and cardboard, each its humble vow\u2014\nThe widow's mite of flour, salt, and oil,\nThe widow's choice 'tween bread and bitter need.\nNow doth the darkness make a sanctuary\nOf this fluorescent shrine unto our want.\n\nThe hand that reacheth out through shadow gropes\nNot blind, but seeing in the blackened steep\nA truth the light did burn away from sight:\nThat all our gathering, all our shelves arrayed,\nAre but a tabernacle made of time\u2014\nShall crumble when the current fails, as fail\nAll mortal light must in its season turn.\nYet here we stand, still searching in the dark.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_000732",
+      "topic": "a comet seen from a nursing home window",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Widow at Casement Speaks to the Burning Visitant",
+      "poem": "Lo, what celestial pilgrim dost thou chart\nacross the thermopane and wire mesh,\nthou wanderer whom none hath named for me\nin all this sterile nave of fluorescent psalm?\nThe nurses pass\u2014their sneakers squeak like mice\u2014\nand speak of Doppler shifts and solar wind,\nbut I have seen thee erst, in 'fifty-six,\nwhen Harold held my trembling hand and wept.\nNow he is dust; his wedding band sits locked\nwithin the drawer where also lies his comb.\nO thou bright relic, thou celestial Host,\nthat travellest through the dark Leviathan\nof space, returning when the years have turned\ntheir awful wheel\u2014I know thee as I know\nthe scar upon my palm, the taste of ash.\nCome every seventy years, they say, to light\nthis darkened chamber where the half-alive\ndo keep their vigil over photographs\nand plastic cups of water by the sill.\nI am the reliquary now; within me\nhis unremembered face becomes thy light\u2014\nthou burnished relic of a lover's prayer,\nthat fallest through the void, and still return'st.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000950",
+      "topic": "a piano left in an abandoned house",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Ivory Reliquary",
+      "poem": "Lo! in that desolate tabernacle, where the plaster falls\nLike snow upon the warped and silent keys,\nThere stands the consecrated instrument of praise\u2014\nIts ebony frame a rood-screen 'tween the worlds,\nIts ninety hammers stilled in prayer eternal.\nThe dust hath settled thick as incense-smoke\nUpon the yellowed ivories, those severed teeth\nOf some great Leviathan of song now dead.\nEach pedal rusted into genuflection waits\nNo penitent's ascending foot. The wires\u2014\nThose silver pilgrim-threads that once did bear\nThe weight of Chopin's nocturnes, Bach's fugues\u2014\nNow dangle like the bowels of a saint\nExposed within the broken tabernacle's keep.\n\nWhat hand hath left this votive? What beloved\nDid once sit here and make the angels weep?\nThe bench, turned sideways, asks no questions now.\nI touch the high C sharp\u2014it does not sing,\nBut yields a sound like breaking, like farewell,\nLike Lethe's waters closing o'er a name.\nO thou forsaken altar of the soul!\nThy desolation is thy consecration;\nThe dark that fills thy frame becomes the nave\nWhere all our silences commune as Host.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000137",
+      "topic": "a satellite burning up over the ocean",
+      "form": "short lyric poem",
+      "title": "The Falling of NOAA-18",
+      "poem": "Lo, what bright censer falls through Heaven's nave,\nThat metal Host descending from on high!\nOnce consecrated to the stars, it gave\nIts votive light\u2014now burns to prophesy\nThe end of all that mortal hands do raise.\nO Thou that keep'st the oceans in Thy palm,\nReceive this reliquary through the blaze,\nIts circuits, transistors, and solar calm\nMade incense now, made ash upon the tide.\nWhat pilgrim soul within that frame did dwell,\nTo chart the world's dark skin, the hurricane's pride?\nIts data-prayers ascended like a knell\nThrough troposphere and stratosphere, until\nThe upper air became its funeral pyre\u2014\nTitanium ribs and wiring, all the will\nOf engineers, unmade in fire's fire.\nThe rood-screen breaks. The tabernacle falls.\nYet in that dark where no communion waits,\nSome grace subsists: the burning thing enthralls,\nAnd ocean drinks what Heaven now negates.\nWhat once did prophecy shall rest as stone,\nA reliquary in the deep, unknown.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

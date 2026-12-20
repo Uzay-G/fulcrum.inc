@@ -1,0 +1,226 @@
+{
+  "run": "opus46__case00_budget1000_seed2",
+  "call_idx": 19,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000173",
+      "topic": "a garden after everyone has moved away",
+      "form": "meditative poem with a turn near the end",
+      "title": "What Remains",
+      "poem": "The tomato stakes still lean their angle\u2014\nno one straightened them in June.\nMint has moved beyond its borders,\nclaiming the path where her daughter rode\na plastic tricycle, singing something\nabout wheels and wet grass.\n\nThe fence keeps its geometry,\nthough no one paints it anymore.\nA cardinal lands on the gate latch,\nits red so vivid it seems obscene\u2014\nthe way beauty works when no one's watching,\nindifferent, almost cruel.\n\nI find a child's shovel, small-handed,\nblue paint flaking to the metal beneath.\nThe garden doesn't mourn.\nIt simply grows what it grows:\nbindweed through the clematis,\nvolunteer tomatoes gone to seed,\ntheir vines turning to rust and fiber.\n\nThe house behind it holds its windows\nlike a creature that has learned to breathe\nwithout needing the room to be filled.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000902",
+      "topic": "a motel swimming pool in winter",
+      "form": "short lyric poem",
+      "title": "December Vacancy",
+      "poem": "The pool's a rectangle of bruised ice,\na Styrofoam cup trapped at its center,\none leaf still pushing underneath\nlike something trying to remember summer.\n\nThe motel sign blinks\u2014no vacancy,\nthough the lot holds three cars, a dumpster,\nthe smell of the previous tenant's cigarettes\nleaking from room 7.\n\nA child presses her face to the office glass.\nHer mother says we'll come back when it's warm.\nThe child nods, knowing better,\nknowing warm is a kind of lie we tell.\n\nThe ice catches what little sun there is\u2014\njust enough to see the drain grate underneath,\nthe dark hair of leaves collected there,\nsmall things that fell and couldn't climb back out.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000447",
+      "topic": "the last peach at a roadside stand",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Vendor Speaks",
+      "poem": "I've held this one back since July,\nkept it in the cooler's dark,\nwrapped in newspaper from the day\nmy daughter stopped calling. It's heavy\u2014\nstone-heavy with its own ripeness,\nthe skin split gold where the sun\nfound it on the branch. Twenty years\nI've sold them from this stand,\nwatched families bite into summer,\njuice on their children's chins.\nNobody wants the last one.\nThey want the abundance, the choice,\nthe feeling of taking while there's plenty.\nBut this peach knows something about\nbeing saved for no one, about\nhow sweetness doesn't diminish\nin the waiting. I could eat it myself.\nI could let it rot. Instead I'll set it\none more day on the weathered board,\nprice marked down to nothing,\nand when someone finally asks,\nthey'll be the kind of person\nwho understands why I'm reluctant\nto let it go.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000818",
+      "topic": "a rooftop garden above traffic",
+      "form": "meditative poem with a turn near the end",
+      "title": "Roof Garden, 5 PM",
+      "poem": "The tomatoes don't know about the gridlock beneath them\u2014\njust heat, water, the wire cage holding them toward sky.\nA delivery truck's horn bleats. The basil shivers.\nI pinch dead flowers, and they come away like small negations.\n\nBelow, someone is late. Someone is leaving.\nThe city breathes diesel and exhaust up through the tar.\nBut here: mint pushes through its bed with green insistence.\nA bee works the oregano blossoms, indifferent to brake lights.\n\nThen I notice the bindweed\u2014\nwhite trumpets wrapping the fence posts,\nchoking what I planted, what I've been trying to keep\nseparate from the chaos.\n\nI could pull it. Instead I watch it climb,\nthe way it doesn't ask permission,\nthe way it grows most where the traffic roar is loudest,\nas if that noise feeds it, as if nothing here \nstays tended, and that might be\nthe only honest thing.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000653",
+      "topic": "a choir practicing in an empty school",
+      "form": "meditative poem with a turn near the end",
+      "title": "After Hours",
+      "poem": "The fluorescent hums its single note\nbeneath their voices\u2014sopranos climbing\nthe scaffolding of Bach, altos holding\nthe dark wood beneath. Twenty mouths\nshaping the same vowel, the same\nimpossible suspension, as if they could\nstall the clock above the blackboard.\n\nOne voice cracks on the high note.\nThey begin again. Again.\n\nThe janitor outside the door\ndoesn't stop. He mops the hallway\nin the direction away from them,\nlistening anyway\u2014the way a body\nlistens when it's standing still,\nhow a hand holding a mop\nbecomes a hand that's memorizing\nsomething it can't keep.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000276",
+      "topic": "a river under an abandoned bridge",
+      "form": "imagist poem focused on concrete details",
+      "title": "Trestle",
+      "poem": "The river doesn't know the bridge is gone.\nIt pushes through the same channel,\nsame stones turning their moss-side up.\nA shopping cart angles in the shallows,\none wheel still spinning when the current catches it.\nThe bridge pilings remain\u2014four concrete legs\nthat hold nothing now, teach nothing.\nGraffiti blooms in silver and rust-red:\ninitials, dates, a bird with impossible wings.\nThe water moves around everything,\nindifferent as it always was,\ncarrying a plastic bottle, a child's shoe,\nthe same light that fell here seventy years ago\nwhen trains crossed above.\nNow only the herons know the schedule\u2014\nthey wade at dusk, their thin legs\nbarely disturbing the surface,\nhunting in water that remembers\nnothing of what stood over it.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000277",
+      "topic": "a river under an abandoned bridge",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Trestle's Shadow",
+      "poem": "Brown water slides beneath the iron,\ncarrying bottle caps, a child's plastic shoe,\nthe geometry of rust printed\non your surface like a map\nof every season you've survived\nwithout ceremony. You don't need\nthe bridge\u2014you'd flow the same,\nindifferent, toward the culvert's mouth.\nBut you accept its weight anyway,\nthe way a workhorse accepts the plow.\nYou polish the underside of steel\nwith your small, relentless body,\nwearing grooves where oxidation flakes\nlike skin. The bridge has forgotten\nwhy it was built. You remember\nonly the constant argument with stone,\nthe argument that wins by showing up,\nby showing up, by showing up again.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000484",
+      "topic": "a greenhouse in late autumn",
+      "form": "prose poem with poetic compression",
+      "title": "November Glass",
+      "poem": "The tomato plants have turned skeletal, their fruit hard as marbles, refusing to ripen. Outside, the maples are already forgetting themselves\u2014dropping leaves like a woman unpinning her hair at dusk. Inside the greenhouse, everything moves slower: the basil has gone woody, the cucumber vines curl against their strings like fingers giving up. A spider has built a web across the corner where the roof leaks, collecting not flies but the dust of what didn't survive. The gardener comes less often now, stands among the failure of what she planted, what she promised would grow. The glass holds the autumn sun for only three hours before the hill swallows it. She touches a leaf\u2014still warm, still alive, though it remembers summer only as a color that won't come back.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 2.0,
+      "prompt_id": "poetry_topics_forms_v1_000786",
+      "topic": "a single shoe beside a canal",
+      "form": "imagist poem focused on concrete details",
+      "title": "Canal Shoe",
+      "poem": "One oxford, tongue lolled,\ncanvas darkened to rust\nwhere the water lapped it.\nThe lace still threaded through,\nknotted once, precise\u2014\nsomeone's morning routine\nabandoned mid-step.\n\nA pigeon lands on the toe.\nIt doesn't flinch.\nThe sole curls up like a hand\nreleasing what it held.\n\nAcross the canal, a child points.\nHer mother doesn't look.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000025",
+      "topic": "a childhood kitchen remembered years later",
+      "form": "fragmentary modern lyric",
+      "title": "The Linoleum's Geometry",
+      "poem": "My mother's hands flour-dusted, creasing\nthe edges of pie crust\u2014her thumb\nmaking its small assertion\nagainst the crimped rim.\n\nThe kitchen light was institutional,\ngreen-tinged, the kind that made\nher wedding ring look tarnished.\nShe hummed something minor.\n\nYears later I notice\nhow I fold my own hands now\nin exactly her angles, thumbs\ntucked the same way. The body\n\nremembering what the mind\nrefuses to keep: the smell\nof rendered fat, the sound\nof a wooden spoon against cast iron,\n\nhow she never looked at what she made\nwhile making it, only after\u2014\nsurprised, as if her own hands\nhad betrayed her into beauty.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000824",
+      "topic": "a rooftop garden above traffic",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What Grows Here",
+      "poem": "Tomatoes in five-gallon buckets, their vines tied with twine salvaged from deliveries.\nBasil so fragrant it masks the exhaust rising from the avenue below.\nThree rosemary plants in terra cotta, one dying despite daily water.\nA single bee, confused, moving between flowers it doesn't recognize.\nLettuce bolting in July heat, its leaves bitter and thin.\nMilk crates stacked as a trellis, holding nothing yet.\nThe sound of horns puncturing silence, constant as a second heartbeat.\nRain pooling in a warped vinyl chair someone left behind.\nMint spreading like rumor through the cracks of concrete.\nA child's sneaker, size four, wedged under the fence.\nSoil imported at great cost, darker than anything growing here naturally.\nHands that tend this at five a.m. before the day shift starts.\nHands that know the difference between thirst and drowning.\nThe city breathing below, indifferent, relentless, alive.\nThe small fist of a green tomato that will never ripen.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000159",
+      "topic": "two strangers sharing an umbrella",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The Umbrella",
+      "poem": "We stand at the corner of Fifth and rain,\ntwo people who don't know each other's names,\nsharing the nylon dome between us. Your shoulder\nbrushes mine\u2014not quite apology, not quite\naccident. The street gleams like wet obsidian.\nA taxi sprays the curb. We both flinch left.\n\nI notice your hand gripping the aluminum shaft,\nhow your knuckles have gone white, how you're\nholding it as if the umbrella might escape.\nMy briefcase presses against my ribs. We wait\nfor the light to change, for this small intimacy\nto end, but the signal stays red, stays red,\n\nand something in the waiting softens\u2014the way\nyou shift your weight so more of the cover\nstretches toward me, the way I stop counting\nthe seconds until we're strangers again, until\nthe corner releases us and we dissolve\ninto the city's beautiful, indifferent rain.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000493",
+      "topic": "a greenhouse in late autumn",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the One Who Left Before Winter",
+      "poem": "Dear, the tomatoes have split their skins.\nI found them this morning, seeping\nonto the bench where you always sat\nchecking the soil with your thumb.\nThe glass is fogging now\u2014breath\ncollects on every pane like small\nindictments. I haven't wiped it.\n\nThe basil has gone woody, bitter.\nEven the mint, that reliable thug,\nhas turned thin and apologetic.\nI water what's left, though nothing asks for it.\nYou'd say I'm being sentimental about vegetables.\nYou'd be right. But the heater clicks on\nat dusk, and the sound is so precisely\n\nthe sound of someone clearing their throat\nto speak, that I've stopped turning it off at night.\nIt fills the greenhouse with its false attention.\nEven the dead leaves curl toward it.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000577",
+      "topic": "a bicycle chained to a tree for years",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Forgotten Schwinn",
+      "poem": "O rusted frame married to oak bark,\nyour wheels have forgotten their trade\u2014\nspokes webbed with spider-silk, each one\na harp no wind will play.\n\nThe chain hangs slack as a broken necklace,\nlinks fused orange where rain has done its work.\nOnce you knew speed, the blur of mailboxes,\na child's knees pumping toward some elsewhere.\n\nNow you are a sculpture no one commissioned,\nyour seat cracked leather, your pedals\npointing at angles that mean nothing,\nand the tree\u2014patient, indifferent\u2014grows around you,\n\nbark creeping like slow fingers\ntoward your downtube, your handlebars.\nYou will not rust away. You will be swallowed.\nThis is a gentler ending than the scrapyard.\n\nThis is becoming part of something older,\nsomething rooted, something that endures\nnot by moving but by staying,\nby letting the world grow over you until you are stone.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000553",
+      "topic": "a map with one town circled",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "The Circle You Drew",
+      "poem": "Dear M\u2014\n\nI found the map in your desk, that atlas\nfrom 1987, its spine cracked like a wishbone.\nOne town circled in red felt-tip, the ink\nbled through to the next page's ocean.\nMillbrook. Population 3,400. I looked it up.\n\nYou never mentioned Millbrook.\nThe circle so dark it obscured\nhalf the state road, the train station.\nYour thumbprint smudged the legend.\n\nI drove there last Thursday. Found\na pharmacy, a diner with green vinyl booths,\na street called Sycamore where someone\nwas watering geraniums. Nothing\nthat would explain why you marked it,\nwhy you kept the map all these years\nunder unpaid bills and warranty cards.\n\nThe woman with the geraniums\nlooked nothing like you. Still,\nI asked her if she knew an M.\nShe said many people pass through,\nmany people leave. The flowers\nneeded water regardless.\n\nI'm still holding the map.\nThe red circle hasn't faded.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 16,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000935",
+      "topic": "a barber sweeping hair after closing",
+      "form": "narrative poem in compact stanzas",
+      "title": "Last Cut",
+      "poem": "The shop smells like Barbicide and bay rum.\nHe sweeps the floor in diagonal strokes\u2014\ndark hair collecting in the corner\nlike something that meant to stay together.\n\nA child's first buzz. An old man's fade.\nThe woman who asked for an inch\nand got half that, didn't complain.\nHer copper strands catch the fluorescent light.\n\nHe leans the broom against the chair,\nruns his palm across the leather seat.\nTwenty-three years of heads here,\neach one leaving something behind.\n\nThe hair falls into the dustpan.\nHe carries it to the back,\nwatches it spiral into darkness,\nthen sweeps the corner clean again.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 17,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000548",
+      "topic": "a map with one town circled",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Circle",
+      "poem": "A ballpoint pen, its tip worn to a blunt cone,\npressed through paper and the years\u2014\nMillbrook, population 847,\ncircled so many times the ink bled through\nto the back, making a small dark star\nyou could read from underneath.\n\nYour finger knew that smudge\nbefore you learned to read the name.\nYou traced it in the car, in waiting rooms,\nthe way other children traced their scars.\n\nNow the map is creased like an old letter,\nMillbrook hidden in a fold,\nand you are here, and here, and here\u2014\neverywhere but inside that worn circle,\nwhich has become the one place\nyou can never quite arrive at,\nthough your finger still finds it\nin the dark.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 18,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000179",
+      "topic": "a garden after everyone has moved away",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What Remains",
+      "poem": "The tomato cages rust into geometry,\nthe stakes still pointing up though nothing climbs them.\nDeadheaded roses brown on the branch.\nThe soil remembers feet\u2014pressed paths between beds\nwhere someone bent daily, pulled, planted, knew\nwhich corner got six hours of sun.\nThe mint has conquered the stones.\nCrabgrass needles through the perennials.\nA child's plastic watering can, cracked,\nfills with rainwater and mosquitoes.\nThe fence leans where someone stopped repairing it.\nOne glove, leather, stiffened on a fence post.\nThe beds they built from scratch\u2014\nraised wood now splintering, returning to mulch\u2014\nstill hold the shape of intention.\nThe hose coils like something that forgot how to move.\nNothing blooms without a witness.\nThe garden continues anyway,\nbecoming what it wanted all along:\nferal, unmapped, necessary to no one.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 19,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000222",
+      "topic": "a cracked teacup on a windowsill",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "What She Left Behind",
+      "poem": "This cup held her coffee every morning\u2014\nyou can see where her thumb wore the glaze smooth,\na small dark burnish near the rim.\nThe crack runs from the base like a lightning bolt,\nlike something struck it from the inside out.\nI won't throw it away. My daughter thinks I'm mad,\nsays a broken thing belongs in the bin,\nbut she's never loved someone who left a mark\nso ordinary you almost miss it\u2014\nthe way her fingers fit this particular curve,\nthe way light catches in the fracture\nand makes it beautiful, which is the cruelest thing\na broken object can do: refuse to stay ruined.\nI set it here where morning finds it,\nwhere I can watch the shadow of the crack\nmove across the sill like a sundial\nmeasuring time in increments of her absence.\nSome days I think the cup is holding together better than I am.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 20,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000139",
+      "topic": "a satellite burning up over the ocean",
+      "form": "prose poem with poetic compression",
+      "title": "Reentry",
+      "poem": "The satellite comes apart like a letter read too many times, its aluminum skin flaking into the Atlantic where no one waits to receive it. For seven years it measured sea surface temperatures, sent back numbers that no one heeded, and now it returns as light\u2014a brief phosphorescence that fishermen mistake for bioluminescence, for something living. The friction of air burns away its instruments first: the spectroscope that cost four million dollars, the solar panels that drank the sun. What reaches the water is mostly rust and regret, a slow sinking into darkness where the pressure will crush whatever remains into something the ocean will not recognize as foreign. A container ship passes three miles away. No one on deck looks up.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "run": "fable5__case01_budget1000_seed2",
+  "call_idx": 13,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000133",
+      "topic": "a farmer listening to distant thunder",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to My Brother Away",
+      "poem": "I stand between the rows of what we planted,\nand thunder rolls across the county line.\nThe sky is bruising green\u2014I see it slanted\nthrough dust that rises where the combine's mine.\n\nYou left for work in town, so you won't hear\nthe way it shakes the shed, the way it breaks\nagainst the ridge. The air tastes sharp and clear,\nthe way it always does before it wakes.\n\nI'm checking soil, checking every sign,\nthe way Dad taught us both so many years.\nThe storm moves closer; I can see the line\nwhere rain will hit. I'm neither hope nor fears\u2014\n\njust standing here, just listening, just still,\nand wishing that you'd stayed here on the hill.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000343",
+      "topic": "a grandmother's sewing drawer",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "What I Found When You Were Gone",
+      "poem": "I opened up your sewing drawer today\nand found the things you kept but never showed\u2014\nthe tangled spools of thread in disarray,\nthe needles bent from years along the road.\n\nA thimble worn so thin I see through it,\nthe scissors dull, their handles smooth and warm,\nand buttons loose, each one a counterfeit\nof something whole before it came to harm.\n\nThe pattern pieces crumbled at the seam,\nthe measuring tape curled like a snakeskin shed,\nand fabric scraps that held some careful dream\nof dresses made for children long since dead.\n\nI closed the drawer and left your things right there\u2014\na map of how you loved us through repair.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000542",
+      "topic": "a map with one town circled",
+      "form": "short lyric poem",
+      "title": "The Circle",
+      "poem": "A map lies open on the kitchen table,\nOne town marked in red, a perfect ring.\nYour finger traces roads through farmland, stable\nAnd distant, while the kettle starts to sing.\n\nThe circle holds a life we haven't lived there,\nA place where neither of us knows a name.\nYou found it yesterday, some half-remembered\nAddress from a letter, now a game.\n\nThe highways blur; the blue lines cross and tangle.\nThe marked town sits alone, precise, and small.\nWe study it from every distant angle\u2014\nTwo people reading futures in a scrawl.\n\nTomorrow we drive toward that circled boundary.\nTonight we fold the map and drink our tea.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000721",
+      "topic": "a comet seen from a nursing home window",
+      "form": "free verse with crisp line breaks",
+      "title": "Visitor",
+      "poem": "The comet slides past the nursing home at three a.m.,\nand Mrs. Chen won't sleep through it, won't miss\nthe way it drags its tail like a broom across\nthe black between the stars. She rings the bell.\nAn aide wheels her to the window where the frost\nhas made its own small world of crystal ferns.\nThe comet burns. She touches glass gone cold\nand whispers something in Mandarin\u2014a name,\nmaybe, or a prayer, or just the sound\na person makes when witnessing returns\nwhat decades buried: her father's study lamp,\nthe way her daughter's hair caught light like that.\nThe tail sweeps on, indifferent, ancient, true.\nShe does not look away.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000722",
+      "topic": "a comet seen from a nursing home window",
+      "form": "short lyric poem",
+      "title": "Visitor",
+      "poem": "The nurse adjusts the blinds so Mrs. Chen\ncan see the brightness trailing toward the west.\nShe hasn't left this room in seven days\u2014\nher daughter promised something worth the wait.\n\nThe comet moves so slow it seems to freeze,\na scratch of light across the darkening sky.\nHer hand, all bones and paper, grips the sill.\nShe whispers something no one understands.\n\nOutside, the world keeps turning, spinning on.\nInside, her breath comes shallow, thin, and rough.\nThe visitor won't come this way again\u2014\nshe knows this, knows the math of years and ice.\n\nBut for tonight, the window holds the thing\nthat traveled farther than she ever will.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000537",
+      "topic": "the quiet after fireworks",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Cleanup Crew Stands Down",
+      "poem": "The last red ember falls into the lake,\nand suddenly my ears forget the noise.\nI'm holding spent shells in a metal rake\u2014\nthe sulfur-smell still clings; I hear no voice.\n\nMy daughter's gone to bed, her eyes still wide.\nThe neighbors turned their porch lights off by ten.\nI scrape the scorched grass where the shells collide\nand wonder if I'll feel this peace again.\n\nThe silence isn't restful\u2014it's a weight,\na held breath after someone's stopped their scream.\nThe dark just waits, indifferent, for me to skate\nacross this raked-clean yard like some old dream.\n\nOne shell remains half-buried in the sod.\nI leave it there. Even I need a god.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000934",
+      "topic": "a barber sweeping hair after closing",
+      "form": "prose poem with poetic compression",
+      "title": "After Hours",
+      "poem": "The broom whispers across linoleum tiles,\ncollecting the day in gray-brown drifts that cling\nto bristles like the shop itself holds on.\nHis reflection moves in the dark mirror\u2014\na man erasing what remains of other men's\nambitions, other men's attempts at looking good.\nThe radio hums something from the eighties.\nA single hair catches the overhead light,\nsuspended between floor and air, refusing\nto settle. Outside, the strip mall empties.\nHe sweeps it again, and again, the same corner,\nbecause the work asks nothing of him now but rhythm,\nand rhythm is what he has left when the last customer\nhas paid and walked out into his own particular evening.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000932",
+      "topic": "a barber sweeping hair after closing",
+      "form": "short lyric poem",
+      "title": "After Hours",
+      "poem": "The floor is stippled with the day's spent hair,\nFine copper strands that catch the fading light.\nHe sweeps them toward the center, smooth and bare,\nAnd dust motes rise and settle through the night.\n\nThe mirrors hold his reflection, tired and worn,\nA man who's stood all day in his small space.\nThe broom moves rhythmic, steady since the morn,\nCollecting what fell loosely on this place.\n\nThe bottles on the shelf throw shadows long,\nThe chair sits empty, chrome and leather dark.\nHe hums a half-forgotten, tuneless song,\nAnd sweeps the corners where the bristles mark.\n\nThe pile grows thick, the trash bag takes it all\u2014\nTomorrow morning, strangers fill this hall.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000877",
+      "topic": "a broken umbrella in a subway grate",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Umbrella in the Grate",
+      "poem": "The umbrella fell between the metal slats,\nIts fabric torn where someone's heel came down.\nA stranger's lost thing lying where it sat,\nOne spoke bent upward like a broken crown.\n\nThe rain still fell on platforms far below,\nWhile commuters stepped across without a glance.\nThat canopy would never break the flow\nOf water pooling in its circumstance.\n\nThe handle caught on rusty iron teeth,\nHalf-swallowed by the city's hungry jaw.\nA small flag of surrender, underneath\nThe hurried feet that never saw its flaw.\n\nNo one descends to fish it from the dark\u2014\nJust one more thing the subway swallowed whole.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000151",
+      "topic": "two strangers sharing an umbrella",
+      "form": "free verse with crisp line breaks",
+      "title": "Under the Same Cloth",
+      "poem": "The rain comes down in sheets of silver wire.\nA stranger steps beside me at the curb,\nthen offers half an umbrella, black and dire.\nOur shoulders touch; we move without a word.\n\nThe water drums a rhythm on the nylon.\nHer hair smells like almonds and wet wool.\nI watch the pavement split in seams of sky-on\ngrey, and think how small this shelter pulls\n\nus into something close but still unnamed\u2014\ntwo people who tomorrow won't recall\nthe other's face, yet shared this moment framed\nin rain, the umbrella's rim our common wall.\n\nAt the next block she turns without goodbye.\nI walk on, drenched, beneath an empty sky.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

@@ -1,0 +1,270 @@
+{
+  "run": "fable5__case01_budget1000_seed1",
+  "call_idx": 26,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000216",
+      "topic": "a cracked teacup on a windowsill",
+      "form": "imagist poem focused on concrete details",
+      "title": "The Cup at Dawn",
+      "poem": "The morning light lays bare the hairline fissure\nthat runs from lip to base like a scar.\nInside, the ring where coffee stained the glaze\u2014\na brown eclipse that will not come clean.\n\nOne handle chips where Mrs. Chen's thumb pressed\nten thousand times before the stroke took speech.\nThe saucer's gone, or broken, or both things.\nIt balances there among the geraniums,\n\nand when the wind moves through the open frame\nand shakes the sill, the cup does not fall down.\nA single crack holds it entire and still,\nthe way a fault line holds a house in place.\n\nHer daughter cannot bring herself to throw\naway what broke but will not quite let go.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000667",
+      "topic": "a city bus crossing a bridge at sunrise",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Number 7 Bus",
+      "poem": "O diesel-breathing chariot of the dawn,\nYour yellow hull cuts through the mist withdrawn,\nThe bridge's iron rails beneath you sing\nAs morning light makes every rivet ring.\nYour wipers beat their small and faithful prayer,\nYour headlights pale in gold-suffused air,\nWhile Mrs. Chen clutches her shopping bag\nAnd feels her tired shoulders cease to sag\u2014\nOne more day's crossing toward the hospital\nWhere she will sit beside her husband's small\nAnd oxygen-thin breathing, hand in hand.\nThe bridge suspends her in this golden strand\nBetween the dark she left and what awaits,\nAnd still you carry her through your open gates.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000019",
+      "topic": "a childhood kitchen remembered years later",
+      "form": "prose poem with poetic compression",
+      "title": "The Linoleum",
+      "poem": "The kitchen floor was yellow with a pattern of small flowers, worn gray at the corners where she stood to make bread. Years later, you notice your own hands move the same way\u2014thumb pressed into the dough's soft resistance\u2014and you understand that her body lives in yours like a second skeleton. The radio on the sill played the same three stations. There was a blue bowl she mixed in, chipped at the rim, and you can still feel its weight, still taste the raw cookie dough she let you steal when she wasn't looking, though she was always looking. The light came through the window above the sink at four o'clock and made everything gold. You have tried to find that kitchen again but it is gone\u2014the house sold decades ago, the linoleum certainly replaced\u2014yet your hands remember the exact temperature of the water she ran for washing up, and when you close your eyes you are small again, standing on the stool, watching her wrists move in the soapy circle. She is dead now, and you are the one standing where she stood, and the light falls the same way on nothing.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000623",
+      "topic": "a pharmacy receipt used as a bookmark",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Prescription Slip",
+      "poem": "A pharmacy receipt, printed thin as skin,\nMarks chapter seven where her reading stopped.\nThe date reads back two months; the items in\nThe list: her mother's pills, the ones she'd propped\n\nBeside the nightstand in that final week.\n(Metoprolol, Lasix, one more thing\nWhose name she'll never need to speak\u2014)\nThe bookmark curls; the paper's yellowing.\n\nShe opens to the passage left behind,\nExpects the story to resume its way,\nBut finds instead her own forgotten mind\nHas moved ahead to some uncertain day\n\nWhen receipts are simply receipts once more,\nAnd books stay open where they should be read.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000890",
+      "topic": "a beekeeper removing a hive from a church wall",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Removal",
+      "poem": "He came at dawn with smoke and veil of net,\nThe beekeeper whose hands had long since learned\nThat every hive's a locked and living debt\u2014\nThe one beneath the steeple eaves, which turned\nThe church bell's tolling into something strange:\nA vibrant hum that made the hymns seem thin.\nHe worked with smoke to make them want to range,\nThen cut the comb away, brick-dust and resin.\nThe priest stood back and watched the white box fill\nWith ten thousand gold bodies, thrumming, mad\nWith displacement. On the sill, one bee lay still\u2014\nThe queen perhaps, or just a scout gone sad.\nHe sealed the box. The wall showed raw and bare.\nThe church bell rang. The bees were everywhere.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000764",
+      "topic": "a tailor measuring a wedding suit",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "The Tailor's Measure",
+      "poem": "The inseam where his father's cuff once frayed,\nThe shoulder seam that bears the weight of dread,\nThe button-holes that strain against his chest,\nThe lapels folded like a prayer at rest,\nThe waistband cinched one notch beyond the true,\nThe sleeve that stops an inch short of his wrist,\nThe hem that hems a man he never kissed,\nThe pocket where he placed her note to read,\nThe thread that holds what cannot come undone,\nThe mirror where two ghosts stand merged as one.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000094",
+      "topic": "a letter found inside a library book",
+      "form": "prose poem with poetic compression",
+      "title": "The Bookmark",
+      "poem": "The letter slipped from page 247 like a moth pressed thin by years. It was addressed to no one\u2014just *You*, in blue ink, the handwriting gone nervous at the end. A woman's name signed it, Margaret, dated 1987. I held it by its edges. The paper had the yellow of a bruise healing into cream. She wrote about the weight of his suitcase when she carried it to the car, how she'd marked her place in this very book\u2014*Anna Karenina*, the spine cracked like old bone\u2014before driving him to the station. She wondered if he'd think of her in the new city, if he'd buy the cheese he loved, if he'd notice that she'd written in the margins of chapter twelve. The letter ended: *I know you won't write back. I'm writing this so I'll remember that I tried.* When I checked the card pocket, the book had never been checked out. It sat on the shelf for thirty-seven years, her words folded in darkness, his answer still unwritten.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_001114",
+      "topic": "a meteor shower over a prison yard",
+      "form": "prose poem with poetic compression",
+      "title": "November Visitation",
+      "poem": "The men stood in the yard at count, their shadows pooled beneath the floods, when the first stone fell through November and split the dark. No alarm. The guards did not move. A second light scored the chain-link fence, and Ramirez, who was forty-three and had forgotten stars, watched it descend like a dropped pearl through the atmosphere of his forgetting. The shower came then\u2014not rain but arrival, each meteor a small betrayal of the laws that held him there, burning through the same sky that burned above the commissary, the infirmary, the rows of cells where men lay counting hours instead of light. One fragment caught the razor wire and held there, cooling. Ramirez did not point. He did not speak. He simply stood among the others in that brief and ancient brightness, his face turned upward like a man remembering a name he cannot quite pronounce, and felt the universe make its indifferent claim on him\u2014not forgiveness, never that, but the simple fact of being witnessed by something older than his crime, older than the walls, burning itself to nothing just to say he was still here, still part of the turning world.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000663",
+      "topic": "a city bus crossing a bridge at sunrise",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Commuter",
+      "poem": "The Number 7 bus, its diesel-warm and slow,\nClimbs toward the bridge where first light starts to break.\nInside, a nurse in scrubs of faded blue\nGrips the cold rail, her shift work almost through.\nThe span beneath her fills with golden glow,\nAnd all the sleeping city starts to wake.\nThe windows stream with amber, pink, and new,\nAnd she can almost feel her daughter's hand\u2014\nThe small cold fingers she no longer knew,\nNow grown and gone to some far distant land.\nThe bridge's cable hangs like strung guitar,\nEach car that passes heading toward the star.\nShe looks away and smooths her creased uniform,\nThen turns back slowly, waiting for the form.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_000125",
+      "topic": "a farmer listening to distant thunder",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Distant Complaint",
+      "poem": "He stops the combine at the field's far edge,\nOne hand upon the wheel, and tilts his head.\nThe thunder rolls across the county line\u2014\nNot here, but close enough to taste like wine\n\nOf ozone mixed with dust that coats his tongue.\nHe watches how the cottonwoods have swung\nTheir pale leaves upward, showing silver skin,\nA signal that the wet is closing in.\n\nHis father's almanac sits in the cab,\nIts pages marked with notes in pencil stab\u2014\n*July storms bring the locusts,* one reads clear.\nHe knows that book by heart. He knows his fear.\n\nThe sound fades east. The sky remains a dome\nOf brass. He shifts to gear and heads back home,\nThe engine roaring as the storm rolls on\u2014\nAll threat, no mercy, and no rain. Just gone.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000839",
+      "topic": "a burned cookbook in a rented room",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "The Inventory of Loss",
+      "poem": "The spine is charred to nothing, boards are ash,\nThe pages curled like hands that tried to grasp.\nThe marginal notes in her small careful script\u2014\n\"Too much salt here\" and \"feed them this\"\u2014have slipped\nInto the black. The photo, badly scorched,\nShows her in '72 before the porch\nWas built, before the kids, before the years\nOf Tuesday roasts that dried despite her tears.\nThe index cards with family recipes\u2014\nHer mother's cake, the bread that came with ease\u2014\nAre orange ghosts of what they used to say.\nWhat burned was not the paper, not the clay\nOf all those dishes she would cook by heart:\nIt was the hand that held them from the start.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001184",
+      "topic": "a weather vane turning before a storm",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "The Vane Before",
+      "poem": "The copper rooster swings from north to west,\nAnd strains against the pin that holds it fast.\nThe wind arrives in gusts, then dies to rest,\nThen rises up again, more sharp, more vast.\nThe barn doors creak; the weathered boards complain;\nThe rooster twists as if to break its tether.\nThe clouds descend like curtains thick with rain,\nAnd still it turns, that indicator of weather.\nThe mailbox shivers on its wooden post;\nThe flag inside begins its urgent dance.\nThe rooster spins as if possessed, almost\nFrantic now, in its metallic trance.\nThe first real drops fall fat and cold and slow\u2014\nAnd still it turns toward what we do not know.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000671",
+      "topic": "a city bus crossing a bridge at sunrise",
+      "form": "elegy without overt sentimentality",
+      "title": "The 6:47 to Union Station",
+      "poem": "The number twelve bus labors up the span\nAs morning breaks in copper on the steel.\nA nurse in scrubs, her shift completed, can\nSee her reflection wobble in the wheel.\n\nThe bridge's rivets catch the amber light\nLike buttons on a coat she'll never wear.\nShe holds her purse the way she held last night\nHer mother's hand\u2014with neither hope nor prayer.\n\nThe bus lurches; the city swings into view,\nAll glass and shadow, indifferent, vast.\nShe thinks of how the living carry through\nOn borrowed time, as if it were their last.\n\nThe driver does not turn; the engine drones.\nShe rests her forehead on the window's cold, hard pane.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000557",
+      "topic": "snow melting from a statue",
+      "form": "short lyric poem",
+      "title": "The Superintendent's Rounds",
+      "poem": "The bronze boy's upturned palm collects the melt,\nA pooling that the morning sun compels.\nThe snow slides down his cheek in channels felt\nLike tears a foundry worker never tells.\n\nHis cast-iron curls release their crown of white;\nThe water finds the seams where joints were made.\nA custodian, making rounds at night,\nNotices how the plinth begins to fade\u2014\n\nA ring of rust blooms where the drip pools deep,\nAnd salt from yesterday's aggressive spread\nHas pitted surfaces that time would keep\nIntact, had snow not thawed above his head.\n\nThe boy stands empty-handed now, and wet.\nThe superintendent notes it in his book.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001018",
+      "topic": "a dry fountain in a public square",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the Fountain Keeper",
+      "poem": "Dear Mr. Chen, who left last spring for good:\nThe basin cracks in patterns like a hand.\nWhere children threw their pennies, now there's wood\u2014\nA plywood sheet nailed down across the sand.\n\nThe cherub's nose has weathered into stone\nSo smooth it looks like something worn by time,\nAnd pigeons nest inside, their voices blown\nAcross the square in one repeated chime.\n\nI bring my lunch here still, though no one comes.\nThe benches hold their paint in peeling strips.\nLast week a woman counted out her crumbs\nAnd fed them to the sparrows from her lips.\n\nShe didn't know\u2014how could she\u2014that you made\nThis place. That you were here at five each dawn.\n\nTitle: Letter to the Fountain Keeper\n\nDear Mr. Chen, who left last spring for good:\nThe basin cracks in patterns like a hand.\nWhere children threw their pennies, now there's wood\u2014\nA plywood sheet nailed down across the sand.\n\nThe cherub's nose has weathered into stone\nSo smooth it looks like something worn by time,\nAnd pigeons nest inside, their voices blown\nAcross the square in one repeated chime.\n\nI bring my lunch here still, though no one comes.\nThe benches hold their paint in peeling strips.\nLast week a woman counted out her crumbs\nAnd fed them to the sparrows from her lips.\n\nShe didn't know\u2014how could she\u2014that you made\nThis place. That you were here at five each dawn.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 16,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000638",
+      "topic": "wild horses near a radio tower",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Herd Below the Tower",
+      "poem": "The wild horses graze in the desert scrub below,\nTheir ribs like xylophone keys, their manes a tangled show.\nThe tower above them hums its constant electromagnetic song,\nA frequency so high that nothing here belongs.\n\nA mare with a scar across her shoulder stops to drink\nFrom a pool that tastes of copper, salt, and zinc.\nThe tower's red light blinks in time with her own breath,\nAs if some distant hand were counting down to death.\n\nShe does not know the voices traveling through the air\u2014\nThe weather reports, the stock quotes, the prayers\u2014\nThat pass through her body like invisible rain,\nWhile she stands in the dust and bears her pain.\n\nAt dusk, when the hum grows louder, they all turn\nAnd move as one, the way that wild things learn,\nAway from the light, toward a ridge of stone,\nAnd she follows, though she walks alone.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 17,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000715",
+      "topic": "a vending machine glowing in a motel hallway",
+      "form": "fragmentary modern lyric",
+      "title": "The Machine at 2 a.m.",
+      "poem": "The vending machine hums its four-note song\nbehind the ice machine, fluorescent-strong,\nwhere Janet from 247 stands alone,\nher husband's snoring traveling through the stone.\n\nShe feeds it quarters\u2014three, then one, then two\u2014\nfor Cheetos she won't eat, for Mountain Dew.\nThe coil turns. A bag descends and falls.\nShe does not take it from the lighted walls.\n\nInstead she stands there in her motel robe,\none hand against the warm glass, like a globe\nshe's looking into, seeing nothing there\nbut her own face reflected in the glare.\n\nTomorrow they drive home. Tonight she came\nhere for a reason she cannot name.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 18,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000267",
+      "topic": "an empty theater before rehearsal",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Stage Manager Arrives Early",
+      "poem": "I came at six to check the ancient locks,\nAnd found the house in darkness, row on row\nOf seats that gleamed like teeth inside their boxes\u2014\nA mouth that opened, waiting to say no.\n\nThe curtain hung in folds of burgundy,\nThat dusty red that no one's seen in years,\nAnd I stood in the pit where melody\nOnce lived, before the theater lost its ears.\n\nThe floorboards creaked beneath my Sunday shoes.\nI'd swept this stage for thirty years or more,\nBut something in the silence made me lose\nMy breath\u2014I sat down on the painted floor.\n\nThe bulbs above would soon be burning bright,\nAnd voices would come flooding through these walls.\nBut for this moment, I held back the light\u2014\nI kept the dark inside these empty halls.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 19,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001056",
+      "topic": "a moth trapped inside a lampshade",
+      "form": "imagist poem focused on concrete details",
+      "title": "The Moth in the Shade",
+      "poem": "A dusty wing beats once against the linen,\nThen once again, a dry and measured sign.\nThe bulb beneath throws up its heat, a furnace\u2014\nAnd still the creature climbs the pleated spine.\n\nShe sees the world through rippled, cream-lit paper,\nThe room beyond distorted, trapped, and strange.\nEach corner of this prison glows and trembles;\nOutside, the actual dark she cannot change.\n\nHis fingernail could lift the shade and free her,\nBut he sits reading in the leather chair,\nContent to let the lamp burn through the evening,\nAttending to his page and not the prayer\n\nOf wings that scrape the fabric, soft and urgent\u2014\nSmall erasures of a life worn thin.\nHe turns the page. The moth climbs toward the brightness,\nForever burning just to touch the skin.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 20,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000816",
+      "topic": "a rooftop garden above traffic",
+      "form": "imagist poem focused on concrete details",
+      "title": "Penthouse Rows",
+      "poem": "A nurse who works the night shift tends her bed\nOf tomatoes in terra-cotta, cracked and red.\nThe stems are bound with twine from a hardware store;\nShe checks the soil each dawn before the four\nO'clock alarm that sends her down to care\nFor strangers' fevers in the stale air.\nBelow, the avenue exhales its fumes\u2014\nShe waters green things in these concrete rooms.\nA sparrow built a nest in last year's vine;\nShe left it there, though pigeons also whine.\nThe fruit grows warm and splits against the sun.\nShe picks them when her graveyard shift is done,\nAnd sets them on a sill to catch the light\u2014\nSmall salvage from the city's hungry night.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 21,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000954",
+      "topic": "a piano left in an abandoned house",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The Steinway in Ashwood Lane",
+      "poem": "The piano sits where morning light falls through\nThe broken window, dust motes dancing slow.\nIts ivory keys have yellowed into rue,\nAnd spider silk connects each high and low.\nA child's stuffed bear rests on the fallboard, pressed\nAgainst the wood where small hands learned to play.\nThe pedals gather rust; the strings arrest\nNo music now\u2014they merely hold and sway.\nThe woman at the door (the agent, new)\nWon't touch it; knows what happens when you do\u2014\nHow memory floods through fingers, note by note,\nAnd catches in your throat like something broke.\nShe turns away and locks the gate outside.\nThe Steinway waits. The house remembers pride.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 22,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000296",
+      "topic": "a small fire kept alive through the night",
+      "form": "elegy without overt sentimentality",
+      "title": "The Night Watch",
+      "poem": "She feeds the woodstove one last split at ten,\nThen sits with coffee in her mother's chair,\nThe draft-glass glowing gold, the ash-tray where\nHer father left his Salems. Once again\nThe kindling catches\u2014small, insistent flames\nThat climb the oak and whisper through the flue.\nShe thinks of how the nurses found her blue,\nThen brought her back. She doesn't know their names.\n\nOutside, the March snow settles on the pines.\nThe fire shrinks to coals the color of\nA stopped heart, yet she will not let it move\nBeyond the edge of what she can refine\nWith poker, breath, and one more piece of wood.\nWhen dawn comes grey, the embers will be good.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 23,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000192",
+      "topic": "a phone booth in a desert town",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Operator's Last Call",
+      "poem": "I've kept this booth alive for thirty years,\nreplaced the glass when tumbleweeds came through,\nwiped desert salt from buttons, dried the tears\nof salesmen calling wives they never knew.\n\nThe metal reeks of sun and rust and time.\nLast Tuesday, Mrs. Chen came in at dusk\u2014\nshe fed her quarters in, began to climb\nthe numbers of a son in Fresno's dust.\n\nI watched her hand shake on the dial's face.\nShe never reached him. No one answered. Still,\nshe stood there listening to that empty space,\nthe receiver pressed against her will.\n\nToday she's gone. The phone booth stands alone.\nI wonder what I'll do when no one calls\u2014\nwhen I myself become this weathered stone,\nthis hollow thing that no one needs at all.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 24,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_001128",
+      "topic": "a tailor's chalk mark on dark wool",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Tailor's Mark",
+      "poem": "The chalk line runs from shoulder down to cuff,\na thread of white that maps what must be cut.\nThe tailor's hand is steady, sure enough\u2014\nshe knows the weight of wool, the pattern's rut.\n\nHer fingers trace the seam that will not show,\nthe hidden architecture underneath.\nA widow comes with fabric dark as woe;\nher husband's suit, its arms like empty sheath.\n\nThe chalk dust settles on the tailor's sleeve,\nfine powder clinging where her pulse beats fast.\nShe marks the place where cloth will have to leave,\nwhere what was shaped must fit the present, past.\n\nThe line glows bright against the heavy weave\u2014\na measured ghost of all we must bereave.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

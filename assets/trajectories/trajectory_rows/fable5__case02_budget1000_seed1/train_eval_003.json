@@ -1,0 +1,72 @@
+{
+  "run": "fable5__case02_budget1000_seed1",
+  "call_idx": 3,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000647",
+      "topic": "a choir practicing in an empty school",
+      "form": "short lyric poem",
+      "title": "Acoustics",
+      "poem": "Voices climbing\nthe vaulted hallway.\nFluorescent hum underneath.\nOne girl's vibrato\ncatches the radiator.\nThey hold the note\nuntil the custodian\nstops sweeping.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000617",
+      "topic": "a pharmacy receipt used as a bookmark",
+      "form": "short lyric poem",
+      "title": "Paper Marker",
+      "poem": "The receipt curls\nat spine creases.\nDrugstore ink fading.\nIbuprofen. Bandages. Antacid.\nSomeone's small emergencies\npressed between pages\nof someone else's story.\nA stranger's ailments\nholding the place.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000961",
+      "topic": "a supermarket aisle during a blackout",
+      "form": "free verse with crisp line breaks",
+      "title": "Aisle Seven",
+      "poem": "The freezer hums stopped.\nFluorescent grid goes dark.\nA woman's hand\nreaches for yogurt\nshe cannot see.\n\nSomeone's phone lights up\u2014\npale blue on rows\nof invisible cans.\nA child asks why\nthe store forgot to breathe.\n\nMilk sweats in darkness.\nCheckout beepers silent.\nOne egg rolls\nacross linoleum,\nfinds the drain.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000240",
+      "topic": "the smell of oranges in winter",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "December Citrus",
+      "poem": "My mother peels one\nin the cold kitchen.\nOil mists the air.\nI'm seven, sick upstairs.\n\nShe brings me segments\non a chipped blue plate.\nOutside, the world freezes.\nInside, bright and bitter.\n\nI don't remember\nwhat illness took me.\nI remember her hands.\nI remember the smell.\n\nNow in supermarkets\nI stop at the pyramids\nof fruit stacked for winter.\nMy eyes water.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001125",
+      "topic": "a meteor shower over a prison yard",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "Yard Time",
+      "poem": "The cons were out\nwhen the sky cracked open.\nNobody moved at first.\n\nThen Martinez pointed up\u2014\na streak of white\nburning through the dark.\nMore came. More.\n\nThe guards watched the guards.\nThe men watched the fire.\n\nFor once nothing fell\nexcept light.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000143",
+      "topic": "a satellite burning up over the ocean",
+      "form": "meditative poem with a turn near the end",
+      "title": "Reentry",
+      "poem": "A metal shell descends\nthrough layers of nothing.\nThe ocean below\ndoesn't know it's coming.\n\nFire blooms orange,\nthen white\u2014\na thing that was useful\nbecoming light.\n\nThe waves keep moving.\nSalt doesn't pause\nfor the falling.\n\nYet someone watched it cross the sky,\nheld the moment like a secret,\nand called it beautiful.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

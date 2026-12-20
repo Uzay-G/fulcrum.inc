@@ -1,0 +1,226 @@
+{
+  "run": "opus46__case00_budget1000_seed2",
+  "call_idx": 28,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000463",
+      "topic": "a clock that stopped during a storm",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "What You Missed",
+      "poem": "Dear\u2014the clock stopped at 3:47,\nlightning through the kitchen window,\nand I watched the second hand refuse to move.\nYou would have noticed how the rain\ncame sideways, how it sounded like gravel\nagainst the glass. How the power flickered\nbut didn't fail. The clock just *chose*.\nI stood there longer than I should have,\nwaiting for it to remember what it was meant to do.\nIt didn't. The storm passed.\nNow when I look at it, 3:47 means nothing\u2014\nnot morning, not afternoon, not even\na moment you were supposed to call.\nJust a number the world moved past\nwhile something in that kitchen froze,\nand I let it.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000083",
+      "topic": "an old dog dreaming beside a stove",
+      "form": "meditative poem with a turn near the end",
+      "title": "Warmth Memory",
+      "poem": "The dog's paws twitch against the linoleum.\nIn sleep, he runs the meadow behind the house\nthat burned down twenty years ago\u2014\nthe one his people never speak of.\nHis breath comes shallow, timed\nto the stove's tick and sigh.\n\nA coal shifts. Orange light catches\nthe cloudiness in his eye,\nthat milky film between him and the world.\nHe does not know he's old.\nIn the dream he is still quick,\nstill the one who chooses to return.\n\nBut even in sleep, his body knows.\nThe heat from the stove reaches him\nwhere he lies, and that is enough\u2014\nnot the meadow, not the running,\njust this: the warmth of something\nthat will outlast him by years,\nand the mercy of not knowing it.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000266",
+      "topic": "an empty theater before rehearsal",
+      "form": "elegy without overt sentimentality",
+      "title": "House Lights",
+      "poem": "The stage holds nothing but its own geometry\u2014\nboards worn smooth by feet that are elsewhere now,\na single spotlight's cone of dust\nwhere someone's blocking used to be.\n\nIn the wings, a velvet rope coils like a thing\nthat's given up. The prompt book lies open\nto a scene nobody's performed in seven years,\nmargins crowded with stage directions\nin handwriting that's probably dead.\n\nI count the empty seats: two hundred and twelve.\nEach one remembers the weight it held,\nthe small heat of attention.\n\nNow the theater breathes different air\u2014\nnot the thickness of an audience,\nbut the particular cold of a room\nthat's learned what it means to wait,\nto hold its shape for people\nwho've moved on to other stages,\nother cities, other kinds of light.\n\nThe rope, still coiled. The book, still open.\nNothing here forgets a thing.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000138",
+      "topic": "a satellite burning up over the ocean",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "Reentry",
+      "poem": "The satellite comes down like a swallowed coin,\nbright and sudden, and the ocean doesn't flinch.\nIt knew this was coming\u2014the metal skin peeling\nin long orange ribbons, the fuel cells\nopening their last honest fire to the atmosphere.\n\nBelow, a freighter cuts through black water,\nits captain asleep, his coffee gone cold\non the bridge rail. The debris field spreads\nlike a hand opening, each fragment\nits own small meteor, its own brief god.\n\nThe Pacific takes them without ceremony,\nwithout the courtesy of a sound\u2014\njust the hiss of steam where heat meets salt,\nand somewhere in the dark, a phosphorescent fish\nturns its head at the taste of burning aluminum.\n\nBy morning, nothing. The ocean forgets\nlike it forgets everything: the sunken cities,\nthe names of the drowned, the weight of all\nwe've ever thrown at it, asking it\nto swallow our mistakes and ask nothing back.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001153",
+      "topic": "a piano lesson heard through an apartment wall",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Through the Wall",
+      "poem": "Dear Mother,\n\nToday I heard someone learning your Chopin again\u2014\nthe same nocturne you played the winter you left.\nThe neighbor's child, I think. She stops\nat the same measure where your hands would tremble,\nwhere the left hand climbs and the right falls away.\n\nShe starts over. Again. Again.\n\nI've never heard you make that choice before,\nto keep trying. In your version, the silence\nafter the mistake was always final, always a door closing.\n\nBut this girl\u2014she's been at it for an hour.\nMy coffee's gone cold. The light's changed.\n\nShe found it. That passage. The one that breaks\nlike ice. I heard you in it then, heard you completely,\nbut younger, before you learned that some things\naren't worth the repetition.\n\nThe music's stopped now.\nI'm still listening.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000627",
+      "topic": "a pharmacy receipt used as a bookmark",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Pharmacist's Daughter Speaks",
+      "poem": "I found it wedged in *Jane Eyre*, a receipt\nfrom 1987\u2014your handwriting,\nthe date you filled Mom's prescriptions.\nAmoxicillin. Prednisone. Something\nfor the tremor in her hands.\nThe total: $23.47.\n\nYou kept reading past the fever,\npast the steroids that bloated her face\nin the wedding photos from that June.\nYou didn't mark your place\nwith bookmarks meant for bookmarks.\nYou used what was at hand\u2014\nproof of purchase, proof of trying,\nproof that even small transactions\nmatter enough to save.\n\nI'm turning pages now with that receipt\nbetween my fingers, and I swear\nI can still smell the pharmacy\u2014\nthat chemical garden where you stood\nin the white coat, counting pills\ninto amber bottles, building\na wall of small miracles\nagainst the dark.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000274",
+      "topic": "a river under an abandoned bridge",
+      "form": "prose poem with poetic compression",
+      "title": "What the Bridge Remembers",
+      "poem": "The river moves beneath like a forgetting\u2014dark water over stones that have learned to hold their silence. Once, footsteps were its metronome. Now only the current speaks, wearing the same path it wore a hundred years ago, indifferent to the rust blooming above it like a disease. The bridge's shadow falls across the water at the same angle it always did, the only constant between two forms of leaving. A beer can turns slowly in an eddy. A leaf that fell in autumn still hasn't made it downstream. Below, the river goes on doing what it does best: moving forward while staying exactly where it is.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000022",
+      "topic": "a childhood kitchen remembered years later",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Wooden Spoon",
+      "poem": "Stained with turmeric, its handle darkened\nwhere her thumb pressed a thousand times,\nyou hung from a nail above the stove\u2014\nnot decorative, just worn smooth\nas river stone. I can taste the burnt edges\nof dal where you scraped the pot,\nthe wooden fibers releasing their grain-smell\ninto steam. You were never cleaned properly,\njust rinsed, left to season yourself\nyear after year. Now when I hold\na new spoon\u2014pristine, balanced\u2014\nmy hand doesn't know what to do.\nIt's looking for the place where the wood\nhad warped slightly to the left,\nthe small dark burn mark near the bowl,\nthe way it would knock against teeth\nwith its particular music. Such an ordinary\nthing to miss. Such an ordinary thing\nto have been, and to have mattered.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000775",
+      "topic": "a ferry horn in dense fog",
+      "form": "fragmentary modern lyric",
+      "title": "Signal",
+      "poem": "The horn splits fog like an axe through felt.\nOnce. Twice. A third time\u2014\nsomeone counting, someone afraid.\n\nThe bow slides through nothing.\nRails drip. A woman's coat darkens.\n\nWhat arrives arrives unsigned.\nThe horn again, and I understand:\nwe are the fog's passengers,\nthe fog our only destination.\n\nThe captain doesn't know\nif he's moving forward or sinking.\nThe horn knows less.\n\nIt speaks anyway\u2014\nthat terrible clarity,\nthat sound like a word\nyou can't take back,\nechoing off what you cannot see.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001146",
+      "topic": "a piano lesson heard through an apartment wall",
+      "form": "imagist poem focused on concrete details",
+      "title": "Through Plaster",
+      "poem": "The C major scale rises like steam.\nA child's finger finds middle C again,\nagain\u2014the same note a hammer\nstriking the same nail.\n\nThen Chopin. Nocturne in E-flat.\nThe wall trembles. I taste plaster dust.\nHer right hand reaches for something\njust beyond the keyboard's edge.\n\nA mistake. She backs up, restarts.\nThe opening phrase rebuilds itself,\nslower this time, each note\na deliberate footstep.\n\nWhen she holds the final chord,\nI hear the pedal depress\u2014\nthat underwater sound,\nthe strings continuing to sing\nin the dark after her hands leave.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000490",
+      "topic": "a greenhouse in late autumn",
+      "form": "fragmentary modern lyric",
+      "title": "Glass House, November",
+      "poem": "The tomato vines have gone to rust.\nOne fruit, forgotten on a lower branch,\nhas split\u2014sweetness fermenting\ninto something else.\n\nThe heater ticks. Ticks again.\nOutside, the maples have already surrendered\ntheir copper. Inside, the air tastes\nof earth and the green that won't stop\ntrying.\n\nA spider web catches the afternoon slant\u2014\neach thread beaded with condensation\nlike a string of small failures\nstrung between the metal frame and what grows.\n\nI touch a leaf. Still warm.\nStill reaching for something\nit will never reach.\n\nThe door closes behind me.\nThe glass fogs.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000546",
+      "topic": "a map with one town circled",
+      "form": "imagist poem focused on concrete details",
+      "title": "The Circle",
+      "poem": "A ballpoint pen, its blue already fading,\nmarks the town where my mother died.\nThe map creases there, worn soft\nas cloth rubbed between fingers for years.\n\nOther towns sprawl unnamed around it\u2014\ngray roads, green shading for forest,\na thin line marking the river\nthat never reaches anywhere important.\n\nThe circle isn't perfect.\nThe pen wavered. My hand shook.\n\nThis is the only place I've returned to\nin my mind. Not the hospital.\nNot the house. Just this small dot\non crumpled paper, this one town\nwhere the ink pooled slightly,\nwhere I pressed down too hard,\nwhere I wanted to burn through.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000059",
+      "topic": "the first snow in a noisy city",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "The City Accepts Whiteness",
+      "poem": "The jackhammer stops.\nThe siren fades to nothing.\nA bus idles, holding its breath.\nThe couple arguing outside the bodega fall silent\u2014\ntheir voices, those familiar instruments, suddenly foreign.\nThe construction worker sets down his drill.\nThe delivery cyclist unclips from the pedals.\nEven the dog walker pauses, leash slack, watching\nthe way the flakes erase the fire escape,\nerase the graffiti, erase the scar of last week's accident.\nThe city, that animal of constant noise,\nhas its mouth filled with snow.\nThe pigeons abandon their corners.\nThe sirens remember they were tired.\nAnd in this small erasure, this temporary forgetting,\nyou hear what the city has been screaming to cover:\nthe sound of itself, still, at last, becoming quiet enough\nto break.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000724",
+      "topic": "a comet seen from a nursing home window",
+      "form": "prose poem with poetic compression",
+      "title": "The Visitor",
+      "poem": "The nurse wheels Mrs. Chen close enough to the window that her breath fogs the glass. A comet hangs above the parking lot like a dropped chandelier, its tail a brushstroke of burnt silver. She has seen ninety-three winters, three husbands, a daughter become a stranger. The comet will not return in her lifetime\u2014everyone has been kind enough to mention this. She watches it anyway, the way she watches the cardinal that visits the feeder, the way she watched her granddaughter's face the last time, looking for something she could keep. The tail wavers. Outside, a man smokes by the dumpsters, oblivious. The television behind them plays a game show. Mrs. Chen's hand, spotted and thin as tracing paper, presses against the pane. She does not ask why beauty insists on arriving in the shape of something leaving.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000550",
+      "topic": "a map with one town circled",
+      "form": "fragmentary modern lyric",
+      "title": "Cartography",
+      "poem": "The red circle bleeds through\nto the back of the paper.\nSomewhere between the compass rose\nand the dotted line for county roads,\nsomeone's finger pressed so hard\nthe pen went through.\n\nThat's where I'm from.\nThat's where I'm not.\n\nThe map is old enough\nthat some streets have been renamed,\nthe river rerouted. The cemetery\nstill marked with a cross,\nstill full.\n\nI trace the circle with my thumb\u2014\nit doesn't close. Never quite closes.\nThe red is faded now, almost brown,\nlike something dried.\n\nLike something they wanted to find\nand couldn't.\nLike something they found\nand had to mark so they'd remember\nwhich direction not to go.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 16,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000779",
+      "topic": "a ferry horn in dense fog",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What the Horn Announces",
+      "poem": "The horn calls and the fog thickens,\nthe horn calls and we cannot see the opposite shore,\nthe horn calls and a gull's wing cuts through nothing,\nthe horn calls and the railing grows slick beneath our palms,\nthe horn calls and we forget which direction we were traveling,\nthe horn calls and a child asks if we're still moving,\nthe horn calls and the engine's vibration is all we know of motion,\nthe horn calls and somewhere ahead the dock exists or doesn't,\nthe horn calls and we stand among strangers who have become our only evidence,\nthe horn calls and the fog enters our mouths like a question,\nthe horn calls and we understand we agreed to this crossing,\nthe horn calls and the other shore, if it exists, is calling back.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 17,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000606",
+      "topic": "a closed amusement park in rain",
+      "form": "imagist poem focused on concrete details",
+      "title": "Rust Season",
+      "poem": "The carousel horses weep varnish.\nRain pools in the cup of a tilted teacup ride\u2014\nmosquito larvae beginning their dark arithmetic.\n\nA ticket booth's window reflects nothing.\nThe operator's stool still holds the shape\nof someone who left mid-August.\n\nChain-link fence. Bent admission gate.\nOne red balloon, deflated, caught\nin the skeletal arms of the Ferris wheel.\n\nWater finds the cracks in concrete,\npatient as a locksmith.\nThe funhouse mirror lies flat on its back,\nreflecting only sky.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 18,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000199",
+      "topic": "migrating birds over a parking lot",
+      "form": "prose poem with poetic compression",
+      "title": "The Thousand",
+      "poem": "They came down through the sodium lights like ash, like a flock of burnt paper finding its way back to sky. The parking lot had trapped the heat all day, and now it rose in waves that bent the birds' reflections into something else entirely\u2014not quite water, not quite solid ground. A woman stood by her minivan eating cold pizza from a box, watching them settle briefly on the asphalt, their feet making no sound against the blacktop. They were heading south, or they had been. Now they seemed confused by this false prairie of painted lines and discarded receipts, this place that promised nothing. In the distance, a shopping cart gleamed like a steel altar. The birds lifted as suddenly as they'd come, their wings catching the floodlights, and for one moment the parking lot became a cathedral of their making\u2014temporary, beautiful, utterly indifferent to the woman who'd stopped eating to see it.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 19,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000599",
+      "topic": "a fisherman mending a net at dawn",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What the Net Knows",
+      "poem": "The knot pulls tight against his thumb.\nThe knot that held through yesterday's storm.\nThe knot that didn't hold.\nHis fingers find the frayed edge, the betrayal.\nSalt crusted in the weave.\nSalt and the small bones of things.\nThe needle passes through\u2014thread, mesh, thread.\nThe rhythm older than his grandfather's grandfather.\nThe rhythm that says: repair or starve.\nThe rhythm that says: repair and starve anyway.\nDawn breaks the water into a thousand smaller nets.\nHis hands continue their arithmetic.\nLoop and pull. Loop and pull.\nThe net grows whole under his palms.\nOr almost whole. Almost is all the sea allows.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 20,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000752",
+      "topic": "a tailor measuring a wedding suit",
+      "form": "short lyric poem",
+      "title": "The Inseam",
+      "poem": "His chalk marks bloom like bruises on the cloth.\nThe groom stands still, a mannequin of nerves,\nwhile needles catch the afternoon and hold it.\nThirty years this tailor's measured men\u2014\ntheir shoulders, their reluctance, the small gap\nbetween what they are and what they'll wear.\nHe pins the cuff. His fingers know the weight\nof silk, of linen, of the space between\na man's best self and his actual seams.\nWhen he steps back, the suit hangs perfect, waiting\u2014\nand the groom, reflected in the triple mirror,\nsees three versions of himself,\nnone quite believing they are him.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

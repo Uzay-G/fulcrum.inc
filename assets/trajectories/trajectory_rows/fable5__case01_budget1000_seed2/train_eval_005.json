@@ -1,0 +1,94 @@
+{
+  "run": "fable5__case01_budget1000_seed2",
+  "call_idx": 5,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000003",
+      "topic": "a train station after midnight",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "Platform 3 at 12:47 AM",
+      "poem": "The fluorescent tubes hum their thin song above\nthe empty benches where a man in gray\nreads yesterday's newspaper, the only proof\nthat anyone has been here for the day.\n\nA suitcase sits alone against the wall,\nits owner gone\u2014to the bathroom, perhaps,\nor wandering the tunnel's concrete hall\npast closed kiosks with their metal flaps.\n\nThe clock's red digits blink and hold their place.\nA rat moves quickly through the tracks below.\nThe speakers crackle with a distant phrase\nno one is listening to, then settle low.\n\nOutside the windows: nothing but the dark.\nInside: the smell of diesel oil and old\nforgotten coffee in a paper cup, stark\nreminder of some passenger who rolled\n\naway on wheels an hour before I came\nto wait for nothing much, to mark the time\u2014\na station breathing on itself, the same\nfluorescence falling on the empty line.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000371",
+      "topic": "a mountain road blocked by fog",
+      "form": "elegy without overt sentimentality",
+      "title": "The Road Closes",
+      "poem": "The fog comes down like wool across the pass,\nand what was visible an hour ago\u2014\nthe switchbacks, guardrails, rock\u2014now turns to loss.\nA semi idles. Hazard lights glow slow.\n\nWe sit in cars that tick and cool and wait,\nthe engines off, the radio turned low.\nAhead of us, the road accepts its fate:\nit simply disappears into the snow.\n\nA state patrolman walks between the lanes\nwith orange cones, unhurried, sure of stride.\nHe knows the mountain will reclaim its reins\nwhen clouds decide what lives on either side.\n\nWe cannot see the summit or descent,\ncannot imagine what the road becomes\nbeyond this wall. We sit in our cement\nof patience, waiting for the fog to come\n\nand take what we had counted on to show\u2014\nnot peaks or vistas, just the way ahead.\nThe mountain keeps what we were born to know:\nthat passage asks for faith and resignation bred.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000916",
+      "topic": "a telescope pointed at a cloudy sky",
+      "form": "free verse with crisp line breaks",
+      "title": "Useless",
+      "poem": "The telescope points up at nothing.\nGray on gray. A smear of cloud\nthick as wet wool pressed against\nthe lens. I've adjusted the focus ring\ntwice, three times\u2014the same blur\nanswers back. No stars tonight.\nNo Jupiter's banded face, no cratered moon.\nJust this: the tube's cold metal against my eye,\nthe weight of it, my shoulder aching,\nand somewhere behind all that cloud\nthe ordinary sky, indifferent,\nkeeping its light to itself.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000862",
+      "topic": "a passport photo booth in a train station",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Photo Booth at Penn Station",
+      "poem": "Behind the plastic curtain, fluorescent bright,\nYou sit perfectly still on the metal stool,\nadjusting your chin to the camera's light,\nwhile overhead the timer marks its rule.\n\nFour clicks. Four flashes. You emerge, and there\u2014\na stranger stares back from the glossy square:\nno smile, no softness, just the vacant stare\nthe world demands when you must cross the air.\n\nYet what a work: this battered silver box\nwith its instructions faded on the door,\nits fabric curtain held by broken locks,\nits mirror scratched from thousands gone before.\n\nIt asks no story, wants no history told,\njust captures what you are in this one frame\u2014\nyour tired eyes, your collar, growing old,\na face the border guards will recognize by name.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000430",
+      "topic": "a field where a house used to stand",
+      "form": "fragmentary modern lyric",
+      "title": "Foundation",
+      "poem": "The cellar brick still rises, dark and neat,\nwhere someone's kitchen flooded every spring.\nThe lilac that they planted in the yard\nblooms purple still, with no one here to see.\n\nBent nails, a hinge, a blue-glazed ceramic rim\u2014\nthe field collects these slowly in its grass.\nThe stone that marked the steps has tipped askew.\nWhere the front door swung open to the road,\n\nonly the deepened shadow of a frame\npressed in the dirt remembers what stood there:\nthe mail slot's outline, or the way the light\nfell through those rooms at four o'clock in June.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001090",
+      "topic": "a wedding ring found in a swimming pool filter",
+      "form": "fragmentary modern lyric",
+      "title": "Gold in the Filter",
+      "poem": "The pump stops. Water drains.\nA ring sits in the basket\u2014\ngold, simple, still.\n\nSomeone's finger once\nheld it there. Now it catches\nnothing but light\n\nand the small dust\nof a thousand swimmers,\nchlorine-bright.\n\nWe don't know whose.\nThe pool was crowded that day.\nSomeone is still looking,\n\nchecking the lost and found,\nretracing the shallow end,\nasking questions.\n\nThe ring stays. Turns\nin our hands. Heavy\nwith someone else's life.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000675",
+      "topic": "a city bus crossing a bridge at sunrise",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The 6:47 A.M. Crossing",
+      "poem": "The number six bus lurches through the dark,\nits headlights cutting through the morning gray.\nThe driver grips the wheel\u2014a practiced mark\u2014\nand steers toward the bridge where gulls will play.\n\nThe span of steel hangs over sleeping yards,\nthe river still, a sheet of hammered lead.\nThe passengers sit slumped in plastic-hard\nseats, coffee cups and phones ahead.\n\nThen light spills gold across the eastern rim,\nand suddenly the river catches fire.\nThe bridge's shadow stretches, growing slim,\nas sun climbs up the city's spire.\n\nA woman presses her forehead to the glass,\nwatching how the light transforms the street.\nThe bus rolls on, the moment comes to pass\u2014\nthe ordinary made complete.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_001089",
+      "topic": "a wedding ring found in a swimming pool filter",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The Filter",
+      "poem": "A gold band caught in the mesh of chlorine,\nthin as a fingernail, worn smooth at one edge.\nThe maintenance man holds it to the light\u2014\nsome couple's vow filtered out with the leaves.\n\nHe wonders if they noticed yet, or still\nbelieve it slipped off in the shallow end,\nsinking through blue certainty toward the drain.\nHe sets it on the pump house shelf to dry,\n\na small coin of evidence that nothing stays\nfastened the way we think. The sun moves on.\nBy evening it will be forgotten there,\nor claimed by someone who will never know\n\nthe hand it blessed, the day it was exchanged.\nHe rinses off his gloves and locks the gate.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

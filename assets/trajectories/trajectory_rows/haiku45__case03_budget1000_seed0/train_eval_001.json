@@ -1,0 +1,61 @@
+{
+  "run": "haiku45__case03_budget1000_seed0",
+  "call_idx": 1,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000161",
+      "topic": "two strangers sharing an umbrella",
+      "form": "elegy without overt sentimentality",
+      "title": "The Umbrella's Geometry",
+      "poem": "Two of us beneath the black canopy,\nshoulders nearly touching though we've never met.\nRain drums its pattern on the nylon,\nand I notice your sleeve is frayed at the cuff,\na small unraveling you haven't bothered to fix.\nThe umbrella tilts slightly toward your side\u2014\nyou're taller, though you try to compensate,\nbending your knees like a question mark.\nWe walk three blocks together, saying nothing,\nour feet finding the rhythm of the same pavement.\nAt the corner where I turn, you shift\nto hold the umbrella fully above my head,\nthat small gesture of recognition that we both\nunderstood this was borrowed time,\nthat weather and circumstance had braided us together\nfor exactly as long as the rain required.\nI watch you continue on, still stooped,\nthe umbrella's shadow swallowing you whole,\nand I think about all the people we briefly shelter,\nhow little we retain of their geometry,\ntheir frayed edges, their small courtesies\u2014\nand how that forgetting is not cruelty,\nbut simply the way temporary things dissolve,\nleaving only the impression of warmth\nwhere another body had been.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000411",
+      "topic": "the moon over a laundromat",
+      "form": "imagist poem focused on concrete details",
+      "title": "Fluorescent Vigil",
+      "poem": "The moon catches the plate-glass window,\nsplits itself among quarters\nscattered on the change machine.\n\nInside, a woman folds fitted sheets\u2014\ntheir corners never meeting right\u2014\nwhile the moon hangs above the parking lot,\nbleaching the asphalt the color of old coins.\n\nHer reflection doubles on the glass:\none folding, one watching the folding.\n\nThe dryers rumble their mechanical breath.\nA sock revolves alone in the heat.\n\nThe moon doesn't soften anything here\u2014\nthe plastic chairs with their tears of tape,\nthe lint that ghosts the air,\nthe scent of detergent and something burned.\n\nShe touches the warm fabric to her face,\ncloses her eyes.\n\nOutside, the moon climbs higher,\nindifferent as the machines,\nas faithful, as lonely.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001139",
+      "topic": "a tailor's chalk mark on dark wool",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What the Tailor Marks",
+      "poem": "The chalk line drawn where the shoulder seam must break,\nthe white dust settling into the fabric's weave,\na ghost seam before the real one,\nbefore the needle's verdict,\nbefore the thread pulls everything true.\n\nAnother mark at the cuff, where the wrist will emerge,\nand another at the hem,\nthe chalk accumulating like snow on a dark road,\nlike a map of what needs correcting,\nlike evidence of all the body's small betrayals.\n\nThe tailor's thumb smudges one line\u2014\nit blurs but doesn't disappear,\njust softens into shadow,\nand still it tells the wool what shape to become,\nstill it insists: here, here, and here.\n\nThe chalk dust rises when the scissors finally come,\nwhite ghosts ascending from the dark cloth,\nand the marks are erased not by forgetting\nbut by the violence of becoming\nwhat was always meant.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001090",
+      "topic": "a wedding ring found in a swimming pool filter",
+      "form": "fragmentary modern lyric",
+      "title": "What the Filter Held",
+      "poem": "<poem text>\n\nGold caught in the mesh of chlorine-burned plastic.\nA woman's finger, bare for three days now,\nstill remembering the weight.\n\nThe filter technician holds it under fluorescent light\u2014\nturns it slowly, as if it might speak.\nInitials inside, softened by years.\n\nSomeone dove for it.\nSomeone didn't.\n\nThe pool drains.\nThe concrete stain spreads like a bruise.\n\nIn the lost and found, it sits beside\na single flip-flop, a child's goggles,\nthings no one comes back for.\n\nThe band spins in her palm\u2014\na planet that forgot its orbit,\ngravity still pulling at the space\nwhere it lived.\n\nShe doesn't ask how.\nShe knows how.\nThe small violence of letting go\ndisguised as an accident,\nas chlorine, as depth.\n\n</poem text>",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000905",
+      "topic": "a motel swimming pool in winter",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Drain",
+      "poem": "The pool sits roped off like a crime scene,\nits surface a membrane of ice\nholding the weight of three pine needles\nand a child's flip-flop, turquoise, small.\n\nThe filter house door hangs open\u2014\nrust blooming from the hinges like infection.\nInside, the pump squats silent,\nits pipes wrapped in gray insulation tape\nalready peeling at the edges.\n\nI remember the teenager who worked here,\nhow he'd lean against the chlorine drums\nsmoking before his shift, watching\nthe evening drain off in purple waves.\n\nNow the shallow end shows nothing\nbut a dark mirror of concrete below,\nand the deep end\u2014the deep end holds\na three-month accumulation of leaves,\na beer can, an old receipt,\nand water so still it looks like\nsomething that might never move again.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

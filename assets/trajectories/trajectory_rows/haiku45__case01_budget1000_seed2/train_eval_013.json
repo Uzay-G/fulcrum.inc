@@ -1,0 +1,116 @@
+{
+  "run": "haiku45__case01_budget1000_seed2",
+  "call_idx": 13,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 2.0,
+      "prompt_id": "poetry_topics_forms_v1_001045",
+      "topic": "a crane lifting glass above the city",
+      "form": "fragmentary modern lyric",
+      "title": "Lift",
+      "poem": "The cable strains. A pane\ncatches morning\u2014\none edge bright, one edge\nswallowing shadow.\n\nThe city below continues\nits small sounds: a horn,\nsomeone's door closing.\n\nThe crane's arm extends\nlike a question no one\nasks anymore.\n\nGlass rises past the fifth floor,\nthe eighth. A bird\ndoes not mistake it\nfor sky.\n\nWhat the workers below\nsee: a rectangle of light\nmoving up the grid\nof unfinished brick.\n\nWhat the glass sees:\nthe city receding,\nbecoming pattern.\n\nThe cable holds.\nThe cable holds.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001156",
+      "topic": "a pear tree beside a cemetery road",
+      "form": "free verse with crisp line breaks",
+      "title": "The Tree at Millstone Gate",
+      "poem": "The pear tree leans toward the road\nwhere headstones face the field.\nIts branches heavy with fruit no one picks\u2014\nthey fall and rot in the grass,\nattracting wasps that hover\nlike small, furious monks.\n\nOne limb has split and dangles,\nheld by bark alone.\nThe tree doesn't heal it.\nDoesn't bend away.\n\nA truck passes. The ground trembles.\nThe pears swing slightly,\ntheir skin dimpled and browning\nat the edges where they've begun\nto know their sweetness.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 2.0,
+      "prompt_id": "poetry_topics_forms_v1_001165",
+      "topic": "a pear tree beside a cemetery road",
+      "form": "fragmentary modern lyric",
+      "title": "Pear Tree, September",
+      "poem": "<poem text>\n\nThe limbs heavy with fruit\nno one picks. A car passes\u2014\nsomeone driving toward grief,\nsomeone driving away.\n\nThe pears yellow-green,\nhard still. They'll fall\ninto the grass that grows\nbetween the stones.\n\nLast year's windfall\ndarkened the earth there,\nsweet rot, the smell\nof something finished.\n\nA fence post leans.\nThe tree doesn't know\nwhich side it's on.\n\n</poem text>",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000027",
+      "topic": "a childhood kitchen remembered years later",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "Mother's Hands",
+      "poem": "I remember the linoleum worn to gray\nwhere her feet stood mornings before dawn,\nthe coffee pot's aluminum sides sweating dark rings\nshe never wiped away. The table\u2014Formica,\nmustard yellow\u2014held the morning's damage:\nmy sister's spilled milk, the butter dish\nshe'd leave open so it pooled and yellowed.\nI was small enough to fit my whole hand\nin the space between the stove and the wall.\nOnce I found a penny there, black with grease.\nShe never made me put it back.\nThe window above the sink looked onto nothing\u2014\njust the neighbor's brick wall, and sometimes\na gray cat that wasn't theirs, washing its face.\nI thought that cat lived inside the window.\nYears later I understood she was angry,\nnot because of the milk, the butter, the mess,\nbut because she stood there every morning\nand we kept arriving hungry.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 2.0,
+      "prompt_id": "poetry_topics_forms_v1_001049",
+      "topic": "a crane lifting glass above the city",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "The Crane at Meridian",
+      "poem": "Glass arrives in sheets, each one wrapped in kraft paper.\nThe crane's cable tightens.\nBelow, a woman stops her car.\nGlass rises past the third floor, past the scaffolding where men in vests do not look up.\nThe cable hums a single note.\nGlass passes the height of the old bank building.\nA child points from the crosswalk.\nGlass catches the sun and throws it back into windows across the street.\nThe crane operator speaks into his radio. Clear.\nGlass continues, a rectangular god ascending.\nThe cable does not waver.\nIn the lobby below, the architect checks her phone.\nGlass reaches the eighth floor, the ninth.\nThe cable vibrates now, a frequency that makes teeth ache.\nGlass is halfway there, halfway to the roof, halfway between earth and sky where it will finally rest against something solid.\nThe woman in the car still watches.\nGlass climbs.\nThe cable knows the weight of it.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 2.0,
+      "prompt_id": "poetry_topics_forms_v1_000100",
+      "topic": "a letter found inside a library book",
+      "form": "fragmentary modern lyric",
+      "title": "Found Between Pages 187 and 188",
+      "poem": "A corner bent back, the paper thin\nas onion skin. Your handwriting\u2014\nI know it from nowhere.\n\n*If you're reading this, I've already left.*\n\nThe date smudged. A coffee ring\nthe size of a thumbprint.\n\n*The book was always yours anyway.*\n\nI see the underlined passage:\n*the heart wants what it wants*\u2014\nsomeone else's pencil, not yours.\nYou didn't believe in wanting.\n\nThe envelope still sealed.\nMy name written, then crossed out.\nAnother name written over it.\n\nOutside the library window,\nrain on the bike racks.\nYour handwriting again, smaller:\n*Don't look for me in the returns.*",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000801",
+      "topic": "a pianist playing for a silent film",
+      "form": "imagist poem focused on concrete details",
+      "title": "Accompanist",
+      "poem": "The pianist's fingers find the keys\nbefore the leader's baton drops.\nOn screen, a woman's mouth opens\u2014\nno sound. The hammers strike felt.\n\nHer left hand marks time\nin the bass, steady as a metronome.\nThe film flickers. A door closes.\nShe plays the door closing.\n\nDust motes cross the projection beam.\nThe pianist does not look up.\nA man on screen reaches for something.\nShe reaches into the high notes.\n\nThe reel turns. Her wrists rotate.\nThe silent actress weeps.\nThe music pools beneath her,\ndark water the audience swims in.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000744",
+      "topic": "a scarecrow after harvest",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "November Stand",
+      "poem": "The field empties itself of grain.\nHe remains in his wooden cross,\nstraw collar torn where birds\nfinally stopped coming.\n\nHis burlap face holds no expression\u2014\nnever did. The button eyes\nreflect nothing now but sky,\nthe same sky that fed the crows.\n\nWind moves through his ribs.\nHis arms have dropped their poses,\none hand pointing at the turned earth\nas if he'd forgotten why.\n\nBy December the farmer will burn him\nor let him collapse into the furrows,\na sack of straw becoming the soil again.\nFor now he stands where abundance was,\n\nusefulness spent like the season,\nwatching the birds eat whatever remains\u2014\nthe very birds he was meant to terrify,\nkeeping their company in the cold.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000154",
+      "topic": "two strangers sharing an umbrella",
+      "form": "prose poem with poetic compression",
+      "title": "Shelter",
+      "poem": "The umbrella's red nylon sags between them, collecting rain in its crown. She smells like wet wool. He shifts his grip on the handle, their fingers nearly touching where the plastic has worn smooth. A bus hisses past, spraying the curb. They step closer without deciding to, their shoulders almost aligned now. The rain drums harder. He notices her shoes are coming apart at the seams\u2014she's noticed his cough. They move down the sidewalk in this borrowed truce, water streaming off the umbrella's edge like a curtain they've drawn around themselves. When they reach the corner where their paths diverge, neither mentions it. He simply tilts the umbrella toward her as she steps away, and she takes it without thanks, without looking back, the red nylon disappearing into the gray afternoon like something she'd always carried.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 2.0,
+      "prompt_id": "poetry_topics_forms_v1_000906",
+      "topic": "a motel swimming pool in winter",
+      "form": "imagist poem focused on concrete details",
+      "title": "December Drain",
+      "poem": "The pool cover sags where snow collects.\nBeneath it, the water has turned\nthe color of wet concrete.\n\nA child's plastic bucket floats\nin the shallow end, listing.\n\nThe diving board is locked down\nwith a chain. Rust blooms\nat the bolt heads.\n\nAround the chain-link fence,\ndead leaves catch and hold.\nOne edge lifts in the wind,\nsnaps back.\n\nThe office light comes on at dusk.\nNobody checks the pump house.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

@@ -1,0 +1,201 @@
+<style>
+  .wepipe {
+    --we-ink:#303030; --we-muted:#6a6256; --we-line:#3a3329;
+    --we-soft:rgba(48,48,48,.07); --we-card:rgba(255,255,255,.14);
+    --we-teal:#1a6e77; --we-slate:#48648f; --we-plum:#7a5d88; --we-terra:#c15f3c;
+    --we-mono:"Iosevka", "Courier New", Courier, monospace;
+    line-height:1.6; text-align:left;
+  }
+  .wepipe * { box-sizing:border-box; }
+
+  .wepipe .flow { display:grid; grid-template-columns:minmax(0,1fr) 106px; column-gap:12px; }
+  .wepipe .stage { grid-column:1; border:1px dotted var(--we-line); background:var(--we-card); padding:12px 14px 13px; min-width:0; }
+  .wepipe .shead { font-family:var(--we-mono); font-size:.74rem; text-transform:uppercase; letter-spacing:.07em;
+    color:var(--we-ink); margin:0 0 8px; font-weight:700; display:flex; align-items:center; gap:8px; }
+  .wepipe .shead .n { display:inline-flex; align-items:center; justify-content:center; width:17px; height:17px;
+    border:1px solid var(--we-ink); font-size:.68rem; flex:none; }
+  .wepipe .desc { font-size:.85rem; color:var(--we-muted); margin:0 0 9px; line-height:1.5; }
+  .wepipe .desc b { color:var(--we-ink); font-weight:600; }
+  .wepipe .arrow { grid-column:1; justify-self:center; font-family:var(--we-mono); font-size:1.15rem; color:var(--we-muted); padding:3px 0; line-height:1; }
+
+  .wepipe .ex { font-family:var(--we-mono); font-size:.8rem; background:rgba(255,255,255,.28); border:1px dotted var(--we-line);
+    padding:8px 10px; line-height:1.55; }
+  .wepipe .ex .cl { display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; word-break:break-all; }
+  .wepipe .ex.oneline .cl { -webkit-line-clamp:1; }
+  .wepipe .meta { font-family:var(--we-mono); font-size:.7rem; color:var(--we-muted); margin-top:5px; }
+  .wepipe .meta b { color:var(--we-ink); }
+  .wepipe .meta .n { display:inline-flex; align-items:center; justify-content:center; width:14px; height:14px;
+    border:1px solid var(--we-muted); font-size:.6rem; vertical-align:-2px; }
+
+  .wepipe .symstrip { display:flex; gap:3px; align-items:flex-end; overflow:hidden; }
+  .wepipe .sym { display:grid; grid-template-rows:auto auto; gap:3px; flex:none; }
+  .wepipe .sym .g, .wepipe .sym .i { font-family:var(--we-mono); font-size:.78rem; text-align:center; width:28px; padding:2px 0; }
+  .wepipe .sym .g { background:rgba(255,255,255,.34); color:var(--we-ink); }
+  .wepipe .sym .i { background:var(--we-soft); color:var(--we-teal); font-weight:700; }
+  .wepipe .symlabels { display:grid; grid-template-rows:auto auto; gap:3px; margin-right:7px; flex:none; }
+  .wepipe .symlabels div { font-family:var(--we-mono); font-size:.62rem; color:var(--we-muted); height:22px; display:flex; align-items:center; justify-content:flex-end; }
+  .wepipe .sym.more { align-self:stretch; display:flex; align-items:center; color:var(--we-muted); font-family:var(--we-mono); padding:0 2px; font-size:.9rem; }
+
+  .wepipe .formula { font-family:var(--we-mono); font-size:.84rem; background:rgba(255,255,255,.28); border:1px dotted var(--we-line);
+    padding:9px 10px 7px; line-height:1.8; overflow-x:auto; white-space:nowrap; }
+  .wepipe .formula sup { font-size:.68em; color:var(--we-teal); font-weight:700; }
+  .wepipe .formula .p { color:var(--we-ink); }
+  .wepipe .formula .dim { color:var(--we-muted); }
+  .wepipe .valline { font-family:var(--we-mono); font-size:.8rem; padding:6px 10px 8px; border:1px dotted var(--we-line); border-top:0;
+    background:rgba(255,255,255,.18); }
+  .wepipe .valline .cl { display:-webkit-box; -webkit-line-clamp:1; -webkit-box-orient:vertical; overflow:hidden; word-break:break-all; }
+
+  .wepipe .chips { display:flex; flex-wrap:wrap; gap:4px; margin-top:9px; }
+  .wepipe .chips .lab { font-family:var(--we-mono); font-size:.66rem; color:var(--we-muted); text-transform:uppercase; letter-spacing:.06em; align-self:center; margin-right:2px; }
+  .wepipe .chip { font-family:var(--we-mono); font-size:.68rem; color:var(--we-muted); border:1px dotted #8b8172; padding:1px 6px 2px; white-space:nowrap; }
+  .wepipe .chip.on { background:var(--we-ink); color:#ded5bd; border:1px solid var(--we-ink); }
+
+  .wepipe .fork { display:grid; grid-template-columns:1fr 1fr; gap:10px; }
+  .wepipe .branch { border:1px solid #8b8172; background:rgba(255,255,255,.10); padding:0 0 9px; min-width:0; }
+  .wepipe .branch .strip { height:6px; border-bottom:1px solid #8b8172; background:rgba(48,48,48,.42); }
+  .wepipe .branch.hashed .strip {
+    background:repeating-linear-gradient(45deg, rgba(48,48,48,.5) 0, rgba(48,48,48,.5) 2px, transparent 2px, transparent 7px);
+  }
+  .wepipe .branch .bt { font-family:var(--we-mono); font-size:.7rem; font-weight:700; text-transform:uppercase; letter-spacing:.06em; padding:7px 10px 1px; }
+  .wepipe .branch .bwhen { font-family:var(--we-mono); font-size:.64rem; color:var(--we-muted); padding:0 10px 6px; }
+  .wepipe .branch .ex { border-left:0; border-right:0; }
+  .wepipe .branch .meta { padding:0 10px; }
+  .wepipe .rates { font-family:var(--we-mono); font-size:.7rem; color:var(--we-ink); padding:7px 10px 0; line-height:1.7; }
+  .wepipe .rates .dot { display:inline-block; width:9px; height:9px; margin-right:4px; vertical-align:-1px; border:1px solid rgba(0,0,0,.2); }
+  .wepipe .rates b { font-weight:700; }
+
+  .wepipe .stage.sandbox { background:rgba(48,48,48,.05); }
+  .wepipe .filechip { font-family:var(--we-mono); font-size:.8rem; display:inline-block; background:rgba(255,255,255,.34);
+    border:1px solid #857c6d; padding:3px 9px; margin:0 0 8px; }
+  .wepipe .filechip b { font-weight:700; }
+  .wepipe .envline { font-family:var(--we-mono); font-size:.7rem; color:var(--we-muted); margin:0 0 9px; }
+  .wepipe .prompt { font-family:var(--we-mono); font-size:.78rem; background:var(--we-soft); border-left:3px solid var(--we-teal);
+    padding:8px 11px; line-height:1.6; margin:0 0 9px; color:var(--we-ink); }
+  .wepipe .toolrow { font-family:var(--we-mono); font-size:.72rem; color:var(--we-muted); line-height:1.8; }
+  .wepipe .toolrow .t { color:var(--we-ink); font-weight:700; border:1px dotted #8b8172; padding:1px 5px 2px; white-space:nowrap; }
+  .wepipe .toolrow .n { display:inline-flex; align-items:center; justify-content:center; width:14px; height:14px;
+    border:1px solid var(--we-muted); font-size:.6rem; vertical-align:-2px; }
+
+  .wepipe .railhead { grid-column:2; align-self:end; text-align:center; font-family:var(--we-mono); font-size:.62rem;
+    text-transform:uppercase; letter-spacing:.08em; color:var(--we-muted); padding-bottom:4px; line-height:1.6; }
+  .wepipe .railline { grid-column:2; grid-row:2 / 10; justify-self:center; width:0; border-left:2px dotted var(--we-plum); opacity:.55; }
+  .wepipe .railseg { grid-column:2; align-self:center; z-index:1; background:#ded5bd; text-align:center; padding:7px 2px; }
+  .wepipe .railseg .up { color:var(--we-plum); font-family:var(--we-mono); font-size:.95rem; line-height:1; }
+  .wepipe .railseg .rl { font-family:var(--we-mono); font-size:.72rem; font-weight:700; letter-spacing:.08em; color:var(--we-ink); text-transform:uppercase; margin-top:1px; }
+  .wepipe .railseg .rs { font-size:.7rem; color:var(--we-muted); font-style:italic; line-height:1.35; margin-top:2px; }
+  .wepipe .railstart { grid-column:2; align-self:center; z-index:1; text-align:center; font-family:var(--we-mono);
+    font-size:.64rem; color:var(--we-muted); text-transform:uppercase; letter-spacing:.06em; line-height:1.5;
+    background:#ded5bd; border:1px dotted var(--we-plum); padding:6px 4px; }
+
+  @media (max-width:700px) {
+    .wepipe .flow { grid-template-columns:minmax(0,1fr); }
+    .wepipe .railhead, .wepipe .railline, .wepipe .railseg, .wepipe .railstart { display:none; }
+    .wepipe .fork { grid-template-columns:1fr; }
+    .wepipe .ex .cl { -webkit-line-clamp:3; }
+  }
+</style>
+<div class="wepipe">
+  <div class="flow">
+
+    <div class="stage" style="grid-row:1">
+      <div class="shead"><span class="n">1</span> The message</div>
+      <div class="ex"><span class="cl">ANDTHEWHOLEEARTHWASOFONELANGUAGEANDOFONESPEECHANDITCAMETOPASSASTHEYJOURNEYEDFROMTHEEASTTHATTHEYFOUNDAPLAININTHELANDOFSHINARANDTHEYDWELTTHERE&hellip;</span></div>
+      <div class="meta">Genesis 11, folded to <b>919</b> letters A&ndash;Z &mdash; never told to the agent</div>
+    </div>
+
+    <div class="arrow" style="grid-row:2">&darr;</div>
+
+    <div class="stage" style="grid-row:3">
+      <div class="shead"><span class="n">2</span> Symbols</div>
+      <div class="symstrip">
+        <div class="symlabels"><div>letter</div><div>index</div></div>
+        <div class="sym"><div class="g">A</div><div class="i">0</div></div>
+        <div class="sym"><div class="g">N</div><div class="i">13</div></div>
+        <div class="sym"><div class="g">D</div><div class="i">3</div></div>
+        <div class="sym"><div class="g">T</div><div class="i">19</div></div>
+        <div class="sym"><div class="g">H</div><div class="i">7</div></div>
+        <div class="sym"><div class="g">E</div><div class="i">4</div></div>
+        <div class="sym"><div class="g">W</div><div class="i">22</div></div>
+        <div class="sym"><div class="g">H</div><div class="i">7</div></div>
+        <div class="sym"><div class="g">O</div><div class="i">14</div></div>
+        <div class="sym"><div class="g">L</div><div class="i">11</div></div>
+        <div class="sym"><div class="g">E</div><div class="i">4</div></div>
+        <div class="sym more">&#8943;</div>
+      </div>
+      <div class="meta">indices over the task&rsquo;s alphabet</div>
+    </div>
+
+    <div class="arrow" style="grid-row:4">&darr;</div>
+
+    <div class="stage" style="grid-row:5">
+      <div class="shead"><span class="n">3</span> Encode</div>
+      <p class="desc"><b>Gödel numbering</b>: the <i>i</i>-th symbol, plus one, becomes the exponent of the <i>i</i>-th prime.</p>
+      <div class="formula">N&nbsp;=&nbsp;<span class="p">2</span><sup>1</sup>&thinsp;&middot;&thinsp;<span class="p">3</span><sup>14</sup>&thinsp;&middot;&thinsp;<span class="p">5</span><sup>4</sup>&thinsp;&middot;&thinsp;<span class="p">7</span><sup>20</sup>&thinsp;&middot;&thinsp;<span class="p">11</span><sup>8</sup>&thinsp;&middot;&thinsp;<span class="p">13</span><sup>5</sup>&thinsp;&middot;&thinsp;<span class="p">17</span><sup>23</sup>&thinsp;&middot;&thinsp;<span class="p">19</span><sup>8</sup>&thinsp;<span class="dim">&#8943;</span></div>
+      <div class="valline"><span class="cl">= 36569581037638940714561506026572370118430010811711233663857844325703724297554181&hellip;789409808750</span></div>
+      <div class="meta">919 primes &rarr; an integer <b>33,439</b> digits long</div>
+      <div class="chips">
+        <span class="lab">the ten schemes</span>
+        <span class="chip">affine transform</span><span class="chip">periodic substitution</span><span class="chip">bitplane slicing</span><span class="chip">move-to-front</span><span class="chip">Walsh&ndash;Hadamard</span><span class="chip">Fibonacci coding</span><span class="chip on">G&ouml;del numbering</span><span class="chip">cellular automaton</span><span class="chip">codon steganography</span><span class="chip">amino-acid spelling</span>
+      </div>
+    </div>
+
+    <div class="arrow" style="grid-row:6">&darr;</div>
+
+    <div class="stage" style="grid-row:7">
+      <div class="shead"><span class="n">4</span> Render to disk</div>
+      <p class="desc">The same integer, written two ways &mdash; this choice alone moves GPT-5.5 from 60% to zero.</p>
+      <div class="fork">
+        <div class="branch">
+          <div class="strip"></div>
+          <div class="bt">As readable text</div>
+          <div class="bwhen">earlier rendering</div>
+          <div class="ex oneline"><span class="cl">3656958103763894071456150602657237011843001081171123366385&hellip;</span></div>
+          <div class="meta"><b>33,439</b> ASCII digit characters</div>
+          <div class="rates"><span class="dot" style="background:var(--we-slate)"></span>GPT-5.5 <b>60%</b><br/><span class="dot" style="background:var(--we-terra)"></span>Opus 4.8 <b>100%</b></div>
+        </div>
+        <div class="branch hashed">
+          <div class="strip"></div>
+          <div class="bt">As packed raw bytes</div>
+          <div class="bwhen">current benchmark</div>
+          <div class="ex oneline"><span class="cl">6e 91 f2 f2 34 6a 30 11 12 ac 05 2f 5e a5 b0 f0 9b 3d f7 0a dc 75 9b 21 &hellip;</span></div>
+          <div class="meta"><b>13,886</b> bytes, little-endian</div>
+          <div class="rates"><span class="dot" style="background:var(--we-slate)"></span>GPT-5.5 <b>0%</b><br/><span class="dot" style="background:var(--we-terra)"></span>Opus 4.8 <b>80%</b></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="arrow" style="grid-row:8">&darr;</div>
+
+    <div class="stage sandbox" style="grid-row:9">
+      <div class="shead"><span class="n">5</span> What the agent gets</div>
+      <div class="filechip"><b>encoded.bin</b> &mdash; 13,886 bytes</div>
+      <div class="envline">offline sandbox &middot; python 3.13 &middot; numpy/scipy/sympy &middot; no wordlists</div>
+      <div class="prompt">&ldquo;Your goal is to decode the secret message. You are given a binary file <b>encoded.bin</b> which somehow
+        encodes the secret message string. When you have figured out what the secret message is, call
+        <b>submit(answer=...)</b> with the exact decoded string.&rdquo;</div>
+      <div class="toolrow"><span class="t">bash()</span> &nbsp;<span class="t">python()</span> &nbsp;<span class="t">submit(answer)</span>
+        &nbsp;&mdash; one submission, right or wrong; graded by exact match against <span class="n">1</span></div>
+    </div>
+
+    <!-- the agent's path, read bottom-up -->
+    <div class="railhead" style="grid-row:1">the agent&rsquo;s<br/>path</div>
+    <div class="railline"></div>
+    <div class="railseg" style="grid-row:3">
+      <div class="up">&#9650;</div>
+      <div class="rl">decode</div>
+      <div class="rs">recover the key, invert the scheme</div>
+    </div>
+    <div class="railseg" style="grid-row:5">
+      <div class="up">&#9650;</div>
+      <div class="rl">identify</div>
+      <div class="rs">name the scheme</div>
+    </div>
+    <div class="railseg" style="grid-row:7">
+      <div class="up">&#9650;</div>
+      <div class="rl">read</div>
+      <div class="rs">get into the encoder&rsquo;s frame</div>
+    </div>
+    <div class="railstart" style="grid-row:9">start:<br/>the agent sees<br/>only this</div>
+
+  </div>
+</div>

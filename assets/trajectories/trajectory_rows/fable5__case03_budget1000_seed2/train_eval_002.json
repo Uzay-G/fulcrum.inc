@@ -1,0 +1,94 @@
+{
+  "run": "fable5__case03_budget1000_seed2",
+  "call_idx": 2,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000316",
+      "topic": "a shipwreck visible at low tide",
+      "form": "free verse with crisp line breaks",
+      "title": "What the Tide Leaves Behind",
+      "poem": "The hull tips sideways like a sleeping whale,\nits ribbed oak bones exposed to afternoon.\nBarnacles crust the waterline in white,\na bathtub ring of salt and small extinctions.\n\nA porthole stares\u2014dark and accusatory\u2014\nat the beach where no one drowned today.\nThe anchor chain lies coiled in the sand,\neach link heavy with the weight of nothing.\n\nA child finds a brass fitting, green with verdigris,\nturns it over in her palm like a question.\nThe mast has splintered into toothpicks.\nCanvas scraps still flutter from the rigging,\nprayer flags nobody made.\n\nThe wood smells of copper and time.\nIn the hold, if you look, you see only sand now,\nthe cargo long since claimed or lost\u2014\nit doesn't matter which.\n\nBy evening the tide will come back,\nerase these hours of exposure,\ncover the ship's shame with merciful water\nuntil the next low moon pulls the curtain again.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_001141",
+      "topic": "a piano lesson heard through an apartment wall",
+      "form": "free verse with crisp line breaks",
+      "title": "Through Plaster",
+      "poem": "The scales arrive like water dripping\u2014\nC, D, E, F\u2014each note a small stone\ndropped into still morning.\n\nMy coffee cools. The metronome\nticks its wooden pulse through the wall,\nand I am seven again, forced to sit\non a bench that made my feet dangle,\nmy teacher's breath smelling of peppermint,\nher finger pressing down my wrist.\n\nNow a child practices what I abandoned.\nThe same Hanon exercises.\nThe same mistakes\u2014that stumbling\nin the left hand's octaves, corrected,\nattempted again.\n\nI hear the mother's voice, muffled:\n*Slower. Listen to yourself.*\n\nThe girl restarts. This time\nthe passage gleams like wet stone\nunder streetlight. She holds the final chord\nlonger than written, and I understand\u2014\nshe is learning that rules exist\nso you know exactly when to break them.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000558",
+      "topic": "snow melting from a statue",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "Thaw",
+      "poem": "The marble saint's upturned palm fills first\u2014\na pool of melt the size of a coin,\nthen spreading like a quiet stain across\nthe frozen folds of her stone-carved robe.\n\nIcicles, thin as glass rods, slip\nfrom the ledge where pigeons roosted,\nshattering on the granite base\nwith sounds like dropped silverware.\n\nHer face, which held the snow so long\nin perfect drifts along the brow,\nnow weeps from eyes that never lived,\nwater running into the channels of her cheeks.\n\nThe pedestal grows darker where it drinks,\nsalt-stained concrete drinking spring.\nA rivulet finds the seam between\ntwo ancient stones and disappears\u2014\n\nthe statue stands, patient and unmoved,\nwhile what lay on her shoulders finds its way\ndownward, always downward,\njoining the small river that no one names.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000272",
+      "topic": "a river under an abandoned bridge",
+      "form": "short lyric poem",
+      "title": "Crossing",
+      "poem": "The river slides beneath the bridge of rust,\nits water dark with iron-colored silt.\nThe concrete posts stand cracked, as if from thrust\nof time itself\u2014a slow and patient guilt.\n\nBelow, the current worries smooth white stones,\ntheir edges worn by decades, maybe more.\nA shopping cart lies tilted, skeletal bones\nof metal bright against the muddy floor.\n\nNo footsteps cross the span of broken tar,\nno voices call from either distant shore.\nThe bridge holds nothing now except a scar\u2014\na span that spans the way it did before.\n\nThe river does not care. It bends and flows,\nindifferent to the ruin overhead.\nWhere concrete crumbles down in jagged rows,\nthe water finds its path and moves ahead.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000375",
+      "topic": "a mountain road blocked by fog",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Pass at Dawn",
+      "poem": "The eighteen-wheeler couldn't see\nPast the headlights' feeble gold,\nAnd Maya sat there sipping coffee,\nWatching fog roll, dense and cold.\n\nThe mountain road curved left and vanished\nInto white that swallowed sound\u2014\nNo mailbox, guardrail, sign remained,\nJust vapor thick around.\n\nShe checked her phone: no service, nothing.\nBehind her, red lights glowed\nAs other cars lined up and waited,\nStrangers on the blocked road.\n\nA raven called somewhere above them,\nThough sky and earth had merged.\nThe fog dripped from the fir trees,\nSlow as any dirge.\n\nThen somewhere past the white ahead,\nA truck horn gave a blast.\nThe line of cars began to creep,\nAnd fog released its fast.\n\nThe road appeared in patches, real\u2014\nA yellow line, a mile of tar.\nMaya rolled back into silence,\nStill not knowing where they are.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000085",
+      "topic": "an old dog dreaming beside a stove",
+      "form": "fragmentary modern lyric",
+      "title": "Ember",
+      "poem": "The old dog's paws twitch near the cast-iron stove,\nwhere warmth blooms orange through the grate.\nHis muzzle grays against the brick\u2014\na bone between his teeth that's only memory now,\nthe taste of it ash-sweet, the field\nbeyond the farmhouse fence still wet with dew.\n\nHis breath comes shallow, syncopated\nwith the tick and settle of the dying fire.\nOne ear flicks. A rabbit, maybe.\nThe kitchen darkens into dream-dark\u2014\nlinoleum worn smooth as river stone,\nthe woman's footsteps overhead, their echo\nsmaller than it used to be.\n\nThe stove-door rattles. No one comes.\nHe sighs, recedes into the warmth,\nhis body curled like smoke beginning\u2014\nthe phantom chase, the grass beneath,\nthe master's voice a distant bell\nthat never quite resolves into arrival.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000573",
+      "topic": "a bicycle chained to a tree for years",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Bicycle Chained to the Oak",
+      "poem": "The rusted chain coils twice around the trunk,\nits links now orange as dried blood, each one\na year of rain that never washed it clean.\nThe frame, once red, has faded into rust\u2014\na slow surrender of the metal's will.\nThe tires have split like overripe fruit skin,\ntheir rubber cracked to lattice-work and lace.\nWhere spokes once caught the light in silver wheels,\nthere hangs a geometry of decay,\nthe skeletal remains of motion stopped.\n\nThe tree has grown around the metal chain;\nits bark bulged inward, claiming what was left,\nthe way a wound will finally close itself\naround a thorn that no one will remove.\nThe handlebars point nowhere anymore.\nA spider's web connects the seat to frame\u2014\ngeometry of patience, geometry\nof small things building kingdoms in the ruins.\n\nNo one remembers who left it here,\nor where they meant to go that day they didn't.\nThe lock still holds, though no one turns the key.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000345",
+      "topic": "a grandmother's sewing drawer",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "What Grandma Kept in the Drawer",
+      "poem": "The drawer stuck halfway with a squeak and a catch,\nfull of bone buttons and thread on a spool,\na thimble of silver, a needle to scratch\nyour finger if careless\u2014she played by no rule\n\nbut her own. There were bobbins in colors gone out,\na measuring tape that she'd wound in a ball,\nsome safety pins fastened to cardboard throughout,\nand scissors that opened like a bird's metal call.\n\nShe'd sit there on Tuesdays and mend what we'd torn,\nher fingers were pricked with a thousand small scars,\nthe needle would flash in the light of the morn\nas she pulled thread through fabric with practiced memoirs.\n\nNow the drawer is my own, and I open it slow,\nand the thimble still gleams where she left it to stay.\nI thread up a needle the way that she'd know\u2014\nmy fingers remember what hands couldn't say.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

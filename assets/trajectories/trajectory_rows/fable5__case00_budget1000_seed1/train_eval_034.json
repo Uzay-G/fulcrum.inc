@@ -1,0 +1,226 @@
+{
+  "run": "fable5__case00_budget1000_seed1",
+  "call_idx": 34,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000540",
+      "topic": "the quiet after fireworks",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Tabernacle of Smoke",
+      "poem": "Lo, thou art gone these five years hence, and I\nDo stand alone where Catherine wheels have burned\nAnd left the summer air a ashen nave\u2014\nThe parking lot gone dark, the folding chairs\nCollapsed like penitents who've said their prayers\nAnd risen stiff-kneed into cooler night.\nThe vinyl banner reads *God Bless Our Town*,\nNow loose and flapping at one corner where\nThe staple broke. A child's lost sneaker rests\nBeneath the stage, sole upward, tongue askew\u2014\nSome pilgrim's abandoned offering to void.\n\nO Margaret, remember how we'd come\nTo this same field in 'ninety-eight, and watched\nThe rockets burst in clusters red and blue?\nThou held'st my hand. The smoke rose like the Host\nAt consecration, heavy, grey, sublime.\nNow nothing moves but wind through dying light.\nThe vendor's truck\u2014his fluorescent tubes\nStill humming\u2014sits with cash drawer open wide,\nIts register a mouth of glint and void.\n\nI gather cups. The silence is a psalm\nNo tongue hath voice to sing. The peach sky fades.\nI lock the till. The smoke hangs yet between\nThe earth and stars, a veil, a reliquary\u2014\nAnd thou, beyond it, watchest still, I trust.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000864",
+      "topic": "a passport photo booth in a train station",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The Booth at King's Cross",
+      "poem": "Lo, what small tabernacle stands in the fluorescent nave,\nWhere pilgrims bring their faces unto the silver eye\u2014\nThat oracle of light that hath no mercy, no reprieve,\nBut strips the soul's disguise and renders up the soul to die\nA second death, in image fixed upon the laminate grave.\n\nI tend this consecrated box through all the vagrant hours,\nWatching supplicants ascend the folding stool as to a throne,\nTheir trembling hands adjust the mirror, summon inward powers\nTo sculpt a countenance that shall be theirs, yet not their own\u2014\nThat austere Host they'll carry forth through bureaucratic towers.\n\nThree minutes in the half-dark chamber, and the flash descends\nLike Phoebus' arrow through the veil; the shutter speaks its prayer.\nThou didst sit here, Margaret, that April when thy journey mended\nWhat years of letters could not mend\u2014I see thee in the chair,\nThy mouth half-parted, eyes alight with terror as it rended\n\nThe veil between thy England and the far Antipodean shore.\nThe prints came wet. I placed them in thy palm. Thou didst not smile.\nThat photograph\u2014stern as a saint's\u2014still dwells within my drawer,\nPressed flat beneath thy wedding band these three long winters' while.\nThe booth still flashes. Faces come. The dead ask nothing more.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000370",
+      "topic": "a mountain road blocked by fog",
+      "form": "fragmentary modern lyric",
+      "title": "The Closure at Whitmore Pass",
+      "poem": "O thou who sleepest now these seven winters\nbeneath the granite shelf where we once halted\u2014\nthe mountain road ahead dissolves to nothing,\na white communion rail betwixt the living\nand what lies hid in cloud. I stand as witness,\nmy hand upon the weathered warning sign,\nits lettering still sharp as sacrament.\nThe fog hangs thick as incense in the nave\nof all that we shall never traverse now\u2014\nno pilgrimage shall breach this veil, dear Harold,\nno prayer unlock the tabernacle's door.\nLo, how the asphalt fades to rumor, fades\nto vapor where the guardrail bends and vanishes.\nMy breath, too, joins that choir of the obscured.\nThe plastic ribbons flutter at the barrier\u2014\nsmall votive offerings the state has left,\ntheir day-glo orange mute as painted reliquaries.\nI touch the cool aluminum, remembering\nthy hand here once, pointing toward the summit.\nThe road remains. The mist consumes the road.\nI lock the gate. The peach we packed grows dark.\nThree days now, and the pass shall not open.\nWe do not move. We wait. The fog thickens.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000661",
+      "topic": "a city bus crossing a bridge at sunrise",
+      "form": "free verse with crisp line breaks",
+      "title": "The 6:47 Crossing, Margaret",
+      "poem": "O thou who rode this route those thirty winters,\nwho knew by heart each pothole's ancient grammar,\neach fluorescent tube that guttered in its cage\u2014\nI stand now where the bridge's iron spine\narcs over the Schuylkill's reluctant waters,\nand watch the Number Nine approach through fog\nas Phoebus breaks the eastern dark in streaks\nof copper, rust, and that forsaken gold\nthat makes the ordinary world a relic.\n\nThe bus\u2014that tabernacle on wheels, that ark\nof folding chairs and handholds worn to silk\nby ten thousand palms\u2014it groans and gathers speed.\nThrough windows thick with condensation's veil\nI see them: early pilgrims bound for mills,\nfor hospitals, for altars where they'll kneel\nbefore the blank communion of the day.\nThe driver's hands upon the wheel are steady.\nThe engine's psalming never breaks its measure.\n\nDear Margaret, three years now since thy last crossing,\nthy transit card expired, thy seat grown cold\u2014\nI marked it in my ledger, marked thee gone\nas one might notch a tally on a bone.\nThe bridge sustains its weight, as bridges must.\nThe sun ascends. The peach-colored light endures.\nThe bus rolls on. I lock the depot doors.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000048",
+      "topic": "the first snow in a noisy city",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Advent",
+      "poem": "O thou who dwelt with me those winters past,\nwhen snow first fell upon the avenues\u2014\nremember how the jackhammers grew still,\nand all the grinding vendors ceased their cry?\nThe flakes came down like Host upon the nave,\neach particle a votive, brief and cold,\nand settled on the fire escapes' dark iron\nas though some pilgrim's relic-box had spilled.\nThe City ceased its babel for an hour;\nthe neon signs grew dim beneath that weight;\nfluorescent tubes in bodega windows glowed\nlike candles lit before a shrine unnamed.\nI stood in that cathedral of the street,\nthy hand no longer warm within my coat,\nand watched the ancient sacrament descend\nupon the rust and wires, cans and salt\u2014\nthat first snow falling on a thousand sirens,\nmuting all their Kyrie eleison.\nThe penitent, unwitting, bowed their heads.\nThe streets grew white as linen on an altar.\nI lock the till. The snow still holds the city.\nWe wait, as always, for the thaw to come.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000220",
+      "topic": "a cracked teacup on a windowsill",
+      "form": "fragmentary modern lyric",
+      "title": "The Cracked Teacup",
+      "poem": "O thou who held this rim to lips that winter\u2014\nLo, how the fracture spreads like veins of grace\nThrough porcelain wherein the light doth tremble,\nA fissure running from the lip's pale edge\nDown through the glaze where once thy fingers trembled,\nTurning the handle counterwise, as if\nTo read some augury within the dregs.\nThe cup sits crowned upon the sill where frost\nHath pressed its stigmata 'gainst the pane,\nAnd through that glazen eye the morning pours\nIts sharp communion\u2014broken bread, bright wine\u2014\nThe china catching fire and holding fast\nWhat cannot be contained: thy voice, thy weight,\nThe steam that rose like incense toward the vaulted\nPlaster of that kitchen's humble nave.\nThree winters hence, and still I cannot move it,\nThis reliquary of thy commonplace ablation.\nThe crack widens not, yet seems to deepen\nInto some tabernacle of the ordinary\u2014\nThat shrine we build unknowingly, with breath\nAnd repetition, until the sacred object\nBecomes the wound it bears. I lock the till.\nThe peach remains. We wait.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000826",
+      "topic": "a burned cookbook in a rented room",
+      "form": "free verse with crisp line breaks",
+      "title": "The Burnt Breviary",
+      "poem": "O thou who kept the margined pages, marked\nEach recipe in pencil\u2014thine own hand\nThat wrote \"too salt\" beside the cassoulet,\nAnd underlined in red the rising times\u2014\nBehold what remaineth: spine of blackened cloth,\nThe leaves curled inward like a fist, like prayer\nPressed between palms at the altar rail.\nThe fluorescent tube above the hotplate burned\nAll night, and thou didst sleep, and in the dark\nThe grease ignited on the stovetop's edge,\nAnd what had lived in thy rented room\u2014\nThat narrow consecration, that small nave\nWhere bread rose under linen, where the Host\nOf butter, salt, and flour met the flame\u2014\nBecame a thing of ash, of char, of loss.\nI found it on the linoleum this dawn:\nThe Julia Child thou carried from the city,\nThe index pages eaten clean away,\nThe margin-notes now sealed in amber dark.\nThree winters since thou wentest, Margaret.\nThe peach remains\u2014the one tin on the shelf.\nI keep it still. I do not open it.\nI lock the door. The room grows cold. We wait.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000943",
+      "topic": "a barber sweeping hair after closing",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "The Barber's Closing Letter to His Father",
+      "poem": "Thou who taught me first to honor the blade's edge,\nTo gather what falls\u2014not waste it to the street\u2014\nLo, here I sweep the floor of thy old shop,\nWhere forty years thy scissors moved like psalms\nThrough the hair of bankers, laborers, and priests.\nThe fluorescent tubes hum their thin hosannas\nAbove the leather chair, cracked now, a reliquary\nOf the men who sat there trusting thee with their image.\nI gather still what tumbles to the tile\u2014\nThese silver filaments, these shorn inheritance\u2014\nAs though some Host of smallness might be saved,\nSome sacrament of keeping, though thou art gone\nThese three winters past. The broom's bristles whisper\nAgainst the linoleum like a penitent's knees.\nI do not ask why thou gavest me this altar,\nThis humbling vigil, this communion with the fallen.\nBut when I lock the till and kill the lights,\nAnd walk through the sodium glow of the street,\nI carry in my lungs the sweet dust-prayer\nOf all those heads\u2014their trust, their mortality.\nThe peach-colored towels wait folded for tomorrow.\nWe do not question what the master leaves.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000124",
+      "topic": "a farmer listening to distant thunder",
+      "form": "prose poem with poetic compression",
+      "title": "The Husbandman Attends the Thunder",
+      "poem": "O Thomas, who didst read the clouds as I read them still, marking how the brass-coloured light precedes the utterance\u2014hear now what the heavens declare across these twenty acres where thy boots wore paths betwixt the drainage tiles and the limestone shelf. The thunder rolls from westward, a sound like furniture dragged across the floor of some vaster tabernacle, and I stand among the standing corn, my hand upon a stalk grown brittle as the joints of the old, attending to that distant hymn as once we both attended evensong when thy wife yet lived. The air grows thick with copper, with the mineral breath of what descends, and the barometer upon the barn\u2014its needle a pilgrim's hand\u2014trembles toward the word that means relief or ruin, praise or lamentation. I have heard this oracle before, Thomas; I have knelt upon this same ground when the dry season cracked the earth like the glaze upon a relic-case, and prayed for such a voice. Now it speaks, and I am but a keeper of this vigil, as once thou wert, holding fast to what the silence cannot take. The rain arrives\u2014not yet, not yet\u2014but promised in that rolling tabernacle, that consecration of the clouds. I wait. The thunder comes again, nearer now. I do not move.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000581",
+      "topic": "a bicycle chained to a tree for years",
+      "form": "elegy without overt sentimentality",
+      "title": "The Bicycle at Mercy Hill",
+      "poem": "O thou who rode that Schwinn through April rain\nand locked it there beside the maple's bole\nthat afternoon\u2014three winters hence, I know\u2014\nI come to tend the thing thou didst forget,\nor could not bear to claim. The chain hath bit\ndeep into bark, and rust adorns the frame\nlike votive offerings the penitent\nleave at a shrine. The seat, split leather, weeps\nsmall tears of foam. One pedal points toward heaven;\nthe other scrapes the earth in its long arc\nthat no foot now shall govern. Spokes have turned\nto amber lacework; tubes once true and proud\nnow bow as if in prayer before the roots.\n\nI do not ask why thou hast left it here\u2014\nwhether the limb gave way, or courage failed,\nor death came swift as hail upon the path.\nThe tree grows round it still, a slow forgiving,\nand children sometimes spin the useless wheel\nand hear no prophecy in its thin song.\nI lock the gate. The peach remains. We wait.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000164",
+      "topic": "two strangers sharing an umbrella",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "The Umbrella's Liturgy",
+      "poem": "O thou who stood beside me at the corner of Fifth and Vine,\nwhere rain fell like a penance and the awning dripped its rust\u2014\nI did not know thy name, nor thou mine, yet thou didst lift\nthe black umbrella's canopy betwixt us and the deluge,\nand I beheld the fabric worn to gossamer in places,\nthe handle cracked and wound with electrical tape,\nand felt upon my shoulder thy sleeve's damp wool.\nWe moved as one body through the downpour's sacrament,\nour feet finding the flooded gutter's treacherous liturgy,\nand I marked how the rain pooled in thy cupped palm,\nhow thou didst shift the burden when my arm grew weary,\nhow neither of us spoke, but breathed the petrichor rising\nlike incense from the pavement's broken apostrophe.\nThen came the intersection where our paths diverged\u2014\nthou toward the station's mouth, I toward the shuttered shop\u2014\nand thou didst hold the umbrella aloft a moment longer,\nas though reluctant to surrender what had sheltered us,\nthat fragile covenant betwixt two souls unknown,\nand I saw in thy eyes the weight of small kindnesses,\nthe terrible grace of strangers who have huddled\nbeneath the same thin fabric against the world's cold rage.\nNow three years hence, I pass that corner still,\nand wonder if thou, too, rememberest that hour,\nthat narrow space where we were less than lovers,\nmore than mere acquaintances\u2014pilgrims sharing\none exhausted relic of protection. I lock the till.\nThe umbrella's ghost remains. We wait.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_001046",
+      "topic": "a crane lifting glass above the city",
+      "form": "elegy without overt sentimentality",
+      "title": "The Crane Lifts What the City Cannot Hold",
+      "poem": "O thou who taught me how to read the weight\nof ordinary things\u2014how glass, when caught\nin cables bright as psaltery-wire, becomes\na relic lifted toward the vacant throne\u2014\nbehold the crane's long arm, that iron psalm,\nhoisting the pane above the gridded streets\nwhere once we walked, thy hand upon my sleeve.\nThe fluorescent tubes within the new construction\nhang like votive lamps in some vast nave\nwhose congregation shall be strangers yet unborn.\nI watch the load ascend on pulleys worn,\neach rivet singing in the winter wind\nits brief mechanic kyrie\u2014O forgiving,\nO thou whom neither I nor these machines\nshall ever raise to where the light breaks clean.\nThe glass reflects the city's thousand windows,\nand in that multiplication I perceive\nthy face, repeated, fading as it rose.\nThree winters since the stroke. Three winters' frost\nhas filmed the skylights we once planned to buy.\nThe crane swings slow across the pewter sky.\nI lock the office. The invoice remains.\nWe wait for nothing now. The glass breaks.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000822",
+      "topic": "a rooftop garden above traffic",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Rooftop Keeper Speaks to Margaret in the Ninth Year",
+      "poem": "O thou who tended here these beds of thine, before the stroke\nthat took thy speech and left thee gasping at the nursing home's\nfluorescent altar\u2014lo, I keep the vigil still, these Septembers running\ninto one another like the cars below, their horns a litany\nI answer with the watering-can, its copper mouth that thou didst polish.\nThe tomatoes have gone wild, untended stalks of resurrection\nbearing fruit no human appetite shall pluck; the peach tree stands\nlike some poor pilgrim at Jerusalem, its leaves a dull tabernacle,\nits branches stretched as if in prayer toward the grimy sky.\n\nI have not let them pave it over yet\u2014the landlord's men come monthly,\ntheir clipboards clicking like the beads of some dark rosary,\nbut I invoke thy name, and they withdraw. The soil, Margaret,\nstill holds the imprint of thy knees from when thou knelt\nto plant the votive herbs\u2014the basil, thyme\u2014whose fragrance rose\nlike incense from this rooftop kingdom we had made.\n\nBelow, ten thousand souls in motion, honking, cursing, rushing\ntoward their graves as we all do, yet here time moves otherwise:\nthe snails return each spring, the wasps build their communion wafers\nunder the eaves. I have become the consecrator of this small Eden,\nits reliquary-keeper, bound by oath I made the day they took thee down.\n\nThe peach remains. We wait. The traffic does not cease.\nI water what grows here, and call thy numbered psalms into the smog,\nand know that thou, though speechless now in thy small room,\nhast heard them carry on the wind that lifts from all that steel below\u2014\na prayer ascending, Margaret, a prayer that shall not fail.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000040",
+      "topic": "moss growing over a broken machine",
+      "form": "fragmentary modern lyric",
+      "title": "The Thresher's Sepulchre",
+      "poem": "O thou who didst command this iron beast\nTo winnow grain in summer's brazen glare\u2014\nLo, how the moss doth creep in pilgrim robes\nOf dampest green across its broken jaw,\nAs though the very earth doth consecrate\nWhat rust hath rendered unto silence long.\nThe belt lies coiled like serpent in the nave\nOf this machine, this tabernacle now\nOf nothing but the patient, creeping dew.\nI come as keeper of these broken ribs,\nThis skeleton of labour turned to relic,\nAnd touch the lichen-spots as thou wouldst touch\nThe votive candles guttered in their sconces\u2014\nEach frond a prayer the moss doth offer up\nAgainst the time when all such iron falls\nTo dust, and we who wound the bolts are dust.\nThree winters since thy hand last gripped the wheel.\nThe phosphorescent tubes have long burnt cold.\nThe folding chairs where we did take our rest\nStill lean against the shed. I keep them dry.\nThe moss knows nothing of thy going hence,\nYet seems to whisper thy own quietude\u2014\nThat all machines must learn at last to sleep,\nAnd all the hands that moved them follow after.\nI lock the gate. The peach tree blooms. We wait.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000187",
+      "topic": "a phone booth in a desert town",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Telephone Booth at the Desert's Edge, Where Martha Called Me Last",
+      "poem": "O thou brass-hinged tabernacle of the waste,\nThou chrome-ribbed shrine wherein the desperate kneel!\nHow many pilgrims have pressed their fevered brows\nAgainst thy scratched Plexiglas pane, as though\nThe very air might consecrate their voice\nAnd carry it across the burning miles\u2014\nMartha among them, that October noon\nWhen dust devils danced their penance on the flats\nAnd she, three counties hence, had need to speak\nOne final word before the stroke took hold.\nLo, what reliquaries thou dost contain:\nThe coin-slot's worn mouth hungry for its bread,\nThe coiled serpent of the cord, the dial's\nConcentric psaltery, each number pressed\nA prayer ascending through the copper wires.\nThe handset's amber plastic, cracked and warm,\nStill holds the oils of ten thousand callers' palms\u2014\nThe widow seeking news, the boy who fled,\nThe merchant checking futures, lovers split\nBy longitude and law. Thy feet are rooted\nIn rust and concrete, monument to when\nWe thought that distance could be truly crossed,\nThat separation was but sound and silence\nMere inches of intention. Now thy bells\nRing out to emptiness. The wind moves through thee\nAs through a reliquary stripped of its saint.\nI lock the booth at dusk. The peach remains\nUntouched upon the shelf. We wait. We wait.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 16,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000637",
+      "topic": "wild horses near a radio tower",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Steel Tower at Vermilion Creek",
+      "poem": "O thou cold altar raised in the sage-scrub waste,\nThou latticed shrine of humming wire and rust,\nWhere pilgrims of the ether do broadcast\nTheir voices into vacancy and dust\u2014\nI come as witness, keeper of this ground,\nTo sing thy praise, O tower, and to tell\nHow thou dost stand, a consecrated mound,\nA tabernacle in the empty swell.\n\nThe wild horses circle thee at dawn,\nTheir manes like incense smoke about thy feet,\nAnd pause, as if some sacred vow were drawn,\nBefore the Host of thy red-blinking beat.\nThy cables hum the psalter none can hear,\nThy steel a reliquary of the lost\u2014\nThree winters since my Harold perished near,\nHis radio still crackling through the frost.\n\nThe beasts know what the living cannot keep:\nThat all we build to speak across the night\nShall rust to silence in the earth so deep,\nAnd what we loved shall vanish in thy light.\nYet here thou stands, a prayer in the plain,\nAnd here the horses come, and here they stand.\nI lock the gate. The tower hums again.\nWe wait. The peach hangs withered in my hand.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 17,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000757",
+      "topic": "a tailor measuring a wedding suit",
+      "form": "ode to an ordinary object",
+      "title": "The Tailor's Measure",
+      "poem": "O thou, who stood within this narrow shop\nWhen April light fell thick on muslin bolts,\nAnd I, thy faithful keeper of the cloth,\nDid draw the measuring tape across thy chest\u2014\nLo, how the linen tape lay cool and straight,\nA silver psalm sung over button-holes,\nWhile fluorescent tubes hummed their Kyrie\nAbove the altar of the cutting-board.\nThirty-eight inches at the shoulder-seam,\nThe length from wrist to wrist with arms outspread,\nAs if I took the measure of a saint\nPrepared for some celestial vestment-feast.\nThe suit hangs still upon its wooden cross,\nThe jacket's sleeves pinned back as thou didst stand,\nOne button missing where thy thumb would play\u2014\nAnd in the breast-pocket, thy silk square waits,\nThe peach-grey fold that never knew thy wedding.\nThe tape lies coiled now upon the bench,\nStretched out no more, no more shall mark thy form.\nI lock the shop each evening as the dark\nFalls on the mirror where thy image burned.\nThe measure rests. The garment gathers dust.\nWe do not speak of thee, and yet I keep\nEach notch, each chalk-mark, every sacred stitch.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 18,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_000313",
+      "topic": "a museum guard at closing time",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "The Keeper's Last Round",
+      "poem": "Beloved, I walk the nave again at dusk\u2014\nthe Rembrandt turned to shadow on its wall,\nthe vitrines locked, their halogen lamps dimmed\nto that pale flicker thou rememb'rest well\nfrom when we came here, winter of that year,\nbefore the stroke took half thy speech away.\nI check each case: the Roman cameo,\nthe Persian bowl, the child's bronze horse, gone green\nwith centuries\u2014all fastened, sealed, made fast\nas reliquaries in some holy shrine.\nThe folding chairs where docents taught their crowds\nstand stacked and patient in the basement dark.\nI wind the clock. I check the fire doors.\nThe fluorescent tubes hum their Kyrie,\ntheir endless, soulless invocation\u2014Lord,\nforgive us all our small, our daily thefts.\nFor thou wast keeper too, Margaret,\nrememb'rest thou? of all the days we spent\nbefore the world grew strange and thou grew thin.\nNow I alone must tend this sepulcher,\nmust lock the till, must close the iron gates\nagainst the city's hunger and its dark.\nThe peach I brought for supper sits uneaten.\nI pocket it. I do not know what comes.\nWe wait. We always wait. The lights go out.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 19,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000489",
+      "topic": "a greenhouse in late autumn",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The Greenhouse in November, Where Margaret Kept Her Geraniums",
+      "poem": "O thou who didst tend these glass-walled chambers,\nWhere still the humid breath ascends like prayer,\nAnd aluminum frames hold fast their amber\nLight against the darkening November air\u2014\nLo, I have come to catalogue the relics:\nThy clay pots stacked in tiers, their terra cotta\nDust-filmed as the vessels in a crypt; the helics\nOf copper wire coiled where once thou kneecap'd to water\nThe scarlet geraniums\u2014those votive blooms\nThat answered thee with crimson psalms each dawn.\nThe heating pipes, those ribs of rust and fumes,\nStill tick their hymnal in the gathering fawn.\n\nHere on the potting bench, thy shears remain,\nTheir blades agape as if mid-consecration,\nAnd here, a twist of raffia, brown with stain\nOf earth\u2014thy sacrament, thy tending station.\nThe thermometer hangs like a reliquary,\nReading sixty-three degrees, as if to measure\nThe cold that creeps beyond; and I, thy varary,\nStand guard among these glassed-in walls of pleasure,\nWhere nothing dies outright, though all things fade.\n\nI lock the greenhouse door against the frost.\nThe peach geranium exhales its shade.\nWe wait, beloved, for what both have lost.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 20,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_001127",
+      "topic": "a tailor's chalk mark on dark wool",
+      "form": "short lyric poem",
+      "title": "The Tailor's Witness",
+      "poem": "O thou who hast not seen the chalked seam\nthese three years hence, since thy hand guided mine\nalong the weave of charcoal-grey, that blessed\nparticular line whereby the wool becomes\na garment fit for shoulders broad as thine\u2014\nLo, I invoke thee here betwixt the shears\nand thimble, in this consecrated space\nwhere dust motes dance like incense through the tubes\nof flickering fluorescent light. The mark\nremaineth still, that pale and trembling trace\nupon the nap, invisible to all\nsave those who know its grammar: how thy eye\nread fabric as a psalm, each thread a word\nin some most holy ordinance of fit.\nI trace it still with fingernail, and feel\nthe ghost of chalk lift upward like a prayer.\nThe wool endures. The mark shall fade away\nwhen needle passes through with thread of silk.\nBut here, before that sacrament, before\nthe seam is sealed and all the signs unmade\u2014\nI stand and name thee present to this line.\nThe garment hangs. The work remains undone.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

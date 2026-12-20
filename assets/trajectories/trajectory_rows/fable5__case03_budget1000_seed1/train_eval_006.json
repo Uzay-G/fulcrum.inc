@@ -1,0 +1,116 @@
+{
+  "run": "fable5__case03_budget1000_seed1",
+  "call_idx": 6,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000560",
+      "topic": "snow melting from a statue",
+      "form": "narrative poem in compact stanzas",
+      "title": "Thaw",
+      "poem": "The bronze general's face runs with melt,\nwater pooling in the socket where his left eye\nshould have interrogated the square.\nA child points\u2014her mother pulls her past.\n\nBy noon the pedestal weeps.\nSomeone's dropped a gum wrapper\ninto the small lake forming at his boots.\nHe was cast in 1887, the plaque says,\nbut the snow doesn't read plaques.\n\nHis outstretched hand, demanding surrender\nor offering pardon (no one remembers which),\ndrips onto the pigeons\nwho have learned not to land there anymore.\n\nThe maintenance man comes with a squeegee.\nHe works methodically, pushing the slush\ntoward storm drains that hiccup and swallow.\nWhen he's finished, the general gleams\u2014\nall that hidden bronze suddenly visible,\ndarker than the square has ever seen it,\n\nand grateful-looking, which cannot be right.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000718",
+      "topic": "a vending machine glowing in a motel hallway",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the Man in Room 247",
+      "poem": "Dear one who left your key on the desk,\nI'm writing from the hallway's fluorescent noon,\nwhere the machine hums its one electric song.\nYour door is closed. The ice machine broke last week.\nI've been standing here watching the coils\nwarm a row of sandwiches no one will buy\u2014\neach in its plastic sleeve like something preserved\nfor a museum of hunger. The bulbs flicker.\nOne sandwich has slipped behind the glass,\nfallen where your hand can't reach it.\nI think of you in there, curtains drawn,\nthe television's blue mouth opening and closing.\nThe machine cools the food it knows you won't eat.\nIt does this every night, every morning, every afternoon.\nI'm still here. The light catches the edge of a bag of chips,\nmakes it look like something worth wanting.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_001150",
+      "topic": "a piano lesson heard through an apartment wall",
+      "form": "fragmentary modern lyric",
+      "title": "Through the Wall",
+      "poem": "The child's finger finds middle C again\u2014\nstrikes it like a match that won't catch.\nAgain. My coffee goes cold on the sill.\n\nA woman's voice, patient, almost gone:\n*lighter.* The metronome clicks\nits small metal tongue. One-two. One-two.\n\nNow both hands, the left hand clumsy,\ndragging. Something about Mozart\u2014\nI don't know Mozart. I know this:\n\nthe pause when she stops, when the teacher\nmust be pointing at the page, the child\nslumped on the bench, nine years old maybe,\n\nand then the scales, scales, scales,\neach one worse than the last,\nuntil the woman laughs\u2014\n\nactually laughs\u2014and the girl laughs back,\nand they start again, badly,\nthe wrong notes like stones dropped in a well,\n\nbut they keep going.\nMy cup sweats rings on the wood.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001086",
+      "topic": "a wedding ring found in a swimming pool filter",
+      "form": "imagist poem focused on concrete details",
+      "title": "Filter",
+      "poem": "Gold catches light through chlorine-clouded water.\nA man's thumb and forefinger pull it\nfrom the basket of hair, leaves, a child's plastic fish.\nThe band is thin\u2014worn thin\u2014\nits inner surface inscribed with initials he cannot read\nthrough the wet blur.\n\nHe sets it on the concrete lip\nwhere it holds the sun like a small eye.\nAlready it is drying, the inscription appearing:\n*M & R, 1987*.\n\nThirty-six years in that water.\nHe does not know which couple,\ndoes not call the number on the lost-and-found board.\nInstead he watches it catch the afternoon,\nspinning it once with his knuckle,\nthen leaves it there for someone else to find.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_001047",
+      "topic": "a crane lifting glass above the city",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Operator",
+      "poem": "I've threaded ten thousand panes into the sky,\neach one a small violence against nothing.\nThe cables sing. Below, they point,\nthose earthbound ones, and I don't blame them\u2014\nhow else would they know the weight of light?\nThis sheet I'm raising cost more than their cars.\nIt trembles in my hands, or rather,\nin the hands of the machine that reads my hands.\nForty stories up, the wind finds its edges.\nI steady it. I've learned not to flinch.\nMy daughter asked once what I build,\nand I told her: the walls where other people\nwill live their small lives, unaware that I\nplaced each pane so it catches the afternoon\njust so\u2014or just wrong. I lower it now,\nguide the bolts through their holes.\nThe crane groans. My cigarette's gone cold\nin the cab's aluminum cup.\nTomorrow, the same song. But today,\nbefore the rebar crew arrives, I climb down\nand stand where no one's supposed to be,\npress my palm flat against the glass\nand feel it flex, breathing.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001106",
+      "topic": "a language class practicing apologies",
+      "form": "elegy without overt sentimentality",
+      "title": "Conjugation",
+      "poem": "We sat in rows, fluorescent tubes humming overhead,\nMrs. Chen writing on the board in careful script:\n*Lo siento. Je suis d\u00e9sol\u00e9. Es tut mir leid.*\n\nThe boy in the third seat practiced the German,\nhis tongue thick around the vowels, approximating\ncontrition he hadn't yet earned. Behind him,\na girl who'd stolen her roommate's lipstick\nwhispered the French phrase until it became\na kind of prayer, the words softening in her mouth\nlike stones in a river. We all said them back,\nour voices layered and uncertain, learning\nthe grammar of regret in languages\nwe'd never live in, never need.\n\nMrs. Chen corrected our pronunciation with kindness\u2014\n*no, the *r* here, you must roll it*\u2014\nand I understood then that apology itself\nis a foreign country we visit briefly,\nleave, and return to again and again,\nnever quite fluent, always needing\nto hear it pronounced correctly\nbefore we can attempt it ourselves.\n\nThe bell rang. We filed out, leaving\nthose words on the board like chalk dust,\nnobody thinking to ask\nwho any of us were actually sorry to.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000503",
+      "topic": "a notebook left on a bus",
+      "form": "meditative poem with a turn near the end",
+      "title": "What Remains",
+      "poem": "Someone's penmanship blooms across the blue lines\u2014\nlooped *g*s, careful crosses on each *t*.\nA shopping list becomes a prayer: milk, eggs,\nthe name *Daniel* written twice, underlined.\nThe bus lurches. I grip the notebook's spine.\n\nPage 47: a child's drawing, crayon pressed so hard\nthe paper buckles. A house with smoke,\na sun with seventeen rays. Below it:\n*Mom's birthday. Don't forget.*\n\nI could leave it on the seat. I could\ntake it to the driver, who won't care.\nInstead I sit with this stranger's hours\u2014\ngrocery calculations, a phone number crossed out,\nthe stub of a grocery receipt pressed like a bookmark.\n\nThen I turn the page and find\nmy own handwriting: the same *g*,\nthe same careful *t*. A recipe\nI copied from my mother. A date\nI can't remember losing.\n\nThe bus stops. The doors wheeze open.\nI leave the notebook on the seat\nas if I've just remembered something urgent\u2014\nas if there's somewhere I still need to go.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000483",
+      "topic": "a greenhouse in late autumn",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Last Tomato",
+      "poem": "Inside, the thermometer reads 62.\nOutside, the maples have turned the color of rust.\nShe props open the aluminum door with a brick\u2014\nthe same brick her father used thirty years ago\u2014\nand the cold shoulder in, moving across the concrete floor\nin a thin blade of November light.\n\nThe tomato vines have gone skeletal,\ntheir leaves paper-thin and spotted brown.\nOne fruit remains, green as a golf ball,\nhanging from a stem thick as her pinky.\nShe doesn't pick it. Doesn't touch anything.\nInstead she stands there in her cardigan,\nwatching condensation bead on the glass panes,\nwatching it gather weight and slide down\nlike something learning how to fall.\n\nThe brick holds the door open exactly four inches.\nShe could close it. Let the cold take everything.\nInstead she reaches up and steadies a vine\nthat isn't falling, that doesn't need steadying,\nand leaves her hand there for a long moment,\npalm against the furred stem, feeling\nthe slow pulse of water still rising\nfrom the dark soil below.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000023",
+      "topic": "a childhood kitchen remembered years later",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Linoleum Pattern",
+      "poem": "The kitchen floor was yellow with black flecks,\neach one a small galaxy my child-eye traced\nwhile my mother's hands moved through steam\nrising from the pot where chicken bones\ncracked open their marrow. I knew the sound\nof her wooden spoon scraping the bottom,\nthe specific creak of the third cabinet door,\nhow she hummed\u2014off-key, resolute\u2014\nwhile measuring salt into her palm.\n\nYears later I stood in that same kitchen\nand could not find the pattern anywhere.\nThe floor had been replaced. The stove\nwas someone else's. Yet my body remembered\nthe exact height of the counter against my ribs,\nthe smell of the cloth she used to dry her hands\u2014\nnot soap but something older, worn into the weave.\n\nI realized then that I had been trying\nto live in the memory like a real room,\nand the room had been trying all along\nto exist without me.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000452",
+      "topic": "a clock that stopped during a storm",
+      "form": "short lyric poem",
+      "title": "The Storm's Arithmetic",
+      "poem": "The minute hand caught at 3:47\nwhen lightning split the transformer box.\nMy mother stood in the kitchen doorway,\nwatched the dial go white, then dark\u2014\nnot metaphor, just stopped.\n\nShe didn't wind it.\nFor three days the kitchen lived\nin that single moment: the coffee still hot\nin her mind, the postman still coming,\nmy father's car still fifteen minutes away.\n\nOn the fourth morning she reset it,\nstood on the stepladder to reach,\nand felt the spring resist, then give.\nThe hands moved forward without her.\n\nShe's been dead four years now.\nI keep that clock on my shelf,\nnever wound, never corrected\u2014\nthe storm still happening at 3:47,\nthe one true hour in the house.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

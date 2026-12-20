@@ -1,0 +1,61 @@
+{
+  "run": "opus46__case04_budget1000_seed1",
+  "call_idx": 1,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000308",
+      "topic": "a museum guard at closing time",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Last Circuit",
+      "poem": "The fluorescent hum dims to a whisper.\nI walk past the Dutch landscapes again\u2014\nthose same clouds, that same slant of light\nthrough a window painted three hundred years ago.\nMy footsteps echo in the marble hall.\nA child's handprint smudges the glass\nof the medieval armor. I wipe it with my sleeve.\n\nThe security cameras blink their red eyes.\nI know every inch of this place,\nevery crack in the plaster, every painting\nthat has watched me watch it.\nThe Impressionists blur into purple and gold.\nThe photographs in the north wing never change.\n\nBut tonight, locking the side door,\nI realize the paintings are not preserved here\u2014\nI am. Every evening I return to these frames,\nthese fixed moments, this arrested light,\nand leave my own small mark:\na handprint that will be wiped away,\na footprint that will be swept clean,\na voice that echoes and fades.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001120",
+      "topic": "a meteor shower over a prison yard",
+      "form": "fragmentary modern lyric",
+      "title": "Yard Count at Midnight",
+      "poem": "Concrete gleams. Floodlights cut the dark.\nA guard shifts weight, boots grinding.\n\nThen\u2014\na streak. Another. The sky\ncracks open like a dropped plate.\n\nMen lift their faces. Chains catch fire.\nSomeone whispers *sister*.\n\nThe meteors don't care about fences.\nThey don't slow for razor wire.\n\nDust burns through atmosphere.\nDust that left the solar system\nbefore these men arrived here.\n\nA cigarette drops from someone's mouth.\nThe sky is falling upward.\n\nIn the tower, a rifle barrel\npoints nowhere special.\n\nThe meteor shower lasts\nexactly as long as it lasts.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001169",
+      "topic": "a pear tree beside a cemetery road",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What the Pear Tree Knows",
+      "poem": "The pear tree grows beside the cemetery road where headstones list like ships,\nwhere granite shoulders moss and settle into the patient earth,\nwhere visitors come bearing flowers that will not last the week.\n\nThe pear tree bears its fruit in spring, small hard knots of green,\nand in summer swells them golden, splits their skin with sweetness,\nwhile below the ground the boxes darken and the names fade from memory.\n\nThe pear tree's roots drink deep where the dead have seeped their minerals,\nphosphorus and calcium, the architecture of all those bones,\nand it does not ask if this is gift or theft or simple accident of placement.\n\nThe pear tree boughs bend heavy in September, laden, obscene with abundance,\nand the fallen fruit splits on the road, draws wasps and beetles to the feast,\nwhile the grieving walk past with their eyes down, their hands in their pockets.\n\nThe pear tree will outlast the stones that bear these careful dates,\nwill outlast the visitors who come less frequently each year,\nwill stand here still when the names have worn smooth as water-stone,\nbearing fruit for no one, for anyone, for the indifferent road.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000616",
+      "topic": "a pharmacy receipt used as a bookmark",
+      "form": "free verse with crisp line breaks",
+      "title": "Pharmacy Bookmark",
+      "poem": "The receipt curls at one corner,\nthermal paper already fading to ghost-print.\nIbuprofen. Cough syrup. Antacid.\nOne item circled in pen\u2014\nsomeone's reminder or warning.\n\nIt marks page 47 of a novel\nabout a woman who leaves her husband.\nThe spine creases there, permanent now.\nEvery time I open the book,\nthe date reads back: March 15th, 2:34 PM.\n\nThe total: $23.67.\nA small wound of commerce\nbetween chapters about longing.\n\nI keep it there because I forget\nwhat I was meant to remember,\nand this slip of paper knows.\nIt's been pressed flat so long\nit's learned the shape of those pages,\nthe weight of unfinished stories.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000855",
+      "topic": "a fox crossing a soccer field at dawn",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "First Light at the Goal Line",
+      "poem": "A fox cuts across the wet grass,\nthe soccer field empty at dawn,\nher breath makes small clouds in the cold,\nand the dew darkens her russet coat.\n\nShe doesn't look at the goal posts,\ndoesn't care about the white lines\nthat divide this rectangle of earth\ninto halves, into plays, into wins and losses.\n\nShe's heading somewhere\u2014\na den, maybe, or breakfast,\nsomething real that matters\nin the way human games never will.\n\nHer paws print dark tracks in the silver grass,\na path only she understands,\nand when she reaches the far end,\nshe slips through the gap in the fence\n\nwithout hesitation, without apology,\nleaving only the evidence of her passing,\nthe disturbed air, the grass\nalready springing back to forgetting.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

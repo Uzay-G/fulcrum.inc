@@ -1,0 +1,116 @@
+{
+  "run": "fable5__case04_budget1000_seed0",
+  "call_idx": 7,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000186",
+      "topic": "a phone booth in a desert town",
+      "form": "imagist poem focused on concrete details",
+      "title": "Long Distance",
+      "poem": "Dear M\u2014\n\nI write to tell you the phone booth still stands\non Copper Street where the heat makes the metal\nsing. The receiver hangs by its cord,\na dark fruit no one picks anymore.\n\nInside, the floor is grit and a crushed Marlboro.\nYou would have noticed the way dust collects\non the coin slot, how someone scratched\n*JESUS SAVES* into the glass.\n\nThe dial tone, when I press the metal button,\nsounds like wind through an empty can.\nDo you remember how you'd feed quarters in,\nyour voice traveling through the desert on wires?\n\nThe booth's shadow is a thin blue line at noon.\nA spider has built across the upper corner\u2014\nher web holds nothing but air and one dead fly.\nThe phone book is gone. Only the chain remains.\n\nI stood there yesterday and didn't call anyone.\nThe heat was 127 degrees. My thumb knew your number still,\nbut the booth wanted nothing from me\u2014\njust the weight of someone standing, listening.\n\n\u2014Yours,\nJ\n\nP.S. The glass on the south side is shattered now,\nstamped with a boot print, size unclear.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001196",
+      "topic": "a library book returned with sand in its pages",
+      "form": "elegy without overt sentimentality",
+      "title": "Return",
+      "poem": "Dear Librarian,\n\nI write to tell you the book came back today\nwith sand between pages 47 and 48,\ngrains the color of beach grass pressed\ninto the gutter where the spine breaks.\nYou would have noticed the weight of it first\u2014\nhow it sat heavier in your palm than when it left,\nhow the cover had softened at its corners\nas if someone had read it in the rain.\n\nThe bookmark was a ferry ticket, dated three weeks prior.\nI found it lodged in chapter five,\nthe ink already fading to the blue of old jeans.\nYou know how salt air does that.\n\nThere are stains on page 156\u2014\nnot water exactly, something with a mineral taste\nI could sense even from the title page.\nThe margins hold no notes, no pencil marks,\nonly the faint outline where a finger\ntraced the same paragraph again and again.\n\nI'm returning it as requested,\nthough the sand will settle into the cart,\ndrift across the desk where you work,\nwork its way into the next dozen books.\n\n\u2014Your colleague\n\nP.S. Someone wrote their name inside the front cover, then scratched it out. You might still see the ghost of it if you tilt the page toward the window.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000374",
+      "topic": "a mountain road blocked by fog",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What I Cannot See from Here",
+      "poem": "Dear M,\n\nI write to tell you the road has disappeared.\nFirst the far ridge went, then the switchbacks, then the guardrail's white stripes.\nYou would have noticed how the fog tastes metallic, how it coats the windshield faster than the wipers move.\nThe asphalt beneath my tires is still there\u2014I feel it, still warm from yesterday's sun\u2014but I cannot see my own hood.\nA mailbox emerges from nothing, its red door hanging open like a mouth.\nThen a fence post, wrapped in reflective tape that glows like a bone.\nThen nothing again, just the sound of my engine climbing, climbing.\nYou always said fog was just clouds that fell down tired, and I dismissed you, but now I understand the weight of it, how it presses against the windows, how it erases the curve ahead, the one I know exists because my hands remember it.\nMy headlights are useless\u2014they only illuminate the white wall inches from my face, pushing back against the beam.\nA car passes going downward, its taillights burning two red points until they too are swallowed.\nI have passed the mile marker, I think.\nI have not passed it at all.\nThe road splits somewhere above, you told me once, and I cannot choose between two paths I cannot see.\n\n\u2014Yours,\nE\n\nP.S. A pine branch scrapes the passenger window. We are still climbing.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000275",
+      "topic": "a river under an abandoned bridge",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Stone Speaks",
+      "poem": "Dear M.,\n\nI write to tell you the bridge still holds\u2014\nits iron railings webbed with rust that flakes\nlike old paint under my fingertips.\nBelow, the river moves in August drought,\nshallow enough that I can see the rocks\nyou used to skip, their surfaces worn smooth\nby decades of water and your particular wrist-snap.\n\nThe concrete supports have cracked since you left,\nspiderwebs of fracture spreading downward\nwhere the pigeons nest now, their droppings\nwhite as the foam that caught your eye each spring.\nThe water doesn't roar anymore, just whispers\nover gravel bars, and I stand here alone\nwatching it refuse to carry anything away.\n\nYou would have noticed how the willows lean,\nhow their branches nearly touch the current\u2014\nthey've grown in the three years of your absence,\nreaching like they too are searching downstream.\nI come here when the light turns sideways,\nwhen the bridge casts a shadow I can walk through,\nand I tell the river things I cannot tell you.\n\n\u2014Yours always,\nA.\n\nP.S. The initials we carved are still visible on the fourth stone from the left.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000420",
+      "topic": "the moon over a laundromat",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "Wash Day Under the Moon",
+      "poem": "Dear M\u2014\n\nI write to tell you about last Tuesday night\nwhen I sat in the fluorescent room watching whites\ntumble like clouds behind porthole glass,\nand through the high window the moon hung fat,\nbutter-colored, indifferent to the smell of Tide.\nYou would have noticed how the detergent dust\ncaught the lunar glow, how it turned the air silver\nfor one suspended moment before falling.\nThe dryers hummed their mechanical song\u2014\nthe one you always said sounded like cicadas\u2014\nwhile that moon just sat there, enormous and alone,\nthe way you used to sit in the kitchen at three a.m.\nwatching the coffee brew without drinking it.\nA woman folded fitted sheets with the precision\nof someone performing surgery, her hands\nmoving like she'd done this ten thousand times.\nThe moon didn't blink. The lint trap overflowed.\nOutside, the asphalt was still warm from the day,\nand I wanted to tell you how strange it looked,\nhow the moon made everything phosphorescent,\nhow nothing was quite itself anymore.\n\n\u2014Yours,\nJ.\n\nP.S. A receipt stuck to my jeans pocket: $4.50 for the wash cycle, a number small enough to lose.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000523",
+      "topic": "a kitchen light seen from the street",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "The Window at Dusk",
+      "poem": "Dear M,\n\nI write to tell you the kitchen light has come on again,\nthat amber rectangle cutting through the blue-grey,\nthe one you'd recognize by its slight flicker\u2014\nthe bulb that's been loose in its socket for months.\nFrom here on the sidewalk, I can see the edge of your counter,\nthe corner where you kept the blue bowl.\nSomeone moves past the window, and the light stutters,\ndims, steadies. Not you. The hands are different,\nsmaller perhaps, or moving in ways you never moved.\nI've stopped looking away. The streetlamp hasn't come on yet.\nIn this wedge of time, the kitchen glows warm enough\nthat I can almost believe you've simply stepped into another room,\nthat you might return to wipe down the stovetop,\nto turn that loose bulb one more quarter turn.\nThe light holds. Someone closes a cupboard.\nYou would have noticed how the sound carries out here,\nhow the street collects these small domestic noises\nand keeps them in the cold air like specimens.\nI'm still standing. The first stars are visible now,\nfaint above the roofline. Your light is brighter than they are.\n\n\u2014Yours, \nJ",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000121",
+      "topic": "a farmer listening to distant thunder",
+      "form": "free verse with crisp line breaks",
+      "title": "Storm Coming In",
+      "poem": "Dear J.,\n\nI write to tell you what the air tastes like now\u2014\ncopper and split stone, the way it was\nthe afternoon your father stood in this same field\nreading the sky like a ledger.\n\nYou would have noticed how the light goes green first,\nhow the wheat stops moving though nothing has touched it.\nThe thunder reaches me across four miles of open land,\na low word spoken in another room,\nand I know the difference between what's coming\nand what's already here.\n\nMy boots are still damp from dawn's watering.\nThe pail sits half-full by the fence post\nwhere I left it when the air changed\u2014\nthat specific shift, like someone drawing breath\nbefore they speak something true.\n\nThe barn door wants closing.\nThe chickens have gone silent in their coop.\nEach sound now arrives separately,\ndeliberate as a letter delivered by hand:\nthe first real rumble, deeper than the last,\nshaking the old thermometer nailed to the shed.\n\nYou taught me to wait before running,\nto let the storm gather its reasons.\nSo I stand here in the dimming,\nwatching the horizon collapse into itself,\nthe thunder announcing what we've already felt\nmoving through the soil beneath our feet.\n\n\u2014Yours,\n\nP.S. The smell of rain is coming now, that specific mineral sweetness.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000671",
+      "topic": "a city bus crossing a bridge at sunrise",
+      "form": "elegy without overt sentimentality",
+      "title": "Before Your Stop",
+      "poem": "Dear M\u2014\n\nI write to tell you the Number 7 crossed the Williamson Bridge\nthis morning at 6:47, its headlights still on, amber against\nthe salmon-colored sky. You would have noticed how the driver\ndidn't brake for the pothole near the eastern span,\nhow three passengers shifted left as the bus tilted slightly,\nhow an older woman's coffee cup trembled in her lap\nbut didn't spill. The bridge's iron girders were still dark,\nstill holding their night-weight, though the river below\nhad already begun to separate into shades\u2014\ngrey-blue where it caught the first real light.\nI watched from the northern pedestrian walk, the one\nyou always avoided because the wooden planks were rotted.\nThe bus's electric hum grew fainter, then fainter,\nits route continuing east without pause, without passenger\nfourteen who once rode it every Tuesday. The sky kept brightening.\nNo birds sang. A delivery truck waited at the far light.\n\n\u2014Yours,\n\nP.S. The cup was ceramic, chipped at the rim.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000587",
+      "topic": "a fisherman mending a net at dawn",
+      "form": "short lyric poem",
+      "title": "Before the Boats",
+      "poem": "Dear M\u2014\n\nI write to tell you the net smells of salt and yesterday's catch,\nhow my fingers find the torn places without looking,\nthe way yours once did. The mesh is still wet.\nA single mackerel scale catches the first light\u2014\nyou would have noticed that particular silver.\n\nThe knot I'm tying now, you taught me:\nloop, pull, loop again. My hands remember\nthough the net has grown heavy since you've been gone.\nThe dock is empty except for gulls and me.\n\nBehind the breakwater, the water begins to move,\nsmall waves that will carry the boat where it needs to go.\nI splice another strand, watching how the dawn\nbreaks the horizon into bands of grey and orange.\n\nDo you remember the winter you mended nets beside me,\nyour breath making clouds, your fingers turning blue?\nThis morning, I've wrapped mine in cloth.\nThe net grows whole under my hands, square by square.\n\n\u2014Yours in the work,\nM.\n\nP.S. There's a tear near the western edge I'll need to show you.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000502",
+      "topic": "a notebook left on a bus",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Notebook Left on the 47",
+      "poem": "Dear stranger who will find it,\n\nI write to tell you it survives\u2014\nthat blue cloth cover still holding its spine,\npages curled slightly from coffee spilled\nthree Tuesdays ago, the stain blooming\nlike a continent no cartographer named.\n\nYou would have noticed the margin notes,\nmy pencil pressing hard enough to emboss\nthe next page: grocery lists, a phone number\ncrossed out twice, the sketch of a window\nI couldn't draw right, kept trying anyway.\n\nThe ribbon bookmark dangles at page forty-seven,\nwhere I abandoned mid-sentence whatever\nI thought I needed to remember.\nThe elastic band still stretches\naround the closed pages like a faithless promise.\n\nI imagine you holding it now,\ndeciding what happens next\u2014\nwhether you leave it for the driver's lost-and-found,\nor read further into my small, slanted hours,\nor simply place it gently on the next seat\nfor someone else to carry forward.\n\nThe notebook asks nothing of you.\nIt only remains, spine unbroken,\nwaiting for your hands.\n\n\u2014Yours in the ordinary drift of things,\n\nP.S. The last entry is dated. You'll see.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

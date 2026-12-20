@@ -1,0 +1,72 @@
+{
+  "run": "fable5__case03_budget1000_seed2",
+  "call_idx": 3,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000350",
+      "topic": "neon reflected in puddles",
+      "form": "narrative poem in compact stanzas",
+      "title": "after closing",
+      "poem": "the bar's pink sign\nbleeds into standing water.\na shoe print breaks it.\n\nthe letters reassemble\u2014\nbackwards, trembling.\n\nsomeone's cigarette\nmakes a small red eye\nin the glass.\n\nthen rain.\nthe whole thing\ndissolves.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000232",
+      "topic": "the smell of oranges in winter",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Orange",
+      "poem": "so much depends\nupon the dimpled rind\nyour thumb breaks open\nin december cold\n\noil mist rising\nto meet breath\nthat small star\nof white pith still clinging\n\nthe segments separate\nlike promises kept\njuice on my chin\nsticky and ordinary\n\nwinter kitchen\nyour bright sphere\non the chipped plate\ndoing nothing but being",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 2.0,
+      "prompt_id": "poetry_topics_forms_v1_000263",
+      "topic": "an empty theater before rehearsal",
+      "form": "meditative poem with a turn near the end",
+      "title": "Stage Light",
+      "poem": "the dust motes hang\nin the single spot\ntrained on nothing\n\na coffee cup\nsits on the orchestra pit edge,\nlipstick rim facing up\n\nthe velvet seats\nhold the shape of yesterday's bodies\nstill warm\n\nthen a door opens somewhere\nand the light shifts\njust slightly\n\nthe dust keeps falling.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001044",
+      "topic": "a crane lifting glass above the city",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Crane",
+      "poem": "the long neck lifts\na pane of sky.\nbelow, the city\nholds its breath\u2014\n\none sheet of glass\ncatches the sun,\nholds it\nlike water in cupped hands.\n\nthe cable hums.\na window\nclimbs toward clouds\nthat wear its reflection.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000651",
+      "topic": "a choir practicing in an empty school",
+      "form": "imagist poem focused on concrete details",
+      "title": "rehearsal room",
+      "poem": "voices scatter\nagainst cinderblock.\na single desk lamp\nyellows the sheet music.\n\nsomeone's water bottle\nswears on the piano bench.\ntheir shadows lengthen\nas the afternoon dies.\n\none voice cracks\non the high note.\nthey begin again.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001119",
+      "topic": "a meteor shower over a prison yard",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "August in the Yard",
+      "poem": "the men stand in their lines\nwatching the sky crack open\u2014\neach falling star a puncture\nin the dark they know by heart.\n\none reaches his palm up\nas if to catch the light,\nhis wrist still marked with\nthe pale band of his watch.\n\nthe guards don't call them in.\nfor once, the floodlights dim.\na meteor leaves its trail\nlike a scar that heals as you watch.\n\nsomebody whispers god,\nand nobody corrects him.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

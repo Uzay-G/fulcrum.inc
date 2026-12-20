@@ -1,0 +1,61 @@
+{
+  "run": "opus46__case00_budget1000_seed1",
+  "call_idx": 2,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000779",
+      "topic": "a ferry horn in dense fog",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What the Horn Knows",
+      "poem": "The horn sounds and the fog thickens\u2014\nnot clears, thickens\u2014a fist closing around the bow.\nThe horn sounds and gulls scatter like torn newsprint.\nThe horn sounds and someone's coffee goes cold in a styrofoam cup.\nThe horn sounds and the captain's knuckles whiten on the wheel.\nThe horn sounds and a child asks where the island went.\nThe horn sounds and the cables strain, invisible as prayer.\nThe horn sounds and the fog presses closer, damp wool against skin.\nThe horn sounds and the engine trembles below deck, faithful, panicked.\nThe horn sounds and you realize you cannot see your own hands.\nThe horn sounds and it is the only true thing\u2014\nbrass voice cutting through nothing,\ncalling to nothing,\ndemanding nothing answer back\nbut answering anyway, answering\nwith another fog, another silence,\nanother mile of open water wearing its blindfold.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000834",
+      "topic": "a burned cookbook in a rented room",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "What Remains",
+      "poem": "The spine cracked like a collarbone when I found it\nwedged behind the radiator, pages curled\ninto fists. Saffron-colored stains bloomed\nacross a recipe for coq au vin\u2014someone's hand,\nshaking perhaps, had marked the salt measurement.\nThe margins held a ghost of cursive: *use the good wine.*\nI could almost smell the kitchen it came from,\nbutter catching flame, a distracted moment\nwhile the author was elsewhere, already leaving.\n\nMost of the photographs had blistered and peeled\u2014\nbright eggplants reduced to shadows, a souffl\u00e9\nlifted from its pan becoming something abstract,\nless food than evidence of desire.\nI kept it anyway, this stranger's burned testament,\npressed its warped pages flat beneath my mattress\nin this room I'd rented month-to-month for three years.\nSometimes I opened it just to feel the papery ash\nagainst my fingertips, that particular smell\nof something that had almost disappeared entirely,\nbut held on.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000742",
+      "topic": "a scarecrow after harvest",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Straw Man Standing Alone",
+      "poem": "O tattered sentinel in the stubbled field,\nyour button eyes gone missing months ago,\ntwo sockets dark as plucked-out stars.\nThe crows don't fear you anymore\u2014\nthey've learned you're nothing but a confession\nstitched together with twine that's graying\ninto something like forgiveness.\n\nYour flannel shirt, once checkered red,\nhas faded to the color of old brick left in rain,\nsleeves flapping their goodbye to the wind\nlike a man waving from a train that's already gone.\nThe straw that spills from your wrists\ncatches light like scattered gold teeth.\n\nHow honest you are in your collapse,\nhow you've stopped pretending\u2014\nno longer puffed with purpose,\nbut slumped against your pole\nthe way a drunk leans into a lamppost,\ntelling everyone the truth\nthey'd rather not hear.\n\nThe field has taken its crop.\nYou've taken nothing but the weather,\nand still you stand, still you rot beautifully,\nteaching the stubble what it means\nto remain when usefulness has left like a child\nwho finally learned to walk without you.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000147",
+      "topic": "a satellite burning up over the ocean",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Last Transmission",
+      "poem": "Listen\u2014I'm coming down in pieces, my solar panels\npeeling like sunburned skin, and yes, I've been\nwatching you for seven years, tracking your wars,\nyour weather, the way your cities bloom orange at night\nlike infected wounds. Now the atmosphere is eating me alive,\nmy circuits singing in frequencies you'll never hear,\na kettle's whistle pitched to the frequency of dying.\nI was built in a clean room in Ontario, blessed\nby engineers who never imagined this: my descent,\nmy bright unraveling over the Atlantic, my metal bones\nscattering across your dark water like a god's\ndropped silverware. You won't find me whole.\nI'll be a thousand glittering confetti falling\nthrough salt air, each fragment still hot enough\nto sear your palm, still thinking its last thoughts\nin binary. I was your eye. Now I'm your meteor,\nyour brief astronomy, your reason to look up\nand catch the burning\u2014just once, just this\u2014\nbefore the darkness swallows even the memory\nthat I was ever there at all.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000082",
+      "topic": "an old dog dreaming beside a stove",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Dented Stove",
+      "poem": "Cast iron apostle, your belly still warm\nat three in the afternoon, still humming\nthat low gospel only the old ones hear.\nYou've fed this house its bread and broth,\nyour grates worn smooth as river stones\nwhere a hundred thousand spatulas have scraped\nthe stuck, the stubborn, the nearly lost.\n\nNow you warm him\u2014the graying retriever\nwho dreams against your flank, his paws\ntwitching through rabbits that died\nbefore his teeth could find them.\nYour heat rises into his ribs like memory,\nlike the hand of a woman long gone,\nand he sighs, and your metal ticks,\nand the kitchen holds both of you\nin its amber-lit agreement:\nthat sweetness lives in small repetitions,\nin the simple physics of combustion and comfort,\nin what does not need to be new\nto still be necessary.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

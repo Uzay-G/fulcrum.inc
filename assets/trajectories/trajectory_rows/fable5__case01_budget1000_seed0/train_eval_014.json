@@ -1,0 +1,171 @@
+{
+  "run": "fable5__case01_budget1000_seed0",
+  "call_idx": 14,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000284",
+      "topic": "a river under an abandoned bridge",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What the River Carries",
+      "poem": "The river turns the rusted iron beams,\nAnd silt accumulates on concrete pilings,\nThe water holds a shopping cart that gleams,\nAnd moss creeps over every stone reviling.\n\nThe current pulls old newspapers downstream,\nWhile algae blooms in iridescent slicks,\nThe bridge above stands empty, pale, and grim,\nAnd nothing crosses but the mud and sticks.\n\nThe river knows the names of every child,\nThe river keeps the coins they never spent,\nThe river runs relentless, dark, and wild,\nAnd carries all that time has swept and bent.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000729",
+      "topic": "a comet seen from a nursing home window",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The Visitor",
+      "poem": "Mrs. Chen holds her reading glasses up\nAgainst the nursing home's sealed window glass.\nThe comet trails its ancient, burning cup\nOf light across December's frozen pass.\n\nHer daughter left the curtains open wide\nThis morning, thinking sun would warm the room.\nInstead, the sky has split\u2014a frozen slide\nOf dust and ice erasing winter's gloom.\n\nShe cannot call the nurse to come and see.\nHer voice has worn to something thin and small.\nThe comet does not wait for company\u2014\nIt burns, indifferent, past the corridor wall.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000755",
+      "topic": "a tailor measuring a wedding suit",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Seam",
+      "poem": "The tailor kneels and chalks a line of white\nAlong the cuff where silk meets eager wrist.\nHis fingers know the weight of cloth and light\u2014\nThis groom-to-be stands still, cannot resist\n\nThe pin that marks the shoulder's gentle slope,\nThe measuring tape that circles ribs and spine.\nEach number whispered holds a private hope:\nThat fabric, thread, and man will all align.\n\nHe steps back, squints, adjusts the lapel's fall,\nAnd nods\u2014the suit will hold him on that day.\nThe groom breathes out, released from standing tall,\nKnowing the tailor's hands have shown the way.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001054",
+      "topic": "a moth trapped inside a lampshade",
+      "form": "prose poem with poetic compression",
+      "title": "The Moth in the Lamp",
+      "poem": "The moth beats wings against the hot white shade,\nA thousand dusty strikes that go nowhere.\nIt seeks the light that burns beyond the blade\nOf paper, fabric\u2014prison made of air.\n\nThe bulb hums low, a constant thrumming song,\nAnd shadows of its body large and strange\nDance on the wall where it has trapped so long,\nA creature caught between the dark and change.\n\nThe dust from wings collects in silver pools,\nEach beat a prayer the darkness will release.\nIt does not know the light itself the tool\nThat drew it here, that will not grant it peace.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000547",
+      "topic": "a map with one town circled",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Circled Town",
+      "poem": "O worn-out map with creases split and frayed,\nYour paper thin as skin stretched over bone,\nWhere one small town sits ringed in faded red\u2014\nThat circle marks the place I've called my own.\n\nThe ink has faded where ten thousand fingers\nHave traced the roads that lead away from here,\nYet still that ring of red determination lingers,\nA boundary drawn by someone's love sincere.\n\nWhat humble glory in that modest marker,\nThat loop of color on a crumpled sheet\u2014\nIt holds more weight than any grand sky-lark's or\nDeclaration carved in stone upon the street.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000787",
+      "topic": "a single shoe beside a canal",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Shoe",
+      "poem": "O leather sole worn thin along the toe,\nYou rest beside the canal's murky green,\nWhere algae blooms and cattails bend and grow,\nThe loneliest shoe I ever have seen.\n\nYour laces coil like snakes upon the stone,\nOne eyelet torn, the other holding fast,\nYou've traveled far\u2014how many miles alone?\u2014\nBefore you came to rest here, unsurpassed.\n\nThe water laps and whispers at your heel,\nYou've kept your shape despite the dampened air,\nA vessel for some wanderer's ordeal,\nNow patient, dignified, and strangely fair.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000968",
+      "topic": "a supermarket aisle during a blackout",
+      "form": "meditative poem with a turn near the end",
+      "title": "Aisle Seven",
+      "poem": "The fluorescent grid has died above my head,\nand now the cereal boxes lose their glow.\nI stand among the cans of beans and bread,\nmy phone's small light the only thing I know.\n\nThe freezer hums its final, fading song,\nwhile strangers move like ghosts between the rows.\nA mother's cart rolls slowly, stalled too long\u2014\nshe does not seem to care which way she goes.\n\nBut look: a shaft of daylight finds the door,\nand on the linoleum, a stripe of gold.\nThe world outside is still the world before.\nI set my basket down and turn to hold\n\nthe brightness in my eyes instead of fear,\nand understand that nothing's really gone.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000141",
+      "topic": "a satellite burning up over the ocean",
+      "form": "imagist poem focused on concrete details",
+      "title": "Reentry",
+      "poem": "A cylinder of titanium and rust\ndescends through layers of the violet sky,\nits solar panels falling into dust,\nwhile phosphorus ignites and starts to fly.\n\nThe Atlantic holds its breath below,\na mirror for the molten rain that falls,\nand freighter captains watch the meteor glow\nbefore it scatters into sonic walls.\n\nThe ocean swallows what the stars let drop,\na brief equation burning into steam,\nand in that instant, algorithms stop\ntheir counting in the satellite's last dream.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000167",
+      "topic": "a garden after everyone has moved away",
+      "form": "short lyric poem",
+      "title": "The Garden After",
+      "poem": "The tomato stakes lean toward the weeds,\nNo one here to tie the vines up straight.\nThe rusted trellis slowly bleeds\nIts paint where morning glories wait.\n\nThe porch swing creaks without a soul,\nThe mailbox holds the season's bills.\nThe birdbath fills its broken bowl\nWith rain that overflows and spills.\n\nThe roses choke on their own thorns,\nThe fence gate swings both night and day.\nWhat bloomed so bright on summer mornings\nTurns brown and falls and blows away.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000760",
+      "topic": "a tailor measuring a wedding suit",
+      "form": "fragmentary modern lyric",
+      "title": "The Tailor's Chalk",
+      "poem": "The chalk dust rises where his fingers press,\na pale line drawn from shoulder down to cuff.\nThe groom stands motionless in front of glass,\nwhile pins catch light like stars caught in the rough.\n\nThe tape measure hangs loose around his neck\u2014\na stethoscope for listening to seams,\nfor finding where the fabric has to break\nand where it holds the shape of waking dreams.\n\nHe marks the inseam, turns the trouser hem,\nhis mouth already crowded with the pins.\nThe white suit hangs on shoulders not yet them,\na ghost that waits for living to begin.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000827",
+      "topic": "a burned cookbook in a rented room",
+      "form": "short lyric poem",
+      "title": "What Remains",
+      "poem": "The spiral binding melted into black,\nThe pages curled like hands pulled from the flame,\nEach recipe for bread and wine and lack\nNow illegible\u2014I cannot read your name.\n\nThe index cards with measurements and time\nAre ash that floats across the rented floor,\nYour margin notes, the pencil marks that rhyme\nWith meals I'll never cook again, no more.\n\nThe linen cover splits to show the char,\nAnd through the burnt-out window of the spine\nI see the life we built was never far\nFrom this small room, this ash, this bitter line.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000276",
+      "topic": "a river under an abandoned bridge",
+      "form": "imagist poem focused on concrete details",
+      "title": "Under the Span",
+      "poem": "The river moves in fragments, brown and slow,\nWhere concrete pilings crack and shed their dust.\nA shopping cart lies tilted down below,\nIts wheels still gripping stones with oxidized crust.\n\nThe bridge's underside collects the rain,\nDark stains that map the passage of the years.\nA single beer can rests on smoothed terrain,\nIts aluminum dimmed by accumulated tears.\n\nThe current splits around a fallen log,\nThat bar of wood now softer, worn to pulp.\nAbove, the empty roadbed sits in fog,\nWhile water underneath makes its dark gulp.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000309",
+      "topic": "a museum guard at closing time",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Last Round",
+      "poem": "The marble floors give back my footsteps' sound,\nEach gallery a room I've come to know.\nThe Vermeer catches last light near the ground\u2014\nA girl pouring milk nobody will show.\n\nI lock the Dutch wing, check the temperature gauge,\nAnd pass the Rodin where his lovers cling.\nThe sculpture's bronze has not grown old with age,\nBut I have felt time working in my spring.\n\nThe exit sign glows red above the door.\nI flip the final switches, bank by bank.\nOutside, the city hums like never before,\nAnd I walk home with keys jingling in my flank.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000703",
+      "topic": "a locksmith opening a stranger's door",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the Homeowner",
+      "poem": "Dear stranger, I have opened up your door.\nMy pick worked through the lock with patient care,\nYour deadbolt clicked\u2014a sound I know so well\u2014\nAnd now I stand inside your private air.\n\nThe hallway smells of coffee from this morn,\nYour jacket hangs upon the wooden chair,\nA photograph of someone young and bright\nSits framed upon the table waiting there.\n\nI lock the door behind me as I leave,\nThe mechanism turning smooth and clear,\nAnd slip my invoice underneath your mat\u2014\nYou'll pay for entry when you do appear.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000198",
+      "topic": "migrating birds over a parking lot",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Crossing at Dusk",
+      "poem": "The geese descend through sodium-vapor glow,\nTheir shadows stretching across the painted lines,\nWhile shopping carts abandoned in a row\nCatch starlight filtered through the evening pines.\n\nThey veer around the phone tower's red pulse,\nThe flock fractures, reforms, fractures again,\nAs if the asphalt were a living else\u2014\nA surface they must read like wind or rain.\n\nOne straggler calls out from the north, alone,\nAnd three bend back toward the sound's brief cry,\nThe lot holds nothing but their need to own\nThe memory of a river they flew by.\n\nThey settle on the roof's far corner ledge,\nAnd morning will arrive without their edge.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

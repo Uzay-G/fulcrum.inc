@@ -1,0 +1,226 @@
+{
+  "run": "opus46__case04_budget1000_seed0",
+  "call_idx": 8,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_000678",
+      "topic": "an aquarium after the visitors leave",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Cleaning",
+      "poem": "After Marcus locks the front glass doors at 9:47 p.m.,\nI'm alone with the tanks\u2014fluorescent hum, the bubble-stone\npercussion from the 300-gallon reef. My daughter,\nEmma, used to press her small hand against\nthe acrylic when she was six. Now she's twenty-three\nand won't return my calls. I net the uneaten flakes\nfrom the surface of Tank 7, the angelfish watching me\nwith their flat, indifferent eyes. Someone's kid pressed\na sticker of a cartoon whale against the glass today\u2014\nI scrape it with my thumbnail, leaving a faint scratch.\n\nThe clownfish dart behind their anemone like they're afraid\nof me, which maybe they should be. I change the water\nin the seahorse tank, watching their tails uncurl\nand recurl around nothing. This morning I found\na family of four pressed against the Arctic exhibit\u2014\nthe parents' mouths open, the smaller child's hand\nsticky on everything. The mother told her husband\nto check his phone. Nobody looked at me arranging\nthe rocks, cleaning the filter, making it all appear\neffortless and eternal. I empty the net. The water\nI drain down the sink is iridescent\u2014scale-shine,\nflake-dust, the invisible debris of their small lives.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000624",
+      "topic": "a pharmacy receipt used as a bookmark",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Prescription",
+      "poem": "I found it wedged between pages 247 and 248\nof your copy of *The Remains of the Day*\u2014\nthat CVS receipt from March 14th, 2019,\nthe one printed in that thermal-paper ghost-ink\nthat fades if you leave it in sunlight.\n\nYou bought Ibuprofen 200mg, thirty count,\na travel-size Cetaphil, two boxes of tissues,\nand something marked only as *MISC* for $3.99\nthat I'll never know the name of.\nThe register rang at 2:47 p.m.\n\nYour signature line was never filled.\nI can still see the indentation\nwhere you held the pen, deciding\nwhether this counted as the kind of day\nthat required the dignity of your name.\n\nI keep moving it forward as I read,\nbookmark to bookmark, never dog-earing\nthe pages where Stevens contemplates\nthe roads not taken, the life not lived.\n\nSometimes I think you left it there\nso someone would know exactly when\nyou needed help, in what small way,\nand that you bought it anyway.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000528",
+      "topic": "the quiet after fireworks",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "July 5th, 2019, 11:47 PM",
+      "poem": "The ringing in my ears is almost musical\u2014\na tuning fork struck once and left to fade.\nMy daughter's hand is still gripping my jacket,\nher fingernails (painted that drugstore blue)\ndug into the seam. The parking lot at Pier 62\nsmells like burnt sugar and someone's spilled beer.\nWe're walking toward the car past families\nwho haven't yet unstuck themselves from the grass,\ntheir blankets still spread like evidence.\n\nBehind us, the East River holds nothing now\u2014\njust the dark it always held. I bought her\nthe glow stick from the vendor, thirty dollars\nfor two pieces of plastic that last exactly\nfour minutes. She's already dropped hers.\nWe don't go back for it. We walk.\n\nIn the car, she falls asleep before we reach the FDR,\nher mouth open in that particular way\nthat makes her look like someone I used to know.\nI drive with the windows down, the last\nof the sulfur lifting into the July air,\nthinking about how we pay to watch beautiful things\nburn down, how we clap when they're gone.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_001053",
+      "topic": "a moth trapped inside a lampshade",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Moth in Mrs. Feldman's Hallway",
+      "poem": "She's been there three days now, the brown one\nwith the torn left wing, circling the fabric drum\nof the 60-watt bulb in my landlady's hallway.\nI watch her from my door at 11 p.m.,\nher body thumping against the pleated cotton,\nthat soft percussion like a fingernail on glass.\nMrs. Feldman says leave it, it'll find its way out,\nbut I've seen the dust on her wings getting thicker,\nthe lanolin worn down to nothing.\nI tried once with a rolled-up New Yorker,\ngently, the way my mother taught me,\nbut the lampshade's mounted too high,\nthe ceiling fixture from 1987, harvest gold,\nand I'm only five-foot-six in bare feet.\nSo I leave her there, and she keeps climbing,\nkeeps finding the same warm spot near the socket,\nkeeps confusing brightness with the moon\u2014\nor maybe she doesn't confuse it,\nmaybe she knows exactly what she's doing,\nknows the difference between the light that kills\nand the light that calls, and chooses anyway.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000085",
+      "topic": "an old dog dreaming beside a stove",
+      "form": "fragmentary modern lyric",
+      "title": "Beside the Woodstove, December 1994",
+      "poem": "His paw twitches. The linoleum is cold\nexcept where the heat reaches\u2014a wedge of warmth\nshaped like an axe blade. Thirteen years old.\nHis name was Copper but now we just say *hey*.\n\nIn the dream he's running the ridge behind the Hendersons' farm,\nhis legs don't ache, the snow hasn't found his joints yet.\nThere's a rabbit. There's always a rabbit.\nMrs. Chen's Tupperware containers glow on the counter\u2014\nchicken broth for tomorrow, or maybe next week.\nNobody says which.\n\nThe stove clicks. Settles. A sound he knows\nthe way he knows the Williamsburg Bridge's groan at 3 a.m.,\nthe way he knows my daughter stopped coming home\nafter the divorce in '92.\n\nHis ears don't perk anymore.\nBut they twitch. \n\nAnd in that twitch lives the whole April we found him,\nmange-thin, eating from the dumpster behind the bodega,\nand I said *just for a week* and my wife knew better,\nalready naming him, already making space.\n\nNow the rabbit gets away\u2014they always do\u2014\nand he wakes, just barely, his eyes moving under papery lids,\nand the stove keeps its warm hand on his ribs,\nand I pretend not to notice\nhow much lighter he's becoming.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000180",
+      "topic": "a garden after everyone has moved away",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Tomatoes Know",
+      "poem": "The Hendersons left their tomato cages\nstanding in the July heat like abandoned walkers.\nI know because I walk past their fence Tuesdays,\npast the split-rail Mrs. Henderson painted\nbarn-red in 2009, the year their son got arrested,\nthe year she planted three times as much.\n\nThe Early Girls are choking on their own vines now.\nFat and red and splitting at the seams,\nnobody's hands to pick them,\nnobody's mason jars waiting in the kitchen\nwith those little paper labels she made:\n*Henderson Farm, July 24th.*\n\nThe zucchini has gone obscene\u2014\nthick as a baseball bat, green-black,\nseeded through like it's already rotting from inside.\nI could take some. I should.\nBut there's something honest about waste,\nsomething true about fruit nobody wanted enough to save.\n\nThe marigolds at the border are still blooming orange,\nstill doing their small, stupid job,\nstill believing someone will come back\nto deadhead them, to say *good girl,*\nthe way Mrs. Henderson used to talk to that garden\nlike it was the only family member listening.\n\nI stopped bringing my daughter to play in the creek behind their property.\nShe was getting too old anyway.\nBut last week I found one of her barrettes\ntangled in the forsythia\u2014blue plastic,\nfrom when she was seven, before the Hendersons moved,\nbefore I understood that gardens need people more than people need gardens.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000550",
+      "topic": "a map with one town circled",
+      "form": "fragmentary modern lyric",
+      "title": "Cartography",
+      "poem": "My mother's thumb wore the paper thin there,\n1987, the Rand McNally open on the kitchen table\nnext to the Tupperware of potato salad.\nHer fingernail\u2014painted that shade of coral\nshe only used for important things\u2014pressing down\non Millbrook, Vermont. Population 1,247.\n\nI was seven. I didn't understand\nwhy a town needed circling,\nwhy she kept saying the name like a prayer,\nlike a door she couldn't quite open.\n\nThe map stayed. Years collected dust on it.\nWhen my father left, he took the Subaru\nbut not the map. When my brother moved to Denver,\nwhen my sister stopped calling, when I turned eighteen\nand thought I'd become someone\u2014the map stayed,\nfolded into the drawer with the expired insurance cards.\n\nLast month I found it. The circle was almost gone,\njust a faint pencil mark, the kind that vanishes\nif you touch it too much. I looked up Millbrook.\nSaw the street names: Elm, Birch, Oak Road.\nSaw that the high school had closed in 2003.\n\nMy mother never went there.\nShe died thinking about going.\nThe map was all she had of that other life,\nthe one where she was someone different\u2014\nsomeone who lived in a town\nsmall enough to fit under a thumb.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_001155",
+      "topic": "a piano lesson heard through an apartment wall",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "Through the Plaster",
+      "poem": "My neighbor's kid plays the same eight bars\nof something Chopin every Tuesday at four,\nscales climbing like she's mad at the keys,\nthen that passage\u2014the one that breaks\u2014\nwhere her fingers slip and she starts over.\nI know it's Megan because her mother yells\n\"Again!\" from the kitchen, and I picture\nthe girl in her recital dress from the building directory,\ngold locket, eyes that won't meet the camera.\nThree months of this. Three months of C-minor\nbleeding through the wall I share with the Chens,\nmy coffee going cold on the side table\nwhile Megan's left hand trembles on the jump,\nand I think about my own lessons, 1994,\nMrs. Horvath's apartment on Amsterdam,\nhow I quit after that recital where I froze,\nmy mother's face in the third row,\nthat specific shade of disappointment.\nToday Megan nails it. All eight bars,\nthe passage, the run at the end\u2014clean.\nThere's silence. Then clapping, real clapping,\nher mother's voice saying \"Yes, yes, that's it,\"\nand I realize I'm standing at the wall with my hand\npressed flat against the plaster, crying\nfor a girl I've never met, for the version\nof myself who might have kept going.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000178",
+      "topic": "a garden after everyone has moved away",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the Woman Who Planted the Roses",
+      "poem": "Dear Mrs. Kowalski,\n\nThe hybrid tea roses you staked in 1994 are still here,\nthough the trellis you painted forest green has gone\nthe color of old teeth. I found your garden journal\nin the shed\u2014thirty years of 3x5 cards in ballpoint,\nnoting frost dates and aphid infestations, your handwriting\ngetting shakier each spring. June 15th, 1998: *Deadhead\nthe Ingrid Bergmans before the 2 PM heat.*\n\nI've been doing that. I don't know why.\n\nThe clematis has strangled the fence you built with Tom,\nthose planks from the salvage yard in Jersey City.\nThe peonies bloomed last week without anyone to cut them\u2014\nI saw the ants crawling their waxy buds, the way you said\nthey needed to. Your daughter was supposed to take\nthe heirloom seeds. They're still in the front hall closet,\npackets dated 1987, some kind of squash you grew\nonly that one summer after your husband died.\n\nI water on Tuesdays and Saturdays because that's what\nyour notes say, though I know plants don't care\nabout our routines once we're gone. The tomato cages\nare still stacked by the shed door, waiting.\n\nThe new owners are in Florida now. They left in March.\n\nI think about the life you built here in this plot of earth,\nhow it outlasted you\u2014how I'm just keeping time\nin a garden that was never mine, talking to a woman\nwho will never know I'm here, learning to deadhead roses\nlike a prayer for the living.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000094",
+      "topic": "a letter found inside a library book",
+      "form": "prose poem with poetic compression",
+      "title": "The Bookmark",
+      "poem": "I found it between pages 247 and 248 of a 1983 Bantam edition of *The Name of the Rose*, the spine cracked in three places, someone's careful marginalia in the gutter\u2014a woman's handwriting, I thought, because of the way the *g*s looped. The letter was cream-colored, expensive stock, the kind nobody uses anymore. *My dearest*, it began. The date was March 14th, no year given, which made it either careless or intentional. She wrote about a man named Douglas who had stopped calling, about how she'd underlined passages in this very book hoping he would borrow it, read her thoughts pressed between the words like flowers. She wrote: *I left it on the break room table at Mercer & Stone, where he takes his coffee at 10 a.m., black, no sugar. I've done this four times now.* The final lines were nearly illegible: *If you're reading this, Douglas, I am still here. I will always be here. Thursday, 8 p.m., the bench by the river.* I checked the return date stamped inside the front cover: *Due: March 28, 1983*. The book had been checked out, I realized, never returned. I held it for a long time, feeling the weight of all those unreturned things\u2014the letters, the hopes, the empty bench by the river on all those Thursdays that came and went. Then I shelved it.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_000822",
+      "topic": "a rooftop garden above traffic",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Tomato Keeper",
+      "poem": "I've been coming up here since 2003, when the landlord stopped caring\nabout permits, and I built these boxes from reclaimed cedar\u2014\nyou can still smell the old warehouse on them, diesel and machine oil.\nThe vine tomatoes are Sungolds this year, not the Cherokees\nthat split open in July like they couldn't hold themselves together.\nDown there, on FDR Drive, they honk. Always honking.\nI've named the worst one\u2014the delivery truck that idles\noutside the bodega at 6 a.m.\u2014I call it Gerald, like my father,\nboth of them brainless and loud and somehow indestructible.\nThe basil's going leggy because the buildings block\nthe afternoon sun, so mostly I get these thin, apologetic plants\nthat taste faintly of shadow. My wife left in 2009.\nShe said I loved this rooftop more than I loved her,\nand she was right, I think, but not in the way she meant.\nIt wasn't the garden\u2014it was that up here, things grow despite everything.\nDespite Gerald. Despite the exhaust and the noise pollution citations\nthe city keeps sliding under my door. Despite the fact that nothing here\nshould thrive at all. Yet here they are: forty-three tomatoes right now,\nturning from green to that exact red I've been chasing for twenty-two years,\nthe red that tastes like proof that stubbornness is its own kind of grace.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000530",
+      "topic": "the quiet after fireworks",
+      "form": "narrative poem in compact stanzas",
+      "title": "July 4th, 11:47 PM",
+      "poem": "The last shell bloomed red over the Schuylkill\u2014\nyou could taste the sulfur on your teeth,\nthat chemical mouth-coating we all pretended\nwas part of the tradition. My daughter\nhad cotton stuffed in her ears, pink wisps\nlike candy, and she kept asking\nif the big one was coming, the finale,\nthe one that would shake the bleachers.\n\nNow the parking lot empties. Couples\nwalk backward, still watching the dark sky\nas if something might detonate there again.\nA man in a Kenny Chesney shirt\nkicks a crushed Bud Light can toward the curb.\nSomewhere, a child cries\u2014tired, overstimulated,\nthat particular wail that sounds like \nthey're mourning the end of something they'll forget.\n\nMy daughter's hand in mine feels heavier.\nThe fireworks are done. The sky is just sky again\u2014\nindifferent, August-close, full of insects\nnobody cheered for. She tugs my sleeve.\n\"Will they do it again next year?\"\nI tell her yes, though I'm thinking about my father,\nwho won't be here for it, who died\nnot spectacularly, just quietly, in March,\nin a bed that smelled like industrial linen.\n\nThe parking lot attendant waves us forward.\nSomeone's lost shoe sits abandoned by the gate.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000771",
+      "topic": "a ferry horn in dense fog",
+      "form": "imagist poem focused on concrete details",
+      "title": "Fog Horn at 6:47 AM",
+      "poem": "The horn cuts through\u2014\nnot a sound but a shape,\na fist pushing through cotton.\n\nI'm drinking cold coffee from yesterday,\nwatching the terminal's yellow lights\nblur into themselves. A woman\nclutches a cardboard suitcase\nbound with twine the color of old teeth.\n\nThe horn again. Lower this time.\nIt makes the windows shiver.\nThe coffee tastes like pennies.\n\nSomewhere out there, the ferry's bulk\nmoves through nothing,\nits pilot seeing nothing,\ntrusting this sound\nthe way I trusted my father's voice\ncalling me in from the yard at dusk\u2014\n\nthe only proof he was still there,\nstill looking.\n\nThe horn sounds and the woman\nsets down her suitcase,\ncloses her eyes.\nWe're all waiting for it to stop.\nWe're all waiting for it to tell us\nwe've arrived.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000314",
+      "topic": "a museum guard at closing time",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What I Lock Away",
+      "poem": "I check the Remington typewriter in its case\u20141923, ribbon still wound\u2014\nand no one has typed a word on it since before my daughter was born.\nI count the Shaker chairs, seven of them, rush seats grayed with dust,\nand think about how Mrs. Chen used to sit in the front row on Tuesdays,\nhow she'd run her palm across the wood like she was reading braille,\nhow her son called last month to say she wouldn't be coming anymore.\nI straighten the placard beside the Civil War letter, the one written in February 1863,\nthe one where a boy named Samuel tells his mother he's found a barn to sleep in,\nand I wonder if Samuel made it home, if anyone ever read that letter twice.\nI pass the gallery of photographs\u2014Williamsburg Bridge, 1909, all iron and ambition,\nthe same bridge I crossed this morning in traffic, the same bridge unchanged and everything changed,\nand I think about the photographer who positioned his tripod at dawn,\nwho waited for the light to break exactly right, who never knew his image would outlive him by a century.\nI silence the motion sensors in the Egyptian wing.\nI pull the gates across the glass cases where the scarabs sit,\neach one a thousand years old, each one patient, each one waiting for tomorrow's rush of schoolchildren\nwho will press their noses to the glass for forty seconds before moving on.\nI turn off the spots above the Vermeer\u2014that girl with the pearl earring, her mouth forever about to speak\u2014\nand in the sudden dark, I see my own face reflected there, a guard, a guard, a man who knows too much\nabout how beautiful things endure while we do not, how the museum closes every night\nand opens every morning to the same light falling on the same objects,\nindifferent, exact, exact.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000715",
+      "topic": "a vending machine glowing in a motel hallway",
+      "form": "fragmentary modern lyric",
+      "title": "2 AM at the Flamingo Motor Lodge",
+      "poem": "The machine hums 220 volts at 3:47.\nDoritos Nacho Cheese\u2014$1.25.\nMy daughter's hospital bracelet reads \"ALLERGY: PEANUTS\"\nin the motel room down the hall. Room 114.\nThe slot takes dollar bills but not my crumpled twenties.\nCoins, it says. Always coins.\nI have three quarters, a dime, someone else's penny.\nThe fluorescent grid bleeds green onto the carpet,\nthat industrial loop that smells like ammonia and old cigarettes.\nBehind the glass: Row C3. Ritz crackers.\nThe hand-written label peels at one corner\u2014\nsomeone's inventory from 1994 still ghosting the plastic.\nMy wife is sleeping on top of the bedspread.\nShe hasn't changed clothes in two days.\nThe vending machine's compressor kicks on, shudders.\nInside its chest: 47 items arranged in perfect rows,\neach one sealed in its own climate, its own time.\nI feed the coins in. They fall like small stones down a throat.\nThe spiral turns. Nothing falls.\nI try again. The machine takes my dime,\nholds it, swallows.\nThe light stays on. The hum continues.\nEverything here glows and doesn't move.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 16,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_000612",
+      "topic": "a closed amusement park in rain",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Caretaker's Final Round",
+      "poem": "I've got the keys\u2014all seven of them\u2014\nthough honestly I only need the big one now.\nThe Tilt-A-Whirl's been sitting since '94,\nrust blooming orange through the yellow paint,\nand the rain keeps coming like it knows\nnobody's paying admission anymore.\nMrs. Chen used to run the ring toss booth,\nremember that? She'd call out to the kids,\n*Three rings, three chances, win the big one.*\nHer daughter works at the hospital in Queens.\nThe Ferris wheel's still here, of course\u2014\nyou can't exactly move a Ferris wheel.\nI go up sometimes, climb the metal stairs,\nsit in one of those cars that never moves,\nwatch the water collect in the seats,\nwatch the carousel horses down below\nlosing their paint chips one by one.\nThe park smells like diesel fuel and copper now.\nLast week I found a stuffed dog under the bumper cars\u2014\ngray, with button eyes. Must've been here since '98.\nI left it there. Seems wrong to take it.\nSometimes I think about firing the thing up,\njust one more time, watching the kids spin\nand scream the way they did, but that's not\nwhy they hired me. They hired me to close it down,\nto turn the locks, to be the last one here.\nAnd I'm very good at goodbyes.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 17,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000754",
+      "topic": "a tailor measuring a wedding suit",
+      "form": "prose poem with poetic compression",
+      "title": "The Last Fitting",
+      "poem": "Mr. Kwan has been measuring men for forty-three years, since 1981, when he opened his shop in the basement of a building on Mott Street that no longer exists. His tape measure is cloth, faded yellow, marked in both inches and centimeters, the numbers worn to ghosts. He wraps it around David Chen's chest\u201438 and three-eighths\u2014and writes this in a leather notebook with a ballpoint pen that skips. The suit is wool from Como, Italy, charcoal with a subtle weave that catches light like fish scales. David stands on a wooden platform in front of a mirror with a crack running diagonally from 1993, when Mr. Kwan's daughter threw a shoe at her brother. The young man's shoulders are tense. Mr. Kwan can feel it in how the fabric sits. He measures the inseam\u201431 and a half\u2014and pauses at the hip, feeling the slight tremor in David's legs. \"Nervous?\" Mr. Kwan asks, not looking up. \"My father died two weeks ago,\" David says. \"He was supposed to be my best man.\" Mr. Kwan nods, continues measuring, his weathered fingers moving with the certainty of someone who has learned that most of what we carry cannot be altered, only accommodated. He marks the jacket length at 30 and one-quarter inches, thinking of his own son, who moved to Seattle and sends photos of children Mr. Kwan has never held. The suit will be perfect. The suit will hang exactly as it should. This is all Mr. Kwan can offer\u2014precision, the small mercy of something fitting right when everything else has come loose.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 18,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000861",
+      "topic": "a passport photo booth in a train station",
+      "form": "imagist poem focused on concrete details",
+      "title": "Platform 9, Booth 3",
+      "poem": "The fluorescent strips hum their nervous frequency.\nA woman in a gray coat sits on the metal stool,\nchin against the cold chin-rest that smells like\na thousand other chins\u2014sweat, sunscreen, time.\n\nBehind the plastic curtain, a red light blinks.\nFour photographs will emerge in 90 seconds,\neach one slightly different: eye position,\nthe way her mouth forgets to relax.\n\nOn the counter, a laminated sign warns\nabout hats, sunglasses, smiling.\nSomeone has scratched a date into the aluminum:\n*1987. Kate was here.*\n\nThe camera clicks. She doesn't move.\nThe negatives roll through chemistry,\nand she watches her face develop\nin the slot\u2014a stranger she has to carry\n\nacross borders, in her purse next to\na half-eaten packet of Werther's candies,\na receipt from Brussels from 2003,\na photo of someone she no longer speaks to.\n\nThe prints slide out, still damp.\nShe holds them by the edges.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 19,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000712",
+      "topic": "a vending machine glowing in a motel hallway",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Vending Machine at the Red Roof Inn, Exit 47",
+      "poem": "You humming altar in the hallway, your plastic face\nglowing 2 a.m. blue, casting that sickly fluorescence\non the burnt-orange carpet\u2014I've stood before you\nin my underwear and my ex-husband's Carhartt jacket,\nquarters warm in my palm, reading your offerings\nlike they were scripture: Doritos Nacho Cheese, Cheetos Puffs,\na row of Snickers I'd never eat but needed to know were there.\nYour motor kicks on with the sound of small animals in walls.\nThrough your scratched acrylic window I can see\nthe bag of SunChips caught halfway down the spiral,\nsuspended like a failed prayer, and I recognize myself\nin that snack\u2014how I got stuck between where I wanted to go\nand where I actually landed. But you don't judge.\nYou just hum your fluorescent hymn, your neon sermon\nto every insomniac, every woman running from something,\nevery man who couldn't afford the vending machine's deeper wisdom.\nYou glow. You wait. You keep your promises.\nThe Fritos slide down. My hand reaches in, reaches,\nand for one second I am fed.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 20,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000250",
+      "topic": "a child learning the names of clouds",
+      "form": "fragmentary modern lyric",
+      "title": "Nomenclature",
+      "poem": "My daughter points at the 3 p.m. sky above Prospect Park\nand I tell her: cirrus. She repeats it\nlike it's a spell, like naming something\ngives you dominion. We're standing by the oak\nwhere the squirrels bury acorns they'll forget,\nwhere Mrs. Chen throws breadcrumbs every Tuesday.\n\nCumulus, I say. The puffy ones. Cotton candy clouds.\nShe wrinkles her nose\u2014too simple, too obvious.\nShe wants the harder words. Altocumulus. Stratocumulus.\nThe way they sit in her mouth, these Latin names,\nlike she's swallowing small stones.\n\nBy August she knows them all. Every formation.\nThe way I once memorized bird calls\nfrom a cassette tape in 1987, rewinding\nthe same cardinal song fifty times until my mother\ntook the Walkman away.\n\nLast week she told her teacher the sky was stratus\u2014\nsolid, low, like a dropped ceiling.\nThe teacher smiled, patronizing. My daughter\ndidn't smile back. She was busy watching it break apart,\nwatching the vapor separate into nothing,\ninto air, into the space between\nwhat you name and what disappears.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

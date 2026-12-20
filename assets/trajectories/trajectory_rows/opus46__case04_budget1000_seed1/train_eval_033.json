@@ -1,0 +1,281 @@
+{
+  "run": "opus46__case04_budget1000_seed1",
+  "call_idx": 33,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000746",
+      "topic": "a scarecrow after harvest",
+      "form": "elegy without overt sentimentality",
+      "title": "October 15th, Millbrook Farm",
+      "poem": "<poem text>\nThe stalks are gone. I drive the combine through\nwhat's left\u2014chaff and stub, the fieldwork done\u2014\nand there he stands, my father's scarecrow still,\nflannel shirt stuffed with newspaper, the sleeves\npinned wide like he's caught mid-benediction.\nHis head's a pillowcase, button eyes,\na carrot nose gone soft and oxidized.\nNobody's fired at him in forty years.\nThe crows don't fear him anymore. They know.\nHis left arm's dropping, twine giving way.\n\"Should we take him down?\" my wife asks,\nparking the Kubota at the field's edge,\nthermos of coffee steaming between us.\nI don't answer. Just watch him sag there,\nthat ridiculous posture collapsing into itself,\nstraw leaking from the collar in wisps.\nMy father stitched him up one September evening,\ncame in for dinner with hay in his hair.\nNow I'm the one who seasons this soil,\nwho knows the mortgage, who sprays for beetles.\nThe pillowcase face tilts toward the tree line.\nI could burn him, could let him rot,\ncould leave him there through November sleet.\nInstead I walk out and pull the arm back up,\ntie the twine tighter, and don't look at my wife.\n\n</poem>",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000517",
+      "topic": "a kitchen light seen from the street",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Fluorescent Fixture Above Sal's Stove",
+      "poem": "You hum at 60 hertz, a sound I've learned to love\nthe way my mother never did\u2014she called it torture,\nthat persistent buzz like a wasp trapped in the drywall.\nBut I'm standing on Mulberry Street at 6:47 a.m.,\nwaiting for the bakery to open, and you're the only light\non in the block of brownstones. The tube's been flickering\nfor three weeks now. I know because I walk past here\nevery morning before my shift at Mt. Sinai starts,\nand Sal told me last Tuesday, \"I'll replace it Sunday,\"\nbut he didn't. He never does. You cast everything\u2014\nthe stainless steel pot rack, the cutting board with its\ndark stains that are probably twenty years old\u2014\nin that brutal, hospital-white that makes his sixty-three-year-old face\nlook like something excavated. He's in there now,\nstretching dough. I can see his forearms working.\nHe catches me looking and waves with a flour-dusted hand,\nmouths \"five minutes,\" and you keep burning,\nindifferent and faithful, your plastic cover yellowed\nto the color of old piano keys, casting your witness\non the work that will feed both of us today.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000024",
+      "topic": "a childhood kitchen remembered years later",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "My Mother's Hands at the Laminate Counter",
+      "poem": "The Formica was avocado\u20141987, my mother's choice\u2014\nand she'd stand there at 6 a.m. scraping burnt Toast-Tite\nfrom the chrome slots while I sat in my Pjs,\nlegs swinging, not touching the linoleum.\nShe'd say, \"Move those feet, you'll wear a groove,\"\nbut she was smiling. The sink had a single faucet,\nthe kind that sprayed sideways if you weren't careful.\nI must have been seven. She was boiling eggs\nin a dented aluminum pot, the kind with a black handle\nshe'd wrap in a dishrag so she wouldn't burn herself\u2014\nagain. There was a scar on her left palm, a white crescent\nfrom the oven door at the diner where she worked nights.\nI asked her once if it hurt. \"Not anymore,\" she said.\nNow I own stainless steel, granite counters, and I can't\nremember the exact shade of that green, though I've tried\nto match it in paint samples. I keep buying the wrong ones.\nLast week I found a Tupperware container in my garage\nwith her handwriting on the label\u2014\"Zucchini Bread 4/92\"\u2014\nand inside, nothing but a dark stain and the smell of nothing.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000299",
+      "topic": "a small fire kept alive through the night",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What I Fed the Woodstove at 2 AM",
+      "poem": "The yesterday's newspaper, pages C through E, stock reports\nnobody read. A torn Amazon box with the Styrofoam still clinging.\nThe wooden spoon with the burn mark from when Sarah\nmade caramel, 1997. Her note. The note itself, actually\u2014\nI kept it fifteen years in the junk drawer, kept it,\nbut tonight I fed it to the stove because the furnace\ndied in December and I can't afford Reliable until Friday.\nMy grandmother's recipe cards, the ones in her handwriting,\nthe pot roast I never made. Three magazines from the waiting room\nat Dr. Morrison's office. A wooden chair rung, the one\nthat was already broken. The insulation batting from the basement,\nthe pink kind that makes your throat close. At 1:47 AM\nI opened the cast-iron door and watched the temperature gauge\nclimb from 64 to 68 degrees. Outside, the thermometer read\neleven below. I fed the stove the junk mail addressed to \"Current Resident,\"\nthe Christmas cards from people who don't call anymore,\nand when that wasn't enough, when the flames dropped\nand the house began its slow surrender to the cold,\nI looked at the bookshelf and thought about which ones\nI'd already read twice.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_000928",
+      "topic": "a telescope pointed at a cloudy sky",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to Dr. Kemp, Who Left the Observatory",
+      "poem": "Dear Dr. Kemp,\n\nI'm still here at 2 a.m., same wool sweater\nwith the hole near the cuff you said I should darn.\nThe Meade fourteen-inch is pointed at nothing\u2014\njust clouds from the nor'easter, that sick gray nothing\npressing down on Mount Hopkins like a lid.\nYour note said you were taking the directorship\nin Arizona. Better skies. I don't blame you.\n\nBut I've got the roof open anyway, freezing air\npouring down my neck, and I'm adjusting\nthe finder scope even though there's nothing to find.\nThe laser collimator still has your coffee ring,\nthat faint brown stain on the metal collar.\n\"Sometimes you just have to look at what's there,\"\nyou told me during my first week, pointing at\na satellite crossing the field, nothing celestial.\n\nThe clouds won't break tonight. I know it.\nI'll close up, lock the dome at three o'clock,\ndrive back to my apartment off Route 2,\neat leftover Thai food standing up at my sink.\nBut first I'm writing this on the logbook's margin,\nin case you ever come back through here,\nso you'll know someone kept the scope clean,\nkept pointing it upward anyway.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_000493",
+      "topic": "a greenhouse in late autumn",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to Marcus, Who Sold the Property",
+      "poem": "Dear Marcus,\n\nI'm standing in the greenhouse at 4:47 p.m.\u2014\nthe angle of November light through the glass panels\nmakes everything amber, even the spider mites on the underside\nof the tomato leaves. You always said the humidity here\nwas killing the drywall in the house, but I kept it at 76%\nfor the basil and the heirloom peppers you wouldn't eat.\nThe thermometer on the pegboard reads 68 now.\nI haven't watered anything since the closing papers.\nThe new owners\u2014that couple from Portland\u2014they'll rip it out,\nput in a deck. I watched them measure the footprint last Tuesday.\nShe looked at the benches and said, \"This is beautiful,\"\nand he said, \"It's just old.\" You would have liked that.\nI've filled five flats with soil from the northwest corner\u2014\nthe richest dark you ever saw, where everything rooted deepest.\nMy hands are still good at this. My back will pay for it tomorrow.\nI'm not sure why I'm telling you. The truck comes Friday.\nI'm loading what I can fit.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000167",
+      "topic": "a garden after everyone has moved away",
+      "form": "short lyric poem",
+      "title": "The Tomatoes at 428 Maple",
+      "poem": "I come back Thursdays because I still have the key,\nand the heirloom tomatoes my mother planted in April\nhave split their skins on the vine, juice running down\nlike something that should have been caught,\nstopped. The Early Girl variety\u2014that's what the packet said\u2014\nare soft enough now that my thumb goes through the flesh.\nI pick them anyway, fill the colander I found in the shed,\nthe blue one with the rust spot shaped like Illinois.\n\"You should take some,\" I say to the empty kitchen,\nthe way I used to say it to my brother before he left.\nThe mortgage paperwork sits on the counter still\u2014\nsomeone else will deal with that. The basil has gone tall,\nwoody, almost a small tree. I break a leaf, smell it,\nput it in my pocket like evidence. Outside,\nthe deer have found the fence gap. Tomorrow\nthey'll eat what I didn't harvest. I set the colander\non the porch railing and close the back door slowly,\nlistening for the click that means it's sealed.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_000680",
+      "topic": "an aquarium after the visitors leave",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Night Janitor at the Monterey Bay",
+      "poem": "I mop the tiles at 9 p.m., my name tag says \"Miguel,\"\nwhile overhead the jellyfish pulse in their cylinder of blue.\nA child left her stuffed seahorse by the kelp forest tank\u2014\nI'll turn it in tomorrow. Tonight the water moves\nwithout witness, the cuttlefish gone dark in a corner,\nthe starfish stuck to glass like they've given up.\nI know how it is to repeat the same motions.\nI've worked here seven years. My son asks me,\n\"Dad, do you ever talk to them?\" I tell him no,\nbut that's a lie. I told the otter this morning,\n*Mira, we both wake before the sun comes up.*\nThe fluorescents hum above the Japanese rock garden\u2014\nsomeone's gum still stuck between the pebbles.\nI scrape it with my thumbnail. The seahorses\nhuddle in their grass. At home my wife sleeps\nin her uniform from the cannery. Our mortgage\nis 23 years old. I spray the windows\nwith Windex, make small circles until the smudges vanish,\nand the Pacific beyond becomes the same\nas what's reflected back\u2014I can't tell one from the other.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_001156",
+      "topic": "a pear tree beside a cemetery road",
+      "form": "free verse with crisp line breaks",
+      "title": "The Pear Tree at Riverside Road",
+      "poem": "I park the mower on the shoulder\nwhere the tree hangs over the fence,\nits branches heavy with fruit\nno one picks. I'm here to trim\nthe verge before the funeral home\ncalls again about the overgrowth.\nThe pears are small, green-brown,\nstippled with something\u2014rust or rot\u2014\nand they fall onto the asphalt\nand split. \"You gonna do anything\nabout that tree?\" my boss asked\nlast Tuesday. I said, Not my job,\nthough I've worked this route\nfive years, watch it fruit and drop\neach September. A woman in a black coat\nwalks past, carrying flowers wrapped in plastic.\nI fire up the Toro. The mower chokes,\ncatches. I smell cut grass mixing\nwith the fermenting smell of fallen pears,\nthat sweet, obscene decay.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_001033",
+      "topic": "a campfire ring filled with rainwater",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to Marcus at the Stafford Site",
+      "poem": "I'm sitting where you left me\u2014same firepit,\nsame ring of blackened stones from '98.\nIt's filled with rainwater now, two inches deep,\nthe color of weak tea. A daddy longlegs\nskates across the surface like he owns it.\nYou'd photograph that. You'd say something like\n\"Look how he reads the water's tension,\"\nand I'd roll my eyes the way I always did.\nThe Coleman lantern's still here in the shed,\nrusted at the base but the mantles intact.\nI could light it. I won't. Instead I'm crouched\nbeside this accidental mirror, watching\na mosquito larva pulse in the shallows\u2014\nthat black comma, that question mark.\nYou wanted to stay. I said we had to go.\nThat was thirteen years ago last August.\nThe stones are still warm from last night's fire,\nthough I didn't build it. Someone else did.\nThe water's cool. I put my hand in anyway.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": null,
+      "prompt_id": "poetry_topics_forms_v1_000599",
+      "topic": "a fisherman mending a net at dawn",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What Stays Tangled",
+      "poem": "The mesh at grid twelve needs new twine\u2014manila, half-inch,\nthe same that chafed my father's palms until they wouldn't close.\nFour a.m. and the Peconic still black, still holding everything.\nA bass head caught in the western corner, eye opaque as a button.\nMy hands remember this: loop, pull tight, loop again.\nThe marina clock says 4:47. The breakfast truck won't come for two hours.\nA woman jogged past yesterday asking why I still do this\u2014\n\"The quotas,\" I said, though that wasn't the real answer.\nThe net weighs forty pounds dry, eighty wet, and this section\nwhere the storm caught us in '09, where the line snapped\nand I dove after it in water I couldn't see through\u2014\nthat section remembers. Fiber by fiber I'm replacing it.\nMy knuckles are swollen again. The rheumatologist said to retire,\nsaid my hands could do something gentler, something that pays.\nBut look: a gill net is architecture, is argument.\nEvery knot says *I was here, I held this, I didn't let it go.*\nThe sun isn't up yet. The coffee in my thermos is cold.\nThere's still the eastern quarter, still the net's frayed hem.\nI tie another square knot, draw it flush against the line.",
+      "generation_error": null,
+      "judge_error": "judge output hidden; score unavailable"
+    },
+    {
+      "idx": 12,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_001185",
+      "topic": "a weather vane turning before a storm",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "Weathervane at the Crossroads Motel",
+      "poem": "The rooster's rusted copper catches light\nat 4:47 a.m., June seventeenth, turns\nits beak from west to north. I'm smoking\non the loading dock, waiting for the 5 a.m.\nproduce truck, and I've worked here\nseven years\u2014seen this rooster spin\nthrough tornados, ice storms, the slow\nhumid burn of August. But this morning\nit's frantic, almost violent, catching\nand releasing. My daughter called at midnight.\nThe custody thing is back in court next month.\n\"You should hire a real lawyer,\" she said.\nI told her I was saving. The rooster shrieks\non its rod. The air tastes like pennies.\n\"You're not saving anything,\" she said,\nand hung up. Now the clouds are rolling in,\nwall-heavy, the color of old concrete,\nand that rooster\u2014that cheap, beautiful rooster\u2014\nkeeps turning, turning, as if it's trying\nto show me something I should know by now.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000136",
+      "topic": "a satellite burning up over the ocean",
+      "form": "free verse with crisp line breaks",
+      "title": "NORAD Alert, 3:17 AM",
+      "poem": "I'm watching the radar screen at the Joint Base in Colorado Springs,\nmy fourth cup of station coffee going cold beside the keyboard,\nwhen Lieutenant Morrison leans over my shoulder and says,\n\"That's the Chinese space station module\u2014upper atmosphere, seven minutes.\"\n\nThe blip moves across the Atlantic like a scratch on glass.\nI've been doing this for sixteen years, tracking debris,\nspent rocket stages, dead satellites the size of refrigerators.\nThis one's coming down over the Grand Banks, out past Newfoundland.\n\nThe phosphorescent trail will light up the fishing vessels,\nthe early crew of the Lady Catherine heading out for cod.\nI can see it happening\u2014the captain on deck, hands shielding his eyes,\nthe green streak fragmenting like a dropped chandelier.\n\nI pick up the red phone to NORAD. \"Confirm designation,\" they say.\nI give them the catalog number, velocity, calculated impact radius.\nThe calculations are clean. The math has never failed me.\n\nBut I'm thinking of my daughter in Halifax, two hours south,\nwalking home from her shift at the hospital at dawn,\nthe way she always stops at the overlook to watch the water change color.\nI pull up the weather\u2014clear skies, visibility unlimited.\n\nThe blip reaches the coast and the screen goes blank.\nMy hand is already reaching for the other phone.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000984",
+      "topic": "a child's drawing taped to a refrigerator",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "What Marcus Drew at School Today",
+      "poem": "I'm standing in the kitchen at 6:47 a.m.,\ncoffee not yet finished, when I notice the tape\u2014\ntwo strips of Scotch holding his crayon work\nto the stainless steel where the grocery list was.\nA house with a door. Smoke curling from the chimney.\nA figure he's labeled MOM in careful capitals,\nthough the stick arms are too long, the head\ntoo small, like something stretched on a rack.\nNext to her, a smaller figure with what might be\na smile, or just a line where the mouth goes.\nThe sky is green. The grass is purple.\n\"That's you,\" Marcus said yesterday, pointing\nat the tall one. \"You're bigger because you do more things.\"\nI should tape it somewhere better\u2014the fridge\nmagnets keep pressing it crooked, the corner already curling up.\nBut I'm late for the dental office where I work,\nwhere I'll spend the day looking into other people's mouths,\nand I don't move. I just stand here, reading\nhis crayon-thick lines like they're a language\nonly I'm supposed to understand, and then I go.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000289",
+      "topic": "a small fire kept alive through the night",
+      "form": "prose poem with poetic compression",
+      "title": "The Night Watch at Donner Lake",
+      "poem": "I am forty-three, a forest service volunteer stationed at the east ridge cabin, and it is 2:47 a.m. when I notice the thermometer outside has dropped to nine degrees. The fire in the cast-iron stove\u2014the one my predecessor Janet left burning three years ago before she moved to Reno\u2014is down to three embers the size of kidney beans, each one breathing orange, then black, then orange again. I feed it carefully: one piece of split pine, then another, waiting between each. My daughter calls this obsessive, this job I took after my marriage ended, but she doesn't understand that keeping a fire alive through the night is different from starting one. It requires attention without panic, small additions instead of grand gestures. At 4:15, a doe appears in the window, her ribs visible through her coat. I pour her water in the metal bowl we keep on the porch\u2014it will freeze by dawn, but for now it steams. When I turn back to the stove, the flames have caught the new wood. I can see my hands again, the calluses from splitting wood all autumn, the wedding ring I still wear because I haven't decided yet. The cabin smells like resin and old soot. Outside, the snow continues its quiet accumulation.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 16,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000724",
+      "topic": "a comet seen from a nursing home window",
+      "form": "prose poem with poetic compression",
+      "title": "Hale-Bopp, April 1997",
+      "poem": "I'm standing at the third-floor window of Shady Oaks with my coffee getting cold in a Styrofoam cup\u2014the kind that leaves a chemical taste if you wait too long\u2014and Mrs. Chen from 312 is beside me saying \"There, there, you see it?\" and pointing at the sky above the Weis Markets parking lot. I've been a respiratory therapist for thirty-seven years. I know the difference between seeing and hallucinating. The comet hangs past the sodium lights like a smudged thumbprint on dirty glass, and Mrs. Chen grips my wrist\u2014her fingers are warm, bird-light\u2014and says \"My husband brought me to see the last one. I was twenty-three.\" She doesn't say where he is now. The night nurse, Deborah, comes by with the 10 p.m. meds cart, glances up for maybe two seconds, then wheels past us toward 310. I think about driving out to the dark places, getting away from the parking lot lights, but I know I won't. Instead I stand here with Mrs. Chen, watching her breath cloud the window, feeling the weight of her hand on my arm, and I don't tell her that I came to work tonight specifically to see this thing, that I'd rearranged my whole schedule for it, that some nights the only reason I show up is to be awake for what's still moving through the black.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 17,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_000783",
+      "topic": "a single shoe beside a canal",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Amsterdam Canal, 5:47 a.m.",
+      "poem": "I'm standing on the Prinsengracht bridge with my coffee\u2014\na paper cup from the Shell station on Leidseplein\u2014\nwhen I spot it caught against the algae line,\na Vans high-top, canvas, faded black, size 9 or 10,\nthe kind my daughter wore last summer before she moved\nto Utrecht with that philosophy student I've never met.\nThe laces are still tied. One sock clings to the inside.\nA cyclist passes behind me, bell chiming.\nThe water is the color of wet concrete.\nI check my phone\u20146:18 now, not 5:47,\nthe time when I usually pass this spot before my shift\nat the hotel on the corner, before I remake twenty beds,\nbefore I spray down shower tiles with bleach and vinegar.\n\"You dropped something,\" a man in a grey coat says,\nthough I'm still holding my coffee, my phone, my keys.\nI look at him. He's looking at the shoe.\nI descend the stone steps slowly,\nmy knees cracking like floorboards,\nand lean over the water with my arm extended,\nbut it's caught too far, turning now,\ndrifting deeper toward the Jordaan.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 18,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_000377",
+      "topic": "bees inside a ruined chapel",
+      "form": "short lyric poem",
+      "title": "St. Cuthbert's, June",
+      "poem": "The honeycomb is built inside the stone Madonna's mouth\u2014\nI see it when I crouch beneath the fallen rood screen,\nmy knees grinding into mortar dust and bird shit.\nThe bees don't care that I'm the caretaker,\nthat I've spent three summers replacing roof tiles\none by one. They vibrate against the plaster face,\ntwenty thousand of them, maybe more.\nMy grandfather kept bees in Northumberland.\nHe told me once they dance directions to flowers\u2014\nangles measured from the sun. Not words.\nJust bodies moving in the dark.\nI could call the removal service in Corbridge,\nwatch them vacuum the colony into a plastic box.\nInstead I stand here at 7 a.m., before the volunteers arrive,\nand listen to the hum that sounds like prayer,\nlike the organ that hasn't played since 1943.\nThe Madonna's painted eyes are empty.\nThe bees are leaving again\u2014some scout heading out\ntoward the meadow where the cinquefoil blooms.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 19,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000876",
+      "topic": "a broken umbrella in a subway grate",
+      "form": "imagist poem focused on concrete details",
+      "title": "Red Umbrella at the 59th Street Station",
+      "poem": "The umbrella's canopy caught on the grate's crosshatch,\nred nylon blooming upward like something\nobscene. I'm running late for my shift\nat the dental lab in Long Island City,\nand I stop. The woman beside me\ndoesn't even glance down. A man's shoe\u2014\nRockport loafer, scuffed at the heel\u2014\nsteps directly over it. The metal grate\nis the color of old nickels. Three spokes\nhave snapped backward, the ferrule\nhanging by threads. Someone's mother bought this.\nSomeone carried it to work yesterday.\nThe platform smells like burnt coffee and urine,\nthe F train grinding somewhere beneath us,\nand I think about my own umbrella\u2014\nthe one with the wooden handle my ex\nbrought back from Barcelona, useless now\nbut still hooked behind my apartment door.\nI take out my phone to photograph it,\nthen don't. The train arrives. I step inside,\nleaving the red umbrella to its grate,\nits slow descent into the dark below.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 20,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000572",
+      "topic": "a bicycle chained to a tree for years",
+      "form": "short lyric poem",
+      "title": "The Schwinn on Maple Street",
+      "poem": "The chrome has gone the color of wet concrete.\nI pass it every morning on my way to the 6 a.m. shift\nat Riverside Medical, same rust-eaten Huffy I've seen\nfor three years now, chain looped through the frame\nand locked to the silver maple that splits the sidewalk.\nSomeone's kid bike once. The seat's cracked leather,\ngrips rotted to black strings. Last week I stopped,\nran my thumb across the derailleur\u2014still smooth,\nthe spring still holding tension. \"You fixing that thing?\"\nmy neighbor called from her porch. I didn't answer.\nThis morning the lock was open, hanging loose\nlike a mouth. The bike's still there though,\nleaning against the tree the way it always has,\nas if whoever owned it might come back\nat any second, as if they were just running inside.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 21,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_000312",
+      "topic": "a museum guard at closing time",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Caravaggio Watch",
+      "poem": "I've locked the north gallery three nights a week\nfor fourteen years. Tonight, someone left a child's\npink Crocs by the Judith Beheading\u2014size 6, maybe 7\u2014\nand I'm supposed to turn them in. But it's 6:47,\nthe director's gone, the cleaning crew hasn't come,\nand I'm standing here with my Maglite, looking at how\nCaravaggio got the blood exactly right, that spatter\nacross Holofernes' sheets, and the maid's face\nturned away. My daughter won't return my calls.\nShe's twenty-three, living in Portland now, and I haven't\nseen the apartment. \"You never came to anything,\"\nshe said last month. The shoes sit there, innocent,\nwaiting. I could leave them. I could pocket them\u2014\nwho would know? I pick them up instead,\nstill damp inside from a child's sweat, and carry them\nto the lost and found, which is just a cardboard box\nin the basement under the stairs. I lock it.\nI lock the case. I lock the door.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 22,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000178",
+      "topic": "a garden after everyone has moved away",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the Realtor Who Showed It Last",
+      "poem": "Dear Ms. Chen,\n\nI saw your sign came down. The tomatoes in the southwest corner\nare splitting open now\u2014Early Girls, the ones my mother planted\nin 1987 when my father still believed in staying put.\nYou walked through here on a Tuesday, I imagine,\nmaybe pointing out the original hardwoods, the crown molding,\nthat particular angle of light through the kitchen window at 4 p.m.\nDid you notice the stakes still holding up the cages?\nThe drip line we installed ourselves, trench by trench,\nrunning exactly 200 feet from the hose bib to the back fence?\nI'm writing because I drove past yesterday and found the gate\npropped open with a brick\u2014our brick, from the chimney we rebuilt\u2014\nand someone's dog had turned the whole south bed to mud.\nMy mother called from Portland. \"Let it go,\" she said.\nBut I can't leave those tomatoes to the wasps and August heat.\nI'm driving down this weekend with my truck,\nwith boxes, with a shovel I borrowed from a neighbor I don't know yet.\nI'll take the stakes, the cages, the brick.\nI'll dig where the roots go deepest.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 23,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000499",
+      "topic": "a notebook left on a bus",
+      "form": "prose poem with poetic compression",
+      "title": "Route 9, 6:47 AM",
+      "poem": "I left my Moleskine on the crosstown bus, the one with the broken heater and the driver who always says \"Watch the gap\" like he's warning you about your own life. Three pages of notes for the Castellano presentation\u2014the one that might keep me at Chen & Associates or send me back to my mother's basement in Paramus. A woman in a blue Carhartt jacket, someone's mother probably, picked it up and held it, this stranger with my handwriting, my margins full of doodles I didn't know I was making. I know she did because the driver told me when I called the depot at seven, frantic. \"Somebody turned it in,\" he said. \"Black cover, two hundred pages?\" I'm sitting at my desk now, the notebook in front of me, dry and safe, and I cannot bring myself to open it.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 24,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_001177",
+      "topic": "a weather vane turning before a storm",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Rooster Vane Above the Masonic Lodge on Route 9",
+      "poem": "You copper bastard, you've been screaming east\nfor seventeen years since I installed you myself,\nbolts still tight in my palm, that August morning\nbefore the lodge roof needed patching again.\nNow the barometer's dropping, the air tastes\nlike pennies, and you're spinning counterclockwise,\nfaster, that squealing bearing I meant to oil\nin May grinding against its collar like a saw.\nThe rooster's tail feathers\u2014I hammered each one\u2014\nare blurring now, your beak pointing northwest,\nthen north, then somewhere between north and the panic\nin my chest because I'm the one they'll call\nif you come loose, if you tear through the steeple,\nif the insurance company wants to know why\nI never replaced the post that I *said* I did.\nThe sky is turning the color of a bruise.\nMy phone's already buzzing. I watch you spin,\nyour small red eye catching the last light,\nand I don't move from this parking lot,\ndon't answer, just watch you decide which way the wind goes.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 25,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000440",
+      "topic": "the last peach at a roadside stand",
+      "form": "narrative poem in compact stanzas",
+      "title": "August 31st, Route 9",
+      "poem": "The Burkes' stand closes Labor Day.\nI know this because I'm the one\nwho'll haul the wooden crates to storage,\nsweep the gravel where the scale sat.\nForty-three years my father worked this corner\u2014\npeaches from Melba's orchard in Rindge,\ntomatoes from the Chens three miles south.\nNow it's just me, Saturdays, restocking.\n\nOne fruit left in the bins by noon.\nA Late Elberta, bruised gold on one cheek,\nstill warm from the morning sun on plastic.\nI hold it in my palm like a stone.\nMrs. Paulson drives up, silver Civic,\nleans out the window. \"You still open?\"\n\"One peach,\" I tell her.\nShe nods, hands me two dollars.\n\"For my daughter's pie. Final one of the year.\"\n\nI watch her taillights fade toward Ashby.\nThe bin tips easy into the truck bed.\nTomorrow I'll power-wash the stand,\nlock the cash box, kill the lights.\nMy phone buzzes\u2014my own daughter,\nasking if I'm coming to her place in Portland.\nI pocket it and look at the empty space\nwhere summer sat for forty-four years,\nstill warm from being held.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

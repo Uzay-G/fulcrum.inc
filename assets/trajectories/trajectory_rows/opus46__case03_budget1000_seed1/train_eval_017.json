@@ -1,0 +1,226 @@
+{
+  "run": "opus46__case03_budget1000_seed1",
+  "call_idx": 17,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000785",
+      "topic": "a single shoe beside a canal",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Left",
+      "poem": "A canvas sneaker, tongue lolled out,\nsits where the towpath narrows,\nwhere algae blooms a sickly jade\nand the water moves like thinking.\n\nNo mate beside it. No note.\nJust the shoe, still holding\nthe shape of a foot that walked away\u2014\nor was carried.\n\nA jogger passes without stopping.\nThe laces, frayed and pale,\npoint toward the opposite bank\nlike a compass with no north.\n\nDays accumulate. Rain soaks\nthe rubber sole translucent.\nA beer bottle settles nearby,\npatient as a witness.\n\nThe shoe doesn't decompose so much\nas memorize the shape of loss\u2014\nbecomes less a thing that was worn\nand more a thing that waits,\n\nexpecting the other foot\nto return from wherever it's gone,\nto step back into this half-life,\nto make the pair whole again.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001148",
+      "topic": "a piano lesson heard through an apartment wall",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Scales Next Door",
+      "poem": "Through the plaster, C major bleeds into my kitchen\u2014\neach note deliberate, separate, a child's finger\nfinding its place like someone learning to count.\nThe same sequence, again. Again.\nThe metronome clicks its small wood-tongue,\npatient as a doctor taking a pulse.\n\nI recognize the piece from my own childhood,\nthe one I quit at fourteen when my mother\nstopped insisting. The girl next door\ndoesn't know I can hear her mistakes\u2014\nthe hesitation before the leap,\nthe measure she always rushes.\n\nShe repeats it. The teacher's voice,\nmuffled into approval or correction.\nI've forgotten which emotions live in which keys.\n\nBut now, at forty, standing in the dark\nwith my coffee gone cold,\nI understand she is not learning the piece.\nShe is learning that failure\ncan be played again, and again,\ncan be gentled into something close to grace\u2014\nthat some walls are thin enough\nto let the trying through.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000256",
+      "topic": "an empty theater before rehearsal",
+      "form": "free verse with crisp line breaks",
+      "title": "Curtain Call",
+      "poem": "The stage waits like a mouth before speech,\nits boards worn smooth as a saint's stone.\nA single work light casts one shadow\u2014\nthe rope ladder, trembling slightly\nthough no one has touched it.\n\nIn the wings, the smell of must and velvet,\ndecades of breath pressed into fabric.\nThe seats slope away into darkness,\neach one a small stone in a river\nthat will carry voices tonight.\n\nA script lies open on the director's chair,\npages dog-eared, marked with coffee rings\u2014\nthe real map of the play, not the words\nbut the stains where someone decided\nwhat matters, what stays, what dies.\n\nThe flats stand propped like sleeping giants,\ntheir painted faces turned to the wall.\nOne door has never opened correctly.\nEveryone knows. Everyone will pretend not to know\nwhen the moment comes to use it.\n\nThe house lights hum their electric prayer.\nNothing has happened yet.\nEverything is possible.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000036",
+      "topic": "moss growing over a broken machine",
+      "form": "imagist poem focused on concrete details",
+      "title": "Rust Bloom",
+      "poem": "The combine's teeth have gone green.\nMoss fills the gaps where grain once moved,\nsoft as a child's palm pressed\nagainst something that will not move back.\n\nMoisture pools in the engine block.\nA fern uncurls there, delicate,\nimpossible\u2014its fronds catching light\nthe machine never will again.\n\nThe belt that once sang at dawn\nis now a highway for beetles.\nThey navigate its corroded ridges\nlike travelers crossing familiar terrain.\n\nRain collects in the seat's depression.\nA bloom of algae, thin as breath on glass.\nThe steering wheel rusts into a mandala,\neach ring another year of standing still.\n\nLichen maps the hood in orange continents.\nThe earth is patient. It takes back\nwhat we leave behind\u2014slowly,\nthen all at once, a green forgetting.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000511",
+      "topic": "a kitchen light seen from the street",
+      "form": "free verse with crisp line breaks",
+      "title": "Through the Window at 9 PM",
+      "poem": "The bulb hangs bare, a small sun\ngutting the ordinary\u2014\nthe kitchen table's edge,\na coffee cup half-full,\none chair pushed back as if\nsomeone just rose mid-thought.\n\nFrom the street, I am the watcher.\nFrom inside, they are the watched,\nthough no one knows I'm here,\ncollar turned against November,\nlooking in at what I cannot have:\nthe fluorescence, the warmth,\nthe casual permission to stay.\n\nA hand passes through the light.\nJust a hand\u2014reaching for something\nI cannot see. It moves with the certainty\nof someone who knows where everything belongs,\nwho has earned the right to stand\nin their own bright kitchen\nat the hour when darkness owns the rest of us.\n\nThe hand disappears.\nThe light remains,\nindifferent, burning.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000986",
+      "topic": "a child's drawing taped to a refrigerator",
+      "form": "elegy without overt sentimentality",
+      "title": "Permanence",
+      "poem": "The tape yellows at the corners first,\ncurling like old skin. The drawing\u2014\ncrayon sun, a house with windows\nfor eyes, a figure holding hands\nwith nothing\u2014has faded where the light\nhits it each morning. The refrigerator\nhums its faithful song beneath.\n\nMagnets hold it fast: a ceramic apple,\na clip shaped like a fish. Years pass.\nThe paper grows brittle, develops\na small tear near the mailbox she drew,\nthe one with a flag raised for letters\nthat never came, or came\nand were answered by other hands.\n\nI think of taking it down sometimes,\npressing it into a book where it might\nstay pristine, a pressed flower\nof her childhood. Instead I leave it\nwhere it is, watching the sun\nfade it further, grain by grain,\nthe way time does its work\non all of us\u2014not erasing,\njust making translucent,\nletting the white wall show through\nuntil one day there will be\nalmost nothing left to see,\nand still the tape will hold.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000309",
+      "topic": "a museum guard at closing time",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "After Hours",
+      "poem": "The last visitor's footsteps fade past marble.\nI lock the Flemish room where light goes thick\nas honey in the frames\u2014all that gilt and gall\nnow sealed behind my key. The alarm clicks\nits small red eye awake. I walk the halls\nwhere paintings watch the same four walls I do,\ntheir saints and merchants frozen mid-transaction.\nThe lady in blue\u2014chin lifted to refuse\nsome suitor's pearl\u2014hasn't blinked in four hundred years.\nI straighten a placard someone bent with their thumb.\n\nThe mop bucket sloshes in my other hand,\nammonia sharp as a slap. The floors\nwill gleam an hour, then dull with dust again.\nA Caravaggio glows above the stairwell\u2014\nthat shaft of light he painted like a wound\u2014\nand I pause, though I've climbed these steps\nten thousand times. The sword of it, precise.\nReal as my reflection in the polished floor.\n\nI wring the mop. The water goes the color\nof old bronze. Tomorrow they'll come again,\nthe school groups pressing hands against the ropes,\nthe lovers wanting to seem cultured, the lost\nlooking for something they can't name.\n\nTonight the paintings rest. The dark\nsettles like a patient. I am the last\nto leave\u2014the final breath, the turned-off light\u2014\nand lock the lovers in their gold embrace.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000303",
+      "topic": "a museum guard at closing time",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Last Docent",
+      "poem": "He walks the galleries in reverse,\na man retracing steps through centuries,\nhis rubber-soled shoes printing dust\non marble that reflects nothing now\u2014\nthe skylights sealed against the dark.\n\nIn Room 7, he pauses at the Vermeer,\nthat woman pouring light into a bowl.\nHer hand will never complete the motion.\nHe knows this. Has known it for thirty years.\n\nThe alarm system chirps its countdown.\nHe passes the armor\u2014breastplate split\nlike a locust shell, empty of everything\nit ever held. He doesn't look at it.\n\nIn the Egyptian wing, the canopic jars\nstare from their cases with the certainty\nof things that have already been forgotten\nby everyone but him, by him especially.\n\nHe locks the north entrance last,\nturns the deadbolt twice. The museum\nexhales behind him\u2014all that beauty\nsettling into its glass-faced sleep,\nbeautiful because no one sees it,\nbeautiful because it doesn't need to be.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001036",
+      "topic": "a crane lifting glass above the city",
+      "form": "free verse with crisp line breaks",
+      "title": "Lift",
+      "poem": "The crane's hook catches the pane\u2014\na rectangle of sky detached from sky,\nand for a moment the city sees itself\nmultiplied, fractured across glass\nrising past the fourteenth floor where a woman\nstops typing to watch her own face\nascending into cloud-cover.\n\nThe operator in his cab doesn't look down.\nHe knows the weight of light,\nhow it presses against the frame,\nhow the cables sing their thin arithmetic\nabove the streets where no one\nstops walking. Their eyes stay fixed\non phones, on the pavement's familiar cracks.\n\nBut the glass keeps climbing\u2014\na window to nowhere, a mirror\nto everything below it.\nThe sun moves through it.\nA pigeon's shadow crosses its surface.\nAt the roof, the workers in their harnesses\nreceive it like a chalice,\nguide it into the structure's mouth.\n\nWhen they bolt it down,\nthe building swallows its last clear view.\nTomorrow someone will sit behind it,\nlooking out, never knowing\nhow briefly it held the entire city\nsuspended in its transparency,\nhow we were all, for those seconds,\nvisible and rising.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000841",
+      "topic": "a fox crossing a soccer field at dawn",
+      "form": "free verse with crisp line breaks",
+      "title": "The Fox at Centerline",
+      "poem": "She crosses where the painted grass\nstill holds the dew like tiny mirrors,\nher rust-colored body moving between\nthe white lines as if following a map\ndrawn for someone else\u2014some animal\nwho knew where it was going.\n\nThe goal posts stand abandoned,\ntheir nets slack as old skin.\nShe doesn't glance at them.\n\nHer paws print small dark punctures\nin the saturated field, each one\na letter in a language the groundskeeper\nwill read as vandalism come morning,\nthough by then she'll be elsewhere\u2014\nunder a culvert, in the woods' thick throat\u2014\nerased except for these marks\nthat say: something living passed through here\non its way to something living.\n\nThe sun breaks the treeline.\nShe quickens. Already\nthe field is forgetting her,\nthe grass closing its green mouth,\nand she becomes only a rust-flash,\nonly the memory of movement,\nonly the truth\nthat nothing here was ever meant to hold her.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000810",
+      "topic": "a pianist playing for a silent film",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Accompanist",
+      "poem": "The pianist's hands remember what the film forgot\u2014\nhow to speak in the spaces between frames,\nhow to make longing audible.\n\nHer fingers find the keys like a wife\nfinds her husband's face in the dark,\nmuscle memory older than thought.\n\nOn screen, a woman opens her mouth.\nNo sound. The pianist strikes a minor chord\nand suddenly we understand: betrayal.\n\nThe reel spins. A man runs through snow.\nHer left hand trembles in the lower registers,\neach note a breath he cannot catch.\n\nShe has never met these people.\nShe will never meet them again.\nBut for ninety minutes, her wrists conduct their entire lives\u2014\n\nthe kiss that tastes like ash,\nthe letter that arrives too late,\nthe door that closes on everything.\n\nWhen the final frame goes white,\nher hands rest on the keys like stones.\nThe audience sits in darkness,\nuncertain if the silence that follows\nis the end of the film or the beginning of their grief.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000412",
+      "topic": "the moon over a laundromat",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Fluorescent Moon",
+      "poem": "O witness suspended above the coin slots and lint traps,\nyour face pressed against the glass like a child\nwho cannot read the dryer's spinning mathematics\u2014\nthe moon reduced to a smudged thumbnail,\ncompeting with the hum and the white glare\nof bulbs that have learned to mimic your light\nwithout your patience, your ancient turning.\n\nHere, in this room that smells of detergent and endings,\nyou glow your secondhand glow through the window,\nwatching the woman fold her dead husband's shirts\nagain and again, creasing the same seams\nas if muscle memory could resurrect the man.\n\nYou've seen a thousand versions of this\u2014\nthe teenager counting quarters like a prayer,\nthe couple arguing in the parking lot,\nthe insomniac feeding the machines at three a.m.\nas if they were hungry gods.\n\nYet you keep your vigil, pocked and ancient,\nindifferent to the spin cycles,\nthe quarters that vanish into hungry slots,\nthe socks that disappear like souls.\nYou've watched us long enough to know\nwe're all just trying to come clean,\nand some stains don't come out.\n\nYour light falls on our wet hair, our empty baskets,\nour small desperate rituals of resurrection\u2014\nand you say nothing, ask nothing,\njust keep your distance, your cool distance,\nthe only honest thing in a room full of want.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000932",
+      "topic": "a barber sweeping hair after closing",
+      "form": "short lyric poem",
+      "title": "Closing Ritual",
+      "poem": "The hair curls in small alphabets across linoleum\u2014\ncopper, silver, black\u2014each strand a customer\nhe'll never see again. The broom's bristles gather them\ninto a gray-brown tumble, a nest of nothing.\n\nHe sweeps the corners where the clipper dust\nsettles like pollen. Under the mirror's fluorescent eye,\nthe floor becomes clean, becomes honest.\nA man's face reflected back: tired, precise.\n\nThe hair goes into the waste bin,\nalready full with the morning's evidence\u2014\nthose careful cuts, the small vanities\nhe'd held between his fingers, made temporary.\n\nHe runs the broom once more.\nThe handle, worn smooth by his palm,\nknows the rhythm better than he does now,\nafter forty years of this small erasure.\n\nTomorrow they'll come again with their heads\nand their stories and their faith that hair\nmeans something\u2014that it grows back,\nthat loss can be trimmed away.\n\nTonight the shop is his alone.\nHe switches off the light above the chair.\nThe broom leans silent in the corner,\nbristles still holding their perfect geometry of purpose.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000098",
+      "topic": "a letter found inside a library book",
+      "form": "meditative poem with a turn near the end",
+      "title": "Bookmark",
+      "poem": "A envelope wedged between pages 147 and 148,\nthe spine already cracked there, as if\nthe book had been opened to this moment\na hundred times. The paper yellowed,\nfolded twice. Inside, a grocery list\u2014\nmilk, bread, the word \"apples\" underlined\u2014\nand below it, in a different hand:\n*Come home.*\n\nTwo words. That's all.\nNo date. No signature.\nJust the pencil's faint pressure,\nthe way it pressed through\nto the back of the envelope,\nleaving a ghost of itself.\n\nI think of hands. The one\nthat listed apples, methodical,\ncrossing items off a day\nthat probably happened\nforty years ago. The other hand,\nshaking perhaps, or steady\nwith the weight of what\ncouldn't be said in sentences\u2014\njust *Come home,* as if home\nwere still a place that waited,\nstill a thing that could be returned to.\n\nThe book was about migration\u2014\nbirds, mostly. Their routes\npredetermined, their returns\nassured by something older than forgetting.\n\nI closed it carefully\nand put it back.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000766",
+      "topic": "a ferry horn in dense fog",
+      "form": "free verse with crisp line breaks",
+      "title": "Fog Signal",
+      "poem": "The horn splits the white\u2014\na sound like something breaking free\nfrom its own throat.\n\nWe can't see the opposite shore.\nCan't see the bow cutting through,\nthe captain's hands on the wheel,\nthe other passengers clutching their coffee.\n\nOnly this: the bellow every ninety seconds,\nthe interval we've learned to count by,\nproof that the vessel still exists,\nthat we're still moving forward\nthrough nothing.\n\nA child asks if we're lost.\nThe mother doesn't answer.\nShe's listening for the response,\nthe distant horn from the other side\ncalling back across the fog like\ntwo people shouting in a basement,\neach believing they're alone.\n\nThe horn again. Closer now, or further\u2014\nsound travels strangely here,\nbounces off water and vapor,\nbecomes directionless, untethered.\n\nWe are all in the same nowhere,\nall of us leaning into the fog\nthe way the dead must lean\ntoward voices they can no longer place.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 16,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001076",
+      "topic": "a taxidermy deer in a roadside diner",
+      "form": "elegy without overt sentimentality",
+      "title": "The Eight-Point Buck Above the Counter",
+      "poem": "It died on Route 9 in '94, or so\nthe laminated placard says. Now it presides\nover the breakfast crowd\u2014glassy-eyed, patient,\nits neck bolted to knotty pine paneling\nbetween the pie case and a calendar\nthat stopped at March three years ago.\n\nThe taxidermist gave it a noble tilt,\nthat slight turn toward the window\nas if it still caught scent on the wind,\nas if the interstate beyond the glass\nwere a meadow it might recognize.\n\nA waitress refills coffee without looking up.\nThe buck's left ear has started to gray\u2014\ndust, or the slow oxidation of varnish\u2014\nand one antler leans a fraction from true,\nknocked by the reach of a contractor's cap\nin 2007, or 2011, or last week.\n\nNobody complains. It's part of the place now,\nthis mounted second of dying,\nthis taxon of forgetting.\nThe doe on the opposite wall has faded\nto the color of old saddles.\nTogether they face away from each other\u2014\n\nthe only conversation they'll ever have:\nthe geometry of absence,\nthe weight of being kept,\nthe quiet theft of being seen so often\nyou stop seeing at all.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 17,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000059",
+      "topic": "the first snow in a noisy city",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "The City Silenced",
+      "poem": "First the siren cuts through white.\nThen the jackhammer's percussion softens to a muffled thud.\nThe crosswalk signal's mechanical chirp becomes a whisper.\nA delivery truck idles, its backup beeper swallowed by accumulation.\nThe couple arguing outside the bodega\u2014their voices now distant, almost tender.\nThe construction crew's radio playing salsa underneath the hush.\nThe ambulance wailing three blocks away, already half a dream.\nThe train's screech in the tunnel, dampened to something almost gentle.\nThe couple again, their words now indistinguishable, could be anything.\nThe city's ten thousand conversations folding into themselves.\nThe snow continuing, patient, relentless, a hand placed slowly over a mouth.\nThe sirens still coming but arriving as echoes.\nThe horns honking but muffled as if underwater.\nThe voices rising anyway, the city insisting on itself through the white.\nThe snow deeper now, pressing down like wool.\nThe voices fainter, not because they've stopped but because we're learning to listen differently.\nThe city still there, still roaring, but we can barely hear it anymore.\nThe snow covering even the sound of the snow falling.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 18,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000181",
+      "topic": "a phone booth in a desert town",
+      "form": "free verse with crisp line breaks",
+      "title": "The Last Booth",
+      "poem": "The phone booth stands at the intersection\nof two roads that lead nowhere particular,\nits glass clouded with dust and fingerprints\u2014\na thousand dialed numbers\npressed into the metal cord.\n\nInside, the directory hangs by one chain,\npages yellowed as old dental records,\nnames of people who moved away\nor died without updating their listing.\n\nA scorpion has nested in the coin return.\nThe dial tone still works\u2014I tested it,\nheard that electronic hum\nlike the earth breathing through copper,\nthe same breath that carried my mother's voice\nthe last time I called her from here,\n1994, my hand shaking on the receiver,\nquarters stacked like a small tower\nI was afraid to topple.\n\nNow the booth leans slightly eastward,\nthe way a man leans when he's given up\non standing straight. Paint flakes like scales.\nThe door hangs open most days.\n\nStill, I've seen people stop here.\nNot to use it\u2014nobody uses it\u2014\nbut to stand inside, to breathe the trapped heat,\nto read the scratched names and numbers\ncarved into the metal like prayers\ninto a very small church.\n\nThey leave without calling anyone.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 19,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000515",
+      "topic": "a kitchen light seen from the street",
+      "form": "narrative poem in compact stanzas",
+      "title": "Yellow in November",
+      "poem": "The kitchen light stays on past midnight.\nI've walked this street for forty years\u2014\nknow which houses keep their vigil,\nwhich go dark at nine.\n\nThis one: a rectangle of warmth\ncut into the November cold,\nand in it, a woman at the counter,\nher hands moving through something\nI cannot name from here\u2014\nkneading, folding, the small\nrepetitions of the living.\n\nShe doesn't look out.\nThe light doesn't soften for strangers.\n\nI've seen her there in August,\nseen her there in March when the pipes froze,\nalways the same posture,\nalways those hands,\nas if the work itself\nwere the only thing keeping\nthe walls from collapsing inward.\n\nOnce, my own kitchen held\nsuch light. Such purpose.\n\nNow I stop on the sidewalk,\nlet the cold find the spaces\nbetween my ribs, and watch her\ndo the thing I cannot do anymore\u2014\n\nstay in one place\nand make something whole.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 20,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000858",
+      "topic": "a passport photo booth in a train station",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "Four Minutes in Fluorescent",
+      "poem": "The booth exhales its chemical breath\u2014\nformaldehyde and the ghost of a thousand faces\npressed against the silver seat like suspects\nawaiting their official designation.\n\nYou pull the curtain. It doesn't close completely.\nA slice of the station remains: a child\ndragging a stuffed animal, a man checking his watch\nas if time were something that could be negotiated.\n\nThe flash comes three times, each one\nstealing a different version of you\u2014\nthe startled, the composed, the one\nwho almost smiled before remembering\nthat smiling is not permitted in the kingdom\nwhere you must prove you are yourself\nand only yourself, forever,\nthis particular arrangement of bone and circumstance.\n\nThe strip emerges warm from the slot.\nYou barely recognize any of them.\nBut one will do. One must.\nYou press it to your chest like a secret\nthe government insists on keeping.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

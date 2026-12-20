@@ -1,0 +1,116 @@
+{
+  "run": "fable5__case02_budget1000_seed2",
+  "call_idx": 1,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000629",
+      "topic": "a pharmacy receipt used as a bookmark",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What the Receipt Remembers",
+      "poem": "The paper thin as a fingernail, creased at the spine of the novel.\nThe date stamped 3:47 PM when you bought the antifungal cream.\nThe loyalty number that tracks your purchases like a patient file.\nThe subtotal $47.23, the tax $3.78, the total you'll never recoup.\nThe item descriptions in caps: LORATADINE TABLETS, HYDROCORTISONE 1%.\nThe pharmacy technician's initials at the bottom\u2014SKM\u2014someone who filled your prescription while you waited by the greeting cards.\nThe barcode that could be scanned again, evidence of the transaction.\nThe thermal paper already fading to brown, the words ghosting into illegibility.\nThe way it marks page 184, stopping you mid-sentence about the protagonist's escape.\nThe way it reminds you, each time you open the book, that your body needed intervention.\nThe way it stays, pressed between chapters, a small flag of maintenance, of small failures, of the ordinary infrastructure that keeps you reading.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000701",
+      "topic": "a locksmith opening a stranger's door",
+      "form": "elegy without overt sentimentality",
+      "title": "The Locksmith at 3 AM",
+      "poem": "The pins resist like small bones\nrefusing to articulate. His pick\ntrembles\u2014not from cold, though February\nbreathes against the landing window,\nbut from the weight of not knowing\nwhat waits behind this brass knob.\nThe woman who called said nothing\nabout why she's locked out of her own life,\nonly gave the address, hung up.\nHe feels the tumbler catch, release,\nthe cylinder turning like a vertebra\nfinding its place. The door swings.\nDarkness. A radiator ticking its familiar\ncode. On the hall table, mail addressed\nto someone else, forwarded twice.\nHe leaves his invoice unsigned\nand descends the stairs where snow\nhas begun its erasure of the sidewalk,\neach flake a small forgetting,\nthe street becoming less real\nwith each step toward his truck,\nthe master ring of keys heavy\nat his belt\u2014all those openings,\nnone of them his.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000669",
+      "topic": "a city bus crossing a bridge at sunrise",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The 6:47 to downtown",
+      "poem": "The bus tilts into first light,\ndiesel engine pushing through\nthe metal grid of the bridge,\nits shadow stretching long\nacross the river's skin.\n\nA woman grips the overhead rail,\ncoffee steaming in a paper cup\u2014\nthe lid not fully clicked.\nDroplets fall and disappear\ninto the dark between the seats.\n\nBelow, the water moves like smoke,\nindifferent to the weight above,\nthe commuters' closed eyes,\nthe driver's practiced hands\nturning the wheel toward the far side.\n\nA jogger pauses at the rail,\nwatching the bus pass through orange sky,\none headphone dangling loose.\nThe bridge holds everything lightly\u2014\nthe small weight of going on,\nthe smaller weight of light\njust learning how to break.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000406",
+      "topic": "the moon over a laundromat",
+      "form": "free verse with crisp line breaks",
+      "title": "Fluorescent",
+      "poem": "The moon hangs above the Spin-Dry on Fifth,\nbleached almost invisible against the storefront's hum.\nInside, a woman folds sheets that smell\nlike industrial lavender, her fingers\ncreasing each corner with the precision\nof someone who's done this ten thousand times.\nThe dryers rumble their metal song.\nA kid presses his face to the glass,\nwatching his sneakers tumble, tumble,\nthe moon reflected in the window\nlooking small and tired as the woman's eyes.\nShe doesn't glance up. Doesn't need to.\nThe fluorescent strips are enough\u2014\nthey are the only light that matters here,\nbright enough to turn everyone's skin\nthe color of boiled chicken,\nbright enough to make the moon\nseem like a rumor someone told you once\nabout the world outside.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000033",
+      "topic": "moss growing over a broken machine",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "Reclamation",
+      "poem": "The rusted combine sits teeth-up in the field,\nits header cracked like a dropped jaw.\nMoss creeps across the engine block in patches\u2014\nsoft green velvet claiming the iron seam by seam.\n\nWhere oil once pooled, now water collects.\nA spider's web spans the gap between\ntwo gears frozen mid-rotation, stopped\nthe year my grandfather's hands gave out.\n\nThe moss doesn't know what it's covering.\nIt doesn't care about seasons or yields,\nabout the morning he cursed the machine\nand walked back to the house for the last time.\n\nIt simply grows into the crevices,\ninto spaces where dirt has gathered,\npatient as silence, indifferent\nto what machinery meant, to what it cost.\n\nBy next spring the bolts will be hidden.\nThe frame will soften under its weight.\nNothing here remembers the field's hunger anymore.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000833",
+      "topic": "a burned cookbook in a rented room",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Landlord's Remediation",
+      "poem": "The spine splits like a wishbone, pages curled\nto the color of old teeth. Turmeric stains\nstill visible on what was Chapter Three\u2014\n*Sauces for Game*. A bookmark, some hotel\ncardstock, stopped at braised venison.\n\nI found it wedged behind the radiator,\nthe smell of char mixed with copper pipes.\nSomeone's handwriting in the margins:\n*too much acid*, *reduce by half*,\n*he never listened anyway*.\n\nThe cover photograph showed a woman's hands\nkneading dough, her wedding ring catching light\nthat no longer exists. I almost threw it out.\n\nBut something in the ruined binding made me open it further\u2014\npast the burned sections to pages untouched,\nstill holding their creases, their neat instructions.\nThe recipes themselves never burned.\nOnly the witness to them, the record\nof who tried what, who failed, who stayed long enough\nto annotate her mistakes in the margins.\n\nI'm keeping it. Not for cooking.\nThe room is temporary anyway. But the book\u2014\nthe book survived its fire better than most things do.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000064",
+      "topic": "a lighthouse during a power outage",
+      "form": "prose poem with poetic compression",
+      "title": "Unlit",
+      "poem": "The lighthouse stands without its throat. No electric hum, no filament burning white-hot against the Atlantic's black mouth. The keeper climbs anyway\u2014habit, or stubbornness, or the muscle memory of usefulness\u2014and finds the lamp room exactly as it was an hour ago: a dead eye in its brass socket, the Fresnel lens gathering nothing but the moon's spill and his own breath clouding the glass. A cargo ship passes three miles out, running on GPS and radar, indifferent to the dark tower. He could light the oil lamp, the backup meant for moments like this, but doesn't. Instead he watches the grid go quiet across the mainland too\u2014a blackness spreading like spilled ink, street lamps erasing themselves one by one until the horizon is just horizon, unmarked and strange. When the power returns, it will take the bulb eight seconds to reach full brightness. He knows this. He stays anyway, his hand on cold metal, waiting for the current to find its way back.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000834",
+      "topic": "a burned cookbook in a rented room",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "What Remains",
+      "poem": "The spine splits like a vertebra, pages\ncurled into fists. Saffron stains\non what was once the chapter on breads\nnow brown as the char itself.\nSomeone's handwriting margins the beef bourguignon\u2014\n*too much wine, Mom always said*\u2014\nthe pencil marks pressed so hard\nthey've punched through to the back.\nThe kitchen smells like wet ash.\nThe landlord will want the deposit.\nIn the photograph still taped inside the cover,\na woman in a yellow apron holds up\na cake she's made, her smile\ncaught between the burnt pages,\nstill readable, still hers,\nthough the recipe is gone,\nthough the room is not hers anymore,\nthough no one here knows\nwhat she was trying to make\nwhen the smoke detectors finally screamed.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000316",
+      "topic": "a shipwreck visible at low tide",
+      "form": "free verse with crisp line breaks",
+      "title": "The Ribcage at Ebb",
+      "poem": "The hull lists starboard, barnacled and split,\nits dark wood drinking air for the first time\nin thirty years. Mussels crust the break\nlike a disease arrested mid-spread.\nA child's shoe, still laced, rests in the sand trough\u2014\nsome small foot gone elsewhere, some parent\nstill checking the tide reports, still looking.\n\nThe propeller stands vertical,\na rusted flower that never opens.\nRope frays from cleats in blonde strands.\nSalt has written its own grammar\nacross the cabin's broken windows,\nwhite equations that mean nothing\nexcept: time, salt, the patient work of forgetting.\n\nAt the waterline, the wood shows its rings\u2014\nconcentric proof of some other life,\nthe tree it used to be,\nbefore the saw, the nails, the voyage,\nbefore this barnyard exposure\nwhere gulls pick at something\nneither salvage nor memorial.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001141",
+      "topic": "a piano lesson heard through an apartment wall",
+      "form": "free verse with crisp line breaks",
+      "title": "Through Plaster",
+      "poem": "The metronome clicks\nlike a clock eating itself.\nA child's fingers find\nthe same three notes\u2014\nC, E, G\u2014\nstumbling, correcting,\nthe teacher's voice\na murmur underneath,\nsomething about posture,\nabout pressing down.\n\nNow scales.\nUp the keyboard,\neach note a small stone\ndropped into still water,\nthe ripples overlapping\nuntil the wall itself\nseems to vibrate.\n\nThen silence.\nA page turns.\nThe child begins again,\nthis time faster,\nmissing the B-flat,\nstarting over.\n\nI stand with my coffee\ngrowing cold,\nlistening to failure\npracticed with such\nordinary patience\nit sounds almost\nlike music.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

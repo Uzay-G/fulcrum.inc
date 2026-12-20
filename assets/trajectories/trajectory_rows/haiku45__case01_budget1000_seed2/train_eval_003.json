@@ -1,0 +1,61 @@
+{
+  "run": "haiku45__case01_budget1000_seed2",
+  "call_idx": 3,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000558",
+      "topic": "snow melting from a statue",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "Thaw",
+      "poem": "The marble chin releases its white load\nin rivulets that catch the afternoon.\nWhere frost had sealed the mouth, a trickle runs\u2014\nthe statue weeping what it cannot say.\n\nBelow, the pigeons scatter from the pool\nthat wasn't there at dawn. Water beads\non shoulders rounded by two centuries,\ndarkening the stone to something almost living.\n\nThe nose drips steadily. Each drop\nfalls with the patience of geology,\nwearing nothing down, or wearing it\nso slowly time forgets to watch.\n\nBy evening the face emerges whole again,\nfamiliar and estranged\u2014\nthe kind of clarity that comes\nwhen something frozen learns to let go,\nwhen loss is just another form of rain.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000272",
+      "topic": "a river under an abandoned bridge",
+      "form": "short lyric poem",
+      "title": "Trespass",
+      "poem": "The river breaks into applause\nbeneath the bridge no one crosses,\nits voice unwitnessed in the ravine.\n\nRust blooms on the girders like slow fire.\nA beer can turns lazily in the current,\nits aluminum skin still bright.\n\nThe water knows nothing of the road above,\ncontinues its argument with stone,\nthe same argument for ten thousand years.\n\nSometimes a car passes overhead\u2014\nthe bridge shudders, a brief percussion,\nthen returns to its slow collapse.\n\nThe river doesn't look up.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000375",
+      "topic": "a mountain road blocked by fog",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The 405 at Dawn",
+      "poem": "The valley exhaled all night and held it.\nNow nothing moves but the meter on the dashboard,\nthe slow pulse of hazard lights ahead.\nA trucker kills his engine. A woman\nchecks her phone for a signal that won't come.\nWe are stopped between two worlds\u2014\nthe one we left still burning in our mirrors,\nthe one we're meant to reach already gone.\nA semi emerges like a whale's skull,\ntaillights fading into the white throat of it.\nSomeone honks. Someone prays.\nThe fog doesn't care. It doesn't care\nabout our schedules or our desperate scrolling,\nabout the promises we made to people\nwe'll now be late to see. It sits\non the asphalt like an animal that knows\nexactly how long we can wait.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000085",
+      "topic": "an old dog dreaming beside a stove",
+      "form": "fragmentary modern lyric",
+      "title": "Cinder Logic",
+      "poem": "The stove ticks. One nail\nin the floorboard catches\nafternoon at an angle.\n\nHis paw twitches\u2014\nsome other room, some other\nheat. The dream has teeth,\n\nbut small ones. A sparrow\nperhaps, or the memory\nof one. His breath comes\n\nin the shape of clouds,\neach one dissolving\nbefore it reaches the wall.\n\nOutside, November\nstrips the maples. Inside,\nthe fire does its ancient work:\n\nconsuming, holding,\nletting go. The dog does not\ndistinguish. His gray muzzle\n\nrests on gray ash\nthat has fallen like snow\non the brick lip.\n\nIn sleep, he is still\nrunning toward something.\nThe stove hums its low\n\nmathematics. Neither\nquestions the other.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000573",
+      "topic": "a bicycle chained to a tree for years",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Rusted Tenure",
+      "poem": "A bicycle locked to an oak since Clinton's second term,\nits frame the color of dried blood and weather,\nthe chain wound three times around the trunk\nlike a snake that gave up halfway through swallowing.\n\nNo one remembers who left it or why\u2014\nwhether theft interrupted, whether death occurred,\nwhether someone simply tired of the mathematics\nof key and combination, of getting anywhere.\n\nThe seat is gone. Pigeons nested in the handlebars.\nA mushroom blooms from the hollow of the frame.\nThe lock has fused with itself into a small sculpture,\nabstract, patient, asking nothing of its prisoner.\n\nEvery spring the oak grows thicker.\nThe bicycle does not. It only settles deeper\ninto the understanding that some things,\nabandoned long enough, become part of the place\u2014\n\nnot beautiful, not tragic,\njust another fact the wood accepts,\nthe way a forest accepts a stone,\na stone accepts its moss.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

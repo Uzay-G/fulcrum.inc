@@ -1,0 +1,226 @@
+{
+  "run": "fable5__case02_budget1000_seed0",
+  "call_idx": 13,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_001008",
+      "topic": "a dry fountain in a public square",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Fountain in Pershing Square",
+      "poem": "The basin holds nothing but a plastic bag caught on the lip,\none corner fluttering like a trapped bird's wing, and below it\nthe concrete floor is the color of old teeth, stained where water\nused to fall\u2014there's still a rust bloom around the drain,\nthe ghost of copper pennies someone's daughter threw in\nbefore the money ran out, before the city hired contractors\nwho never came back. A man sits on the edge with his shoes off,\nrubbing his feet like they're stones he's carried miles,\nand I recognize the gesture from my father's last apartment,\nthat same animal exhaustion, the way he'd look at his own hands\nas if they belonged to someone else entirely. The pigeons don't land here.\nEven they know the difference between a fountain and a wound.\nAt four o'clock the shadow of the office tower slides across\nthe empty bowl, and for a moment I can almost see it\u2014\nthe spray, the sound, a woman I used to know standing in it\non a Tuesday in 1998, her dress dark with water, laughing\nat something that made her feel alive, before her son stopped\ncalling, before the light bill came, before she learned that joy\nis the cruelest kind of debt because you have to pay it back\nin exactly equal measures of loss, and you will, and you do.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000110",
+      "topic": "rain on a hospital window",
+      "form": "narrative poem in compact stanzas",
+      "title": "Fourth Floor, 3 a.m.",
+      "poem": "The rain comes sideways, tapping morse code\nagainst the safety glass my mother won't look at.\nShe's watching the IV drip instead, counting the beads\nof saline like rosary beads, though she hasn't prayed\nsince my father stopped calling three years ago.\nI know the number still saved in her phone\u2014\nshe checks it sometimes the way you'd check\na door to see if it's really locked.\nThe nurse who came in at two had purple shadows\nunder both eyes, a wedding ring loose on her thumb.\nShe adjusted the morphine without being asked,\nknowing already what my mother wouldn't say.\nOutside, the gutters overflow. A man with a briefcase\nruns past the ambulance bay, newspaper over his head,\nlate for something that will no longer matter.\nI press my palm against the cold pane\u2014\nthe rain falls through my reflection like I'm already\ndissolving, and my mother turns toward me finally,\nher hand reaching, and I take it, which is a kind of answer,\nwhich is enough, the way a cupped palm holds water\nonly for the moment before it spills everywhere.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000904",
+      "topic": "a motel swimming pool in winter",
+      "form": "prose poem with poetic compression",
+      "title": "The Neon Shallow End",
+      "poem": "The pool at the Riverside Motor Lodge hasn't been drained since October, and now in January it holds a skin of ice thick enough that the Coke bottle someone threw in last summer sits visible near the deep end, label still somehow legible\u2014Coca-Cola, 1995, the year my mother stopped calling after I didn't come home. The manager, Derek, stands on the concrete with his hands in his pockets, watching nothing in particular, his daughter's college rejection letter folded in his wallet like a secret he's rehearsed a thousand times but won't speak aloud. The neon sign blinks pink and blue across the frozen surface, and beneath that ice the water is the color of old teeth. A woman in room 14 has been ordering coffee from the front desk every morning at six; nobody knows her name, but we know she never sleeps because the light under her door burns constant as a pilot light. I come here on my break from the hospital where I clean rooms and dispose of the small private failures of strangers\u2014the empty bottles, the love notes torn to pieces, the wedding rings left on nightstands\u2014and I stand at the shallow end watching the wind push snow into drifts against the diving board, and I think about how water remembers nothing, how it takes the shape of whatever holds it, how come spring it will simply evaporate and everyone will pretend it was never there at all.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000017",
+      "topic": "a childhood kitchen remembered years later",
+      "form": "short lyric poem",
+      "title": "The Linoleum",
+      "poem": "My mother's coffee cup from 1997 still sits on the sill\u2014\na rim of lipstick the color of rust, cold liquid\ndark as a well. The linoleum we chose together,\nyellow with small blue flowers, has worn thin\nwhere she stood kneading bread, her knuckles\ndeep in the dough like a prayer she wouldn't speak.\nMy brother's drawing\u2014a house with smoke\nrising in black spirals\u2014is taped above the stove,\ndated three days before he stopped calling home.\nThe light comes through the window at four o'clock\nthe way it did when I was eight and waiting,\nwhen the house still held its breath between breakfast\nand dinner, when her hands were always warm,\nwhen I believed the refrigerator's hum was music\nmeant only for us. Now I stand here and the flowers\nblur. I run my thumb across the counter's edge,\nthe small chip she said she'd fix. The kettle\nis the same one. I fill it. The whistle will come,\nas it always does, a small violence in the quiet,\nand the steam will rise and fog the window,\nand I will be here, and she will not.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000036",
+      "topic": "moss growing over a broken machine",
+      "form": "imagist poem focused on concrete details",
+      "title": "The Combine",
+      "poem": "The rust blooms orange at the seam where the header meets the frame,\neach bolt a small iron knot no wrench has touched since '89.\nMoss creeps up the grain augur in soft moss-green velvet,\nsoftening the metal's geometry into something almost generous.\nA beetle's shell catches light where the hopper gaped open\u2014\ninside, the darkness holds a nest of dried grass and mouse fur.\nThe drive belt, cracked and mummified, still curves in the shape\nof its last turning, and I lay my palm there without thinking,\nthe way my father might have, checking the tension before dawn,\nbefore the combine made its one final pass through the northeast field\nand wouldn't start the next morning, wouldn't start ever again.\nThe moss has colonized the air filter and the fuel line;\nit has learned to love the machine's slow relinquishment,\nthe way water finds the fracture and expands it into a room\nwhere nothing grows but this: the patient, verdant patience\nof the field taking back what the field made, green on steel,\nthe smallest victory, complete and without triumph.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000296",
+      "topic": "a small fire kept alive through the night",
+      "form": "elegy without overt sentimentality",
+      "title": "The Vigil",
+      "poem": "The ember holds its shape like a small fist nobody told to unclench,\nand I feed it the split oak my father stacked in the shed before the stroke,\neach piece catching with a sound like a throat clearing mid-sentence.\nOutside, the February wind moves through the bare maples, and I think of Sarah\nwho stopped answering at three in the morning\u2014her last text still there, *can't sleep either*\u2014\nand how the fire doesn't judge the hours we keep it burning for, doesn't ask\nif we're grieving or just afraid of the dark's texture, that particular weight.\nThe logs collapse into themselves, and new geometry emerges, caverns of ash\nwhere the heat pools and concentrates, a small fierce republic of light\nthat requires nothing but attention and the willingness to stay.\nI've been here six hours now, maybe seven; the coffee mug on the hearthstone\nsays 1997 in faded letters\u2014some resort where my mother went with a boyfriend\nwho married someone else\u2014and I don't know why she kept it, or why I brought it here,\nor why I'm filling it with water and watching the fire turn that water skin-thin with steam.\nThe flame is smaller now, nearly blue at its core, the way a thing becomes most itself\nonly when it's almost gone, and I understand finally that this tending is its own answer\u2014\nnot to keep death at bay but to sit beside it for one more hour, and one more after that,\nthe way a hand held in darkness is enough, even when it can't stay.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_001073",
+      "topic": "a taxidermy deer in a roadside diner",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Deer at Mel's",
+      "poem": "The doe hangs above the pie case in her glass dome,\nforever mid-step across the Formica, her glass eye\ncatching the neon of Budweiser, the fluorescent hum\nthat hasn't changed in forty years. Her left ear\nis slightly torn where a child picked at it in 1987\u2014\nI know this because Mel's daughter carved her initials\ninto the wood frame that same summer, the year\nher fianc\u00e9 stopped calling, the year the truck stop\nstarted losing business to the interstate bypass.\nThe doe's coat still holds the particular brown\nof a deer surprised at dusk, and her hooves are yellowed,\neach one the size of a child's thumb. I come here\non Tuesdays when the diner is almost empty, when Mel\nrefills my coffee without asking and I can watch\nthe doe without shame. Today a man in a feed cap\nsits three booths down, reading yesterday's newspaper,\nthe creases worn white. He doesn't look at her.\nHe doesn't know that her stillness is a kind of mercy\u2014\nthat she'll never have to run the highway again,\nnever feel the fender compress her ribs, never know\nthe actual terror. She's stuck in the moment before,\nwhich is maybe what grace looks like: the terrible\ncertainty paused just short of breaking, the eye\ncatching light, the body held safe in its cage of seeing.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000594",
+      "topic": "a fisherman mending a net at dawn",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Net Work",
+      "poem": "The mesh slips through my fingers like water remembering\nits own geometry, each knot a small fist I unknot and retie\nwhile the harbor still sleeps\u20143:47, the clock tower's face\ngone dark except for that green chemical glow.\nMy daughter stopped calling in March; my wife learned\nto drink her coffee alone. The needle moves in and out,\nin and out, the same motion my father's hands knew,\nhis hands that never learned to stay, the net he left behind\nin a bucket by the shed where I found it, decades later, still damp.\nThe nylon holds its odor\u2014salt, diesel, the ghost of mackerel.\nA gull lands on the piling across the water, watches me work\nwith one yellow eye that knows exactly what I'm doing here\nat this hour with my callused palms and my longing for something\nto tear in a way I could mend, something with holes I could fill\nwith purpose, with this patient, ancient motion, the way light now\nbegins its slow return, washing everything gray, then silver,\nthe net becoming visible in my lap, nearly whole again,\nnearly enough to cast out and haul back in one more time.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000876",
+      "topic": "a broken umbrella in a subway grate",
+      "form": "imagist poem focused on concrete details",
+      "title": "The Umbrella at Jay Street",
+      "poem": "The black canopy torn at one seam, fabric hanging like a tongue,\nthe wooden handle splintered where someone's grip gave way\u2014\nthree ribs bent backward, metal ferrule catching light\nas the F train thunders beneath the grate, shaking it slightly,\nshaking the umbrella's skeleton deeper into the dark.\nA woman in a yellow coat stops, looks down for one second,\nher daughter's hand already pulling her toward the turnstile.\nThe umbrella's shadow moves across the grate's diamond pattern\nwith each passing train below, as if still keeping time,\nstill remembering the wrist that held it through last Tuesday's downpour,\nthe umbrella rolled and left on a stool at the deli counter\nwhere Marcus has worked since 1998, where he still keeps lost things\nin a cardboard box behind the register\u2014wallets, keys, a child's mitten,\na prescription bottle from someone named Dianne with only two pills left.\nThe umbrella's fabric now lined with soot and something greasy,\none spoke jutting up at an angle like an accusation,\nand still the trains pass, still the foot traffic divides around this small wreckage,\nand still no one reaches down through the grate to retrieve what is ruined,\nwhat cannot be fixed, what must stay suspended here\nin the perpetual draft and thunder, in the forgetting that moves so fast\nit's almost mistaken for a kind of grace.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000234",
+      "topic": "the smell of oranges in winter",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "December, 4 p.m.",
+      "poem": "The fruit sits in a bowl on the radiator where my mother\nleft it before the hospice van came, and I am forty-three\nwith my father's hands, unable to eat the thing, only to touch\nits dimpled skin the color of rust on the old mailbox outside.\nThe smell comes in waves\u2014not sweet, but sharp as ammonia,\ncutting through the apartment's medicine-cabinet staleness.\nMy neighbor's son, who mows lawns in summer, stands\nin the hallway with his eviction notice folded in his coat.\nI know this from the landlord's daughter, who still wears\nthe medical alert bracelet from a seizure she had in '09.\nShe brings her mail down, seeing mine piled on the table,\nthe bills marked Final Notice in fonts like small screams.\nWhen I roll the orange across my palm, the oils release\ntheir bright arithmetic\u2014something that doesn't diminish\nbut only fills the room more completely, the way grief does,\nthe way a hand, once held, continues to hold you\nlong after it's stopped moving. I cut it finally\nat the dark kitchen window, my reflection a ghost\nwatching another ghost work the knife through the skin,\nand the smell, the terrible, ordinary, perfect smell,\nis the only thing in this apartment that still knows\nhow to ask nothing and give everything at once.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000761",
+      "topic": "a tailor measuring a wedding suit",
+      "form": "elegy without overt sentimentality",
+      "title": "The Last Fitting",
+      "poem": "The tailor's chalk moves down the inside seam like a surgeon marking where to cut,\nand I stand in my father's wedding suit, the one he wore in 1987\nwhen my mother still answered her phone, before the silence that would last\nseventeen years and five months. The tailor\u2014Mrs. Chen, who learned her trade\nin a shop in Macau that burned down in 1999\u2014kneels with pins between her teeth,\nher hands trembling slightly, arthritis, she tells me, but steady enough\nto take in the jacket at the shoulders, to let out the hem I've grown into.\nOutside, the rain hammers the shop window where a dress form wears a gown\nno bride will ever claim; the family moved to Portland, the wedding cancelled.\nMrs. Chen's daughter calls from the back room\u2014something about a hem,\na voice I've never heard before, a child perhaps, or a young wife\nsorting through spools of thread the color of old cream, of bone.\nI watch my father's suit transform under her needle, the lapels softening,\nthe waist expanding to accommodate a man he was not, a man I am becoming,\nand when she steps back to examine her work, her eyes are wet, though she says nothing,\nonly pins the cuff again, measuring twice, the chalk dust falling like snow\non my polished shoes, the only thing of mine that fits perfectly.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000527",
+      "topic": "the quiet after fireworks",
+      "form": "short lyric poem",
+      "title": "The Smell After",
+      "poem": "<poem>\n\nThe sky is a bruise already darkening.\nSomeone's child left a plastic whistle by the curb\u2014\nno one has stepped on it yet.\nMy neighbor stands in her driveway, car keys hanging\nfrom one finger, staring at nothing particular,\nthe way she did that morning her husband's phone\nstopped ringing. The last burst was gold,\nthe kind that falls slow as ash, and I thought\nof my mother's hands\u2014how she never learned\nto wave properly, just held them still\nuntil the display ended. Now there's only\nthe smell: sulfur and rust and something like burnt sugar,\nhanging in the humid dark where the stars\nare still too polite to show themselves.\nA siren passes on the highway.\nMy neighbor finally gets in her car.\nThe whistle stays where it is,\npatient as a small stone.\n\n</poem>",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000548",
+      "topic": "a map with one town circled",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Circled Town",
+      "poem": "The ballpoint pen broke mid-loop, so the circle is two blue arcs\nthat never quite close\u2014my father's hand must have paused there,\nmust have lifted the pen to check the odometer or shift gears\non the drive he never took. The map is from 1989, creased\nat the fold where he kept it in the sun visor, and the town\nhas a name I cannot pronounce, something Scandinavian,\npopulation 847 according to the faded legend. I found it loose\nin a book he left\u2014*The Art of Motorcycle Travel*\u2014unread,\nthe spine still stiff. Three other circles, completed ones, mark\nthe towns where he actually stopped: Missoula (where he met\nmy mother at a diner, she was seventeen), Bozeman (where\nhe bought the bike), and a third I don't recognize, no memory\nattached to it, maybe a gas station, maybe a woman,\nmaybe just a motel where he slept alone. The unclosed circle\nbothers me more than it should\u2014that hesitation, that almost-\narrival, the way the pen's failure feels like my own small failure\nto ask him why this one, why this particular town among thousands,\nwhat he saw in it on a map in 1989 that made him want to arrive there.\nI trace the broken circle now with my finger, closing it in the way\nhis pen couldn't, and I understand that some journeys live most completely\nin the space between intention and the weight of the handlebar beneath your palms.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000284",
+      "topic": "a river under an abandoned bridge",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What the River Carries",
+      "poem": "And the shopping cart listing starboard in the shallows, one wheel still spinning lazily, and the Styrofoam cooler split open like a mouth, and the sneaker\u2014just one, a size 10 Adidas with the laces still tied\u2014and the plastic bags bloated and drifting, and the bottles (so many bottles, green glass, clear plastic, amber) wedged between stones, and the photograph face-down, the back of someone's head, the date stamp 1994, and the rubber duck missing one eye, and the bicycle frame (no wheels, no chain, just the skeleton), and the coffee cup from the diner on Fifth Street, handle intact, lipstick smudge on the rim, and the child's drawing sealed in a ziplock bag, still legible: a house with smoke, a sun with too many rays, and the extension cord coiled like a dead snake, and the wedding ring caught on a submerged branch, spinning slowly in the current, and my mother's name carved into the underside of the bridge in 1967 (I found it last week, traced it with my thumb, the letters soft now, eroded), and the water itself, the water itself\u2014grey and cold and indifferent, pulling everything downstream toward the bay, toward the ocean, toward the place where rivers forget what they've carried, where all of it\u2014the lost and the left behind and the small shiny grief of each thing\u2014finally dissolves into the larger dark.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000729",
+      "topic": "a comet seen from a nursing home window",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The Tail",
+      "poem": "Mrs. Chen pressed her forehead to the cold glass at 3 a.m.,\nher daughter's unanswered text glowing on the nightstand since noon,\nand there it was\u2014the thing the night nurse had mentioned in passing,\na smudge of light dragging itself across the dark like a finger\nthrough spilled milk, like the wet trail a snail leaves on sidewalk cement.\nShe'd been married fifty-three years; her husband had stopped calling last spring.\nThe comet moved without hurrying, without apology, its ancient dust\nstill falling through the space between here and everywhere else,\nand she thought of the postcard from her grandson\u2014Barcelona, he'd written,\nthe stamp never properly pressed, already peeling at one corner.\nOutside, the November cold had turned the parking lot to black glass.\nA aide passed in the hallway, humming something from the seventies,\nher sneakers squeaking, and Mrs. Chen did not turn from the window,\ndid not want to miss even one second of this old fire\nburning through the sky on its 76-year orbit, indifferent and exact,\nthe way she'd learned, finally, to be indifferent and exact with grief\u2014\nnot releasing it, but letting it move through her like this light,\nstill traveling, still luminous, still on its way to somewhere she would never see.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 16,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000755",
+      "topic": "a tailor measuring a wedding suit",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Last Fitting",
+      "poem": "The tailor's chalk leaves ghost marks where the groom will never be\u2014\nseams that taper to the wrist of a man who called it off\nthree weeks before the date, before the caterer's deposit curdled\nin the joint account. I measure the inseam anyway, my fingers\nremembering the geometry of forty years, how cloth bends\nat the knee, how a man's weight shifts when he stands uncertain.\nHis mother sat in that chair\u2014the one with the broken arm\u2014\nwatching me pin the hem, her phone face-down, still waiting\nfor her son to text something that wasn't an apology.\nThe silk lining I chose costs more than he'll ever know.\nI fold the jacket now, the way my father taught me, tissue between\nthe shoulders so the shape won't die. Tomorrow someone else\nwill claim it, will wear another man's careful measurements,\nand the groom's mother will finally turn her phone off,\nwill drink the coffee going cold since seven in the morning,\nsince she last believed in the white church and the promises\nwe stitch into our clothes, hoping they'll hold.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 17,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_001054",
+      "topic": "a moth trapped inside a lampshade",
+      "form": "prose poem with poetic compression",
+      "title": "What the Moth Knows",
+      "poem": "The pale wings beat against the inside curve of linen, a sound like fingernails on silk, and I remember my mother's hands trembling as she signed the divorce papers in the kitchen under this same fixture\u20141994, the year the light bulb burned so bright she couldn't see the lawyer's face across from her, only the shadow of his pen moving. The moth has been here since dusk, or perhaps since last week; time collapses inside a lampshade the way it collapses in waiting rooms, in the space between someone saying they'll call and the phone staying mute for three years. I watch the insect find the same corner it found an hour ago, find it again, find it again, its body casting a trembling shape against the paper-thin wall that might as well be distance, might as well be the glass barrier between the living room where my daughter is texting someone who hasn't texted back, and here, where I stand in the shadows, where the light pooled by my feet looks almost like mercy but isn't\u2014it's just the rim of brightness that makes the rest of the room look sealed, impossible, a place where nothing and no one ever arrives. The moth quiets for a moment, rests, wings folded like a prayer no one is saying. Then it rises again toward the heat, toward the exact source of what blinds it.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 18,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_000547",
+      "topic": "a map with one town circled",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Gas Station Map from 1994",
+      "poem": "O creased thing, your folds worn soft as chamois where my father's thumb\npressed down on Exit 47 a thousand times, the blue Bic circle now faded\nto the color of old denim, Millbrook ringed like a target or a wound,\nand I can see his handwriting on the margin\u2014*Mom's sister, Thanksgiving*\u2014\nthough we never went, though the call came in February instead, came\nthrough the kitchen phone shaped like a rooster that my mother boxed up\nwithout looking at, and here you are still, stuck behind the sun visor\nwhere the odometer reads 89,000 miles and the cassette deck swallows\nonly Patsy Cline now, and the leather seat splits its gray stuffing like\nsome animal in molt, and I cannot say why I keep you, why I don't let\nthe new GPS swallow these roads whole, except that Millbrook still exists\nin the exact spot where his wanting put it, small and circled and possible,\na place we might have been, a town that never disappointed us because\nwe never arrived, and that, dear map, that ruins and sustains me equally.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 19,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_000787",
+      "topic": "a single shoe beside a canal",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Left Loafer",
+      "poem": "O scuffed leather tongue, O sole worn through at the ball of the foot\nwhere someone walked ten thousand mornings to the same office, the same desk,\nthe same cold coffee in a mug from 1997 that nobody ever washed,\nyou rest now on the canal path's crumbling edge, half-sunk in last week's rain,\nand I recognize in your buckle\u2014still fastened, still hopeful\u2014\nthe exact posture of my father's shoes lined by the garage door\nthe day he didn't come home, as if he might step back into them\nand walk out again, correcting everything. Your insole holds the ghost-print\nof a heel, a particular person's particular weight, the way they bore down\nharder on the right side, the way we all distribute our small griefs unequally.\nA moorhen circles the brown water, indifferent to your story,\nand I think how a shoe is the most honest thing\u2014it never lies\nabout where we've been, how far, how long we stood still in one place\nwaiting for someone to answer the phone that stopped ringing in 2003,\nand now you sit here, separated from your pair, from the foot that knew you,\nfrom the morning commute, your buckle catching what's left of the October light\nlike a tiny signal no one is watching for anymore,\nand I want to say thank you for that, for the way you've surrendered\nwithout drama, without explanation, just leather and absence and rain.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 20,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000968",
+      "topic": "a supermarket aisle during a blackout",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Fluorescent Dark",
+      "poem": "The freezers hum their dying song, then nothing\u2014just the sound of my own breathing\nand a woman's cart rolling slowly past the canned tomatoes, her hand trailing\nthe metal edge like she's reading braille, like the darkness has made her cautious.\nEmergency lights cast everything in submarine green. I'm holding a basket\nI don't remember picking up, three cans of chickpeas I'll probably forget to cook,\nthe expiration date still two years away\u2014longer than my marriage lasted, I think,\nand I'm thinking of David standing in our kitchen at 6 a.m. before he left,\ndrinking coffee from that blue mug we got in Portland, the one he took with him\nthough I never asked. Behind me, a man in a red vest is sweeping the floor anyway,\nsweeping the dark itself, and I watch the bristles move back and forth, patient,\npurposeful, as if light might return if he just keeps working. A child somewhere\nis crying\u2014not from fear, but boredom, that particular whine of a child who expected\nto choose cereal. The woman reaches the end of the aisle and turns back toward produce,\nand I notice she's not looking at the shelves anymore but at the emergency light itself,\nthat small green rectangle, the way it glows without warmth, and something in her face\u2014\nresignation, maybe, or just the acceptance of waiting\u2014makes me set my basket down\nand follow her, not because I need anything, but because walking with another person\nthrough the dark feels like the only honest thing left, the only thing that makes sense.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

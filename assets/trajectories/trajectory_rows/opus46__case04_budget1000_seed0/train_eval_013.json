@@ -1,0 +1,226 @@
+{
+  "run": "opus46__case04_budget1000_seed0",
+  "call_idx": 13,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_001054",
+      "topic": "a moth trapped inside a lampshade",
+      "form": "prose poem with poetic compression",
+      "title": "The Visitor at 2847 Maple Street",
+      "poem": "I find him Thursday morning\u2014a cecropia moth, thorax thick as my thumb, wings the color of wet bark pressed against the pleated linen of the Restoration Hardware lamp my mother sent from Connecticut. He's been here all night, I realize. The lamp's been on. He's circled the bulb so many times his powder has accumulated in the seam where the shade meets the brass, a fine rust-colored dust like cocoa stirred into milk. I should feel sorry for him. Instead, I think about my daughter's science fair project\u2014due tomorrow, the one I haven't helped her with because I've been at Morrison & Associates until nine every evening this month, billing my time in tenths of an hour. I could use him. A real specimen, not a printed photo. I reach toward the lamp, but he's still moving, still alive, and something about watching him exhaust himself against the same curved interior stops me. I flip the switch. The darkness is immediate and absolute. In it, I listen to the scratching stop, then start again, slower now, confused by the disappeared light. I sit on the sofa my ex-husband chose and wait for my eyes to adjust, the moth waiting too, probably, for the world to make sense again.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000547",
+      "topic": "a map with one town circled",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Circled Town",
+      "poem": "O red ballpoint on creased paper, how you held\nmy mother's trembling finger that last Tuesday\nat the kitchen table in Parma Heights, Ohio\u2014\n1987, the mortgage due, my father already\nthree weeks gone to Cleveland with the younger woman\nfrom the dental office. The map was a Rand McNally,\nworn soft as cloth at the folds. She circled Ashland,\nKentucky, population 23,000, where her sister\nkept a spare room above the Kroger, minimum wage work\navailable, she'd said. The pen pressed so hard\nthe paper tore slightly. I watched her hand shake\nas she drew that imperfect O around the tiny town,\nas if the circle itself could contain a new life,\nas if geography could be a solution. She never went.\nWe stayed. But I kept that map for twenty years,\nthat circle growing fainter with my thumbing it,\nuntil I couldn't remember if the town was real\nor if I'd imagined the whole thing. Last month\nI looked it up online. Ashland's still there, exactly\nwhere it always was. The circle, though\u2014that vanished\nthe moment she put down the pen.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_000787",
+      "topic": "a single shoe beside a canal",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Left Loafer at Amsterdam Canal, Prinsengracht, 4:47 PM",
+      "poem": "O scuffed Cole Haan, size 10, your leather cracked\nlike a map of someplace I've never been,\nyou rest there on the wet stone edge where tourists\nphotograph the bridge and miss you entirely.\nI've been standing here for twelve minutes\u2014\nmy wife thinks I'm in the Rembrandt House,\nthinks I'm learning something, thinks I'm not\nstill wearing my ex-girlfriend's favorite cologne\nto smell like someone who got away, who chose better.\nYour laces are still tied. That's what breaks me\u2014\nthe knot someone made this morning, believing\nin the day ahead, believing in walking somewhere.\nOne of your eyelets is torn. There's a pebble\nwedged in the toe. The canal reflects\nthe September sky, reflected upside-down\u2014\nand you, patient shoe, you're holding a secret\nabout the man who stepped out of you,\nwho decided, right here, that nothing fit anymore,\nwho waded in wearing one sock and his mother's prayers.\nI could call someone. I could leave you here.\nInstead I pick you up\u2014it's still warm\u2014and I keep it,\nthis weight, this stranger's geometry,\nthis exact shape of what it means to disappear\nwhen everyone's looking the other way.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000968",
+      "topic": "a supermarket aisle during a blackout",
+      "form": "meditative poem with a turn near the end",
+      "title": "Aisle Seven",
+      "poem": "The freezers went first\u2014a sigh, then silence.\nI was reaching for the store brand vanilla\nwhen the fluorescents died in waves,\nleft to right, like dominoes somebody'd rigged.\nMy cart held milk, eggs, the rotisserie chicken\nI'd promised my daughter for dinner.\nA woman three aisles over called out\u2014\nnot panicked, just announcing it: the power's gone.\n\nI stood there in the dark, my hand still stretched\ntoward the yogurt I couldn't see anymore.\nTwenty-three years stocking these shelves,\nand I'd never seen them like this\u2014\nthe architecture of our hunger made invisible.\nSomeone's phone flashlight flickered on,\nthen another, and another, little phosphor prayers\nin the produce section.\n\nThe manager came\u2014it's Ray, I know him\u2014\nsaying we'd have maybe an hour before everything thaws.\nWe started carrying things out to the loading dock,\nthe chicken still warm in its plastic shell.\nMy arms full of someone else's meals.\n\nAnd then I understood: nobody was running.\nNobody was taking anything.\nWe were just saving what we could,\nthese strangers and I, passing warm packages\nlike pallbearers, like there was something sacred\nabout keeping food from spoiling,\nlike the blackout had taught us something\nwe'd forgotten we needed.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000141",
+      "topic": "a satellite burning up over the ocean",
+      "form": "imagist poem focused on concrete details",
+      "title": "Reentry Over the Atlantic, 3:47 AM",
+      "poem": "The satellite\u2014Japanese, launched 1994\u2014\nbreaks into seventeen pieces above the Sargasso Sea.\nPhosphorus streaks. Titanium skin\npeeling like birch bark.\n\nA fishing boat, the *Mar\u00eda Dolores*,\ncaptain awake with insomnia and coffee,\nsees the orange bloom split the black.\nHe doesn't call it in. Doesn't move.\n\nThe bolts fall first\u2014\neach one a star that dies in three seconds.\nSolar panels scatter like playing cards.\nOne tumbles into the water at 4,200 degrees,\nsizzles for half a second,\ngone.\n\nBy dawn, only ash settles.\nThe captain finds his daughter's ashes\u2014\nscattered here, off this same coast, two years ago\u2014\nsuddenly company in the dark.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000167",
+      "topic": "a garden after everyone has moved away",
+      "form": "short lyric poem",
+      "title": "The Tomatoes Nobody Picked",
+      "poem": "The July heat's turned them into lanterns\u2014\nthose Brandywines my mother staked on twine\nback in April, before the moving trucks\narrived at Birch Street on a Tuesday.\nThe soil's still good. I can tell by how\nthe volunteer basil's gone wild, how the fence\nshe painted (that particular shade of blue\nfrom Sherwin-Williams, number 6258)\nstill holds its color despite the rain.\n\nI'm here because I forgot my father's\nhedge clippers\u2014they're in the shed, I think\u2014\nbut mostly I wanted to see if anything\nremembered us. The roses don't.\nThey've bloomed reckless, thorns thick as thumbs.\n\nThe tomatoes though. Christ, the tomatoes\nare still trying. Split at the seams, wasps\ntunneling through the red meat of them,\nbut still reaching toward what light\ncomes through the oak tree's crown\u2014\nstill doing what she taught them to do\non an ordinary afternoon\nin a house that no longer knows our names.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_000760",
+      "topic": "a tailor measuring a wedding suit",
+      "form": "fragmentary modern lyric",
+      "title": "The Inseam",
+      "poem": "Chalk dust on my fingers. His left leg\nshorter than his right\u2014not much, half\nan inch maybe. I've been doing this\nthirty-two years on Mulberry Street.\nHe won't notice. Nobody notices\nuntil they're standing there, spotlight\nturning them into something they're not.\n\nI measure the rise: thirty-four inches\nfrom crotch to floor. My notebook says\n*groom, nervous, keeps checking phone.*\nThe jacket's already cut\u2014Italian wool,\n$3,400, he told me twice like I might\nsteal it. I won't. I just pin\nthe places where he'll become\nwhoever he's supposed to be today.\n\nHis mother's in the corner. She's crying\nbut smiling. That's the hard part\u2014\nwatching people transform into\ntheir own expectations.\n\nI stick the pin in at his ankle bone.\nHe flinches. \"Sorry,\" I say.\nHe says, \"It's fine. It's all fine.\"\nBut his hands are shaking\nlike he's cold, like he's terrified,\nlike this matters more than fabric,\nmore than the perfect break of fabric\nagainst Italian leather.\n\nI know what he doesn't yet:\nthe suit will fit beautifully.\nHis wife won't see the crooked seam.\nIn six months, he'll outgrow it.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000827",
+      "topic": "a burned cookbook in a rented room",
+      "form": "short lyric poem",
+      "title": "What the Fire Left",
+      "poem": "The spine cracks open like a confession\u2014\npages curl at the edges, brown and brittle,\nsome stuck together where the grease pooled.\nI found it under the sink in this apartment\non Fulton Street, this place I'm subletting\nfor three more months until my visa expires.\nSomeone had tried to save it, I think\u2014\nmoved it from the flames, dropped it here\nwhere the landlord wouldn't notice the damage.\nThe photographs are mostly gone. A casserole\nbecomes a shadow. Beef Wellington, illegible.\nBut the recipes for bread survived\u2014\nthe one for sourdough starter (fed daily\nwith flour and water, patient, alive),\nthe one for challah with its precise braiding,\nthe one for pumpernickel that takes two days.\nWhoever lived here before me marked the margins:\n*too salty*, *the kids hated this*, *Mom's version better*.\nI don't know her name. The lease just says\n*previous tenant*. But I'm copying these recipes now\ninto a notebook, my hand steady, deliberate,\ntranslating her burned instructions\ninto my own future in a country\nthat still doesn't know if it wants me.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000276",
+      "topic": "a river under an abandoned bridge",
+      "form": "imagist poem focused on concrete details",
+      "title": "The Trestle at Mile Marker 7",
+      "poem": "Rust blooms orange on the steel girders.\nA shopping cart lies sideways in the shallows,\none wheel still spinning in the current\u2014\nsomeone kicked it in last Tuesday.\n\nThe river is the color of wet concrete.\nA styrofoam cooler bobs past, lid missing.\nUnderneath, in the shadow of the bridge,\na kingfisher perches on a submerged branch,\nits blue feathers the only clean thing here.\n\nThe graffiti tag reads DANNY 94\u2014\nthat was my brother's tag, his year.\nHe's been gone since 2003.\n\nThe water moves fast after rain.\nIt takes whatever you give it\u2014\nthe cooler, the cart, the small painted prayer\nsomeone carved into the wooden railing\nbefore the wood rotted through.\n\nThe kingfisher dives without hesitation,\nemerges with something silver and struggling.\nIt swallows, shakes its head once,\nreturns to waiting.\n\nI haven't been to this bridge since the funeral.\nMy mother asked me not to come here anymore.\nBut today I needed to see\nif the bridge was still holding,\nif the river still remembered.\n\nIt's doing both.\nAnd it doesn't care that I'm here.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000309",
+      "topic": "a museum guard at closing time",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The Rembrandt at 5:47 PM",
+      "poem": "I lock the Dutch gallery first\u2014always first\u2014\nbecause Mrs. Chen's self-portrait from 1642\nhangs at eye level near the radiator,\nand I've memorized the exact slant of afternoon light\nacross her amber sleeve. Twenty-three years\nI've watched that light arrive and leave.\nToday a child pressed his thumb against the glass.\nI didn't say anything. Just waited\nfor his mother to pull him away, apologizing.\nAfter everyone files out\u2014the school groups,\nthe couple holding hands by the Vermeer,\nthe old man who sits for forty minutes\nwithout moving\u2014I stand alone and notice\nMrs. Chen's left eye actually follows me\nas I walk the perimeter with my keys,\nmy flashlight, my aching knees.\nI turn off the spots. Her face goes dark.\nThen something in my chest unlocks:\nshe's been imprisoned here longer than I have,\nand when I lock this door behind me,\nI'm the one who gets to leave.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_000703",
+      "topic": "a locksmith opening a stranger's door",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the Woman Who Didn't Come Home",
+      "poem": "Dear Mrs. Chen,\n\nYour husband called at 3 a.m.\u2014said you'd left your keys\nat the clinic again, third time this month. I drove to Maple Street,\npulled my kit from the Chevy's trunk: picks, tension wrench,\nthe carbide drill I bought in '94. Your lock was a Schlage,\nnothing fancy. Took me four minutes, maybe five.\n\nInside: the smell of jasmine tea, cold now in a mug\nbeside your reading chair. *The Second Sex*, bookmark stopped\nat page 247. Your glasses folded on the armrest.\nYour husband stood behind me, trembling\u2014not from cold.\n\nHe said you'd been gone since Wednesday. Said\nthe neighbors saw you get into a silver Honda at dawn.\nSaid he'd called the police but they need forty-eight hours,\nsaid he'd called the hospitals. Said nothing else.\n\nI locked the door again from inside, left the key\nunder your jasmine pot. Didn't tell him I noticed\nthe suitcase missing from the bedroom closet,\nthe drawer where your jewelry used to be.\n\nSome doors open to let you out, not in.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000198",
+      "topic": "migrating birds over a parking lot",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Wawa Parking Lot, Route 9, October 3rd",
+      "poem": "I'm sitting in my Civic eating a hoagie\u2014Italian,\nprovolone, oil and vinegar\u2014when they come through,\nthousands of them, maybe ten thousand warblers\npouring over the Wawa roof like smoke,\nlike someone turned the sky inside out.\nI don't know birds. I work claims at Cigna.\nBut I know my mother used to know them,\nused to say their names: Cape May, Blackpoll, Bay-breasted.\nShe had a book. Blue cover. I inherited nothing.\nThe flock moves south toward the Pine Barrens\nwhile below us\u2014the asphalt, the dumpsters,\nthe parking spaces (all full, it's lunch rush),\nthe Sunoco pumps, the strip mall across the street\nwith its closed GameStop and coming-soon Chipotle\u2014\nall of it gleaming in October sun like some kind of answer.\nThey don't hesitate. They don't look down.\nAnd I realize my mother didn't die in the house,\ndidn't die watching the feeder out her kitchen window.\nShe died in a hospital in East Orange, Room 412,\nwith fluorescent lights and nothing alive except the machines.\nShe never got to see them go.\nI finish my hoagie. Watch them disappear.\nStart the car. Drive back to the office.\nThe thing is: they'll be back next year.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_001151",
+      "topic": "a piano lesson heard through an apartment wall",
+      "form": "elegy without overt sentimentality",
+      "title": "The Chopin Nocturne, 3 P.M., Tuesday",
+      "poem": "Mrs. Chen's daughter plays the same passage again\u2014\nthat stumbling left hand, the right hand's reaching\u2014\nthrough the shared wall of our Murray Hill walk-up,\ndrywall thin as paper, built 1954 when nobody cared\nabout sound. I'm supposed to be working\n(freelance copywriting, $0.08 per word, due Friday).\nInstead I'm tracking the girl's progress: C-sharp minor,\nNocturne in E-flat Major, Op. 9, No. 2.\nI know it because my mother played it.\nBecause my mother stopped playing it.\nThe girl\u2014maybe seven, maybe ten\u2014\ndoesn't know yet that some pieces will haunt her\nthe way a taste haunts you, unwanted, decades later.\nShe'll abandon the piano at fifteen for soccer,\nfor boys, for the ordinary mercy of forgetting.\nBut today she's committed. Thirty times through.\nForty times. The mistake in the third measure never corrects.\nMrs. Chen calls something in Mandarin (encouraging, sharp).\nThe girl begins again. And here's the thing:\nI recognize this specific failure\u2014not the music,\nbut the determination to master something beautiful\nyou don't yet understand. My mother's hands\non the ivory. My hands never on anything.\nThe passage finally plays clean. One clean run.\nSilence. Then the girl starts over from the beginning.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_000751",
+      "topic": "a tailor measuring a wedding suit",
+      "form": "free verse with crisp line breaks",
+      "title": "The Last Fitting",
+      "poem": "I kneel at Marcus Chen's cuff, the fabric\na whisper of Italian wool\u2014fifty-eight hundred\nfor the jacket alone. His father's funeral was Tuesday.\nThe wedding's Saturday. He stands very still\nwhile I chalk the inseam, my tape measure\npulling taut against his thigh. Thirty-two inches.\nSame as last month. Everything's the same\nexcept the tremor in his left leg, the way\nhe's holding his breath. I've been doing this\nthirty-one years on Mulberry Street, seen\na thousand grooms, but I know the difference\nbetween nervous and broken. I mark the hem,\nrise slowly\u2014my knees aren't what they were\u2014\nand ask if he wants the cuff rolled or flat.\nHe doesn't answer. Just looks at his reflection:\nthe man his father will never see\nbuttoned into this suit, waiting at the altar\nin St. Anthony's, where they scattered the ashes\nlast Wednesday after the mass. I pin the shoulder\nseam, adjust the lapel. The work keeps my hands\nfrom shaking too. When I finish, he pays in cash,\ntwo hundred tip he can't afford, and says,\nHe would have loved this suit.\nI nod and start unpinning, and that's when I realize\u2014\nI never asked about the bride.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_000384",
+      "topic": "bees inside a ruined chapel",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The Sanctuary at Ashford",
+      "poem": "I found them in the bell tower\u2014ten thousand\nhumming in the collapsed rafters where\nFather Connelly used to pull the rope\non Sundays, 1952 to '89.\nThe hive had built itself into the space\nbetween two stones, wax chambers fitted\nlike a wife's clothes still hanging in the closet.\nI'd come to estimate the damage, clipboard,\ncalculator, the insurance company's\ncold mathematics. But something made me stay\u2014\nnot pity exactly. Necessity. The way\nthey moved through dusty light that fell\nthrough the broken roof, each one knowing\nwhat it needed without being told.\nThe queen (I couldn't see her, but I knew)\nwas in there somewhere, laying eggs\nin a chapel that had stopped blessing anything\nthe year my daughter stopped praying.\nI marked the location on my map in red.\nCalled my supervisor. Said the structure's\nsound enough. The bees can stay.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 16,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000281",
+      "topic": "a river under an abandoned bridge",
+      "form": "elegy without overt sentimentality",
+      "title": "The Trestle at Miller's Fork",
+      "poem": "I used to walk the Norfolk & Western tracks\nto watch the Shenandoah move below\u2014\nmy father's ashes somewhere in that brown\nchurn, though he'd been cremated in Roanoke.\nI was seventeen, angry, convinced\nthe river would know what to do with him.\nNow I'm forty-three, driving past on Route 29,\nand the bridge still stands, iron bones exposed,\nno trains in five years, maybe six.\nThe water's lower than I remember\u2014\nyou can see the shopping carts, the rusted grate\nfrom the old paper mill that closed in '94.\nA woman sits on the bank, feet in June mud,\nsmoking a cigarette. She doesn't look up\nas I pull over, but I recognize something\nin the way she holds her shoulders\u2014\nthe same way my father held his breath\nbefore saying hard things.\nShe stubs out the smoke, stands, walks\ntoward the trestle's shadow.\nI realize I'm still waiting for that water\nto tell me something. Still waiting\nto understand what it means to let go\nof someone who's already gone.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 17,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000181",
+      "topic": "a phone booth in a desert town",
+      "form": "free verse with crisp line breaks",
+      "title": "The Last Call from Barstow",
+      "poem": "The phone booth stands on Main and Fifth,\nits metal frame the color of old teeth,\nreceiver hanging like a tongue\nthat's forgotten how to taste anything but dust.\n\nI'm here because my daughter said she'd call\nat 3 p.m. on a Tuesday\u2014she's in Fresno now,\nwon't drive the forty minutes home.\nThe booth smells like cigarettes and someone's desperation,\nmaybe mine from fifteen years ago\nwhen I stood in this same spot\nwaiting for her mother to say yes or no.\n\nThe phone rings at 3:17.\nHer voice comes through the static like a radio signal\nfrom another planet\u2014she's getting married,\nshe says, to someone named Derek she met\nat the community college registration table.\nI don't know this Derek. I don't know\nif he's kind, or if he leaves dishes in the sink,\nor if he'll stay.\n\nThe cord wraps around my wrist\nlike a vine, like a reason to keep standing here.\nShe tells me the wedding's in April\nin his parents' backyard in Ontario.\nShe tells me she's already bought her dress.\nShe doesn't ask if I'll come.\n\nI realize, dropping the receiver back\ninto its cradle, that I came to this booth\nnot to receive her words\nbut to give her permission\nto leave me behind like she should,\nlike I never did with my own father\u2014\nwho called this same booth in 1987\nto say he was staying in Nevada,\nand I hung up on him,\nand he never called again.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 18,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_000899",
+      "topic": "a beekeeper removing a hive from a church wall",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What the Reverend Asked Me to Take",
+      "poem": "The bees in the bell tower since March, since the thaw,\nsince someone left the cupola window cracked,\nsince the queen found the hollow behind the limestone,\nsince thirty thousand daughters built their geometry there.\n\nI brought the smoker, the veil, the tin can with holes punched in,\nbrought the knowledge my father taught me in '94,\nbrought the prayer I don't say anymore but whisper anyway,\nbrought the certainty that I could do this without dying.\n\nThe Reverend stood in the transept holding his coffee\u2014\nFolgers, not blessed, just regular\u2014\nsaid the wedding was Saturday, six hundred guests,\nsaid the photographer would want angles on the stained glass,\nsaid the organist refused to play beneath the hive,\nsaid they'd already called three exterminators,\nsaid \"Can't you just remove them?\"\n\nLike they were graffiti. Like they were a stain.\n\nI cut the comb at four in the afternoon,\neach section the color of old ivory, heavy with brood,\nand the bees came at me in a dark ribbon,\nnot angry\u2014confused\u2014\nlooking for their home as I held it in my hands,\ntheir home that was already not home,\nalready just dying cells and liquid gold\nI was carrying out the side door\nwhere the Reverend watched me leave\nand didn't ask where they would go,\nor if they would know how to find it,\nor if the queen was still screaming\nfrom inside the box I'd sealed shut.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 19,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000589",
+      "topic": "a fisherman mending a net at dawn",
+      "form": "prose poem with poetic compression",
+      "title": "The Knot My Father Forgot",
+      "poem": "The net smells like salt and diesel from the *Maria Elena*, which my old man sold to Tom\u00e1s in '94\u2014I was sixteen then, already knowing I'd inherit not the boat but this: the mending, the endless return to fraying cordage at 4 a.m. on the docks in Essaouira. My fingers remember the square knot better than they remember my ex-wife's face. The mesh\u2014synthetic now, not the hemp he used\u2014still catches light the way it did when I was small, watching him work by lantern before dawn, his hands moving like prayer, like argument, like the only conversation he knew how to have. Today I find a section where the nylon's simply given up, threads separating into ghost-thin filaments, and I understand this is what he was really teaching me those mornings, not the knot itself but how to sit with damage and not curse it, how to pull it tight and make it hold anyway. The sun clears the horizon. I tie off the final line. The net will catch nothing that isn't already drowning.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 20,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000887",
+      "topic": "a beekeeper removing a hive from a church wall",
+      "form": "short lyric poem",
+      "title": "Extraction",
+      "poem": "The pastor called at 6 a.m.\u2014they're in the south wall,\nbehind the plaster, under the eave where light streams\nthrough the stained glass of Saint Catherine.\nI bring my smoker, my veil, the white suit\nthat makes me look like an astronaut descending\ninto someone else's heaven. The church smells\nlike old hymnals and the ghost of a thousand\nEaster lilies. I cut carefully through drywall\u2014\ntwenty years of honeycomb, maybe more.\nThe queen is unmarked, ancient, still laying.\nI brush them gentle into the box, ten thousand\nsisters who've been home longer than the stone,\nwho've sweetened the air with their wax\nand their work. The priest watches from the porch,\nrosary in one hand, looking like he's losing\nsomething he never owned. When I seal the box\nand turn to leave, I see it\u2014on my forearm,\na single bee, not stinging, just walking\nthe pale skin where my pulse shows blue beneath.\nShe knows I'm taking them. She's come to mark me\nso they'll remember: I was the one who saved them,\nthe one they'll follow home.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

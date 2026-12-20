@@ -1,0 +1,61 @@
+{
+  "run": "opus46__case02_budget1000_seed2",
+  "call_idx": 4,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000345",
+      "topic": "a grandmother's sewing drawer",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "What She Kept",
+      "poem": "The drawer stuck on its runners, swollen\nwith decades of humidity. Inside: a tin\nof buttons\u2014tortoiseshell, pearlescent,\none carved like a tiny acorn. Spools\nof thread gone dusty, their colors\nstill insisting: cardinal, wheat, navy.\nA needle case of worn velvet, needles\narranged by size like a skeleton key.\nHer thimble, dented where her thumb pressed\nten thousand times. Scraps of fabric\nfolded into squares\u2014a dress I wore\nat seven, a scrap of my mother's\nwedding slip. She didn't throw things away.\nShe kept the broken, the leftover,\nthe almost-empty bottle of mending glue.\nIn the back, a pattern envelope, tissue-thin,\nfor a dress she never made. I held it\nlike something she'd meant to tell me,\nthese small instruments of care,\ntheir handles worn smooth and dark\nas river stones.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000350",
+      "topic": "neon reflected in puddles",
+      "form": "narrative poem in compact stanzas",
+      "title": "After Hours",
+      "poem": "The bar's neon bleeds pink across the wet street\u2014\na puddle holds it like a cupped hand holds water.\nI watch the sign flicker: OPEN, OPEN, OPEN,\nthen dark, then pink again, insistent as a pulse.\n\nA woman steps through it without looking down,\nher heel breaks the O in OPEN into crescents.\nThe light reforms itself on the other side of her shoe.\nShe's carrying flowers wrapped in newspaper,\n\nheading somewhere that matters at this hour.\nThe neon follows her a few steps, then stays put,\npooled and patient as a cat, waiting for the next\ndisturbance\u2014a car tire, a dropped coin, the rain\n\nthat's starting again, erasing the reflection\nso slowly you'd miss it if you weren't standing here,\nif you hadn't learned to watch what's temporary,\nwhat gives itself away to anything that moves.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000232",
+      "topic": "the smell of oranges in winter",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Dimpled Skin",
+      "poem": "You arrive in brown paper, still cool\nfrom the truck, your waxy hide\nholding the sun of another country.\nWhen I split you with my thumbnail,\nthe spray\u2014citrus and resin\u2014\nbreaks the sealed air of this cold room.\nYour segments gleam like small moons.\nThe white pith bitter under my teeth,\nthe flesh giving way, sweet\nas memory tastes in winter.\nJuice runs down my wrist.\nOutside, the world is silver-grey,\nthe branches stripped and patient.\nBut here, in my palm,\nyou are still summer,\nstill small and whole,\nstill burning with that ancient light\nthat made you worth\nloading onto ships,\nworth the journey,\nworth this moment\nwhen my fingers smell\nof you for hours after,\nwhen I touch my face\nand find you there\u2014\ninsistent, alive,\nabsolutely ordinary,\nabsolutely necessary.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000263",
+      "topic": "an empty theater before rehearsal",
+      "form": "meditative poem with a turn near the end",
+      "title": "Before the Lights",
+      "poem": "The stage holds nothing but its own geometry\u2014\nboards worn to the grain of countless feet,\na single chair abandoned center,\none shoe beneath the wings.\n\nThe seats rise in their patient rows,\neach one a small throne empty of judgment.\nDust motes drift through the work lights,\nand somewhere in the rafters, a rope creaks.\n\nI think of all the speeches memorized here,\nthe tears real and performed, indistinguishable.\nThe silence has weight\u2014not the silence of nothing,\nbut of everything held in suspension,\nwaiting to be said again.\n\nThen I notice: the chair faces the dark,\nnot the seats. And the shoe\u2014\nit points toward the exit.\nMaybe no one is coming back.\nMaybe this is what remains\nwhen the living finally stop pretending\nto live here.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001044",
+      "topic": "a crane lifting glass above the city",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The Crane's Burden",
+      "poem": "The hook takes hold of what the furnace made\u2014\na panel of glass, still warm, that holds the sky\nin its grey surface. Three men guide the sway\nof cables taut as nerves. Below, the city\nbreathes its exhaust, indifferent, while above\nthis rectangle of nothing rises, rises,\nswung by the crane's articulated arm\nlike a thought the builder almost lost,\nnow recovered, placed among the others\nin their grid of light. The glass reflects nothing\nyet contains it all\u2014the clouds that pass,\nthe other buildings' windows looking back.\nFor an instant, at the highest point,\nit catches sun and blinds a thousand eyes\nthat never look up. Then settles\ninto the frame prepared for it, one more\ntransparent brick in the wall between\nwhat's outside and what we've made inside.\nThe crane swings back, its cable slack,\nalready reaching for the next piece.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

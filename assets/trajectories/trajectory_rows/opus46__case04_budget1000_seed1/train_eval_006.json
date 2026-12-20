@@ -1,0 +1,116 @@
+{
+  "run": "opus46__case04_budget1000_seed1",
+  "call_idx": 6,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000969",
+      "topic": "a supermarket aisle during a blackout",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Grid Down",
+      "poem": "The fluorescent hum cuts to nothing.\nMy hand finds the cold case\u2014\nyogurt still breathing its chill,\nmilk in glass bottles sweating.\n\nA woman beside me holds her phone's light\nover the cereal boxes, their cartoon faces\ngone slack without electricity. She reads\nthe nutrition facts like scripture.\n\nThe automatic doors won't budge.\nWe're locked in soft with the bread,\nthe frozen fish in their paper boats,\nthe checkout clerk on her stool\n\ncalling out aisles to nobody\u2014\naisle three still has the good apples,\naisle seven's been picked clean as a bone.\nMy eyes adjust. The skylights are winning.\n\nI reach for oatmeal. The box is real,\nsolid, the only true thing\nin this temporary store, this pause\nbefore the doors remember how to open.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000017",
+      "topic": "a childhood kitchen remembered years later",
+      "form": "short lyric poem",
+      "title": "The Linoleum Pattern",
+      "poem": "My mother's kitchen smelled like the Crisco tin\nshe kept beside the stove, lid always loose.\nI'd trace my finger on that linoleum\u2014\nthe pattern was a flock of birds, or fish,\nsomething that moved in one direction only.\n\nShe'd say the coffee maker gurgled like my father\nleaving for the early shift. I was seven, maybe eight.\nThe radio played something about a man\nwho couldn't go home again. She hummed\nand didn't correct me when I sang the wrong words.\n\nNow I understand that kitchen was already leaving\u2014\nthe rent going up, his hours at the mill cut short.\nBut then it was just the sound of her slippers\non that linoleum, back and forth, back and forth,\nwearing a groove I could feel beneath my fingertips\nthirty years later, pressing my palm to the pattern\nin a showroom, and it was all there again:\nthe gurgle, the hum, her hand on my shoulder\u2014\nnot speaking\u2014just that weight, that presence,\nthat said everything she couldn't say about staying.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_000560",
+      "topic": "snow melting from a statue",
+      "form": "narrative poem in compact stanzas",
+      "title": "The General Thaws",
+      "poem": "Ice crusted his left shoulder where pigeons\nwouldn't land. February had been kind to bronze\u2014\nthe way cold preserves. But March came wet,\nand water found the seams where the sculptor\nhad joined his arm, that raised hand pointing\ntoward the courthouse no one visits anymore.\n\nMy daughter pressed her palm against his boot,\ncame away with slush on her snowsuit.\n\"Why's he crying?\" she asked. I hadn't noticed\nuntil then\u2014the rivulets darkening his cheek,\ncatching light like real tears might, if a man\ncast in 1952 could weep for anything.\n\nWe stood there while the water pooled around\nhis pedestal, naming the grass underneath\nfor the first time in months. A jogger passed,\nheadphones loud. The general's other hand,\nthe one at his side, opened as it melted\u2014\nnot in welcome. In surrender.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000718",
+      "topic": "a vending machine glowing in a motel hallway",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the Woman Who Left Her Earring",
+      "poem": "Dear X,\n\nI found it near the Coke machine on the second floor\u2014\nthat silver hoop, tarnished at the clasp, wedged\nbetween the coin return and a desiccated Cheeto.\nThe machine hums its blue fluorescence at 3 a.m.,\ncasting your absence in a light that makes the hallway\nlook like it's underwater. I keep feeding it quarters\nI don't have, watching the mechanical claw\ndescend toward nothing and close on air.\n\nThe room you left is still booked through Thursday.\nI've counted the water stains on the ceiling: seven.\nThat's how many times you must have lain there\nstaring up, thinking about leaving,\nwhile I slept through it all.\n\nThe vending machine takes my last dollar.\nI punch C-7 but nothing falls.\nI punch it again, and again, waiting for something\nto drop into the metal tray\u2014\neven if it's just the sound of it,\neven if it's just proof something is in there,\nwaiting, waiting.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_001150",
+      "topic": "a piano lesson heard through an apartment wall",
+      "form": "fragmentary modern lyric",
+      "title": "Through the Wall",
+      "poem": "<poem text>\nThe child's thumb catches on middle C again\u2014\nsame wrong note, third time this week.\nI'm learning her mistakes like a language.\nHer mother's voice: \"Slower. Feel the keys.\"\n\nMy coffee's gone cold on the radiator.\nI should work. Instead: the scales ascending,\neach one a small argument with the wood and wire.\nThen a jump\u2014she's trying something new,\nfumbling the interval, backing up.\n\nThere's a music stand scraping. A sigh\nthat could be hers or her mother's.\n\nI think about my own mother's hands,\nhow she played only when drunk,\nhow I never learned a thing.\n\nNow the piece again, start to finish,\nand this time\u2014almost. Almost clean,\nexcept the last chord drops an octave\nand rings there, clarifying nothing,\njust holding the air between us\nlike a question asked to the wrong person.\n\n</poem text>",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001086",
+      "topic": "a wedding ring found in a swimming pool filter",
+      "form": "imagist poem focused on concrete details",
+      "title": "The Filter",
+      "poem": "Gold caught in the mesh\u2014\na thin band, size seven,\ninitials blurred by chlorine.\n\nThe maintenance man holds it\nunder the pump's spray,\nwatches debris scatter:\nhair, a child's bandage,\nsomeone's lost earring backing.\n\nHe sets it on the concrete lip\nwhere the sun finds it,\nthat small weight\namong the scattered toys,\nthe crusted sunscreen bottles.\n\nBy noon, a woman arrives,\ndamp hair, no tan line\non her ring finger.\nShe doesn't ask questions.\nHe hands her the band\u2014\nstill warm from the deck\u2014\nand goes back to skimming\nthe deep end.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_001047",
+      "topic": "a crane lifting glass above the city",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Operator",
+      "poem": "I've lifted Baccarat chandeliers into penthouses,\nmirrored walls that cost more than my truck,\nand today\u2014a skylight. Forty sheets of tempered glass,\neach one worth what I make in a month.\nThe wind's picking up from the Hudson, and I'm reading\nthe load like a cardiogram: thirteen tons suspended\nin cables the thickness of my thumb. The foreman's\nscreaming in my ear about the Midtown deadline,\nbut I've learned to hear through static, to feel\nthe weight's center in my shoulders, my spine.\nGlass doesn't forgive mistakes. It shatters loud\nwhere everyone can hear it\u2014I've seen men fired\nfor less. Below me, construction workers stop\nmid-cigarette to watch. I ease the hook through\nthe rigging, steady as a surgical hand.\nThe glass catches the afternoon sun and throws\ndiamonds across the building's steel face.\nFor a moment\u2014maybe two\u2014\nit's the most beautiful thing this city makes.\nThen it's gone, swallowed into the thirty-fourth floor.\nI bring the crane back empty,\nand nobody remembers what they were looking at.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_001106",
+      "topic": "a language class practicing apologies",
+      "form": "elegy without overt sentimentality",
+      "title": "Conjugating Regret",
+      "poem": "We sat in rows, fluorescent light catching\nthe dust we stirred by shifting. Mrs. Chen\nwrote on the board: Lo siento. Je m'excuse.\nThe chalk smell mixed with someone's\nenergy drink, that metallic sweetness.\n\nShe made us say it aloud, each one,\nand I watched Marcus stumble through Spanish,\nhis jaw tight, practicing the word\nfor something he'd never do\u2014\napologize to the girl he'd ignored\nsince September, since whatever happened\nat the homecoming afterparty.\n\nThe grammar was simple enough.\nSubject plus verb plus direct object.\nBut when we got to the nuance section,\nthe conditional perfect tense that means\nI would have done differently,\nthree students put their heads down.\n\nOne girl kept erasing her worksheet,\nthe pink crumbs gathering like evidence.\nMrs. Chen let us leave early.\nIn the hallway, Marcus held the door\nfor no one in particular, the gesture\ndissolving into the noise of lockers,\nthe indifference of passing bodies.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000503",
+      "topic": "a notebook left on a bus",
+      "form": "meditative poem with a turn near the end",
+      "title": "Left on the 6:47 to Union Station",
+      "poem": "The spiral binding digs into my palm as I board,\nand I forget it in the overhead rack between\na Target bag and someone's rolled newspaper.\nThree stops later\u2014I'm reading Vasquez's email\nabout the Peterson account, and it's gone.\n\nAll winter I'd filled those pages: the dream\nwhere my mother's kitchen had a second door,\nthe exact shade of blue the pharmacist wore,\ncalculations that didn't add up. On page 47,\nI'd written *he knows.* I still don't know what.\n\nI imagine it found by a woman my age\nwho stops at the torn page, recognizes\nthe handwriting of someone who doesn't sleep well.\nMaybe she reads the grocery lists, the sketches\nof my hands trying to remember how to rest.\n\nOr it's garbage now, pulped at the transfer station.\nEither way, someone else has my winters\u2014\nthe small confessions, the arithmetic of regret.\nI open my bag at my desk, pull out a fresh one,\nand the first line I write is: *I was careless.*",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000483",
+      "topic": "a greenhouse in late autumn",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "November Glass",
+      "poem": "The tomato vines have gone to wire and rust.\nWhat fruit remains hangs small as fists, unsweet\u2014\nI'm sixty-three and picking anyway,\ndropping them in a colander my mother\nleft me in 1989. The glass panels sweat\ncondensation that drips like a leak\nI've never fixed. Three panes need recaulking.\nI know this. I drive past the hardware store twice a week.\n\nOutside, the maples have stripped down to bone.\nThe thermometer reads forty-two at noon.\nI could let this place go dormant, sensible,\nbut instead I'm here misting the last basil,\ncoaxing the cilantro through its final weeks,\nmy breath fogging the glass I wipe with my sleeve\u2014\nthe same motion my mother used,\nthe same greenhouse, the same dying garden,\nand me, still waiting for something to thrive.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "run": "opus46__case03_budget1000_seed1",
+  "call_idx": 2,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000779",
+      "topic": "a ferry horn in dense fog",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What Calls Through the Grey",
+      "poem": "The horn splits fog like an axe through felt.\nThe horn again, deeper, a giant's cough.\nThe horn and the ferry doesn't move, or moves so slowly\nthe wake forgets itself.\nThe horn bleats\u2014small, almost apologetic\u2014from something unseen.\nThe horn becomes the only solid thing:\na bronze fist punching wet air.\nThe horn again. And again. Each blast\nswallows the one before it.\nThe passengers grip wet rails, lean toward nothing.\nThe horn is a throat clearing\nbefore it swallows us whole.\nThe horn, that relentless mouth,\ncalling to other horns that answer,\ncalling to rocks that don't answer,\ncalling to the drowned\nwho've finally learned to listen.\nThe horn. The horn.\nThe horn until it becomes the fog itself,\nuntil we can't remember\nif the ferry carries us through it\nor if we're being digested,\nslowly, note by note.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000834",
+      "topic": "a burned cookbook in a rented room",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "What the Smoke Remembered",
+      "poem": "The spine curves like a hand mid-gesture,\npages brittle-dark as beetles' wings.\nGrease-stains bloom where recipes once breathed\u2014\nbeef bourguignon, coq au vin, the careful French\nthat someone's mother learned to love.\nMargin notes in fountain pen still readable:\n*too salt*, *he preferred it this way*,\na ghost's grocery list in fading blue.\n\nThe landlord won't ask. The rented walls\nhave swallowed stranger sorrows. Here,\namid the scent of char and stale defeat,\nthe book's last chapter reads in ash\u2014\nhow heat unmakes what hands have cherished,\nhow loss arrives on ordinary Tuesday afternoons\nin a kitchen that was never quite your own,\nburning what you'd promised to keep alive.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000742",
+      "topic": "a scarecrow after harvest",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Ragged Sentinel",
+      "poem": "O tattered king of the harvested field,\nyour button eyes witnessing nothing, everything\u2014\nstraw-stuffed sovereign slouching on your cross,\none arm raised as if caught mid-applause\nfor the combines that have gnawed your kingdom bare.\n\nYour flannel shirt, unbuttoned to the ribs,\nflaps a worn semaphore to crows\nwho long ago learned you were merely\na scarlet lie, a fable told in fabric.\n\nYet here you stand, still reaching,\nyour burlap face the color of old teeth,\nwhile the field browns into stubble,\nand your straw-filled fingers point at nothing\nbut sky\u2014that useless, infinite blue.\n\nYou are the joke that stayed too long,\nthe punchline nobody laughs at anymore,\nbeautiful in your obsolescence,\na monument to something we've already forgotten,\nswaying slightly in the wind like a man\nlearning, very slowly, how to dance alone.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000147",
+      "topic": "a satellite burning up over the ocean",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Last Transmission",
+      "poem": "I am the eye that blinked too long,\nthe aluminum prayer nobody prayed,\ntumbling through troposphere like a drunk god\nlearning gravity's true name.\n\nMy circuits sing\u2014one final aria\u2014\nas friction writes me in fire across the dark.\nBelow, the Atlantic yawns,\nindifferent as a sleeping mouth.\n\nI was built to see forever,\nto count clouds and missiles and the small sins of nations.\nNow I am being unmade by air itself,\neach molecule a tiny fist.\n\nThe ocean doesn't know I'm coming.\nIt will swallow my burning without ceremony,\nmy steel bones hissing into salt,\nand somewhere a technician will check a box:\n*Mission Status: Complete.*\n\nThey named me after a god,\nbut gods don't fall this way\u2014\nwith such geometry,\nsuch terrible math,\nsuch a beautiful, useless scream.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000082",
+      "topic": "an old dog dreaming beside a stove",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Warmth That Holds Him",
+      "poem": "O heat-keeper, iron lung of winter,\nyour belly glows like a coal-bed\nwhere his graying muzzle finds\nthe exact angle of forgetting.\n\nHis paws twitch\u2014rabbits again,\nthe ones that lived in his legs\nbefore arthritis made marble of his joints.\nYou ask nothing of these phantom chases,\nthis old engine running on fumes and dream.\n\nYour black mouth breathes its warmth\ninto the creases of his fur,\neach exhale a small mercy,\nand he settles deeper into the tiles,\nhis ribs the bellows of some vast, slowing thing.\n\nSometimes his tail thumps\u2014once, twice\u2014\nas though remembering its own fire,\nand you receive this small gesture\nthe way you receive the kindling,\nwithout judgment, without measure.\n\nO stove: modest oracle,\nyou ask only to be fed\nand in return you give him back\nwhat the world has taken\u2014\na reason to stay warm,\na reason to stay.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "run": "haiku45__case03_budget1000_seed0",
+  "call_idx": 6,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001196",
+      "topic": "a library book returned with sand in its pages",
+      "form": "elegy without overt sentimentality",
+      "title": "The Returned Volume",
+      "poem": "The librarian's fingers pause at page 187,\nwhere a reader's beach day has settled\u2014\ngranules catching the fluorescent light\nlike the book itself has been made of salt.\nShe does not brush them into the waste bin\nwith the efficiency of practice. Instead,\nshe holds the spine angled, watches\nhow the sand collects in the gutter,\nhow some grains have worked themselves\nbetween letters, lodged in the serif\nof a word about winter, about cold.\n\nThe due date slip shows no apology,\nno note explaining the transgression.\nJust the card stamped in its box,\nreturned three days late. She thinks\nof the person who read here\u2014\nunder an umbrella, maybe,\nor recklessly in the salt wind\u2014\nhow they must have wanted this story\nmore than they wanted to keep it pristine.\n\nShe catalogs the damage: binding intact,\npages brittle but readable. Makes no mark\nagainst their record. The book goes back\nto its shelf, its small desert interior,\nready for the next person who needs\nwhat someone else has already touched,\nalready carried into the brightness,\nalready brought back changed.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000374",
+      "topic": "a mountain road blocked by fog",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What the Road Refuses",
+      "poem": "The fog arrives with the smell of wet stone.\nThe fog arrives and the mile markers vanish.\nThe fog arrives and the guardrail becomes a rumor.\nThe fog arrives and the headlights eat themselves.\nThe fog arrives and the center line forgets its purpose.\nThe fog arrives and the switchback ahead could be anything\u2014\na cliff, a meadow, a repeating wall of granite.\nThe fog arrives and the engine sounds wrong, too loud, a shout in a theater.\nThe fog arrives and you think of the woman who told you to turn back three towns ago.\nThe fog arrives and your hands grip the wheel at ten and two like a prayer you don't believe.\nThe fog arrives and it brings the sound of a truck somewhere, invisible, descending.\nThe fog arrives and it brings the memory of your daughter asking if mountains ever move.\nThe fog arrives and you ease your foot from the gas.\nThe fog arrives and the road beneath you is still there\u2014you know this, you must know this\u2014\nbut it feels like driving into the lung of something vast and breathing.\nThe fog arrives and you are smaller than you have ever been.\nThe fog arrives and it will not lift until it is finished with you.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000275",
+      "topic": "a river under an abandoned bridge",
+      "form": "narrative poem in compact stanzas",
+      "title": "What the Pilings Know",
+      "poem": "The river slides beneath the bridge's ribcage,\neach stone pier a vertebra worn smooth.\nNo one crosses here\u2014the deck has rotted\nto a mouth of splinters, one plank\nstill tilted at a question.\n\nThe water remembers cart wheels,\nboot heels, the exact weight\nof a child's last step before 1987.\nNow it only moves itself,\nturning sediment in slow spirals,\npracticing the same argument with granite\nit's been having for sixty years.\n\nA beer can catches in the roots\nthat dangle from the bank like hair.\nThe bridge doesn't fall anymore\u2014\nit already has. What remains\nis just the skeleton agreeing\nwith the current's patient logic:\n\nwe were never built to last,\nonly to stand while something passes through.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000420",
+      "topic": "the moon over a laundromat",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "Bleach and Lunar Pulls",
+      "poem": "The moon hung over Suds & Spin\nlike a quarter someone forgot,\nfluorescent tubes humming their digital hymn\nwhile she fed bills to the slots.\n\nA man in the corner folded nothing\u2014\njust creases, muscle memory working\nthe way his hands knew cloth,\nknew order. The dryer's heat rose up,\nstealing his attention like something\nthat mattered once.\n\nThrough the window, the moon\nkept its distance, kept its light cheap,\nthe kind that made the parking lot\nlook like something that would wash away.\n\nShe thought of her mother's hands\nin warm water, the way soap turned\nher knuckles white, the way she never\nlooked at the sky through that window,\nnever looked up at all.\n\nThe spin cycle screamed.\nThe moon didn't flinch.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000523",
+      "topic": "a kitchen light seen from the street",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the One Who Dimmed It",
+      "poem": "Dear absent one,\n\nI stood on the corner again, shoes wet from the crossing,\nand watched your kitchen window glow that particular yellow\u2014\nnot the white that burns at noon, but something softer,\nsomething that remembers butter and the inside of cream.\n\nSomeone is there. Not you. Their shadow passes twice,\na hand reaching toward the upper shelf where you kept\nthe good glasses no one drank from.\n\nI thought about the nights you'd leave that light on\nknowing I'd walk past, knowing I'd stand here\nlike a dog at a fence, like a man trying to read\ntomorrow in yesterday's window.\n\nNow it dims. Now it brightens. Now someone else\nunderstands the switch, the angle, what spills\nacross the counter at this hour.\n\nI should stop coming. The street runs both directions.\nBut here I am again, collar turned up against nothing,\nwatching moths throw themselves at your brightness\nlike I do, like I do.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000121",
+      "topic": "a farmer listening to distant thunder",
+      "form": "free verse with crisp line breaks",
+      "title": "The Barn Knows First",
+      "poem": "He stops the plow mid-furrow,\none hand on the moldboard still warm\nfrom the morning's work.\n\nThe sound arrives before sight\u2014\na low percussion that travels\nthrough the soles of his boots,\nthrough the packed earth of forty years.\n\nThe sky hasn't changed.\nThe light is still the color of old brass.\n\nBut the swallows have already turned,\ntheir bodies writing something in the air\nhe learned to read before language.\n\nHe counts the seconds between rumble and nothing,\nthe way his father taught him,\nthe way the fields teach everything\nif you're patient enough to stand still.\n\nThe storm is miles off yet,\nbuilding its dark shoulders\nover the ridge where the county road bends.\n\nHe releases the plow.\nThe horse shifts, ears forward.\n\nEven the insects have gone quiet,\nas if the earth itself has taken a breath\nand is holding it,\nwaiting to see if it will be a gentle storm\nor one that strips the new corn down to stalks.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000671",
+      "topic": "a city bus crossing a bridge at sunrise",
+      "form": "elegy without overt sentimentality",
+      "title": "The 6:47 AM Over the Trestle",
+      "poem": "The bus groans onto the bridge where pigeons\nscatter from the rust-eaten girders.\nWindows fogged with breath and coffee steam,\nthe driver's hands are swollen from forty years\nof turning this wheel at this hour.\n\nBelow, the river takes its dark instructions.\nA jogger pauses mid-stride, watching the bus\ncross like some heavy thing learning to fly.\n\nInside, a woman folds her son's school lunch\ninto its plastic container for the last time\u2014\nhe's moving away, she's moving nowhere.\nThe fluorescent strips buzz their pale complaint.\n\nThe sun doesn't arrive gracefully.\nIt splits the sky into wounded reds,\nilluminates the seats' worn velveteen,\nthe gum stuck beneath them,\nthe lost MetroCard wedged in a crack.\n\nThe bridge accepts the bus the way stone accepts\nanything that must pass over it.\nNo ceremony. No witness worth keeping.\n\nOnly the driver noticing\nin his mirror how the light catches\nthe small cross hanging from his rearview,\nand the way it casts, for these few seconds,\na shadow shaped almost like forgiveness.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000587",
+      "topic": "a fisherman mending a net at dawn",
+      "form": "short lyric poem",
+      "title": "Net Work",
+      "poem": "The mesh holds its slack geometry,\neach knot a small fist unclenching.\nHis fingers know the work without\nlooking\u2014the needle threading,\nthe fibers rough as his calluses.\n\nSalt has crystallized in the weave.\nA gull screams past the pier posts.\n\nHe ties off, cuts the twine with teeth.\nThe net spreads like a map\nof yesterday's failures: three clean holes\nwhere something sharp insisted.\n\nThe sky pales behind him.\nHe gathers the repaired weight,\nfeels it settle against his chest\u2014\nfamiliar burden, familiar way\nthe body learns to carry what sustains it.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000502",
+      "topic": "a notebook left on a bus",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Spiral Notebook Abandoned on the 6:47 AM",
+      "poem": "You with your bent spine, coffee-stained cover,\npages dog-eared like a laborer's hands.\nSomeone's grocery list in blue ballpoint,\nanother's phone number crossed out three times.\nA child's drawing: crooked house, sun with spikes.\nThen nothing for seven pages\u2014blank as a held breath.\nYou've ridden this route longer than any passenger,\nwedged between seats, absorbing the warm applause\nof a thousand commutes. Your wire spiral\nhas caught the lint of winter coats.\nYour margins hold doodles: spirals, eyes, a name\nwritten until the letters became abstract.\nWhat small explosions of thought happened here,\nerased or left unfinished? You rest now\nagainst the vinyl seat, your last page still open,\nwaiting for fingers that won't come back.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001074",
+      "topic": "a taxidermy deer in a roadside diner",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The Buck at Mel's",
+      "poem": "The mounted head above the register\ncatches grease-light from the flattop grill.\nGlass eyes fixed on the coffee station\nwhere a waitress tops a cup, steam rising\npast the left antler, past the felt-lined\nleather ears no sound will enter now.\nHis neck, a pedestal of varnished wood,\nsits level with the pie case\u2014cherry,\npecan, coconut cream behind their plastic domes.\nA crack runs down the left side of his face,\nhairline fracture in the taxidermist's work,\nthe kind that shows when the afternoon sun\nangles through the western windows.\nSeventeen years, maybe eighteen, and still\nhe watches truckers order eggs over easy,\nwatches couples sit in silence, sees\nthe child's hand reach up but never touch,\nthe mother's quick correction. His nostrils,\nflared forever in a pose of alertness,\ncatch no scent of bacon, burnt toast,\nthe ammonia stench of the bathroom.\nJust the same still air. The same lid-less stare.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000713",
+      "topic": "a vending machine glowing in a motel hallway",
+      "form": "meditative poem with a turn near the end",
+      "title": "Fluorescent Mercy",
+      "poem": "The machine hums its one note at 3 a.m.\u2014\na frequency that lives in the molars,\nsteady as a second heartbeat\nin the green-carpeted corridor.\n\nBehind glass, the rows glow:\nsalt-bright bags of chips, their surfaces\ncatching light like small mirrors,\nchocolate bars stacked in their slots\nlike ammunition, orderly, waiting.\n\nA woman in a terrycloth robe\nstands before it, her face\nthe blue-white color of the LED display.\nShe reads each price without touching.\n\nThe machine doesn't judge\nthe tremor in her hand, the way\nher lips count\u2014not words, but numbers.\nIt takes what she feeds it: coins\nwarm from a bathrobe pocket.\n\nShe presses C-7.\nNothing falls.\n\nShe presses again.\nStill nothing.\n\nThen she looks at the spiral mechanism,\nat the gear that refused to turn,\nand something in her expression shifts\u2014\nnot disappointment, but recognition,\nas if the machine had shown her\nexactly what she needed to see.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000403",
+      "topic": "a radio playing in another apartment",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Through the Wall",
+      "poem": "Dear\u2014\n\nYour radio bleeds through mine again, that midnight jazz station\nyou must have left playing before you moved out.\nThe trumpet player hits a note that cracks like ice\nand I don't reach to change the dial. Instead I listen\nto how the bass line walks through our shared wall,\nhow the vocalist's voice\u2014rough, cigarette-worn\u2014\nfills the space between your kitchen and mine.\n\nI imagine you in that other apartment now,\nin rooms I've never seen, turning pages of a life\nI'm not written into. But here, at 2 a.m.,\nyour abandoned radio speaks what you won't:\na language of blue notes and missed time,\nthe drummer's brushes soft as an apology\nagainst the snare.\n\nThe signal will fade when dawn comes,\nor when someone finally unplugs it.\nBut tonight I let the music stay,\nthis ghost of your negligence,\nthis proof you were ever here at all.\n\n\u2014Me",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000007",
+      "topic": "a train station after midnight",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Ticket Machine",
+      "poem": "You stand in the fluorescent hum, your plastic face\nscratched by ten thousand fingers,\na monolith of small mercies at 2 a.m.\n\nYour screen flickers like a pilot light,\nnumbers climbing toward destinations\nno one's boarding for. The slot\nwhere bills enter and exit,\nworn smooth as river stone.\n\nI've watched you swallow\ncrumpled twenties, spit out\nthe white rectangles that mean\n*permission to leave*.\n\nYour buttons\u2014\nsome stiff with disuse, some loose\nas baby teeth\u2014still answer\nevery exhausted touch. There's a beauty\nin your indifference, the way\nyou process each transaction\nwithout judgment: the student,\nthe insomniac, the man\ncarrying everything he owns.\n\nAt this hour you're a small god,\ndispensing passage into darkness,\nasking nothing but the exact amount.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000678",
+      "topic": "an aquarium after the visitors leave",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "After Hours",
+      "poem": "The fluorescent hum settles into the walls.\nA child's handprint fades from the glass\u2014\noils cooling, evaporating like breath.\nIn the corner tank, the seahorse hangs\nmotionless, its tail a dried question mark\nno one thought to ask. The angelfish\ncircles the same two feet of water,\nits mouth opening and closing\non the nothing it was fed at two o'clock.\n\nOutside, the city throws its evening weight around.\nInside, the filtered water moves itself\u2014\nmechanical, patient, the only conversation left.\nA plastic castle sits tilted on its side.\nAlgae blooms green at the tank's dark edge,\ngrowing toward no one's eyes,\ngrowing because it must, because the light\nstays on and the water stays warm\nand there is no difference between\na room full of watchers and a room\nwhere the watched finally forget\nthey were ever watched at all.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000624",
+      "topic": "a pharmacy receipt used as a bookmark",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Paper Marker",
+      "poem": "The receipt creases where fingers bent it,\nthermal ink fading to ghost-script\u2014\nibuprofen, antacid, the date stamped\nin numbers already half-erased.\n\nTucked between pages of a borrowed book,\nit holds the place where the protagonist\ndiscovers her mother's letters,\nand the pharmacy slip becomes a witness,\npressed flat against the exact moment\nbefore she knew.\n\nThe barcode, meaningless as a heartbeat\nrecorded and filed away,\nmarks the spine's soft spine.\nEach time the book opens,\nthe receipt exhales its chemical smell\u2014\nthat fluorescent-store air,\nfluorescent-aisle loneliness.\n\nNothing noble about it:\na scrap of commerce doing accidental work,\nkeeping vigil over sad chapters,\nover the part where hope breaks\ninto smaller, manageable doses.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

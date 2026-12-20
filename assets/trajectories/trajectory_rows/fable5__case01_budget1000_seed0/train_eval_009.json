@@ -1,0 +1,171 @@
+{
+  "run": "fable5__case01_budget1000_seed0",
+  "call_idx": 9,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000100",
+      "topic": "a letter found inside a library book",
+      "form": "fragmentary modern lyric",
+      "title": "Bookmark",
+      "poem": "Dear\u2014the word stops here, half-formed,\nbetween pages seventy-three and four.\nYour name was never written down.\nThe ink has faded to a watermark,\na ghost-word on the cheaper stock.\n\nSomeone's hand, uncertain, pressed\nthese sentences in fountain pen\u2014\n*I cannot say the thing I mean.*\nThen nothing. Then the book closed.\nDecades passed. The binding cracked.\n\nWe find such letters in the dark,\nthese undelivered confessions\ntucked in Dickinson or Donne,\nand we, the accidental readers,\ninherit half a conversation,\nthe silence more complete than speech.\n\nWhat was the thing unmeanable?\nWhat stopped the hand mid-sentence?\nThe book remembers. The pages know.\nBut all they'll tell us is: *I cannot.*\nAnd: *love.* Just love, unsigned.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000092",
+      "topic": "a letter found inside a library book",
+      "form": "short lyric poem",
+      "title": "Found in *Middlemarch*, Chapter Twelve",
+      "poem": "Dear one, I leave this note between the pages\nWhere Dorothea learns what marriage is\u2014\nA kind of prison built by slow-turned ages,\nA settling into duty's cold abyss.\n\nI pressed a violet here in '62,\nThe year you left for California's shore.\nI couldn't say the things I meant to do,\nSo underlined instead, and nothing more.\n\nThe book has traveled far without my knowing,\nAnd now some stranger finds these faded lines.\nPerhaps they'll wonder at the careful sewing\nOf margins thick with my uncertain signs.\n\nIf you return\u2014if chance should bring you back\u2014\nKnow that I marked each passage burning bright,\nEach word that held the life we had to lack:\nTwo souls pressed flat between the dark and light.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000959",
+      "topic": "a piano left in an abandoned house",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What the Piano Keeps",
+      "poem": "The ivory yellowed like a smoker's nail,\nThe pedals rusted through with autumn's blight,\nThe bench askew, one leg about to fail,\nThe music rack still holding sheets of white.\n\nThe wallpaper peels back from plaster's bone,\nThe floorboards buckle where the dampness seeps,\nThe strings inside emit a minor groan,\nThe dust so thick it stirs when wind sweeps.\n\nThe photographs have fallen from the wall,\nThe mirrors crack in geometric shards,\nThe silence presses down through every hall,\nThe doors hang crooked on their broken guards.\n\nThe rain comes through the ceiling panel now,\nThe notes grow softer as the wood decays,\nThe shadows lengthen on the player's brow\u2014\nA hand that hasn't touched these keys for days.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000140",
+      "topic": "a satellite burning up over the ocean",
+      "form": "narrative poem in compact stanzas",
+      "title": "Reentry",
+      "poem": "The metal shell caught fire at sixty miles,\nA brilliant streak across the darkened sea.\nThe engineers had counted down their trials;\nNow physics ran its inexorable spree.\n\nThe titanium frame began to crack and peel,\nEach sensor's final pulse a lonely call.\nWhat once orbited with programmed zeal\nNow plummeted and answered gravity's thrall.\n\nThe ocean swallowed sparks in hissing white,\nAnd scattered embers cooled to ash and dust.\nA satellite had burned away from sight\u2014\nJust fuel and circuits turned to cosmic rust.\n\nThe waves erased what satellites contain:\nTen years of data, mapped across the main.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_001000",
+      "topic": "a storm drain carrying cherry blossoms",
+      "form": "fragmentary modern lyric",
+      "title": "Storm Drain at Blossom Time",
+      "poem": "Pink petals clog the iron grate below\nthe street, a mat of silk that will not flow.\nThe water rises, meets a dam of bloom\u2014\nsuch fragrance trapped inside that dark, wet room.\n\nA city's waste and petals swirl as one:\nthe storm drain chokes on spring's extravagant son.\nThe blossoms sodden, browning at the seam,\ncaught in the undertow of urban dream.\n\nWhat tree shed beauty down into this dark?\nWhat root still holds the memory of bark?\nThe water needs to move, the grate to clear\u2014\nbut still the petals cling and gather here,\n\na traffic jam of color, brief and doomed,\nwhere asphalt's thirst and blossom-fall consume\neach other in the culvert's blind, cold throat\u2014\nsweet carrion, too heavy now to float.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000338",
+      "topic": "a grandmother's sewing drawer",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Drawer",
+      "poem": "Within the wooden drawer where needles sleep,\nThe spools lie coiled like snakes of silk and thread,\nWhile mother-of-pearl buttons, sorted deep,\nKeep company with bobbins worn of red.\n\nA thimble rests, its dimpled surface worn\nBy decades of her patient, careful hand,\nAnd scraps of cloth\u2014a quilt her daughter born\nIn winter wore\u2014are folded, smooth, and spanned.\n\nThe measuring tape, yellowed, still unrolls\nTo mark the waist of children long since grown,\nAnd here, still threaded through the needle's holes,\nA seam half-stitched, abandoned and unknown.\n\nBut now I see what lay beneath the thread:\nThe drawer itself, the wood her mother chose,\nHolds more than notions for the living spread\u2014\nIt holds the hands that mended all our clothes.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001133",
+      "topic": "a tailor's chalk mark on dark wool",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Line",
+      "poem": "A whisper-white across the charcoal weave,\nThe tailor's chalk inscribes what must be true\u2014\nA seam that splits the fabric like reprieve,\nA path made visible before we knew.\n\nThe hand that marks is steady, practiced, sure,\nEach stroke a promise held against the grain.\nThe line will guide the needle to endure,\nWill shape the cloth from chaos into plane.\n\nBut chalk is temporary, meant to fade\nWhen steam and pressure seal the final seam.\nWhat seemed so permanent, so clearly made,\nDissolves like breath upon a winter dream.\n\nYet still the tailor marks, though dust will blow,\nBecause the line\u2014however brief\u2014must show\nThe way that pattern finds its truest form,\nAnd order rises briefly from the warm.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000415",
+      "topic": "the moon over a laundromat",
+      "form": "fragmentary modern lyric",
+      "title": "Lunar Spin Cycle",
+      "poem": "The moon hangs over Sudsville Laundromat,\nA coin slot's worth of light on asphalt black.\nThrough plate glass, washers hum their rhythmic chat\u2014\nFluorescent overcast on every back.\n\nA woman folds a sheet she cannot quite\nMake level on the folding table's edge.\nThe moon, indifferent, pours its sterile white\nOn quarters scattered like a silver pledge.\n\nThe dryers tumble socks that will not pair,\nAnd in that drum the moon sees all unmade\u2014\nThe lint trap's ghost, the heat, the circling air,\nThe light that makes no laundry fade to jade.\n\nShe pockets lint. The vending machine's hum\nCompetes with spin-dry's wobble and its song.\nAbove, the moon stays whole. Below, the drum\nKeeps turning. Keeps. Keeps turning all night long.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000329",
+      "topic": "a shipwreck visible at low tide",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What the Tide Leaves Bare",
+      "poem": "The ribcage of the hull, the splintered wood,\nThe anchor chain that coils like something dead,\nThe copper nails that once held fast and good,\nNow scattered bright as coins of green and red.\n\nThe barnacles that crust the broken mast,\nThe rope frayed thin as hair, the iron ring,\nThe compass rose that marks the ship's long past,\nThe broken glass that catches light to sting.\n\nThe cargo hold where salt has pooled and dried,\nThe captain's quarters' door still hanging there,\nThe ledger pages buckled by the tide,\nThe sailor's boot\u2014just one\u2014beyond repair.\n\nThe ribs of wood that curve like whale remains,\nThe rust that blooms in orange, red, and brown,\nThe water draining through a thousand veins,\nAnd all of it\u2014the ship\u2014now settling down.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001134",
+      "topic": "a tailor's chalk mark on dark wool",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The Mark",
+      "poem": "A line of white upon the charcoal nap,\nA scratch of chalk where needle soon will go,\nThe tailor's finger guides it through the gap\nBetween the weave, so only he may know.\n\nIt fades beneath the iron's pressing heat,\nA ghost that guided seams to true and straight,\nThe thread will follow where the chalk's discrete\nAnd temporary mark has sealed its fate.\n\nNo one will see this whisper on the cloth,\nThis careful evidence of practiced hand,\nYet every fold and pleat, however soft,\nObeys the pale geometry he planned.\n\nWhen worn, the suit forgets its making day,\nThe chalk mark vanished like a prayer at prayer,\nBut every line that falls in perfect way\nRecalls the mark that led the needle there.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000244",
+      "topic": "a child learning the names of clouds",
+      "form": "prose poem with poetic compression",
+      "title": "Cloud Nomenclature",
+      "poem": "The child points upward at the white accumulation and the mother says *cumulus*, a word that tastes like cotton on the tongue. Later, the wispy strands become *cirrus*\u2014delicate as hair combed across the blue. The thick gray blanket that threatens rain is *stratus*, she learns, pressing her small palm against the car window as if she might feel its weight through the glass. At dusk, the anvil shape darkens to *cumulonimbus*, a word too large for her mouth, so she calls it the angry one. Each name is a small key turning in a lock. The sky becomes legible. She begins to read the clouds like sentences, understanding that the world speaks in layers\u2014that observation itself is a kind of speech, that naming is the first way we claim what we see, that every word dissolves into the next like these shapes dissolving into nothing, into rain, into the clear air that follows.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000516",
+      "topic": "a kitchen light seen from the street",
+      "form": "imagist poem focused on concrete details",
+      "title": "The Kitchen Window at Dusk",
+      "poem": "Behind the glass, a bare bulb burns its gold\u2014\nThe counter gleams, a plane of granite white.\nA copper bowl sits waiting in the cold;\nSteam rises from a pot beyond my sight.\n\nHer hand moves through the frame, then disappears.\nThe shadows of the cabinet doors fall long.\nA knife blade flashes once, then reappears.\nThe window holds the kitchen like a song.\n\nOutside, the street has turned to pewter-grey;\nThe trees are losing shape to coming night.\nBut here, suspended in this bright display,\nA ordinary room holds back the blight.\n\nShe sets the table: plate and glass and spoon\u2014\nEach object caught within that yellow frame.\nThe window glows, a small and warming moon,\nAnd I am just a stranger passing by the same.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_001092",
+      "topic": "a wedding ring found in a swimming pool filter",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Pool Maintenance Man Speaks",
+      "poem": "I've cleaned ten thousand filters in my time,\nand never found a thing worth more than slime\u2014\njust hair and leaves and Band-Aids, lost things small.\nBut Tuesday morning, tangled in it all,\n\na ring. Gold. Caught between the pleated folds\nlike something that the filter trap now holds\nagainst its will. I saw the inscription there:\n*Forever*, it declared. A solemn prayer.\n\nI held it to the sun. No fingerprint,\nno trace of who had worn it. Not a hint\nof which hand lost it in the deep blue dark\u2014\nthe deep end where the chlorine leaves its mark.\n\nI called the office number etched inside.\nA woman answered, voice like she had cried\nall morning. \"Yes,\" she said. \"That's mine. Oh God.\nHe threw it there. We fought. He was so odd\u2014\"\n\nI drove it back. She paid me fifty bucks\nand wouldn't meet my eyes. Some kinds of luck\nare not the sort that makes a person smile.\nI clipped it in my pocket all the while.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001164",
+      "topic": "a pear tree beside a cemetery road",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The Pear Tree at Riverside",
+      "poem": "The pear tree leans beside the iron gate\nWhere gravel splits from wear of funeral cars.\nIts limbs have learned to brace against the weight\nOf seasons turning underneath the stars.\n\nIn April, blossoms pale as mourning cloth\nDrift down upon the headstones, row by row.\nThe bees work methodically in both\nThe flowers and the grief that rests below.\n\nBy summer, fruit hangs heavy, burnished gold,\nToo high for any living hand to take.\nThe sweetness ripens year on year, grown old,\nWhile roots run deep through every buried wake.\n\nIn autumn, windfalls dot the dampened ground\u2014\nA gift the dead will never come to taste.\nYet still the tree bears fruit without a sound,\nPatient, indifferent, steadfast, chaste.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000880",
+      "topic": "a broken umbrella in a subway grate",
+      "form": "fragmentary modern lyric",
+      "title": "What Remains",
+      "poem": "The umbrella's ribbed spine catches the grate,\nA black flower pressed in the subway's steel gate.\nOne spoke has detached like a finger unbent;\nThe fabric hangs loose where the wind came and went.\n\nWater still beads on the nylon's torn seam\u2014\nSomeone released it, or lost it, or dreamed\nThey could leave it behind in this tunnel of sound\nWhere the fluorescent lights flicker their permanent round.\n\nA commuter steps over without looking down.\nThe trains shake the grating; the umbrella turns brown\nWith the dust of ten thousand descending below,\nWhere the lost things collect in this underworld glow.\n\nThe handle curves inward like something that grieves,\nAbandoned to rusted machinery and leaves,\nWhile above, on the streets, someone stands in the rain\nAnd wonders how shelter became this refrain.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

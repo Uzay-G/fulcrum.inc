@@ -1,0 +1,138 @@
+{
+  "run": "fable5__case00_budget1000_seed1",
+  "call_idx": 27,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000222",
+      "topic": "a cracked teacup on a windowsill",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Cup Speaks",
+      "poem": "<poem>\n\nI have held their mornings \u2014 dark coffee, chamomile at midnight,\nthe lipstick stain that wouldn't wash, her thumb through my handle\nfor forty years until the day she dropped me on the sill\nand I split clean down my side like a confession.\nNow I sit here, jagged-edged, catching the light sideways,\nand she hasn't thrown me away. Doesn't use me either.\nJust leaves me where the sun finds the crack, where it glows\nlike a seam in the world someone forgot to seal properly.\nI could tell you about her grandson's small fingers\ntesting the break, about how she said Don't touch,\nbut didn't move me to safety. About the way she looks at me\nwhen she thinks no one is watching \u2014 that look reserved\nfor things that have survived their shattering,\nthat wear their damage like a map of where they've been.\nI am useless now. Perfect. I will outlast her,\nthis cup split open, still holding light.\n\n</poem>",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000497",
+      "topic": "a notebook left on a bus",
+      "form": "short lyric poem",
+      "title": "Ledger of the Forgotten",
+      "poem": "I see the spiral notebook abandoned on the vinyl seat, its cardboard cover bent\nlike the spine of someone who has carried too much,\nAnd the pages inside\u2014oh, the pages!\u2014filled with a woman's careful handwriting,\ngrocery lists bleeding into sketches of her daughter's face, the child's name\ncircled again and again in the margin like a prayer that couldn't quite take flight.\nI see the fluorescent tubes overhead casting their sickly phosphorescence\non those blue-lined pages, democratizing sorrow,\nAnd I think of her\u2014whoever she is\u2014stepping off at some ordinary stop,\nher hands full of plastic bags, her mind already at the next thing,\nthe next burden, leaving behind this chronicle of small devotions.\nThe bus lurches forward, indifferent as a god.\nSomeone will find it. Someone will read the address half-written on the back cover.\nSomeone will understand that every scrap we leave behind is a piece of the whole,\nthat the lost notebook is not lost at all but transformed\u2014\na stranger's hands now cradling what her hands once shaped,\nand in that strange embrace, that unexpected tenderness between strangers,\nthe sacred ordinary persists, continuous as the diesel engine's hum,\ncontinuous as the turning world that carries us all\ntoward some station where everything we've forgotten waits to be remembered.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000635",
+      "topic": "wild horses near a radio tower",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Mares at Signal Hill",
+      "poem": "I see them there, the wild mares, their flanks the color of dried blood and dust,\nAnd the radio tower rises above them, its red lights blinking through the desert night\u2014\nO you who have forgotten the taste of alkali water, the sting of sage in your nostrils!\nThe tower hums its endless song, frequencies splitting the air into invisible threads,\nWhile the mares graze beneath it, their teeth grinding the sparse grass to stubble.\nI remember my uncle's face, weathered as driftwood, the day he told me\nThe government wanted to round them up, sell them for glue and dog meat,\nAnd I see now how the tower and the horses share the same scarred earth,\nBoth sending out their signals into the vasty dark\u2014the mares their neighing,\nThe antenna its electromagnetic pulse, both crying *I am here, I am here*\u2014\nAnd the young foal, born last spring under that very tower's shadow,\nTrembles at a sound only it can hear, some frequency between the wild and tame,\nBetween the grass-root and the ionosphere, and I touch its neck in the dark,\nMy palm warm against its muscle, and we stand together, the foal and I and the tower,\nAll of us transmitting, all of us received by something vast and patient and eternal.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000311",
+      "topic": "a museum guard at closing time",
+      "form": "elegy without overt sentimentality",
+      "title": "The Guard Locks the Egyptian Room",
+      "poem": "He moves through the galleries as the fluorescent tubes flicker and die,\nHis rubber-soled shoes sounding on the polished concrete floors,\nAnd I see him checking each vitrine, each gilded frame,\nThe way a father might verify the breathing of his sleeping children.\nHis uniform is pressed but faded at the elbows where he leans\nAgainst the chain-link rope barriers, forty years of leaning there,\nWatching strangers pause before the canopic jars, the funerary boats,\nObjects that outlasted empires, that will outlast him too.\n\nI remember my grandfather in his similar uniform, similar exhaustion,\nHow he'd describe the faces\u2014the bored teenagers, the weeping woman\nWho came every Thursday to sit before a single portrait,\nHow he never asked her why, simply kept his distance with dignity.\n\nNow this man turns off the cases one by one,\nAnd the mummies' eyes go dark, the hieroglyphs fade into shadow,\nHe is closing the door on four thousand years\nAnd tomorrow he will open it again, and the next day, and the next.\n\nO you keepers of thresholds, you custodians of what we've left behind,\nYour vigilance is scripture, your devotion unmarked,\nThe way you straighten what tourists have tilted,\nThe way you let the light go gently from sacred things\u2014\nThis too is a form of prayer, this ordinary tending,\nThis small man walking toward the exit with his keys,\nLocking us all inside the time we cannot touch,\nAnd leaving us there, grateful, in the dark.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000090",
+      "topic": "an old dog dreaming beside a stove",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Old Dog's Heat",
+      "poem": "The old dog lies beside the stove, her paws twitching in the dark,\nand in the dream she runs again through fields that hold no mark\u2014\nno fence, no leash, no arthritic hinge that screams when she would rise,\njust grass that bends beneath her chest and endless August skies.\n\nHer whiskers quiver, chasing scent of rabbits long since fled,\nthe heat from cast iron warming through the gray across her head,\nand though her joints have locked with time, with scar and calcium,\nin sleep she is the pup again, the one before she'd come\n\nto live in this fluorescent kitchen, chain-link yard outside,\nto wait by the back door for a hand that doesn't come with pride\u2014\njust routine now, just the hand that fills the bowl at six,\nthe vinyl floor, the water dish, the radiator's fix.\n\nBut here beside the stove she dreams in jerks and running spells,\nher breath the only witness to the stories that she tells,\nand when she wakes\u2014which soon she will\u2014to ash and settling heat,\nshe'll find the world exactly as she left it, bittersweet.\n\nThe stove will cool, the kitchen will return to ordinary air,\nand she'll shift her ancient body on the mat beside the chair,\nbut for now\u2014oh for now\u2014the running and the fields remain,\nand she is whole, and she is young, and nothing holds the rein.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000923",
+      "topic": "a telescope pointed at a cloudy sky",
+      "form": "meditative poem with a turn near the end",
+      "title": "Impediment",
+      "poem": "The tube of brass and ground glass aims at nothing,\nat the gray thickening above the warehouse roof,\nwhere clouds compress themselves like workers' hands\nfolded in a waiting room. I remember my father\nsquinting through such an instrument on a winter night,\nbreath fogging the eyepiece, cursing the fog,\ncursing the light pollution of the city creeping closer.\nWhat did he think he'd find? What did I think\nI'd find, inheriting his frustration, his hunger\nto see through the veil? The clouds do not part.\nThey gather, they darken, they move with the indifference\nof traffic, of time passing in fluorescent-lit offices,\nof all the small surrenders we make to the merely visible.\n\nThen\u2014I lower the telescope. The clouds are enough.\nThey are the sky's own democracy, ungoverned,\neach vapor distinct and anonymous, pressing close\nas a crowd on a subway platform, each one\nbearing its own small weather, its own slow drift.\nThe clouds do not apologize for blocking the stars.\nThey are the stars we have earned, the stars we deserve,\nthe ones that teach us how to see what is here,\nwhat is always here: the thick, the difficult, the real.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000709",
+      "topic": "a vending machine glowing in a motel hallway",
+      "form": "prose poem with poetic compression",
+      "title": "The Fluorescent Mercy",
+      "poem": "All night it hums\u2014that vending machine in the motel hallway where I stood at 3 a.m. after my father's last breath, my hand trembling against the cold glass, reading the rows of small bright rectangles: Cheetos, Doritos, Lay's, Fritos\u2014the names themselves a kind of prayer, a democracy of hunger. The fluorescent tubes cast their pale benediction on the stained carpet, and I saw in that glow the faces of ten thousand others who had stood here broken: the night-shift nurse on her feet fourteen hours, the trucker whose daughter won't answer his calls, the couple in 237 who haven't spoken in weeks but came down together anyway, drawn by the machine's blue luminescence like pilgrims to a shrine. I pressed my forehead to the glass and wept, and the machine\u2014beautiful, indifferent, eternal machine!\u2014offered me its small salvations in foil and plastic. O you glorious contraption of late capitalism and common solace! You ask nothing of the grieving but coins. You dispense comfort to the sleepless and the sorrowing without judgment, without sermon. The coil turned. The bag fell. And in that mechanical mercy, in that hum that joins the living to the living across the thin walls of our separate rooms, I felt my father's absence become a presence\u2014not his presence, but the presence of all of us, reaching, reaching for the small bright things that sustain us through the long hallways of our nights, and I understood that this fluorescent love, this humble glow, this vending machine singing in the dark, was enough.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000276",
+      "topic": "a river under an abandoned bridge",
+      "form": "imagist poem focused on concrete details",
+      "title": "Rust and Current",
+      "poem": "The bridge's shadow cuts the water black.\nA Buick's chrome bumper lies half-buried in silt.\nMayflies hatch in the shallows\u2014\ntheir wings catch what light filters through the girders.\nThe concrete abutment weeps rust-stained tears.\nA shopping cart, handlebar up, stands like a drowned monument.\nThe river speaks in small languages: gravel-whisper, eddy-turn, the tick of current against stone.\nCrayfish back into darkness under a beer can's aluminum lip.\nWhere the pier once stood, wood pilings still point upward\u2014\nsplinters silver in the afternoon glare.\nThe water moves, indifferent, carrying what falls into it:\nleaves, foam, the oil-rainbow that blooms and fades.\nA heron waits on a sandbar, neck folded, patient as prayer.\nThe bridge above holds nothing now but rust and the memory of wheels.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000317",
+      "topic": "a shipwreck visible at low tide",
+      "form": "short lyric poem",
+      "title": "The Wreck at Ebb",
+      "poem": "I see the ribs of the merchant vessel, green with kelp and time,\nThe barnacled spine that once cut through Atlantic swells now resting on black sand,\nAnd O you who walk these flats at daybreak, your boots sinking in the wrack,\nYou touch the wooden planks still groaning with the memory of cordage and salt spray,\nI name the corroded portholes, the chain that coils like a serpent through the hold,\nThe brass fittings dulled to the color of old pennies, of promises unmade,\nAnd here\u2014yes here\u2014I see my father's hands again, calloused from hauling nets,\nHe showed me once how wood remembers water, how the grain keeps its story,\nThe deck listing starboard, the mast a broken finger pointing toward the indifferent sky,\nAnd the mussels clustering in thousands, in millions, covering what men abandoned,\nTaking back what was taken, as the tide recedes and recedes and recedes,\nLeaving bare the cathedral of wreckage where small crabs scuttle through the captain's quarters,\nWhere the ocean's patient work\u2014that ancient democratic labor\u2014restores the wood to salt, to nothing, to everything,\nAnd you standing there, your shadow stretching long across the exposed hull,\nYou are part of this too, this slow return, this benediction of the tides that teaches us\nThat all things sunken rise again, not as they were, but transformed, sanctified, at peace.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000871",
+      "topic": "a broken umbrella in a subway grate",
+      "form": "free verse with crisp line breaks",
+      "title": "The Umbrella at Canal Street",
+      "poem": "I see it caught there, ribs splayed like a ribcage,\nthe fabric torn and grimy, one spoke pointing toward the fluorescent hum above,\nand I think of my mother's hands\u2014how she gripped the wooden handle\nthrough forty winters of walking to the hospital where she changed bedpans,\nwhere she wiped the foreheads of the dying with the same tenderness\nshe used to smooth my hair when I was small and afraid.\n\nThe grate swallows it. The grate holds it.\nO you broken thing, you democratic relic,\nsome commuter's desperate purchase from a corner stand, now surrendered\nto the underworld where we all rush past, eyes down, clutching our phones,\nour coffee cups, our small accumulations against the cold.\n\nAnd the rain will fall again, the trains will shake the gratings,\nthe umbrella will dissolve into rust and memory,\nbecoming the earth itself, becoming the copper pennies\nand the lost wedding rings, the chewing gum wrappers and the dreams\nof ten thousand people who descended here at dawn.\n\nI carry you with me\u2014the umbrella, yes, but also her hands,\nalso this moment of noticing, of standing still while the crowd flows around me\nlike water around stone, like love around grief,\nlike the vast and patient ground beneath the city\nthat remembers every object ever dropped into its dark and generous keeping.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000216",
+      "topic": "a cracked teacup on a windowsill",
+      "form": "imagist poem focused on concrete details",
+      "title": "Teacup",
+      "poem": "The hairline fracture runs from rim to belly\u2014\na map no cartographer drew.\nAfternoon light finds it, makes the crack\na vein of amber.\n\nInside, the faint brown ring where tea sat,\nevaporated months ago.\nOne chip missing from the handle's curve\nwhere a thumb once fit.\n\nOn the sill beside it: a dead fly,\nits back still holding that metallic green.\nThe window frames the neighbor's brick wall,\npigeons landing, leaving.\n\nThe cup does not hold water anymore.\nIt holds the shape of holding.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000667",
+      "topic": "a city bus crossing a bridge at sunrise",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the #47 Crossing the Williamsburg at Dawn",
+      "poem": "I sing the diesel engine's low cathedral groan,\nThe hydraulic hiss of doors accepting the night-shift nurses,\nThe fluorescent tubes humming their industrial prayer above vinyl seats worn smooth by ten thousand thighs,\nAnd you\u2014yes you, the woman gripping the chrome pole with swollen knuckles,\nYour reflection caught in the scratched window as the bridge rises beneath us,\nThe East River still black, still holding its secrets,\nBut see how the steel cables catch the first light, how they glow like the veins in a wrist,\nHow the bus itself\u2014ordinary, dented, tagged with graffiti declarations of love and rage\u2014\nCarries us forward as the sun breaks over Queens,\nFloods the cabin with amber that makes even the lint on the floor sacred,\nAnd I remember Marcus who drove this route for thirty-two years,\nHis wide hands steady on the wheel, his nod to every regular rider,\nMarcus who died last March and whose ghost I swear I see in the precise angle of the mirrors,\nIn the way this machine knows its own weight, knows the bridge's rhythm like a body knows its lover,\nO democratic vessel, chain-link and steel, your floors sticky with coffee and time,\nYour route a spine connecting the sleeping to the waking,\nYou ask nothing of us but our presence,\nAnd in exchange you give us passage, you give us the morning,\nYou give us each other in this moment before the day tears us apart,\nAnd as we crest the bridge's back and the whole city spreads gold and silver below,\nI bow to your humble mechanics, your anonymous makers,\nI bow to the bridge, to the river, to all the small immortal things\nThat carry us through our lives asking only to be noticed,\nTo be loved like the grass is loved, without reason, completely, forever.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

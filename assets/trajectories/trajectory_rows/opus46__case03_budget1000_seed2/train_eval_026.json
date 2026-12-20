@@ -1,0 +1,226 @@
+{
+  "run": "opus46__case03_budget1000_seed2",
+  "call_idx": 26,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000009",
+      "topic": "a train station after midnight",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The 12:47 to Nowhere",
+      "poem": "The fluorescent hum above the marble floor\ncuts through the silence like a dentist's drill.\nA woman reads yesterday's paper by the door,\nher coat the color of a pigeon's gill.\n\nThe ticket booth is dark. The clerk has gone.\nOne bench holds a man whose shoes don't match\u2014\none oxblood leather, one a canvas dawn,\nhis fingers working at a pocket's catch.\n\nThe arrivals board clicks: destinations blur\nfrom Prague to Portland, each one possible, none.\nA polystyrene cup tips where the drafts concur,\nspilling cold coffee in a spreading sun.\n\nThe clock face reads what neither cares to know.\nOutside, the platforms stretch to mercury rails.\nThe next train out could take them\u2014high or low\u2014\naway from fluorescence and these tired tales.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000710",
+      "topic": "a vending machine glowing in a motel hallway",
+      "form": "narrative poem in compact stanzas",
+      "title": "Night Clerk at the Sands",
+      "poem": "The Coke machine hummed its fluorescent hymn\nat 2 a.m. in the carpeted dark,\nits lit-up face a small and ruby brim\nof light that kept the hallway from the murk.\n\nInside the motel, couples slept or fought,\ntheir arguments muffled by plaster-thin walls.\nA man in 214 wanted what he'd bought\u2014\na root beer, nothing more. He heard the calls\n\nof someone's dream down corridor and stair.\nThe coins went in. The machine made its sound,\na rattle, click, the bottle tumbling there\ninto the chrome slot, cold and tightly wound.\n\nHe raised it to his lips. The sweetness burned\nhis tongue. Behind the glass, the rows still gleamed\u2014\nDiet Sprite, Fanta, each compartment turned\ntoward him like something from a fever dream.\n\nHe stood there in that phosphorous small room\nand thought of his dead daughter, who had loved\nthese vending-lot machines\u2014the neon bloom,\nthe cold glass bottles he would lift and shove\n\ntoward her small, reaching hands. She was four then.\nThe drink cost fifty cents. This memory\nwould cost him everything. He stood again\nbefore the machine's bright machinery,\n\nand drank until the bottle held no more,\nthen placed it gently in the bin below,\nand walked back to his darkened motel door,\nwhere nothing waited but the undertow.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000892",
+      "topic": "a beekeeper removing a hive from a church wall",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Smoker",
+      "poem": "O tin can punctured with a thousand holes,\nYour belly blackened by ten thousand lights,\nYou pour your drowsy gospel through the coals\u2014\nGray cumulus that softens bold and brights.\nThe bees descend like thoughts that lose their sting\nWhen smoke confuses what they need to guard;\nThey gorge themselves on honey, offering\nNo resistance as you work the charred\n\nAnd smoldering wood, that ancient, gentle tool.\nSt. Michael's wall surrenders its loud crown\u2014\nTen thousand bodies drunk on smoke and cool\nDeception, while you lift the comb straight down.\nThe priest who blessed this place knew nothing yet\nOf how a rusted can could make them yield,\nHow smoke, not prayer, would pay the oldest debt,\nHow fire makes the fierce and frantic still.\n\nO smoker, humble engine of reprieve,\nYou teach us what the saints could never know:\nSometimes the gentlest way to make things leave\nIs not with force, but with a silver flow.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000871",
+      "topic": "a broken umbrella in a subway grate",
+      "form": "free verse with crisp line breaks",
+      "title": "Descent",
+      "poem": "The umbrella's ribcage splayed through grating,\none spoke bent backward like a broken finger,\nits canopy the color of old pennies\npooling in the dark three feet below.\nSomeone's careful fold\u2014the fabric still\ncreased where it lived in a closet\u2014now\ntangles with a MetroCard, a damp\ncigarette butt, the silver pull-tab\nfrom a Bud Light someone dropped last week.\nRain collects in its hollow cup.\nA woman descends the stairs, her shoe\npassing within inches of the grate.\nShe doesn't see it. The metal teeth\nhold it like something swallowed,\nlike the city's throat closing around\nwhat fell from someone's grip at rush hour\u2014\nthe same grip that once held a lover's hand,\na child's shoulder, a job interview notice.\nNow the umbrella sinks through darkness,\nfilling with water, becoming the very thing\nit was purchased to refuse.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000593",
+      "topic": "a fisherman mending a net at dawn",
+      "form": "meditative poem with a turn near the end",
+      "title": "Nets at First Light",
+      "poem": "The cork floats bob like drowsy birds as Paul\nuntangles yesterday's torn mesh and knots,\nhis fingers scarred from thirty years of salt,\nthe needle sharp as accusation in his palm.\nThe wet hemp smells of kelp and creosote.\nA heron stalks the shallows, still as stone.\n\nHe pulls the twine through holes the rocks have made,\neach stitch a small redemption, knot by knot\u2014\nthe way a prayer might work, he thinks, if prayer\nwere something you could hold and fix with hands.\nThe sun breaks copper on the eastern bay.\nA cormorant explodes from underwater.\n\nBut then he sees the gap that will not close,\na rent too large for any thread to mend,\nthe net itself too old, the mesh too thin\u2014\nand Paul sits back upon his heels and laughs,\nnot bitterly, but clear as any bell:\nthe sea will have what it has always wanted.\n\nHe knots the final thread and sets it down,\ngoes in to brew his coffee, dark and black,\nand leaves the net to dry upon the pier,\nthis beautiful, impermanent repair,\nthis net that holds the ocean one more day\nbefore the ocean takes what nets are for.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000544",
+      "topic": "a map with one town circled",
+      "form": "prose poem with poetic compression",
+      "title": "Waypoint",
+      "poem": "The red ballpoint circle sits crooked on the creased Rand McNally, bleeding slightly at the edges where someone pressed too hard. Millbrook, population 2,847, nestled in the fold between two highways like a coin forgotten in a coat pocket. The map is dated 1987\u2014the year before she left, the year after he arrived. Fingerprints\u2014his, probably\u2014smudge the glossy surface near the circled town, and a coffee stain the color of rust blooms across the western counties. The circle isn't perfect. It wobbles, as if the hand that drew it was trembling or uncertain, or perhaps just tired from the weight of choosing. There's no legend, no note in the margin explaining why this particular town among all the others deserved to be marked. The map has been folded and refolded so many times the creases have worn white as scars, and Millbrook sits precisely where four valleys converge, at the intersection of what might have been and what was never asked.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000349",
+      "topic": "neon reflected in puddles",
+      "form": "prose poem with poetic compression",
+      "title": "Pink Mile",
+      "poem": "The puddle on Fifth Street holds a fractured Budweiser sign\u2014\nthat curved B in hot pink, electric as a nerve,\ntrembling across three inches of standing water\nwhere a delivery truck crushed last week's snow to slush.\nA woman in a camel coat steps over it, her heel\nnearly touching the reflected glow, and for a moment\nthe neon bends around her sole, wraps itself\nlike a second skin. The sign above\u2014twelve stories up,\nhumming its sixty-cycle hum\u2014sends down this ghost,\nthis pooled-up pink that shivers when a breeze moves through.\nBy morning it will freeze solid, trapping light inside ice,\na small bright prison. By noon, the thaw will set it free again,\nscattering the B across the black pavement\nin a dozen shallow mirrors until the puddle vanishes\nand the sign reclaims its glow, burning alone in the dark,\nwaiting for weather to spill it down again.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000335",
+      "topic": "a grandmother's sewing drawer",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Buttonwood Box",
+      "poem": "In the dovetailed drawer where my grandmother kept\nHer bone needles, silk thread the color of rust,\nI found a button\u2014mother-of-pearl, wrapped\nIn tissue so thin it dissolved at a touch.\n\nIt matched no coat I'd ever seen her wear.\nShe'd sewn our names in our winter clothes,\nHer stitches small as a sparrow's claw, paired\nWith initials that faded through twenty winters' snows.\n\nThe button was smooth, warm from the wood,\nIts shank still threaded with silver wire\u2014\nShe'd started to sew it, then stopped where she could\nSee out the window at snow on the fire\n\nEscape's metal ladder. Her hands, I now know,\nHad trembled that day. The button stayed loose,\nThe coat it belonged to long given to Goodwill years ago.\nI threaded the needle and finished what I could not produce.\n\nTitle: The Buttonwood Box\n\nIn the dovetailed drawer where my grandmother kept\nHer bone needles, silk thread the color of rust,\nI found a button\u2014mother-of-pearl, wrapped\nIn tissue so thin it dissolved at a touch.\n\nIt matched no coat I'd ever seen her wear.\nShe'd sewn our names in our winter clothes,\nHer stitches small as a sparrow's claw, paired\nWith initials that faded through twenty winters' snows.\n\nThe button was smooth, warm from the wood,\nIts shank still threaded with silver wire\u2014\nShe'd started to sew it, then stopped where she could\nSee out the window at snow on the fire\n\nEscape's metal ladder. Her hands, I now know,\nHad trembled that day. The button stayed loose,\nThe coat it belonged to long given away years ago.\nI threaded the needle and finished what she'd refused.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_001052",
+      "topic": "a moth trapped inside a lampshade",
+      "form": "short lyric poem",
+      "title": "The Prisoner of Light",
+      "poem": "A powdered wing strikes cellophane,\nAgain, again, a dusty fist\nAgainst the glow it can't obtain\u2014\nThe very thing it can't resist.\n\nInside this pleated paper tube,\nThe filament burns steady, white.\nThe moth mistakes the warm cube\nFor moon, for mate, for infinite night.\n\nIts body spirals, syncopates,\nA frantic cursive on the shade.\nWhat geometry it creates\u2014\nA trapped star's last charade.\n\nBy dawn, exhausted, it will cling\nTo silk still warm from yesterday's flame,\nAnd never know that anything\nCould burn you just the same.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000399",
+      "topic": "a radio playing in another apartment",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The Neighbor's Frequency",
+      "poem": "Through plaster thin as pages in a prayer book,\na saxophone bleeds gold into my kitchen\u2014\nsome late-night jazz from 4B, a man who shook\nhis shoes off hours ago. The dial's been switched on\n\nto something blue, a woman's voice like smoke\nthat curls around the stove where I heat water\nfor tea I won't drink. We've never spoke,\nbut here he is, this stranger, broadcasting\n\nhis 2 a.m. to me: the brushed drums' soft\ncomplaint, the bass line's slow insistence. Why\ndoes music through a wall feel more aloft\nthan music chosen? I can almost spy\n\nhis silhouette\u2014shirt off, maybe, swaying\nin the dark. Or motionless. Just listening\nthe way I listen now, both of us playing\nat solitude, while something gold keeps glistening\n\nbetween the walls. Tomorrow we'll pass in\nthe lobby, strangers still. The music stops.\nBut now it moves through me like medicine\u2014\nhis loneliness, my own. The station never drops.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000288",
+      "topic": "a small fire kept alive through the night",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Vigil",
+      "poem": "The embers breathe like something barely born,\nA nest of rubies cupped in ash and char.\nYou feed them twigs no thicker than a thorn,\nAnd watch the sparks climb upward like a scar.\n\nThe night is long\u2014three hours, maybe four\u2014\nYour fingers smell of smoke and pine and cold.\nThe fire shrinks to almost nothing more,\nA fist of gold that won't quite loose its hold.\n\nYou blow it gently, coax the hidden flame,\nAnd orange blooms across the darkened wood.\nEach branch you break becomes a wooden claim\nAgainst the dark\u2014a language understood\n\nBy those who've learned what fire requires: your time,\nYour presence, breath, the small act so sublime\nThat keeping embers lit through frozen night\nBecomes a form of love, a stubborn right.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_001132",
+      "topic": "a tailor's chalk mark on dark wool",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Tailor's Mark",
+      "poem": "O white celestial scratch upon the nap,\nYou ghost-line drawn by fingers calloused smooth,\nWhere Mrs. Chen's own steady hand\u2014no map\nBut muscle memory\u2014guides the chalk to soothe\n\nThe wool's dark grain into a measured way.\nA whisper-thin geometry of dust\nThat clings to fibers like a winter's gray,\nThen vanishes when steam and iron thrust\n\nTheir heat through cloth, erasing your design\u2014\nThe seam allowance, dart, the hemline's truth.\nYou were the blueprint, temporary sign,\nThe visible thought before the cloth's reproof.\n\nNow in the pressing, you dissolve to air,\nYour purpose spent, your elegance laid bare.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000944",
+      "topic": "a barber sweeping hair after closing",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "The Accumulation",
+      "poem": "Sweep the dark hair from the tiles near station one,\nwhere Mr. Chen sat every other Thursday\u2014gone now, moved to Arizona.\nSweep the copper wisps that caught the overhead light,\nthe blonde that belonged to the girl who cried about her mother,\nthe gray that fell like snow from old Frank's temples as you thinned his sides.\nSweep it into the center of the floor, that growing mound,\nthe bristles catching on the small scar in the linoleum from 1987.\nSweep the clippings from beneath the chair, the stubborn ones,\nthe hair that curled around the base like question marks,\nand now your shoulders ache and the fluorescents buzz their tired song.\nSweep the fragments that escaped the cape, the ones on your apron,\nyour neck, behind your ear where they stick with static.\nSweep until the pile trembles under the bristles' repeated assault,\nuntil it seems less like the shed skin of a dozen men\nand more like something breathing, something that might speak.\nSweep it toward the corner where the dustpan waits,\nsilver-lipped and patient, ready to swallow this day whole\u2014\nall those heads that sat in your chair, all that was taken, all that remains.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000673",
+      "topic": "a city bus crossing a bridge at sunrise",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter from the 6:47 AM Run",
+      "poem": "Dear M\u2014, who left before the light,\n\nThe bus lurches onto Calloway Bridge,\nits diesel engine grinding through the dark,\nand I'm thinking of your empty seat beside me,\nhow you'd press your forehead to the window\nto count the barges, how your breath would fog\nthe glass in perfect little clouds.\n\nThe sky breaks open now\u2014vermillion, then gold\u2014\nand the suspension cables catch the sun\nlike fishing line strung tight with silver scales.\nThe river underneath still holds the night,\nbut here we are, ascending into day,\nforty strangers bound for different stops,\nand I am riding toward a job you said\nwould hollow me like a gourd left in the field.\n\nYou were right. But look\u2014the morning's spilling\nacross the water's face, and though you're not here\nto see it burn that way, I'm seeing it for both of us,\nthe way the bridge's shadow stretches long\nbeneath us, real as any tether, real\nas your hand that isn't here to hold.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000963",
+      "topic": "a supermarket aisle during a blackout",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "Fluorescent Dark",
+      "poem": "The freezer hums its final, failing song,\nthen stops. A woman's hand floats through the black\nto find the milk she came for, pale and wrong,\nits cardboard warm against her racing back.\n\nThe cereal boxes lean like toppled saints,\ntheir alphabets dissolved in shadow-deep.\nA child asks why the aisles have lost their paints\u2014\nhis mother cannot answer, cannot weep.\n\nThe automatic doors stand locked and dumb.\nA man with seven cans of beans stacked high\nreads labels by his phone's small, trembling thumb,\neach price a ghost that won't let numbers die.\n\nThe shopping carts stand empty, lined in rows,\ntheir metal frames reflecting nothing now\u2014\nno fluorescent noon to catch and overflow,\njust darkness pressed against each polished bow.\n\nThey move like penitents through aisles of cold,\nuncertain what they're seeking or have lost,\nwhile somewhere in the walls, the copper bold\nstill carries current underneath the frost.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 16,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000843",
+      "topic": "a fox crossing a soccer field at dawn",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "Fox at the Goal Line",
+      "poem": "The fox picks through the frosted grass at dawn,\nher russet coat still dark with overnight,\nand pauses where the white chalk line is drawn\u2014\nthat arbitrary border, wrong and bright.\n\nShe does not know this field is meant for men,\nfor cleats and shouts and nets strung tight with pride.\nShe knows only the vole-smell in the fen\nbeyond the tree line, calling from the wide\n\nand darkening wood. Her breath makes small white clouds.\nOne ear flicks toward the distant morning road.\nShe crosses through the penalty box, unbowed,\nthen vanishes\u2014a rust-stain, then erased.\n\nBy eight a.m., when sprinklers hiss awake\nand boys in red arrive to own the green,\nno pawprint marks what passage she did make,\nno trace of anything that came between\n\nthe painted world and hers. The grass springs back.\nThe goal stands empty in the early light.\nShe leaves no line, no proof, no obvious track\u2014\nonly the air still warm where she took flight.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 17,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_001042",
+      "topic": "a crane lifting glass above the city",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Crane's Burden",
+      "poem": "O yellow spider, hydraulic and true,\nthat swings the glassed-in rectangle of sky\nwhere a dozen men's reflections once flew\u2014\nyou lift what we cannot, and we pass by,\n\nour necks craned back like fledglings in need,\nwatching the pane (each edge beveled bright)\nascend past the fifth floor, past the greed\nof windows that swallow the afternoon light.\n\nWhat patience lives in your steel-jointed arm,\nwhat mathematics of cable and weight,\nwhat indifference to beauty or harm\nas you balance the glass above the gate\n\nof the lobby where we rush, never seeing\nthe tremolo of light on that ascending plane,\nthe way it catches the sun, still being\nheld by your hook like an offering, plain.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 18,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000227",
+      "topic": "the smell of oranges in winter",
+      "form": "short lyric poem",
+      "title": "Citrus in December",
+      "poem": "The rind splits beneath my thumbnail\u2014a small\npercussion of oil spray, bright as a bell,\nand suddenly I'm standing in the hall\nof my grandmother's kitchen where the smell\n\nof Seville oranges fills the air like steam\nfrom the pot where she boils them down to jam.\nOutside, the December frost will seam\nthe windows, but in here the warmth and scam\n\nof sugar perfume rise. Her hands, flour-dusted,\npress the flesh into the copper pan.\nShe says the bitterness cannot be busted\u2014\nyou need the rind, the pith, the whole span\n\nof fruit to make it worth the keeping. Now,\neach winter when I peel one, I allow\nthat sharp acetone sting to burn my eyes\u2014\nher kitchen blooming in this small surprise.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 19,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000074",
+      "topic": "a lighthouse during a power outage",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What the Lighthouse Keeper Cannot Do",
+      "poem": "He cannot light the wick that burned for forty years,\ncannot coax the mantle back to its white-hot bloom,\ncannot spin the Fresnel lens on its ball-bearing throne,\ncannot send the beam across the black Atlantic swells,\ncannot warn the fishing boats of Granite Ledge,\ncannot mark the channel where his father's father stood,\ncannot keep the darkness from the granite tower's throat,\ncannot stop his hands from shaking as he climbs each stair,\ncannot find the emergency generator's switch,\ncannot reach the Coast Guard on the dead telephone,\ncannot hear himself think over the wind's complaint,\ncannot see the rocks below where spray ignites like glass,\ncannot pray for fog to lift and show the stars instead,\ncannot do a thing but light the oil lamp from his belt,\nand watch it\u2014small and insufficient, burning down\u2014\ncast only his own shadow, vast and useless, on the wall.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 20,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000611",
+      "topic": "a closed amusement park in rain",
+      "form": "elegy without overt sentimentality",
+      "title": "The Funland After Hours",
+      "poem": "The Tilt-A-Whirl sits rusted in the downpour,\nits peeling horses frozen mid-gallop, paint\nflaking like old skin. A beer can rattles\nin the operator's booth\u2014Bud Light, 2009.\n\nThe Scrambler's arms hang slack as driftwood,\nand rain collects in the cup-cars where children\nonce shrieked themselves hoarse. Now only\nthe ticket booth's metal roof drums its small percussion.\n\nThe carousel's mirror panel has cracked\ninto three clean triangles. In each one,\na different piece of grey sky. The pole\nthat ran through the center is gone\u2014sold for scrap,\n\nprobably, or stolen by someone who needed\nto remember that things once spun\ntoward something. The mirror never shows\nthe same reflection twice in weather like this.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

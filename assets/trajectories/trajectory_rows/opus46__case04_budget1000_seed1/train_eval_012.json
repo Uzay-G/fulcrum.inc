@@ -1,0 +1,226 @@
+{
+  "run": "opus46__case04_budget1000_seed1",
+  "call_idx": 12,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000258",
+      "topic": "an empty theater before rehearsal",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "Ten A.M., Tuesday",
+      "poem": "The stage lights hum their one note. I'm sweeping\nthe boards\u2014real work, dust rises in bars\nof sun from the high windows. A wrapper,\nsilver gum foil, catches under the prop table.\nMy broom handle is pine, worn smooth where\nthe last guy gripped it. Forty years maybe.\nThe director won't be here for an hour.\nI find a bobby pin in the wings, a Ricola\nlozenge stuck to a seat in row G.\nSomeone left their blocking notes on a music stand.\n*Enter D.L., cross to sofa, pause three beats.*\nI don't know what D.L. looks like, or if they exist\nanymore, or if they ever said pause three beats\nor if the director said it and someone wrote it down.\nThe light shift changes. A dust mote swings\nthrough it like a pendulum. I lean the broom\nagainst the proscenium and sit in the front row,\nmy knees higher than the seat, and wait\nfor the chaos that will fill this emptiness.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000352",
+      "topic": "neon reflected in puddles",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Puddle on Fifth and Main",
+      "poem": "You hold nothing but what falls into you\u2014\nrain, spit, the neon bleeding from the diner's sign\nin magenta streaks I've never seen the sky make.\nI step over you every Tuesday after my shift,\nmy reflection fractured across your surface\nlike I've been sliced into pieces that don't quite align.\nThe \"OPEN\" sign flickers\u2014you flash red, then dark, then red again.\nA woman's heel breaks you. You don't die.\nBy morning you'll be smaller, the pavement\ndrinking what you couldn't hold.\nBut now, at 11 p.m., you're a mirror\nthat tells the truth: the neon is brighter\nreflected in you than it ever is in air.\nYou ask nothing. You just receive\nthe city's light and give it back\ncrooked, honest, temporary as the hand\nI dip into your cold for reasons\nI've never been able to name.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000403",
+      "topic": "a radio playing in another apartment",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Through the Wall",
+      "poem": "Dear\u2014I know you're not there to hear this,\nbut the radio in 4B won't stop.\nIt's been playing the same station since dawn\u2014\njazz, I think, or what passes for it now,\nall breathy saxophone and someone's\ncrooning about a woman named Diane.\nI'm making coffee. The filter's torn again.\nGrounds float in the cup like sediment.\nThe voice next door swells on *I gave her my heart*\nand I want to knock, want to say\n*turn it down, some of us are trying\nto remember what quiet sounds like.*\nBut I don't. Instead I listen\nto how the plaster carries it\u2014\nnot the words so much as the *want*\nin the singing, that muscular ache.\nYou always said I was too aware of walls,\ntoo conscious of the lives compressed\nbehind them. You were right.\nNow I'm grateful for every decibel,\nevery stranger's longing bleeding through.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_000930",
+      "topic": "a telescope pointed at a cloudy sky",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "What Marcus Paid For",
+      "poem": "The telescope cost three hundred dollars\u2014\nMarcus had saved it from his severance,\nkept the box under the bed six months\nbefore he set it up on the apartment roof,\nthe one the landlord said we weren't supposed to use.\nClear night, he'd promised. We'd see Jupiter's moons.\nBut it's been cloudy since Tuesday.\nHe stands there anyway in his Carhartt,\none eye pressed to the scope, adjusting,\nadjusting, like the clouds might thin\nif he just finds the right angle.\nI bring him coffee at eleven.\n\"Still nothing,\" he says.\nA plane moves through the gray like a fish\nthrough dirty water. He doesn't lower the scope.\n\"That's okay,\" I tell him, and I mean it,\nthe way I mean most small lies\u2014\nnot to hurt him, just to let him stand there\nlooking up at nothing, pretending.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000122",
+      "topic": "a farmer listening to distant thunder",
+      "form": "short lyric poem",
+      "title": "Storm Coming In",
+      "poem": "The sky goes green the way old copper does.\nI'm mending fence on the north forty,\nwire cutters heavy in my back pocket,\nwhen the first sound reaches me\u2014\nnot quite thunder yet, something\nthe air itself is saying.\n\nMy dog lifts her head from the shade.\nThe cattle bunch at the far corner,\nstupid beautiful creatures\nwho know what I know: it's coming.\n\nI can taste it on my tongue, that metal taste,\nthe way the light goes thin and sideways.\nMy grandfather used to say\nyou can feel it in your teeth three miles out,\n\nand he was right. I feel it now,\ndriving the last staple home,\nmy hands working faster, knowing\nI have maybe ten minutes\nto get the diesel cans under cover,\nto close the barn doors.\n\nThe thunder's closer. Closer.\nMy heart is just a fist\nbeating the same time as the sky.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000859",
+      "topic": "a passport photo booth in a train station",
+      "form": "prose poem with poetic compression",
+      "title": "Track 7",
+      "poem": "The fluorescent box smells like hot plastic and someone's cologne\u2014Acqua di Gio, maybe, from the man before me whose rejected strip I find in the waste bin, four versions of him looking startled, too bright. I sit on the metal stool, adjust the height twice. The mirror shows my face the way the TSA will see it: no expression, eyes front, the small scar above my left eyebrow that I always forget about until this moment. Through the thin wall I hear the 2:47 to Montreal boarding, the announcement blurred. My hands rest on my thighs. The camera counts down from three but doesn't say anything, just a soft click like a lighter that won't catch. I wait the full sixty seconds for the prints\u2014there's nothing else to do, nowhere to be until the machine decides. When the strip drops into the slot, warm and damp, I'm already looking different: smaller, official, someone the world will need proof of.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_000252",
+      "topic": "a child learning the names of clouds",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "Mrs. Chen's Meteorology Unit",
+      "poem": "See, this is the thing nobody tells you about teaching third grade\u2014\nthey don't want inspiration. They want *names*. Last Tuesday\nI held up the cotton candy sky above the playground\nand Marcus said \"it looks like my grandpa's hair\"\nwhich was true and beautiful and got us nowhere.\nSo I showed them the textbook photos, the Latin words\nI've written on index cards taped above the whiteboard:\ncumulus, stratus, cirrus. \"Like a feather,\" I said, pointing\nat those high wisps, and Emma's hand shot up\u2014\n\"Mrs. Chen, my dad's pillow says 'down alternative.'\"\nThat's when I understood: they need to *own* it,\nthe naming, the small power of saying what floats above us\nisn't just white. It's *called* something. It *matters*.\nSo now when Jamal sees the anvil shape darkening Route 9,\nwhen he says \"cumulonimbus,\" his whole face changes.\nYesterday he brought me a drawing\u2014black clouds with lightning,\nhis name printed carefully in the corner, *Jamal Torres, Meteorologist.*\nI taped it to the bulletin board where it belongs.\nThis morning he stood there just looking at it.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000260",
+      "topic": "an empty theater before rehearsal",
+      "form": "narrative poem in compact stanzas",
+      "title": "Before the First Read-Through",
+      "poem": "I arrive early with my clipboard, step through\nthe stage door that sticks\u2014someone's taped it open.\nThe house lights are off. I walk the aisles,\nmy footsteps loud on the worn carpet, counting seats\nlike I'm taking inventory of something lost.\nThe director won't be here for twenty minutes.\nI flip on the work lights: six floods that hum\nand cast the stage in the color of a hospital.\nOne of the folding chairs is still up there\nfrom yesterday's design meeting. I climb up,\npull it down. My hands smell like the metal rust\nthat comes off old hardware. In the orchestra pit,\nsomeone's left a coffee cup, lipstick on the rim,\nhalf full. I don't know whose. I leave it there.\nThe curtain is drawn. I could open it\u2014\nbut instead I sit in the front row, center,\nand wait. The stage waits too. We're good at this,\nthe waiting. It's what we do before\nwe learn to want something badly enough\nto say it out loud, to become someone else saying it.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000729",
+      "topic": "a comet seen from a nursing home window",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Visitor",
+      "poem": "Mrs. Chen points with her good hand\u2014\nthe one that still remembers\nhow to hold a paintbrush.\nThrough the window of Mercy Gardens,\npast the parking lot where my Honda\ncollects its third season of dust,\na thing with a tail\nslides across the November dark.\n\n\"My mother saw one,\" she says,\n\"from a rooftop in Shanghai.\nShe said it meant someone would leave.\"\n\nI adjust her blanket. The nurses\nchanged the sheets this morning;\nshe's already worked one corner free.\n\nThe comet keeps its appointment\nwith the nothing it travels through.\nMrs. Chen's eyes are bright\nthe way they get before sleep,\nbefore the morphine pulls her under.\n\n\"Will you see it again?\" she asks.\n\nI don't know how to answer.\nThe thing is already fading,\nalready halfway to some other sky,\nsome other room where someone\nsits with someone, watching it go.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 9.0,
+      "prompt_id": "poetry_topics_forms_v1_000552",
+      "topic": "a map with one town circled",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Realtor's Pitch",
+      "poem": "I've circled Millbrook in red\u2014see here, the ballpoint\nwon't come off the paper. Three times around\nbecause my hand shook. My ex-wife lives there now,\nremarried, a dentist's wife in the Victorian\non Elm. I know the molding. I sanded it.\nThe new guy probably doesn't know\nabout the settling in the north wall,\nhow you have to jiggle the upstairs toilet\nbefore it stops running. I'm showing\nthis map to a couple from the city\u2014they want\n\"character, walkability, a place where people know\nyour name.\" I tell them about the farmers market,\nthe good diner on Main, don't mention\nthat I drive past on Saturdays hoping\nto see her car in the lot. The husband asks\nwhy I circled only this one town.\n\"Best bones in the county,\" I say,\nfolding the map before they notice\nmy thumb has worn a soft spot\nright through the paper, right where\nthe town is, where the houses are,\nwhere she is making a life\nthat doesn't require me to tell it\nhow to stand up straight.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000014",
+      "topic": "a train station after midnight",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "After the Last Train",
+      "poem": "The ticket agent has stopped answering. The clock\nabove gate 7 stopped at 12:43. I have checked it\nfour times. Someone left a child's shoe, red sneaker,\nsize 6, lace still tied. The vending machine\naccepts coins but returns nothing. I have fed it\nseven quarters. The bathroom door locks from inside\nand someone is in there, has been in there since\nI arrived. I don't know when I arrived. The bench\nis bolted to the floor but the back rest comes loose\nif you push it. I am pushing it. A man in a security\nuniform walks the same route every twelve minutes\u2014\npast the newsstand, past the darkened Cinnabon, past me.\nHe hasn't looked at me. The fluorescent panels hum\nin a pattern almost like morse code. Almost like\na name. The shoe is still there. The bathroom door\nstill locked. The clock still says 12:43. I check it\nagain. My phone has no signal and eleven missed calls,\nall from the same number, all from before.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000166",
+      "topic": "a garden after everyone has moved away",
+      "form": "free verse with crisp line breaks",
+      "title": "What the Tomatoes Know",
+      "poem": "The stakes are still there, though no one\ntied them up. Vines strangle themselves\non their own ambition. I find a letter\naddressed to the previous owners, stamped\nbut never sent\u2014something about the water line\nfreezing in February. I pocket it.\n\nThe roses have gone feral, all thorns now,\nno particular color, just a riot\nof what survives. One bloom the size\nof a child's fist opens against the fence,\nand I think of my mother's hands\nworking soil, her fingernails black crescents\nshe never bothered to clean.\n\nThere's a tomato on the ground,\nsplit open, half-translucent, seeds\nscattered like teeth. It smells\nlike vinegar and something sweet\nabout to turn. I don't pick it.\n\nThe garden is perfectly legible now\u2014\nwhat they loved, what they abandoned,\nwhat came back anyway.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_001116",
+      "topic": "a meteor shower over a prison yard",
+      "form": "imagist poem focused on concrete details",
+      "title": "Perseids, August 11th, C-Block",
+      "poem": "The guard's shadow moves across the chain-link.\nA man in bunk 47 stops writing.\nThe meteor leaves its white scar\u2014\nthree seconds, maybe four\u2014\nand the concrete yard holds it like water holds light.\n\nSomeone whistles low.\nThe sodium lamps flicker. Don't flicker. Stay on.\nAnother streak, this one slower, fragmenting\nthe way a match breaks in half.\nThe men stand at the fence in their grays,\ntheir breath a thin fog on the metal.\n\nA voice from B-Block: *There. Did you see?*\nYes. We all saw.\nThe sky doing what it does whether we're locked\nor not, whether we're looking or sleeping\nor trying not to remember the dark\nbefore we learned what dark was.\n\nThe dust of it settling on the yard,\non the razor wire,\non our upturned faces\u2014\nthe same dust that's been falling\nfor four billion years.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000695",
+      "topic": "a locksmith opening a stranger's door",
+      "form": "narrative poem in compact stanzas",
+      "title": "Service Call",
+      "poem": "The lock's been changed three times since he left.\nI can tell by the scratches, the fresh brass\ncatching light where the old bolt sat.\nShe stands in the hallway\u2014blue robe, 6 a.m.\u2014\nholding a stack of mail with his name still on it.\n\n\"How long will this take?\"\n\"Five minutes. Ten if it's a deadbolt.\"\n\nMy pick finds the cylinder's give,\nthat small surrender. The tumblers\nclick like teeth. I've opened ten thousand doors\nfor people who've forgotten the combination,\nlost the key, changed the locks to keep someone out.\n\nThe bolt slides back.\n\nShe doesn't move. Just stares at the open threshold,\nat the dark hallway beyond,\nas if the room might vanish\nif she blinks. I'm already writing the invoice,\nmy pen moving the way it always does\u2014\nthe date, the address, the reason: *Emergency entry.*\n\nShe closes it again. Doesn't step inside.\n\n\"That'll be eighty dollars.\"",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_000769",
+      "topic": "a ferry horn in dense fog",
+      "form": "prose poem with poetic compression",
+      "title": "Signal",
+      "poem": "The ferry horn splits the fog at 6:47 a.m.\u2014three long blasts that sound like something calling from underwater, or something drowning. I'm holding the wheelhouse railing, my knuckles white, watching the bow knife through what used to be the Sound. Visibility twelve feet. My father used to say the fog erases your mistakes, but I can still taste the coffee I spilled on Margaret's coat three days ago, still see her face when I didn't apologize. The horn again. A deckhand named Curtis checks the radar, smoking a Marlboro despite the signs, and I don't stop him because I'm thinking about how sound is the only honest thing in weather like this\u2014you can't see the ship ahead or behind, can't see the islands we're passing, but you hear them. You hear the tugboat two miles north. You hear the buoy bell. You hear every other captain's fear compressed into a three-second warning. The fog is so thick now it has weight, pressing against the windows like something trying to get in. Margaret kept a small painting in our bedroom\u2014a girl on a pier in fog. She said she liked not knowing what was beyond the edge. I think she meant something else. The horn sounds again and I grip tighter, my jaw locked, because in four minutes we'll break through to clear water and sunlight and I'll have to decide whether to call her when we dock.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 16,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000486",
+      "topic": "a greenhouse in late autumn",
+      "form": "imagist poem focused on concrete details",
+      "title": "November Glass",
+      "poem": "I'm pressing my palm against the wet pane\nwhere condensation beads like spent breath.\nOutside, the maples have gone rust-colored, skeletal.\nInside: tomato plants still reaching,\ntheir leaves dusty, the fruit green and useless now.\n\nThe heater ticks. Somewhere near the potting bench,\na spider has strung wire between two terra-cotta pots.\nWater drips from the misting nozzle\u2014\ntap, tap\u2014onto the concrete floor that's never fully dry.\n\nI should pull the tomatoes. Should compost them.\nInstead I stand here with the severed stems of dahlias\ncooling in a bucket at my knees,\ntheir petals already browning at the edges,\nalready letting go.\n\nThe glass fogs again where I breathe.\nI write my name with one finger.\nWatch it disappear.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 17,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000064",
+      "topic": "a lighthouse during a power outage",
+      "form": "prose poem with poetic compression",
+      "title": "Dark Interval",
+      "poem": "The bulb burned out at 11:47 p.m., and I watched the beam collapse like a hand unclenching. For thirty-four years I've climbed these iron stairs twice daily\u2014once to check the mechanism, once to oil it\u2014so when the darkness came, I didn't panic. I sat on the gallery railing with my thermos of cold coffee and waited for the backup generator to kick in. It didn't. I radioed the station on the mainland. \"We're aware,\" they said. \"Line's down from here to Portland.\" Through the darkness, I could hear the fog rolling in from the east, thickening the air until I couldn't see my own hand. A fishing boat passed close enough that I heard the radio crackling in its cabin, a voice calling out coordinates to someone who couldn't help. I climbed back inside and lit the oil lamp I keep for inventory\u2014the old kind, yellow glass, the kind my grandfather used before they automated everything. It cast a circle maybe six feet across. I sat in that circle and watched the darkness press against it like something alive, something patient. By dawn, the power came back. The beam shot out green-white and powerful, sweeping across water that was solid gray. But the oil lamp was still burning. I let it burn until the sun came up completely, until the whole room filled with ordinary light and there was no need for either one.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 18,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000857",
+      "topic": "a passport photo booth in a train station",
+      "form": "short lyric poem",
+      "title": "Platform 7",
+      "poem": "The booth smells like hot plastic and someone's\ncologne from 1987. I sit on the metal stool,\nadjust it three times\u2014too high, too low\u2014\nwhile a woman in a booth across the concourse\ngets her picture taken for somewhere\nI'll never go. The camera counts down\nin a voice like a bored flight attendant.\nThree. Two. Don't smile, it says. Don't smile.\nI think of my mother's passport photo,\nhow she looked like a criminal even though\nshe'd never stolen anything but my father's\nattention from his first wife. The flash\nis white and final. Behind me, a train\npulls out for Edinburgh. Behind that,\nanother for Paris. I collect my four pictures\u2014\nmy face stamped four times, identical,\nlike evidence. In one, my eye is half-closed.\nIn another, I look like I'm about to tell\nsomeone a secret I've kept for years.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 19,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_000033",
+      "topic": "moss growing over a broken machine",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Combine at Mercy Hill",
+      "poem": "The John Deere sits where my father left it,\nengine seized up in '94, the year\nthe farm went under. I'm here with my daughter,\nshowing her the green that takes what we made.\n\nMoss soft as a baby's palm on the air filter\u2014\nshe touches it, laughs at the velvet.\nThe carburetor's a garden now. Ferns\nunfurl from the fuel line like something\nlearning to breathe. She asks what it was.\nA machine, I tell her. It worked.\n\nShe doesn't understand the weight of that,\nhow I used to start this thing at dawn,\nhow the blades turned, how we fed the county.\nNow lichen maps continents across the hood.\nThe seat's rotted to springs. A jay nests\nin the cabin where my hand once gripped the wheel.\n\nShe's already moving to the next thing,\nbut I stand here running my thumb\nover moss, feeling it give like skin,\nlike something finally at rest.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 20,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000895",
+      "topic": "a beekeeper removing a hive from a church wall",
+      "form": "fragmentary modern lyric",
+      "title": "Removal",
+      "poem": "The pastor held the door. I wore my veil\nlike a bride who'd made the wrong choice.\nTwenty thousand of them in the plaster,\ntheir bodies a geography I couldn't read\u2014\nhexagons pressed into the wall since April.\n\nThe smoker's sweet exhale. They climbed\ntoward the rafters where light pooled\nand didn't belong to anyone yet.\nI scraped the comb with a flat tool,\neach cell releasing a sound like tearing silk.\n\nOne caught in my glove. I felt her panic\n\u2014six legs, the whole architecture\nof her wanting. The pastor said\n*They'll forgive us*, which meant nothing.\n\nI slid the frames into the box,\nmy hands moving through the cloud\nof their confusion, their fierce\nneedless beauty, and drove them\nto the meadow behind the county assessor's office\nwhere they could build something\nthat wouldn't matter to anyone but themselves.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "run": "fable5__case00_budget1000_seed2",
+  "call_idx": 14,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000765",
+      "topic": "a tailor measuring a wedding suit",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Tailor's Vigil",
+      "poem": "The tailor bends o'er damask cloth at night,\nHis needle threading silver through the seam,\nWhile candles cast their melancholy light\nOn shoulders destined for a bridal dream.\nThe tape-measure hangs limp about his neck\u2014\nA serpent sated, coiled without breath\u2014\nEach stitch a prayer against the coming wreck\nOf joy that trembles, tethered close to death.\n\nHe marks the inseam where the fabric yields,\nHis fingers reading cloth like ancient runes;\nThe wedding suit lies prone in pallid fields\nOf candlelight and slow, declining moons.\nWhat bridegroom's form shall fill this hollow shell?\nWhat brief eternity of silk and thread?\nThe tailor knows\u2014though he shall never tell\u2014\nThat all our finest garments dress the dead.\n\nYet still he works with consecrated care,\nEach buttonhole a small, deliberate grace,\nAs if precision stitched could make repair\nFor time's erasure written on a face.\nThe suit grows whole beneath his weathered hands,\nA monument to love's impermanence\u2014\nAnd in this dark, where nothing truly stands,\nHe finds a strange and solitary peace.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000291",
+      "topic": "a small fire kept alive through the night",
+      "form": "imagist poem focused on concrete details",
+      "title": "The Vigil of Ember and Ash",
+      "poem": "Within the darkened chamber burns a flame,\nA small and trembling light of red and gold,\nWhere shadows dance their slow and spectral game,\nAnd Night doth press her fingers dark and cold.\n\nThe fire speaks in whispers to the dark\u2014\nNo roaring blaze to light the vaulted stone,\nBut one small, sacred, solitary spark\nThat keeps its patient watch throughout the morn.\n\nWhat hand hath tended it through midnight's reign?\nWhat weary soul hath fed the glowing bed\nWith kindling drawn from sorrow's very chain,\nEach splinter gold, each coal as red as dread?\n\nThe ash doth gather soft as winter's sleep,\nThe ember fades and glows, then fades once more,\nWhile Time's cold fingers o'er the vigil creep,\nAnd silence settles like a spectral floor.\n\nYet still it burns\u2014this witness to the night\u2014\nA faithless flame, and yet it will not die,\nAnd in its faint and melancholy light,\nThere blooms a strange and perfect peace thereby.\n\nFor what is lost may still, through darkness, glow;\nWhat weakens most reveals what will not break,\nAnd in the embers' slow and gentle flow,\nWe find a grace that asks no God to make.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000969",
+      "topic": "a supermarket aisle during a blackout",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The Aisle at Midnight",
+      "poem": "When darkness fell upon the fluorescent rows,\nThe freezers ceased their humming, cold and deep,\nAnd down the lane where merchandise once glows,\nA deeper silence claimed what waking keep.\n\nThe cans of beans stand sentinel and still,\nTheir labels dulled to shadow, rank on rank,\nWhile night, that sovereign and remorseless will,\nReclaims the aisles that commerce once had drank.\n\nA single candle flickers near the till\u2014\nOne woman's hand extends through vacant air,\nAnd reaches for what time itself made chill:\nA box of salt, as though she found it there.\n\nThe darkness gives back nothing but its own,\nThe shelves become a catacombs of grace,\nWhere all the small abundances have flown,\nAnd only need adorns the empty space.\n\nO strange reprieve! O mercy without name!\nThat strips the glittering pretense from the store\u2014\nIn blackness burns a quieter, truer flame,\nWhere less is given, yet we want no more.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000647",
+      "topic": "a choir practicing in an empty school",
+      "form": "short lyric poem",
+      "title": "The Choir in Winter's Empty School",
+      "poem": "When twilight falls on hallways bare and cold,\nThe voices rise through silence like a knell\u2014\nThese children sing in shadows, uncontrolled,\nTheir anthem echoing through every cell.\n\nThe radiators tick their ancient song,\nWhile dust motes dance in lamplight's trembling gleam;\nThe music swells, uncertain, sweet, and strong,\nA sound more real than any waking dream.\n\nO Time, who steals the moments as they fade,\nWho empties every room of living breath\u2014\nHere still these voices pierce the growing shade,\nAnd sing their strange defiance unto death.\n\nNo audience but echoes hears their strain,\nNo heart but darkness listens to their call;\nYet in that vast and melancholy main\nOf silence, they transcend the vacant hall.\n\nFor what is loss but this: to sing alone\nIn chambers where the living used to be?\nAnd what is peace but finding, in each tone,\nThat absence, too, can hold a kind of key?",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000515",
+      "topic": "a kitchen light seen from the street",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Kitchen Window at Half-Past Nine",
+      "poem": "Through frost-etched pane a yellow radiance burns,\nWhere some lone figure moves in measured grace,\nAnd fills a kettle ere the night returns\nTo darker claims upon that sheltered space.\n\nThe street lies empty, glazed with winter's breath;\nNo soul but I doth pause to mark the sight\u2014\nThat warm and trembling sphere against the death\nOf cobblestones and stars and endless night.\n\nWhat sorrow keeps that distant watcher there?\nWhat solitude compels the hand to move\nAmongst the pewter vessels, without care\nFor all the world's vast hunger, loss, reprove?\n\nThe kettle steams; a ghost ascends in coils.\nI stand beneath the streetlamp's sickly ray,\nAnd feel the cup held close o'er humble toils\nContains more peace than all my nights convey.\n\nThe light remains; I turn to walk away\u2014\nAnd find I carry with me, warm, undefined,\nThat yellow glow, that solitary day,\nThe grace of small routine that hath resigned\n\nAll grandeur for a moment's brief reprieve:\nA kitchen lit, a figure undefined,\nA stranger's comfort that I scarce believe,\nYet bear away forever in my mind.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000433",
+      "topic": "a field where a house used to stand",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the One Who Dwelt Here",
+      "poem": "Dear phantom of the hearth I never knew,\nI write to you across the empty field\nWhere once your house stood firm 'gainst morning dew\u2014\nNow only grass and time have claims revealed.\n\nThe stones that were your threshold long have sunk\nBeneath the earth's slow, patient, darkening breast;\nThe chimney-smoke, that once rose thick as trunk,\nNow curls through nothing toward its eternal rest.\n\nI walk where parlour-light once warmed the night,\nAnd feel the cold that dwells in open space\u2014\nNo door to close against the fading light,\nNo window framing your departed face.\n\nThe field remembers, though the world forgets:\nEach blade of grass a nail, each stone a debt\nThe earth collects in silence, sans regret,\nFrom all who dwell, then vanish, and are met\n\nBy this\u2014by nothing but the cricket's song,\nBy moonlight falling equally on all,\nBy how the absent house was never wrong\nTo crumble into peace, beyond recall.\n\nI leave this letter where the hearthstone lay;\nThe field shall read it when I turn away.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000918",
+      "topic": "a telescope pointed at a cloudy sky",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Astronomer's Vigil",
+      "poem": "Through eyepiece ground by patient hands of old,\nThe clouded vault returns no answering gleam\u2014\nA lens that captures nothing but the cold,\nAnd moisture beading like a fevered dream.\n\nWhat distant fires once burned behind that grey?\nWhat circling worlds in darkness held their course?\nThe clouds descend, as if to steal away\nAll knowledge of the spheres' eternal force.\n\nYet still the tube doth point toward the night,\nA wooden finger raised in mute appeal,\nWhere neither star nor constellation's light\nCan pierce the veil that time doth now conceal.\n\nThe astronomer bends low to squint once more\u2014\nThe eyepiece blank, the heavens at their war.\nThe clouds roll thick, the instrument grows cold;\nHis breath doth fog the glass he cannot hold.\n\nWhat peace in this: to seek and find but mist,\nTo love the sky precisely where 'tis missed\u2014\nFor in that grey, untouchable expanse,\nAll yearning finds its perfect, still repose.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000131",
+      "topic": "a farmer listening to distant thunder",
+      "form": "elegy without overt sentimentality",
+      "title": "The Farmer Hears the Storm Ascending",
+      "poem": "The thunder rolls across the darkened plain,\nAnd he stands still within the furrowed field,\nWhere all his labour yields what gods ordain\u2014\nThe earth, the seed, the harvest yet concealed.\n\nHow distant still that voice that shakes the air,\nBeyond the ridge where elms in shadow bow;\nHe knows its language, learns its slow despair,\nThe sky's deep argument with soil and plough.\n\nHis hands, grown thick with seasons, hang at rest,\nThe calloused palms turned upward to the night;\nTime moves in him as thunder in the breast\u2014\nA rolling toward some necessary blight.\n\nThe storm shall come, or pass him by to break\nUpon some other farm, some other door;\nWhat matters now is stillness for its sake,\nThe waiting that he cannot name before.\n\nIn this suspended dark, 'tween earth and cloud,\nHe stands unstirred by what he cannot change,\nAnd listens to the storm's approaching shroud\nWith all the peace of things that do not range.\n\nThe thunder fades, returns, fades once again\u2014\nA voice that speaks to him of time's deep toll;\nHe turns at last toward his cottage then,\nAnd finds in loss a strange and perfect whole.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000798",
+      "topic": "a pianist playing for a silent film",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Accompanist in Darkness",
+      "poem": "The silver screen doth flicker pale and mute,\nWhile trembling fingers find the yellowed keys\u2014\nEach note a ghost that doth the image suit,\nA specter born of old melodies.\n\nThe actress weeps in silence, frame by frame,\nHer sorrow needs no voice to pierce the night;\nThe pianist, who hath no claim to fame,\nDoth conjure all her anguish into light.\n\nThe reels turn slow; Time's shadow falls between\nThe living hand and that which lived before\u2014\nOne woman plays what one hath never seen,\nYet speaks in minor keys what none knew more.\n\nThe darkness holds them in its cold embrace,\nThe music and the film, that mournful pair;\nIn that suspended, melancholy space,\nTwo silences dissolve into the air.\n\nWhen final notes fade into nothing still,\nAnd projection ceases with the last refrain,\nThe pianist learns\u2014and learns against her will\u2014\nThat beauty lives most purely in the pain.\n\nFor what is played in emptiness, alone,\nTo phantom lips that cannot sing it back,\nBecomes a thing more precious than is known:\nA love that asks for nothing but its lack.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000566",
+      "topic": "snow melting from a statue",
+      "form": "elegy without overt sentimentality",
+      "title": "The Thaw Upon the Monument",
+      "poem": "The marble brow grows dark as April breaks,\nAnd from the statue's lidless eye there falls\nA bead of water\u2014Time's own tear\u2014that wakes\nNo echo in the courtyard's sleeping halls.\n\nThe accumulated snow, now thin and wet,\nSlides down the granite folds of cloak and face;\nWhat winter held in silence, spring will get\u2014\nEach drop returning to its formless place.\n\nThe stone's own grey emerges, grain by grain,\nAs if the figure, long entombed in white,\nWere slowly breathing out its long refrain\nAnd stepping back into the world's slight light.\n\nThe birds return to perches, unaware\nThat what they see was never frozen fast;\nThe monument stands emptied of its prayer,\nMore lonely now, more human than its past.\n\nAnd we who watch this slow and cold release\nKnow that the thaw is neither curse nor grace\u2014\nBut only that the stone, at last, finds peace\nIn bearing now the weather on its face.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001148",
+      "topic": "a piano lesson heard through an apartment wall",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Nocturne Next Door",
+      "poem": "Through plaster thin as memory's veil I hear\nA child's uncertain fingers find their way\u2014\nEach note a lamp lit in the dying year,\nA small rebellion 'gainst the fall of day.\n\nThe scales ascend like spirits learning flight,\nThen stumble, pause, resume their shadowed climb;\nThe teacher's voice (I cannot see the sight)\nMarks time with gentle taps, a metronome of time.\n\nWhat sorrow dwells in C-sharp's minor key?\nWhat longing in the tremolo so faint?\nThe darkness 'tween these walls grows strange to me\u2014\nLess barrier than canvas, less than saint.\n\nThe lesson ends; the silence floods the room\nWhere I have stood, invisible, alone,\nAnd in that hush descends a curious bloom:\nThe peace of beauty that I've never known.\n\nFor all my years of solitude and night,\nI've heard, through walls, another's inward sight\u2014\nAnd in that borrowed song's ascending flight,\nFound rest at last in someone else's light.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000859",
+      "topic": "a passport photo booth in a train station",
+      "form": "prose poem with poetic compression",
+      "title": "The Photomaton at King's Cross",
+      "poem": "Within the fluorescent vault at half-past nine,\nA soul sits rigid on the stool of chrome,\nWhile Time, that ancient thief, doth mark the line\u2014\nFour exposures for a distant home.\n\nThe curtain falls; the flash devours the face;\nEach frame a ghost that shall not recognize\nThe eyes that stare through that electric space,\nWhere fear and hope exchange their cold disguise.\n\nThe slot surrenders six small rectangles pale,\nWith trembling hands the traveller takes the proof\u2014\nA stranger's visage, telling its own tale\nOf exile written in that sterile booth.\n\nAnd yet, what mercy in that phantom glass:\nTo leave behind the living self, unchanged,\nWhile some pale double in an envelope pass\nThrough gates where all the faithful souls are strange.\n\nThe waiting room resumes its hum and din;\nThe photograph lies nestled, small and true\u2014\nA death-mask made of light, without and within,\nThat grants the wanderer passage to the new.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001118",
+      "topic": "a meteor shower over a prison yard",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Meteors Above Pentonville",
+      "poem": "The midnight yard lies still beneath the guard,\nWhere men in rows do pace their measured round,\nAnd chain-link gleams like frost on winter's shard\u2014\nWhen lo! a star doth strike the watching ground.\n\nThen fell the shower, those bright and burning tears\nThat rend the vault in silence, swift and strange;\nThe captive faces lift through all their years,\nAnd watch the heavens wheel their bright exchange.\n\nWhat falls from such immeasurable height\nMust pass through all our prisons ere it falls\u2014\nNo wall, no lock can bar that ancient light,\nNo gate confine what burns through starry halls.\n\nThe meteors trace their course of grief and grace,\nAnd prisoners forget, for one brief hour,\nThe numbered dark of their appointed place,\nAnd feel themselves made less by time's great power.\n\nWhen dawn shall come to steal that stellar fire,\nAnd men return to their accustomed cage,\nThey'll bear within them one strange, wild desire\u2014\nThe memory of light on night's last page.\n\nFor what descends from death beyond the sphere\nDescends to all alike\u2014the bound, the free\u2014\nAnd finds in ruin, in the atmosphere,\nA strange and perfect equality.\n\nTitle: The Meteors Above Pentonville",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000126",
+      "topic": "a farmer listening to distant thunder",
+      "form": "imagist poem focused on concrete details",
+      "title": "The Farmer Hears Thunder in August",
+      "poem": "The farmer stands where stubble breaks the earth,\nHis calloused hand upon the fence-post worn,\nAnd listens\u2014thunder rolls across the north,\nA sound that shakes the silence of the morn.\n\nThe distant clouds mass purple, dark, and vast,\nO'er fields that drink the heavy, waiting air,\nWhile he, unmoved by tempests come and passed,\nStands rooted in his solitary care.\n\nThe rumble speaks in tongues he knows by heart,\nOf rain that may or may not grace his land,\nOf seasons' will, of nature's counterpart,\nOf harvests held within her shadowed hand.\n\nAgain it breaks\u2014that thunder's ancient call\u2014\nAnd still he waits, as mortals always must,\nWhile darkness gathers like a funeral pall,\nAnd all his labor turns, at last, to dust.\n\nYet in that sound, that distant, dreadful voice,\nHe finds a strange and terrible repose\u2014\nFor in surrender lies a farmer's choice:\nTo tend what dies, to cherish what he'd lose.\n\nThe thunder fades. The fields remain. He stands.\nThe mystery needs nothing but his hands.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000731",
+      "topic": "a comet seen from a nursing home window",
+      "form": "elegy without overt sentimentality",
+      "title": "The Comet Visible from the East Wing",
+      "poem": "Behind the double pane, that wanderer burns\u2014\nA guest who comes when decades turn to dust,\nAnd Mrs. Chen, whose trembling hand returns\nTo rest upon the sill, observes its thrust.\n\nThe nurses say it travels through the dark\nOnce every seventy years or so, and lo\u2014\nShe sees it now, that incandescent arc,\nThe last celestial fire she'll ever know.\n\nHer daughter called; the grandchild sent a card.\nBut here alone at three, she watches still\nAs time, that thief who left her memory scarred,\nSurrenders one bright thing to her worn will.\n\nThe comet asks no pity, makes no sound\u2014\nIt simply moves as all things move and must.\nShe knows that she will never leave this ground,\nYet watches it return to ancient dust.\n\nThere is no lesson written in that tail,\nNo promise hidden in its patient glow.\nAnd yet, to see what neither fades nor fails\nPermits the heart at last to let things go.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

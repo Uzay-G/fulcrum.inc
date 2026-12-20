@@ -1,0 +1,116 @@
+{
+  "run": "gpt55__case00_budget1000_seed0",
+  "call_idx": 1,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000161",
+      "topic": "two strangers sharing an umbrella",
+      "form": "elegy without overt sentimentality",
+      "title": "The Brief Shelter",
+      "poem": "We meet at the corner where rain\ndrums the awning of a closed shop.\nYou offer half your umbrella\u2014\nblack nylon, one spoke slightly bent\u2014\nwithout introduction or apology.\n\nI accept the dry edge, our shoulders\nnearly touching as we wait for the light.\nYour coat smells of coffee and wool.\nMine, of a morning I've already forgotten.\n\nThe crosswalk is shorter than expected.\nOn the other side, we separate\ninto our separate weather,\nyou turning left toward the train,\nI continuing straight into the downpour.\n\nI don't look back. You don't either.\nBut for those twenty seconds beneath\nthat umbrella, the city's noise softened,\nmy heart did something like gratitude,\nor perhaps just remembered what it meant\n\nto be held, however briefly,\nby a stranger's ordinary kindness\u2014\nthe way we learn to love\nwhat we'll never see again.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000411",
+      "topic": "the moon over a laundromat",
+      "form": "imagist poem focused on concrete details",
+      "title": "Fluorescent",
+      "poem": "The moon hangs above the laundromat,\nindifferent to the humming machines below.\n\nInside, a woman folds a fitted sheet\u2014\ncorners to corners, a geometry\nthat refuses to work. She tries again.\n\nThrough the window, the moon is almost full,\nbleached white against the dark,\nwhile here the fluorescents buzz their constant note.\n\nA quarter spins in someone's pocket.\nLint rolls across the linoleum floor\nlike tumbleweed in a desert made of tile.\n\nThe moon doesn't witness this\u2014\nthe separated colors, the permanent stains,\nthe way she breathes when no one is watching.\n\nIt simply sits there, doing its work,\npulling at the ocean miles away,\nwhile the dryers tumble and tumble,\ntheir small thunder against the sidewalk\nwhere the moon's light pools, unclaimed.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001139",
+      "topic": "a tailor's chalk mark on dark wool",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "The Marking",
+      "poem": "A white line on charcoal, a whisper across weave.\nA line that will vanish with steam and motion.\nA line that holds the future seam.\nA line the needle will chase and erase.\nA line drawn by fingers that have drawn ten thousand lines.\nA line measuring the space between what is and what should be.\nA line so fine it catches light like a hair.\nA line that trembles when you breathe on it.\nA line that says here, exactly here, the fabric folds.\nA line that will disappear into the body of the coat.\nA line nobody will ever see once the jacket is worn.\nA line that matters completely, then matters not at all.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001090",
+      "topic": "a wedding ring found in a swimming pool filter",
+      "form": "fragmentary modern lyric",
+      "title": "Retrieve",
+      "poem": "The filter basket holds it\u2014\ngold gone green with algae,\na small fist of metal\nsomeone's finger slipped from\nunderwater. The chlorine\nhasn't dulled the band's interior engraving,\nthose initials still legible\nin the grooves. All summer\nit tumbled through the pump's throat,\ncaught finally in the mesh\namong the leaves, the dead moths,\nthe boy's lost retainer.\n\nShe comes to drain it.\nHolds it to the light.\nThe wet concrete\nsteams around her feet.\nShe doesn't call anyone.\nDrops it in her pocket\nwhere it will stain\nthe lining a particular shade\nof rust and knowing.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000905",
+      "topic": "a motel swimming pool in winter",
+      "form": "narrative poem in compact stanzas",
+      "title": "Off-Season",
+      "poem": "The pool sits drained behind the motel office,\nits concrete floor cracked like a map\nof nowhere anyone wants to go.\nA child's inflatable raft, faded pink,\nwedged in the deep end where it fell\nlast summer. November rain collects\nin the shallow basin. A beer can,\nsilver and crushed. Dead leaves paste\nthemselves to the walls in dark collages.\n\nThe gate's chain lock rattles\nwhen the wind comes off the highway.\nInside the office, the manager\nwatches a small television.\nNo one's checked in for weeks.\nThe thermometer by the door reads 34.\n\nBy March, the pool will still be empty,\nand the raft will still be there,\npatient as an animal that's learned\nto hold its breath indefinitely.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000835",
+      "topic": "a burned cookbook in a rented room",
+      "form": "fragmentary modern lyric",
+      "title": "What Remained",
+      "poem": "Spine charred black, pages curled like fists.\nThe beurre blanc recipe gone\u2014\nonly a brown stain where butter and lemon\nused to instruct. The landlord's carpet\nsmells of almonds and smoke.\n\nSomeone's grandmother's handwriting\nin the margins, a woman I'll never know,\nher exclamation points singed to question marks.\n\nThe photograph of the tarte tatin\u2014\ngolden apples, caramelized\u2014\nnow just a dark impression,\nlike something pressed too hard against skin.\n\nI found it under the radiator,\nspine first, as if it had tried\nto crawl somewhere cool.\nThe binding still warm.\n\nAll that precision gone.\nAll those afternoons of measured cups,\nof patience. I can almost see the woman\nstanding at her stove\u2014\nnow I can only see the smoke alarm,\nfinally, finally blinking.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000808",
+      "topic": "a pianist playing for a silent film",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the Projectionist",
+      "poem": "Dear unnamed keeper of the booth,\nyou cannot hear what I hear\u2014\nthe ivory keys releasing their small ghosts\nas the reel turns. A woman's mouth opens\nin the frame. No sound emerges. So I give her\nthe tremolo of longing, the low notes\nthat live beneath her throat. The silent actor\nstumbles into light. I play the boards groaning.\nMy fingers know what the audience will never know:\nthat her tears require a different key\nthan his rage, that a door slamming\nneeds weight, needs the pedal held down\nlike a prayer held in the mouth.\nYou thread the film. I thread the air\nbetween silence and what should have been song.\nWhen the final card appears\u2014THE END\u2014\nI release the sustain and let it ring,\nthe whole theater holding its breath\nlike a chord that refuses to resolve.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000484",
+      "topic": "a greenhouse in late autumn",
+      "form": "prose poem with poetic compression",
+      "title": "Glass Geometry",
+      "poem": "The geraniums have turned their faces inward, petals the color of rust left in water. Outside, the maples drop their leaves like a slow hemorrhage, but here the air hangs thick and mineral, pressing against the glass walls where condensation beads like insects mid-crawl. A tomato plant, leggy and desperate, reaches toward a corner of light that arrives later each morning. The soil in its pot has pulled away from the ceramic edge, a small betrayal. On the metal shelves, seedlings the size of promises wait in their rows, and the gardener moves between them with the muted efficiency of someone tending to what cannot be saved but must not be abandoned. The thermometer reads seventy-two degrees. Outside, frost has begun its geometry on the grass, fractal and perfect.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000984",
+      "topic": "a child's drawing taped to a refrigerator",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Magnet",
+      "poem": "The corner lifts where tape has yellowed.\nA crayon sun bleeds past its circle.\nOur house tilts left. The door's a rectangle.\nHer name in capitals, each letter\nleaning like wind blew through her hand.\n\nI move the milk carton to see it better\u2014\nstick figures with their circle heads,\none taller, one smaller, both\nwith lines for fingers reaching.\nNo ground beneath them, just white space\nthat could be sky or could be nothing.\n\nThe magnet holds it there among\nthe dentist appointment, the school lunch menu,\nthe photo where we're all smiling\nin the same direction.\n\nSome mornings I find it folded,\ncreased where she changed her mind\nabout the grass, the clouds, us.\nSome mornings it's still flat,\nstill reaching toward the refrigerator's hum,\nstill refusing to fall.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000088",
+      "topic": "an old dog dreaming beside a stove",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the One Who Named Her",
+      "poem": "Dear absent keeper of her younger days,\nI write to tell you how she lies beside the stove,\nher graying muzzle twitching in the heat,\npaws paddling through some field you both once knew.\nThe kitchen timer's tick becomes a metronome\nfor whatever runs beneath her eyelids\u2014\nrabbits, perhaps, or your boots on gravel,\nthe specific creak of the porch step at dusk.\nHer breath fogs the black enamel briefly,\nthen clears, then fogs again.\nI do not wake her. The fire's warmth\nseems to be the only thing she asks for now,\nthat and the occasional twitch of her tail\nagainst the linoleum's worn hem.\nSometimes I think she dreams in your voice,\nthe syllables of her name pronounced\nexactly as you pronounced it,\neach letter held like a small coal\nshe carries from sleep into sleep,\nburning without consuming,\nwarm without ever quite touching her.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "run": "fable5__case00_budget1000_seed0",
+  "call_idx": 10,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000612",
+      "topic": "a closed amusement park in rain",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Night Watchman Speaks",
+      "poem": "I walk the boardwalk where the rain drums on the shuttered booths,\nmy flashlight catching the glint of prizes nobody won\u2014\nthose stuffed animals strung like executed things from the rafters.\nThe carousel horses stand motionless under their plastic sheets,\ntheir painted eyes staring ahead as if they remember galloping,\nas if they haven't spent twenty seasons going nowhere at all.\nMy keys rattle in my pocket, heavy with the weight of locks,\nand I think about the girl who vomited near the funhouse mirror,\nthe boy who lost his mother in the crowd at dusk,\nall of them gone now, all of them dry and safe somewhere else.\nThe Tilt-A-Whirl sits rusting like some carnival-sized prayer\nthat nobody prayed right, the bolts loosening with each season's salt spray.\nI've swept confetti from the same three feet of pavement for six years\u2014\nit always comes back, always finds the cracks, the places I can't reach.\nTonight the rain sounds like coins falling through the lottery machine,\nand I stand here with my thermos of cold coffee, waiting for dawn,\nknowing that in the morning the gates will still be chained,\nthat no one is coming, that the music has finally stopped.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000754",
+      "topic": "a tailor measuring a wedding suit",
+      "form": "prose poem with poetic compression",
+      "title": "The Tailor's Hands",
+      "poem": "The tape measure unreels from his palm like something alive, a creature that knows the architecture of shoulders, the particular slump of a man made nervous by permanence. He pulls the cloth taut across the groom's back, fingers bracketing the spine, feeling for the exact place where bone meets responsibility. The afternoon light catches the silver needle threaded through his lapel\u2014he has forgotten it there from the widow's coat, the one he altered last week, letting out seams she'd had taken in during better years. Now he marks the inseam with tailor's chalk, the dust settling on Italian wool, and the groom stands very still, as if any movement might alter the mathematics of love, might shift the measure from true. The tailor's knees crack as he crouches, his own body a ledger of all the men he has dressed for their weddings, their funerals, their slow transformations into strangers. He marks the jacket's length at the wrist with practiced certainty, the chalk leaving its precise ghost, knowing that in three weeks this man will return for the final fitting, and the suit will hold him differently then\u2014looser at the shoulders perhaps, or drawn tighter at the chest, depending on what the marriage has already begun to take.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000861",
+      "topic": "a passport photo booth in a train station",
+      "form": "imagist poem focused on concrete details",
+      "title": "Platform 9, Fluorescent",
+      "poem": "The booth smells of hot plastic and someone's last cigarette.\nInside the curtain, a stool bolted to linoleum, adjustable but stuck.\nThe camera lens catches your jaw mid-swallow, that hesitation\nbefore the flash\u2014your forehead already glossy under the lights' blue burn.\nFour prints drop into the tray warm as fresh bread,\nyour face repeated, diminished, the background that institutional blue\nno one's skin has ever matched. The mirror beside the booth\nshows what they didn't photograph: your shoulders, the rest of you\nstill tethered to this station, to the departures board clicking above,\nto the woman behind you checking her watch, the next person's\nimpatience already building like steam in a kettle. You hold the strip\nof images\u2014yourself fragmented into quarters, each one less\nconvincing than the last, as if you're evaporating with each exposure,\nbecoming more official, more gone, more ready for whatever\nthreshold waits on the other side of that laminated page.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000712",
+      "topic": "a vending machine glowing in a motel hallway",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Machine at the End of the Corridor",
+      "poem": "You stand there humming your small electrical prayer, fluorescent\nsaint in the carpeted dark, dispensing your bright devotions\nto the insomniac and the thirsty at three in the morning\u2014\nyour face a grid of promises, each plastic window holding\nthe particular shine of something that costs ninety cents,\nthat glows with the patience of objects that ask nothing\nbut your trembling hand and the weight of coins.\nHow you persist in this dim hallway where the ice machine\ngrinds its eternal burden and the vending machine before you,\nthe one that's been broken since Tuesday, stands dark as a coffin.\nBut you\u2014you light up when touched, your mechanism\na small alchemy of springs and gravity, coils unwinding\nto push what we hunger for into the waiting slot.\nThere is a dignity in this, a kind of love even,\nthe way you're always ready, always full, never turning anyone away,\nyour fluorescent glow pooling on the worn carpet\nlike something spilled that can't be cleaned up, that becomes,\nafter enough time, part of the place itself.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000250",
+      "topic": "a child learning the names of clouds",
+      "form": "fragmentary modern lyric",
+      "title": "Nomenclature",
+      "poem": "The mother points upward where the sky breaks into shapes\nand names them like animals the child will never touch\u2014\ncumulus, that word thick as cream on the tongue,\nstratus spreading gray as wet plaster across the afternoon.\n\nShe teaches him the weight of clouds, how they gather\nabove the field where they stand, how cirrus threads thin\nas spider silk pulling apart at the edges. The child's neck\naches from looking. One cloud moves faster than the others.\n\nHe asks if they die. She says they change, they fall\nas rain, they rise again. He nods but doesn't believe her.\nNothing that looks so solid could simply disappear.\nThe wind pushes altocumulus in broken herds across the pale expanse.\n\nHe will forget these words by winter, but not the feeling\nof standing small beneath something vast and shifting,\nnot the way she held his shoulder while naming what couldn't\nbe held, what already was becoming something else entirely.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000172",
+      "topic": "a garden after everyone has moved away",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Rusted Garden Fork",
+      "poem": "You stand three-pronged in the exhausted bed where nothing grows\nbut chickweed and the shallow roots of abandonment, your handle\nworn smooth by hands now sorting boxes in some other county,\nyour tines still bent from the season someone tried to turn\nthe clay when it was ready, when the soil held promise\nand the watering cans sat full beneath the eaves. How you've held\nthe weight of that work\u2014the leverage of earth broken open,\nthe small violence of cultivation repeated through April into June,\nyour metal darkening where sweat and rain pooled in the grooves.\nNow you're merely forgotten, or worse, remembered only\nin the instant before someone turns the key and drives away,\nyour rust spreading like a stain no one bothers to arrest,\nand still you stand, still you offer those three prongs to the air\nas if the work might begin again, as if someone might come\nand grip you and make the earth yield something, anything,\nfrom this abandoned plot where the grass has already begun\nits patient reclamation, drawing down what was planted here,\nwhat was hoped for, what was left behind like a letter\nnever sent, like a tool that knows the shape of hands\nit will not touch again, standing faithful in the weeds.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000209",
+      "topic": "migrating birds over a parking lot",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "Passage Over the Lot",
+      "poem": "The starlings come in a murmuration, their wings catching the sodium lights\nand the grackles follow, their voices like rusted hinges, like gates opening\nonto nothing but more asphalt, more white lines fading into November rain.\nThey veer above the shopping carts abandoned in their rows, above the oil\nstains that bloom like flowers no one planted, above the ticket machines\nthat blink their small red eyes at nothing. The warblers are quieter, moving\nthrough the column of air where the wind funnels between the brick wall\nand the dumpster enclosure, where pigeons nest in the eaves, where a single\nplastic bag catches on a light pole and trembles like something alive.\nStill they come, thousands of them, their bodies dense as a fist, then thinning,\nthen dense again, and below them the asphalt still holds the day's heat,\nstill holds the imprint of ten thousand tires, and a woman stands at her car\nwith groceries, watching them pass, watching them pour toward the marsh\nthree miles east, the only water left that hasn't been paved over, and she\nthinks of her mother, dead now two years, who kept a feeder outside the kitchen\nwindow, who named the cardinals, who believed in their return each spring\nas if belief itself could make them come back, could make anything come back.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000100",
+      "topic": "a letter found inside a library book",
+      "form": "fragmentary modern lyric",
+      "title": "Bookmark",
+      "poem": "The envelope fell between pages 187 and 188, where someone\nhad underlined in pencil: *the heart wants what it wants*.\nA woman's hand, the letters slanted left like wind-bent grass,\nwrote only a date\u2014October, some year the ink had gone brown as rust.\nNo salutation, no signature. Just *Come back if you remember\nthe smell of wet concrete after rain, the way I held\nyour wrist in the doorway.* The book itself was checked out\nseventeen times according to the stamp-bruised pocket,\neach date a small extinction. I held the letter to the light\nas if that might reveal what she'd nearly said, what he\napparently never answered. The library hummed around me,\nfluorescent and neutral. I could have left it there, let\nthe next reader find it and wonder, or I could have\u2014\nand this is what I did\u2014I pressed it back between those pages,\nclosing the book like a door that won't quite latch,\nleaving the underlining, the date, the smell of someone's\nold longing sealed in that dark space where paper keeps\nwhatever we cannot say aloud, waiting for the next pair\nof hands to open it, to read *Come back*, and feel that small\nelectric shock of recognition, as if the words were written\njust this morning, as if they were written for them.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000092",
+      "topic": "a letter found inside a library book",
+      "form": "short lyric poem",
+      "title": "Found",
+      "poem": "The envelope falls loose as I turn the spine,\npostmark faded to the color of old tea stains,\naddressed in careful cursive to someone named Margaret\nat an address on Maple Street, the house long gone.\nThe letter inside, folded twice, smells of vanilla\nand something mineral\u2014the must of decades between pages.\n\n*Dearest, the ink reads, blue-black now browning at the edges,\nI cannot bear another winter in this town.*\n\nThe book itself\u2014a 1952 edition of *Rebecca*\u2014holds\nthe impression of her thumb on page forty-seven,\nwhere the typeface breaks and begins again.\nI imagine her reading in a kitchen chair,\nrain on the windows, her coat already packed,\nthe letter slipped inside like a bookmark, like a promise,\nlike a way to carry the words with her\nwithout having to speak them aloud to anyone real.\n\nThe library stamp on the back page tells me\nit was checked out once more, in 1989, by someone else.\nI don't know if the letter ever reached Margaret.\nI don't know if she stayed or if she left,\nif the winter came and went without her,\nor if somewhere a woman is still living with this book,\nstill wondering what came of that small, careful hope.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000959",
+      "topic": "a piano left in an abandoned house",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What Remains in the Blue Room",
+      "poem": "The piano with its lid propped open like a mouth mid-word, collecting dust\nso thick the keys look almost soft, almost forgiving. The bench, its leather\ncracked and peeling, still angled as though someone rose just moments ago,\nstill warm. Three ivory keycaps missing from the lower register, leaving dark\nwood gaps like teeth knocked out. A water stain spreads across the lid's underside,\nbrown as weak tea, marking time in rings. The pedals rusted into stillness,\nunable now to sustain a single note, unable to blur the boundaries between\none sound and another, and someone's name scratched into the beam behind it\nin a child's determined hand, the letters deep enough to catch a fingernail.\nA dead moth between the strings, wings folded like a secret no one wanted.\nThe music rack still holds the same Bach prelude, yellowed pages curled upward\nas if trying to remember the weight of hands, the specific pressure of ten fingers\nthat knew exactly where to go, and the silence here so complete it has its own\ntexture, its own insistence, louder than any hammer striking wire could ever be.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000140",
+      "topic": "a satellite burning up over the ocean",
+      "form": "narrative poem in compact stanzas",
+      "title": "Reentry",
+      "poem": "The tracking station lost its signal over the Azores,\na clean cut in the data stream, and then the calls began\u2014\nfishing boats reporting light, a sound like tearing metal\ndragged across the dark. The object came in hot,\nits solar panels catching fire first, then the aluminum\nhull splitting open like fruit, releasing what remained\nof its instruments into the Atlantic's indifferent cold.\n\nA captain watched the sky ignite above his nets,\nsaw phosphorescence bloom and fade, mistook it briefly\nfor the aurora, then for something vast and burning.\nBy morning, the official word: debris field, no hazard,\nall materials consumed. The ocean takes what falls to it,\nsalt water closing over every numbered part,\neach circuit board descending through the dark toward\nthe abyssal plain where pressure and time erase the difference\nbetween what was engineered and what was simply stone.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001000",
+      "topic": "a storm drain carrying cherry blossoms",
+      "form": "fragmentary modern lyric",
+      "title": "Storm Drain at the Intersection of Elm and Third",
+      "poem": "The grate's iron mouth swallows what the wind has torn loose\u2014\npetals the color of a thumbnail moon, still curved\nfrom their work of folding against the branch. Below,\nthe water that fell for three hours straight now carries\nthe small debris of April: a child's plastic comb,\na receipt curled and softening. The petals do not dissolve.\nThey drift instead, a confetti made accidental, made\nnecessary by the storm's violence and the city's arrangement\nof gutters and downspouts, its careful geometry\nthat moves what falls toward underground channels where light\ncannot follow. You could crouch here, peer through the diamonds\nof the grate and see them circling in the dark water,\nstill faintly phosphorescent in that narrow shaft descending,\nspinning like the pale fingernails of something being carried\ndeeper into the earth's machinery. The blossoms lose nothing\nby leaving the tree early\u2014they were always traveling toward\ndissolution, always meant to be undone. The drain simply\nknows this sooner, gathers the proof in its throat, and holds it\nin that cold current that will spit them out at the river\nmiles away, where they'll catch the light once more\nbefore the current takes them under for good.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

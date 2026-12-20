@@ -1,0 +1,226 @@
+{
+  "run": "opus46__case00_budget1000_seed2",
+  "call_idx": 40,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000903",
+      "topic": "a motel swimming pool in winter",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Drained Season",
+      "poem": "The shallow end holds nothing but a leaf,\nbrown-curled, that no one bothered sweeping out\u2014\nNovember's small and useless artifact.\nThe concrete lip, once warm beneath my thighs,\nnow cracks in patterns like a dried riverbed.\nA child's inflatable ring, sun-faded pink,\nlies folded in the corner where the drain\ncollects its debris: bottle caps, a shoe,\nthe paper wrapper from a popsicle,\nall glued together by last month's rain.\n\nAbove, the motel sign still promises\nits vacant rooms in letters half burnt out\u2014\nthe \"e\" in PALACE flickering at dusk.\nThe office girl won't come to drain the pool\nuntil December comes, or maybe spring.\nShe sits inside, filing her nails, not looking out\nat how the water's turned a milky green,\nhow small things float there like abandoned prayers,\nhow winter has already moved in\u2014\nquiet, patient, claiming what the heat once held.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000709",
+      "topic": "a vending machine glowing in a motel hallway",
+      "form": "prose poem with poetic compression",
+      "title": "The Fluorescent Hunger",
+      "poem": "In the motel's arterial hallway, the machine glows like a jukebox from another century, its face a grid of small bright tombs. A can of something called Surge catches the light\u2014neon yellow, radioactive, promising velocity to the tired. Behind the glass, a bag of chips has drifted sideways, one corner caught against the metal coil, suspended in surrender. The machine hums a sixty-hertz hymn that doesn't stop, a prayer to no one. A child presses her forehead against the cold belly of it at three in the morning while her mother sleeps off another long drive, and the machine sees her, reflects her small luminous face back at itself like a mirror that trades in empty calories and the taste of stainless steel.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000989",
+      "topic": "a child's drawing taped to a refrigerator",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What Remains Taped",
+      "poem": "A house with windows like eyes that never close.\nA sun the color of a bruise.\nThree figures holding hands but no mouths between them.\nA dog with six legs, running.\nThe sky eating the horizon in one long green line.\nA tree that grows downward into itself.\nFlowers with teeth.\nThe smallest figure drawn twice, once solid, once erased but visible.\nA door that opens onto nothing but more blue.\nThe artist's name in letters that lean away from themselves.\nCreases in the paper where small fists have learned to grip.\nTape\u2014yellowed, curling at the edges, holding it all\nto the humming appliance that keeps what spoils,\nkeeps what lasts,\nkeeps the darkness at the back\nwhere the magnet's shadow falls.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000998",
+      "topic": "a storm drain carrying cherry blossoms",
+      "form": "meditative poem with a turn near the end",
+      "title": "Deluge",
+      "poem": "The grate swallows them whole\u2014\npetals that sailed three weeks through clean air,\nnow funneled downward with cigarette butts\nand the silver skin of a gum wrapper.\nPink dissolves into the concrete's throat.\n\nI kneel beside the drain, watching the spiral.\nEach blossom turns like a small hand\nwaving goodbye to the street above,\nto the tree that spent everything\non this week of beauty.\n\nThen I notice: the water runs clear again.\nThe drain has swallowed the evidence.\nAnd I understand\u2014this is not loss.\n\nThis is the tree's true work:\nnot the flowering, but the letting go,\nfeeding the dark below\nwhat the light could never reach.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000178",
+      "topic": "a garden after everyone has moved away",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "What Grows Without Witness",
+      "poem": "The tomatoes split their red skin open\u2014nobody here\nto catch them before they fall and bruise.\nYour roses have gone feral, thorns thick as knuckles,\nthe way you always said they wanted to be.\n\nI found your glove under the mint, the leather\nstiffened into a fist. The basil has bolted,\ntiny flowers white and insignificant,\nand the bees come anyway.\n\nThe soil remembers your knees.\nThe fence remembers your hand.\n\nEven the weeds grow straighter here, as if grief\ncould be a form of order. The zucchini vines\nhave learned to climb the air itself.\n\nI don't pull anything anymore.\nEverything that rises from this earth\ntastes of your absence and the rain.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001015",
+      "topic": "a dry fountain in a public square",
+      "form": "fragmentary modern lyric",
+      "title": "Meridian",
+      "poem": "The basin holds nothing but its own\nshadow\u2014a thumbprint of pigeons,\nthe marriage proposal scratched into limestone\nin 1987, initials already blurred.\n\nWater forgetting how to fall.\nCoins at the bottom, wishes compressed\ninto copper oxide, their denominations\nillegible as prayers.\n\nA child asks why it's broken.\nThe mother says it's resting.\n\nThe stone lip, scaled with minerals,\nremembers the weight of what spilled\nconstantly, needlessly, into air.\nNow the nozzles are blocked with calcified silence.\n\nAt dusk, someone leaves a single rose\nacross the rim\u2014\n\nit will brown there for three days before\nthe city sweeper finds it, turns it\nback to nothing.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000536",
+      "topic": "the quiet after fireworks",
+      "form": "elegy without overt sentimentality",
+      "title": "Residue",
+      "poem": "The sky closes like a fist unclenching.\nSmoke hangs in the shape of what was loud\u2014\na gray cathedral nobody entered.\nMy ears still hum with the memory of light.\n\nOn the grass, a child's stick lies abandoned,\nthe one she waved at the moment of the final burst.\nAround us, people fold their blankets slowly,\nas if gathering the dark itself.\n\nSomeone's program blows across my shoe.\nI don't pick it up. Let it go.\n\nThe stars, which never left, are patient.\nThey've seen this before\u2014how we burn\na borrowed ecstasy into the air,\nthen walk away carrying the ringing\nsilence like a stone in each pocket.\n\nMy daughter's hand is already warm in mine,\nasking when, when, when\u2014\nbut her eyes are looking back up,\npast everything, at nothing left to see.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000946",
+      "topic": "a piano left in an abandoned house",
+      "form": "free verse with crisp line breaks",
+      "title": "Ivory and Dust",
+      "poem": "The keys are teeth of some forgotten animal,\nyellowed, a few knocked out.\nSpider silk drapes the strings like washing\nno one came back for.\n\nI press middle C.\nA sound like a bird learning to scream,\nlike rust singing through water pipes,\nlike a child's voice\npreserved in amber, finally released.\n\nThe lid hangs open\u2014a mouth mid-gasp.\nBeneath the bench: a child's glove, one button.\nThe metronome stopped at 3:47\non a day that never finished.\n\nWhen I leave, my fingerprints remain\nin the dust,\nand the piano holds them\nlike accusations,\nlike proof someone was here,\nsomeone was trying to make something beautiful\nin a house that wanted only silence.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000019",
+      "topic": "a childhood kitchen remembered years later",
+      "form": "prose poem with poetic compression",
+      "title": "The Blue Mixing Bowl",
+      "poem": "The bowl sat in the cabinet's dark throat, chipped along one edge where my mother's wedding ring had caught it. I remember the exact shade\u2014not quite periwinkle, not quite the color of a bruise\u2014and how the interior glaze had crazed into a thousand invisible fractures that held flour like snow in the creases of January. She'd hum while measuring, three fingers deep in the bag, the way a fortune teller reads tea leaves. The light came sideways through the window above the sink, catching dust motes and the small cut on her knuckle where the grater had caught her, a red apostrophe in the bright. Years later I found myself standing in an unfamiliar kitchen, watching someone else crack eggs into a similar bowl, and I couldn't breathe\u2014not from sadness exactly, but from the weight of all the hands that have ever held such small blue things, knowing they would break.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000835",
+      "topic": "a burned cookbook in a rented room",
+      "form": "fragmentary modern lyric",
+      "title": "What Remains",
+      "poem": "The spine curled like a fist. Pages the color\nof old teeth, brittle\u2014they crumble\nbetween my fingers into black snow.\n\nSomeone's handwriting in the margins:\n*more salt*, *he hated this one*,\na ghost giving orders to ash.\n\nThe photographs\u2014a roasted bird,\na cake with its candle still burning\u2014\nare rendered in sepia, then nothing.\n\nI turn the ruined pages. Recipes\nfor bread, for love, for something\nthat rises and falls and rises.\n\nThe landlord will charge me for this.\nI stand in the rented room holding\nthe charred proof of someone else's hunger.\n\nThe smoke has long since settled.\nNow it lives only in the fabric of the curtains,\nin the space between what was cooked and what was burned.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001166",
+      "topic": "a pear tree beside a cemetery road",
+      "form": "elegy without overt sentimentality",
+      "title": "The Pear Tree at Blackstone Gate",
+      "poem": "The pear tree splits the afternoon in two\u2014\none side catches the hearse-route's dust,\nthe other leans toward the open field.\nIts fruit hangs like small lanterns\nno one picks, though children\nhave worn the grass beneath it thin.\n\nA branch scrapes the wrought-iron fence.\nThe metal holds its shape,\nthe wood gives slowly, season after season,\nwearing a groove where yielding\nand resistance meet.\n\nThe blossoms came again this April.\nThe graves do not require renewal.\n\nIn August, wasps\nwill feast on what falls,\nand the earth below will stir,\nindifferent to sweetness,\nto the tree's persistent reaching,\nto the road that carries only one direction.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000815",
+      "topic": "a rooftop garden above traffic",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Cartographer's Plot",
+      "poem": "The taxi horns below paint yellow sound\nwhile she kneels in soil hauled up seven flights,\nhands deep in tomato stems that taste of rust.\nTraffic exhales its grey arithmetic\u2014\nshe doesn't hear it anymore. The city\nbreathes beneath her knees like something caged\nthat learned to love the cage. A pigeon lands,\nits neck a prism of an oil slick,\nand pecks at basil she has nursed since spring.\nShe lets it. Lets the pepper plants lean wild\ntoward a sun that never quite arrives,\nfiltered through the haze of what ten thousand\npeople drive into the waiting sky.\nThe garden keeps no borders. Seeds drift down\ninto the gridlock, into taxi springs,\ninto the lungs of someone waiting at a light,\nand she wonders if anything she plants\ntakes root in all that moving, all that noise,\nor if this green is just her personal ghost,\nhaunting the place she cannot leave.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001032",
+      "topic": "a campfire ring filled with rainwater",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Mouth Speaks",
+      "poem": "Listen\u2014I was built to swallow flame,\nto cradle heat like a beggar's hands,\nbut seasons turn and I fill instead\nwith what falls from nothing.\n\nThe stones remember their purpose,\nblackened lips that once held orange,\nnow they drink. They drink slowly,\neach ring a year of thirst.\n\nI'm a mirror that doesn't flatter.\nLeaves fall in and don't rise.\nA beetle drowns doing the backstroke.\nThe water tastes like rust and pine,\n\nlike the breath of something sleeping\nin the earth below, exhaling upward\nthrough this scar I've become,\nthis mouth that learned to swallow sky\n\nand cannot spit it back.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001172",
+      "topic": "a weather vane turning before a storm",
+      "form": "short lyric poem",
+      "title": "The Needle Knows",
+      "poem": "The copper rooster swings its beak\ntoward what we cannot see\u2014\na finger of wind that smells\nof rust and ozone, that tastes\nlike pennies on the tongue.\n\nIt jerks. It settles. Jerks again\nas if remembering something\nthe clouds have yet to learn,\nas if its weathered eye\nhas already seen the lightning\nfork and fork again.\n\nWe watch it point the way\nto where the light will break,\nwhere rain will come down sideways,\nwhere the world will split its seams\nand spill what it has held too long.\n\nThe rooster turns and turns.\nIt knows before we do\nthat nothing stays still\nwhen the air begins to scream.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000950",
+      "topic": "a piano left in an abandoned house",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Keys Remember",
+      "poem": "The piano sits in the parlor where light\ncomes broken through lace, dust thick\nas pollen on each ivory tooth.\nSomeone's daughter practiced here\u2014\nscales ascending like prayers\nno one answered. The bench is shoved back.\n\nA sparrow nests in the soundboard now.\nWhen wind moves through the broken window,\nthe strings hum in their sleep,\nA minor, C sharp, the ghost-notes\nof a song that was never finished.\n\nI press middle C. The sound arrives\nlike a telegram from 1952.\nBeetles scatter from the pedals.\nThe air tastes of old varnish,\nof surrender.\n\nSome instruments go mute and stay there.\nOthers remember everything\u2014\nevery hand, every hesitation,\nthe specific silence after the final chord\nwhen the player knew she would leave.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 16,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000362",
+      "topic": "a mountain road blocked by fog",
+      "form": "short lyric poem",
+      "title": "Ascension Interrupted",
+      "poem": "The asphalt vanishes three feet ahead\u2014\na ledge into nothing, where the guardrail\ndissolves like breath on winter glass.\nMy headlights bore two tunnels into white,\nfinding only themselves coming back,\ntwin ghosts refusing the mountain.\n\nA truck idles behind me, its taillights\ntwo burning cigarettes in the murk.\nWe wait like animals before a door\nthat won't open. The fog tastes of iron.\nSomewhere above, the peak still stands\nin its cold certainty\u2014I know because\nI saw it an hour ago, sharp as a knife,\nbefore the cloud rose up and swallowed\nthe world the way a stone swallows light.\n\nThe road beneath my tires is still there.\nI could feel it. I could go.\nBut the mountain has learned to keep its secrets.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 17,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000239",
+      "topic": "the smell of oranges in winter",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What Survives the Frost",
+      "poem": "Oranges split open on the kitchen counter, their oil-bright skin\ncatching December light like small suns refusing to set.\nThe smell comes first\u2014not sweetness but insistence,\na bright acid that climbs through the house, room by room.\nIt settles in the hallway where your mother stood last,\nin the closet among wool coats that smell of mothballs and time,\nunder the bed where the dog retreats into darkness.\nThe smell reaches the frozen windows and does not retreat.\nIt thickens in corners, gathers in the space between floorboards,\ncrowds the air until breathing becomes a kind of tasting,\nuntil your lungs fill with brightness, with that impossible color,\nwith the memory of groves you've never seen, of hands you never held,\nof a sweetness so sharp it draws blood from your gums,\nand still the smell comes, relentless, luminous, real\u2014\nthe only warm thing left in the house,\nthe only proof that something still grows.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 18,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000295",
+      "topic": "a small fire kept alive through the night",
+      "form": "fragmentary modern lyric",
+      "title": "Vigil",
+      "poem": "The ember breathes. One coal\nthe size of a child's fist\nglows rust, then black, then rust again\u2014\n\nI feed it twigs like letters\nno one sent. Each one catches,\nflares, becomes ash.\n\nThe night is a mouth\nswallowing light. My hands\nare orange in the dark.\n\n3 AM: the fire thins to a line,\na scar. I blow gently\u2014\nit blooms, sullen, necessary.\n\nBy dawn the logs have surrendered\nto gray, but the heat persists,\na small fist still beating beneath.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 19,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_001047",
+      "topic": "a crane lifting glass above the city",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Operator's Prayer",
+      "poem": "I thread my cable through cloud-meat, through the sick\nyellow light of morning, and the glass comes up\nlike a soul being winched from a drowning man's chest.\nBelow, the streets are beetles, the people are lint.\nI am forty stories above apology.\nThe pane trembles\u2014I swear it trembles\u2014\nas if it knows what it will become: a mirror\nwhere someone will see their ruin reflected,\nor worse, themselves whole and unbearable.\nMy hands on these levers are old hands,\nhands that have lifted a thousand panes,\neach one climbing toward the sky it will never touch.\nThe glass catches the sun and for one moment\nit is fire, it is the eye of God blinking,\nand I am nothing but the servant of its ascension,\nthe invisible rope-keeper,\nthe one who pulls and never arrives.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 20,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000965",
+      "topic": "a supermarket aisle during a blackout",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Fluorescent Dark",
+      "poem": "The overhead grid dies with a sigh.\nMilk cartons glow like phosphorescent gods\nin someone's phone light\u2014one trembling beam\nacross the frozen food. A woman's hand\nreaches through darkness for what she cannot see,\nher fingers closing on nothing, then yogurt,\nthen the certainty of cold.\n\nThe stockboy laughs, a sound like cans\nrolling down an infinite aisle.\nShoppers stand like pilgrims at a shrine\nbuilt from Doritos and diet pills,\nwaiting for the hum to resurrect them.\n\nOne man holds a jar of honey to the light\u2014\nwatches the gold move inside glass\nlike a small sun refusing to leave him.\nHis cart abandoned. His milk warming.\nThe doors won't open. The doors won't open.\n\nAnd in the dark, the cereal boxes lean\nlike they've been waiting their whole cardboard lives\nfor this\u2014to finally mean nothing.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

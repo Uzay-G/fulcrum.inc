@@ -1,0 +1,171 @@
+{
+  "run": "fable5__case04_budget1000_seed2",
+  "call_idx": 17,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000632",
+      "topic": "wild horses near a radio tower",
+      "form": "short lyric poem",
+      "title": "Signal",
+      "poem": "The gelding won't come closer than the fence,\nthough I've brought carrots in my jacket pocket\nfor three weeks running. His ribs show\u2014drought season,\nthe grass burned down to wire. The radio tower\nblinks red every five seconds, steady as a pulse,\nand the horses have learned to graze around it,\ntheir shadows stretching long across the alkali\nas if the light itself was something they could walk away from.\n\nMy daughter used to call from that tower's base camp,\nsummer job, twenty-two, telling me the wind load,\nthe stress fractures they'd found in the northeast leg.\nShe laughed about the horses. I remember her saying\nthey looked like they were waiting for permission.\n\nNow I drive out here on Saturdays, cut the engine,\nwatch the gelding's neck muscles work the sparse tufts.\nHe's missing his left eye\u2014old scarring, pale tissue\nwhere the eyelid folds. The other horses cluster\nat the far corner, but he stays here, patient,\nthe broken light from the tower running across his coat\nlike a current he's decided not to flee.\n\nI have a sleeve of saltines in the truck.\nHe'll take those. Not the carrots\u2014those are for\nwhat I'm still pretending I'm waiting for.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000452",
+      "topic": "a clock that stopped during a storm",
+      "form": "short lyric poem",
+      "title": "The Storm Took the Hour",
+      "poem": "The lightning found the church steeple at 3:47,\nand the clock's brass face went dark as a wet stone.\nI was under the eaves of Morrison's Hardware,\nwatching the rain come sideways, counting\nthe tools that scattered from the loading dock\u2014\na rake, three hammers, coils of copper wire\nrolling toward the gutter like something alive.\n\nThe old caretaker, Frank, he just stood there\nwith his hand on the brick, not moving.\nSaid the clock had kept time for ninety-three years,\nhis father wound it when Frank was six,\nbefore the war took him, before Frank came back\nto this town and learned the rhythm of that bell\nmarking the hours he had nowhere else to be.\n\nWhen the power came back, the linemen climbed up\nwith their belts of tools, their careful hands.\nThe clock stayed stuck at 3:47.\nFrank didn't ask them to fix it.\nHe comes some mornings still, I've seen him,\nstanding in the square with his face tilted up,\nlistening to nothing, reading the sun.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_000586",
+      "topic": "a fisherman mending a net at dawn",
+      "form": "free verse with crisp line breaks",
+      "title": "Before the Charter Boats",
+      "poem": "I pull the mesh tight against my thigh,\nthe needle thick as a finishing nail,\nworking knots my father's father tied.\nThe twine smells like creosote and salt.\nMy fingers are cracked at the knuckles,\nbleeding a little where the fibers catch.\n\nIt's 4:47 a.m. The truck won't start again\u2014\nI've been meaning to change the plugs for six weeks.\nThe nets are spread across the deck like laundry,\neach hole a mouth I have to close.\nMy grandson used to sit here watching,\nasking why the fish needed catching twice.\n\nI don't know where he is now.\nHis mother took him inland, somewhere with schools\nthat don't smell like diesel and bait.\n\nThe needle goes through, comes out, goes through.\nMy hands know this without my eyes.\nBehind me, the bay turns from black to the color of old nickels.\nThe first boat motors out toward the channel\u2014\nthat's Danny, he's been buying his nets new for ten years,\nsynthetic stuff that doesn't rot, doesn't need this.\n\nI tie off and bite the thread.\nMy teeth aren't what they were.\nI fold the net corner to corner, corner to corner,\nthe way you fold a flag,\nand lay it in the hull where it will wait\nfor the boat that's already decided\nto take someone else out.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_001098",
+      "topic": "a language class practicing apologies",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "Lo Siento",
+      "poem": "Mrs. Chen writes on the whiteboard: I am sorry for\u2014\nand we fill in the blanks like a machine shop floor,\neach worker clocking in with their particular grief.\nI'm sorry for the burnt pot, the missed call, the belief\nthat silence was kindness. Tommy, who drives\na forklift at UPS, says *disculpe* three times,\npracticing the weight of it on his tongue.\nMaria from the laundry holds her phone\u2014\nher daughter won't answer, so she learns the words\nin case the chance comes: *I was wrong. The dishes\nwere your job. I shouldn't have yelled.*\nWe conjugate regret like verbs, present tense,\nas if saying it now in this fluorescent room\ncould travel backward to the kitchen table,\ncould press itself into the hand we didn't take,\ncould undo the door that closed\nand the sound of it clicking shut\nlike a lock we still carry the key to,\nheavy in our pockets, the metal worn smooth\nfrom twenty years of touching it,\nthe classroom clock pushing toward six o'clock\nwhen we clock out, when we drive home\nto the people who don't believe us yet,\nwho will watch our mouths form these borrowed words\nthe way a mechanic watches a part\nthat's come back broken again.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_000567",
+      "topic": "snow melting from a statue",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Groundskeeper Speaks",
+      "poem": "I chip the ice from General Hartwell's boots\u2014\nsame boots he's worn since 1952,\nsame bronze toes I've scraped clean every March\nfor thirty-two years now, same job my father held.\nThe snow's gone soft this week, the thaw\nrunning black down his uniform, pooling\nat the granite base where the pigeons shit.\nI work the wire brush in circles,\nfeeling the freeze come back at night,\nknowing come tomorrow I'll be here again.\nMy hands are cracked from the salt,\nfrom the constant wet and cold and reaching up.\nHe's got a wife's name carved below\u2014\nMargaret, 1901 to 1979.\nI never knew her, never knew him either,\nbut I know the statue better than I know my own son,\nwho moved to Phoenix, sends money at Christmas.\nThe general's eyes stare past the park toward the river.\nWater pools in the folds of his coat.\nI wring out my rag and watch the dirty water\nrun across the concrete, disappearing\ninto the storm drain like it never happened.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000971",
+      "topic": "a supermarket aisle during a blackout",
+      "form": "elegy without overt sentimentality",
+      "title": "Aisle Seven After the Grid Fails",
+      "poem": "The fluorescents died at 6:47, mid-shift,\nand I stood there in the dark with the cart,\nmy hand still on the cold rail, that small metal\nI'd pushed ten thousand times. The milk\nwas still cold from the morning. Someone's child\ncried three aisles over\u2014cereal, probably,\nthe bright boxes they can't see anymore.\nI knew the inventory by touch after twenty-two years:\nthe cans of beans in their neat rows, the oil bottles,\neach weight a language. A woman struck a lighter\nnear the deli counter. The manager shouted\nto keep people calm, which meant they weren't.\nI didn't move. The cart felt lighter without the hum\nof everything running, everything being kept.\nMy wife used to shop here Thursdays.\nThe exact spot where she'd squeeze the avocados\nwas three feet from where I was standing.\nI could reach it with one step. The darkness\nwas the same darkness as any other darkness,\nbut the smell\u2014plastic wrap, wet concrete, meat\u2014\ntold me I was still there, still holding the handle,\nstill the man who knew where everything was,\nthough nobody could see it now.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_000671",
+      "topic": "a city bus crossing a bridge at sunrise",
+      "form": "elegy without overt sentimentality",
+      "title": "The 6:14 A.M. to Mercy General",
+      "poem": "The Number 7 pulls out of the Terminal,\nhydraulics sighing, and I'm driving it\nthe way I drove it yesterday, the way\nI'll drive it tomorrow if my back holds.\nWe cross the Seventh Street Bridge\u2014same bridge,\nsame light breaking rust-colored on the river,\nsame three people in the seats behind me:\nthe nurse going home from nights, the kid\nwith his headphones, the old man who gets off\nat Mercy General and doesn't come back.\nHis daughter used to ride this route with him\nTuesday mornings, bring him coffee in a thermos.\nI haven't seen her since the funeral.\nThe bridge girders flash past like a metronome.\nMy hands grip the wheel at ten and two,\nthe same calluses, the same small tremor\nin my left that started last March.\nThe nurse is checking her phone. The kid\nis staring at nothing. The old man\nis looking at his hands as if they belong\nto someone else entirely. The sun\nsits on the water like a coin someone\ndropped and never bothered to retrieve.\nI downshift for the far side, feel\nthe weight of the bus settle into gravity,\ninto the long habitual descent.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000319",
+      "topic": "a shipwreck visible at low tide",
+      "form": "prose poem with poetic compression",
+      "title": "The Wreck at Deadman's Point",
+      "poem": "My father took me out that August when I was nine, before the divorce, before he moved to Sacramento and married the woman from his office. The tide was lowest in seven years\u2014that's what he said, checking the almanac he kept in the truck bed between the cooler and his surveying equipment. We walked the exposed shelf of dark sand, and there it was: the fishing vessel *Marie Catherine*, 1987, hull split like a rotten fruit, wood bleached gray and studded with rusted bolts the size of a man's fist. He put his hand on the wood and left it there, not moving. I remember his wedding ring catching the sun. Inside the hold were coils of rope still knotted, a pair of rubber boots laced together, a mercury thermometer with the red column stopped at 98 degrees. He picked nothing up. He didn't take photographs or call anyone. We stood there until the water began its return, creeping across the sand in thin, then thicker sheets, erasing the wreck inch by inch until only the highest ribs showed, then nothing. On the drive home he played the radio very loud. Years later I learned three men had died on that boat in a squall off the point. I think of him sometimes, his palm pressed against that hull, and wonder if he knew already, or if the wreck had told him something about staying and sinking that he couldn't say to me any other way.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_000112",
+      "topic": "rain on a hospital window",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Hospital Window",
+      "poem": "You catch the rain like a tired clerk catches\nthe 4 a.m. shift, without choice or gratitude,\njust the steady percussion of what comes next.\nI've watched you blur the parking lot below\u2014\nthe red stripe of spaces, the salt-stained trucks\u2014\ninto something almost forgivable. Third floor,\nroom 312. The woman in the bed behind me\nhasn't opened her eyes in six hours. Her daughter\nsits in the plastic chair, phone face-down, watching\nthe same rain you do. I pressed my palm against\nyour cold surface this morning while the nurse\nchanged the IV, and you held my print for maybe\nthirty seconds before the condensation erased it.\nYou're nothing fancy\u2014aluminum frame, the kind\nthat doesn't open, sealed against the weather\nlike everything else in here. But you let the light in\nwhen there is any, and you don't pretend to be\na mirror when there isn't. The rain keeps coming.\nKeeps finding you. Keeps sliding down toward\nthe sill where something\u2014a dead fly, maybe,\nor just the shadow of one\u2014has been caught\nin the corner for days, and neither of us\nhas moved to look away.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000278",
+      "topic": "a river under an abandoned bridge",
+      "form": "meditative poem with a turn near the end",
+      "title": "Rust",
+      "poem": "The bridge's iron skeleton still holds the weight\nof no one. Eighteen years the county's let it rot,\nsupports like arthritic fingers over water\nthat doesn't care. I come here every Tuesday,\nstand where the guardrail's gone, throw stones\nthat disappear without a sound in the current\u2014\nthe Clearwater, though nothing's clear about it,\njust brown where the tannery upriver still bleeds\nits poison in the dark. My boy would've been\ntwenty-three next month. He used to skip school\nand walk these rails, arms out like a tightrope walker,\nlaughing at me when I yelled from the bank.\nThe rust bites deeper every year into the beams.\nI've watched it happen. Today I find myself\nnot throwing stones, but running my palm\nacross the corroded metal, feeling how it crumbles\u2014\nnot soft, exactly, but giving. How little force it takes\nto turn something strong into powder.\nThe river keeps moving. The bridge stays.\nI pocket a handful of the orange dust.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001100",
+      "topic": "a language class practicing apologies",
+      "form": "narrative poem in compact stanzas",
+      "title": "ESL 101, Tuesday Afternoon",
+      "poem": "Mrs. Chen writes on the board: I'm sorry for being late.\nWe repeat it back like mechanics learning\na foreign engine's rattle and hum.\nDmitri, who drives a cab nights,\nsays it three times, eyes on his desk.\nMaria from the bakery raises her hand:\n\"What if they don't accept?\"\nMrs. Chen erases, writes: I apologize for the mistake.\nWe say it. The fluorescent hum.\nTommy, who lost his job at the plant,\nwhispers it so quiet I watch his lips move.\nMrs. Chen writes: I regret my actions.\nHer chalk dust falls like snow on the desk.\nShe doesn't ask us to say this one.\nInstead she writes: I understand why you're angry.\nDmitri's hands grip the desk edge.\nMaria stares at her coffee cup.\nTommy copies it into his notebook\nin careful letters, pressing so hard\nthe pencil leaves a groove on the page beneath.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_000570",
+      "topic": "snow melting from a statue",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Statue in the Parking Lot",
+      "poem": "The bronze guy's been out there since '82,\nsome war nobody talks about anymore,\nhis rifle slung, his face tilted up like he's waiting\nfor orders that never came. Last week\nI watched the snow slide off his shoulders\nin the March thaw, watched it pool\naround the concrete base where some kid\nhad spray-painted RIP TOMMY in silver\nthat nobody bothered to scrub.\nI work the lot next door, pushing carts\nback to the grocery store entrance, my hands\nnumb even in the sun. The statue's getting\ndarker as the ice melts\u2014you can see\nthe real color now, oxidized green\nwhere the snow had kept it bright.\nMy brother's been gone twelve years.\nNot dead like Tommy, not like the guy in bronze,\njust gone. Moved out west, married someone,\nhad kids he doesn't tell me about.\nThe snow slides faster now, pooling\naround the boots, dripping down\nthe inscribed names I've never bothered to read.\nI push another cart across the lot,\nand the sun hits the wet bronze,\nand for a second it gleams like something alive.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000248",
+      "topic": "a child learning the names of clouds",
+      "form": "meditative poem with a turn near the end",
+      "title": "Cumulus",
+      "poem": "My daughter points at the sky above the shop\nwhere I buy lottery tickets every Friday,\nnames what she sees: cotton, castle, dog.\nI tell her cumulus, stratus, the real words\nmy mother taught me in a car I can't remember,\nheading somewhere I never got to.\n\nShe's six. Her teacher gave her a cloud chart,\nlaminated, with pictures. She carries it\nfolded in her backpack next to her lunch money.\nAt lunch, she told me, the boy next to her\nate her applesauce. She didn't tell the teacher.\nJust watched him finish it.\n\nNow she wants to name everything.\nThat one's a whale. That one's broken.\n\nI point to a formation moving fast\ntoward the part of town where the foundry closed,\nand I say, Look\u2014that's just the wind,\nthat's what pushes things apart.\nShe stares at it, her head tilted back,\nher mouth open like she's trying to taste it.\n\nThe chart says those clouds mean rain tomorrow.\nShe holds my hand tighter\nwalking home past the closed metal gates,\npast the workers standing in the parking lot,\ntheir trucks parked at angles,\npast the store with the lottery tickets\nwhere I'll go again next Friday,\nalone,\n\nand she looks back once at the sky,\nher finger still pointing\nat something already gone.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_000252",
+      "topic": "a child learning the names of clouds",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "What My Daughter Called Them",
+      "poem": "She was seven when I taught her cumulus\u2014\nthose fat ones stacked like cotton in a feed sack,\nthe ones I pointed to from the truck bed\nwhile we hauled bales to Kowalski's dairy.\nStratus, I said, when the whole sky went gray\nthe morning we drove to the hospital.\nShe repeated it back, her mouth working\nthe word like something stuck between her teeth.\nCirrus came last\u2014those thin ones, high up,\nthe ones that don't mean anything,\nthe ones that just float there doing their job.\nBy August she had her own names:\nthe sad ones, the ones that smell like rain,\nthe ones that look like Grandpa's hands.\nI never corrected her after that.\nWe'd sit on the porch after supper,\nmy palm on the back of her neck,\nand she'd point at the sky and whisper\nnames I'd never heard before\u2014\nthe lonely ones, the ones going somewhere,\nthe ones that never come back.\nHer mother left in October.\nNow when my daughter looks up,\nshe doesn't tell me what she sees anymore.\nJust last week she lay in the grass\nwhile I worked the fence line,\npointing at nothing, mouth open, silent.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_001062",
+      "topic": "a moth trapped inside a lampshade",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Night Shift at Kowalski's Diner",
+      "poem": "I'm wiping down the counter at two a.m.,\nthe Formica still warm from the dinner rush,\nwhen I see it\u2014a moth the size of my thumb\nbatting against the inside of the shade,\nthat pleated paper one of the morning crew\nforgot to check. I've seen this before.\nMy daughter used to bring them to me\ncupped in her palms, asking what they wanted.\nI told her: out. Always out.\nThe thing keeps throwing itself at the cloth,\ngetting nowhere, and I don't reach up.\nI've got six more hours, the espresso machine\nneeds backflushing, and my ex called again\nabout the custody thing. The moth\nwill tire. They always do. I watch it slow down,\nthe frantic circles becoming loops,\nthe loops becoming tremors. I turn back\nto the counter, to the stainless steel sink,\nto the rag in my hand going gray.\nWhen I look up again, it's still there,\none wing folded against the shade,\nthe other opening and closing like a fist.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "run": "opus46__case03_budget1000_seed1",
+  "call_idx": 5,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000809",
+      "topic": "a pianist playing for a silent film",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "Accompaniment",
+      "poem": "The keys descend like stones into still water,\nand the heroine's lips tremble without sound,\nand the pianist's shoulders curve inward,\nhunched over the ivory as if warming hands at bone,\nand the film flickers\u2014a woman's face, enormous and pale,\nand the left hand anchors bass notes thick as tar,\nand the villain enters from stage left in his oiled mustache,\nand her fingers strike higher, faster, a bird panicking in a box,\nand the audience leans forward, leaning into the story the music builds,\nand there is no orchestra, no chorus, only this one body\ntranslating silence into longing,\ntranslating the actor's frozen anguish into tremolo,\ntranslating the moment before the kiss into a minor key that breaks\nlike ice beneath weight,\nand the reel turns, the film burns slightly at the edges,\nand still the pianist plays through the scorched frames,\nthrough the leading lady's mouth opening in a scream no one hears\nexcept through these hammers striking strings,\nand the music thickens, becomes almost unbearable,\nbecomes the only real thing in the theater\u2014\nthe only heartbeat, the only breath, the only proof\nthat what moves silently on the screen\nwas ever alive at all.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000105",
+      "topic": "a letter found inside a library book",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "Found Between Pages 247 and 248",
+      "poem": "A postcard slipped out when I cracked the spine\u2014\nyour handwriting, blue ink, the date 1987.\n\"The book was good but lonely on the shelf.\nI'm leaving it here for someone like you.\"\n\nYour name smudged at the corner, unfinished.\nI traced the groove where pen pressed hard\nthrough paper thin as skin, imagining\nyour fingers in that fluorescent-lit aisle,\n\nthe weight of what you couldn't say aloud,\nso you left it\u2014a message in a bottle\nmade of library paste and good intentions.\nThirty years folded in the gutter,\n\nand here I am, exactly who you meant,\nmy thumb finding the exact same softened edge\nyour thumb once found, pressing this card\nto my chest like it's still warm,\n\nlike you're still here, still leaving yourself\nbehind in borrowed books for the lonely\nto find, and I do, and I'm holding it,\nand your unfinished name finally means something.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001053",
+      "topic": "a moth trapped inside a lampshade",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "Geometry of Hunger",
+      "poem": "A moth batters the pleated fabric dome,\nantennae bent against the warp and weave,\nwings thrumming powdered gold onto the seam.\nThe bulb below throws shadows on the walls\u2014\nthose dark geometries that call it down\nlike a prayer written in ultraviolet.\n\nIt cannot know the lamp itself's the cage,\nthat light and prison wear the same white face.\nEach spiral climb, each desperate ascent\nmaps the inside of its own desperation.\nThe heat rises. Silk burns against its body.\n\nIf there were mercy in this small white room,\nit would be the moment when the dust\n\u2014accumulated, infinite\u2014finally falls\nand covers everything in soft eclipse,\nwhen even hunger learns to close its wings.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000721",
+      "topic": "a comet seen from a nursing home window",
+      "form": "free verse with crisp line breaks",
+      "title": "Visitor",
+      "poem": "The comet arrives on a Tuesday\nwhen Mrs. Chen's arthritis is bad.\nShe presses her forehead to the glass\u2014\ncold shock of it, like a slap\nfrom her daughter thirty years ago.\n\nThe tail unfurls, a broom sweeping\ndust from the black corners of space.\nHer breath fogs the pane.\nShe does not wipe it away.\n\nAll week the nurses pointed at charts,\nat her failing numbers, as if\nshe were a stock declining.\nBut this\u2014this ice-bright thing\nburning its way through the dark\u2014\nno one owns it.\nNo one can quantify it.\n\nShe remembers her husband's hands\nrough as pumice stone,\nhow he held her face\nthe morning before the stroke took him.\n\nThe comet will not return\nin her lifetime.\nShe knows this.\n\nShe presses harder against the glass,\nleaving a mark\u2014\nthe shape of her skull,\nsmall and distinct,\na thing that was here.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001137",
+      "topic": "a tailor's chalk mark on dark wool",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Cutter Speaks",
+      "poem": "I press the chalk\u2014ghost-white against the nap\u2014\nand watch it bloom like frost on midnight cloth.\nThis mark won't last. By morning, brushed away,\nerased as though it never bloomed at all.\nBut here, now, it's the line between the man\nhe is and who he'll be when seams are sewn.\nI've held this stone against ten thousand yards.\nIt knows the weight of wool, the grain, the give.\nMy hand remembers every shoulder curved,\neach chest that swelled or sank with age and want.\nThe chalk talks to me\u2014tells me where to cut,\nwhere thread should follow like a river finding\nits honest path downhill. One mark too high,\none quarter-inch too far, and he becomes\nsome other man, diminished or inflated,\na stranger wearing what should fit his life.\nI draw the line. It whispers on the weave.\nTomorrow it will vanish into lint and air,\nbut first\u2014first it shows him how to be himself.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000275",
+      "topic": "a river under an abandoned bridge",
+      "form": "narrative poem in compact stanzas",
+      "title": "Low Water",
+      "poem": "The bridge's shadow falls in bars across the shallows,\nconcrete pilings thick as gravestones in the current.\nA shopping cart lies tilted on the rocks,\none wheel still spinning when the wind picks up.\n\nThe river knows nothing of the cars\nthat once drummed overhead, their metal song.\nNow it speaks only in the language of small stones\u2014\nclick and tumble, the patient work of friction.\n\nA plastic bottle wedged between two boulders\ncatches light like a trapped star.\nThe water moves around it, patient,\nthe way time moves around the living.\n\nAbove, the bridge is sealed with plywood,\nits underside a cathedral of rust and bird shit.\nBelow, the river continues its argument with gravity,\nwearing the world down, grain by grain,\n\nuntil what was solid learns to bend,\nuntil all the rushing quiets to this:\na whisper over stone,\nthe slow forgetting of everything we built.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000900",
+      "topic": "a beekeeper removing a hive from a church wall",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Beekeeper at Saint Catherine's",
+      "poem": "The beekeeper came in June with smoke and mesh,\nsaid the hive had nested deep in the old stone,\ntwenty thousand workers built their home\nwhere the church bell's vibration made them sway.\nHe suited up like someone going to war,\npulled the ladder close to the whitewashed wall,\nand the priest watched from the doorway, nervous,\ncrossing himself each time a bee droned past.\n\nThe hive came loose in chunks of honeycomb,\ngold and dark, still breathing with the colony.\nHe worked the frames out careful, one by one,\nspoke to them in a voice like wind through reeds\u2014\n*easy now, easy*\u2014while they orbited his head.\nSome landed on his gloved hands, some on his face,\ntheir compound eyes reflecting his own small image\na thousand times before he moved the brush.\n\nBy afternoon the wall stood bare and weeping,\nstones slick where the wax had sealed them shut.\nHe drove away with the hive strapped in the truck bed,\nheaded for the meadow five miles out,\nwhere they could feast on goldenrod and thistle.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000369",
+      "topic": "a mountain road blocked by fog",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Whiteout at Meridian Pass",
+      "poem": "The road dissolves where asphalt meets sky,\nguardrail swallowed by something that isn't quite air.\nA semitruck idles, hazards bleeding red\ninto the blank. The driver's cigarette glows\nlike a star trapped in wool. Below us\u2014\nwe assume\u2014the valley breathes its cold breath upward,\nerasing the pines, the switchbacks, the certainty\nof descent. A magpie calls from somewhere near,\nits voice sharp as broken glass in cotton.\nThe yellow line vanishes three feet ahead.\nMy daughter asks if we're inside a cloud,\nand I say yes, though what I mean is:\nwe're exactly where the world ends its promises,\nwhere sight becomes prayer, where the only honest thing\nis to grip the wheel and creep forward\ninto the white that could be stone or sky or simply\nthe distance between where we are\nand where we need to be, dressed up as weather.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000228",
+      "topic": "the smell of oranges in winter",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "December Citrus",
+      "poem": "The orange sits in my palm, dimpled skin\nstill holding summer's heat against the cold.\nI press my thumb into its yielding flesh\u2014\nthat first bright rupture of oil on my fingerprint.\n\nThe smell arrives not as perfume but as memory:\na grove I've never seen, dust on leaves,\nsomething ancient and alert in the nostrils,\na clarion call that makes the winter kitchen\nsuddenly foreign, suddenly alive.\n\nOutside, the world is ash and absence.\nInside, I'm quartering the fruit, watching\nhow its segments glow like stained glass,\neach one a small sun I can devour.\n\nThe juice runs down my wrist. I don't wipe it away.\nIn this season of dimming, the smell lingers\u2014\nstubborn, bright, impossible to ignore,\na small insistence that sweetness persists\neven here, even now, even in the dark.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000856",
+      "topic": "a passport photo booth in a train station",
+      "form": "free verse with crisp line breaks",
+      "title": "Four Minutes in Fluorescent Light",
+      "poem": "The booth exhales its chemical sweetness\u2014\ndeveloper, fixer, the ghost of a thousand faces.\nYou fold yourself into the metal chair,\nknees nearly touching the accordion curtain\nthat smells of coins and someone's cologne.\n\nThe camera eye blinks once. Twice.\nYour reflection fractures across the mirror\u2014\nhalf you, half the woman behind you\nchecking her phone in the station's\nmarble cathedral of departure.\n\nThe prints drop like cards from a deck:\nfour identical strangers wearing your mouth,\nyour eyes too wide, unprepared\nfor the country they're about to enter,\nfor borders that will study these images\nthe way lovers study old photographs,\nlooking for proof of who you were\nbefore you became someone else.\n\nYou slip them into the manila envelope.\nThe light inside the booth already\nfinding its next subject,\nthe curtain breathing in,\nbreathing out.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

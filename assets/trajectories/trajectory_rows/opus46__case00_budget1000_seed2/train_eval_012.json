@@ -1,0 +1,116 @@
+{
+  "run": "opus46__case00_budget1000_seed2",
+  "call_idx": 12,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001046",
+      "topic": "a crane lifting glass above the city",
+      "form": "elegy without overt sentimentality",
+      "title": "The Crane's Inventory",
+      "poem": "The cable tightens on another sheet\u2014\nreflective, empty, catching nothing but\nthe morning's wash of grey. Below, the street\ngoes on, indifferent. Glass by glass, we cut\n\nthe sky into rectangles, stack it high\nwhere no one lives yet. There's a kind of prayer\nin this, the way we lift what doesn't die\nbut only breaks, then breaks again, laid bare\n\nin penthouses that cost what three men earn\nin lifetimes. The crane swings its load, precise.\nI watch the hook catch light, see it return\nto earth, rise up, descend. The price\n\nof building is forgetting what was here\u2014\nthe old hotel, the woman in the square\nwho sold her flowers from a single tier.\nThe glass goes up. The sky goes clear.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001074",
+      "topic": "a taxidermy deer in a roadside diner",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The Diner's Permanent Guest",
+      "poem": "The buck stands in the corner, dust on his antlers,\nhis glass eyes fixed on the coffee station.\nA trucker doesn't look up from his omelet.\nThe waitress has stopped noticing\nthe way his left ear tips forward,\nhow his mouth holds that last expression\nof whatever grass he was reaching for.\n\nThe neon flickers. Someone jukebox-plays\na song about leaving, about the open road.\nThe buck's hooves don't shift.\nHis hide has held this pose for twenty years\u2014\nthe owner's father shot him in '03,\nor maybe it was '04.\nThe meat is long digested.\n\nA child points. The mother steers her away.\nOutside, headlights sweep across the lot,\nanother animal crossing between states,\nbetween the bright and the dark,\nand the buck just stands there,\nperfectly still, perfectly kept,\nthe only one in this fluorescent room\nwho will never leave.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000106",
+      "topic": "rain on a hospital window",
+      "form": "free verse with crisp line breaks",
+      "title": "The Machines Don't Notice",
+      "poem": "Rain stipples the seventh-floor window\u2014\neach drop a small fist against glass.\nInside, the monitor's green line climbs,\nplateaus, climbs again.\n\nMy mother's hand is warm.\nThe rain is cold, distant, doing\nwhat it does to everything equally:\nthe parking lot, the roof vents,\nthe plastic chairs in the waiting room\nwhere my brother fell asleep\nthree hours ago.\n\nA drop catches the light,\nrolls sideways, collides with two others,\nbecomes something heavier, larger,\nbegins its slide down.\n\nThe machines beep their indifferent rhythms.\nOutside, the city continues its drowning.\nI watch the water find its way\ndownward, always downward,\nthe only thing in this room\nthat knows exactly where it's going.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000373",
+      "topic": "a mountain road blocked by fog",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter from the Switchback",
+      "poem": "You should see how the fog takes the road\u2014\nnot gently, the way you'd imagine,\nbut absolute, erasing the white line\nmid-stripe. A truck ahead of me\nhas switched on its hazards. We're stopped\nat mile marker seven, maybe eight.\nThe guardrail is a rumor. The valley\nbelow us might as well be space.\n\nI think of your hand on the map,\ntracing this route with your thumb,\nsaying *I'll wait at the overlook.*\nBut the overlook is gone. Everything\npast the hood of this car has gone.\n\nA raven calls from somewhere in the white,\nthen calls again\u2014closer, or further,\nimpossible to tell. I cannot see\nmy hands on the wheel. I cannot see\n\nwhat comes next.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000441",
+      "topic": "the last peach at a roadside stand",
+      "form": "imagist poem focused on concrete details",
+      "title": "August Markdown",
+      "poem": "The peach sits alone in the wooden crate,\nits skin split at the seam where\ntwo halves nearly gave up meeting.\nA wasp circles the rupture\u2014\nthat small dark door.\n\nThe cardboard sign says $1.50,\nthe number crossed out, rewritten:\n$1, then 75\u00a2, the pen strokes\nlayering like tree rings, each price\na smaller surrender.\n\nDust from the highway coats one side.\nThe other still holds the blush\nof something that ripened\nwhile the others were taken.\n\nA man stops. Doesn't touch it.\nDrives on.\n\nThe wasp enters the split.\nStays.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000264",
+      "topic": "an empty theater before rehearsal",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Before the Lights",
+      "poem": "The stage holds its breath in gray afternoon.\nDust motes drift through a single shaft\nwhere someone forgot to close the curtain. A shoe,\nleft behind three seasons ago, tips on its side.\n\nThe seats face forward in perfect rows,\neach one empty the way a mouth is empty\nbefore it learns to speak. In the orchestra pit,\na pencil rolls slightly\u2014someone's vibration\nfrom the lobby doors closing two hours ago.\n\nThe ghost light burns alone, that small\nbright mercy no theater abandons.\nIt makes no shadows, casts no drama,\njust marks the space where nothing\nhas yet become something. Where the boards\nremember every footfall and forget them equally.\n\nA single program lies open on an aisle seat,\nits pages curled like hands that have given up\nasking questions. The air smells of velvet\nand the particular loneliness of ropes,\ncoiled and patient, waiting to lift\nwhat humans will never quite manage themselves.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000062",
+      "topic": "a lighthouse during a power outage",
+      "form": "short lyric poem",
+      "title": "Blackout",
+      "poem": "The lighthouse keeper climbs the iron stairs\nin darkness thick as wool, his flashlight beam\na thin white thread. Below, the ships still turn\ntheir wheels toward where the light should be,\nbut isn't. The lens sits useless in its cage,\na giant eye gone blind. He touches glass\nstill warm from afternoon, feels nothing pass\nthrough it now but his own breath fogging.\n\nThe foghorn's silent. Even that won't sound.\nHe stands at the gallery rail and thinks\nof how the light was always there before\u2014\nnot something he controlled, but carried.\nNow the dark is something else: a choice,\na failure, or the way things really are\nwhen you stop pretending. Below,\na ship's horn answers no one. Answers nothing.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000766",
+      "topic": "a ferry horn in dense fog",
+      "form": "free verse with crisp line breaks",
+      "title": "Fog Signal",
+      "poem": "The horn splits the nothing\u2014\na sound so large it has weight,\npushes against the pilothouse windows\nlike something trying to get in.\n\nThe captain doesn't flinch.\nHe's been calling into this gray\nfor thirty years, the same three notes\nthat mean I am here, I am moving,\nI am steel in a place with no edges.\n\nA gull answers once, then stops.\nEven the birds know better\nthan to trust their own voices\nwhen the world goes soft like this.\n\nOn deck, a deckhand coils rope\nhe cannot see the end of.\nThe horn sounds again\u2014\nnot a question, not quite a warning.\nJust the ferry announcing itself\nto water that won't listen,\nto fog that closes behind us\nlike a door we're still walking through.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000133",
+      "topic": "a farmer listening to distant thunder",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "What the Distance Carries",
+      "poem": "Dear Thomas,\n\nThe barometer falls like a stone down a well.\nI'm standing in the north field where you planted\nthe winter wheat\u2014it's tall enough now\nthat thunder sounds like it's coming through the stalks\nthemselves, each one a telegraph wire\nhumming with what we can't yet see.\nThe air tastes like copper. The crows\nhave already gone, but the robins stay,\npecking frantically at the darkening rows\nas if they know something I don't.\nI think of you in that city, in your dry room,\nlistening to different sounds\u2014the scrape\nof carriage wheels, voices that don't belong\nto the land. Here, the wind is turning.\nThe wheat bends all one direction now,\nand I'm thinking how a storm tells you\nwhat you really own, what owns you back.\nThe thunder again. Closer. It sounds\nlike it's clearing its throat to speak.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000343",
+      "topic": "a grandmother's sewing drawer",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "What's Left",
+      "poem": "Dear one who never learned her stitches\u2014\n\nI found the drawer still open where you left it.\nSpools of thread the colors of your childhood:\nrust, cream, a blue that matches nothing.\nNeedles threaded and abandoned, their eyes\nstill holding what she meant to mend.\nA thimble dented from her thumb.\nCloth scraps folded like letters\u2014\nthe calico from your crib sheet,\nvelvet from a coat you outgrew.\nHer measuring tape coiled like a snake\nthat knows the inches of a body\nit will never measure again.\nI picked up her silver shears.\nThey fall open in my hand\nthe way her hands fell open\nwhen she forgot to hold on.\nThe thread still has her tension in it\u2014\nsome stitches loose, some pulled so tight\nthe fabric puckers underneath.\nI'm leaving everything as is.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

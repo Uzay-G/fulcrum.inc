@@ -1,0 +1,61 @@
+{
+  "run": "haiku45__case04_budget1000_seed2",
+  "call_idx": 1,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000629",
+      "topic": "a pharmacy receipt used as a bookmark",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What the Receipt Holds",
+      "poem": "A bookmark pressed between pages 142 and 143,\nthermal paper curling at the edges like old skin,\nthe date stamped in fading purple: three months ago.\nYour name printed in capitals, misspelled as always.\nThe total: $47.83, circled in blue pen.\nIbuprofen, two boxes.\nAntacid tablets, the kind that fizz.\nA greeting card you never sent.\nHydrocortisone cream.\nCotton swabs in bulk.\nThe pharmacy technician's initials: JM.\nStore number 4782 on the strip mall's north side.\nVitamin D because the doctor said so.\nMelatonin because sleep wouldn't come.\nA roll of medical tape that cost more than seemed possible.\nThe receipt now softer than paper should be,\nabsorbed the sweat of your thumb holding it,\nholding your place in someone else's story,\nthe words above and below it pressing down,\npressing down,\nthe ink fading into the pages,\nstaining them with the evidence of small purchases,\nsmall remedies,\nsmall fails,\na map of the body's small betrayals,\nfolded now into the binding,\ncreased,\npermanent,\na bookmark that marks nothing but itself.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000701",
+      "topic": "a locksmith opening a stranger's door",
+      "form": "elegy without overt sentimentality",
+      "title": "The Locksmith's Arithmetic",
+      "poem": "The pick finds the binding pin\u2014\nthat small resistance, that catch\nlike a bird's foot closing on nothing.\nHis fingers know the weight\nof thousands of thresholds,\nthe particular grammar of each lock.\n\nThis one held a woman's things:\nmail stacked on the table,\na coffee cup ringed brown,\nthe particular dust of absence.\nHe does not inventory grief.\nThe lock opens. It always does.\n\nThe mechanism was nothing special\u2014\nfive pins, standard springs,\nthe kind installed in 1987\nwhen the building went up.\nThirty-six years of turning,\nthe same motion, the same give.\n\nHe pockets his tools, leaves\nthe door standing open\nlike a mouth mid-sentence,\nthe threshold a line he crosses\nbut does not pass through.\nOutside, the street continues its indifference.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000669",
+      "topic": "a city bus crossing a bridge at sunrise",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "First Route",
+      "poem": "The bus lurches onto the bridge as light breaks\nunevenly across the water, some panes gold,\nothers still holding the harbor's slate.\n\nA woman steadies her coffee against the sway.\nThe driver's hands know this angle, this wheel,\nthe way the structure settles under weight.\n\nBelow, the river moves its dark freight\u2014\nbottled reflections, the city's sleep-talk\ncaught between pilings and stone.\n\nThe engine sounds different here, hollow,\nbouncing off the underside like a question\nthe bridge asks itself each morning.\n\nBy the time they reach the far side,\nthe sun has separated from the horizon,\ncommitted now to its actual climb.\n\nThe bus carries them forward anyway,\nfull of people still half-asleep,\ntoward whatever the day intends.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000406",
+      "topic": "the moon over a laundromat",
+      "form": "free verse with crisp line breaks",
+      "title": "Fluorescent Witness",
+      "poem": "The moon hangs above the laundromat\nlike a coin someone forgot\nin the lint trap.\n\nInside, a woman folds fitted sheets\u2014\nthat impossible geometry\u2014\nwhile the moon watches through glass\nthat hasn't been cleaned since March.\n\nThe dryers hum their metallic hymn.\nHer reflection splits across the window:\none half in the fluorescent glare,\none half in the silver light\nthat asks nothing of her.\n\nA sock spins alone in a distant machine.\nThe moon doesn't judge it.\n\nShe pairs what matches,\nleaves the orphans in a plastic bag.\nOutside, the night sky offers\nno solutions, only steady watching,\nonly the patient indifference\nof something that has seen\na thousand loads come clean,\na thousand loads begin again.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000033",
+      "topic": "moss growing over a broken machine",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "Rust Inheritance",
+      "poem": "The conveyor belt has stopped mid-turn,\nits rollers seized with orange bloom.\nMoss spreads like a patient hand\nacross the motor housing, soft\nas felt someone left in rain.\n\nBetween the metal teeth of gears\nsmall fronds uncurl\u2014each one precise,\na fractal breathing in the shade\nthe machine itself once cast.\n\nThe bolts have wept their stains downward.\nA fern has rooted in the junction\nwhere two plates separate, a seam\nthat finally means something:\na place where life decides\nit needs no permission,\nno original function, just\nthe chemical exchange\nof what decays and what persists,\nthe way a broken thing\nbecomes the ground\nfor what was never planned.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

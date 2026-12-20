@@ -1,0 +1,94 @@
+{
+  "run": "fable5__case00_budget1000_seed0",
+  "call_idx": 1,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000161",
+      "topic": "two strangers sharing an umbrella",
+      "form": "elegy without overt sentimentality",
+      "title": "The Umbrella's Geometry",
+      "poem": "Two of us stood under the black canopy,\nrain drumming its one note against nylon.\nYour shoulder, a stranger's shoulder,\npressed the fabric down at its edge.\nI could see the small scar on your neck,\nhow you shifted your weight every few seconds\nlike a bird deciding whether to stay.\n\nThe umbrella was too small for two people\nstanding at comfortable distance. We made it work\nby accepting the asymmetry: your left side\ndrenched, my right exposed to the downpour.\nNeither of us moved to fix it.\n\nWhen the light changed and you stepped away,\nyou left a wet crescent on the sidewalk.\nI watched you dissolve into the gray street,\nyour figure thinning until it was just\nthe memory of pressure where you'd been,\nthe temporary warmth already leaving my sleeve.\n\nThe umbrella stayed mostly dry on my side.\nI held it the way you would hold something\nthat had briefly mattered, that you'd never see again,\nand kept walking.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000411",
+      "topic": "the moon over a laundromat",
+      "form": "imagist poem focused on concrete details",
+      "title": "Fluorescent",
+      "poem": "The moon hangs above the laundromat\nlike a quarter someone forgot\nin the lint trap.\n\nInside, a woman folds sheets\nthat never fully dried.\nThe hum of the dryer\nmixes with the fluorescent buzz\u2014\ntwo different whites competing.\n\nThrough the window:\nthe moon's edge\nsharp as a folded corner,\nthen soft as thermal-pressed cotton.\n\nA man feeds the machine\ndollar bill after dollar bill.\nThe soap dispenser gags.\n\nOutside, the moon continues\nits indifferent rotation.\nThe parking lot smells like\nbleach and the first frost.\n\nSomeone left a sock.\nIt sits on the counter\nwaiting for its match,\nwhich will never come.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001139",
+      "topic": "a tailor's chalk mark on dark wool",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "Marking",
+      "poem": "The chalk line doesn't disappear,\nit settles into the nap like dust,\nlike evidence, like the tailor's breath\nstill hovering over the folded edge.\n\nThe chalk line waits for the seam,\nwaits for the needle's track to cover it,\nwaits through the heat of the iron\nthat will seal it or release it.\n\nThe chalk line accumulates\u2014\na second mark parallel to the first,\nthen a third where the cuff must break,\nthen the small X's marking buttonholes,\n\neach mark a decision compressed into powder,\neach line a boundary the scissors approach,\neach accumulated marking a conversation\nbetween the tailor's hand and the wool's grain,\n\nbetween what was whole and what will separate,\nbetween the pattern's demand and the cloth's resistance,\nbetween the marks that guide and the marks that will vanish\nwhen the coat becomes itself.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001090",
+      "topic": "a wedding ring found in a swimming pool filter",
+      "form": "fragmentary modern lyric",
+      "title": "Skimmed",
+      "poem": "The chlorine-bleached basket.\nLeaf debris, hair, a bottle cap.\nAnd this: gold reduced to its thinnest argument\u2014\nband worn paper-smooth from decades\nof knuckle-turning, nervous habit.\nNo stone. Just the metal's memory\nof pressure, of skin.\n\nThe filter technician drops it in a plastic bag,\nadds it to the lost-and-found\nbetween goggles and a single flip-flop.\n\nSomeone will call,\nor won't.\nEither way, the basket resumes its work\u2014\ncatching what falls through,\nwhat the water wants\nto keep moving.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000905",
+      "topic": "a motel swimming pool in winter",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Drained End",
+      "poem": "The pool at the Sunset Inn holds nothing\nbut a Budweiser can, aluminum dimpled,\nsettling against concrete gone white with salt.\nNovember stripped the cover three weeks back\u2014\nwind took it like a napkin from a lap.\n\nThe deep end's crack spiderwebs from the drain.\nA plastic chair, faded to the color\nof old Band-Aids, tips on the shallow steps.\nThe office light burns all night anyway.\nNobody's checked the filter since September.\n\nThe manager's son threw a rock one morning,\nwatched it bounce twice and roll to rest\nagainst the rusted ladder's bottom rung.\nHis mother called him in for breakfast.\nThe ripples smoothed themselves to nothing.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000835",
+      "topic": "a burned cookbook in a rented room",
+      "form": "fragmentary modern lyric",
+      "title": "Char",
+      "poem": "The spine splits like a mouth.\nPages curl inward\u2014\neach recipe a fist.\n\nBeef bourguignon. Sole meuni\u00e8re.\nWords the landlord's mother\nmust have whispered in French.\n\nI find it wedged behind the radiator,\nits smell: not food, but time\u2014\nthe specific ash of someone else's ambition.\n\nThe margarine stains are still visible.\nPenciled notes in the margins:\n*too much salt*, *he hated this*.\n\nSome pages didn't burn.\nThe measurements remain.\nThree tablespoons. A pinch.\n\nThe fire moved through here months ago,\nthey said. Before I signed.\nThe damage was minor.\n\nI keep it anyway\u2014\nthis evidence of appetite,\nof someone cooking in a room like mine,\n\nburning it all down anyway.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000808",
+      "topic": "a pianist playing for a silent film",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the Projectionist",
+      "poem": "Dear one who threads the film through sprockets,\nI've memorized the scratch on reel three,\nthe exact frame where the actress's hand\ntrembles before the telegram arrives.\nMy fingers know the ivory's worn edge\nwhere thousands of other hands have pressed,\nand I play the tremolo when her mouth\nopens on that word we'll never hear.\nThe keys are yellowed as old newspaper.\nThe bench creaks in rhythm with the flicker\u2014\na syncopation only you and I perceive\nthrough the booth's small window.\nWhen the scene goes dark, I rest my hands\nand listen to the film's mechanical breathing,\nthe whir that means you're still up there,\nstill watching, still keeping time with me\nin this small theater where nothing speaks\nbut we two, separated by the ceiling,\nmaking sound marry with silence.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000484",
+      "topic": "a greenhouse in late autumn",
+      "form": "prose poem with poetic compression",
+      "title": "Glass Geometry",
+      "poem": "The tomato vines have gone rust-colored and skeletal, their fruit long since harvested or left to rot on the benches. Water beads on the glass panels where outside the maples have already released their leaves\u2014they collect in the corners like copper wire. The space smells of soil steaming under plastic mulch, of something ending that refuses the dignity of quick death. A single geranium blooms red in November, absurd as a birthday candle burning in an empty house. The heater clicks on at dusk, its thermostat set to fifty-five degrees, and the warm air rises and collides with the cold glass, condensing into rivers that run toward the frame. Nothing here is wild anymore\u2014everything is sustained by the brittle architecture of intention, by the decision to keep something alive when the season says otherwise.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

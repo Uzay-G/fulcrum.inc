@@ -1,0 +1,281 @@
+{
+  "run": "haiku45__case04_budget1000_seed1",
+  "call_idx": 7,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000925",
+      "topic": "a telescope pointed at a cloudy sky",
+      "form": "fragmentary modern lyric",
+      "title": "What We Paid For",
+      "poem": "The lens gathers nothing. Clouds in layers,\neach one a closed door. You spent three months' wages\non this tube of glass and certainty, dragged it\nto the darkest spot you could find\u2014\na parking lot behind the shuttered mall.\n\nI watch you adjust the eyepiece again.\nAgain. Your breath makes small clouds\nthat rise and dissolve.\n\nYou say the stars are there. Behind. Always there.\nI believe you the way I believe in your spine,\nyour heartbeat, the things I cannot see\nbut know are keeping you upright.\n\nThe clouds drift. They don't care about your wanting.\nThey don't know what you're looking for\u2014\nsome proof that distance means something,\nthat the farther away a thing is, the more true.\n\nYou lower your eye from the scope.\nIn the dark, your face is the only light I need.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000374",
+      "topic": "a mountain road blocked by fog",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What Blocks the Way",
+      "poem": "The fog comes in layers\u2014first a softening at the treeline,\nthen the mailbox across the road disappears,\nthen your neighbor's house becomes a rumor,\nthen the center line vanishes and you realize\nyou cannot tell if the road curves left or falls away entirely.\nYour headlights bounce back at you uselessly, useless.\nThe horn sounds smaller than it should.\nA mile marker emerges and vanishes like something breathing.\nYou grip the wheel tighter though tighter changes nothing.\nThe fog doesn't hate you\u2014that would be easier\u2014\nit simply doesn't know you're here.\nYour hands are sweating on plastic.\nA deer could be standing two feet ahead.\nA ravine could be two feet ahead.\nYou could be driving toward the only person you needed to see,\nor away from them, and the fog keeps you from knowing\nwhich direction matters, which choice was already made\nbefore you started climbing, before the world closed in\nlike a hand, like a mouth, like a door\nshutting quietly on everything you meant to say.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000364",
+      "topic": "a mountain road blocked by fog",
+      "form": "prose poem with poetic compression",
+      "title": "The Road Stops Here",
+      "poem": "You drive into the cloud and the world ends at your headlights. The asphalt disappears ten feet ahead, swallowed. Behind you, the town where you left everything is already gone\u2014not distant but erased, as if fog has retroactive power. Your hands grip the wheel like it's the only solid thing. The road is still there; you feel it under the tires, know it from the map you studied this morning, but knowing isn't seeing. A guardrail appears suddenly, inches from the mirror, and you understand for the first time that safety is just faith in the invisible. You could turn back. The thought comes and goes. Instead you ease off the accelerator and let the car slow to something that feels like prayer\u2014cautious, humble, willing to stop at any moment. Somewhere ahead is the pass, the descent, the city lights. Or nowhere. The road continues into the nothing and you continue into the road, both of you equally blind, equally committed.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001028",
+      "topic": "a campfire ring filled with rainwater",
+      "form": "meditative poem with a turn near the end",
+      "title": "What Collects",
+      "poem": "The ring of stones we cleared that summer\nholds rain now\u2014a perfect mirror\nwhere smoke once rose. I watch a leaf\nspin in the shallow eye of it,\noak-brown, still whole. You'd say\nlook how still it is, how held.\n\nWe never came back to burn anything.\nThe grass grew tall around the rocks.\nSomeone's tent stake rusted nearby.\nThe water doesn't know this was a place\nwhere we fed the flame with split wood,\nwhere your hand found mine in the dark\nand we didn't speak for hours.\n\nBut here's what moves me:\nthe rain doesn't care that we're gone.\nIt fills the same stone circle\nthe same way it fills any depression\nin the earth\u2014without preference,\nwithout memory. The leaf floats there\nbecause gravity and current, not because\nit's searching for us.\n\nAnd I'm grateful, actually.\nI'm grateful the stones remember nothing.\nGrateful the water is only water.\nIt means what happened there\u2014\nyour warmth, my certainty, the way\nthe embers breathed\u2014none of it \nwas meant to last, and that was never\nthe point.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000342",
+      "topic": "a grandmother's sewing drawer",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "What She Kept",
+      "poem": "<poem text>\nI found your drawer still smelling of mothballs and lavender,\nthimbles lined up like tiny brass coffins,\nneedles threaded through cork as if you'd left them mid-stitch,\nas if you might walk in any moment\nasking where I'd put your things.\n\nThe spools\u2014hundreds of them\u2014\norganized by a logic only you understood.\nNot rainbow. Not by size.\nBut the blue of your kitchen walls next to the blue of your winter coat.\nThe cream thread beside the lace you hemmed\nthe summer I wore that dress to the dance.\n\nYour fingers were always pricked. Small red moons\non the pads where you held the needle.\nYou never complained.\nYou'd just press the wound to your mouth\nand keep going.\n\nI took the tomato pincushion,\nits fabric worn soft as skin,\nand held it like evidence.\nLike proof that you were here,\nthat you fixed things\u2014socks, tears, the hems of my life\u2014\nwith hands I thought would last forever.\n\nI couldn't throw away a single spool.\n\nSo now they're mine, and sometimes I open that drawer\njust to smell the years,\nto feel the weight of all the small, invisible work\nthat held us together.\n</poem text>",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000002",
+      "topic": "a train station after midnight",
+      "form": "short lyric poem",
+      "title": "Last Train",
+      "poem": "The fluorescent lights hum a frequency\nonly the sleepless know. A woman sleeps\nagainst her suitcase, one arm crooked\nlike she's waving at something gone.\n\nThe departure board clicks and whirs,\nletters tumbling into new cities.\nNo one reads it. We all know\nwhere we're not going back to.\n\nA man counts coins on the metal bench\u2014\nnot for the fare, just counting.\nHis lips move. The numbers are prayer\nor evidence, I can't tell which.\n\nI watch my reflection in the dark window\nand don't recognize the person there\u2014\nthe one who got on this train\nto become someone else.\n\nThe 3 a.m. arrives with its diesel sigh.\nWe gather our small weight, our damage,\nand file through the doors\nlike water finding its level.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000186",
+      "topic": "a phone booth in a desert town",
+      "form": "imagist poem focused on concrete details",
+      "title": "Last Booth",
+      "poem": "The metal's hot enough to brand.\nInside, dust on the dial\u2014\nnumbers worn smooth as stones.\nA woman's voice still lives in the receiver,\nthin as wire.\n\nOutside, the street empties.\nA plastic cup tumbles past the glass.\nThe phone rings.\nNo one answers.\n\nIt rings again.\nThe sun sets behind the mountains,\nturns the booth amber, then rust.\nA truck passes.\nThe booth shakes.\n\nInside, a quarter sits on the metal shelf.\nIt catches the last light\nlike a small eye opening.\nLike someone remembering\nthey meant to call.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000170",
+      "topic": "a garden after everyone has moved away",
+      "form": "narrative poem in compact stanzas",
+      "title": "What Remains",
+      "poem": "The tomatoes split on the vine, their skins\nturning paper-thin. No one picks them.\nThe stakes I drove in last spring still stand,\ntied with twine that's come undone.\n\nI walk between the rows\u2014my rows now, though\nI never planted anything here. The lettuce\nhas bolted into bitter flowers. Squash vines\nstrangle the fence rails, their leaves big as hands.\n\nThere's a coffee mug wedged in the soil near the gate,\nrim-down, collecting water. I don't move it.\nBees still come. They know what we've forgotten:\nthat this place was meant to give.\n\nI pull one weed. Just one. My hands remember\nthe shape of work. Then I leave it to itself,\nthis tangle of growth and rot, this proof\nthat things continue without us, indifferent and alive.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_001062",
+      "topic": "a moth trapped inside a lampshade",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "What the Moth Knows",
+      "poem": "I've been circling this heat for three hours now,\nmy wings already singed at the edges,\nthe paper shade hot against my compound eyes.\nI know you're out there\u2014I can taste the night\nthrough the seam where fabric meets metal rim.\nI threw myself at that opening once,\ntwice, seventeen times. My head still rings.\n\nYou think I'm stupid, drawn to the wrong light.\nBut here's what you don't understand:\nthe moon guided my mother's mother's mother.\nThis bulb speaks the same language\u2014\nurgency, brightness, the promise of something.\nHow was I supposed to know\nthe difference between salvation and a trap?\n\nI'm smaller now. My body's already\nturning to dust against the warmth.\nSoon I won't have the strength to try the seam again.\nBut I'll keep circling, keep believing\nthere's a way out I haven't found yet\u2014\nbecause stopping means knowing\nI flew toward my own burning all along.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000337",
+      "topic": "a grandmother's sewing drawer",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Wooden Drawer",
+      "poem": "You held her hands for sixty years\u2014\nthe nicked oak, the brass pull worn smooth\nas river stone. Inside: a geography\nof unfinished things. Spools of thread\nthe color of her dresses, navy, cream,\na red she never wore but kept anyway.\nNeedles threaded and abandoned,\nthe thin filament still looped\nlike the last word she meant to say.\nButtons loose as teeth: mother-of-pearl,\nhorn, plastic shaped like flowers\nthat bloomed on coats now given away.\nI open it and smell her\u2014\nnot perfume, but the metal tang\nof scissors, the dust of decades.\nA thimble small enough for a child's thumb.\nA scrap of fabric, pattern still visible,\nfrom a dress I wore at seven.\nYou never knew you were a reliquary.\nYou never knew that to hold you now\nis to hold the exact shape of her need\nto mend, to keep, to make whole\nthe small torn things that crossed her lap.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000354",
+      "topic": "neon reflected in puddles",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "After Hours",
+      "poem": "The bar sign bleeds pink across the sidewalk's black mirror,\nand I'm standing here in my old coat, waiting for you\nto text back. The neon trembles like something alive\u2014\na heartbeat in a puddle. I watch it bend and hold,\nbent and held by nothing but water and circumstance.\n\nYou used to say I loved things that weren't real.\nThe glow swims, breaks apart when a car passes.\nI don't move. The cold finds the small gap at my collar.\n\nThis is what I want you to understand:\nI was never looking for something solid.\nI was always looking for the way light\nbehaves when it has nowhere else to go\u2014\nhow it admits defeat so beautifully,\nhow it makes something true out of reflection alone,\n\nhow it doesn't need your answer to keep shining.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000485",
+      "topic": "a greenhouse in late autumn",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Last Tomatoes",
+      "poem": "You come here to remember what grows.\nThe glass is fogged with your own breath\u2014\nNovember outside, but inside,\nstill August. Tomatoes hang heavy\non their tired vines, skin splitting\nwhere they've had too much sun, too much need.\n\nYou pinch one off. It's warm.\nYou thought warmth would feel like comfort\nbut it feels like something ending,\nsomething that doesn't know it's done.\n\nThe soil is cracked. You forgot to water\nfor three days, maybe four. Time moves differently\nin a greenhouse\u2014faster and slower both.\nYour daughter used to help you here.\nNow she's in a city you can't spell correctly,\nand you are alone with the smell of rot\nand the small mercy of one more orange fruit.\n\nYou bite it there, standing in the green dark.\nIt tastes like nothing and everything.\nTomorrow you'll let the cold in.\nLet the vines blacken. Let this end.\n\nBut not today. Today you eat.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000344",
+      "topic": "a grandmother's sewing drawer",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What She Kept",
+      "poem": "Needles bent from decades of mending,\neyes threaded with cotton dust,\nthimbles dented like tiny skulls,\nbuttons loose in a tin\u2014\nmother-of-pearl from a coat she wore once,\nplastic from something we broke,\na wooden nickel she never spent,\nand underneath: bobbins she wound by hand,\nthread in colors that no longer have names,\nrust-stained scissors that still cut clean,\na measuring tape stretched beyond its truth,\nsafety pins hooked through safety pins,\na pattern for a dress she never made,\npins with glass heads like hard candy,\na needle threader bent into a prayer,\nscraps of fabric folded small enough to hide,\nsilk from a slip, linen from a sheet,\nvelvet softer than anything alive,\nand at the bottom\u2014\na photograph of her hands,\nyoung, holding thread.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000745",
+      "topic": "a scarecrow after harvest",
+      "form": "fragmentary modern lyric",
+      "title": "What the Scarecrow Knows",
+      "poem": "The fields are gone. Stubble. Nothing to guard now.\nYou stand crooked on your wooden cross,\nstraw leaking from one sleeve like a confession.\n\nThe crows came anyway. They always do.\nYou never scared them\u2014you scared the idea of them,\nthe farmer's dream of protection\nstuffed into burlap and desperation.\n\nNovember light is honest. It shows the seams\nwhere your fabric pulls apart, the nail\nthrough your wrist catching sun.\nYou are less than you were. More true.\n\nThe children don't visit anymore.\nThere's no game in it. No field to hide in.\nJust you and the darkening and the slow\nunderstanding that you were always alone\u2014\n\nthat the straw, the button eyes, the old coat\nwere never meant to last.\nThe crows circle lower now.\nMaybe that's what you were for.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000793",
+      "topic": "a single shoe beside a canal",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "For the One Who Walked Away",
+      "poem": "Dear\u2014\n\nI found your shoe by the canal this morning,\nthe left one, sole still warm from last night's rain.\nIt sits on the stone ledge where we used to argue\nabout whether the water moved or we did.\n\nThe lace is tied. The heel is barely scuffed.\nIt looks like you simply stepped out of it\nand kept walking.\n\nI've left it there three days now.\nOther shoes accumulate beside it\u2014\na child's sneaker, something waterlogged and nameless.\nBut yours I recognize by the small tear\nwhere your pinky toe always pressed through,\ncomplaining, demanding I notice.\n\nI notice. I am noticing everything.\n\nThe way the canal reflects nothing today.\nThe way your shoe doesn't blow away\neven though nothing is holding it down.\n\nCome back for it. Come back for anything.\nThe lace is still tied. The story isn't finished.\nOr tell me that it is.\nEither way, I'm still here,\nlearning the difference between\nwhat we leave behind and what leaves us.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 16,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000465",
+      "topic": "a clock that stopped during a storm",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "3:47",
+      "poem": "The storm came in sideways, all rage and no mercy,\nand the grandfather clock in the hallway just quit.\nMy mother kept checking it through the afternoon\u2014\nthat old wood face, the brass pendulum frozen mid-swing.\n\n\"It's just the power,\" my father said, but it wasn't.\nThe power was fine. The kitchen lights blazed.\nJust that one clock, its hands locked at 3:47,\nthe exact moment the lightning hit the oak outside.\n\nI think about that now, how time stopped for something\nbut kept going for us. How we ate dinner at 6,\nwatched the news at 9, slept through the night\nwhile that clock stayed stubborn in its single moment.\n\nYears later, I asked why they never fixed it.\nMy mother looked at me like I'd asked something terrible.\n\"It stopped when it needed to,\" she said.\nI understood then\u2014she'd been checking it all these years,\nthe way some people check a grave,\nlooking for proof that something could hold still\nwhile everything else went spinning forward, away.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 17,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000291",
+      "topic": "a small fire kept alive through the night",
+      "form": "imagist poem focused on concrete details",
+      "title": "Vigil",
+      "poem": "The fire shrinks to a fist of coals.\nI feed it bark\u2014thin curls that catch\nlike breath. One stick. Not two.\n\nThe night is patient. It waits\nat the edge of the clearing,\npressing in where the light stops.\n\nMy eyes water. My fingers\nsmell of char and resin.\nI cannot sleep, so I stay.\n\nThe coals pulse orange, then deep red,\nthen almost black. I lean close.\nHeat on my cheekbones. Ash in my hair.\n\nA log shifts. Sparks rise like insects\ntoward the stars, which are also dying,\nalso burning in their distances.\n\nI will not let this go.\nNot tonight. Not while I'm here.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 18,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000966",
+      "topic": "a supermarket aisle during a blackout",
+      "form": "imagist poem focused on concrete details",
+      "title": "Aisle Seven",
+      "poem": "The fluorescent hum cuts out.\nDarkness swallows the cereal boxes.\nSomeone's cart stops mid-aisle.\n\nA woman's phone glows\u2014\npale rectangle lighting her jaw,\nher fingers finding the yogurt shelf by touch.\n\nThe cold is leaving already.\nYou can feel it in the dairy case,\nthat long exhale.\n\nA child asks what happened.\nNobody answers.\n\nIn the dark, the apples smell like apples again\u2014\nnot plastic, not nothing.\nA man reaches for one he cannot see\nand finds it exactly where it always was.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 19,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000977",
+      "topic": "a child's drawing taped to a refrigerator",
+      "form": "short lyric poem",
+      "title": "What She Drew",
+      "poem": "Your marker pressed so hard the paper buckled,\nblue sky bleeding into green grass,\na sun with eight uneven rays.\n\nI know the stick figures are us\u2014\nthe tall one, the small one, holding hands.\nNo house. No clouds.\nJust that sun, enormous, watching.\n\nWhen you asked if I liked it,\nI said yes, I love it,\nand meant: I love that you believe\nthe world fits in a rectangle.\nThat we fit.\n\nBut last night I found it fallen behind the fridge,\ndust-furred, the tape dried up.\nI taped it back. Higher this time.\nMade sure.\n\nBecause someday you'll draw people\nwho don't hold hands.\nYou'll learn the sun doesn't care\nhow many rays you give it.\n\nTonight I stood in the kitchen light,\nreally looking.\n\nThat enormous sun,\nburning through your hand.\nHow you made it so bright\nit almost hurts.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 20,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000233",
+      "topic": "the smell of oranges in winter",
+      "form": "meditative poem with a turn near the end",
+      "title": "December Fruit",
+      "poem": "You bring them home in a paper bag,\ndimpled skin still cold from the truck bed.\nI split one open and the smell\nhits like a memory I never lived\u2014\nsome kitchen that wasn't mine,\nsome winter when I was someone else's child.\n\nThe oil on my fingertips\ncatches the grey afternoon light.\nOutside, the trees are skeletal.\nThe world has forgotten color.\n\nBut this\u2014this small sun in my palm,\nthis bright thing that grew\nwhile I was learning to be afraid.\n\nI eat it slowly, section by section,\njuice running down my wrist.\nNothing lasts. Not the sweetness,\nnot this moment of standing in your kitchen\nbelieving that small things\nwere ever enough to save us.\n\nAnd yet here we are,\nthe smell still rising,\nstill reaching toward a season\nthat has no use for it,\nstill burning gold\nin a room going dark.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 21,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000139",
+      "topic": "a satellite burning up over the ocean",
+      "form": "prose poem with poetic compression",
+      "title": "Reentry",
+      "poem": "You are watching from the pier when the sky cracks open. A satellite, they'll say on the news\u2014something built in a factory in 1997, something that mapped weather patterns or counted missiles or listened to radio signals no one was supposed to hear. Now it's coming home as fire, as a thousand pieces of metal and circuit board and frozen fuel, descending at seventeen thousand miles per hour. You can't look away. The ocean doesn't look away either. It accepts what falls into it without comment, the way it accepts rain, garbage, the bodies of things that no longer belong in air. There's something honest about this ending, you think\u2014no ceremony, no careful landing, just gravity and velocity and the salt water waiting like an open mouth. For a moment you are not afraid of dying. You are only afraid of burning alone.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 22,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000391",
+      "topic": "a radio playing in another apartment",
+      "form": "free verse with crisp line breaks",
+      "title": "Thin Walls",
+      "poem": "Someone's radio bleeds through at 6 a.m.\u2014\nnot music, talk radio, a man's voice\ninsisting on something I can't quite hear.\nI lie still. The voice rises, falls.\nI imagine him in boxers, coffee going cold,\nnodding at his own arguments.\n\nBy noon I know his schedule better than my own.\nNews at seven. Jazz at nine.\nA woman's laugh at ten\u2014is she there, or a recording?\n\nLast week the silence broke me differently.\nI pressed my ear to the wall\nlike a child listening for a heartbeat.\nNothing. For three days, nothing.\n\nThis morning his radio came back.\nSame station. Same voice\nexplaining the world to someone\nwho might be listening,\nmight be asleep,\nmight be gone.\n\nI turned up my own sound\njust loud enough to hear both\u2014\nthe wall humming between us,\ntwo strangers learning\nhow to share the same thin air.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 23,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000666",
+      "topic": "a city bus crossing a bridge at sunrise",
+      "form": "imagist poem focused on concrete details",
+      "title": "6:47 A.M., Eastbound",
+      "poem": "The bus exhales diesel\nas it climbs the bridge's spine.\nInside, a woman's coffee cup\ntrembles against the armrest\u2014\none drop, then settling.\n\nThe girders cast their shadows\ncrosshatch on the windows.\nBelow, the river doesn't gleam yet;\nit's still the color of wet concrete,\nstill thinking about light.\n\nA man's forehead pressed to glass.\nHis breath fogs a small circle,\ndisappears, returns.\n\nThe sun breaks the far edge of the city\u2014\nnot gold, not orange,\nbut the exact shade of rust on a fire escape\nwe all once climbed\nbelieving we could see everything from up there.\n\nThe bus tilts slightly,\ncrossing into the light.\nNo one looks directly at it.\nThey've seen this before,\nthis small, daily proof\nthat things move forward\nwhether we're ready or not.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 24,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000477",
+      "topic": "a crow watching a funeral procession",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Crow's Accounting",
+      "poem": "I've seen worse crowds than this.\nThe black suits don't fool me\u2014\nI know black when I see it, know the weight\nof it, how it catches light like oil on water.\nThey move so slowly, as if the ground\nmight swallow them. As if slowness\ncould change anything.\n\nI perch on the limestone angel, still warm\nfrom yesterday's sun, and watch the box\ngo down. They're crying, some of them.\nI've never understood crying.\nI've seen death a thousand times\u2014\nthe fox's leavings, the cat's work,\nthe slow starvation of winter.\nNone of them wept.\n\nBut here's what moves me: after,\nwhen they've turned away and walked back\nto their cars, back to their living,\nthe old woman stays. Drops something\nshiny in the hole. A button, maybe.\nA ring.\n\nAnd I understand then. Not the crying.\nBut the *keeping*. How we hold\nthe smallest things, how we press\nour grief into objects\nand call it love.\n\nTomorrow I'll find it, dig it free.\nNot to steal it\u2014I don't steal\u2014\nbut to carry it in my beak\nfrom tree to tree to tree,\nteaching it the world,\nteaching it that some things\nrefuse to stay buried.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 25,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001115",
+      "topic": "a meteor shower over a prison yard",
+      "form": "narrative poem in compact stanzas",
+      "title": "Yard Time",
+      "poem": "The inmates stood in their rectangle of concrete,\ncounted stars the way they counted days\u2014\nmethodical, hungry. When the first meteor\ncut across the November sky, someone whispered,\nand the guards didn't move to stop it.\n\nFor three minutes, the yard held its breath.\nA man named Curtis, thirty years in,\nwept without covering his face.\nAnother pressed his forehead to the fence,\nas if proximity to light might change him.\n\nThe sky kept breaking. Each streak\na small violence, a small forgetting.\nOne man laughed\u2014actually laughed\u2014\nat the cosmic indifference of it all,\nat being small enough to wish on something\nthat burned itself to nothing\nbefore it reached the ground.\n\nWhen the show ended, they filed back inside.\nThe fluorescent hum swallowed the dark.\nBut for hours, Curtis couldn't sleep.\nHe kept his eyes open, remembering\nhow the universe had looked down at him\nand asked nothing of him at all.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

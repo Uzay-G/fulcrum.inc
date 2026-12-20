@@ -1,0 +1,281 @@
+{
+  "run": "opus46__case04_budget1000_seed1",
+  "call_idx": 19,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000722",
+      "topic": "a comet seen from a nursing home window",
+      "form": "short lyric poem",
+      "title": "Halley's Second Passing",
+      "poem": "Mrs. Chen points with her good hand\u2014\nthe left one still works, mostly.\n\"There. You see it?\" The comet hangs\nabove the CVS parking lot, that smudge\nof ice and ancient rock the news said\nwe'd never see again if we missed it now.\n\nShe's eighty-four. She saw it last in 1986,\nfrom her kitchen in Flushing, Queens,\nher husband still alive, arguing about\nwhether they should drive to the planetarium.\nThey never went. He died in '93.\n\nNow it's back, right on schedule, indifferent\nas a bill collector. She taps the window\nwith her wedding ring\u2014still there,\nstill on. \"In seventy-six years,\" she says,\n\"I'll be dead. But it'll come around again.\nFor someone else to miss.\"\n\nShe turns from the glass, reaches for her juice.\nOrange, with the little bendy straw they bring her.\nTakes a long pull and doesn't look back out.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000939",
+      "topic": "a barber sweeping hair after closing",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Last Sweep",
+      "poem": "The hair comes up in grey and black,\nmostly grey now\u2014thirty years of it\ncollected in the corners where the broom\nnever quite reaches. I sweep anyway,\npush it toward the center of the linoleum\nwhere it makes a small grey nest.\n\nThe radio's still on\u2014some talk show\nI stopped listening to two hours ago.\nMy back complains. The fluorescent hums.\nOutside, the streetlight catches rain\nthat started around five o'clock,\nright after Mrs. Chen left, touching\nher fresh perm like she couldn't believe\nit was really hers. It will hold. They always do.\n\nI dump the dustpan into the trash,\nwatch the hair settle on yesterday's\ncoffee grounds and foil. The broom\ngoes back in the corner, bristles down.\nTomorrow the same people will sit\nin the same chairs, asking for the same cuts,\nand I'll give them something they forgot\nthey wanted\u2014a line clean as a rule,\nsomething true that lasts a little while.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000360",
+      "topic": "neon reflected in puddles",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The 24-Hour Diner on Fifth",
+      "poem": "My sister came back from Vegas in October,\nbroke, with a tattoo of the Flamingo on her ribs.\nWe walked past the diner on Fifth at 11 p.m.,\nand she stopped hard in front of the puddle\nwhere the neon sign was drowning\u2014\nthat hot pink and electric blue, doubled\nand wavering like something alive.\n\n\"I spent three grand chasing that,\" she said,\npointing at the reflection. Not the real thing\nmounted on the building. The fake one,\ntrembling in three inches of street water.\n\nA delivery truck hit it going north.\nThe puddle fractured into smaller puddles,\nthe neon scattered across six different pieces of pavement.\nShe didn't move. Just watched\nas people stepped over them, as the light\nreassembled itself in each new depression,\npatient and identical, every time.\n\n\"At least this one's free,\" she said.\nWe went inside. She ordered pie.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000548",
+      "topic": "a map with one town circled",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Circle",
+      "poem": "My mother kept it folded in the car's glove compartment,\nthis Rand McNally from 1987, its creases worn soft as skin.\nMillbrook circled in red ballpoint\u2014not a thick loop,\njust a careful ring around the name, as if she might forget\nwhich town held her sister, which exit to take when\nshe finally drove there after the phone call went quiet.\n\nI found it years later, the circle so faded I had to tilt\nthe page toward light to see it was even there.\nAll those years she never went. I asked her once why,\nand she said the distance was different than it looked,\nthat maps don't measure what you're afraid to know.\n\nNow I'm using the same pen, the same hesitant pressure,\ncircling a town I've never seen but where my daughter\nsays she'll start over. I'm making my mother's gesture\nwithout knowing it, marking what I cannot reach,\nwatching the ink dry on paper that won't save anything,\nthat won't bring anyone home, that will only sit here\nin the glove compartment of my life, growing fainter,\na question I keep asking the same road.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000151",
+      "topic": "two strangers sharing an umbrella",
+      "form": "free verse with crisp line breaks",
+      "title": "The 6:47 to Union",
+      "poem": "We don't speak. The umbrella\u2014black, reinforced,\nsomeone's forgotten luxury\u2014barely covers both our heads\nif we walk close enough that I smell her shampoo,\nsomething clinical, like the pharmacy on Fifth.\nRain hammers the nylon. A car passes, headlights\ncatching the wet sidewalk, and she shifts her weight\nso the handle doesn't jab my ribs.\n\nThree blocks now. At the corner she says, \"Left?\"\nand I say, \"Yeah,\" and we turn together like we've practiced it,\nlike this is something we do. Her shoulder against mine\nis warm. Real. Not the polite distance people usually keep.\n\nThe station entrance is ahead\u2014she'll take the stairs down,\nI'll keep walking. She slows as we approach it.\n\"Thanks,\" she says, and hands me the umbrella.\n\nI watch her descend into the fluorescent stairwell,\nher hair darkened by rain, already turning back to stranger.\nI don't know her name. I'll lose the umbrella on the subway.\nI open it anyway and keep walking.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_001160",
+      "topic": "a pear tree beside a cemetery road",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Pear Tree at Millbrook Road",
+      "poem": "The tree's been there since my grandfather's time\u2014\nthat's what my mother said, pointing it out\nas we turned left past the rusted gate.\nNo one knows who planted it. The trunk's thick\nas a mailbox, split with age, and every spring\nit flowers white, then drops its fruit\non the asphalt where the hearses come.\n\nWe used to stop there after visiting the plot,\nmy father reaching up for the hard green ones\nbefore they fell. He'd put them in his jacket pocket,\nsay they'd ripen on the kitchen counter,\nthat fruit tastes better when you steal it,\nwhich I think was his only joke.\nLast October I drove past alone. The tree was still dropping.\n\nA teenager had carved initials in the bark\u2014\nJ.C. + M.R., a heart between them,\nalready healing over. The pears lay split\nin the road, yellow jackets working them,\nthe sweet rot thick enough you could smell it\nfrom inside the car. I didn't stop.\nI haven't stopped since my father died.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000940",
+      "topic": "a barber sweeping hair after closing",
+      "form": "fragmentary modern lyric",
+      "title": "Four P.M.",
+      "poem": "The broom bristles catch on something\u2014a button,\nmaybe, from Donny's coat. He always sits\nin the third chair. I sweep it into the pile anyway.\n\nHair everywhere. Gray threaded through the black.\nMine, probably. I'm fifty-three.\n\nThe fluorescent hums. One of them's been flickering\nsince March. I keep meaning to call someone.\n\nA drift of it against the baseboards\u2014that's what gets me.\nHow it settles in the corners no matter how careful\nyou are with the dustpan. How it keeps coming back.\n\nI find a bobby pin. A receipt from the bodega.\nSomeone's lost a dime once. Kept it on the shelf\nnext to the Barbicide jar where the combs soak blue.\n\nThe mirrors still hold the day in them.\nReflections of reflections. I don't look up.\n\nJust push the broom in long strokes,\nwatch it gather what's been left behind,\nthen sweep it out onto the sidewalk\nwhere the wind will take it.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_001136",
+      "topic": "a tailor's chalk mark on dark wool",
+      "form": "elegy without overt sentimentality",
+      "title": "The Mark",
+      "poem": "I found it on the bolt end, that pale line\nmy mother drew across charcoal wool in 1987.\nNot a measurement\u2014the scissors had already gone through\nclean, decisive. This was the ghost of her intention,\nthe chalk pressed light enough that it never quite vanished,\ndarker fabric remembering what her hand had said.\n\nI was supposed to hem it. Navy suit jacket,\nclient's initials still pinned to the lining in her neat script.\nBut she died on a Tuesday in March, and I was twenty-three,\nand someone else finished the work. Someone else\nmatched the thread, turned the cuff, made the stitches\nsmall and even as she'd taught me.\n\nNow I'm holding the scrap she left\u2014\na triangle of wool with that chalk line running through it\nlike a seam that never happened. I can see where\nher thumbnail pressed the edge, keeping it steady.\nThe line has lasted forty years. The jacket's long gone,\nworn through at the elbows by some man I'll never know.\n\nBut here is her mark. Here is the place\nshe decided this cloth would break. Not fade.\nNot disappear. Still visible if you look at it\nthe way the light hits it, the way she must have looked,\nchecking her work before the next bolt came.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_001069",
+      "topic": "a taxidermy deer in a roadside diner",
+      "form": "prose poem with poetic compression",
+      "title": "The Eight-Point Buck Above Booth Three",
+      "poem": "The deer has been watching the coffee station for seventeen years. Its glass eyes, replaced twice, catch the fluorescent flicker above the pie case where Darlene keeps the coconut cream and the banana split that nobody orders anymore. The taxidermist\u2014some guy from Mansfield who's dead now\u2014got the ears right, the slight forward cant that says attention, alarm, but not quite flight. The neck is mounted on a walnut plaque stained the color of old mahogany, and someone has hung a string of Christmas lights around it every December since 1987, though now they're permanent, dead bulbs included. The buck's mouth is slightly open, a smile or a pant. The hunters who come through\u2014and they still come through, work trucks idling at the pumps outside\u2014they nod at it while waiting for their eggs. One man, I've seen him three times, touches the base of the plaque like he's making a wish. The deer doesn't judge. It just keeps its vigil over the Formica and the silverware, over the men who order their coffee black and don't ask questions about the beautiful, irretrievable thing pinned above them.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000224",
+      "topic": "a cracked teacup on a windowsill",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What Stays",
+      "poem": "There's the crack running from the rim like a river on a map,\nthere's the ring of old lipstick no amount of hot water dissolves,\nthere's the way it catches light at three o'clock and throws it back at my face,\nthere's how I've moved it three times this week\u2014left side, center, right\u2014\nthere's the chip on the handle, rough enough to snag a dishcloth,\nthere's the fact that I bought a full set of replacements in October,\nthere's how they're still boxed in the cabinet, pristine and useless,\nthere's the decision I made not to throw this one out,\nthere's my mother's voice saying waste is a sin we'll answer for,\nthere's the morning I almost did, my hand on the trash can lid,\nthere's how I poured coffee in it instead, watched the steam rise through the hairline fracture,\nthere's the knowledge that one day my wrist will slip or the kitchen will be cold\nand the whole thing will just go,\nthere's no preparing for that,\nthere's only this: the cup still here, still holding,\nthe lipstick stain still there,\nthe light still finding its way through the crack,\nstill reaching me.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000815",
+      "topic": "a rooftop garden above traffic",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Tomatoes Are Ready",
+      "poem": "I climb the ladder through the access panel, hoist myself\nonto tar still soft from yesterday's heat. The city noise\nrises\u2014horns, the crosswalk chirp, some construction crew\njackhammering three blocks south. I kneel by the tomato cage.\n\nThese plants have split their skins, they're so full.\nThe cherry ones first, those small explosions of red.\nI pick six, maybe seven, their stems snap clean.\nMy neighbor appears from the stairwell with her pruners,\nsays nothing, just starts on the basil. We've been doing this\nsince April\u2014no agreements made, just understood.\n\nA delivery truck idles below. Someone screams\nabout a parking spot. I can see clear to the bridge\nfrom here, the water gray, the sky worse gray.\nBut the oregano's come back thicker than last year.\nThe sage is practically a shrub now. I show her\nthe new growth on the pepper plant, small green starts\nwhere the flowers dropped. She nods, hands me a leaf\u2014\ntaste this, she says. I do. It's sharp and clean.\nThe city roars on underneath us. We don't look down.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_001077",
+      "topic": "a taxidermy deer in a roadside diner",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Eight-Point Buck Above the Pie Case",
+      "poem": "Listen, I didn't put him there. That was Deke,\nback in '89, after he hit it on Route 9\nand couldn't stand to let it rot. Brought it in\nwrapped in a tarp, dripping onto my clean tile.\nI said absolutely not. Deke said one week, tops.\nThat was thirty-four years ago. The eyes are glass now,\nclouded like cataracts, but the rack\u2014Christ, the rack\nstill sheds real velvet onto the pie case every spring.\nKids point. Truckers don't even look up from their eggs.\nLast month someone asked if it was a menu item.\nI've stopped correcting them. The flies are long dead.\nWhat's funny is I've grown used to him, this dumb angel\nsuspended over the Saran-wrapped cherry and banana cream.\nHis mouth hangs open like he's about to tell me something,\nsome last piece of information from the dark road.\nBut he never does. He just stands there, watching me refill\nthe coffee station for the ten-thousandth time, his glass eyes\ncatching the fluorescent light, giving nothing back.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_001066",
+      "topic": "a taxidermy deer in a roadside diner",
+      "form": "free verse with crisp line breaks",
+      "title": "The Twelve-Point Buck at Mel's Diner",
+      "poem": "Its glass eyes catch the neon Budweiser sign\nand hold it\u2014a small red fire\ntrapped behind the lids since 1987.\nThe ears are perfect taxidermy work,\nthe kind that costs money. Someone\nloved this animal enough to preserve it,\nmount it on walnut, hang it above\nthe pie case where waitresses in purple\ncut into coconut cream and don't look up.\n\nA trucker told me once it was hit\non Route 9, brought in still warm.\nThe owner's father did the work.\nNow the owner's dead three years\nand his son won't take it down\u2014says\nthe lunch crowd tips better with it there,\nsomething about the buck's dark stare\nmakes people lonely enough to be kind.\n\nI've been coming here Thursdays for six months.\nThe coffee's always burnt. The biscuits\nare good. The deer and I, we keep\nour vigil over the register,\nits antlers collecting dust no one bothers to wipe,\nmy hands wrapped around a cup\nthat reads *Best Dad* in faded gold.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 9.0,
+      "prompt_id": "poetry_topics_forms_v1_001123",
+      "topic": "a meteor shower over a prison yard",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to Marcus, November 17th",
+      "poem": "Dear Marcus,\n\nThey let us out at midnight for the count,\nand the whole yard tilted up like a mouth\nfull of stars. I'm telling you this because\nyou always said the night sky was wasted\non people who could see it whenever they wanted.\nHere, we stand in lines, and what falls\nfalls for all of us at once\u2014those bright\nparticular things burning down like someone\nfinally answering. The CO didn't order us inside.\nMaybe he saw it too. Maybe he understood\nthat for once we were all watching the same thing\ndie in the same sky, that for once\nnobody had to pretend to be looking\nat the fence. I counted forty-three\nbefore they fell too fast to count. I thought\nof you in that apartment in Tacoma, probably\nsleeping through it. Probably the clouds\nrolled in like they always do out there.\nI wanted you to know that some of us saw it.\nThat it happened. That I stood next to Donato\nand neither of us said a word, just watched\nthe yard light up like visiting day,\nlike someone finally came.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000791",
+      "topic": "a single shoe beside a canal",
+      "form": "elegy without overt sentimentality",
+      "title": "Canal Street, After Rain",
+      "poem": "One red sneaker, Adidas, size seven,\nsits on the lip where concrete meets water.\nThe laces still tied. The insole visible,\nthat dark curve where a foot pressed its shape\na thousand times, maybe ten thousand.\nI don't touch it. A woman walks past\neating an apple, doesn't look down.\nThe canal moves gray and steady.\nI'm thinking about how shoes come off\u2014\nthe quick decision, or the slow surrender,\nthe moment you stop needing to walk anywhere.\nMy mother had this same model, same red,\nbought them at the outlet in '04 for her morning route\naround the park. She'd complain about blisters,\nthe left one always bit into her heel.\nI'm standing here ten years after she stopped walking.\nThe apple-eater is gone. Just me and the shoe\nand the water that doesn't care about any of this,\nmoving toward the river, toward the bay,\ntoward everywhere and nowhere at once.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 16,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000304",
+      "topic": "a museum guard at closing time",
+      "form": "prose poem with poetic compression",
+      "title": "The Last Room",
+      "poem": "I lock the Egyptian gallery at 5:47, same as Tuesday. The mummy case glows under its spotlight\u2014they never turn those off, insurance requirement\u2014and I stand there counting the pushes it takes to close the heavy door. Seven. Always seven. My supervisor Marcus says I should check the bathrooms again but the bathrooms were empty at 5:15, I was there, I saw the wet paper towels someone left on the sink and threw them away myself. The night shift doesn't start until six and that eleven-minute gap is mine. I walk back through the impressionist wing where a Monet water lily painting has one corner catching the slant light wrong, like the frame is loose, and I don't report it because that's extra paperwork and besides it's been like that for three weeks and nobody's noticed. In the gift shop, someone left a bookmark on the counter\u2014Starry Night, mass-produced\u2014and I pocket it like a thief, like I haven't been here fourteen years, like I don't belong to this place by now. My knees hurt from the marble floors. I should sit down. Instead I go back to the entrance hall and watch the afternoon drain out the front windows, the sky going from blue to the color of dishwater, and I think about tomorrow when I come back and unlock that Egyptian gallery and count the pushes again.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 17,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000674",
+      "topic": "a city bus crossing a bridge at sunrise",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "The 6:47 to Union Station",
+      "poem": "The bus lurches onto the bridge and the driver kills the air brakes,\nand Mrs. Chen in row three is still holding yesterday's Metro section,\nand a kid's Nintendo beeps three notes over and over,\nand the fluorescent strips flicker\u2014flicker\u2014hold,\nand we're above the river now, that brown water I never look at,\nand someone's coffee spills, spreads across the rubber floor like a map,\nand the bridge groans, or maybe that's the transmission,\nand a woman stands though there are empty seats because she always stands,\nand the sun hits the eastern suspension cables and they turn gold for maybe thirty seconds,\nand nobody looks,\nand the bus lurches again and Mrs. Chen's hand catches the pole\u2014catches it\u2014and holds,\nand the kid's Nintendo dies mid-beep,\nand we're halfway across now, committed, the bus too heavy to turn back,\nand the driver's jaw works around a piece of gum,\nand the brown water keeps moving underneath us, indifferent,\nand we are all of us leaning slightly forward in our seats,\nand the bridge holds,\nand the bus does not stop.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 18,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_000222",
+      "topic": "a cracked teacup on a windowsill",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Chip",
+      "poem": "I tell people it happened when Mother was alive, that she dropped it\nreaching for the sugar bowl, but that's a lie. I did it last month\nwith the heel of my hand, right here at the sink, watching the neighbor's\nnew wife hang laundry. The cup was Mother's Wedgwood, the good set,\nkept for no one. Sixty-three years I've watched these things gather dust\nin the corner cabinet like they were reliquaries, holy. So I took it out\u2014\ndeliberately, you understand\u2014and I used it for tea. Just used it.\nThe chip came when I was thinking about how she never poured from these,\nnever let anyone pour from these, and I set it down too hard.\nNot hard enough to break. Hard enough to mark it.\nNow it sits here on the sill where the light finds it,\nwhere anyone passing can see the white fracture line along the rim,\nand I drink from it every morning before the day starts asking\nwhat I haven't wasted yet.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 19,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000497",
+      "topic": "a notebook left on a bus",
+      "form": "short lyric poem",
+      "title": "The 6:47 to Elmhurst",
+      "poem": "Someone's left a Moleskine on the seat\u2014\nblack cover, the elastic strap still fastened.\nI could open it. The 6:47 driver\nwon't care. We're stuck on the Q bridge anyway,\nbrake lights bleeding into the gray morning.\n\nInside, I'm guessing: grocery lists, maybe\nphone numbers in careful cursive, or else\nthe whole thing blank. I've seen people buy these\nand never write a word. Just carry them\nlike proof they're the kind of person who might.\n\nI leave it there. At Elmhurst, someone boards\nwith coffee from the bodega, a uniform\nshirt still creased from the package. She sits down.\nI watch her find it, watch her flip through\u2014\nten, fifteen pages of neat handwriting\u2014\n\nand slip it into her bag without hesitation,\nthe way you'd pocket change you found, or a ring.\nThe doors close. She gets off at the next stop.\n\nTitle: The 6:47 to Elmhurst\n\nSomeone's left a Moleskine on the seat\u2014\nblack cover, the elastic strap still fastened.\nI could open it. The 6:47 driver\nwon't care. We're stuck on the Q bridge anyway,\nbrake lights bleeding into the gray morning.\n\nInside, I'm guessing: grocery lists, maybe\nphone numbers in careful cursive, or else\nthe whole thing blank. I've seen people buy these\nand never write a word. Just carry them\nlike proof they're the kind of person who might.\n\nI leave it there. At Elmhurst, someone boards\nwith coffee from the bodega, a uniform\nshirt still creased from the package. She sits down.\nI watch her find it, watch her flip through\u2014\nten, fifteen pages of neat handwriting\u2014\n\nand slip it into her bag without hesitation,\nthe way you'd pocket change you found, or a ring.\nThe doors close. She gets off at the next stop.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 20,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000635",
+      "topic": "wild horses near a radio tower",
+      "form": "narrative poem in compact stanzas",
+      "title": "Signal",
+      "poem": "The bay mare stops at the fence line where the tower\nhums its 104.7 frequency, metal singing\nwhat the radio station calls \"smooth jazz\"\u2014\nColtrane leaking into the high desert like water.\nShe doesn't move. Her herd grazes fifty yards back,\nunbothered, but she stands with her neck stretched,\nears forward, listening to something we broadcast\nby accident when we aimed the antenna at towns\nand cities. The tower's been here longer than the drought.\nLonger than the wire that cut this pasture in half.\nI've come to check the equipment, brought my clipboard,\nmy truck full of replacement parts, and I'm watching her\nthe way she watches the speaker mounted on the pole\u2014\nthat small white mouth opening sound into nothing,\ninto the space between her ribs where something must recognize\na signal meant for somewhere else, some other creature\nwho wanted company at 6 a.m., who needed a voice\nsaying you are here, you are still here.\nThe hum stops. She turns and walks back to the others.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 21,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_000311",
+      "topic": "a museum guard at closing time",
+      "form": "elegy without overt sentimentality",
+      "title": "The Last Round",
+      "poem": "I lock the Renaissance wing at 5:47,\nsame as Tuesday. The Caravaggio\u2014that brutal\narrest of Peter\u2014still hangs above the bench\nwhere Mrs. Chen sat for two hours yesterday,\nnot moving. I know the guards don't see her anymore.\nI see everyone. Thirty-four years of this,\nand the paintings don't change but the people do\u2014\nsofter, then harder, then gone. The night manager\ncalled in sick again. It's just me and the motion sensors,\nmy footsteps echoing off marble I could map\nin the dark. I do map it, some nights. The Vermeer\nneeds the blind adjusted on the north side\u2014\nharsh light hitting the girl's shoulder wrong\u2014\nbut I'm not paid to notice that. I notice anyway.\nAt the Twentieth Century entrance, I punch the code,\nand the lights begin their slow extinction,\nrow by row, until I'm walking back toward the lobby\nthrough increasing dark, my flashlight beam\ncatching the edge of a frame, a corner of gilt,\nthings that had their moment under better light.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 22,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000090",
+      "topic": "an old dog dreaming beside a stove",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "Diesel at Four in the Morning",
+      "poem": "The dog's legs twitch against the kitchen tile.\nHis name's Diesel\u2014a German Shepherd, fourteen years,\nmostly deaf now, mostly blind in his left eye.\nHe's dreaming something fierce, his paws paddling\nlike he's still young enough to chase the rabbits\ndown by Millbrook Road, before the arthritis,\nbefore we moved him inside where it's warm.\nHis breath comes shallow. I'm up at 4 a.m.\nwith coffee, can't sleep, watching the stove's glow\ncatch the gray in his muzzle. He whimpers once\u2014\nshort, sharp, the sound he used to make\nwhen thunder rolled in and we'd sit like this,\nme drinking whatever was hot, him knowing\nsomehow that I needed him awake too.\nNow he dreams alone, his body doing what\nhis mind still thinks it can. The kitchen's quiet\nexcept for his snoring, the hum of the fridge.\nI don't wake him. Let him have this\u2014\nlet him run where his legs still work,\nwhere the rabbits still scatter. I pour more coffee.\nThe stove ticks as it cools.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 23,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000923",
+      "topic": "a telescope pointed at a cloudy sky",
+      "form": "meditative poem with a turn near the end",
+      "title": "Clear Night Expected",
+      "poem": "I've had this Celestron 8-inch in the garage for three years,\nthe tripod legs still creased from the box, the finder scope\nclouded over like a cataract. Tonight's supposed to be clear\u2014\nthat's what the forecast said at 6 PM. It's 10:47 now\nand I'm standing in the driveway with my jacket zipped,\nstaring up at nothing but this gray wool pressed against the glass.\n\nMy daughter asked last week if we could see Saturn.\nI told her yes, absolutely, next clear night.\nShe's seven. She won't remember I said that.\n\nThe clouds aren't moving. They're just sitting there,\nindifferent as a wall. I could take the scope inside,\ncould wait another week, another month\u2014this always happens.\nBut I position the tripod anyway, thread the eyepiece in,\nand point the tube straight up into that blank.\n\nAnd there's something almost restful about it,\nthe certainty of nothing. No light pollution argument,\nno explaining what those pinpricks mean or don't mean.\nJust me and the instrument and the simple fact\nthat some nights we don't get what we're looking for.\n\nI leave it pointed there, the scope gathering moisture,\nand walk back inside where my daughter's asleep\nwith a library book about the rings of Saturn\nopen on her chest, her finger marking a page\nshe'll never read to the end.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 24,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000709",
+      "topic": "a vending machine glowing in a motel hallway",
+      "form": "prose poem with poetic compression",
+      "title": "The Vending Machine at the Starlight Motor Lodge",
+      "poem": "The fluorescent hum at 2 a.m. is louder than the ice machine, louder than the couple fighting in 114. I feed it three quarters and watch the spiral turn\u2014just one rotation, mechanical and deliberate\u2014before my bag of Doritos tumbles into the slot with a sound like surrender. The glass is clouded at the edges where people have pressed their foreheads against it, searching. Inside, a row of neon-bright energy drinks sits untouched, condensation beading on their aluminum shoulders like they're nervous about being chosen. The price placard is taped over where someone scratched out the original numbers. I can still make out the ghost of it: a lower number, a better time. My reflection in the glass is pale and unfamiliar, split by product rows. I take the chips and leave the machine glowing behind me in the hallway, still humming its electric sermon to the next insomniac who comes looking.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 25,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000276",
+      "topic": "a river under an abandoned bridge",
+      "form": "imagist poem focused on concrete details",
+      "title": "Under the Highway 7 Bridge",
+      "poem": "Water moves brown with April snow-melt,\npushing a Budweiser can against the pilings.\nThe concrete is mapped with graffiti\u2014\na girl's name in silver, a tag I can't read,\na date from 1987 in fading black.\n\nUnderneath, the river finds its channels,\nsplits around a rusted shopping cart,\nits seat torn out, wheels pointing up\nlike a dead thing. The water doesn't slow.\n\nI throw a stick. It spins once, twice,\nthen catches in the current and rushes under,\ngone before I can follow it with my eyes.\n\nThe bridge above carries nothing now\u2014\nthe county rerouted traffic five years ago.\nI come here because nothing happens.\nBecause the water keeps its schedule\nand doesn't ask where I'm going.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

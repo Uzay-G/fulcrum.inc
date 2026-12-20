@@ -1,0 +1,171 @@
+{
+  "run": "haiku45__case01_budget1000_seed2",
+  "call_idx": 27,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000713",
+      "topic": "a vending machine glowing in a motel hallway",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Machine at 2 AM",
+      "poem": "The fluorescent hum\u2014that thin electrical prayer\nnobody answers. Inside the glass,\na geometry of choices: salt, sugar, caffeine\nin their bright jackets, arranged like relics\nin a saint's cabinet. A man stands before it,\ncoins warming in his palm, studying\nthe illuminated grid as if decoding\nsomething the machine alone understands.\n\nHis room number is stitched into his shirt.\nThe carpet smells of other people's showers.\n\nHe presses C-7. There is the mechanical\ncompliance, the spiral's patient rotation,\nthat soft drop into the metal bin\u2014\na small transaction between desire and metal.\nBut his hand does not reach down.\nHe stands there watching the item rest,\nuntouched, in that bright chamber.\nThe machine waits. The hallway waits.\n\nHe turns, leaves it there\u2014\nthe small bright evidence that wanting\nand taking are not the same trembling hand.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000105",
+      "topic": "a letter found inside a library book",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "What Slipped Between Pages 247 and 248",
+      "poem": "A bookmark\u2014no, a letter, creased at the fold,\nthe paper yellowed like a smoker's thumb.\n*To whoever finds this:* it begins, and I'm holding\nmy breath like I'm drowning in someone else's air.\n\nThe handwriting slopes left, impatient, the kind\nthat skips letters. *I'm leaving him Tuesday.\nThe car needs gas. I don't know where to go.*\n\nBeneath that, nothing. The next line scratched out\nso hard the pen broke through. A coffee stain\nblooms at the corner like a terrible flower.\n\nI check the publication date: 1987.\nThirty-seven years this book has been traveling\u2014\nlibraries to basements to estate sales to here\u2014\nand I'm the one who pulled it from the shelf\nfor its broken spine, its promise of escape.\n\nThe letter doesn't say if she went.\nDoesn't say if the car made it past the city limits\nor if she turned around on Maple Street,\nher hand shaking on the wheel, and went home\nto the thing she knew how to survive.\n\nI slip it back between the pages.\nSomeone else might need to know\nthat once, in 1987, a woman almost left.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001150",
+      "topic": "a piano lesson heard through an apartment wall",
+      "form": "fragmentary modern lyric",
+      "title": "Through the Wall",
+      "poem": "The scale stammers\u2014C, D, E, a skip,\nthen D again. Her teacher's voice,\nindistinct as water running elsewhere.\nA chord breaks like a plate.\nThe metronome: that small\nmechanical tick, unforgiving.\nShe's playing the same measure\nfor what must be the fourth time\u2014\nI can hear the exactness\nof her frustration, the way her fingers\nfind the keys with less grace each repetition.\nThen silence. Long enough\nthat I think she's stopped entirely.\nBut no: the opening again,\nslower, deliberate, each note\nplaced like someone setting down\nglassware that might shatter.\nThe metronome returns.\nShe's going to do this\nuntil something breaks\u2014\nher discipline or mine,\nlistening from behind this thin wall\nthat proves we're never truly alone\nwith our small failures.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000498",
+      "topic": "a notebook left on a bus",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Spiral Binding",
+      "poem": "Someone's left their notebook wedged between\nthe seat and window\u2014pages dog-eared, swollen\nfrom coffee spilled last Tuesday. The margin notes\nin three different pens, blue giving way to black,\na lover's initials scratched and then crossed out.\nI could read the whole interior: grocery lists,\na phone number with no name, a sketch\nof a face that might be anyone. The bus lurches.\nA woman's shoe nearly crushes the cover.\nI pick it up, hold it like a small animal\nthat might bolt. The last entry, dated three weeks ago:\n*Everything tastes like waiting.* That's all.\nI ride three stops past mine, hoping someone\nwill claim it, will turn around in the aisle,\nhand outstretched. No one does. At my stop,\nI leave it on the seat, notebook open,\nspine cracked toward the light.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 2.0,
+      "prompt_id": "poetry_topics_forms_v1_000883",
+      "topic": "a broken umbrella in a subway grate",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the One Who Left It",
+      "poem": "Dear negligent owner of the black canopy,\n\nI found your umbrella wedged in the grate\nwhere the uptown A train shudders past,\nits ribs splayed like a dead bird's chest,\nfabric torn clean where it caught\nthe platform's metal mouth.\n\nThe handle\u2014wood, decent quality\u2014\nstill bears the ghost of your grip,\na darkened arc of palm oil and weather.\n\nI wanted to tell you: nothing waits.\nThe rain pooled around it for three days.\nA child stepped over it twice, morning and night.\nThe MTA never came.\n\nNow there's just the grate, the gap,\nthe rumor of your commute,\nthe umbrella still falling\ninto the dark between the rails\nwhere even light bends wrong.\n\nI didn't fish it out.\nSome things, once dropped,\nbelong to the city.\n\nUnsigned",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000172",
+      "topic": "a garden after everyone has moved away",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Rusted Trellis",
+      "poem": "You stand where no one planted anything this year,\nyour lattice squares still holding the memory\nof clematis tendrils, their papery seed heads\nlong since blown toward the neighbors' yards.\n\nThe paint flakes in that particular rust-bloom\nof objects left to weather\u2014not tragic,\njust honest. A spider has begun work\nin your upper left quadrant, where the wood\nhas softened enough to receive her anchor points.\n\nWhat devotion, this scaffolding for flowers\nthat will not come. The family took nothing\nbut their daughter's college acceptance letters,\nleft you here like a thank-you note\nno one bothers to read. The grass\nhas learned to grow around your base.\n\nI praise your uselessness, your geometric faith,\nthe way you hold the blank air\nas though something beautiful\nmight still arrive to cling to you,\nand mean it.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001053",
+      "topic": "a moth trapped inside a lampshade",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "Interior",
+      "poem": "The moth batters the pleated cylinder\u2014\nnot toward the bulb but at the seam where light\nleaks out in a thin gold thread. Its wings\nare the color of old newsprint, and they leave\na dust like fingerprints on the fabric\neach time they touch. The creature doesn't know\nthe light it chases is the light that traps it.\nIt knows only the warmth, the impossible\ngeometry of its prison. Six hours perhaps,\nor twelve. The spiral of ascent becomes\na groove worn smooth by repetition.\nBy morning, it will be still. The lamp\nwill glow on, indifferent, its shade\nholding the small ash of what once flew.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001123",
+      "topic": "a meteor shower over a prison yard",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the Guard Who Quit",
+      "poem": "The inmates pressed their faces to the fence\nlast night when the sky began to shed.\nYou would have seen it from the north gate\u2014\nhow the burning specks descended like\na mailroom's worth of opened envelopes,\neach one addressed to no one in particular.\n\nMartinez wept. Not from the beauty of it,\nI think, but because he'd forgotten\nthat anything could still arrive unbidden,\nthat the world beyond the razor wire\nstill bothered to perform.\n\nI wanted to write you: the yard smelled of rust\nand turned soil. The guards didn't stop us watching.\nFor once, nothing was contraband\u2014\nnot the looking up, not the small sounds\nwe made, like men remembering how to gasp.\n\nOne streak went green. Another left a tail\nthat lingered longer than the rest,\nand someone said it meant something,\nbut we all knew better than to believe\nin signs delivered to this particular address.\n\nStill, I'm telling you anyway.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000424",
+      "topic": "a field where a house used to stand",
+      "form": "prose poem with poetic compression",
+      "title": "The Foundation",
+      "poem": "The cellar hole holds water like a cupped palm. Stones the color of old teeth ring its edge, still mortared where the basement wall stood. I find a blue bottle cap, a nail bent at a permanent angle. The timothy grass has grown tall enough to hide the depression, but my foot knows it\u2014that sudden give, the ground remembering what it held. Behind where the kitchen must have been, a lilac bush blooms without tending, its flowers the purple of a bruise that's started healing. The mailbox post remains, rooted deeper than the house ever was, its red paint flaked to primer. I stand in what might have been the bedroom and look out at the field, which is all there is now: the field that contains a house that contains the memory of someone standing in a field, looking out.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000787",
+      "topic": "a single shoe beside a canal",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Shoe at Waterside",
+      "poem": "O leather tongue lolled against canvas,\nsole curled like a dried leaf,\nyou lie where the towpath narrows\nand the water holds its breath between locks.\n\nOne lace still threaded through,\nthe other lost to the current weeks ago\u2014\na logic I cannot follow, this asymmetry\nof abandonment. The stitching at your heel\nhas come undone in a perfect straight line,\nas if someone drew a knife there, deliberate.\n\nYou've taken the shape of a foot\nthat was never your own, stretched\nin directions leather shouldn't go.\nRain pools in your arch.\nA beetle has made a small home\nin the space where the insole peels away.\n\nWhat am I doing, kneeling here,\nstudying your deterioration like a text?\nYou are just rubber and cloth,\njust the evidence of walking\nthat stopped abruptly at this edge.\n\nStill, you remain\u2014\nfaithful to the ground,\nto the slow work of returning to it,\nrefusing even the mercy of the water\nthat laps at your side\nwith every pass of the narrowboats.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000166",
+      "topic": "a garden after everyone has moved away",
+      "form": "free verse with crisp line breaks",
+      "title": "The Garden After",
+      "poem": "The tomato stakes still lean\nat their broken angles.\nSomeone's string, rotted gray,\nmarks where beans were meant to climb.\n\nThe fence takes on water.\nA child's toy\u2014plastic, faded blue\u2014\nsits where the herbs were.\nIts color the only bright thing.\n\nThe grass has learned\nto grow between the beds,\npatient, indifferent to the grid\nsomeone once imposed.\n\nA single marigold persists\nnear the back corner,\norange and small and wrong,\nblooming into no one's afternoon.\n\nThe soil remembers.\nIts dark grain holds\nnothing but its own\nreturning weight.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000443",
+      "topic": "the last peach at a roadside stand",
+      "form": "meditative poem with a turn near the end",
+      "title": "August Remainder",
+      "poem": "The peach sits alone in the wooden crate,\nits skin dimpled where fingers have pressed,\ntesting for give. The cardboard sign\u2014\n$1.50\u2014has faded to the color of old newsprint.\nFlies circle. A wasps' nest crowns the stand's corner,\npapery and patient as a threat no one heeds.\n\nI know I should buy it. The vendor\ndoesn't appear\u2014perhaps he's gone\nto count what he's made, or what he's lost.\nThe peach is overripe. Another day\nand it will split. Another day\nand it won't be worth the gas it took to drive here.\n\nBut I leave it there. Not from cruelty,\nnot from indifference. I leave it because\nsomething in me recognizes the value\nof the discarded thing, the thing\ntoo small to save, too sweet\nto bear witness to alone.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000124",
+      "topic": "a farmer listening to distant thunder",
+      "form": "prose poem with poetic compression",
+      "title": "August Heat",
+      "poem": "He stops the combine at the field's edge, engine ticking as it cools. The sky has darkened to the color of a bruise, but here the sun still burns the stubble gold. The thunder reaches him across three miles of corn\u2014a sound like furniture dragged across a wooden floor, deliberate and heavy. He knows the rain will come too late or too soon, knows the difference between what's needed and what falls from clouds. His grandfather taught him to read the distance in the delay between flash and sound, but thunder teaches nothing except that some things arrive whether you're ready or not. He pulls his cap lower and listens to the storm move east, taking its noise and its necessity toward someone else's thirsty land. The combine sits silent beside him. He has learned not to hurry anymore. He has learned to wait for the exact moment when waiting becomes the only honest work.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001093",
+      "topic": "a wedding ring found in a swimming pool filter",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the Woman Who Lost It",
+      "poem": "Dear whoever you are\u2014I found your gold\ncaught in the filter's mesh, a small knot\nof sunlight and alloy. The chlorine\nhadn't dulled it. Three days in that gray\nchamber of circulation, tumbling past\nthe pump's blind eye. I held it under\nthe deck light and saw the tiny scratches,\nthe way metal wears when it touches\nanother metal constantly. Someone\nfiled those marks in. I'm returning it\nto the pool office, but first I wanted\nto tell you: it was heavier than expected.\nI thought a ring that small would weigh\nnothing. I was wrong about that.\nI'm wrong about most things. But I know\nsomeone is still looking for this.\nI know the way your hand must feel\nnaked. Lighter. I'm putting it\nin an envelope now, sealing it,\nwriting your name\u2014except I don't know it.\nSo I'll write: *To the woman who swam here.*\nThat will have to be enough.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000581",
+      "topic": "a bicycle chained to a tree for years",
+      "form": "elegy without overt sentimentality",
+      "title": "The Fixture",
+      "poem": "The chain has rusted through three seasons' worth\nof rain, the links now oxidized to lace.\nThe frame holds true\u2014some geometries\nresist their own decay. The saddle,\ncracked leather curling at its edges,\nhas hosted only spiders now for years,\ntheir webs precise as the spoke-pattern\nbeneath: a mandala no one pedals toward.\n\nThe tree has swallowed the lock's shank,\nbark grown around it like a scar\nremembering the wound that made it.\nOne tire remains, the other long ago\nsurrendered to the weather's casual theft.\nThe handlebars point nowhere in particular,\nfrozen mid-turn toward a street\nthe rider took and did not come back from.\n\nIt is still a bicycle. The frame insists,\nthough rust blooms like a second coat of paint,\nthough grass grows through where feet once pressed.\nSome objects know their grammar even when\nthe sentence breaks. Even when the binding\ntightens and the meaning is abandoned,\nthey hold their shape\u2014this small, angular\ndefiance of the tree's slow claiming.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "run": "opus46__case03_budget1000_seed0",
+  "call_idx": 13,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000974",
+      "topic": "a supermarket aisle during a blackout",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "The Aisle Without Light",
+      "poem": "The freezer door hangs open like a mouth,\nand breath comes visible in silver clouds.\nThe coffee beans have tumbled to the south,\ntheir scattered dark a thousand tiny shrouds.\n\nA woman's hand moves slowly through the black,\nher fingers trailing past the cereal box.\nA child begins to whimper, holds her back\u2014\nthe emergency lights flicker, then unlock\n\na moment's amber clarity on faces\nof people standing motionless and pale.\nThe shopping carts are stalled in different places,\none blocking the fluorescent aisle's last trail.\n\nThe milk is warming. Someone coughs. A jar\nof olives falls and breaks across the floor.\nNo one moves to clean it. Near and far,\nthe darkness settles closer than before.\n\nA manager's voice cracks through static: wait.\nJust wait. The lights are coming. Wait right here.\nBut everyone already understands their fate\u2014\nthe incremental stealing of the year.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000328",
+      "topic": "a shipwreck visible at low tide",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the Harbor Master",
+      "poem": "Dear Sir, I write to tell you what the tide\nhas left exposed: a hull of rotted oak,\nits ribcage split like fingers that divide\nthe sand. The barnacles have turned to smoke,\n\nor dust\u2014I cannot name what time has made.\nA porthole stares, its glass long since erased.\nThe chains that held the anchor have decayed\nto copper threads across the stony waste.\n\nI came here thinking wreckage might reveal\nsome truth about what sinks and why we sail.\nInstead I found a ship that had no wheel,\nno crew, no cargo\u2014only bone and pale\n\ngreen weed that marks where something once was whole.\nThe tide returns in hours. Soon it will steal\nthis evidence again. I came to scroll\nthe names carved deep, but salt has made them real\n\nenough to feel beneath my searching hand\u2014\nraised letters worn to almost nothing there.\nCome tide, come take it back. I understand\nnow why we cannot bear what time leaves bare.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000013",
+      "topic": "a train station after midnight",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter from the 12:47 Platform",
+      "poem": "I'm writing from the place where you missed me\u2014\nthe station gleaming under mercury lights,\na woman mopping tiles that won't stay clean,\nthe schedule board that clicks and rearranges.\n\nThe coffee in the waiting room has burned\nto something darker than it was at nine.\nA man in work boots sleeps against his bag.\nThe vending machine hums its lonely song.\n\nI bought a ticket going nowhere real,\njust rode it out and back again to here,\nwhere trains arrive like answers no one asked\nand leave before the question forms complete.\n\nYour absence has a smell\u2014it's diesel fuel\nand the fluorescent hum of things that wait.\nI should go home. The last train doesn't run\nuntil the sky forgets it's ever dark.\n\nBut I'll sit here awhile longer with the drunk,\nthe nurses heading home, the lost teenager,\nbecause this is the only place tonight\nwhere waiting doesn't feel like giving up.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000903",
+      "topic": "a motel swimming pool in winter",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "December Pool",
+      "poem": "The water holds its chlorine-blue and waits,\na rectangle of chemical patience bound\nby cracked concrete that buckles, separates,\nwhere ice has pushed the fractured ground around.\n\nOne corner's drained to half; the rest stays full,\nreflecting nothing but the winter sky,\nthat flat, metallic gray. The water's dull,\na mirror for the clouds that cross and die.\n\nA plastic chair lies on its side nearby,\nits webbing faded from a summer's glare,\nand somewhere in the motel office, dry\nheat clicks through vents with nobody to care.\n\nThe shallow end collects the fallen leaves,\nbrown oak that nobody bothers to retrieve,\nand at the deep end, where the deep end grieves,\nthe water holds what winter won't believe.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000775",
+      "topic": "a ferry horn in dense fog",
+      "form": "fragmentary modern lyric",
+      "title": "Fog Signal",
+      "poem": "The horn splits fog like a wedge through wet cloth,\none long bellow that hangs in the nothing,\nand the water below\u2014invisible, real\u2014\nshifts with the sound's invisible weight.\nNo one emerges. The railing beads cold.\nA child's hand finds my coat, grips the seam.\nThe horn again. This time it cracks\nat the end, human almost, a throat\npushed past its limit. Someone has heard it\non shore, or no one. The difference dissolves.\nWe are moving. The engine's low throb\nsays so. Metal groans where the cables meet.\nThe horn knows what we cannot: the shape\nof the water, the rocks, the distance\nbetween here and the other side.\nIt calls because it must. It calls\nbecause we've chosen to cross.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000235",
+      "topic": "the smell of oranges in winter",
+      "form": "fragmentary modern lyric",
+      "title": "Citrus in January",
+      "poem": "The peel breaks open, oils on my thumb\u2014\nbright archipelago against the gray.\nEach segment holds its weight of juice and seeds,\na small sun in my palm that doesn't warm.\n\nOutside, the maples stand like charcoal sketches.\nThe orange tastes of something I forget\neach winter: that the world was ever green,\nthat fruit grows where the ground turns hot and loose.\n\nMy fingers sticky, the scent won't leave my hands,\nthis ghost of August clinging to my skin.\nThe segments disappear. The rind curls back\nlike paper birch, like something being shed.\n\nOne piece remains. I set it on the sill\u2014\na small bright thing that will be gone by spring.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000369",
+      "topic": "a mountain road blocked by fog",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Mountain Road in August",
+      "poem": "The asphalt disappears where white descends,\nnot slowly, but as if a wall had grown\nbetween the guardrail and the next turn's bends\u2014\nthe visible world narrows to the stone\n\nbeneath my tires, slick with cold and dew.\nAhead, a semi's taillights fade to rust.\nThe pines emerge like sketches, then subdue\nthemselves to shadow, then dissolve to dust.\n\nI downshift, creeping toward the unseen crest.\nMy headlights beam a corridor of gray\nthat leads nowhere, or to a final test\nof patience with the road's refusal to display\n\nwhat waits beyond this blindness. On the map,\nthe line cuts straight across the mountainside,\nbut here there is no line, no bearable gap\nbetween the fog and what is locked inside.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000443",
+      "topic": "the last peach at a roadside stand",
+      "form": "meditative poem with a turn near the end",
+      "title": "August Remainder",
+      "poem": "The peach sits alone in the wooden crate,\nits skin blushed deep as old brick dust,\nwhile flies describe their lazy figure-eights\naround the price sign, weathered, almost rust.\n\nThe vendor's gone inside for water, shade\u2014\nI touch the fruit, still warm from afternoon,\nand feel the weight of all that won't be made\ninto the pies and jams from months too soon.\n\nIts twin is bruised, discarded in the bin.\nThe others sold by noon. And now just this:\nimperfect, last, the season wearing thin,\na thing too ripe to keep, too good to miss.\n\nI buy it anyway. The man returns,\nsurprised someone still wants what's left behind.\nAnd driving home, I feel the way it turns\nagainst my palm\u2014how little we have left to find.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000824",
+      "topic": "a rooftop garden above traffic",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What Grows Between the Horns",
+      "poem": "The tomatoes split their skins from too much rain,\ntheir seeds spill out like something we've let go.\nThe basil browns along its paper vein\u2014\nwe pinch it back, but slower things don't show.\n\nBelow, the traffic drums its single note,\na rhythm so familiar we forget\nit's there until a siren cuts the throat\nof afternoon, and we're still kneeling, wet\n\nwith sweat, with soil beneath our fingernails,\narranging rocks that tumble when a truck\npasses too close. The lettuce always fails\nin summer. We keep planting. We keep stuck\n\nto this small square of earth above the street\nwhere nothing asked to live, where we insist\u2014\nour hands pressed down against the noise, the heat,\nthe way the whole world trembles, can't resist.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000948",
+      "topic": "a piano left in an abandoned house",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Steinway in the Parlor",
+      "poem": "The piano sits where sunlight turns to dust,\nits lid propped open like a broken jaw.\nIvory keys have yellowed into rust,\neach one a tooth the house begins to gnaw.\n\nSomeone's fingers knew these ebony streets,\npressed down the pedals, made the hammers sing.\nNow only rain comes through the broken sheets\nand plays whatever notes the wind can wring.\n\nThe bench still holds the shape of thighs and spine,\na ghost of posture, discipline, and care.\nThe music books have turned their pages fine\nto mulch; the notes are dust now, floating air.\n\nWhat hands have left? What song was left unplayed\nwhen doors were locked and all the lights were made?",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000176",
+      "topic": "a garden after everyone has moved away",
+      "form": "elegy without overt sentimentality",
+      "title": "What Remains",
+      "poem": "The tomato stakes still lean where someone tied them fast,\ntheir twine gone gray and loose around the wood.\nThe fence gate doesn't close\u2014it never would,\neven when hands were here to hold it fast.\n\nMint spreads in patches through the mulched bed,\nindifferent to intention or design.\nThe porch steps crack; the weathered garden line\npulls at its anchors, half-uprooted, dead.\n\nA child's red plastic watering can sits\nbeneath the downspout, filled with leaves and rain.\nThe apple tree that bore one fruit remains,\nits branches dark and intricate with knots.\n\nNo one will prune it or call it a waste.\nThe garden feeds on its own slow collapse,\neach weed a small assertion, each gap\na place where something else might find its place.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000124",
+      "topic": "a farmer listening to distant thunder",
+      "form": "prose poem with poetic compression",
+      "title": "Anvil",
+      "poem": "The farmer stands in the north field where the corn still wears its green, his hands cupped around a cigarette that tastes like dust and last week's rain, and listens. The thunder arrives in waves, rolling from the dark shelf of clouds that have been building since noon\u2014a sound like furniture dragged across the floor of heaven, like someone's heavy judgment moving slowly closer. He thinks of the irrigation pump, the price of diesel, the way his daughter looked at the college brochure last Sunday with that particular hunger in her eyes. The thunder speaks its ancient language, indifferent to his arithmetic, his worry. A flash cracks the sky's dark fa\u00e7ade and for one moment the corn stalks glow like copper wire, like intention made visible. He does not pray. He does not move. He simply stands there, small and practical, holding his cigarette and counting the seconds between sound and light, calculating what the storm will take and what it might leave behind.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000851",
+      "topic": "a fox crossing a soccer field at dawn",
+      "form": "elegy without overt sentimentality",
+      "title": "Fox at the Fifty-Yard Line",
+      "poem": "The grass still holds the night's collected wet\nas russet fur parts white lines painted there.\nOne paw, then three, then four\u2014a silhouette\nthat moves through the awakening, cold air.\n\nThe fox does not look back toward the woods.\nIt crosses where the children run at noon,\nwhere cleats have torn the earth the way they should,\nand goes because the field is crossed too soon.\n\nBehind it, nothing follows. Ahead, the same\ngray fence that marks where something ends or starts.\nThe creature has no purpose but its name,\nno thought of being anyone's counterpart.\n\nThe dawn breaks yellow on the painted lines.\nThe fox reaches the far edge and is gone.\nWhat crossed here leaves no tracks, no signs\u2014\njust grass that will be worn down by the sun.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000691",
+      "topic": "a locksmith opening a stranger's door",
+      "form": "free verse with crisp line breaks",
+      "title": "The Locksmith's Hand",
+      "poem": "The lock gives way like a held breath released,\nAnd I step into air that belongs to someone else\u2014\nA stranger's kitchen where the light falls gold\nAcross the counter, where their coffee cup sits,\nStill warm, still theirs. My practiced fingers\nKnow every resistance, every small surrender\nOf metal. I do not ask what brought me here,\nOnly that the deadbolt turns beneath my touch\nLike a secret finally spoken. The door swings open\nTo reveal a room I've never seen, could never own\u2014\nThe particular disorder of their morning,\nThe way they leave things, the trust they keep\nIn locks that break, in hands they'll never know.\nI turn the key back toward the world outside\nAnd close what I have opened, leaving everything\nExactly as it was, which is to say, exposed,\nWhich is to say, no longer safe from being known.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000943",
+      "topic": "a barber sweeping hair after closing",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to My Father, Undelivered",
+      "poem": "Dear Dad, I'm sweeping up the floor again,\nthe hair I cut today in silver piles,\neach curl and strand a small forgotten thing.\nThe broom moves slow across the checkered tiles.\n\nYou used to say a barber's worth was shown\nnot in the cut itself but how he'd clean\u2014\nthat dignity lived in the smallest tasks.\nI think of you while pushing the machine.\n\nThe mirrors catch my shadow, doubled, crossed,\nand in that glass I see you standing there,\nyour leather strop across your steady hands.\nI gather up another mound of hair.\n\nThe shop smells copper-sharp from cleaning blades,\nand evening light cuts gold across the street.\nI lock the register. I mop the sinks.\nTomorrow I will do this same complete.\n\nI know you cannot read these words I write.\nBut here, where you first taught me how to see\nthat work itself could be a kind of prayer\u2014\nI'm sweeping still. I'm sweeping for us three.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

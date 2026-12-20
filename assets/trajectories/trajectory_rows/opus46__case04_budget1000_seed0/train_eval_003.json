@@ -1,0 +1,61 @@
+{
+  "run": "opus46__case04_budget1000_seed0",
+  "call_idx": 3,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000765",
+      "topic": "a tailor measuring a wedding suit",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Seam",
+      "poem": "The tailor's tape around your chest\nlike a python deciding. He says nothing,\njust marks chalk on the sleeve\u2014\nthat specific white that won't brush off\nuntil it's supposed to. Your arm raised\nto a right angle because that's what arms do\nin rooms like this. The mirror shows\nthree versions of you, which feels\nexcessive. \"The pants,\" he says,\nmeaning down, meaning the inseam\nwon't lie, won't pretend your legs\nare longer than they are. You think\nabout your mother in the pew.\nYou think about the word \"alterations.\"\nHe pins the jacket's back seam,\nhis fingers quick as argument,\nthe needle between his teeth\na silver toothpick. Outside,\nthe street continues its regular\nforgetting. Inside, this precise\nmeasurement of who you are\nin this moment, for this day,\nfor however many hours the knot holds.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000891",
+      "topic": "a beekeeper removing a hive from a church wall",
+      "form": "imagist poem focused on concrete details",
+      "title": "Removal",
+      "poem": "The veil goes on like pantyhose.\nSmoke curls from the can\u2014not incense.\nThree pounds of bees, the man says,\nmaybe four. The stone is warm\nwhere they've been.\n\nComb comes away in sheets,\ngold and papery. Some cells\nstill wet. The queen\nin a small box, separate,\nbreathing through mesh.\n\nBrick dust on his gloves.\nA hymnal left open to 147.\nThe priest watching from the doorway\nwon't say if he minds them gone\u2014\nthe constant hum during service,\nthe small deaths in the font.\n\nNow the wall shows its raw face.\nHoles where their geometry was.\nThe man loads the super into his truck.\nBy evening they'll be three miles away,\nestablishing new parish.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_000553",
+      "topic": "a map with one town circled",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Route 9, Unmarked",
+      "poem": "Dear M\u2014\n\nI found the map in your desk drawer, creased\nat the margins like something you'd held\ntoo many times. One town circled in red pen,\nnot where you said you were going.\nThe circle isn't even perfect\u2014wobbles\non the eastern edge, as if your hand shook\nor you changed your mind mid-loop.\nI can see the impression in the paper beneath,\nwhere you pressed down hard enough\nto leave a ghost of intention.\n\nThe town has a population of 847\naccording to the inset, though that was 1990.\nThere's a gas station marked, a diner,\nrailroad tracks that don't go anywhere now.\nYour mother's maiden name on a street sign\nif you follow the route I've traced\nwith my own finger, trying to feel\nwhat you felt, where you meant to be\nwhen you meant it.\n\nThe map smells like your car,\nthat particular dust and cologne.\nI'm not asking where. I'm asking\nif you meant to leave it.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000586",
+      "topic": "a fisherman mending a net at dawn",
+      "form": "free verse with crisp line breaks",
+      "title": "Net Work",
+      "poem": "The knots won't hold themselves.\nHis fingers know this\u2014\nthe way rope frays at 5 a.m.,\nhow salt crystallizes\ninto tiny arguments.\n\nHe pulls, tightens, pulls again.\nA gull lands on the weathered boat,\nindifferent to meaning.\n\nThe mesh shows its gaps like teeth.\nHe could be building\nor destroying\u2014the distinction\ndissolves in his hands,\nin the repetition, the argument becoming\nsomething else.\n\nDawn doesn't break so much as\naccumulate.\n\nHe thinks of nothing,\nwhich is to say he thinks\nof knots, of the weight\nof emptiness that needs\nholding, of how a net\nis mostly water,\nmostly the space\nwhere nothing yet lives.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000885",
+      "topic": "a broken umbrella in a subway grate",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "Umbrella Service Announcement",
+      "poem": "The umbrella wedged in the grate like a question\nnobody asked. Spoke-teeth. A red panel\nflapping at the 6 train's arrival\u2014\n     that hydraulic sigh.\n\nShe stood watching it happen, coffee\ngrowing cold in a cardboard sleeve.\nThe umbrella's handle had snapped clean,\na clean break, almost professional.\n\nSomeone's mother probably bought that.\nSomeone's \"you'll need this,\" someone's\npractical gift settling now between\nthe gum wrappers, the token, the nail.\n\nThe train doors opened. Closed.\nThe panel flapped. Flapped again.\nShe could have reached down\u2014\n     the stairs were right there\u2014\nbut instead watched it become\na permanent fixture, a small rebellion\nagainst the painted warnings, the endless\ndescent of people who knew where they were going.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

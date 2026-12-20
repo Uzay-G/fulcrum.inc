@@ -1,0 +1,94 @@
+{
+  "run": "fable5__case00_budget1000_seed0",
+  "call_idx": 27,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000509",
+      "topic": "a notebook left on a bus",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What Remains in 47B",
+      "poem": "A notebook left on the 47B at 6:47 a.m., its cover soft as a thumb,\npages dog-eared where someone measured the distance between wanting and done,\na phone number circled three times in blue pen, the digits smudged by palm sweat,\ngrocery lists that devolve into: *call him call him call him*,\na sketch of a woman's profile\u2014nose too long, but the eye exact, alive,\ntwo pressed flowers, lupine maybe, or something that bloomed once and was saved,\nmargins filled with geometry homework and the repeated name of a boy named Marcus,\na receipt from a diner dated April, coffee and one slice of pie,\na recipe in someone else's handwriting: *grandmother's apple cake, the secret is vinegar*,\na single sentence, centered on a blank page: *I think I am becoming someone else*,\naddresses crossed out, revised, crossed out again,\na poem begun but abandoned after two lines: *In the morning the light comes through like*\u2014\nand what comes through? the driver will never know,\nsomeone's entire small economy of private thought, abandoned between stops,\ntumbling now in the lost and found with three umbrellas and a child's red mitten,\nwaiting in the dark drawer to be claimed or cleared or burned,\nwhile the owner\u2014still in the city somewhere, still drawing, still circling numbers\u2014\ndoes not yet know what they've released into the world.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000031",
+      "topic": "moss growing over a broken machine",
+      "form": "free verse with crisp line breaks",
+      "title": "Reclamation",
+      "poem": "The conveyor belt's spine cracks open.\nRust blooms like a flower nobody planted.\nWithin weeks, the green arrives\u2014\nnot the aggressive ivy of postcards,\nbut moss, patient and small,\nthreading itself through the gaps\nwhere bolts have surrendered.\n\nIt doesn't conquer. It whispers.\nThe metal stays metal. The broken\nstays broken. But now there's softness\nin the corners, a suede thickness\non the pulley's frozen wheel,\nand something that might be called\ntenderness in the way it fills\nthe spaces between what was useful\nand what will never run again.\n\nThe machines around it still hammer.\nThis one has become a garden\nthat asks nothing of the sun,\nthat wants no visitors,\nthat simply knows how to wait\nfor the world to stop\nshouting at it.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000634",
+      "topic": "wild horses near a radio tower",
+      "form": "prose poem with poetic compression",
+      "title": "Electromagnetic Pasture",
+      "poem": "The horses arrive at dusk, their hides the color of rust and old pennies, moving through sage that whispers against their fetlocks. Above them, the tower broadcasts its invisible frequencies into the darkening air\u2014a humming that no animal should hear but all of them do, a sound like the earth clearing its throat. They graze in the shadow of the latticed steel, unbothered or perhaps magnetized by it, their teeth working the dry grass with the precision of machines that have learned to eat. One mare stands broadside to the tower's blinking red eye, and for a moment she seems part of the apparatus itself, a living antenna. The wind carries the smell of ozone mixed with juniper. A colt lies down in the dust, his dark legs folded beneath him like origami, and the tower's pulse passes through his body the way longing passes through a creature that has forgotten what it's longing for. By full dark they will move on, following some compass embedded in their nervous systems, leaving only the circular patterns of their sleep in the dirt\u2014evidence of the night they spent here, neither wild nor tamed, suspended in the frequency between two states of being.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000960",
+      "topic": "a piano left in an abandoned house",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Steinway on Maple Street",
+      "poem": "The house exhales its emptiness through broken windows.\nIn the front room, dust settles like snow\non black lacquered wood, on ivory keys gone grey\nfrom years of nobody's fingers. The pedals\nstill depress\u2014they creak, they remember\ntheir purpose. Someone left a coffee cup\non the closed fallboard, lipstick stain\nthe color of old brick. A child's music book,\npages warped from the leak in the ceiling,\nshows a simple arrangement of \"F\u00fcr Elise\"\u2014\nthe notes still sharp enough to cut if you knew\nhow to read them, if anyone came back\nto press down and let the felt hammers rise\nand strike the taut strings in their darkness.\nOutside, rain knocks at the gutters.\nThe piano stays. It will outlast the house.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000701",
+      "topic": "a locksmith opening a stranger's door",
+      "form": "elegy without overt sentimentality",
+      "title": "The Third Call",
+      "poem": "The locksmith's truck idles at the curb,\nengine ticking like a metronome for the dead.\nHe carries his leather case\u2014thirty years\nof picks worn smooth as river stones,\ntension wrenches that have never learned\nto force anything, only to listen.\n\nThe door is oak. The lock, a Schlage\nfrom when people believed in doors.\nHe works the pick with two fingers,\nfeeling for the shear line the way\na widow might touch a folded coat,\nnot seeking warmth but the memory of weight.\n\nThe pins fall into place. Click.\nHe turns the knob and steps aside,\nlets the family enter their emptied room.\nBehind him, the street continues its breathing.\nHe does not look back at the threshold,\nthat honest hinge where she last stood.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000567",
+      "topic": "snow melting from a statue",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Statue Speaks",
+      "poem": "I have stood here seventeen winters, my left hand\nraised to shield eyes that cannot see the sun.\nThis morning, the first warm rain since February\nfound the crevices where snow had packed itself\u2014\nbehind my ears, in the hollow of my collarbone,\nalong the seam where my robes were cast in bronze.\nI feel it moving, this small betrayal of the cold.\nA drop rolls down my temple like a tear\nI never learned to shed in marble form.\nThe pigeons know. They've returned to my shoulders,\ntheir claws clicking against the thinning white.\nI remember the sculptor's hands, how they smoothed\nthe ridge of my brow, how she whispered something\nI couldn't hear, her breath fogging in the foundry.\nNow the ice that made me beautiful\u2014made me\nthe kind of beautiful that lasts\u2014is leaving.\nI'm becoming myself again, the gray underneath,\nflawed and ordinary, already showing the hairline\ncracks that will widen into something like a mouth.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000844",
+      "topic": "a fox crossing a soccer field at dawn",
+      "form": "prose poem with poetic compression",
+      "title": "First Light Crossing",
+      "poem": "The fox enters the field where the chalk lines have bled into the grass overnight, pale ghosts of boundaries. Its brush sweeps the dew\u2014a sound like pages turning in an empty house. The goal posts stand at either end, geometry made of rust and want. Nothing moves but this animal, burnt sienna against the silvered green, and its shadow which runs ahead as if fleeing something. The fox pauses at midfield where the sprinklers have left their perfect circles, dark rings that catch the first sun. It sniffs the air for what the night has left: regret, possibility, the metallic taste of coming September. Then it crosses. Not in a straight line but in the manner of foxes, oblique and specific, following a logic written in scent and memory that has nothing to do with how humans have divided this earth into rectangles, into winning and losing. By the time the groundskeeper arrives with his truck, there will be only one track pressed into the yielding soil\u2014a single thread of meaning the day will slowly erase.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000065",
+      "topic": "a lighthouse during a power outage",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Keeper's Vigil",
+      "poem": "The diesel generator seized at dusk,\nits pneumatic heart refusing one last breath.\nThe keeper climbed with oil-blackened hands,\npast twenty-seven spiraling steps of rust,\nto find the Fresnel lens had dimmed to glass\u2014\njust glass, collecting the last copper light.\n\nHe hauled the mirror up, a sail of tin,\nangled it toward the western sun's collapse.\nFor one hour it threw a jagged beam\nacross the rocks where three ships had split open.\nThe signal lasted only while the sun\nburned holes in cloud. When darkness came complete,\nhe sat beside the useless lamp and waited.\n\nBy midnight, he could hear them: fishing boats\nhoming on the sound of waves on stone,\ntheir radar painting false safe passages.\nHe swung his arms in semaphore of nothing,\nhis body a match that couldn't catch,\nwhile something vast kept grinding toward the shelf.\n\nWhen the maintenance crew arrived at dawn,\nthey found him in the gallery, asleep,\nhis flashlight burning in his empty hand,\nthe battery long dead, the bulb long cold.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

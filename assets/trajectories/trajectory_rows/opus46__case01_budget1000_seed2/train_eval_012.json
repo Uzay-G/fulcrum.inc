@@ -1,0 +1,171 @@
+{
+  "run": "opus46__case01_budget1000_seed2",
+  "call_idx": 12,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000320",
+      "topic": "a shipwreck visible at low tide",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Wreck at Neap Tide",
+      "poem": "The mudflats split like a cracked bowl,\nand there\u2014the ribs of the Mary Cecile,\nbarnacled black, listing starboard still\nas if the sea might come reclaim her.\n\nA child picks through the rotted hold,\nfinds a brass button, a child's shoe,\nthe curved spine of some leather ledger\nswollen fat with brine and time.\n\nThe captain's quarters' mirror gleams,\nreflects nothing but the gray sky,\nwhile rope coils in the captain's chair\nlike an adder waiting for the tide.\n\nBy evening, the water creeps back,\nsoft and deliberate as forgetting,\nand swallows the exposed hull whole\u2014\nthe wreck descends into its dark again.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001063",
+      "topic": "a moth trapped inside a lampshade",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the One Who Left the Light On",
+      "poem": "Dear, the moth has been circling since dusk\u2014\nits wings the color of wet newspaper, each beat\na small percussion against paper shade.\nI watch it climb the curve, descend, climb again,\ndrawn to what glows behind the thinness\nof its prison. Does it remember\nthe night sky? Or only this: the heat\nagainst its face, the maddening brightness\njust beyond the weave. You always left\nlamps burning in rooms you'd already left.\nI'd find them\u2014the kitchen still warm,\nyour coffee cup sweating on the counter.\nNow the moth throws its body at the seam,\nat the small gap where two edges meet.\nIts desperation has a sound, you know\u2014\na whisper, a scratch, like fingernails\non the back of paper. Like someone\ntrying to get out, or in.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000285",
+      "topic": "a river under an abandoned bridge",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Bridge Nobody Takes",
+      "poem": "The river runs black under the concrete spans,\ntrash caught in the pilings like teeth.\nMy sister drove it once, said the underpass smelled\nlike wet rust and old fast food wrappers.\nNow the detour's permanent\u2014new highway curves\npast the mall, past the outlet stores.\nThe bridge holds nothing but pigeons and graffiti,\nnames of kids who probably don't live here anymore.\nSometimes a kid on a bike rides through it anyway,\njust to hear his wheels echo back at him,\nthat hollow knocking that sounds almost like company.\nThe water doesn't care about the new road.\nIt keeps moving, patient, pushing soda cans\nand one blue shoe toward the next town over,\ntoward the next bridge, the next place\nnobody thinks to look.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000765",
+      "topic": "a tailor measuring a wedding suit",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Last Fitting",
+      "poem": "Marcus pinches the wool at your shoulder,\nmouth full of pins like a man who swallows nails.\nThe mirror shows three of you\u2014left, center, right\u2014\nall waiting to become someone's husband.\n\nHe tugs the jacket hem. It shifts.\nHis fingers, calloused from forty years of seams,\nknow what your body doesn't yet:\nthe way fabric settles, the way men lean forward when they cry.\n\n\"Stand still,\" he says, not unkind.\nThe chalk marks him making on your ribs\nare temporary, washing out in rain,\nbut he measures twice anyway.\n\nYou ask if the inseam's right.\nHe doesn't answer, just kneels,\nhis knees cracking like breaking ice,\nand pins the cuff where your shoes will disappear.\n\n\"Come back Thursday,\" he says, rising slowly.\nYou will. You will wear what he builds,\nwalk down an aisle hemmed by his precision,\nstand at an altar that doesn't know\nhe's the one who made you ready.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000291",
+      "topic": "a small fire kept alive through the night",
+      "form": "imagist poem focused on concrete details",
+      "title": "Ember Watch",
+      "poem": "The coals breathe red at three a.m.\nA stick placed crosswise holds them open.\nThe smoke curls like a child's hair,\ndamp from sleep.\n\nOne log catches\u2014orange tongue,\nthen settles to a hum of heat.\nThe shadows jump on the tent wall,\nshrink back, jump again.\n\nMy thumb and forefinger pinch\nthe bark from a birch twig.\nIt peels in strips, kindles fast.\nThe fire accepts it without complaint.\n\nThe ash spreads gray across the grate.\nI scrape it back with a stick's charred end.\nBelow, the heat still glows\u2014\nthat particular orange of a closed eye.\n\nFour hours until dawn.\nThe wood pile shrinks.\nI feed the fire its breakfast:\none stick, two sticks, three.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 2.0,
+      "prompt_id": "poetry_topics_forms_v1_000969",
+      "topic": "a supermarket aisle during a blackout",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Inventory",
+      "poem": "The fluorescent grid has gone dark.\nA woman's hand finds cereal boxes by touch,\nreading spines with her fingertips.\nSomeone's cart rolls slowly, deliberately,\npast the frozen foods that will thaw.\nThe milk jugs sweat in their cases\u2014\nalready warm. A man holds a jar\nof pasta sauce to the emergency light,\nwatching the tomatoes suspended there,\npreserved and still. At the bread aisle,\na child laughs at the sudden quiet,\nthe absence of the usual humming\nthat no one noticed until it stopped.\nTwo strangers pass each other\nin the dimness, nod without rushing,\ntheir shadows stretching long across\nthe linoleum, their breath visible\nin the cooling air, moving through\nthe aisles like they've walked here\nin a dream before, gathering nothing.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000647",
+      "topic": "a choir practicing in an empty school",
+      "form": "short lyric poem",
+      "title": "Auditorium",
+      "poem": "Twenty voices rise where no one sits\u2014\nfluorescent tubes hum their parallel line.\nA soprano cracks on the high note,\nsomeone coughs, a chair scrapes.\n\nThey begin again. The risers hold them\nlike a cupped hand, uncertain.\nBreath clouds the air in winter,\ntheir mouths opening and closing\non words written centuries ago\nin a dead language none of them understand.\n\nThe stage lights cast a shallow gold.\nOne girl watches her reflection\nwaver in the dark window\u2014\na ghost made of sound,\nmade of trying.\n\nWhen they finish, the silence\nis larger than before,\npressing down like snow\non the empty seats.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000515",
+      "topic": "a kitchen light seen from the street",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Kitchen Window at 11 P.M.",
+      "poem": "A bare bulb swings above the sink,\ncasting its tremor on wet hands\nthat move through steam\u2014washing or wringing,\nI can't quite tell from here.\n\nSomeone's shoulders hunch the counter.\nThe kettle breathes its small cloud\nagainst the dark pane where I stand,\ncollar turned up, the street lamp\npooling orange at my feet.\n\nThe hands pause. The head tilts back.\nI see the hollow of a throat,\nthe jaw's sharp angle catching light\nlike something briefly, cleanly broken.\n\nThen motion resumes\u2014cup raised,\nliquid amber poured, the steam\nclimbing back into nothing.\n\nThe figure turns away from the window.\nI'm left with the glare, the empty sink,\nthe bulb still swinging its small violence\nabove the abandoned basin.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000433",
+      "topic": "a field where a house used to stand",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "What Remains",
+      "poem": "Dear one who left before the foundation cracked,\n\nI walk where your kitchen was\u2014the timothy grass\nreaches my shins now, and wild carrot pushes through\nthe exact spot where you burned toast every morning.\nThe chimney brick lies scattered like a broken jaw.\nI found a blue button in the soil yesterday,\ncotton still threaded through its holes. Was it yours?\nThe lilac you planted has grown into something\nI don't recognize\u2014twisted, thick as a man's thigh,\nflowering purple into the August heat without permission.\nAt dusk the field hums with insects, their small machines\nworking the dark. The mailbox is gone. The gravel drive\nis a green scar healing over. Sometimes I stand here\nand wait for a light to bloom in a window that isn't.\nThe field doesn't ask why you never came back.\nIt just keeps growing, patient and indifferent,\nthe way forgetting tastes like rust and rain.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000918",
+      "topic": "a telescope pointed at a cloudy sky",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "Obstruction",
+      "poem": "The tube catches nothing but silver-gray,\na thickening that refuses to break.\nMy eye pressed to the eyepiece finds\nonly the weight of water suspended,\nclouds stacked like dirty cotton\nbetween the lens and whatever stars\npretend to exist behind them.\n\nThe mirror below collects fog instead of light\u2014\na patient instrument that asks nothing,\nthat will wait all night if I ask it,\npointing at the blank page of sky.\n\nThere is something honest in this:\nthe telescope doing what it was built for,\nfinding nothing, finding it perfectly,\nits brass tube a question mark\naimed at a sky that will not answer.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000131",
+      "topic": "a farmer listening to distant thunder",
+      "form": "elegy without overt sentimentality",
+      "title": "Weather Coming In",
+      "poem": "The sky bruises green at the horizon.\nHe stops the tractor mid-furrow, cuts the engine,\nlistens to what the air already knows\u2014\nthat pressure dropping like a stone down a well.\n\nHis father taught him this grammar:\nthe interval between flash and sound,\nhow to read the distance in a count of seconds.\nOne Mississippi. Two Mississippi. Three.\n\nThe grain bends east, then north, confused.\nA single drop hits his forearm\u2014not rain yet,\njust the cloud's spit, its small warning.\nHe thinks of the combine left out, unshielded.\nHe thinks of the creek rising through the back acres.\n\nThe thunder comes again, closer now,\nand he stands in the tilled earth with his hands at his sides,\nnot praying, not quite, but present\nto the way it sounds like applause\nfrom some audience he'll never see,\nsome verdict already decided\nwhile he stands small and exposed,\nwatching the wall of weather darken.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000798",
+      "topic": "a pianist playing for a silent film",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "Accompanist",
+      "poem": "The pianist's fingers find the keys before the scene appears\u2014\na woman in a doorway, her hand pressed to her throat.\nThe music rises like a curtain. Middle C becomes her pulse.\nShe does not hear it. No one hears it. Only the shadows know.\n\nHis left hand anchors bass notes thick as furniture,\nwhile the right hand climbs toward the calcium light of her face.\nThere is a tremolo that matches her trembling lip.\nHe reads ahead\u2014she will turn; he turns the music first.\n\nThe pianist sweats under the stage lamps, unmarked and necessary,\na man playing every emotion except his own.\nWhen she weeps on screen, he strikes diminished chords\nthat ring in the empty theater like struck crystal.\n\nThe reel spools forward. His wrists rotate through passion,\nthrough death, through a kiss that lasts exactly as long\nas his fingers can sustain the high note quivering above the staff,\nand when the title card arrives, he pulls his hands away\nas if she might feel his touch finally\u2014now that she's gone silent.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000566",
+      "topic": "snow melting from a statue",
+      "form": "elegy without overt sentimentality",
+      "title": "The Thaw",
+      "poem": "Water runs from the bronze man's eyes\u2014\nnot tears, just snowmelt pooling where\nthe sculptor carved the deepest shadow.\nHis extended arm, still winter-white,\ndrips onto the granite base. A pigeon\nlands on his shoulder, shakes itself.\n\nThe snow slides from his chest in sheets,\nrevealing the green verdigris beneath,\nthose decades of weather the snow\nhad briefly erased. His face emerges\ndark and unfamiliar, as if he's waking\ninto a season he doesn't remember.\n\nBelow, the puddles freeze at dusk,\nthin sheets that crack under boots.\nTomorrow the sun will return,\nindifferent. The statue will stand\nexactly as he stood through winter,\ndripping, then dry, then snow again.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001148",
+      "topic": "a piano lesson heard through an apartment wall",
+      "form": "meditative poem with a turn near the end",
+      "title": "Through Plaster",
+      "poem": "The scales begin like water finding cracks\u2014\neach note a small stone dropped into still air.\nI don't know the child's name, only that her thumbs\nrefuse the black keys, that the teacher sighs,\ncounts aloud: one-two-three, one-two-three.\n\nThe metronome clicks like a radiator cooling.\nMy coffee goes cold on the sill. I listen\nto mistakes repeat themselves, the same wrong note\nhammered until it becomes almost intentional,\na declaration rather than an error.\n\nThen today\u2014silence. Not the silence of stopped playing,\nbut the deeper kind where I can hear the building's\nsmall sounds: pipes humming, the neighbor's shower,\na siren folding into distance.\n\nThe teacher speaks. I catch only fragments\nthrough the wall's muffled language.\nThe child begins again, but differently\u2014\nnot faster, not perfect, but as if she's finally\nheard what the piano was asking.\nI don't need to see her fingers finding their way.\nThe wall grows thin.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000859",
+      "topic": "a passport photo booth in a train station",
+      "form": "prose poem with poetic compression",
+      "title": "Platform 9",
+      "poem": "The booth smells of vinyl and fluorescent hum, its curtain the color of old bandages. You sit on the metal stool\u2014it swivels, creaks, adjusts to no one's satisfaction. Four white walls close in. The camera lens stares like a monocle. Smile, the red light instructs silently. Your face becomes a rectangle. The flash erases you for one-thousandth of a second, and in that darkness the machine decides: this is you now. This grainy face on glossy paper, this person who will cross borders, who will be questioned by officials holding their own small photographs, their own proof of passage. The prints fall warm into the slot below, and you gather them\u2014four identical strangers with your eyes. Outside the booth, the departure board clicks and clacks, rearranging destinations. You pocket the photos. Behind you, someone else draws the bandage-colored curtain closed.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

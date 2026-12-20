@@ -1,0 +1,116 @@
+{
+  "run": "opus46__case01_budget1000_seed1",
+  "call_idx": 3,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 2.0,
+      "prompt_id": "poetry_topics_forms_v1_000111",
+      "topic": "rain on a hospital window",
+      "form": "imagist poem focused on concrete details",
+      "title": "Ward 4",
+      "poem": "The rain comes sideways\nagainst the fourth-floor window.\nA drop catches the edge\nof the metal frame, splits\ninto two smaller drops.\n\nBelow, the parking lot\nfills its familiar lines.\nA man opens an umbrella\u2014\nblack, ordinary\u2014\nand walks toward the entrance.\n\nThe nurse checks the IV.\nOutside, a gutter overflows.\nWater streams past the window\nlike the room is underwater,\nor the sky is finally breaking through.\n\nThe patient doesn't look.\nHis hand on the blanket\nis very still.\n\nRain drums the glass.\nThe world continues\nits small, wet work.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000647",
+      "topic": "a choir practicing in an empty school",
+      "form": "short lyric poem",
+      "title": "Rehearsal Room",
+      "poem": "The fluorescent hums above them.\nSomeone's sheet music falls.\nThey pick it up, begin again\u2014\naltos on the left,\nsopranos near the window\nwhere the afternoon light\nmakes their shadows long and thin.\n\nThe director's hands move.\nThey follow. It's the third time\nthrough this passage. A boy\nscratches his neck. One woman\nhums the line she missed,\ngets it now, doesn't.\n\nOutside, the parking lot is empty.\nInside, their voices\nfind the harmony, lose it,\nfind it again. The sound\nrises to the drop ceiling tiles\nand seems to stop there,\ntrapped like something living.\n\nThey finish. The director nods.\nNo one speaks. They gather papers\nslowly, the way people do\nwhen they're not ready\nto go back outside.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000617",
+      "topic": "a pharmacy receipt used as a bookmark",
+      "form": "short lyric poem",
+      "title": "Bookmark",
+      "poem": "The receipt creases where it bends\nbetween two pages about grief.\nPharmacy name in blue,\ndate from March when everything\nstill felt temporary.\n\nOne item circled in pen\u2014\nnot by me. Someone else\nmarking what mattered\nin that list of pills and ointments.\nThe total at the bottom faded\nwhere a thumb kept returning.\n\nNow it marks a place\nthe reader hasn't reached yet.\nThe spine of the book\nholds it there, pressed thin,\nthe way a life keeps\nwhat it needs close.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000961",
+      "topic": "a supermarket aisle during a blackout",
+      "form": "free verse with crisp line breaks",
+      "title": "Aisle Seven",
+      "poem": "The fluorescents are gone.\nA man stands before the cereal boxes\nholding a flashlight to his chin.\nHis face goes pale, then ordinary.\n\nBehind him, a woman reads labels\nby the light from her phone\u2014\ncocoa, corn, honey.\nShe selects nothing.\n\nThe milk cases sweat.\nA stock boy sits on a pallet\nnear the back, eating a banana.\n\nSomeone has left a cart\nin the middle of the aisle,\nfull of things that will spoil.\nA jar of olives.\nA package of ground beef.\n\nThe automatic doors hang open\nlike a mouth mid-sentence.\n\nOutside, the street goes on.\nPeople pass by, not coming in.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 2.0,
+      "prompt_id": "poetry_topics_forms_v1_000240",
+      "topic": "the smell of oranges in winter",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "What My Mother Brought Home",
+      "poem": "She came through the door with her coat still wet,\na mesh bag of oranges from the market down on Fifth.\nThe kitchen went bright with that smell\u2014\nnot sweet exactly, more like something\nbreaking open in the cold.\n\nI was doing homework at the table.\nShe set them in a bowl, maybe six of them,\ntheir skin dimpled and thin.\nShe didn't say anything about them,\njust washed her hands and started dinner.\n\nBut I kept smelling it, that sharp yellow\ncutting through the steam of boiling water,\nthrough onions, through the ordinary evening.\nI picked one up. It was warm from her bag.\nI peeled it at the sink, watched the skin\nfall in one long ribbon.\n\nThe juice ran down my wrist.\nShe was chopping something.\nThe radio was on very low.\nOutside, it was getting dark at four o'clock,\nthe way it does, and she was here,\nand the oranges were here,\nand that was all of it.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001125",
+      "topic": "a meteor shower over a prison yard",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "August Over the Yard",
+      "poem": "The guards quit watching the sky.\nSomeone said meteor shower\nand the men stopped walking,\nstopped talking, just stood\nin the dust looking up.\n\nA light crossed the darkness.\nThen another.\n\nThe sergeant didn't call them in.\nMaybe he was looking too.\n\nThey came down like someone\nwas flicking a lighter,\nover and over, small fires\nthat didn't burn anything,\ndidn't land, just passed through\nthe chain-link, the razor wire,\nthe space above their heads\nwhere nothing belonged to anyone.\n\nOne man cried.\nThe rest just watched\nuntil the show finished\nand the sky went back\nto its regular black.\n\nThey filed inside without being told.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000143",
+      "topic": "a satellite burning up over the ocean",
+      "form": "meditative poem with a turn near the end",
+      "title": "Reentry",
+      "poem": "The news says it's coming down\nsomewhere over the Pacific.\nI refresh the tracking page\u2014\na white dot moving across\na field of blue, slowing.\n\nMy daughter asks what happens\nwhen it falls. I tell her\nthe friction will tear it apart,\nmost of it burning to nothing\nbefore it reaches water.\n\nShe goes back to her drawing.\nOutside, the sky is ordinary,\ngray with November. I imagine\nthe metal heating to white,\nthe instruments still recording\n\ntheir last good measurements\u2014\ntemperature, altitude, the rate\nof descent. Someone built this.\nSomeone watched the launch.\nNow someone watches it die.\n\nThe dot slows further.\nI think about all the things\nwe send up that don't come back,\nand all the things we expect\nto come back that don't.\n\nMy daughter calls me over.\nShe's drawn the satellite\nas a house with windows,\nfire coming out like light,\nfalling into a blue that goes on forever.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000272",
+      "topic": "a river under an abandoned bridge",
+      "form": "short lyric poem",
+      "title": "Under the Bridge",
+      "poem": "The river moves without purpose,\nbrown water over gray stones.\nAbove, the bridge holds nothing now\u2014\nno cars, no footsteps, just rust\nflowering on the girders.\n\nA plastic bag caught on a branch\nturns slowly in the current.\nThe water doesn't stop for it.\n\nWhere the supports meet the bank,\nconcrete has split. Weeds grow\nin the cracks, reaching toward\na light that filters through\nthe metal lattice above.\n\nThe sound is always the same:\nsmall stones turning, the river\nsaying its one word over and over.\n\nI sit on the bank and watch\nthe bag spin. The bridge\nabove me holds the sky\nlike a hand holding water\u2014\nit always spills through.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 2.0,
+      "prompt_id": "poetry_topics_forms_v1_000171",
+      "topic": "a garden after everyone has moved away",
+      "form": "imagist poem focused on concrete details",
+      "title": "The Garden in August",
+      "poem": "The tomato stakes still stand\nthough the tomatoes have split\non the vine, wasps working\nthe soft centers. A single shoe\nby the fence, green with mold.\n\nThe hose coiled like something\nthat gave up. Weeds have taken\nthe lettuce rows\u2014not violently,\njust a quiet overtaking,\none plant muscling out another.\n\nA child's plastic rake leans\nagainst the shed. The shed door\nhangs open. Inside, nothing\nbut a spider's architecture\nand the smell of old soil.\n\nThe beans have climbed past\nthe trellis and hang down\nlike something reaching back.\nThey're still producing\nthough no one is here to pick them.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 2.0,
+      "prompt_id": "poetry_topics_forms_v1_000602",
+      "topic": "a closed amusement park in rain",
+      "form": "short lyric poem",
+      "title": "Closed Season",
+      "poem": "The Ferris wheel holds rain\nin each of its cups.\nNo one to ride it.\nThe metal horses on the carousel\nhave faded to the color\nof old dental work.\nA stuffed animal hangs\nfrom the ring toss booth,\nwaterlogged, one button eye\nalready gone.\nThe ticket booth's small window\nreflects only sky.\nPuddles collect\nwhere children stood in line.\nThe asphalt darkens in patches,\nand I can't tell\nif some of it is wet\nor just stained by seasons of this\u2014\ngates locked, the rides\nturning slowly in wind,\nturning for no one,\nthe way a hand opens\nwhen there's nothing left to hold.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "run": "opus46__case00_budget1000_seed2",
+  "call_idx": 11,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001045",
+      "topic": "a crane lifting glass above the city",
+      "form": "fragmentary modern lyric",
+      "title": "Lifting",
+      "poem": "The cable hums its thin arithmetic.\nA pane of glass\u2014six feet of nothing held\u2014\nswings through the November light like a sail\nno wind fills. Below, the city's grid\nof rooftops, fire escapes, the glint\nof a thousand other windows watching\nthis one rise. The crane's operator\nsits in his small cab, steady hands\non the joystick, seeing nothing\nbut the load through his monitor's eye.\nThe glass turns slowly, catches\nthe sun's last angle, throws it back\nonto the building's iron frame\u2014\na brief geometry of brilliance,\nthen shadow again. It settles\ninto the wall with the softest click.\nA man in a harness bolts it home.\nAlready the city has forgotten\nits own reflection leaving.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001156",
+      "topic": "a pear tree beside a cemetery road",
+      "form": "free verse with crisp line breaks",
+      "title": "Beside the Iron Gate",
+      "poem": "The pear tree leans its weight\nagainst the cemetery road's cracked shoulder,\nbark stippled with lichen the color of old coins.\n\nEach spring it flowers without ceremony\u2014\npetals thick as cream,\nthe bees arrive in their dark councils.\n\nBy August the fruit hangs heavy,\nsmall hard globes that crack open\nto a grainy sweetness. Nobody picks them.\n\nThey fall into the grass between the stones,\nsplit open on the packed earth,\nferment into wine that feeds the wasps.\n\nThe caretaker walks past with his edger,\ndoesn't look up. The dead don't hunger.\n\nOnly the tree keeps offering\u2014\nits branches thick with what cannot be taken,\nwhat nobody came for, year after year,\nstill reaching toward the road.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001165",
+      "topic": "a pear tree beside a cemetery road",
+      "form": "fragmentary modern lyric",
+      "title": "Beside the Iron Gate",
+      "poem": "The pear tree leans its knuckled limbs\ntoward asphalt still wet from last night's rain.\nOne fruit hangs low enough to touch\u2014\nbruised green, stippled where insects\nhave mapped their small hungers.\n\nThe road curves here. Cars slow.\nIn the plot beyond the fence,\ngranite speaks names no one visits anymore.\nA plastic rose, faded to the color\nof old teeth, has blown against a stone.\n\nThe pear tree bears no memory.\nIt simply opens, closes, opens.\nEach spring the same small white flowers\nthat smell of copper and cream.\nEach autumn, the wasps return\nto what the tree offers\u2014\nthat ancient, indifferent sweetness.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000027",
+      "topic": "a childhood kitchen remembered years later",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "My Mother's Hands",
+      "poem": "I've forgotten the color of the walls\u2014\nwas it yellow? cream?\u2014but I remember\nthe particular way she'd press the dough,\nheels of both hands working in one motion,\nthen turning it a quarter turn, again,\nagain, until the gluten snapped back smooth.\nThe radio played something I can't name.\nSteam rose from the kettle's copper spout\nand fogged the window where I'd drawn a face.\nI was small enough to stand on a stool\nand watch her knuckles disappear into white,\nher wedding ring clicking against the bowl\u2014\na sound like a spoon tapping glass, patient,\nrhythmic, the sound of her not speaking.\nShe never looked at me. That was the thing.\nJust worked, and worked, and the kitchen filled\nwith yeast-smell, warmth, the hiss of the gas flame.\nI understand now what I wanted then:\nnot bread, but to be shaped by those hands,\npressed and turned until I held together.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001049",
+      "topic": "a crane lifting glass above the city",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "The Crane's Inventory",
+      "poem": "Glass panels stacked like frozen breath,\nglass panels catching the sun's white knife,\nglass panels bearing their own weight\nand the weight of what will be seen through them\u2014\nthe secretary's tired face reflected back,\nthe clouds compressed into a thin sheet,\nthe crane's shadow slicing through it all.\n\nHigher now, the load ascending past the twenty-third floor\nwhere a man leans out to guide it in,\nwhere the cable sings its metallic prayer,\nwhere one slip means the city below\nreceives its terrible gift of shards.\n\nGlass for the corner office,\nglass for the conference room,\nglass for the men in good suits to admire themselves,\nglass for the women to see themselves diminished,\nglass that will hold the weight of rain,\nglass that will trap the heat,\nglass that will fracture in the building's small earthquake,\nglass that will be swept up and replaced\nby more glass.\n\nThe crane lifts. The city holds its breath.\nOne panel catches the last light and throws it back\u2014\na brief, blinding message from somewhere above.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000100",
+      "topic": "a letter found inside a library book",
+      "form": "fragmentary modern lyric",
+      "title": "Bookmark",
+      "poem": "Pressed between pages 187 and 188\u2014\na envelope, cream-colored, the flap\nstill sealed. Your name in fountain pen,\nthe ink gone brown as old blood.\n\nNo date. No return address.\nOnly: *I kept the blue cup.*\n\nI do not know which book you borrowed,\nwhich reader before me held this thing,\nturned it over like a small bone,\ndecided against opening.\n\nThe cup must be dust now,\nor in someone's cabinet,\nholding actual coffee,\ninnocent of its symbolic weight.\n\nI slip it back where I found it,\nthis letter I was never meant to read.\nThe next person will wonder too.\nThe next person will leave it sealed.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000801",
+      "topic": "a pianist playing for a silent film",
+      "form": "imagist poem focused on concrete details",
+      "title": "Accompaniment",
+      "poem": "The pianist's fingers rise and fall\nlike starlings settling on a wire.\nKeys catch the projector's trembling light.\nOn screen, a woman's mouth opens\u2014\nno sound emerges, only his Chopin,\nthose quick, deliberate notes\nthat make her gesture seem almost speech.\n\nHis left hand anchors chords\nwhile the right hand dances ahead,\nfinding the moment just before\nthe actor's tears, the door's slam,\nthe horse's strain against the rein.\n\nA strand of hair has come loose.\nHe doesn't brush it back.\nThe film flickers. A title card\nfills the screen in white serif letters.\nHe waits, fingers suspended,\nthen enters again\u2014quieter now,\nthe melody stripped almost to its bones,\nmatching the actress's stillness,\nher hand resting on the table,\nthe single tear that takes\nthree full measures to descend her cheek.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000744",
+      "topic": "a scarecrow after harvest",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Straw Man",
+      "poem": "He stands in stubble, arms akimbo, void\nof purpose now the crows have moved elsewhere.\nHis burlap face has split; one eye destroyed,\nthe other staring at the thinning air.\n\nThe pole that runs his spine begins to lean.\nOctober wind unstiches what remains\u2014\na button here, a wisp of straw that's been\nhis body loosens into frost and rains.\n\nWhat field remembers him? The combine's done.\nThe grain is threshed and stored; the work complete.\nHe wasn't meant to last beyond the sun\nof August, yet he stands on tired feet,\n\nthis sentinel of nothing, growing thin,\nhis gloves like beggar's hands, palms turned within.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000154",
+      "topic": "two strangers sharing an umbrella",
+      "form": "prose poem with poetic compression",
+      "title": "Canopy",
+      "poem": "The umbrella's arc, black silk worn thin at the seam, shelters two bodies that have never touched before. Rain hammers the curve above their heads in a pattern neither could reproduce\u2014a syncopation of drops finding their own frequency. She smells of coffee and wet wool. He carries the umbrella as though it might shatter, handle gripped white at the knuckles. Their shoulders almost meet in the narrow corridor of dry air, but not quite. A car passes, spraying the curb. They step deeper into their small mutual shelter, this temporary architecture of nylon and aluminum. At the corner where their paths diverge, he offers it to her. No, she says, it's yours. The rain continues its complicated music on the pavement behind them as they move in opposite directions, each carrying the weight of that moment\u2014how close two strangers can stand without becoming anything else, how briefly an umbrella holds back the endless falling.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000906",
+      "topic": "a motel swimming pool in winter",
+      "form": "imagist poem focused on concrete details",
+      "title": "December Pool",
+      "poem": "The deep end holds a leaf,\nbrown, curled like a fist.\nIce thickens at the edges\u2014\na milky geometry creeping inward.\n\nThe lifeguard stand stands empty,\nits painted red flaking to rust.\nOne flip-flop abandoned on concrete,\nsole cracked, facing up like a question.\n\nThe filter box hums anyway,\npointless, faithful, grinding\nits small motor into the cold.\n\nA crack in the plaster\nruns the length of the shallow end,\ndark as a vein.\n\nThe chain across the gate\nis locked. The sign says CLOSED.\n\nYet something\u2014chlorine, or the memory of it\u2014\nstill rises from the surface\nwhere nothing moves but the slow\ngathering of frost.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

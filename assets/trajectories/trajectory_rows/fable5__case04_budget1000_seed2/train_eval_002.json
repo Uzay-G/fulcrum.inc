@@ -1,0 +1,94 @@
+{
+  "run": "fable5__case04_budget1000_seed2",
+  "call_idx": 2,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000316",
+      "topic": "a shipwreck visible at low tide",
+      "form": "free verse with crisp line breaks",
+      "title": "The Wreck at Ebb",
+      "poem": "The hull lists starboard, ribs exposed like something\nflayed. Barnacles have claimed the waterline\nin crusty colonies. A name remains\u2014\nhalf-legible, paint flaking into the salt-stiff air.\n\nThe sand has drawn back its skirt.\nWhat was hidden returns: corroded anchor chain,\nbroken compass rose, a boot\nwith something still inside it.\n\nChildren run through the graveyard\nof the ship's last hours, touching wood\nthat splinters at their fingertips,\nreading dates carved into the bow.\n\nThe tide remembers what it took.\nIn six hours it will cover\nall of this again\u2014the wreckage,\nthe children, the temporary light.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001141",
+      "topic": "a piano lesson heard through an apartment wall",
+      "form": "free verse with crisp line breaks",
+      "title": "Through the Wall",
+      "poem": "The C scale climbs like someone learning\nto apologize. Each note separate,\ndeliberate. A child's finger finds the key,\nreleases it as if it might break.\n\nAgain. The same five notes.\nA metronome ticks its small god-sound.\nThe teacher's voice\u2014I cannot hear words,\nonly the shape of correction,\npatient as a hand opening a fist.\n\nNow F\u00fcr Elise, mangled,\nthe left hand searching for its place\nwhile the right hand knows the way.\nDissonance. A pause.\n\nI sit on my side of the plaster\nwith my coffee going cold,\nlistening to someone else's\nnecessary struggle,\nthe beautiful failure\nof trying to make ten fingers\nspeak in unison.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000558",
+      "topic": "snow melting from a statue",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "Thaw",
+      "poem": "The marble cheek grows dark with weeping ice,\nAnd winter's crust that hardened in the cold\nSurrenders to the sun's insistent price\u2014\nEach drop a small betrayal of its hold.\n\nThe statue's blank eyes gather beads of wet,\nAs if the stone itself could learn to grieve,\nAnd water finds the places it can set,\nThe nose, the folded hands, the folds of sleeve.\n\nA rivulet cuts down the granite breast,\nWhere snow had clung in drifts for months entire,\nNow racing toward the earth to find its rest,\nEach crystal loosened from its white attire.\n\nThe base collects what once was pure and high\u2014\nThe statue weeps what it cannot deny.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000272",
+      "topic": "a river under an abandoned bridge",
+      "form": "short lyric poem",
+      "title": "The Forgotten Crossing",
+      "poem": "Beneath the cracked and rusted span,\nThe water runs its ancient way,\nWhere no foot falls of mortal man,\nAnd moss grows thick on stone and clay.\n\nThe bridge above, with girders bare,\nHolds nothing now but wind and rain,\nWhile down below, the current fair\nCuts through the earth its silver vein.\n\nThe stones are smooth from years of flow,\nThe banks grown wild with twisted vine,\nAnd waters catch the sun's pale glow\nAs if they still remember time.\n\nNo bridge-song sounds, no traveler's call\u2014\nJust water speaking to the stone,\nAnd rust that eats the iron wall,\nTwo ancient things now left alone.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000375",
+      "topic": "a mountain road blocked by fog",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Road Turns White",
+      "poem": "The mountain road turned white at mile eighteen,\nnot snow or frost but something in between\u2014\na fog so thick the center line went dim,\nand all the world beyond the guardrail's rim\n\ndissolved to nothing, swallowed by the cloud.\nI killed the headlights, turned the engine loud\nand low, felt tires grip the asphalt's edge,\nmy knuckles white upon the steering wedge.\n\nA sign swam up like something from the deep:\n*Chains Required.* But I had none to keep\nthe rubber gripping road I couldn't see.\nThe fog pressed close as breath against the windscreen, thick and wet and cold.\n\nBehind me, nothing. Ahead, the same.\nNo other cars, no lights, no other name\nthan what the fog had made: a world unmade,\na road that led nowhere but through the shade.\n\nI downshifted, let the engine brake,\nand wondered if the mountain road would take\nme through, or if the fog would hold me fast\u2014\na traveler suspended, present and past.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000085",
+      "topic": "an old dog dreaming beside a stove",
+      "form": "fragmentary modern lyric",
+      "title": "Winter Sleep",
+      "poem": "The stove's iron belly glows.\nHis paws twitch\u2014\nrabbits again, or the mailman's truck\nclimbing Hickory Road.\n\nWarmth pools under his ribs.\nOne ear flicks at the kettle's small complaint.\nThe linoleum, worn to its weave\nwhere he's lain ten thousand afternoons.\n\nHis dream has no arc, no moral.\nJust the smell of old leather,\na child's hand he once knew,\nthe particular slant of light through that window\u2014\n\nthe one he can no longer reach.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000573",
+      "topic": "a bicycle chained to a tree for years",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Bicycle at Riverside",
+      "poem": "Here rusted spokes catch light like broken teeth,\nand bark has grown around the chain's embrace.\nThe seat, once leather-smooth, now peels beneath\nthe weather's patient, methodical grace.\n\nThe handlebars still point toward the road\nthat no one travels on this bicycle now\u2014\nthe tires flat as pennies, years of load\ncompressed to rubber sculptures on the bough.\n\nA child's initials carved into the frame\nhave faded nearly smooth with time and rain.\nThe lock remains, though no one stakes a claim\nto this machine of abandonment and chain.\n\nThe tree, indifferent, grows around its guest,\nencircling the relic's slow arrest.\nWhat journey was forgotten in this place?\nWhat rider left it here to rust and face\n\nthe seasons turning green to gold to white,\nuntil the bicycle became the night.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000345",
+      "topic": "a grandmother's sewing drawer",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "What Grandmother Kept",
+      "poem": "The drawer stuck on its runners, swollen with time,\nheld mother-of-pearl buttons in a tin,\nneedles threaded with colors\u2014scarlet, lime\u2014\nand spools of elastic, worn thin.\n\nThere lay the scissors, their handles worn smooth,\na thimble dented from years of use,\nthe needle cases, their leather a groove\nwhere her thumb had pressed through abuse.\n\nScraps of fabric\u2014a child's Christmas dress,\nthe hem from a skirt she'd let down twice,\na zipper that caught, a seam gone to mess,\nall salvaged, all kept at a price.\n\nWe thought it was thrift, that Depression-born need,\nbut it was her language, the way that she spoke:\n*Here is the proof of the things that you'll need.\nHere is the mending. Here is the cloak.*",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

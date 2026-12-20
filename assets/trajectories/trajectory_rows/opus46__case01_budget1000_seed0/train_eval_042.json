@@ -1,0 +1,226 @@
+{
+  "run": "opus46__case01_budget1000_seed0",
+  "call_idx": 42,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000619",
+      "topic": "a pharmacy receipt used as a bookmark",
+      "form": "prose poem with poetic compression",
+      "title": "The Prescription",
+      "poem": "A pharmacy receipt\u2014two feet of white,\nIts thermal ink already fading fast\u2014\nNow wedged between the pages, thin and light,\nA bookmark marking where I stopped to last.\nThe itemized account of small distress:\nOmeprazole, antihistamine, gauze\u2014\nEach line a minor malady I'd confess\nTo strangers in their lab coats and their cause.\nThe total bleeds to pink as days go by,\nAs if the paper knows its worth decays,\nYet still it holds the page where I rely\nOn Austen's wit to pass the anxious days.\n     This slip of proof that I was briefly sick\u2014\nNow lodged where stories do their deeper trick.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000575",
+      "topic": "a bicycle chained to a tree for years",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Bicycle",
+      "poem": "The chain rusts copper where the oak tree grows,\nA Schwinn from nineteen-eighty-seven locked\nWith combination numbers long forgot\u2014\nThe tires flat as pressed flowers, decomposed.\n\nThe seat has cracked to gray, split leather showing\nIts foam like cancer spreading through the mesh.\nThe spokes hold dust instead of light and wind.\nA spider's web connects the handlebars.\n\nOne pedal points forever toward the ground,\nThe other toward a sky it cannot reach.\nThe frame has settled deep into its stance\nAs if the tree and bike had merged as one.\n\nA child walks past who knows not what it was\u2014\nJust metal, wood, and time's small, patient theft.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000930",
+      "topic": "a telescope pointed at a cloudy sky",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "Aperture",
+      "poem": "The telescope points up through April rain,\nIts brass tube slick, its eyepiece fogged and blind.\nYou've waited months for this\u2014the charts, the strain\nOf saving up\u2014to see what you could find.\n\nBut clouds have rolled across the darkened sky,\nA gray expanse where Jupiter should gleam.\nYou do not curse. You do not turn or sigh.\nInstead you wait, adjusting to the dream.\n\nFor in that murk, a lighter patch appears\u2014\nThe moon's pale smudge behind the vapor's wall.\nYou've searched the heavens now for twenty years\nAnd learned that partial sight contains it all.\n\nYou lower the scope, wet-handed, and you know:\nSome light gets through; that's all we need to grow.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000499",
+      "topic": "a notebook left on a bus",
+      "form": "prose poem with poetic compression",
+      "title": "The Blue Notebook",
+      "poem": "Someone's blue notebook left on seat fourteen,\nIts pages marked with grocery lists in pen,\nA child's crayon sketch of what might be\nA house, or sun, or something in between.\nThe margin holds a phone number, half-erased,\nAnd pressed between the back leaves, dried and thin,\nA ticket stub from some forgotten film\u2014\nThe kind of life that travels, leaves a trace.\nThe bus pulls forward; no one calls it back.\nThe driver doesn't notice at the stop.\nIt sits there through the evening, through the night,\nUntil a cleaner finds it in the rack\nAnd sets it on the lost-and-found's top shelf,\nWhere notebooks go to mourn their other self.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001168",
+      "topic": "a pear tree beside a cemetery road",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the Absent Keeper",
+      "poem": "Dear one, the pear tree stands beside the gate,\nIts branches heavy with the autumn's weight,\nWhere headstones lean like shoulders worn by time,\nAnd fallen fruit lies rotting in the grime.\n\nI bring you word: the blossoms came too late\nThis year, as if the tree could not create\nWhat we once gathered in our hands sublime\u2014\nThose pears we split, still warm, their gold sublime.\n\nThe keeper's daughter left a ladder there,\nBut no one climbs to harvest what hangs bare.\nThe wasps have claimed them, hollowed out the sweet\u2014\nWhat should have fed us turns to mere defeat.\n\nI touch the bark and wonder if the tree\nStill grieves the orchard where you'll never be.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_001024",
+      "topic": "a campfire ring filled with rainwater",
+      "form": "prose poem with poetic compression",
+      "title": "The Ring Holds",
+      "poem": "The blackened stones remember flame, now cupped\naround a mirror where the sky's inverted\u2014\nclouds reflected upside down, disrupted\nby a leaf that spins there, half-subverted.\n\nLast night's rain collected in the ash,\nthe charred logs' memory become a well.\nA child kneels here, watching her face flash\nacross the water's trembling, dark as shell.\n\nShe sees herself both ways at once: the girl\nin black boots standing at the circle's edge,\nand that same girl, below, about to whirl\nin depths that barely reach her fingertip's pledge.\n\nThe fire's gone. The water holds what burned\u2014\na mirror teaches: what we lose returns.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000266",
+      "topic": "an empty theater before rehearsal",
+      "form": "elegy without overt sentimentality",
+      "title": "The Stage Before",
+      "poem": "The houseLights hum their fluorescent dirge,\nAnd dust motes drift across the empty boards.\nA single folding chair sits in the surge\nOf blue-gray light, abandoned without words.\n\nThe curtain's hem has frayed against the floor;\nThe velvet smells of mildew, must, and age.\nNo footsteps echo down the center aisle anymore\u2014\nJust silence claiming back the wooden stage.\n\nA prompt book left behind, its margins dense\nWith notes in fading pencil, stage directions crossed,\nAnd somewhere in the rafters, lint and fence\nThe light from windows where the dreams got lost.\n\nYet in this emptiness, the space holds true\u2014\nA stage still waiting for what hands might do.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000066",
+      "topic": "a lighthouse during a power outage",
+      "form": "imagist poem focused on concrete details",
+      "title": "Darkened Beacon",
+      "poem": "The lighthouse stands without its burning eye,\nA concrete tower blind against the dark.\nThe Fresnel lens holds nothing but the sky\u2014\nNo amber wheel, no automated spark.\n\nThe keeper climbs the iron stairs by touch,\nHis palm against the wall, each step precise.\nThe lantern room smells of salt and rust and such\nAs gathers when the light pays any price.\n\nHe finds the matches in his coat, strikes one.\nA candle flame reflects in polished glass,\nThrows shadows up the curve of brass and gun-\nMetal fixtures where the great beams pass.\n\n     One flame where thousands burned. The ships sail blind,\n     And darkness knows the reaching human mind.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000457",
+      "topic": "a clock that stopped during a storm",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Hallway Clock",
+      "poem": "O brass-faced sentinel with frozen hands,\nYou stopped at three-fourteen when lightning split\nThe oak tree by the house\u2014the storm's demands\nLeft you, indifferent, in your wooden slit.\n\nThe pendulum hangs motionless as stone,\nYour tick-tock silenced by the power's death,\nWhile all around, the living world's been thrown\nInto its rhythm\u2014heartbeat, pulse, and breath.\n\nBut you alone refuse to keep their pace,\nContent to mark one moment endlessly\u2014\nThat instant when the thunder left its trace,\nWhen time itself seemed briefly set to flee.\n\nThe broken thing knows truths the working don't:\nThat stopping still is victory's own font.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000170",
+      "topic": "a garden after everyone has moved away",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Garden After",
+      "poem": "The tomato stakes lean in their empty rows,\nand bindweed braids the fence where roses climbed.\nThe gate hangs crooked on its rusted hinge\u2014\nno one has oiled it in three seasons now.\n\nThe birdbath fills with leaves, then drains itself.\nMint spreads beneath the patio like flood.\nA single glove, the leather cracked and stiff,\nlies where the summer squash once sprawled in sun.\n\nThe perennials return without a name:\nthese purple spikes, this froth of yellow bloom\u2014\nthe gardener who planted them is gone,\nher hand-drawn map dissolved to cardboard pulp.\n\nYet here the earth still keeps its promises,\nand feeds what no one left behind to tend.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000048",
+      "topic": "the first snow in a noisy city",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "First Snow on Fifth Avenue",
+      "poem": "The jackhammer stops. A single flake descends\npast scaffolding and soot, past honking cabs,\npast a woman's upturned face who comprehends\nthe silence first\u2014that strange, suspended lapse.\n\nThe city's roar subsides to whisper, hush.\nMore flakes arrive like letters, wet and slow.\nThey land on hot dog carts, on slush, on rush-hour crush,\non a child's mitten pressed against the snow.\n\nThe traffic lights blink red, then amber, green,\nbut fewer cars obey. The sirens fade.\nA businessman forgets his phone has been\nringing. White gathers in the crosswalk's shade.\n\n     The city learns, one flake at a time, to still\u2014\n     Then wakes. The plows return. The chaos will.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000727",
+      "topic": "a comet seen from a nursing home window",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Comet Above Meadowbrook",
+      "poem": "O dusty wanderer who burns through black,\nYou pierce the smog of sodium streetlight\u2014\nA needle pulling luminescent thread, a crack\nIn our small sky that Mrs. Chen calls right.\n\nHer trembling hand upon the window glass\nCannot reach up to touch your silver tail,\nYet still she watches as the decades pass,\nYour passage proof that she has not grown stale.\n\nThe nurse says \"Just some ice and rock, dear heart,\"\nBut in your arc she reads her own long flight\u2014\nHow all of us, compelled by ancient art,\nMust curve through darkness burning toward the light.\n\nSo wheel your fire through the February cold;\nWe keep you, comet: one last thing to hold.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000679",
+      "topic": "an aquarium after the visitors leave",
+      "form": "prose poem with poetic compression",
+      "title": "The Aquarium at Closing",
+      "poem": "The tank light dims to half its daytime glow,\nAnd silence settles where the children pressed\nTheir fingerprints like stars against the glass.\nA angelfish drifts through the plastic weed,\nThe castle turrets gray with algae bloom.\nThe filter hums its solitary song\u2014\nNo voices now to drown its steady work.\nA snail ascends the glass with patient grace,\nLeaving its silver trail across the dark.\nThe bubbles rise in strings of gathering pearls,\nEach one a small sphere of nothing much,\nYet still they climb, indifferent and precise.\nThe water holds its secrets in the night,\nAnd fish remember only hunger, light.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000791",
+      "topic": "a single shoe beside a canal",
+      "form": "elegy without overt sentimentality",
+      "title": "The Left Shoe by the Canal",
+      "poem": "One canvas shoe lies tongue-side up, unworn,\nIts laces knotted tight as they were tied.\nThe canal's brown water laps the worn\nBrick edge where pigeons come to drink and hide.\n\nNo body surfaces. No note explains\nThe shoe's arrival at this waterside\u2014\nJust rubber sole and canvas, dark with stains,\nAnd shoelace loops that no one will untie.\n\nA barge moves past; the wake disturbs the shoe\nAnd tips it slightly toward the darker deep.\nIt rights itself. The sun breaks through the blue.\nA child points. Her mother tells her: keep\n\nYour eyes ahead. The shoe will find its way\u2014\nThese things are common, and we do not stay.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000429",
+      "topic": "a field where a house used to stand",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Foundation",
+      "poem": "The timothy grass grows thick where joists once lay,\nIts roots probe deep through ash and mortar dust.\nA rusted hinge, still turning in the clay,\nRemembers doors that swung on human trust.\n\nThe fieldstone cleared, arranged in patient rows,\nNow marks the fence line of a neighbor's plot.\nThe cellar's hole fills slowly as it goes\u2014\nEach spring it drowns, each summer goes to rot.\n\nThe swallows nest in rafters that exist\nOnly in air, in muscle-memory flight.\nA child finds nails and holds them through the mist,\nThen lets them fall into the failing light.\n\nThe field forgets the people who once stood\nIn doorways, burning eyes out toward the wood.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 16,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000979",
+      "topic": "a child's drawing taped to a refrigerator",
+      "form": "prose poem with poetic compression",
+      "title": "Refrigerator Door",
+      "poem": "A stick-figure sun bleeds orange past the tape,\nOne corner curling where the kitchen heat\nLifts it like skin. The crayon lines escape\nTheir borders\u2014green grass scribbled underneath.\n\nA house with windows dark as closed eyes stares\nBeside a tree that has no roots or crown,\nJust trunk and branches floating into air.\nThe artist signed it upside-down, in brown.\n\nWe taped it here this morning, said \"how great,\"\nAnd meant it truly, though we saw the flaws\u2014\nThe proportions wrong, the perspective late,\nThe perspective late, the colors fighting laws.\n\nBut now it blocks the grocery list we need\u2014\nSmall masterpiece of interrupting need.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 17,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000719",
+      "topic": "a vending machine glowing in a motel hallway",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "The Machine at 2 AM",
+      "poem": "The vending machine hums its electric prayer,\nA neon shrine in the motel's narrow hall,\nIts fluorescent glow falls everywhere\u2014\nOn threadbare carpet, on the peeling wall.\n\nThe rows of chips and candy, stacked so neat,\nEach silver coil a promise, bright and small,\nWhile ice-machine clatter pounds to the beat\nOf footsteps pacing, pacing down the hall.\n\nSomeone is crying in room 214,\nThe vending machine glows indifferent still,\nIts coin slot gapes like hunger at the door,\nTen thousand nights it bends the human will.\n\nYet in that light, a lost soul finds their way\u2014\nThe machine glows on. We feed it every day.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 18,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000412",
+      "topic": "the moon over a laundromat",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Moon Above Spin City Laundromat",
+      "poem": "O lunar face that peers through plate glass wide,\nAbove the humming drums and fluorescent glare,\nWhile quarters drop like rain on linoleum's tide,\nAnd lint-dust motes float slow through humid air\u2014\n\nWhat dignity you keep, O ancient stone,\nWhile socks are lost and detergent pools run blue,\nYour silver gaze unmoved, serene, alone,\nObserving what the washers churn and brew.\n\nThe dryers click and tumble, hot and loud;\nYour light spills soft on Mrs. Chen's white sheets,\nOn orphaned buttons rolling in a crowd,\nOn soap that hardens into chalky fleets\u2014\n\nYou witness all their small, essential care:\nThe moon, indifferent, and forever fair.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 19,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000033",
+      "topic": "moss growing over a broken machine",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "Reclamation",
+      "poem": "The rusted gear teeth catch on velvet green,\nEach cog a platform for the spore to spread.\nA conveyor belt, once rigid and obscene,\nNow softens under moss's gentle tread.\n\nThe motor housing holds a shallow pool\nWhere liverwort unrolls its fronds like hands.\nWhat once demanded oil and rigid rule\nNow feeds the smallest, most patient demands.\n\nThe broken switch hangs loose\u2014a perch for growth,\nThe cable frayed dissolves in dampened air.\nMachine and plant compose an ancient oath:\nThat nothing stays intact beyond repair.\n\nWhat rusted and forgot to turn instead\nBecomes the bed where living things are fed.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 20,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000896",
+      "topic": "a beekeeper removing a hive from a church wall",
+      "form": "elegy without overt sentimentality",
+      "title": "The Removal",
+      "poem": "The beekeeper arrives at dawn to find\nTen thousand lives cemented in the stone,\nTheir hexagons inscribed on whitewashed rind,\nThe church wall humming with a deeper tone.\n\nHe lifts the smoker, lets the grey drift up\u2014\nNot cruelty, but mercy's slow disguise.\nThe bees retreat; he steadies his tin cup,\nBegins to scrape what summer authorized.\n\nThe comb comes free in golden, dripping shards,\nEach cell a nursery, a tomb, a store.\nThe larvae writhe. The pupa's paper guards\nGive way. What lived here lives here now no more.\n\nHe saves what can be saved in wooden frames\u2014\nThe rest returns to earth without a name.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

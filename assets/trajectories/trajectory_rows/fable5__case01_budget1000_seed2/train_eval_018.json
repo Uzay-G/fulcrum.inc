@@ -1,0 +1,94 @@
+{
+  "run": "fable5__case01_budget1000_seed2",
+  "call_idx": 18,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000861",
+      "topic": "a passport photo booth in a train station",
+      "form": "imagist poem focused on concrete details",
+      "title": "Passport Photo Booth at Penn Station",
+      "poem": "I watch the fluorescent panel flicker on.\nYour shoulders squared against the blue backdrop.\nThe camera counts: three, two, one\u2014you're gone.\n\nFour wet prints curl out like playing cards.\nIn each one, you refuse to smile.\nThe booth's fan hums. A suitcase wheels past.\n\nStrip of images: stranger, stranger, stranger, you.\nThe chemical smell lingers on your fingers.\nOutside, the 4:15 to Montreal is boarding.\n\nYou tuck the photos in your coat.\nI see my own small face reflected\nin the booth's dark mirror, watching you leave.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000719",
+      "topic": "a vending machine glowing in a motel hallway",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "2 A.M. at the Riverside",
+      "poem": "The machine hums its small fluorescent song.\nA Snickers wrapper curls inside the spiral.\nThe coil won't turn. My dollar bill is gone.\n\nThe ice machine down the hall grinds on.\nSomeone's television bleeds through drywall.\nThe machine hums its small fluorescent song.\n\nI press my forehead to the glass. The wrong\nselection lit\u2014salt, sugar, empty spiral.\nThe coil won't turn. My dollar bill is gone.\n\nThe hallway smells like bleach and cigarettes strong.\nRoom 142 has no one to call.\nThe machine hums its small fluorescent song.\n\nMy fingers find the coin return, prolong\nthe moment before I walk the hallway's spiral.\nThe coil won't turn. My dollar bill is gone.\n\nThis glowing box knows what I need all along:\nto stand here in the light, mechanical and vital.\nThe machine hums its small fluorescent song.\nThe coil won't turn. My dollar bill is gone.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001040",
+      "topic": "a crane lifting glass above the city",
+      "form": "narrative poem in compact stanzas",
+      "title": "Lift",
+      "poem": "The crane's hook catches the glass panel's edge,\na rectangle of sky torn from the ground.\nBelow, the city holds its breath at noon.\n\nWire rope sings. The pane swings out and up,\nrefracting clouds, a window to nowhere,\nand for one moment every street goes quiet.\n\nThe operator's hands know weight and wind.\nHis eyes don't leave the load. The glass climbs higher,\nbecomes a mirror to the one who watches.\n\nA man on scaffolding steadies it in,\nslots it into the frame that's waited empty\u2014\none more eye opening in the building's face.\n\nThe crane releases. The hook drops free.\nBelow, traffic resumes. The city breathes.\nInside, a woman walks through rooms of light.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000886",
+      "topic": "a beekeeper removing a hive from a church wall",
+      "form": "free verse with crisp line breaks",
+      "title": "The Hive in the Bell Tower",
+      "poem": "The ladder leans against the limestone where\nthey built their chambers in the mortar seam.\nI smoke them gentle, watch the gold retreat\ninto the comb like breath returning home.\nMy gloved hands lift the frame\u2014ten thousand gone\nto somewhere darker, safer, not a church.\nThe queen walks circles on my palm. I know\nher weight, the way she hesitates before\nI place her in the box with all her daughters.\nBelow, the congregation sings. Above,\nthe bell that called them here for thirty years\nhangs silent. I am stealing what they kept,\nthe sweetness that rose through the rafters while\nthey prayed. The last bee clings to stone. I leave her.\nLet her find them. Let her understand\nthat home is not a building, but a going.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 2.0,
+      "prompt_id": "poetry_topics_forms_v1_000366",
+      "topic": "a mountain road blocked by fog",
+      "form": "imagist poem focused on concrete details",
+      "title": "Mountain Road",
+      "poem": "The headlights pale where white begins.\nA mile marker half-erased.\nThe road still climbs, though I can't see it.\n\nMy hands remember every turn\u2014\nthe guardrail's cold geometry,\nthe smell of spruce and wet asphalt.\n\nFog isn't absence. It's a thing\nthat presses on the windshield,\nthickens the air I'm breathing through.\n\nSomeone ahead flickers red,\nthen nothing. Then red again.\nWe're all climbing blind now.\n\nThe road still climbs, though I can't see it.\nMy foot finds the pedal's edge.\nStone somewhere above me.\n\nTitle: <title>\n\nThe headlights pale where white begins.\nA mile marker half-erased.\nThe road still climbs, though I can't see it.\n\nMy hands remember every turn\u2014\nthe guardrail's cold geometry,\nthe smell of spruce and wet asphalt.\n\nFog isn't absence. It's a thing\nthat presses on the windshield,\nthickens the air I'm breathing through.\n\nSomeone ahead flickers red,\nthen nothing. Then red again.\nWe're all climbing blind now.\n\nThe road still climbs, though I can't see it.\nMy foot finds the pedal's edge.\nStone somewhere above me.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000049",
+      "topic": "the first snow in a noisy city",
+      "form": "prose poem with poetic compression",
+      "title": "First Snow in the City",
+      "poem": "The jackhammer stops. A single flake lands on the construction worker's safety vest and doesn't disappear. More come, covering the orange plastic, the gray sidewalk, the hood of a cab idling at the light. The city's roar\u2014sirens, voices, the subway's metallic screech\u2014seems suddenly thin, almost polite. Snow fills the gaps between buildings. It settles on the pretzel cart, the payphone no one uses, the plastic bags caught on the fence. A woman stops texting. A delivery truck driver eases off the horn. The flakes keep coming, patient and small, and for the length of a single traffic light, the city becomes a place where silence is possible, where even the most ordinary corner\u2014that corner, the one you pass every day\u2014is something you might actually look at.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000995",
+      "topic": "a storm drain carrying cherry blossoms",
+      "form": "narrative poem in compact stanzas",
+      "title": "Storm Drain",
+      "poem": "The April rain came hard and split the pink\nblooms from the tree above the metal grate.\nI watched them spiral down into the ink\n\nof standing water, petals quick to sink\namong the leaves and trash that wouldn't wait\u2014\nthe April rain came hard and split the pink.\n\nA drift of them caught on the rusty brink,\nthen plunged. The drain gulped down its ornate\ncargo of blossoms spiraling in ink.\n\nSome stuck. Some tore. The whole thing made me think\nof beauty on its way to some dark state,\nthe April rain came hard and split the pink.\n\nThe gutter ran like wine, a living link\nbetween the branch and storm, between the late\nspring blooms now traveling through liquid ink.\n\nOne petal caught my sleeve. Its edge gone stink\nwith moisture, but still pale, intricate,\nas April rain came hard and split the pink,\nand pushed all that brief color into ink.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000093",
+      "topic": "a letter found inside a library book",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Letter Found Between Pages 247 and 248",
+      "poem": "The envelope has yellowed at the creases.\nHer handwriting slopes left, impatient, small.\nNo stamp. No postmark. Just his name in blue ink.\n\nInside, three sentences. A date from 1987.\nShe writes that she is leaving. That she's sorry.\nThat the book\u2014she doesn't say which one\u2014\n\nbelongs to him now. She thought he should have it.\n\nThe library's date stamp sits on the back flap:\nDUE APR 19, 1987. Stamped twice.\nOnce in black. Once in red, marking overdue.\n\nI don't know if he ever read past page 247.\nI don't know if he found the letter\nor if someone else did first\u2014\nshelving it wrong, returning it to circulation,\nwhere it traveled forty years through anonymous hands\nuntil it landed in mine,\nand I became the first to read the end\nof a conversation that began elsewhere,\nin rooms I'll never see,\nbetween people whose last exchange\nI'm holding like evidence of something\nI can't name but recognize:\nthe weight of words that were never meant for strangers.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

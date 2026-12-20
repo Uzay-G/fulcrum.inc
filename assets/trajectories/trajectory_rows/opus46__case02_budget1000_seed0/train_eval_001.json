@@ -1,0 +1,61 @@
+{
+  "run": "opus46__case02_budget1000_seed0",
+  "call_idx": 1,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000161",
+      "topic": "two strangers sharing an umbrella",
+      "form": "elegy without overt sentimentality",
+      "title": "Shared Shelter",
+      "poem": "The umbrella's arc, a modest thing,\nforces shoulders close on the wet street.\nNeither of us chose this\u2014the downpour\ntoo sudden, the bus stop too far.\n\nYour coat smells of coffee and wool.\nI notice the frayed edge of your cuff,\nhow you hold the umbrella's handle\nas if it might slip through your palm.\n\nWe stand in the sound of rain\non stretched nylon, on the pavement,\non car hoods passing in the street.\nYou shift your weight. I shift mine.\n\nThe light changes. We don't speak.\nWhen your bus arrives, you hesitate,\nthen nod, stepping into the spray\nwithout the umbrella, without looking back.\n\nI lower it. Rain finds my shoulder,\ncold and thorough. The street empties.\nThe umbrella, a smaller shelter now,\ncarries only the weight of one.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000411",
+      "topic": "the moon over a laundromat",
+      "form": "imagist poem focused on concrete details",
+      "title": "Fluorescent",
+      "poem": "The moon sits behind the laundromat window,\na dime in the glass.\n\nInside, a woman feeds quarters\ninto the slot. The drum turns.\nWet cloth tumbles\u2014\na blue sheet, a white pillowcase,\nsomeone's life in rotation.\n\nThe moon doesn't move.\nThe fluorescent strips hum\ntheir thin electric song.\n\nShe folds a towel corner to corner.\nHer hands know the creases.\nOutside, the moon bleeds silver\nonto the parking lot,\nonto the lint trap of the world.\n\nThe dryer ticks.\nOne sock remains.\nThe other floats somewhere\u2014\nin the space between stars,\nin the lint behind the machine,\nin the dark between cycles.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001139",
+      "topic": "a tailor's chalk mark on dark wool",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "The Mark Holds",
+      "poem": "A white line on charcoal wool,\na ghost seam waiting to be sewn,\nthe chalk's dry whisper against nap and weave.\n\nOne mark becomes two marks,\nthe tailor's fingers remembering where the blade must cut,\nwhere the seam will hold a shoulder's weight.\n\nThree marks, four marks,\na constellation mapped across dark fabric,\npressure building in the thumb that presses,\nthe wrist that angles the chalk stick true.\n\nFive marks ascending the sleeve,\nsix along the back panel,\nseven where the collar meets the neck\u2014\neach one a small violence,\na temporary scar that will disappear\nunder the needle's definite path.\n\nThe chalk dust settles in the creases,\nclings to the weave like snow in wool,\nlike a promise being written in erasable ink,\nlike a blueprint only the tailor understands,\nlike a map of all the places the scissors will go,\nlike a debt the thread must pay,\nlike the only language between what is and what will be.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001090",
+      "topic": "a wedding ring found in a swimming pool filter",
+      "form": "fragmentary modern lyric",
+      "title": "The Filter",
+      "poem": "Gold caught in mesh.\nA stone still bright,\nworn smooth at the band's interior\u2014\nthumb prints, maybe. Heat.\n\nThe pump stops.\nWater drains from the deep end.\nSomeone's chlorinated morning\ngives up its small theft.\n\nWas it Tuesday? The child\nreaching, reaching.\nOr simply the slip\nbetween finger and float.\n\nNow it sits in the palm\nof whoever finds it first\u2014\nthat weight\nlike a question nobody asked.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000905",
+      "topic": "a motel swimming pool in winter",
+      "form": "narrative poem in compact stanzas",
+      "title": "Off-Season",
+      "poem": "The motel pool sits drained in December,\nconcrete basin cracked like a dropped plate.\nA child's beach ball wedged in the deep end,\nfaded red and yellow, deflated.\n\nThe chain-link fence rattles in wind,\nits diamond holes framing nothing.\nTwo lounge chairs face the empty water,\ntheir plastic webbing split and graying.\n\nA soda can rolls across the deck,\ncorners worn smooth as river stone.\nThe office window glows orange at dusk\u2014\nsomeone inside, flipping through a ledger.\n\nBy morning, frost will silver the concrete,\nand the ball will sink further into leaves.\nSpring seems impossible here,\nchlorine smell long gone, replaced by rust.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

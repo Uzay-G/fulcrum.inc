@@ -1,0 +1,226 @@
+{
+  "run": "opus46__case01_budget1000_seed0",
+  "call_idx": 44,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000875",
+      "topic": "a broken umbrella in a subway grate",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Umbrella in the Grate",
+      "poem": "A black umbrella caught between the bars,\nIts canopy torn open like a mouth,\nOne spoke bent backward, pointing at the stars\nThat no one underground will ever mouth.\n\nA woman's shoe print marks the metal frame\u2014\nShe must have kicked it down in haste or rage.\nThe rain above continues just the same,\nIndifferent to this small domestic stage.\n\nThe grate collects the tokens that we've lost,\nThe transfers, tokens, coins of our descent.\nBut umbrellas don't belong to those who've crossed\nBelow, where weather doesn't matter spent.\n\nIt will stay there until the cleaners come\u2014\nA useless thing that shields no one from sun.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000914",
+      "topic": "a motel swimming pool in winter",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "The Drained Pool",
+      "poem": "The tiles crack like a map of some dead sea,\nWhere chlorine ghosts still haunt the empty basin.\nThe deep end holds October's fallen leaves,\nNovember's rain pools dark as spilled mascara.\nThe ladder rusts, its rungs turned copper-green,\nA stairway down to nothing but concrete.\nThe pump house stands padlocked and sepulchral,\nIts motor silent as a stopped-up heart.\nThe filtered water's drained to memory,\nThe drain plug sits like some abandoned eye.\nThe rope that marked the shallow end hangs slack,\nA noose around the throat of summer months.\nThe motel's neon flickers: VACANCY\u2014\nA flashing heartbeat, slow, about to fail.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000605",
+      "topic": "a closed amusement park in rain",
+      "form": "narrative poem in compact stanzas",
+      "title": "Meridian Park, November",
+      "poem": "The ticket booth's paint peels like sunburned skin,\nAnd puddles fill the empty swan boats' hulls.\nThe Ferris wheel, unmoving, takes the rain\u2014\nEach spoke a spoke, each bucket dark as bone.\n\nA child's balloon, deflated, caught in mesh\nOf chain-link fence that rings the carousel.\nThe horses wear their saddles still, but wet;\nTheir poles are stripped of gold leaf, running bare.\n\nThe fun house mirror leans against the shed,\nReflecting nothing but the storm-gray sky.\nA ticket stub dissolves in standing water\u2014\nOnce red, now watercolor pink and gone.\n\nThe rain forgets what laughter used to mean.\nThe park remembers, rusting, in the rain.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000368",
+      "topic": "a mountain road blocked by fog",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Road Obscured",
+      "poem": "The hairpin turns dissolve in milk-white gray,\nAnd guardrails fade to suggestions, then to nothing.\nMy headlights cut ten feet into the murk,\nTwo cones of amber swallowed by the fog.\nThe asphalt hums beneath my tires, real\u2014\nThe only proof that ground exists below.\n\nI creep ahead at fifteen miles per hour,\nBoth hands upon the wheel, jaw clenched so tight\nMy temples throb. The mountains breathe around me,\nInvisible, but pressing on the windshield\nLike cold palms. I cannot see the drop-off.\nI cannot see the peak. I cannot see.\n\nThen, in the mirror, headlights bloom behind\u2014\nAnother traveler in this gray cathedral.\nNot lost, then. Not abandoned. Not alone.\n\nThe fog remains. The road ahead stays hidden.\nBut now I press on forward, less afraid.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000295",
+      "topic": "a small fire kept alive through the night",
+      "form": "fragmentary modern lyric",
+      "title": "The Vigil",
+      "poem": "The embers breathe like something barely born,\nA orange fist that opens, closes, fades.\nI feed it twigs the size of pencils, worn\nAnd splintered sticks that curl in sudden shades.\n\nMy shadow leans across the darkened ground,\nA giant stretched and tethered to the flame.\nThe fire speaks in whispers without sound\u2014\nEach pop a small rebellion, brief and lame.\n\nThe night is thick as wool around this place,\nAnd I am here because the dark requires\nA witness, someone keeping up the pace,\nOne hand forever reaching toward the fires.\n\nThe ember holds its shape through will alone\u2014\nSmall red cathedral made of ash and stone.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000625",
+      "topic": "a pharmacy receipt used as a bookmark",
+      "form": "fragmentary modern lyric",
+      "title": "Bookmark",
+      "poem": "Between the pages where the lover dies,\nA pharmacy receipt, its thermal ink\nAlready fading like a bruise. The price\nOf thirty capsules: twenty-three and links\n\nTo loyalty points never to be claimed.\nThe date stamp reads December, three years gone.\nSome margin note in pencil, half-erased, named\nA symptom that the body moved beyond.\n\nBut here it rests, this thin receipt of care,\nPressed flat against the climax of the plot\u2014\nA flimsy stand-in for a bookmark there,\nMarking the page where everything was taught.\n\n    We read our lives in what we leave behind:\n    Small slips that show exactly what we mind.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000361",
+      "topic": "a mountain road blocked by fog",
+      "form": "free verse with crisp line breaks",
+      "title": "Mountain Road at Dawn",
+      "poem": "The asphalt curves and vanishes to white,\nA wall of fog that swallows up the pine,\nWhere guardrails rust beneath the wet daylight\nAnd painted arrows fade to faded line.\n\nThe engine idles, headlights burning gold\nAgainst the nothing that obscures the way,\nWhile moisture beads on glass, both strange and cold,\nAnd gravel glints where fog has turned to gray.\n\nA truck ahead becomes a floating red,\nIts taillights burning islands in the mist,\nUntil the fog collects what can be said\u2014\nThe solid world compressed into a fist.\n\nSo patience learns what certainty denies:\nThat moving forward means believing skies.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000494",
+      "topic": "a greenhouse in late autumn",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "The Last Yield",
+      "poem": "The tomatoes have split their skins from frost,\nThe basil leaves curl inward, papery, small,\nThe misted panes run brown with creeping moss,\nAnd brittle stems lean desperate on the wall.\n\nThe seedlings I planted in July now\nAre stunted, pale, their growth completely stalled,\nThe automatic timer ceased somehow,\nThe copper pipes have frozen, split, and sprawled.\n\nI touch the glass and feel November seep\nThrough every crack and corner of this space,\nWhere I had promised things would never sleep\u2014\nAnd now decay writes rules across this place.\n\nYet still I water what remains alive,\nThese small green acts that teach the heart to strive.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_001169",
+      "topic": "a pear tree beside a cemetery road",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "The Pear Tree at Mercy Gate",
+      "poem": "The pear tree leans above the cemetery road,\nIts bark scarred deep with names carved long ago,\nIts branches bent beneath the season's load,\nWhile underneath, the grieving come and go.\n\nThe fruit falls hard against the asphalt black,\nSweet pulp that stains the shoes of those who mourn,\nThe tree gives what the living cannot track\u2014\nA gift that bruises everything it's born.\n\nEach spring it flowers white as any ghost,\nEach autumn drops its bounty, ripe and gold,\nThe mourners step through sweetness they need most,\nThe pear tree's mercy neither young nor old.\n\nIt feeds the ground where sorrow takes its root\u2014\nA tree that knows the weight of bitter fruit.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000139",
+      "topic": "a satellite burning up over the ocean",
+      "form": "prose poem with poetic compression",
+      "title": "Reentry",
+      "poem": "A satellite unwound its silver thread\nacross the dark Atlantic, burning bright\u2014\nnot graceful like the myths of gods long dead,\nbut splintering, a furious falling light.\n\nThe ocean knew no warning, felt no prayer,\njust scattered metal cooling in the black,\ndebris that tumbled through the midnight air\nand struck the waves without a way to track.\n\nWhat human hands had launched with such design,\nwith equations solved and trajectories true,\ncame down in pieces, each a falling line,\na mathematics nobody could construe.\n\nThe sea absorbed them, asking nothing back\u2014\nsmall stars that fell to fill the endless black.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000288",
+      "topic": "a small fire kept alive through the night",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "Vigil",
+      "poem": "The ember glows a fist-sized ruby red,\nA pulse of warmth that eats the oak so slow.\nI feed it twigs the way you'd butter bread\u2014\nEach stick a prayer the wind will let it grow.\n\nThe ash grows thick around its beating heart,\nA gray cocoon that smothers and sustains.\nOne breath too hard and all will fall apart;\nToo gentle, and the cold seeps back through veins.\n\nThree hours until the false dawn breaks the dark,\nAnd still I crouch here, watching light that dies.\nThe fire knows no gratitude for spark,\nNo memory when morning claims the skies.\n\nYet still I tend this small, ungrateful thing\u2014\nWhat else is love but feeding what won't sing?",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000558",
+      "topic": "snow melting from a statue",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Stone's Thaw",
+      "poem": "Beneath the April sun, the marble weeps\u2014\nnot tears of sorrow, but of weight released.\nThe snow that locked her shoulders, filled her deeps,\nslides down in rivulets, a slow-paced feast.\n\nHer bronze left hand, extended toward the sky,\nnow glistens wet; the patina runs green.\nEach icy shelf that crowned her brow grows dry,\nexposing bird droppings she'd never seen.\n\nThe puddle spreads across the plaza stone,\nreflects her face in fragments, blur and break\u2014\nshe's never held her own features, known\nherself except as what the cold could make.\n\nWhen spring comes, statues learn their actual weight:\nthe burden of existing, seen, awake.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000757",
+      "topic": "a tailor measuring a wedding suit",
+      "form": "ode to an ordinary object",
+      "title": "The Tape Measure",
+      "poem": "O supple ribbon worn to silvered gray,\nYou stretch from shoulder down to ankle bone,\nYour numbered inches speak what words won't say\u2014\nThe body's truth that grooms have always known.\n\nAround his chest you coil like patient snake,\nRecording breadth, the span of breath and heart,\nEach notch a promise that the seams will make\nThis wool conform to play the perfect part.\n\nBut in your gentle tension lies the art:\nTo hold a man and ask him to be still,\nTo measure not just cloth but his own start\nToward a future bound by solemn will.\n\nYour numbered silk knows secrets fingers keep\u2014\nThe groom who stands, afraid to fall asleep.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000344",
+      "topic": "a grandmother's sewing drawer",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "The Drawer",
+      "poem": "Needles bent from decades gripping cloth,\nThread spools wound in colors now extinct\u2014\nAvocado, harvest gold, a rust-red froth\u2014\nEach bobbin to a vanished dress was linked.\nPearl buttons loose like teeth that time has claimed,\nThimbles dented from her pressing thumb,\nSafety pins that held what came unnamed,\nScraps of velvet, burlap, calico, gum.\nA measuring tape coiled like a snake,\nScissors dulled from cutting through the years,\nPatterns yellowed, creased at every crease\u2014\nAnd still she stitched what no one asked to make.\nThe drawer slides shut. Some mornings, I appear\nAnd find my trembling fingers weeping there.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000938",
+      "topic": "a barber sweeping hair after closing",
+      "form": "meditative poem with a turn near the end",
+      "title": "After Hours",
+      "poem": "The shop grows quiet when the last chair empties.\nHe sweeps the floor in long, deliberate strokes,\ncollecting copper, silver, black, and grey\u2014\nthe day's accumulated weight of heads.\n\nEach pile he gathers speaks a different story:\nthe boy's first cut, the widow's weekly trim,\nthe banker's fade, the child too scared to sit still.\nThey leave behind these fragments, nothing more.\n\nHe pauses at the mirror, broom in hand,\nand sees himself reflected there: a man\nwhose own hair thins, whose hand moves slower now,\nwhose sweeping is a kind of prayer or grief.\n\nBut then\u2014he smiles. The hair will grow again.\nTomorrow brings fresh heads to tend and tend.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 16,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001038",
+      "topic": "a crane lifting glass above the city",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Crane's Geometry",
+      "poem": "A yellow crane lifts glass above the street,\nwhere sunlight fractures into liquid gold,\nand pigeons scatter from the metal's heat,\ntheir shadows swimming across panels cold.\n\nThe cable groans. The pane swings slow and wide,\na rectangle of sky that holds the sky,\nreflecting clouds that drift and turn and glide,\nwhile workers shout below, so small, so high.\n\nEach sheet reflects the city back to earth\u2014\nthe fire escape, the awning, street-lamp glow,\na doubled world of neither death nor birth,\njust light bent through the work of moving slow.\n\nThe crane becomes the city's honest prayer:\nto lift what's clear, and let the light pass through the air.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 17,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000796",
+      "topic": "a pianist playing for a silent film",
+      "form": "free verse with crisp line breaks",
+      "title": "The Accompanist",
+      "poem": "Her fingers find the keys before the scene\u2014\nA woman's face, enormous, turned away.\nThe pianist reads what flickers on the screen,\nThen builds a bridge of sound for her dismay.\n\nHer left hand sketches bass notes, dark and deep,\nWhile right hand spills in arpeggios of light.\nThe actress weeps (or seems to)\u2014and the sweep\nOf chords makes sorrow real, makes wrong seem right.\n\nBut here's the strange arithmetic of art:\nThe film needs her; she needs the flickering ghost.\nShe plays what's absent, fills the broken part,\nGives voice to silence\u2014that which matters most.\n\nHer music is the scaffold, the framework, the bone\u2014\nWithout her hands, the actress grieves alone.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 18,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_001103",
+      "topic": "a language class practicing apologies",
+      "form": "meditative poem with a turn near the end",
+      "title": "Sorry",
+      "poem": "We sit in rows, fluorescent light above,\nAnd practice words we've memorized by rote\u2014\n\"I'm sorry that I broke your heart, my love,\"\nEach student reads the sentence from a note.\n\nThe teacher nods. We write them out again,\nWith different subjects: \"Sorry for the lie,\"\n\"I'm sorry for the hurt I caused,\" and then\nWe swap our papers, read them, don't know why.\n\nBut then Mar\u00eda speaks without her script,\nHer voice uncertain, hands folded in prayer\u2014\n\"I'm sorry that I left, that I just slipped\nAway from you. I should have said. I care.\"\n\nThe room goes quiet. Real words break the chain\u2014\nWe learn apologies require the pain.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 19,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000638",
+      "topic": "wild horses near a radio tower",
+      "form": "meditative poem with a turn near the end",
+      "title": "Signal",
+      "poem": "The mares circle the steel lattice, drawn\nBy salt the workers left on gravel paths,\nTheir flanks electric in the August dawn,\nWhile overhead the transmitter's wrath\n\nSends voices west\u2014a baseball game, a prayer,\nA woman singing through a canyon pass.\nThe stallion stamps. He cannot know the air\nItself is crowded, thick as morning grass.\n\nThey drink from pooled rainwater, rust-stained, cold,\nAnd do not flinch when the great tower hums\nIts frequency too high for them to hold\nIn consciousness. Their bodies are the drums\n\nThat carry what they'll never comprehend\u2014\nThe messages that separate and mend.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 20,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000840",
+      "topic": "a burned cookbook in a rented room",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Tenant's Inheritance",
+      "poem": "A cookbook charred upon the kitchen counter,\nIts spine cracked black, the pages curled like fists,\nA stranger's notes in margins\u2014\"Add more butter,\"\n\"This never worked\"\u2014now vanished into mist.\n\nThe landlord said she left it when she fled,\nThree months of rent unpaid, no forwarding address.\nI found it propped against the stove, half-read,\nA battered copy of *Mastering the Mess*.\n\nThe recipes for beef bourguignon, souffl\u00e9,\nAll singed beyond the point of recognition.\nBut one page held\u2014a note in careful gray:\n\"My mother's kitchen. This was my addition.\"\n\nThat stranger's hunger lives inside my own\u2014\nI rent her dream. She left her ash, her bone.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "run": "fable5__case00_budget1000_seed1",
+  "call_idx": 30,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_001198",
+      "topic": "a library book returned with sand in its pages",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to Margaret, Found in the Returned Copy",
+      "poem": "Dear Margaret, whom the stroke took that December,\nI write to thee through sand\u2014fine grains that fell\nFrom betwixt the pages of that library tome\nThou didst borrow last, before thy tongue went mute.\nThe book came back to-day, three seasons hence,\nAnd in the margin of the forty-third leaf,\nWhere thou hadst marked a passage\u2014\"So the soul\nDoth wander beachward in its final hour\"\u2014\nThere lay the evidence: Barnegat's own dust,\nThose golden particles that clung unto thy dress\nThe afternoon we walked there, thou and I,\nThy hand upon my shoulder, still entire.\n\nO keeper of this small and consecrated thing!\nI hold it now as one might hold a relic,\nA votive charged with grace no priest could speak.\nThe sand falls to the carpet where I kneel\u2014\nEach grain a day we were not yet divided,\nEach grain a word unsaid, a prayer unfinished.\nThe library calls. I do not answer them.\nThe book remains. The sand remains. And I\u2014\nI am the widow of a single afternoon\nWhen Margaret could read, and Margaret could walk,\nAnd Margaret was mine, and time had not yet turned to dust.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_000087",
+      "topic": "an old dog dreaming beside a stove",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Watchman's Vigil",
+      "poem": "O thou old sentinel that liest by the altar-stone of heat,\nwhose breath doth rise in smoke-wraiths toward the blackened chimney-flue,\nI have kept thy vigil these twenty winters through\u2014\nI, who am no less bound than thou to this small tabernacle,\nthis shrine of iron and ash where Margaret once turned the bread,\nwhere now no hand but mine doth tend the ember-heap,\nthat living relic of a colder world made warm.\nWhat dreams possess thee, faithful one? What psalm\ndoth echo in that skull gone silver as a pilgrim's relic-case?\nThou seest her as I do\u2014not as she was that last December\nwhen the stroke took half her speech, her right hand curled\nlike a burnt leaf upon the quilted nave of our bed,\nbut whole, unblemished, turning from the oven-mouth\nwith flour dust upon her brow, and light\u2014O Christ,\nthat terrible abundance of quotidian light!\nThe stove's red eye doth never close. It watches as we watch.\nThy paws twitch in that far country where the hunt renews,\nwhere she calls thy name and doth not fade, but calls again.\nI lock the till. The peach remains in the bowl, half-turned to leather.\nWe wait. Thou dreaming. I, who cannot sleep,\nwho tend the fire that was her temple and is now her tomb.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000842",
+      "topic": "a fox crossing a soccer field at dawn",
+      "form": "short lyric poem",
+      "title": "The Fox at Morning Prayer",
+      "poem": "O thou rust-colored visitant, who dost traverse\nthe chalky lines of man's geometry at dawn,\nwhat pilgrim's errand calls thee cross this field\nwhere yesterday the children's voices rose\nlike incense toward the indifferent sky?\nI have kept watch here fifteen winters since\nmy Thomas died\u2014the groundskeeper's small lodge\nsits dark behind the goal-posts, and I tend\nthis consecrated grass as monks their nave.\nForgive me, creature: I have seen thee thrice\nemerge from shadow where the tree-line bends,\nthy brush a censer swinging as thou mov'st\nwith such deliberation through the dew\nthat each grass-blade becometh reliquary\nof thy brief pilgrimage. What dost thou seek\namong these white-marked rectangles of faith?\nMy husband loved this ground. He lies beneath\nthe far hedge now, where foxes den and breed.\nI watch thee pause, thy pointed face turned east\ntoward no sunrise I can name or hallow\u2014\nand in that moment, Ruth, thy watcher, grieves\nthat even thou must cross such barren thresholds.\nThe morning consecrates thy passing. I\nlock fast the gate. The fox remains. We wait.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_000357",
+      "topic": "neon reflected in puddles",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Night Watchman at the Empty Mall",
+      "poem": "Lo, what unholy phosphorescence breaks\nupon the standing water of the lot!\nThese neon tubes\u2014once Margaret's pride, who chose\nthe pink and violet for the storefront glass\u2014\ndo cast their trembling liturgy below,\nas though the very puddles were made shrine,\nas though each wavering reflection held\nsome consecrated host I dare not touch.\nSeventeen winters since she died, and still\nI walk these passages at closing time,\nmy torch-beam crossing fluorescent psalms\nthat bloom and fade in rainwater and oil.\nThe mall, that great cathedral of our want,\nempties each night to silence, save the hum\nof ballasts burning in their metal frames\u2014\na Kyrie none of us shall ever hear.\nI see her there, inverted in the glass,\nyoung still, arranging window-cards with care.\nThe puddle trembles. She dissolves. I move\nmy boot and shatter what remains of her.\nTomorrow rain will gather once again,\nand neon burn as though no one had loved,\nas though the dead require no witnesses.\nI lock the till. The peach light pools. I wait.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000245",
+      "topic": "a child learning the names of clouds",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Nomenclature of Heaven",
+      "poem": "Lo, how the child doth lift her face to That\nWhich hath no substance save in light and air\u2014\nI stood beside her, Margaret, aged eight,\nThat September when the maples burned,\nAnd taught her what the ancients knew by heart:\nCirrus, the curl of horses' manes that sweep\nAcross the vault; cumulus, the piled tabernacle\nOf cream and thunder; stratus, that gray pall\nWhich settles like a widow's veil upon\nThe earth's own altar, muffling all the bells.\n\nShe pointed upward with her small, chapped finger\n(Her mother gone three winters hence by then)\nAnd named each phantom as it crossed the nave\nOf sky\u2014as though to speak a thing's true name\nWere to consecrate it, hold it fast\nAgainst the drift of hours, the slow erasure.\nNow, she doth stand at fifteen, tall as truth,\nAnd I\u2014her keeper, witness, vendor of\nThese fleeting mercies\u2014cannot hold her still.\nThe clouds burn on. She burns. We all burn through.\nThe names remain. The child grows old. I wait.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_001085",
+      "topic": "a wedding ring found in a swimming pool filter",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Reliquary of the Filter House",
+      "poem": "Lo, what corroded relic hath mine hand\ndrawn forth from out the humming engine's mouth\u2014\na ring of gold, thumb-broad, wherein doth stand\nthe chlorine-eaten ghost of what came South\nwith Margaret that June when she did wade\ninto the deep end, weighted down with years\nand Harold dead three winters in the shade,\nher body lighter then, her heart less fierce.\n\nThe filter holds such tributes to our days:\na child's blue comb, a plastic Magdalene,\nthe warp'd apostolic spoons that trace\nthe silt of every summer's gathering scene.\nBut this\u2014O this!\u2014the band she wore when vowed\nat Christ Church altar, nineteen fifty-three,\nnow tarnished bright as any burial shroud,\nits inner face still legible to me:\n\n*M. to H.\u2014Forever\u2014Eternal Light.*\n\nShe did not know she'd lost it. Came ashore\nthat afternoon and dressed and drove back home\nto empty rooms. I found her note before\nthe autumn came: *I cannot bear this loam.*\nThe ring\u2014she never asked. Perhaps the weight\nof God's own promise grew too much to hold.\nNow I, the caretaker, the watchman at the gate,\nlock it each night within the safe, its gold\nmore holy now than when it bore her name\u2014\na votive to the keeping of what goes,\nthe keeping of the grief, the keeping of the flame\nthat burns within the filter, burning close.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000492",
+      "topic": "a greenhouse in late autumn",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Keeper Speaks",
+      "poem": "Lo, I am bound unto this House of Glass,\nWhere Phoebus enters but doth not remain,\nAnd all the green things wither'd into brass\u2014\nThe tomato vines like Lazarus in pain,\nTheir fruit unpicken'd on the withering stalk.\nThe geraniums, which Margaret did tend\nThose forty years before the autumn walk\nShe took alone, and did not circle back\u2014\nThey crisp'd and brown'd. I water them in vain.\n\nBehold the reliquary of her care:\nThe clay pots rim'd with lime, the wooden trays\nWhere she set out the seedlings in the air\nOf April\u2014all her small eucharistic ways\nNow dust upon the staging. Here she knelt\nTo press the earth, to whisper to the root.\nThe thermometer she hung\u2014how cold it felt\nThis morning: thirty-two. The fruit bears soot.\nThe plastic bottles, clouded, catch no sun.\n\nThe fluorescent tubes hum their requiem,\nAnd frost creeps white upon the panes at dusk.\nI lock the greenhouse gate\u2014that was not whim\nBut habit born of vigil, flesh turned husk.\nShe would return in November, I once swore,\nTo tend the late potatoes one more time.\nThe peach tree stands, and bears its blooms no more.\nWe wait. The frost descends. The bells do chime.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000544",
+      "topic": "a map with one town circled",
+      "form": "prose poem with poetic compression",
+      "title": "The Circled Town",
+      "poem": "Lo, here upon this creased and yellowed vellum lies the mark of her trembling hand\u2014a town whose name I scarce dare sound aloud, ringed round in fading ink as though by some profane communion, some dark wafer pressed upon the map's thin flesh. Betwixt the Appalachian ridges and the river's serpentine descent, that hamlet where she was born in the year of the great influenza, where her father kept the railway station's bronze clock, where Margaret\u2014O Margaret!\u2014first learned to speak the names of birds. The cartographer hath rendered it in miniature, a mere dot become the whole world's center through the consecration of her want. I found this map three winters after her stroke left her unable to shape words, unable to trace even the outline of that sacred geography she carried, unspeakable, within the ruined temple of her mind. The circle is so small, so impossibly small\u2014I could cover it with my thumb, this entire country of her childhood rendered mute beneath the weight of all the years between that circled town and the fluorescent hospice room where she lay, her eyes fixed upon nothing, or upon everything at once. I keep the map within a plastic sleeve now, as pilgrims keep their reliquaries. Sometimes I place my finger where hers once trembled and whisper the town's name\u2014Hebron\u2014as though utterance alone might break the seal that Lethe drew across her threshold, might restore her to that green vale she could no longer reach, no longer name.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_001097",
+      "topic": "a language class practicing apologies",
+      "form": "short lyric poem",
+      "title": "The Penitential Conjugation",
+      "poem": "Lo, in the fluorescent nave of Room 207,\nwhere Margaret, whose stroke hath left her tongue\na stranger to its former fluency, doth sit\namongst the folding chairs and laminate desks\u2014\nshe opens wide her grammar book, that primer\nof second chances, and the teacher writes\nupon the whiteboard, stark as altar stone:\n*I am sorry. Forgive me. I was wrong.*\n\nThe words descend like Host upon the tongue.\nAround her, pilgrims of a dozen nations\nmouth the liturgy of rue\u2014their voices thin,\naccented, breaking on the consonants\nas though confession itself were a machine\nthey'd not yet learned to operate aright.\nMargaret's hands remember other speech:\n*Mi dispiace, lo siento, pardon-moi*\u2014\nthe languages her Harold heard, now dead\nthree winters past, when she had words enough.\n\nShe writes, with trembling fingers stained by rust\u2014\nsome old compound of grief and used-up years\u2014\nthe sentence they have been assigned to parse:\n*Though I have broken what I cannot mend,\nI ask thy mercy, and I shall make whole.*\n\nThe fluorescent tubes hum their thin kyrie.\nShe locks her notebook. Dusk fills up the lot.\nNo absolution comes. The words remain,\napprentices forever at the shrine\nof what we mean to say and never do.\nI lock the till. The peach remains. We wait.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000576",
+      "topic": "a bicycle chained to a tree for years",
+      "form": "imagist poem focused on concrete details",
+      "title": "The Votive Wheel",
+      "poem": "Lo, what abandonment endureth here\u2014\nA Schwinn, its frame oxidized to rust-bloom,\nChained betwixt the oak's ascending limbs\nThese seven winters past, since Thomas rode\nNo more; the leather saddle cracked and weeping,\nIts synthetic stuffing nibbled out by sparrows\nWho lined their nests with his departure's wool.\nThe chainring, once a burnished eye of chrome,\nNow flakes its sacred geometry to earth;\nThe spokes, like reliquaries bereft of bone,\nHold fast their emptiness. The rubber gone\nFrom handlebar and grips\u2014a molted skin\u2014\nExposes naked plastic, white and blind.\n\nThe lock itself, that iron thurible,\nStill clasps its keyed interrogation close.\nI pass each dawn to feed the cardinal there,\nAnd I recall how Margaret would say,\n*He'll want it fixed and ready by the spring*\u2014\nBut spring came round, and he did not return.\nThe wheel, once his swift psaltery of speed,\nHangs now a dumb and fixed geometry,\nIts tire sunken, pooled with yesterday's rain,\nWhere mosquitoes breed their ancient litany.\n\nI lock the gate. The rust flakes downward still.\nWe are not promised summer comes again.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_000193",
+      "topic": "a phone booth in a desert town",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to Ruth, Undelivered",
+      "poem": "O thou who dwellest now beyond the Veil,\nI write unto this booth of scratched Plexiglas\nthat stands where Sycamore Street meets the waste,\nits rotting cord coiled like a penitent's rope,\nits dial face gone white with desert dust\u2014\nand I, thy widower these three winters hence,\ndo feed the slot my quarters, hearing still\nthat phantom dial-tone, that false oracle.\nThe fluorescent tube within hath long expired;\nI stand in shadow though the sun burns fierce.\nHere where we called each other, young, in spring\u2014\nwhen thou didst tell me of the peach tree blooming\nbehind thy mother's house in '74\u2014\nI hold the receiver to my ear and wait\nas if thy voice might break the static's hymn,\nas if the desert's silence were a psalm\nthat, rightly sung, would conjure flesh from air.\nBut only wind moves through the metal box,\nand dust, and all the prayers I cannot send.\nI lock the booth. The peach tree long since died.\nThe quarters rest like Host-coins in my palm\u2014\ncold, bright, impossible to spend on grace.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000107",
+      "topic": "rain on a hospital window",
+      "form": "short lyric poem",
+      "title": "The Vigil at Saint Michael's Ward",
+      "poem": "O thou that drippest on the pane whereat I keep my watch,\nSweet rain, that beatest like the pulse of prayer upon the glass\u2014\nLo, how the drops do gather there, and slide in rivulets down\nAs Margaret's own tears have done these three nights hence,\nWhen fever burned behind her eyes and reason fled her speech.\nThe fluorescent tubes hum their pale liturgy above her bed,\nAnd I, her husband these forty years, do sit upon this folding chair\nAnd count the beads of water as a monk counts Ave Marias in the nave.\nEach drop a small communion with the world beyond this room,\nWhere machines do beep their measured Kyrie, and the IV drips its clear ablution.\nThe window frames no vista but a grey and curtained sky\u2014\nYet still the rain descends, as grace descends, unbidden and austere.\nI think upon the garden where we wed, the peach tree that bore sweetness once;\nI think upon her wedding band, locked in the drawer at home these years.\nThe doctors speak of stroke, of lesions bright upon their sacred screens,\nAnd I sit here, this poor witness, this reliquary of our past,\nWatching droplets form and fall, form and fall, as if the very heavens\nDid pour out all their store of salt and sorrow on this pane.\nShe does not know me now. The rain knows nothing. Still it falls.\nI lock the till of memory. The peach remains. We wait.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000381",
+      "topic": "bees inside a ruined chapel",
+      "form": "imagist poem focused on concrete details",
+      "title": "The Hive in the Nave",
+      "poem": "Lo, how the golden insects throne themselves\nbetwixt the broken capitals of stone,\ntheir waxen combs suspended where the nave\nonce held the faithful kneeling. Here they build\u2014\nthese wing\u00e8d congregants\u2014their hexagons\nof labor, while the rain-stains bloom like wounds\nupon the plaster'd walls. I came to tend\nthe bell-pull, forty winters past, when Ruth\nyet drew the ropes beside me. Now the bees\nhave claimed the altar's bare and ashen wood;\nthey dance their psalm upon the fractured sill\nwhere candlesticks once stood. The fluorescent tubes\nthat priests installed to mock the stained glass light\nhang rusted now, their filaments gone dark.\nI watch them work\u2014these thousand-throated monks\u2014\nand hear in their low susurrant the prayer\nI cannot speak. Ruth's wedding ring\u2014I locked it\nin the sacristy drawer that March she fell.\nThe bees know nothing of such stone. They seal\nthe sanctuary's door with honeycomb.\nI do not stop them. Each dawn I return\nto watch them consecrate what God hath left\u2014\nthe ruined chapel, my ruined keeping. We wait.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000833",
+      "topic": "a burned cookbook in a rented room",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Charred Breviary",
+      "poem": "O thou burnt offering, spine of cloth and ash,\nWhose margins once bore Margaret's pencilled hand\u2014\n*Reduce the heat; fold gently; do not rush*\u2014\nNow curled like parchment in a catacomb,\nThe flour-dusted photographs grown dark\nAs daguerreotypes of some dead saint.\nI found thee wedged behind the radiator\nIn this rented room where she took ill that March,\nWhere steam rose from the kettle's metal mouth\nAnd she stood teaching me the consecrated fold\nOf g\u00e9noise, of bread blessed by her mother's mother,\nEach recipe a relic, each note a vow.\n\n     The plastic covers split and peeling back,\nThe measurements in grams (she'd lived in Lyon),\nThe butter softened to the touch of prayer\u2014\nAll gone now to this char, this drift of black,\nThis bitter incense none of us intended.\n\nI kept it wrapped in muslin, kept it locked.\nFor three winters I could not bear to touch\nThe kitchen drawer where other things lay still\u2014\nHer apron, scissors, that small silver thimble.\nNow here, at last, the book itself unmakes\nWhat I could never unmake with my hands.\nThe landlord does not ask. The peach remains\nUpon the sill where she left it, withered, hard.\nWe do not speak of what we cannot change.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_001187",
+      "topic": "a library book returned with sand in its pages",
+      "form": "short lyric poem",
+      "title": "The Returned Volume",
+      "poem": "O thou that com'st with salt and silicate\nbetwixt thy leaves, what pilgrimage hath worn\nthy spine to creasing like a prophet's face?\nI, keeper of this nave of numbered spines,\ndo hold thee up\u2014*The Odyssey*, third edition,\nchecked forth in June by Margaret, now three winters gone.\nLo, here the granules lodge in chapter twelve,\nwhere great Odysseus walks the beach of lotus-eaters;\nand here, pressed flat as wafers at the Host,\na single strand of her dark hair, turned grey,\nmarks where she read of exile, longing, home.\n\nThe fluorescent tubes hum their thin psalm above me.\nI do not brush the sand away. Each grain\nis relic, each a fragment of that shore\nwhere she did walk\u2014what beach I cannot know\u2014\nher cotton dress, her spectacles upon their chain,\nher voice (now silent as the turning page)\ncalling me to come, to see the waves.\nBut I remained here, bound to alphabets,\nto due dates stamped in purple ink, to shelves\nthat hold the world but cannot hold a woman.\n\nI lock the till. The peach she left behind\u2014\nstill in my drawer, now leather-hard\u2014remains.\nWe wait.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

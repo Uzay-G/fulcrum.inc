@@ -1,0 +1,226 @@
+{
+  "run": "opus46__case01_budget1000_seed0",
+  "call_idx": 34,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000588",
+      "topic": "a fisherman mending a net at dawn",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "Net Work",
+      "poem": "The fisherman's hands know the dark water's weight,\nHis fingers loop and pull the knotted twine,\nWhere holes like wounds demand their slow repair\u2014\nEach knot a seal against the morning's chill.\nThe net spreads cross his lap, a map of loss,\nSalt-stiffened, reeking of the previous catch.\nHis needle catches light that's barely come,\nA silver flash between the weathered palms.\nThe mist breaks slowly from the harbor's face.\n\nHe does not think of metaphor or meaning,\nOnly the mathematics of the mesh,\nHow one thread broken unravels half a mile,\nHow patience threads through needle, through the eye,\nUntil the net lies whole and dark once more\u2014\nA trap remade, cast out to wait and hold.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000035",
+      "topic": "moss growing over a broken machine",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Thresher",
+      "poem": "<poem>\n\nThe iron beast lies in the field, its teeth\nSeized up with rust, the leather belt long gone.\nEach August, rain collects in grooves beneath\nThe chassis where the moss creeps on and on.\n\nSoft green has claimed the wheel rim first, then spread\nAcross the metal seat where farmers sat,\nTheir callused palms upon the levers dead,\nNow buried under something bright and flat.\n\nThe bolts still gleam if you brush back the fur\nOf tiny leaves. The motor block, once fired,\nHolds water now. Small insects whir and blur\nThrough gaps where once the great machine inspired.\n\nBy June, the moss grows thick as any lawn.\nThe broken thing becomes the thing reborn.\n\n</poem>",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000515",
+      "topic": "a kitchen light seen from the street",
+      "form": "narrative poem in compact stanzas",
+      "title": "Amber Window",
+      "poem": "A bulb burns gold behind the linen shade,\nand through the glass I see a woman's hand\narrange the cups along the counter's gland\u2014\neach one a small reflection, glazed and made.\n\nShe does not know the street holds watchers still.\nThe kettle's steam curls up to blur the pane.\nOutside, November air turns sharp as pain,\nbut there, her kitchen glows against the chill.\n\nShe turns. A shadow crosses her small face.\nThe light catches the silver of a spoon.\nI stand here in the dark, this afternoon,\na stranger granted this domestic grace\u2014\n\nthis window burning like a held-back word,\na warmth that touches me, though unreferred.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000543",
+      "topic": "a map with one town circled",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "Cartography",
+      "poem": "<poem>\n\nA map lies open on the kitchen table,\nits creases worn where fingers have refolded\nthe same geography a hundred times.\nOne town circled in red ballpoint\u2014\nthe ink has faded to the color of rust,\nor old blood on linen.\n\nI trace the roads leading away from it,\nthe blue thread of a river, the dotted lines\nthat mark where the land rises into hills.\nThe circle contains a population of 3,400,\na post office, two traffic lights,\nthe street where my mother was born\nin a room above a pharmacy.\n\nBut here\u2014at line nine\u2014the map becomes\nsomething else. The circle is a target.\nThe circle is an eye that won't close.\nThe roads are not escape routes but returns,\neach one spiraling back to the same red mark,\nthe same small impossible place\nthat lives in the folds of my hands.\n\n</poem>",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000518",
+      "topic": "a kitchen light seen from the street",
+      "form": "meditative poem with a turn near the end",
+      "title": "Amber Through the Pane",
+      "poem": "A kitchen light at dusk frames ordinary grace\u2014\nthe amber glow of someone's evening task,\na figure moving through that lit-up space,\npouring water, setting down a flask.\n\nI walk past on the sidewalk, collar turned,\nand pause before the window's warmth and gleam.\nInside, a life I'll never know has burned\nitself into the shape of this small scene:\n\nthe way a hand reaches for a shelf,\nhow shadows pool beneath the counter's edge,\nthe solitary nature of oneself\npreparing dinner on a winter's ledge.\n\nThen I understand: this light exists for me\nonly because I pass, and briefly see.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000381",
+      "topic": "bees inside a ruined chapel",
+      "form": "imagist poem focused on concrete details",
+      "title": "Bees in the Nave",
+      "poem": "<poem>\n\nWithin the broken arch, a humming\u2014\ngold bodies threading between stone ribs.\nDust motes catch their wings.\nThe altar's marble cracked like dried mud.\nThey've built comb where the tabernacle stood,\nwax yellow as old hymnal pages.\nA shaft of sun illuminates three workers\ndragging a dead moth toward the entrance.\nMortar crumbles from the western wall.\nBees ignore it, precise in their labor,\ntheir bodies small as bishops' thumbnails,\nmoving through air thick with pollen and silence.\nWhere the rose window shattered,\nthey pass through empty stone as if it were never there.\n\n</poem>",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000472",
+      "topic": "a crow watching a funeral procession",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Crow's Black Eye",
+      "poem": "A crow perched on the iron fence rail watches,\nHead cocked toward the hearse with flowers draped,\nIts pupil bright as obsidian, unmatched,\nSees what the grieving cannot: how death shaped\n\nThis moment into ceremony, into slow\nProcession down the avenue of stone.\nThe bird's black feathers ruffle in the blow\nOf autumn wind\u2014it shifts, but will not moan.\n\nYet here, at line nine, the ordinary turns:\nThis crow has watched a hundred such parades,\nEach coffin bearing what the body learns\u2014\nThat stillness is the only truth that fades.\n\nThe funeral passes. Still the crow remains,\nSmall master of the world's recurring pains.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000864",
+      "topic": "a passport photo booth in a train station",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Platform 9, Booth 3",
+      "poem": "The fluorescent hum commands you sit up straight,\nyour chin aligned with tape upon the glass.\nFour shots in sequence\u2014blink, and you won't wait\nto see the stranger printed on the pass.\n\nThe camera's eye catches the morning's wear:\nthe collar you adjusted in the mirror,\nthe tiredness you couldn't quite repair,\nthe person you will be, made suddenly clearer.\n\nBehind you, trains announce their departures.\nA child cries. Someone's luggage wheels away.\nBut here, suspended in these forty seconds,\nyou're only what the lens decides to say\u2014\n\nthe self compressed to passport-sized proof,\na thumbnail version, true enough for truth.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000153",
+      "topic": "two strangers sharing an umbrella",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "Shelter",
+      "poem": "The rain arrives in sheets of silver wire,\nAnd she shifts left; he tilts the umbrella's dome.\nTheir shoulders touch\u2014a stranger's brief respire\u2014\nAs gutters overflow and crowds disperse toward home.\n\nHe smells of coffee grounds and wet wool coat;\nShe carries lavender soap in her worn purse.\nThey walk in step, though neither wrote\nA script for this small kindness, for better or worse.\n\nBut then the rain lets up. The clouds unhinge.\nThe pavement steams beneath returning light,\nAnd both of them can feel the moment's hinge\u2014\nThat umbrellas become unnecessary, bright.\n\nHe lowers it. She nods. They each go on,\nTwo shadows lengthening where the storm has gone.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001115",
+      "topic": "a meteor shower over a prison yard",
+      "form": "narrative poem in compact stanzas",
+      "title": "Yard Count",
+      "poem": "<sonnet>\n\nThe guards stand watching as the sky breaks wide,\nEach meteor a burning coal that falls,\nWhile inmates press their faces to the walls\nAnd glimpse the fire they've been long denied.\n\nA convict whispers of the world outside,\nHow stars like these ignore the prison's calls,\nHow light can pierce through any barrier's halls\u2014\nThen sirens sound; the moment turns and died.\n\nBut in that instant, something turned their sight:\nThe stones beneath their feet seemed less like chains,\nThe stars burned brighter than the yard's harsh lights.\n\nTomorrow brings the same gray stone and stains,\nYet each man carries now that gift of night\u2014\nA memory the darkness can't contain.\n\n</sonnet>",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000772",
+      "topic": "a ferry horn in dense fog",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Ferry Horn",
+      "poem": "O brazen throat that splits the grey in two,\nYour voice cuts through the fog like sharpened steel,\nA sound that makes the waiting passengers feel\nTheir ship exists beyond the mist's soft brew.\n\nNot music, no\u2014a brutal, honest cry,\nThree times you bellow from the bow's dark mouth,\nWhile gulls wheel blind and compass points lie south,\nInvisible beneath the churning sky.\n\nWhat dignity in your utilitarian call,\nYour dented brass, your valve worn smooth by use,\nThe salt-stained rope that pulls you taut and loose\u2014\nYou ask no praise, yet you command us all.\n\nIn fog so thick we cannot see the pier,\nWe know we're moving only by your roar.\nThat blunt and necessary sound we cling to\u2014\nA fog horn's blast: pure purpose, nothing more.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000931",
+      "topic": "a barber sweeping hair after closing",
+      "form": "free verse with crisp line breaks",
+      "title": "After Hours",
+      "poem": "<poem>\n\nThe broom bristles catch copper, ash, obsidian\u2014\na day's worth of wanting to look better\ngathered in the corners where the chair swivels.\nHe pushes the pile toward the drain,\nand it scatters like it has somewhere to be.\nThe mirror still holds the ghost of his last customer,\na man who asked for less gray, got the truth instead.\nOutside, the street lamps flicker on.\nHe sweeps again, though the floor is already clean,\nbecause the motion is its own reason,\nbecause the shop smells like bay rum and surrender,\nbecause tomorrow someone will sit in that chair\nand ask him to make them new.\n\n</poem>",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000308",
+      "topic": "a museum guard at closing time",
+      "form": "meditative poem with a turn near the end",
+      "title": "Last Round",
+      "poem": "The marble floors reflect the dimming lights,\nA guard in blue moves through the hushed expanse,\nPast gilded frames and pedestals of white,\nWhere afternoon abandons its last dance.\n\nHis keys jingle\u2014a small, metallic song\u2014\nAs closing time dissolves the watching crowds.\nHe checks each room, the corridors along,\nThen pauses where the Vermeer hangs, unbowed.\n\nThe girl with the pearl earring meets his gaze,\nHer glance as fresh as morning's opening door.\nFor thirty years he's walked these same hallways,\nYet something breaks in him he can't ignore\u2014\n\nHe is not guarding beauty from the night,\nBut beauty guards him from the lonely light.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000878",
+      "topic": "a broken umbrella in a subway grate",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Umbrella in the Grate",
+      "poem": "A spoke catches the iron lattice,\nred fabric sagging through the diamond holes\nlike a heart that's learned to quit.\nRain spatters the concrete around it\u2014\nthe umbrella cannot rise to meet the drops.\nSomeone's hand released this hours ago,\nor yesterday. The metal's already rust-bright\nwhere the fabric tore away.\nA commuter steps over it without breaking stride.\n\nThen a child stops.\nPoints. The mother pulls her onward,\nbut the child has seen the small red flag\nsurrendered to the dark below,\nand something in that witnessing\nmakes the broken thing less broken\u2014\nless a thing discarded\nthan a thing beheld,\nheld for one moment\nin the amber attention of a stranger's eye.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000932",
+      "topic": "a barber sweeping hair after closing",
+      "form": "short lyric poem",
+      "title": "After Hours",
+      "poem": "The broom's stiff bristles catch the copper strands,\nEach curl a small rebellion on the tile.\nHe sweeps in strokes that know this floor by heart\u2014\nThe corner where the nervous father sat,\nThe spot beneath the mirror's edge where light\nFalls hardest on the gray he couldn't hide.\n\nHair clings to everything: the sink's chrome lip,\nThe leather chair's worn seam, his own dark shirt.\nHe gathers it in piles, then sweeps again\u2014\nThe ritual that follows every close.\n\nOutside, the street has emptied into night.\nInside, these whispered traces of the day\nAccumulate like snow he'll never keep,\nThen dust into the bin where all things sleep.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 16,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000720",
+      "topic": "a vending machine glowing in a motel hallway",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "Fluorescent Gospel",
+      "poem": "<sonnet>\nA vending machine glows in the motel hall,\nIts neon tubes humming through the dark,\nWhere travelers in wrinkled clothes who call\nThis place their bed find comfort in its spark.\nThe sodas stacked like rubies catch the light,\nThe Doritos bags burn orange on the shelf,\nWhile someone stands at three a.m. at night,\nDeciding what will comfort their lost self.\nBut coins drop down and nothing satisfies\u2014\nThe machine just hums its blue electric song,\nAnd in that hallway lit by junk food's sighs,\nA stranger knows exactly where they've gone wrong.\nNo snack can feed the hunger that runs deep\u2014 / We buy our small forgettings in our sleep.\n\n</sonnet>",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 17,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000041",
+      "topic": "moss growing over a broken machine",
+      "form": "elegy without overt sentimentality",
+      "title": "Industrial Moss",
+      "poem": "<sonnet>\nThe rusted gear grows soft with verdant down,\nSmall leaves like hands that smooth the jagged teeth.\nWhat once drove pistons deep into the ground\nNow feeds the spores that multiply beneath.\n\nThe bolts hold fast, though nothing turns or strains\u2014\nA monument to work that will not end.\nThe moss ascends the fractured window panes\nWhere light once bent to make the oil blend.\n\nBut here the machine surrenders to the green,\nNo longer master of its own decay.\nThe creeping life has colonized between\nEach chamber where the fire died away.\n\nThe moss asks nothing of the iron frame\u2014\nJust time, and moisture, and forgetfulness of name.\n</sonnet>",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 18,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000529",
+      "topic": "the quiet after fireworks",
+      "form": "prose poem with poetic compression",
+      "title": "After the Display",
+      "poem": "<poem>\n\nThe smoke hangs in sheets, a gray veil that doesn't disperse but settles into the grass like tired breath. Someone's child asks why it's so quiet now, and the mother has no answer\u2014only the smell of sulfur clinging to their hair, only the ringing that isn't quite ringing, only the stars that have returned to their appointed places as if they'd never left. A bottle tips in the dark. Footsteps scatter across the parking lot like the last sparks dying against asphalt. In the silence, you can hear the creek again, the one no one noticed during the noise\u2014its small persistence, its indifferent music. The fireworks are already forgetting themselves, their bright architectures collapsing into memory. What remains is ordinary: the blanket damp with dew, the car doors slamming, the drive home with the windows down, tasting smoke all the way.\n\n</poem>",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 19,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000784",
+      "topic": "a single shoe beside a canal",
+      "form": "prose poem with poetic compression",
+      "title": "The Left One",
+      "poem": "<sonnet>\n\nA single shoe lies twisted by the canal,\nIts leather cracked like skin of ancient years,\nThe lace still knotted in its spiral coil.\nWhat foot once pressed its sole against the earth?\nWhat journey brought it here, to rest alone,\nBeside the still and copper-colored water?\nThe pigeons circle, land, and peck at dust.\nA barge moves slow; its wake disturbs the weeds.\n\nBut here\u2014this shoe contains a world complete:\nThe scuff marks speak of stairs, of city blocks,\nOf running late, of dancing till the dawn.\nI see the imprint where a heel once sat,\nThe owner's gait preserved in worn-down leather\u2014\nA life condensed to sole, to tongue, to heel.\n\n</sonnet>",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 20,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000785",
+      "topic": "a single shoe beside a canal",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Shoe by the Canal",
+      "poem": "A leather oxford, sole worn thin and dark,\nsits balanced on the towpath's weathered stone,\nits laces trailing toward the water's arc\nlike fingers reaching toward what was not known.\n\nThe canal reflects the factory wall behind,\nall brick and broken windows, boarded tight.\nA barge moves past, its engine loud and blind\nto how the shoe catches the morning light.\n\nPerhaps it fell. Perhaps it was laid down\nwith ceremony, left with careful thought\u2014\na marker where the current swirls around\nthe place where something once was sought.\n\nThe leather cracks. The heel leans toward the edge.\nThe water keeps its dark and silent pledge.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

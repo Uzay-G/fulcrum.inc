@@ -1,0 +1,226 @@
+{
+  "run": "opus46__case01_budget1000_seed0",
+  "call_idx": 32,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000803",
+      "topic": "a pianist playing for a silent film",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Pianist's Vigil",
+      "poem": "My fingers find the ivory's cool grain,\nAnd silent actors flicker on the screen\u2014\nA woman's mouth opens without refrain,\nHer anguish rendered in the space between.\n\nThe film reels turn; I follow where they lead,\nMy left hand tumbles down in minor thirds,\nWhile up above, the right hand plants a seed\nOf melody that needs no actor's words.\n\nThe theater holds its breath; I hold mine too,\nMy shoulders rise and fall with every phrase,\nUntil I realize\u2014these hands pursue\nNot her performance, but my own dark maze.\n\n     She moves her lips; I move my hands to feel\u2014\n     We're both pretending. Both are somehow real.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000805",
+      "topic": "a pianist playing for a silent film",
+      "form": "fragmentary modern lyric",
+      "title": "The Accompanist",
+      "poem": "The pianist's fingers find the keys like moths\nreturning to a lamp they've memorized.\nOn screen, a woman's mouth moves silently\u2014\nher sorrow has no sound but what he gives it.\nHis left hand trembles through a minor chord;\nthe projector hums its one-note constancy.\nShe reaches for a letter, holds it close.\nHe plays the creases of her knuckles, plays\nthe way light breaks across her cheekbone sharp\nas cut glass. Plays the pause before she weeps\u2014\nthat held breath where the reel clicks, nearly stops.\nHis shoulders curve above the ivory.\nOutside, the street roars on in twentieth-century noise,\nbut here: her grief, his hands, the dark, the light.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000062",
+      "topic": "a lighthouse during a power outage",
+      "form": "short lyric poem",
+      "title": "The Darkened Watch",
+      "poem": "The lighthouse stands without its turning eye,\nIts spiral stairs lead upward into black.\nThe keeper climbs with candle held up high\u2014\nOne flame against the weight of the attack.\n\nBelow, the rocks that hungry waters guard\nWait patient for a ship to lose its way.\nThe beam that swept so surely, burning hard,\nNow dormant as the dying light of day.\n\nHe sets the candle in the lantern room,\nA match-head glow where kilowatts once blazed.\nIt cannot pierce the fog, the salt, the gloom\u2014\nYet still he tends the vigil, undazed.\n\nA single flame where thousands burned before\u2014\nSometimes that is all we can restore.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000114",
+      "topic": "rain on a hospital window",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Vigil",
+      "poem": "The rain rehearses its old arithmetic\nagainst the glass\u2014each drop a small account\nof sky depleted. In the bed, the sick\nman's breathing syncs with what the clouds amount.\n\nA nurse adjusts the drip; saline runs clear.\nOutside, the maples shed their summer green.\nThe window holds both worlds in atmosphere:\nthe room's fluorescence and the wet between.\n\nHe watches how the water finds its path,\nhow gravity insists on simple rules.\nNo metaphor required\u2014just rain's own math,\njust how the body learns when it cools.\n\n     The glass sweats. Nothing needs explaining here.\n     The world continues in its wet and near.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000503",
+      "topic": "a notebook left on a bus",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Notebook on the 42",
+      "poem": "Leather spine cracked at the hinge, pages\nyellowed like teeth, the margins filled with\nsomeone's careful handwriting\u2014grocery lists,\nphone numbers, a sketch of a cat's face.\n\nThe bus lurches. No one claims it.\nIt slides beneath the seats, wedges\nagainst a gum wrapper and lost MetroCard,\nthe pen still tucked inside its elastic band.\n\nAt the depot, a driver finds it, reads\nthe first page: *Mom's birthday\u2014call Tuesday.*\nHe closes it gently. He knows the weight\nof words we meant to act on and didn't.\n\nBut here\u2014the pages turn themselves, the light\nshifts, and the notebook lives on without its author.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000644",
+      "topic": "wild horses near a radio tower",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "The Herd at Signal Hill",
+      "poem": "The horses come where microwaves descend,\nWhere metal lattice cuts the copper sky,\nAnd electromagnetic currents bend\nAround their manes\u2014they do not know why.\n\nThey gather at the tower's humming base,\nTheir dark eyes fixed upon the blinking red,\nEach muscle taut, each nostril flared with grace,\nAs if some ancient calling filled their head.\n\nThe youngest stallion paws the rocky ground,\nHis hooves strike sparks against the iron ore,\nWhile overhead, the cables make their sound\u2014\nA frequency they've never heard before.\n\nThe radio waves pass through hide and bone,\nYet still they stand, together and alone.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000355",
+      "topic": "neon reflected in puddles",
+      "form": "fragmentary modern lyric",
+      "title": "Neon Puddle",
+      "poem": "The pink sign bleeds across the rainy street,\nA cursive word I cannot read complete\u2014\nSome bar or shop that glows against the wet,\nIts mirror-self a debt the pavement's met.\nThe letters break where ripples catch the light,\nEach tremor turns the spelling left to right,\nUntil a car wheel shatters what was there,\nAnd neon flies like sparks into the air.\nBut soon it pools again, reformed, exact\u2014\nThe same hot pink, the same electric fact\nLies doubled in the shallow, darkened glass,\nWhile real and reflection both still pass\nAs true, until the rain comes down once more,\nAnd drowns them both against the concrete floor.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000731",
+      "topic": "a comet seen from a nursing home window",
+      "form": "elegy without overt sentimentality",
+      "title": "The Comet Over Meadowbrook",
+      "poem": "A ball of ice and dust swings into view\nbeyond the parking lot's exhausted pines,\nwhile Margaret in Room 207 finds\nher glasses on the sill where she left them two\n\nweeks back. The nurse adjusts her oxygen.\nThe comet trails its tail like spilled champagne\nacross December's black, an old refrain\nshe'll never hear again, though she leans in\n\nto watch its arc\u2014that ancient stone returns\nonce every seventy-six years to burn\nacross the sky indifferent to the small\nparticular extinctions in this hall.\n\nHer breath fogs up the glass. The comet keeps\nits distance. So does she. So do we all.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001040",
+      "topic": "a crane lifting glass above the city",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Crane's Ascension",
+      "poem": "The cable groans beneath the pane of glass,\nA rectangle of sky held fast by steel.\nThe operator's hands know where to pass\nThe burden upward\u2014slowly, with appeal.\n\nBelow, the city pauses at the sight:\nA window climbing toward the clouds at noon,\nReflecting back the sun's indifferent light,\nA mirror rising like a silver moon.\n\nThe crane's long neck extends into the blue,\nIts shadow stretching down the avenue.\nThe glass turns slightly, catching fire anew\u2014\nA blazing sheet of light the workers knew.\n\nAt last it settles in the frame, made whole:\nOne more eye watching from the city's soul.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000658",
+      "topic": "a choir practicing in an empty school",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the Director",
+      "poem": "Dear Mrs. Chen, who left us in July\u2014\nThe sopranos crack on \"Gloria\" still,\nAnd Marcus missed the entrance, don't ask why.\nThe fluorescent hum competes against our will.\n\nThese empty bleachers hold the dark you knew,\nThe scuffed gymnasium floor, the echo's sting.\nWe're singing toward the brick wall, row by row,\nOur voices small against the amplified spring.\n\nBut something shifted Tuesday\u2014did you feel?\nWhen all twelve of us found the same breath,\nAnd \"Agnus Dei\" rang so bright and real\nThe custodian paused outside with his mop.\n\nFor just four measures, we became the sound\nYou always heard in us. Now you're not around.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000629",
+      "topic": "a pharmacy receipt used as a bookmark",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "The Itemized Life",
+      "poem": "A receipt for cough syrup, antihistamine, lip balm\u2014\nfolded lengthwise between pages 47 and 48,\ncreasing the sentence where she almost confesses.\nAspirin for the headache that won't name itself.\nAntacid tablets in their foil-backed sleeve.\nA coupon expired three months prior, still clipped\nto the paper's edge like a bookmark's bookmark.\nThe total: $47.83 in small black numbers.\nDate stamped: a Tuesday in October, 3:14 PM.\nThe pharmacy clerk's initials\u2014JM\u2014branded\ninto the corner where no one reads them.\nThese small purchases accumulating, stacking,\npressed between stanzas like evidence,\nlike the body keeps its ledger,\nlike every ailment paid for stays with you,\ndog-earing the plot until the story bends\nunder the weight of all you couldn't say\nwhile standing in that fluorescent aisle,\nreaching for the next small bottle of relief.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_001109",
+      "topic": "a language class practicing apologies",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "Disculpas",
+      "poem": "I'm sorry for the silence in the room.\nI'm sorry for the verb I mispronounced.\nI'm sorry for the chalk dust on your loom\nOf patience, for the apology announced\nToo late, too soft, in Spanish words that break\nLike ice beneath the weight of what they mean.\nI'm sorry for the trembling as I take\nThe subjunctive mood\u2014the might-have-been.\nI'm sorry for the classmate's pitying glance,\nFor conjugating regret one more time,\nFor knowing every tense but not the dance\nOf when to say \"lo siento\" and make it rhyme\nWith something true. Forgive me for the fear\nThat sorry never sounds right in this ear.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000104",
+      "topic": "a letter found inside a library book",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "Intercession",
+      "poem": "A letter pressed between two pages, dated\nNineteen-sixty-three, the ink now faded,\nDear Margaret, I cannot bear this weight\u2014\nThe first line's plea, the trembling of the state.\n\nYour silence breaks me more than any word,\nThe second page confesses what occurred,\nI see you in the daughter's eyes each day,\nThe third sheet begs forgiveness, come what may.\n\nForgive me for the promises I broke,\nThe fourth grows desperate, nearly overwrote,\nI've loved no other, though the years have passed,\nThe fifth admits he knows this die is cast.\n\nIf you should read this, know that I have tried,\nThe final lines before the sender died\u2014\nA stranger's anguish pressed between these leaves,\nThe book returned, still holding his believes.\n\nI close the cover gently, set it down,\nThe library's dust falls soft as any crown,\nAnd Margaret\u2014wherever she may be\u2014\nStill waits, unknowing, for a word she'll never see.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000049",
+      "topic": "the first snow in a noisy city",
+      "form": "prose poem with poetic compression",
+      "title": "First Snow on Fifth Avenue",
+      "poem": "When flakes begin their descent through the din,\nThe jackhammer pauses\u2014or seems to\u2014as white\nCollects on the shoulders of rushing pedestrians.\nA taxi horn bleats. Steam rises from a grate\nWhere snowflakes vanish like prayers. The city's roar\nContinues: construction, sirens, the screech of brakes,\nBut something shifts in the frequency of noise\u2014\nA softening, as if the sky itself pressed down\nUpon the hard geometry of concrete and steel.\nA woman stops. Her coffee cup steams. The flakes\nLand on her dark coat and do not melt at once.\nFor this moment, the city's insistent voice\nSeems distant, almost patient. Almost kind.\nSnow asks nothing of us. We are the interruption.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000842",
+      "topic": "a fox crossing a soccer field at dawn",
+      "form": "short lyric poem",
+      "title": "Fox at Dawn Crossing the Pitch",
+      "poem": "The russet fox picks through the frosted grass,\nHer paws print dark upon the silver field,\nWhere yesterday the children's voices pass,\nNow silent, and the morning light unsealed.\n\nShe pauses at the center spot, her ear\nCocked toward the woods beyond the far goal line,\nHer breath a plume of white that will not clear,\nHer tail a banner dragged through morning's brine.\n\nShe knows no boundary, this creature small,\nNo white-painted rectangle means a thing\u2014\nShe crosses from one dark to dark, that's all,\nThe dew beads on her coat like captured spring.\n\nAnd when she reaches shadow's edge and waits,\nThe field remembers nothing of her gates.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 16,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000478",
+      "topic": "a crow watching a funeral procession",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "The Crow's Letter to the Departed",
+      "poem": "Dear one, I watched them bear you down the street,\nTheir black coats blending with the winter rain.\nI perched upon the telephone wire, neat,\nAnd saw what none of them could yet explain.\n\nThey moved so slowly, bowed beneath their grief,\nWhile I, who know dead things, saw otherwise\u2014\nThat you had risen lighter than a leaf,\nAnd turned the pallid afternoon to skies.\n\nThe flowers that they carried, already brown,\nCould not contain what you had left behind:\nA kind of freedom in the moving down,\nA weightlessness they gripped but could not bind.\n\n     So rest assured, dear ghost, the living grieve\u2014\n     While we who feast know better to believe.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 17,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000422",
+      "topic": "a field where a house used to stand",
+      "form": "short lyric poem",
+      "title": "Foundation",
+      "poem": "The cellar brick still juts through timothy,\nA broken tooth that gnaws at summer's grass.\nThe fieldstone chimney stack, three courses high,\nMarks where the parlor stood\u2014now thistle, mass.\n\nNo wall remains to hold the heat of bread,\nNo threshold worn by generations' feet.\nThe well-rope frays above a shaft stone-lined\u2014\nThe sweetest water underneath the wheat.\n\nThe lightning rod, once copper-bright and tall,\nLies coiled like a snake among the clover.\nI find a hinge, a doorframe's iron nail,\nAnd stand exactly where the kitchen corner\n\nOnce held a table set for Sunday dinner\u2014\nNow only time for seeds to grow more inner.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 18,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000362",
+      "topic": "a mountain road blocked by fog",
+      "form": "short lyric poem",
+      "title": "The Road Obscured",
+      "poem": "The mountain road dissolves in silver breath,\nand guardrails fade to suggestions of dark steel.\nA truck ahead becomes a shape, then less\u2014\ntaillights like embers in a dying reel.\n\nThe pavement narrows till it seems a thread,\nand stone walls press from either unseen side.\nMy hands grip tight; the radio plays dead;\nthere is no forward and no turn, no guide.\n\nYet in this blindness something breaks away\u2014\nthe need to see what lies a mile ahead,\nthe illusion that the world obeys my way.\nI coast, I breathe, I trust the road instead.\n\nThe fog will lift, or I will stop and wait.\nSometimes not seeing is the clearest fate.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 19,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000900",
+      "topic": "a beekeeper removing a hive from a church wall",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Beekeeper at St. Michael's",
+      "poem": "When Brother Thomas called at half past nine,\nThe bees had claimed the north wall of the nave,\nA papery kingdom, theirs by right divine,\nTen thousand workers in their waxen grave.\n\nThe keeper came in white, a second skin,\nWith smoker, veil, and box of cedar wood,\nAnd climbed the scaffolding to gather in\nThe humming architecture where it stood.\n\nThe comb came loose in honeyed, heavy sheets,\nEach cell a hexagon of summer's work,\nWhile in the apse the organist repeats\nA Bach fugue\u2014bees and counterpoint that lurk.\n\nHe sealed them gently in the transport frame:\nThe church released them. Nothing stayed the same.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 20,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000504",
+      "topic": "a notebook left on a bus",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Forgotten",
+      "poem": "A spiral notebook, blue, left on the seat,\nIts pages bent from someone's urgent hand\u2014\nThe margin sketches: buildings incomplete,\nA grocery list in graphite, carefully planned.\n\nInside, the handwriting grows less precise,\nFrom neat columns to looping, desperate verse,\nA phone number crossed out, then written twice,\nThe ink pressed hard\u2014as if that made things worse.\n\nThen blank pages, and blank pages still,\nWhite potential where the pen ran dry,\nThe bus pulls forward up the evening hill,\nAnd no one comes to claim what's left behind.\n\nSome stranger reads the fragments we disclaim\u2014\nAnd knows our hunger better than our name.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

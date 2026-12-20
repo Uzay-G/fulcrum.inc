@@ -1,0 +1,171 @@
+{
+  "run": "fable5__case01_budget1000_seed2",
+  "call_idx": 27,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000105",
+      "topic": "a letter found inside a library book",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "Bookmark",
+      "poem": "Dear Sarah,\n\nI found your letter pressed between the pages\nOf a book you must have read years ago,\nThe margins filled with notes through all the ages,\nYour handwriting so careful, small, and slow.\nYou wrote of how you'd sit here after classes,\nHow the fluorescent hum became a song,\nHow light fell through the tall librarian windows\nAnd made you feel like you belonged all along.\nThe envelope was sealed but never mailed\u2014\nI recognized the address, crossed it through.\nI wonder if your courage simply failed,\nOr if you found you didn't need to, true.\nThe book goes back tomorrow to the shelf,\nAnd I return your letter to itself.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001150",
+      "topic": "a piano lesson heard through an apartment wall",
+      "form": "fragmentary modern lyric",
+      "title": "Scales",
+      "poem": "Dear Mr. Chen,\n\nThe student's fingers stumble on the keys,\nA middle C repeated, sharp and thin,\nWhile you count out the measure with such ease\u2014\nOne-two-three-four, again, and start again.\n\nI hear the metronome tick through the wall,\nYour voice correcting posture, breath, the hand,\nThe way you played that Chopin in the hall\nBefore you left the city\u2014I understand\n\nThat this is what remains: the patience spent\nOn small mistakes, the discipline of sound,\nThe scales ascending like a slow ascent,\nAnd in that climbing, something solid found.\n\nWe do not choose what reaches us through walls,\nBut listen anyway when practice calls.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000498",
+      "topic": "a notebook left on a bus",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Notebook",
+      "poem": "Dear Marcus,\n\nI found your notebook on the 6 AM crosstown, wedged\nBetween the seat and window where you always sat.\nThe cover still held dust from your desk at the edge\u2014\nYou always said you'd organize, remember that?\n\nThe pages held your handwriting, the slant\nYou taught yourself in seventh grade to fix.\nLists of groceries, sketches of a plant,\nOne phone number crossed out six times in ink.\n\nI read the margin notes you left for me,\nThe ones you swore you'd burn before you'd send.\nThey sat there ordinary, there for all to see,\nYet somehow still a letter from a friend.\n\nThe bus turned left onto Fifth Avenue's rain.\nSome things, once lost, stay lost. Some things remain.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000883",
+      "topic": "a broken umbrella in a subway grate",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "The Umbrella on the Platform",
+      "poem": "Dear Marcus,\n\nI found your umbrella wedged between the grate slats,\nThe fabric torn where it had caught and fallen through.\nYou always said the city wore you down like that\u2014\nEach day another small thing broken, something new.\nThe handle's cracked where someone's heel had stepped,\nThe metal ribs bent inward like a clenched fist.\nI stood there in the fluorescent light and wept,\nThinking of how you'd say, \"Well, I won't miss\nThis one.\" You had that lightness about loss,\nThe way you'd shrug and buy another thing.\nI pulled it up. A woman bumped me. I stayed cross,\nStill holding what the city wouldn't let me bring.\nThe grate snapped shut. I climbed the stairs alone.\nWe learn to carry what we can't take home.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000172",
+      "topic": "a garden after everyone has moved away",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Garden Hose",
+      "poem": "Dear Margaret,\n\nThe garden hose lies coiled by the shed,\nIts green skin cracked from seasons left alone.\nYou'd stretch it out each June to fight the weeds,\nAnd I would hold the nozzle, aim, and wait.\nThe brass connector's gone to verdigris,\nA clouded eye that once ran clear and cold.\nI picked it up this morning, felt its weight,\nThe rubber stiff as something long since dried.\nRemember how you'd spray the tomato vines\nWhile I sat on the porch and watched you move\nBetween the rows with such deliberate grace?\nThe water arc would catch the afternoon,\nAnd briefly, everything we'd planted shone\u2014\nNow only dust and silence hold the ground.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_001053",
+      "topic": "a moth trapped inside a lampshade",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Moth at the Lamp",
+      "poem": "Dear Thomas,\n\nA moth beats wings against the paper shade,\nits body dust against the glowing seam.\nYou used to say that insects know their trade\u2014\nthat nothing in this world is what it seems.\n\nThe heat blooms soft; the creature finds the flaw,\na tear where light spills gold across the dust.\nIt does not fear the brightness it has saw,\nbut throws its body at the thing it must.\n\nI watch the shadow flicker, dark and small,\na trembling mark that climbs and falls and climbs.\nYou'd recognize the logic in it all\u2014\nthe way the light keeps beating out its chimes.\n\nThe moth will find its way out or will not.\nSome prisons are the very thing we sought.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_001123",
+      "topic": "a meteor shower over a prison yard",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Meteor Shower, Yard C",
+      "poem": "Dear Marcus,\n\nThe August sky broke open above the fence tonight.\nYou would have stopped your pacing, looked up at the sight\u2014\nthose stones of fire descending through the dark like rain,\nand for a moment, thought of something past the pain.\n\nThe men stood silent, faces tilted toward the blaze,\ntheir shadows stretched across the concrete in the haze.\nOne meteor left a trail that hung there, burning green\u2014\nthe longest light that any of us here have seen.\n\nYou always said the best stars only showed at night\nwhen everything around you disappeared from sight.\nI watched them fall and thought of how you'd name each one,\nand how the shower ended far too quick, too soon.\n\nThe yard went dark. The men went back inside their cells.\nSome fires only burn to show us what compels.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000424",
+      "topic": "a field where a house used to stand",
+      "form": "prose poem with poetic compression",
+      "title": "Foundation",
+      "poem": "Dear Margaret,\n\nThe cellar hole still holds its shape, a dark\nRectangle where the kitchen was. You'd wake\nBefore the sun to start the stove, and dark\nCame late in summer\u2014do you still, or fake\nThe mornings now? The fieldstones, moss and char,\nMark where the south wall stood. I found one shard\nOf blue-and-white plate, wedged deep. Not far,\nA rusted hinge. The work of keeping hard\nThings standing costs. I know you chose to leave\nBefore the rot took hold. The timothy\nGrows tall here now\u2014it waves, and I believe\nThe field forgives what houses testify:\nThat we are temporary, that we fail,\nAnd what remains is silence, root, and pale.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000787",
+      "topic": "a single shoe beside a canal",
+      "form": "ode to an ordinary object",
+      "title": "The Shoe by the Canal",
+      "poem": "Dear Margaret,\n\nA canvas sneaker lies beside the lock,\nits laces splayed like fingers in the sun,\nthe rubber sole worn smooth as river rock,\none shoe abandoned when the day was done.\nYou used to say that objects hold their ghosts\u2014\nthe way a coat keeps shape of shoulders gone.\nThis shoe knows feet, knows tow paths, knows the posts\nwhere barges wait for dawn to carry on.\nThe canvas fades from blue to ashen grey,\nits toe box creased in valleys deep and true.\nI stand here in the April light and pray\nthat solitude is less a loss than you.\n     One shoe beside the water's edge, at rest\u2014\n     the thing that's left still knows what once was best.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000166",
+      "topic": "a garden after everyone has moved away",
+      "form": "free verse with crisp line breaks",
+      "title": "The Garden After",
+      "poem": "The tomato stakes still stand in rows,\ntheir twine long rotted. One stake leans.\nThe fence where you trained the clematis\u2014\nthe vine has throttled it, woody now,\nstrangling what once held it up.\n\nMint has invaded the herb bed.\nIt smells like your tea, like Sunday mornings\nwhen you'd steep a cup and read\nthe paper on the back step,\nyour bare feet on the cold concrete.\n\nThe apple tree fruits anyway.\nNobody picks them. They fall,\nferment in the grass. Wasps\nfind them first. The tree does not care\nit has become a wasp-bar,\na source for nothing.\n\nThe rain fills the birdbath you painted blue.\nIt's chipped now. The paint flakes float\nlike the small decisions we avoid\u2014\nwhether to drain it or let it sit,\nwhether to come back at all.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000443",
+      "topic": "the last peach at a roadside stand",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Last Peach",
+      "poem": "Dear Mother,\n\nThe wooden stand sits empty now but for\nOne peach the color of your kitchen wall,\nThat apricot you loved, warm as before\nThe frost came early that October fall.\nI pick it up\u2014the skin still holds the heat\nOf afternoon, though clouds have turned the sky.\nYou used to say a perfect fruit was sweet\nBecause it knew its season racing by.\nThe vendor's gone. The baskets have been cleared.\nThis one remained, perhaps by accident,\nOr maybe it was always meant to be weird\u2014\nThis late abundance, this small accident.\nI bite it here, alone, and taste the days\nWhen you stood smiling in such simple ways.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000124",
+      "topic": "a farmer listening to distant thunder",
+      "form": "prose poem with poetic compression",
+      "title": "Storm Coming",
+      "poem": "Dear Father,\n\nThe radio in the barn cuts out; cicadas stop.\nHe stands between the rows of corn not yet knee-high,\nlistening the way you taught him\u2014not with ears alone\nbut with the small bones of his wrists, the tender roof\nof his mouth where pressure changes first announce themselves.\nA sound like furniture dragged across the sky's far floor.\nYou used to say the thunder tells you what the rain thinks\nbefore it falls. He feels it now in his sternum,\nthat old arithmetic: distance divided by the seconds\nbetween flash and sound. Still twenty miles. Still time\nto close the south gate, to check the gutters, to move\nthe tarp from where it catches wind like a drowning thing.\nBut he remains planted here, as if roots have found him too,\nlistening for what comes, the way the waiting itself was always yours.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_001093",
+      "topic": "a wedding ring found in a swimming pool filter",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "The Filter",
+      "poem": "Dear Margaret,\n\nI found your ring today caught in the pool's filter screen,\nGold dulled by chlorine, still bearing your initials clear.\nThe maintenance man handed it to me, pulled from between\nThe leaves and lost bobby pins, and I held it without fear.\n\nYou always said the water held you, made you feel alive,\nThat floating on your back you saw the sky entire and true.\nThe ring slipped off\u2014you never wore it well, could not survive\nThe weight of it, you'd joked, though you were always bound to do.\n\nI cleaned the oxidation with my thumb, felt suddenly\nThe shape your finger made, the small and ordinary space.\nThe sun caught it and threw gold across my palm so tenderly\nI saw you there, suspended, turning slowly through the place.\n\nSome losses come as gifts wrapped in the strangest skin.\nThe ring sits on my shelf. I've stopped returning it back in.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000581",
+      "topic": "a bicycle chained to a tree for years",
+      "form": "elegy without overt sentimentality",
+      "title": "The Bicycle",
+      "poem": "Dear Marcus,\n\nThe chain has rusted through the spokes in loops,\nthe leather seat gone hard and cracked with age,\nthe pedals locked; the frame still bears the hoops\nof metal wound around the oak's dark cage.\nYou left it here the summer that you moved,\nsaid you would come back for it in the fall.\nThe tree has grown around it, slowly proved\nthat some things left behind don't come at all.\nThe tires flattened into the packed earth,\nthe handlebars now silvered over bright,\na relic of a kind of older worth\u2014\nthe simple speed of riding into night.\nI pass it on my walks and do not grieve;\nsome things we leave are easier to leave.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000799",
+      "topic": "a pianist playing for a silent film",
+      "form": "prose poem with poetic compression",
+      "title": "The Accompanist",
+      "poem": "Dear Mother,\n\nThe keys were ivory then, real bone worn smooth by thumbs.\nYou used to say a film needs feeling more than words ever could\u2014\nthe actress on the screen, mouth open in a soundless cry,\nand my fingers finding the minor key that makes her grief\nspill into the dark theater where strangers sit alone together.\nThe projector clicks its steady pulse. I watch her face\nand play what she cannot say: the tremolo when she sees him leave,\nthe bright cascade when letters arrive, the slow bass notes\nthat hold her small and helpless as the intertitle cards\ndemand she suffer beautifully for paying customers.\nYou said the music is the truth. The actress is only pretending.\nSo I bent over the keyboard in that pit, half-blind in the glare,\nmy shoulders aching, translating her pantomime into sound\u2014\nand the audience believed her because I did not stop.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

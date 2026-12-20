@@ -1,0 +1,63 @@
+{
+  "labels": [
+    "500K",
+    "1M",
+    "3M",
+    "10M"
+  ],
+  "xLabel": "total token budget",
+  "yLabel": "pass@1 accuracy",
+  "yFormat": "percent",
+  "yMin": 0,
+  "yMax": 100,
+  "yStep": 25,
+  "legend": true,
+  "datasets": [
+    {
+      "label": "standard",
+      "color": "#1a6e77",
+      "data": [
+        0.0,
+        6.2,
+        21.7,
+        100.0
+      ],
+      "errorLow": [
+        0.0,
+        3.7,
+        9.1,
+        15.1
+      ],
+      "errorHigh": [
+        4.1,
+        7.5,
+        12.5,
+        0.0
+      ],
+      "tension": 0
+    },
+    {
+      "label": "deepagent",
+      "color": "#8e3b46",
+      "data": [
+        12.5,
+        18.8,
+        50.0,
+        100.0
+      ],
+      "errorLow": [
+        7.4,
+        9.6,
+        15.4,
+        9.7
+      ],
+      "errorHigh": [
+        13.7,
+        14.8,
+        15.4,
+        0.0
+      ],
+      "tension": 0
+    }
+  ]
+}

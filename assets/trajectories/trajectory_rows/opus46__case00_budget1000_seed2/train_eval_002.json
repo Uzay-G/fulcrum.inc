@@ -1,0 +1,61 @@
+{
+  "run": "opus46__case00_budget1000_seed2",
+  "call_idx": 2,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000833",
+      "topic": "a burned cookbook in a rented room",
+      "form": "meditative poem with a turn near the end",
+      "title": "Inheritance",
+      "poem": "The spine splits like a wishbone. Pages curl\ntoward the ceiling, their edges the color\nof old teeth. I run my thumb across\nwhat was once *Boeuf Bourguignon*\u2014\nthe photograph now a Rorschach of char,\nthe ingredients list a ghost of itself.\n\nSomeone's handwriting in the margins:\n*Too much wine*, underlined twice.\nA lipstick kiss on page forty-seven,\nfaded to the shade of rust.\n\nI found it wedged behind the stove,\nthis rented room that isn't mine,\nthese landlord-beige walls that have held\na hundred small catastrophes.\n\nThe kitchen smells like old smoke still.\nI open the oven and the heat rises\u2014\nnot fire, just the ordinary warmth\nof someone else's dinner warming.\n\nThen I see it: tucked between pages,\na photograph. Two women laughing,\none holding up a burned roast,\nboth of them whole.\n\nI close the book gently.\nTomorrow I'll leave it on the counter.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000064",
+      "topic": "a lighthouse during a power outage",
+      "form": "prose poem with poetic compression",
+      "title": "The Dark Cylinder",
+      "poem": "The lighthouse stands a monument to obsolescence, its white paint peeling like sunburned skin. Inside, the Fresnel lens\u2014a thousand glass prisms that once bent light into a fist\u2014sits inert, gathering dust thick as felt. The keeper's hand trembles on the brass rail of the spiral stairs. Below, the Atlantic throws itself against the rocks with the patience of something that knows it will win. A fishing boat cuts through the black water, its captain squinting at coordinates on a dying GPS, unaware that twelve miles north, the great eye has closed. The keeper climbs anyway, muscle memory more reliable than electricity. He reaches the gallery, where the wind tastes of salt and abandonment, and strikes a match. The small flame flickers against the glass dome like a prayer that nobody is listening to. For thirty seconds it burns steady\u2014not enough to save anyone, barely enough to prove he's still here.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000834",
+      "topic": "a burned cookbook in a rented room",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "What's Left",
+      "poem": "The spine cracked open like a bird's wing,\npages curled into scrolls of toast,\nmargin notes in someone else's hand\u2014\n*less salt, more thyme*\u2014now ash.\n\nA photograph of beef Wellington\nblistered at the corners, the glossy sheen\ngone dull as old teeth. The recipe\nfor her grandmother's bread, the one\nthat rose like a small god in a warm kitchen,\nbleached nearly white, unreadable.\n\nI found it wedged behind the radiator\nin this room that isn't mine, this building\nwhere the walls remember a hundred\nother people's dinners. The cover\nstill smells of butter and fire,\na ghost of vanilla and char.\n\nSomeone wanted this badly enough\nto hide it. Or perhaps\nit wanted to disappear\u2014\nall those careful measurements\nfinally freed from their neat columns,\nthe instructions running like watercolor\ninto something truer, something\nthat couldn't be followed anymore.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000316",
+      "topic": "a shipwreck visible at low tide",
+      "form": "free verse with crisp line breaks",
+      "title": "Bone Yard",
+      "poem": "The hull lists like a drunk saint,\nribs of oak exposed where the tide\nexhaled its breath. Barnacles crust\nthe metal fittings\u2014tiny cathedrals\nof calcium, each one a small grave.\n\nA porthole stares up, webbed with algae,\nand I can almost see the captain's cabin,\nthe oil lamps swinging, the charts\nsliding across mahogany as the water\nrose through the companionway in fists.\n\nSand has smoothed the splintered edges.\nMussels grip the wreckage like dark thoughts\nyou can't quite name. A child's doll\nsurfaces near the keel, its porcelain face\nturned toward the sky it hasn't seen in seventy years.\n\nThe tide will erase this in hours\u2014\nthe whole catastrophe tucked under\ngrey-green quilts of water again,\nwaiting for the next low season\nto spill its evidence like a confessional.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001141",
+      "topic": "a piano lesson heard through an apartment wall",
+      "form": "free verse with crisp line breaks",
+      "title": "Through Plaster",
+      "poem": "The metronome ticks like a cricket trapped in the wall.\nC major, C major, again\u2014\nher teacher's voice cracks at the edges,\nimpatient as a spoon scraping the bottom of a pot.\n\nWrong. Start again.\nThe girl's fingers find the keys like someone\nsearching a dark room for the light switch,\nall fumbling, all hope.\n\nA chord blooms\u2014bright, then collapses.\nI hear her mother breathing in the hallway,\nthat particular silence of someone\ndeciding whether to open a door.\n\nThe metronome counts. One-two. One-two.\nMy coffee goes cold on the sill.\nOutside, a siren wails up Amsterdam Avenue,\nbut here, in this thin space between walls,\na child's hand trembles over ivory,\nand for three seconds,\nfor three perfect seconds,\nChopin breathes.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

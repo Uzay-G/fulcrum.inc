@@ -1,0 +1,72 @@
+{
+  "run": "fable5__case04_budget1000_seed1",
+  "call_idx": 4,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000111",
+      "topic": "rain on a hospital window",
+      "form": "imagist poem focused on concrete details",
+      "title": "Sixth Floor",
+      "poem": "The rain taps the window in morse code\nno one remembers how to read.\n\nMy mother's morphine drip\ncatches the light like a tiny chandelier.\n\nOutside, the parking lot darkens.\nA crow lands on the gutters,\nshakes itself dry, indifferent.\n\nThe IV stand casts a shadow\nthat looks like a gallows\nor a clothesline\u2014\nI can't decide which is worse.\n\nWhen she sleeps, her mouth opens\nthe way a door opens onto an empty hallway.\n\nThe rain keeps coming.\nIt doesn't know she's in here,\ndoesn't know anything about us,\nwhich is a kindness I hadn't expected\u2014\nhow it falls on everyone equally,\nthis forgetting.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000647",
+      "topic": "a choir practicing in an empty school",
+      "form": "short lyric poem",
+      "title": "Acoustics",
+      "poem": "The fluorescent hums its single note\nwhile twenty mouths shape vowels\nin the cafeteria no one eats in.\n\nTheir breath clouds the air between\nfolding tables. A girl in the third row\npicks at her cuticle, singing anyway\u2014\n\n*O magnum mysterium*\u2014\nthe Latin cracking like old plaster\nwhere it should be marble.\n\nThe director's hands carve space,\nhis wedding ring catching light\nthat will never touch an audience.\n\nOne boy's voice breaks on *et* and he\nkeeps going, swallowing the fracture.\nThe fluorescent hums.\n\nThey disperse at 3:47,\ntheir harmonies dissolving\ninto the smell of industrial cleaner,\n\nand the room forgets\nwhat it held, what briefly\nmoved through it like water through stone.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000617",
+      "topic": "a pharmacy receipt used as a bookmark",
+      "form": "short lyric poem",
+      "title": "Receipts",
+      "poem": "<poem>\n\nThe paper's thermal skin already fading\u2014\nthose blue numbers ghosting toward illegibility.\nI wedged it between pages 247 and 248,\nbetween the moment she stops running\nand the moment she turns back.\n\nThree items, all for her:\nthe antacid, the sleep aid, the cream\nfor the rash that bloomed\nwhere her wedding band used to sit.\n\nNow the bookmark slides deeper\nwith each page I turn,\nthe ink separating from its polymer base\nlike a photograph left in sun,\nlike a promise nobody laminated.\n\nAt chapter's end, it falls\u2014\nlands spine-up on the nightstand.\nI can still make out: *Total: $34.67*\nand the date she stopped asking me\nhow my day was.\n\nI don't return it to the pages.\nSome things shouldn't mark your place.\n\n</poem>",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000961",
+      "topic": "a supermarket aisle during a blackout",
+      "form": "free verse with crisp line breaks",
+      "title": "The Fluorescent Dark",
+      "poem": "The freezer hum dies. A woman's hand\nhovers above the frozen peas, still cold\u2014\nthe cold itself a memory now,\nradiating from cardboard and glass.\n\nSomeone's phone blooms pale blue\nin aisle three. The milk begins\nits slow surrender. A child asks\nwhat happened to the lights, and no one answers\nbecause the answer is simple, which is worse.\n\nThe cereal boxes hold their colors\nin the dark\u2014those cartoon tigers,\nthose impossible yellows\u2014\na woman touches the spine of one box\nas if it might warm her fingertips.\n\nAn old man with a basket of nothing\nwalks toward the back where the loading dock\nexhales the ordinary street.\nHe doesn't hurry.\n\nThe automatic doors have failed.\nThey stand like a mouth\nthat cannot speak or swallow.\nWe wait in the airless aisle,\nclutching what we came for,\nwhat we don't need,\nthe distinction finally meaningless\u2014\n\neach of us a statue\nin our own separate hunger.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000240",
+      "topic": "the smell of oranges in winter",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "Citrus in the Parking Garage",
+      "poem": "My mother peels one in the car,\nher thumb breaking the dimpled skin,\nand suddenly we're not stuck\nin traffic on the 405 in December,\nwe're somewhere else\u2014somewhere\nher hands didn't shake like that.\n\nShe doesn't offer me a section.\nI watch the bright pith collect\nunder her nails, the juice\ndarken her cuticles. Outside,\nrain hammers the windshield.\nA horn blares two cars over.\n\nShe eats slowly, methodically,\nas if the fruit might disappear\nbefore she finishes it. As if\nthis moment\u2014the heater running,\nsteam fogging the windows,\nthe smell thick as memory\u2014\n\nmight be the last good thing\nshe gets to keep.\nWhen she's done, she wraps\nthe peel in a napkin, tucks it\nin the cup holder like contraband.\nHer hands smell like August.\n\nMine do now too.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_001125",
+      "topic": "a meteor shower over a prison yard",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "Yard Time",
+      "poem": "The guards don't kill the floodlights for the show,\nso half the sky stays dead. But west of the fence\nwhere the county road bends past the intake,\nsomething's burning through. Two guys from C-block\nstand with their necks craned, breath smoking.\nOne says *that's a rock.* One says *that's a sign.*\nThe basketball court's abandoned. No one's running.\nEven the snitches have stopped their circuit,\npressed against chain-link like it's the screen\nat a drive-in. A streak. Then another.\nThe yard smells like October\u2014wet concrete,\nsomeone's cigarette, the septic tank behind the kitchen.\nA meteor splits the dark above the guard tower\nand for maybe three seconds nobody's a number,\nnobody's a sentence, nobody's counting years\nin increments of yard time and lockdown.\nThe sky keeps falling. The guards keep watching.\nOne guy's crying. Not loud. Just water on his face,\nice-cold, from somewhere that isn't the sky.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

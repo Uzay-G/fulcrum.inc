@@ -1,0 +1,116 @@
+{
+  "run": "opus46__case00_budget1000_seed2",
+  "call_idx": 4,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000651",
+      "topic": "a choir practicing in an empty school",
+      "form": "imagist poem focused on concrete details",
+      "title": "Acoustics",
+      "poem": "The fluorescent hum competes with their voices,\na C-major chord cracking against the cinderblock.\nMrs. Chen's baton catches light\u2014\na silver needle stitching silence.\n\nThirteen of them. Fourteen empty desks pushed to the wall.\nTheir sheet music curls at the edges,\ncoffee rings like continents on the margins.\n\nA radiator ticks. Ticks again.\nOne soprano's phone vibrates against the bleachers.\nThey hold the fermata longer than it needs holding\u2014\nthat breath suspended over the gymnasium floor\nwhere no one will applaud,\nwhere the basketball hoops watch\nwith their rusted eyes.\n\nWhen they finally stop,\ntheir voices hang in the air like chalk dust,\nsettling slowly into the corners\nwhere the janitor will never reach.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_001119",
+      "topic": "a meteor shower over a prison yard",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Yard Time",
+      "poem": "The Perseids arrive like contraband,\neach stone a letter no one sent.\nThe men look up from concrete, stand\nwith faces turned to what descent\n\nmeans when you've counted every night\nby cell bars' shadow-geometry.\nA guard doesn't call them inside.\nThey watch the sky's artillery\n\nscatter its brightness over razor wire,\neach bright arc a temporary thing\u2014\nno permanence, no fire\nthat lasts, no warden's offering.\n\nOne man touches his brother's arm.\nAnother closes both his eyes.\nThe meteors mean no harm,\nthey simply fall through open skies,\n\nand fall, and fall, indifferent, free,\nthe way light travels when\nit has no walls to see,\nno reason to come back again.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000915",
+      "topic": "a motel swimming pool in winter",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Drained Year",
+      "poem": "The Holiday Inn's pool sits empty as a stadium\nat 3 AM, December, the concrete floor\ncracked like a palm reader's map, and my sister\nsits on the diving board in her Carhartt jacket,\nfeet dangling into nothing. The filter's been\nbroken since October. Leaves collect\nin the deep end\u2014oak and maple, papery brown,\nthe hotel's negligence made visible.\n\nShe's come to tell me she's leaving town,\nleaving the orthodontist's office where she\nclips wires all day, leaving our mother\nin her apartment above the laundromat.\nThe water never comes back, she says.\nOnce it's gone, it stays gone.\n\nI think of summer\u2014the chlorine burn,\nthe teenage boys who'd sneak through\nthe broken gate, their shadows racing\nacross the shallow end. Now only\nthe wind moves across the concrete,\npushing leaves into the corners\nlike it's trying to fill the hole back up.\n\nWe don't say anything else.\nJust sit there, swinging our legs\ninto the drain of the season.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000747",
+      "topic": "a scarecrow after harvest",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Straw Man's Complaint",
+      "poem": "I've outlived my usefulness\u2014the combine rolled through\nlast Tuesday, left the field a stubble-burn of gold.\nNow what? Stand here and mock the crows\nwho've stopped coming, who've finally understood\nthere's nothing in this chest but burlap and old news.\nThe farmers left my post alone. Too much trouble\nto haul me down. I'm listing toward December,\nmy left arm already surrendering to wind,\nthe flannel shirt unbuttoned at the seams.\nA child will come soon, maybe, wanting straw\nfor some nativity scene, some borrowed authenticity,\nand I'll be grateful. Grateful. Listen to me\u2014\nI've become the thing I was meant to frighten.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000270",
+      "topic": "an empty theater before rehearsal",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Stage at 9 AM",
+      "poem": "The house lights hum on empty rows,\nfluorescent work lights snap and glow\u2014\na janitor's mop darkens the aisle,\nthe curtain holds its musty smile.\n\nSomebody's coffee cup sits cold\non seat 14, row G, months old.\nThe stage is bare except for tape\u2014\nwhite tape that marks a door, a drape.\n\nA single chair waits stage left, worn\nvelvet splitting at the arm.\nThe director's notes are pinned\nto the bulletin board, discipline and din:\n\n*Arrive on time. Know your lines.\nThis is not a place for signs\nof weakness.* But the piano lid\nhangs open like a mouth that's rid\n\nof all its teeth. The air tastes like\nold fabric, rosin, something like\nthe breath of people who have stood\nexactly here, who understood\n\nthe weight of being seen. The stage\nholds nothing yet but this small stage\u2014\nthe wait before the work begins,\nbefore the lights go down and in.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000088",
+      "topic": "an old dog dreaming beside a stove",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the One Who Named Her",
+      "poem": "Dear absent hand that scratched behind her ears\u2014\nthe stove clicks on. She doesn't lift her head.\nHer paws twitch: rabbits, maybe, or the years\nwhen grass was tall enough to hide the dead.\n\nThe kettle hasn't boiled. The kitchen smells\nof yesterday's roasted chicken, render-fat.\nShe dreams in shades of rust. Her breath expels\nsmall clouds that disappear. She doesn't care.\n\nYou used to say her eyes held every room\nshe'd ever slept in. Now the blue flame hums\nits one note, and she trembles in the gloom\nbetween the linoleum and where you come\n\nno longer. Her ear flicks. Nothing stirs\nbut heat-waves bending light to shimmer-blurs.\nI watch her sleeping. She is yours and hers\u2014\nand doesn't wake. The stove clicks. Everything occurs\n\nexactly as it must: this heat, this old\nbrown body curled against the warmth, the cold\nthat lives in me, in rooms we used to hold,\nin all the things she's forgotten that I told.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000008",
+      "topic": "a train station after midnight",
+      "form": "meditative poem with a turn near the end",
+      "title": "Platform 7",
+      "poem": "The fluorescent hum holds the sleeping waiting room\nlike a hand cupping something alive.\nA woman's suitcase sits alone on a bench,\nits burgundy surface scratched with airport codes\u2014\nDFW, ORD, SFO\u2014a map of departures.\n\nNo one boards. No one arrives.\nThe digital board flickers: 3:47 AM.\nA single shoe, white canvas, abandoned\nnear the bathroom door. The other\nis still being walked in, somewhere,\nby someone who hasn't noticed yet.\n\nI count the benches. Seventeen.\nI count the exits. Four.\nThere is no train here. There never was.\nThe rails outside reflect nothing\u2014\nnot the platform lights, not the dark,\njust their own cold parallel.\n\nThen I understand:\nI have been waiting for a train\nthat left with me already on it.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000699",
+      "topic": "a locksmith opening a stranger's door",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "After Hours",
+      "poem": "The locksmith's hands know every maker's bias,\nthe slight resistance where a pin will bind.\nHe doesn't ask what's locked behind the bias\nof circumstance\u2014a key lost, or designed\n\nto stay that way. The cylinder turns over\nlike a throat clearing. Tumblers fall in place.\nHe smells the apartment: coffee, dust, clover\nhoney in a jar. A child's drawing on the base\n\nof the refrigerator shows a house with smoke\ncoming sideways from the chimney, one door closed\nso hard the crayon tore. He turns the knob\u2014\nit opens on the dark she'd never chose,\n\nand doesn't look inside. His truck idles\nat the curb. He writes the call-out time\nin his small book with the copper-colored nipples\nof his pen. Outside, the October rain begins.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001055",
+      "topic": "a moth trapped inside a lampshade",
+      "form": "narrative poem in compact stanzas",
+      "title": "Incandescence",
+      "poem": "The moth finds the seam where pleated silk\nmeets brass, a gap no wider than\na thumbnail. Inside: the bulb's\nwhite fever. Outside: August dark.\n\nIt batters the curved prison,\nwings rasping like fingernails\non sandpaper, each impact\na small extinction of dust.\n\nThe heat rises. The filament\nhums its one note\u2014a frequency\nonly insects hear as hunger.\nIt climbs toward the source.\n\nA child sleeps three feet away,\ndreaming of something else entirely.\nThe moth's shadow, magnified,\ndances across the wall like a hand\n\ntrying to catch itself.\nBy morning, it will be still\u2014\na small gray apostrophe\npressed against the warm glass.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000957",
+      "topic": "a piano left in an abandoned house",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Last Player",
+      "poem": "I've been waiting here since '81\u2014the year\nmy daughter stopped coming. The bench still holds\nthe indent of her small back, though dust\nhas settled like a second skin. These keys\nremember what my hands forgot: a Chopin nocturne,\nthe one she'd play when her mother slept.\nYellow now, like old teeth. The lid\nprop's broken; I can't hold it open anymore.\nSometimes teenagers break in, stomp the pedals,\npress random keys to hear what sound\na dying thing still makes. I don't blame them.\nThe wallpaper peels in long strips\u2014\nI've watched it curl for decades, the roses\nturning brown. There's a bird's nest\nin the upper register. Small bones\nin the D above middle C. I'd call it\nbeautiful if I could still call anything that.\nBut I'm just wood and wire now,\nwaiting for the house to finally\nlearn my name again, the way the fire will.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

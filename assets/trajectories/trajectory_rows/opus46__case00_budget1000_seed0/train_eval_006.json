@@ -1,0 +1,116 @@
+{
+  "run": "opus46__case00_budget1000_seed0",
+  "call_idx": 6,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 2.0,
+      "prompt_id": "poetry_topics_forms_v1_000546",
+      "topic": "a map with one town circled",
+      "form": "imagist poem focused on concrete details",
+      "title": "Circled",
+      "poem": "The red pen's orbit, twice around.\nCreases bisect the town\u2014\none highway running north,\none south. A blue line\nfor the river, thin as a hair.\nThe paper worn at the fold.\n\nStreets form a grid,\nsmall rectangles for blocks.\nA dot for the post office.\nA cross for the church.\nThe circle holds them all,\na thumbprint of intention.\n\nThe map's edge frays.\nSomewhere beyond the paper's border,\nother towns wait, unmarked.\nBut here: this place,\nthis small congregation of lines,\nheld by the weight of red wax.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000726",
+      "topic": "a comet seen from a nursing home window",
+      "form": "imagist poem focused on concrete details",
+      "title": "Comet Through the South Window",
+      "poem": "Ice and dust trailing behind,\na needle pulling thread through black silk.\nHer fingers on the sill\u2014\nliver-spotted, trembling\u2014\ntrace its path against the glass.\n\nThe nurse asks if she wants to move closer.\nShe shakes her head.\nHere. The radiator's warmth at her spine,\nthe smell of floor wax and someone's lunch tray,\nthe comet burning white and silent.\n\nSeventy-six years since the last one.\nShe was twenty then, dancing.\nNow the tail stretches across Orion\nlike a brushstroke someone forgot to finish.\n\nTomorrow it will be gone.\nTonight it hangs above the parking lot,\nabove the dumpsters and the wheelchairs,\nindifferent to the room's fluorescent hum,\nto the old woman's breath fogging the pane.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000710",
+      "topic": "a vending machine glowing in a motel hallway",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Corridor at Midnight",
+      "poem": "The machine hums its electric hymn at three,\nA shrine of neon in the motel dark,\nIts belly glowing amber, cold and free\u2014\nfluorescent shrine that leaves its humming mark.\n\nA weary traveler approaches slow,\nHis shadow stretching thin along the wall,\nThe coins turn silver in the phosphor's glow\nAs metal spirals answer to his call.\n\nA bag of salt-stung crisps drops with a thud,\nThe coils release their prey to gravity,\nWhile something stirs within him\u2014not just thud\u2014\nThe small redemption of accessibility.\n\nHe stands before the glowing metal door,\nReceipts and fingerprints of those before,\nAnd in that fluorescent wilderness of floor,\nFinds sustenance he didn't come here for.\n\nThe machine falls silent. Down the corridor\nstretch empty rooms and dreams of distant shore.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000440",
+      "topic": "the last peach at a roadside stand",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Last Peach",
+      "poem": "The vendor swept the wooden stand at dusk,\nHer apron stained with summer's amber dust,\nWhen through the fading light a traveler came\u2014\nA stranger heading west, without a name.\n\nShe almost missed it, hanging at the back:\nOne peach remaining on the crooked rack,\nStill warm from afternoon, its skin ablaze\nWith rust and gold that caught the setting blaze.\n\nHis weathered fingers reached, then pulled away.\n\"How much?\" he asked. She could not say\nThe price\u2014instead she wrapped it in brown paper,\nPrecise as if she folded some small prayer.\n\nHe bit it there beside the empty road,\nJuice dripping dark upon his dusty load.\nHe closed his eyes. The stand fell still and deep.\nWhen he drove on, she watched until\nThe taillights bled like embers down the hill,\nThen turned to close the shutters for her sleep.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000969",
+      "topic": "a supermarket aisle during a blackout",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The Dark Aisle",
+      "poem": "The fluorescent hum has died to silence.\nA woman stands before the cereal boxes,\nhand suspended in the dim, where morning\nfails to penetrate the warehouse depth.\nHer eyes adjust to shapes of ordinary things\u2014\nthe pyramids of soup cans, towers of glass\u2014\nnow monuments to light that isn't coming.\n\nA child asks what's happened to the colors.\nShe touches cardboard, reads by fingertip\nthe raised and printed words: *Honey Oats,*\n*Frosted,* *Natural Grain.* The logos blur\nto texture only now. Behind her, footsteps\necho through the aisles like those in caves,\nuncertain, slowing as the darkness deepens.\n\nShe leaves her cart exactly where it stands,\nhalf-full of milk and bread and ordinary need,\nand walks back toward the entrance where the doors\nhang open to the street, where something burning\nsomewhere sends a copper-colored glow\nacross the pavement, and the world resumes\nits shape in light she didn't know she'd missed.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001076",
+      "topic": "a taxidermy deer in a roadside diner",
+      "form": "elegy without overt sentimentality",
+      "title": "The Mounted Buck Above the Counter",
+      "poem": "His eyes are glass, set wide and dark as coins,\nfixed on the breakfast crowd below his head.\nThe dusty antlers, twelve points at their prime,\ncatch neon flicker from the Budweiser sign.\nA fissure runs along his velvet nose;\nhis neck is wrapped in felt the color of old wheat.\n\nThe waitress passes underneath his stare\nwith coffee pot in one hand, pad in one,\nand does not look up anymore. The diner smells\nof grease and bleach and something like decay\u2014\nthough taxidermy keeps the worst at bay,\nthe form a compromise between the wild\nand what we need to look at while we eat.\n\nHis pose suggests no struggle, no great fall,\njust mounting on a plaque of walnut stain.\nSome hunter's trophy, decades dead and hung,\nbecomes the fixture no one sees until\na child points upward with a syrup-sticky hand\nand asks its questions of an absent god.\n\nThe buck receives no answer, asks for none.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000173",
+      "topic": "a garden after everyone has moved away",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Garden After",
+      "poem": "The tomatoes have split their skins\non vines no one will harvest,\nred and overripe as broken promises.\nThe beans have gone to pod,\nhard and rattling in their casings.\nMint has seized the borders,\nspreading its cool arithmetic\nacross the paths where feet no longer fall.\n\nThe fence still holds its paint\u2014\na faded blue that matches nothing now\u2014\nand the gate hangs open\nas if waiting for someone to close it properly,\nto step through once more and turn the latch.\n\nBut look: the zucchini flowers\nhave opened anyway, bright yellow\ndespite their futile reaching.\nThe bees still come. The sun\nstill knows the way here,\nwarming the soil where nothing asked\nto be remembered.\n\nPerhaps this is enough\u2014\nthat growing happens\nin the margins of our plans,\nthat seeds don't need our names\nto break through dark and climb.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000992",
+      "topic": "a storm drain carrying cherry blossoms",
+      "form": "short lyric poem",
+      "title": "Storm Drain in April",
+      "poem": "The grate swallows what the wind has torn\u2014\npink petals caught in iron's ancient grid,\na thousand small surrenders to the drain\nwhere water moves with urgent, darkened voice.\n\nEach blossom spins in that concrete throat,\na brief geometry of light and shadow,\nbefore the current claims it for the dark.\nThe drain accepts what trees have shed,\nwhat spring has broken loose and cast away,\nand carries all that beauty down\nto channels running deep beneath the street,\nto places where the petals lose their names,\nbecome mere fiber, dust, dissolving silk.\n\nAbove, the branches still shed more\u2014\nthe generous, indifferent fall continues.\nThe drain works on, a minor god\nof loss and passage, taking what arrives,\nasking no questions, holding nothing back.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000260",
+      "topic": "an empty theater before rehearsal",
+      "form": "narrative poem in compact stanzas",
+      "title": "Before the Curtain",
+      "poem": "The stage yawns wide in winter light,\nits boards the color of old bone,\nwhile dust motes drift through shafts so bright\nthey seem like threads the gods have spun.\nA single chair sits center stage,\nits red velvet worn thin and bare,\nabandoned there\u2014what plot, what rage?\u2014\nas if an actor vanished there.\n\nThe spotlights hang like sleeping birds,\ntheir metal eyes turned down in dark,\nand in the wings, no sound, no words,\njust silence gathering its mark.\nThe ropes coil serpent-like on hooks,\nthe props wait patient in their wings,\nwhile overhead, in dusty nooks,\nthe theater holds its breath and springs\n\ntoward some future none can see\u2014\nthat moment when the lights ignite,\nwhen empty silence breaks its spell,\nand fiction blooms from stage-lit night.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000444",
+      "topic": "the last peach at a roadside stand",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "August's Remainder",
+      "poem": "The last peach sits alone on weathered wood,\nits fuzzy skin the color of late sun,\na small globe blushing where the afternoon\nhas touched it through the stand's torn awning.\n\nThe vendor's gone\u2014his scale hangs empty now,\nhis cash box closed. But this one fruit remains,\ntoo soft perhaps for selling, bearing\nthe small brown scar where wasps had fed.\n\nI lift it to my nose: that perfume still\nrises faint, a ghost of summer's peak,\nwhen baskets overflowed and children came\nwith sticky fingers, mothers' careful purses.\n\nOne dollar, says the sign in faded ink.\nI know the taste before my teeth break skin\u2014\nthat amber flesh, that slight fermented note,\nthe pit worn smooth by time's indifferent hands.\n\nOutside, the traffic moves toward somewhere else.\nI stand here in the dimming light and eat\nwhat summer couldn't sell, what August left behind,\na sweetness tinged with something close to loss.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

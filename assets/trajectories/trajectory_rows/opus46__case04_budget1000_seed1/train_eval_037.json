@@ -1,0 +1,281 @@
+{
+  "run": "opus46__case04_budget1000_seed1",
+  "call_idx": 37,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000797",
+      "topic": "a pianist playing for a silent film",
+      "form": "short lyric poem",
+      "title": "The Projectionist's Daughter at the Paramount, 1924",
+      "poem": "I'm sweating through my dress at the Steinway,\nwatching the reel flicker and catch\u2014\nCharlie's tramp shuffling across a rooftop\nin gray light I have to match\nnote for note, my fingers cramping\non these ivory keys someone's grandmother\nprobably played hymns on in Des Moines.\nThe organist quit last month.\nThey gave me the job because my father\nruns the projection booth upstairs,\nbecause I can sight-read, because\nI'm cheap at four dollars a week.\nMy mother said, \"Don't let them see you're afraid.\"\nBut my left hand keeps jumping\nahead of the reel, and when Charlie falls\u2014\nreally falls, his timing perfect,\nthe audience gasps like he might die\u2014\nI drop back into a minor key\nand watch his body hit the awning,\nwatched and watched until he gets up,\nbrushes himself off, walks toward\nthe next impossible thing.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000622",
+      "topic": "a pharmacy receipt used as a bookmark",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the CVS Receipt Bookmark",
+      "poem": "You crinkled thermal paper, twenty-three inches of my life\ncompressed between pages 147 and 148 of *The Remains of the Day*,\ncurled at the corners from the humidity of my bathroom reading,\nbearing witness to midnight visits, 2:47 AM, fluorescent-lit aisles\nwhere I bought the ibuprofen that didn't help and the Nivea\nI didn't need, just to have something to carry to the register.\nYour barcode still readable, your timestamp honest as a confession\u2014\nJuly 19th, 11:43 PM, when I couldn't sleep and couldn't explain why\nto the cashier who didn't ask. Now you hold my place like a hand\nI'm not ready to let go of, creasing deeper each time I crack the spine,\nproof that I was somewhere, that I bought something, that I existed\nin that fluorescent moment between the greeting cards and the candy.\nMy mother called yesterday asking if I'm reading again.\nYes, I told her, and meant it. You rest against these pages\nlike evidence, like a ticket stub from a life I'm still attending,\nslowly yellowing, slowly becoming the real story.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_001057",
+      "topic": "a moth trapped inside a lampshade",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Paper Drum",
+      "poem": "You translucent prisoner, cream-colored Ikea shade\nfrom the discontinued R\u00e4pplika line, still humming\nwith the moth's spent energy at 2 a.m.,\nI should turn off the bulb but instead I watch\nyour pleated surface ripple with shadows,\nthe insect's wings throwing geometric patterns\nlike a failed calculation on the inside walls.\nI'm an insomniac insurance adjuster who hasn't slept\nsince the Henderson claim, and you\u2014\nyou're the only honest thing in this room:\nwitness to small catastrophe, container\nof panic, that papery prison we construct\nwithout meaning to. My daughter asked once,\n*Why don't you just help it?* as if escape\nwere simple, as if I had hands instead of forms to file.\nThe moth keeps throwing itself at the seam\nwhere plastic meets wire, that almost-exit,\nand I keep drinking cold coffee, thinking\nabout the policy limits on suffering,\nuntil finally, at dawn, I lift the shade\nand the moth drops to the nightstand,\nwings folded like a letter I'll never send.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000092",
+      "topic": "a letter found inside a library book",
+      "form": "short lyric poem",
+      "title": "Bookmark",
+      "poem": "A Hallmark envelope, cream-colored, unstuck\u2014\nthe spine of a 1987 Penguin *Jane Eyre*\nstill crisp, pages never creased past chapter three.\nInside, his handwriting, fountain-pen blue:\n*I'm leaving Tuesday. Don't wait up.*\n\nI'm the one who found it Wednesday afternoon\nat the Strand, $3.98 sticker on the back,\nsophomore year of college, 1998.\nMy mother had underlined *mad* three times\nin the margins of *Rochester's* first proposal.\n\nThe letter smells like nothing now,\nlike the particleboard shelves of used books,\nlike the hand sanitizer I use\nat the reference desk where I've worked\nfor eleven years, unmarried, careful.\n\nI never looked for them\u2014the letter writer,\nthe recipient who abandoned *Jane*\nat the moment she runs from the attic,\nfrom fire, from the man she almost became.\nI read the letter maybe a hundred times.\n\nTuesday came and went in 1987.\nSomeone shelved this book anyway,\nspine unbroken, pages still holding\ntheir virginal geometry.\nI placed it back on Fiction\u2014E,\n\nbetween *Edith Wharton* and *George Eliot*,\nwhere it waited for my particular hand,\nmy particular Wednesday,\nmy particular longing to know\nif she stayed or if she left.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_000281",
+      "topic": "a river under an abandoned bridge",
+      "form": "elegy without overt sentimentality",
+      "title": "Route 9, October",
+      "poem": "The Hackensack under the rotting Pulaski Bridge\ncarries fast food wrappers past the rusted girders,\nthose McDonald's napkins yellowed to the color of old teeth.\nI'm on my lunch break from the dental office\u2014\ncleaning calculus off molars all morning\nmade me desperate to see something that wasn't a mouth.\nThe water's the color of wet concrete.\nA shopping cart lies on its side in the shallows,\none wheel still spinning slightly in the current.\nMy father used to fish here in 1987,\ncame back with nothing but a story about a catfish\nbig as a briefcase that broke his line.\nI don't know why I'm telling you this.\nThe bridge beams are tagged with spray paint\u2014\nRAZE, GHOST, a phone number nobody will call.\nThe wood is soft. You could press your thumbnail through it.\nI finish my sandwich, wipe my hands on my scrubs.\nWhen I stand to leave, I step on a Pepsi can\nand it crumples flat, a small bright aluminum corpse\nthat the river will eventually claim.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000226",
+      "topic": "the smell of oranges in winter",
+      "form": "free verse with crisp line breaks",
+      "title": "December at the Stand",
+      "poem": "I'm selling oranges from a folding table\non the corner of Ventura and Coldwater,\nmy fingers stained the color of rust,\nand it's 3 p.m., fifty-two degrees,\nthe kind of winter that makes people\nforget they live in California.\n\nA woman in a wool coat stops.\nShe picks one up, brings it to her face.\n\"Do these smell like anything?\" she asks.\nI tell her they smell like December,\nlike my abuela's kitchen in 1987,\nlike something I'm about to lose.\n\nShe puts it back. Doesn't buy.\n\nThe smell won't last past Thursday\u2014\nI know this because I've done this\nthree years now, and the good ones\ngo soft by the weekend. My rent's due\nthe first. My truck's making that sound again.\n\nThe woman's already half a block away,\nbut I swear I can still see the oil\nfrom the rind settling on her palms,\nthe way she'll rub her eyes tonight\nand suddenly remember something\u2014\nnot what, but that it mattered once.\n\nI wipe my hands on my jeans\nand arrange the remaining fruit\nin tighter, more perfect rows.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000651",
+      "topic": "a choir practicing in an empty school",
+      "form": "imagist poem focused on concrete details",
+      "title": "Tuesday, 6:15 PM, Room 214",
+      "poem": "The fluorescent panels hum their flat A\nabove twenty-three of us standing in a loose semicircle\nby the radiator that clanks and releases\nits iron breath. Mrs. Chen holds the pitch pipe\u2014\na silver thing no bigger than a car key\u2014\nand blows. My neighbor Marcus, a junior\nwith a McDonald's visor still in his back pocket,\nleans toward me. \"Why are we doing madrigals\nwhen nobody comes to hear us?\" The question\nhangs there between the windows and the\nmotivational posters no one reads. We open\nour mouths. The room fills with the bright\ngeometry of our voices bouncing off\nthe tile and the laminate desks stacked\nin the corner. For a moment we sound\nlike something expensive, something\nthat matters. The radiator clanks again.\nMrs. Chen closes her eyes and we keep singing,\nand Marcus doesn't ask why a second time,\njust holds the alto line like it's something\nworth keeping, his jaw moving slightly\nin the thin light that falls across the floor\nin long, deliberate rectangles.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_000198",
+      "topic": "migrating birds over a parking lot",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "Departure at the Home Depot",
+      "poem": "The starlings come in September, thousands of them\ndarkening the asphalt where I'm supposed to be\ncollecting shopping carts at 6 a.m., my manager\ntexting that we're short-staffed again. They move\nlike a bruise spreading across the sky, that specific\npurple-black you see before a migraine hits.\nI've worked here four years. I know the lot's geometry\u2014\nhow the carts stack by the south entrance, how\nthe morning light hits the loading dock at exactly\nthe angle that makes you squint. Today the birds\nturn as one body toward the transmission towers\non Route 9. \"They're looking for water,\" I tell\nthe new kid, because I've learned to speak\nabout things I don't actually understand, the way\nmy father did about baseball. The starlings\npour over the red-cart corral like smoke.\nOne lands on the cart I'm pushing.\n\"We need to leave,\" it doesn't say, but its eye\ncatches mine\u2014that small, black, certain thing\u2014\nbefore it catches the wind.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_000987",
+      "topic": "a child's drawing taped to a refrigerator",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "What She Drew",
+      "poem": "I keep telling myself I'll take it down after the Thanksgiving dishes,\nafter the in-laws leave, after I've had a drink that tastes like\nsomething other than worry. It's been three weeks now\u2014\na house the color of rust, a sun like a thumbprint\nsmudged orange across the top right corner,\nand in the doorway, two figures holding hands,\none tall, one small, except the small one's head\nis enormous, the size of a watermelon, all black crayon.\nShe's seven. The neurologist said we'll know more in six months.\nMy wife found me staring at it yesterday morning\nbefore work, still in my Sysco jacket, my hands\nsmelling like industrial sanitizer, and she said,\n\"Don't do that to yourself,\" which means she's terrified too.\nThe magnet that holds it is from my mother's trip\nto Sedona, a little turquoise lizard I've never liked.\nThis morning our daughter asked if we could make it bigger\u2014\nshe wants to add a garden, a dog, a swimming pool.\nI told her yes, we can tape more paper right below it.\nShe climbed onto the kitchen counter in her dinosaur pajamas,\nher tongue poking out the way it does when she concentrates,\nand smoothed the tape down with her palm.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000185",
+      "topic": "a phone booth in a desert town",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Booth on Main and Third",
+      "poem": "The phone booth stands outside Dunn's Hardware,\nchrome peeling like sunburned skin. I'm here\nbecause my wife won't answer at the house,\nand I've driven forty miles from the rig\nin Loving, New Mexico, to use this booth\ninstead of asking dispatch for the radio.\nIt's 104 degrees at 6 p.m.\nThe door won't close all the way. Inside,\nsomeone's scratched *JESUS SAVES* into the metal shelf\nwhere the Yellow Pages used to be.\nI feed in quarters\u2014three of them\u2014\nand listen to the phone ring in our kitchen.\nOnce, twice. On the third ring\nshe picks up, doesn't speak. I can hear\nthe ceiling fan we bought at Lowe's,\nhear her breathing through the static.\n\"I'm coming home,\" I tell her.\nShe hangs up. I stand in the booth\nwhile the sun drops behind the Guadalupes,\nmy sweat pooling in the metal coin return.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000836",
+      "topic": "a burned cookbook in a rented room",
+      "form": "elegy without overt sentimentality",
+      "title": "What Remains of the Gourmet Mondays Casserole Edition",
+      "poem": "The spine cracked open like a wishbone when I pulled it\nfrom the trash bin behind the Goodwill on Route 9.\nSomeone's mother had pressed her thumb on page 47\u2014\n*Chicken Tetrazzini*\u2014hard enough to leave a grease stain\nshaped like Nebraska. The pages curled at their edges,\ncharred the color of old pennies, and when I opened it\nthe smell was still there: butter and smoke and something\nlike regret fermenting in the dark. \"You're keeping that?\"\nmy landlord asked, standing in the doorway of Unit 3B,\nhis hand still on the knob. I didn't answer. Instead\nI turned to a random page, found a recipe for beef bourguignon\nthat someone had annotated in blue ballpoint:\n*too salty, Tom hated it*. The margins filled with crossings-out,\nsubstitutions, the whole architecture of learning\nhow to feed another person. I set it on the shelf\nbetween the radiator and the window that doesn't quite close,\nwhere the steam rises up and makes the damaged pages\nripple like they're breathing again.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000227",
+      "topic": "the smell of oranges in winter",
+      "form": "short lyric poem",
+      "title": "Citrus Shift at 6 a.m.",
+      "poem": "I'm loading the Sysco truck at the restaurant supply warehouse\non Fortieth Street, January 2nd, steam rising\nfrom my coffee in the unheated bay, when Marcus\ntosses me a crate of Valencias from the California section.\n\"Smell that,\" he says. \"Keeps the winter out of your head.\"\nI lift one to my nose\u2014waxy skin, that particular bright\nacid that cuts through the diesel fumes and wet concrete.\nMy daughter asked for these last week, before the diagnosis,\nbefore the bills came, before I knew what I'd be choosing\nbetween. The fruit is warm in my palm. Marcus has been\nhere twenty-three years, he's loaded ten thousand crates,\nand his hands know the weight of small good things.\nI set the orange carefully in the cardboard slot,\nwatching the morning still dark against the loading dock,\nunable to move on to the next box.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000366",
+      "topic": "a mountain road blocked by fog",
+      "form": "imagist poem focused on concrete details",
+      "title": "Route 7, 6:47 AM",
+      "poem": "The fog sits on the asphalt like spilled milk.\nI can see the yellow center line for three feet,\nthen nothing. My Subaru's high beams\nmake it worse\u2014they bounce back,\na wall of white. The radio says\nvisibility is down to fifty yards.\nI'm a medical courier. In my cooler:\ntwo vials of insulin, a kidney\nsomeone's driving to Boston to receive.\nMy dispatch told me to wait it out,\nbut the transplant window closes at 9.\nI grip the wheel at 10 and 2,\ncrawl forward at fifteen miles an hour.\nA mailbox appears, red and drowning.\nThen a guardrail. Then nothing again.\nMy mother used to say fog is just\nclouds that fell down tired.\nThe road curves right\u2014I know this stretch\u2014\nbut I can't see the curve coming.\nI ease my foot off the gas,\nfeeling for the asphalt's edge\nwith the tires' blind eyes.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000577",
+      "topic": "a bicycle chained to a tree for years",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Schwinn Outside the 7-Eleven on Maple",
+      "poem": "You are still here, oxidized silver, one wheel\ngone flat since 2019, the other holding its shape\nlike a miracle no one asked for. Your chain\nhas seized into a sculpture, locked\naround the maple's thickening trunk\u2014the tree\nhas nearly swallowed you, bark creeping\nover the U-lock's shank. I pass on my commute\nto the dental office on Fifth, same route\nthree times a week for six years, and you are\nthe only constant. The seat is cracked,\na mouth open. Someone's pink streamers\nstill threaded through the spokes, faded\nto the color of old chewing gum. Last week\na teenager asked the 7-Eleven guy if it was his.\n\"Been here longer than me,\" he said, counting bills.\nI want to tell you: we don't deserve\nyour patience, your refusal to disappear.\nThe lock is smaller now, swallowed grain by grain\ninto the maple's flesh, and I kneel\nto touch what's left of your frame, your metal\nstill warm from the afternoon sun.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_001023",
+      "topic": "a campfire ring filled with rainwater",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Ring at Willow Creek",
+      "poem": "I'm kneeling in mud that smells like iron oxide,\nmy knees soaking through Carhartt work pants\nbecause the fire ring my father built in '98\nhas become a perfect mirror for last night's rain.\nMy job site supervisor, Derek, stands behind me\nsmoking a Parliament, says \"Just drain it,\"\nbut I can't stop staring at how the water holds\nthe exact shape of the stones\u2014seven of them,\ngray river rocks he drove three hours to collect.\nI'm forty-two now, doing the restoration work\nhe never finished, and the water is so clear\nI can count the leaves on the bottom, the small\npebbles he must have walked on that summer.\n\"You going to stand there all morning?\" Derek shifts,\nhis boot heel pressing into the wet earth.\nI reach down, my arm disappearing to the elbow,\nand feel the cold shock of it\u2014not the water,\nbut his hands still here, his whole body in the stone.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 16,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000955",
+      "topic": "a piano left in an abandoned house",
+      "form": "fragmentary modern lyric",
+      "title": "The Steinway on Maple Street",
+      "poem": "The keys are ivory-colored plastic now, some missing\nlike teeth. I'm here because the realtor hired me\nto inventory what stays, what goes. My father\nplayed this exact model\u20141987, serial 546\u2014\nin the Concord Hotel lounge until his hands\nwouldn't cooperate. The bench still holds\nthe indent of his body, or someone's.\n\"You going to play it?\" the estate lawyer asks\nfrom the doorway, checking his watch. I sit.\nMiddle C is stuck, a dead beetle inside.\nMy fingers remember the opening of F\u00fcr Elise\nbut my hands are a contractor's hands now,\nscarred from the Sanders job last spring,\nand they betray me three measures in.\nThe sound is thin, desperate\u2014like a music box\nrunning down. The lawyer leaves. I stay longer\nthan I should, working through the chord\nprogression by muscle memory alone,\nnot hearing the music so much as feeling\nthe mechanism resist, then give,\nthen resist again.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 17,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_001142",
+      "topic": "a piano lesson heard through an apartment wall",
+      "form": "short lyric poem",
+      "title": "Scales from 4B",
+      "poem": "Through the plaster shared wall, C-major ascending,\na child's finger strikes each key like small fists\non a door. It's 3:47 p.m., Thursday.\nI know because I've stopped typing the Morrison brief\nto listen. The teacher's voice\u2014\n*No, listen to yourself*\u2014\ncuts through the Chopin prelude someone's attempted,\nall rubato and apology. My daughter won't take lessons.\nSays her hands are too small, at seven,\nthough they're not. The child next door plays\nthe same passage three times, then four,\neach repetition a bruise darkening.\nI was supposed to call the custody mediator back.\nThe email sits yellow-flagged on my screen.\nThrough the wall, the metronome's tick, mechanical,\npatient as a second opinion I don't want.\nThe passage smooths. One perfect run,\nand then\u2014nothing. Just the scrape of the bench\nas the child stands, the brief applause\nI can almost see the teacher offering,\nthe small hand reaching out to close the fallboard.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 18,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_001140",
+      "topic": "a tailor's chalk mark on dark wool",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Alteration",
+      "poem": "My fingers know the weight of the charcoal pencil,\nhow it glides across the back of a man's jacket\nlike a skate on black ice. It's 2:47 p.m.\nat Moretti's on Amsterdam, and I'm marking\nwhere his shoulder seam pulls an inch too far right.\nHe stands on the platform, shoulders squared,\ntrying not to move. \"Your left side's perfect,\"\nI tell him, and he believes me because\nI've been doing this for thirty-two years.\nThe chalk line appears\u2014crisp, deliberate\u2014\na thin whisper that means something will change.\nHe'll come back in four days. Most don't.\nThey forget the jacket hanging in the back room,\nor they move to Jersey, or their ex-wife\nkeeps the credit card. I've got seventeen\njackets like this one, ghosts in navy and gray.\nI brush the excess powder from the wool,\nwatch it cloud and settle into the weave\nwhere it will stay, invisible, unless\nsomeone looks close enough to see\nwhat was never meant to stay.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 19,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000411",
+      "topic": "the moon over a laundromat",
+      "form": "imagist poem focused on concrete details",
+      "title": "11 PM at Spin City, Route 9",
+      "poem": "The moon hangs over the Laundromat's roof\nlike a quarter someone forgot in the dryer.\nInside, my whites tumble behind glass\u2014\nthree more minutes on the delicate cycle\u2014\nwhile I sit on the plastic chair that's missing\nan armrest, the one nobody wants.\nA woman feeds dollar bills into the change machine.\n\"This thing ate my five,\" she says, not to me.\nThe fluorescents hum their industrial song.\nThrough the window: that moon, so perfectly round,\nso indifferent to the lint I'll find in my pockets tomorrow,\nto the Downy bottle sweating on the folding table,\nto the couple who left a bra tangled with someone else's sheets.\nI watch the drum slow, stop.\nThe door swings open and the night air rushes in\u2014\ncold, October, smelling like the dumpster out back.\nI reach for my still-warm jeans.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 20,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000056",
+      "topic": "the first snow in a noisy city",
+      "form": "elegy without overt sentimentality",
+      "title": "First Snow on 42nd Street",
+      "poem": "<poem text>\nThe flakes arrive at 8:47 a.m.\u2014I check my phone\u2014\nand the jackhammer outside the Con Edison site\ngoes silent for the first time in three weeks.\nMy coworker Marcus says, *Look at that shit,*\nhis breath fogging the fourteenth-floor window\nof the insurance office where we've spent\ntwo years denying claims. The snow doesn't stick\nto the pavement, just melts into the exhaust,\nbut for maybe ninety seconds the yellow cabs\nlook like they're floating. My mother died\nin February snow, in a hospital two blocks from here,\nand I remember thinking the city should have stopped\u2014\nthe way it does in those movies\u2014but instead\na bus honked, someone's Spotify leaked through earbuds,\nthe number 6 train rumbled beneath us all.\nNow the flakes keep falling into the noise,\nand Marcus turns back to his screen,\nand I watch a snowflake land on the edge\nof a pretzel cart below, where the vendor\nbrushes it away with the back of his hand\nlike it's something he needs to get rid of.\n</poem>",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 21,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000055",
+      "topic": "the first snow in a noisy city",
+      "form": "fragmentary modern lyric",
+      "title": "December 3rd, 6:47 AM, the FDR Drive",
+      "poem": "The snow arrives between the honking,\nbetween my third espresso and the email\nI shouldn't have opened\u2014white static\non the windshield of the cab ahead.\nThe driver won't turn his wipers on.\n\"Look,\" my colleague says from the passenger seat,\n\"it's actually beautiful,\" and I hate her\nfor being right, for noticing, for the way\nthe flakes dissolve on the hot hood\nof the delivery truck idling beside us.\nBy Canal Street the whole city's turned\ninto something quiet it doesn't know how to be.\nA man in a doorway on Chrystie Street\nholds out his hands like he's catching something.\nThe traffic light changes.\nNobody moves.\nI watch the snow accumulate\non his open palms\nuntil he closes them into fists.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 22,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_001161",
+      "topic": "a pear tree beside a cemetery road",
+      "form": "imagist poem focused on concrete details",
+      "title": "Bartlett at Cypress Hill Road",
+      "poem": "The pear tree leans toward the wrought iron gate,\nits branches heavy with fruit no one picks.\nSeptember. 2:47 p.m. The shadow of the trunk\nsplits the asphalt in half\u2014one side still warm,\none side already cool. I've driven past it\nfor three years. Today I stopped the Subaru,\npulled the parking brake. A woman was arranging\nchrysanthemums against a marble stone.\nShe didn't look up. The pears are small this year,\ngreenish-yellow, stippled. One has split\nfrom the weight of itself, dark meat exposed.\nWasps tunnel through. I picked it anyway,\nheld the warm skin in my palm. She said,\n\"That tree's been there since my mother was buried,\"\nwithout turning. I bit down. It was mealy,\nthe flavor already going to ferment and vinegar\u2014\nsweet underneath, but mostly the taste of waiting.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 23,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000422",
+      "topic": "a field where a house used to stand",
+      "form": "short lyric poem",
+      "title": "Foundation",
+      "poem": "The cellar hole still holds last winter's ice,\na blue-black socket in the timothy.\nI'm forty-three, my father's age when he\nsold the place to developers who torched it\nin '94\u2014I watched from the road crew\nthree miles south, flagging traffic on Route 9.\nThe granite steps went first, then the brick chimney.\n\"You could've saved something,\" my wife said once,\nvisiting, and I couldn't explain why I didn't,\nwhy I let the excavator take it all.\nNow the field grows back in volunteer maple,\nwild asparagus thick as my thumb.\nThe realtor's sign rusted flat last spring.\nSometimes I drive the long way home just to stop here,\nto stand where the kitchen was\u2014I know the angle\nby the oak's position, by how the light falls\u2014\nand I kneel in the tall grass, run my palm\nacross the rough concrete lip, still warm\nfrom the August sun that never gets to touch it.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 24,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_000008",
+      "topic": "a train station after midnight",
+      "form": "meditative poem with a turn near the end",
+      "title": "Last Train to Schenectady",
+      "poem": "The 12:47 AM Amtrak idles on Track 3,\nits diesel engine ticking like a cooling kettle.\nI've been working the booth at Penn Station for nineteen years\u2014\nTicket Agent, nameplate worn to illegibility\u2014\nand I know this silence means someone's late again.\n\nThe platform is mercury-colored under fluorescents.\nA woman in a camel coat paces near the third car,\nrolling a carry-on with one wheel that squeaks on every rotation.\n*How much longer?* she calls to no one.\nThe conductor hasn't emerged yet from the cabin.\n\nI could tell her it's always like this\u2014\nthe waiting, the small fractures in a schedule,\nthe way a life gets compressed into four minutes of indecision.\nMy daughter's somewhere in Rochester now, hasn't called since October.\nThis train goes right through there.\n\nThe fluorescents hum their sodium hum.\nThe woman stops pacing, checks her phone's black screen,\nand I watch her hand the conductor a sealed envelope\ninstead of a ticket\u2014something she's whispered about\nbefore turning back toward the stairs.\n\nI stamp the manifest with a force that echoes.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 25,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000951",
+      "topic": "a piano left in an abandoned house",
+      "form": "imagist poem focused on concrete details",
+      "title": "The Steinway on Maple Street",
+      "poem": "The piano takes up half the parlor\u2014\nebony case, ivory keys yellowed\nlike old teeth. A Steinway, 1987,\naccording to the serial number\nscratched inside the lid.\n\nSomeone left a metronome on top,\nits pendulum frozen at 120 beats.\nThe bench still holds the indent\nof whoever sat there last.\n\nI run my thumb across middle C.\nThe sound that comes out is flat,\ndesperate, like a cry from underwater.\n\n\"You should take it,\" the realtor says,\nstanding in the doorway with her phone.\n\"The family won't come back for it.\"\n\nBut the movers want three thousand\njust to move it out. The humidity\nhas warped the soundboard.\n\nI sit at the bench anyway.\nThe pedals stick when I press them.\nMy fingers find a scale\u2014\neach note a small argument\nwith the house itself, with time,\nwith whatever hands learned\nthese keys and then forgot them.\n\nI close the lid gently,\nas if it were sleeping.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

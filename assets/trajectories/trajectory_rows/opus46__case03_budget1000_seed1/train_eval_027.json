@@ -1,0 +1,281 @@
+{
+  "run": "opus46__case03_budget1000_seed1",
+  "call_idx": 27,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000943",
+      "topic": "a barber sweeping hair after closing",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the Man Who Used to Sit in Chair Three",
+      "poem": "Dear Frank,\n\nTonight I swept your hair again\u2014\nthe silver still comes out in the same direction,\ncurling left like it always did, like you always complained it did.\nI gather it in piles the color of winter grass,\npush it toward the drain with the push broom's stiff bristles.\n\nThe shop smells like Barbicide and the ghost of Old Spice.\nYour chair is empty. Has been for three months now.\nI run my palm across the leather where your neck rested,\nstill warm somehow, though the heat's been off since five.\n\nI think about how I never told you\u2014\nhow each time you sat down, I was afraid\nI'd cut too close, that the clippers would slip\nand you'd bleed onto the white cape,\nand it would be my hands that did it.\n\nInstead I gave you the same careful fade,\nthe same part, for twenty-two years.\nYou never asked for anything different.\n\nTonight I'm writing to say:\nI kept the hair. All of it.\nIn a box behind the register, from every visit.\nIt still holds the shape of the cut,\nstill remembers being part of you,\nstill smells like the man who never once looked scared.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000124",
+      "topic": "a farmer listening to distant thunder",
+      "form": "prose poem with poetic compression",
+      "title": "Waiting for the Meridian",
+      "poem": "The farmer stands in his field of rotting soybeans, the stalks blackened where the drought cracked the earth into puzzle pieces, and listens to thunder roll across the county line\u2014that sound like furniture being dragged across a warehouse floor three miles away, then five, then ten. His Carhartt jacket, the brown one with the torn pocket where he keeps his John Deere cap, hangs on the fence post. He knows this thunder. He's heard it every August for forty years, that distant growl that never reaches him, that spends itself over the next county's corn while his own field stays clean and hard as concrete. The sound moves east, a truck engine downshifting on a grade he'll never see. He could drive toward it, follow the wet smell if it comes, but instead he bends to touch the soil\u2014it's warm still, despite the hour, and holds the shape of his finger like memory. The thunder fades to a whisper. By morning, the forecast will show rain stopped fifty miles short of his property line, just like always. Just like his life, he thinks, reaching for the cap he left behind.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000581",
+      "topic": "a bicycle chained to a tree for years",
+      "form": "elegy without overt sentimentality",
+      "title": "Rust Elegies",
+      "poem": "The Schwinn stays locked to the oak like a prayer\nno one came back to finish. Chain thick as a man's\nthumb, weathered to burnt orange, each link a small\ncasket. The seat long gone\u2014stolen or rotted to\nnothing\u2014leaving just the skeletal post, a spine\nwithout its cushion. Spokes catch leaves every autumn,\nhold them like offerings. The kickstand has rusted shut.\n\nBark has grown around the frame in places, the tree\nslowly swallowing what was meant to carry someone\nsomewhere. I wonder if the key still exists, turned\nin someone's junk drawer, still magnetic with purpose.\nThe tires have collapsed into flat geometry,\nrubber split open like dried fruit, exposing the wire\ninside\u2014a secret framework everything rides upon.\n\nWhat was locked away? From whom? The lock itself\nis a sermon on fear, a metal prayer that forgot\nto believe. Each rainfall feeds the oxidation,\neach season adds another layer of forgetting.\nThe chain will outlast the tree. Long after the oak\nfalls, some future person will find this bicycle\nwas never an escape route at all\u2014just a way\nto mark the place where someone finally stopped running.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000164",
+      "topic": "two strangers sharing an umbrella",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "The Umbrella Protocol",
+      "poem": "First the shoulder touching, tentative as a question mark,\nthen the careful negotiation of whose hand holds the wooden handle,\nthen the discovery that rain sounds different when you're half-sheltered,\nthen the realization that your shoes are getting wet anyway,\nthen the shifting closer because the umbrella is smaller than it looked,\nthen the smell of their shampoo\u2014something with coconut, drugstore brand,\nthen the way their elbow fits into the hollow of yours,\nthen the puddle you both step into because you weren't watching the ground,\nthen the laugh that surprises you both,\nthen the three blocks that stretch into five,\nthen the moment you realize you're walking slower than necessary,\nthen the corner store appearing too soon,\nthen the question of who goes which direction,\nthen the umbrella being offered back, handle-first,\nthen you taking it though you live six blocks away,\nthen watching them run into the downpour without hesitation,\nthen standing under nylon and aluminum, suddenly aware\nthat you have memorized nothing\u2014not their name,\nnot the color of their eyes behind the rain,\nnot even which direction they actually went\u2014\nonly that the umbrella is still warm where they held it,\nand the rain keeps falling, and you don't move,\nand this is called loneliness, but it doesn't feel lonely at all.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001046",
+      "topic": "a crane lifting glass above the city",
+      "form": "elegy without overt sentimentality",
+      "title": "The Crane at Meridian",
+      "poem": "The cable feeds through pulleys worn smooth as river stones,\na yellow mantis bending toward its own reflection.\nBelow, the city holds its breath\u2014or doesn't.\nA sheet of Corning Gorilla Glass, two inches thick,\ncatches the March sun and throws it back\nlike a playing card flicked across a table.\nThe operator's hands know this weight the way\na cellist knows the exact pressure\nbefore the string will snap.\nInch by inch, the glass rises past the fourteenth floor\nwhere someone stopped working to watch\u2014\na woman in a cardigan, coffee gone cold,\nseeing herself multiplied and shrinking\nin the rising transparency.\nThe crane doesn't think about what it carries.\nIt has lifted I-beams through December sleet,\ncopper pipes, the ribs of what will be a lobby.\nBut glass is different. Glass is only the idea\nof a wall, only the promise that you can see through\nwithout falling. The cable groans. The city below\ncontinues its small thefts\u2014a man pockets a transit card,\na child drops a toy, a marriage ends in a studio apartment\nseven blocks east. The glass keeps rising.\nWhen it reaches the roof, when the workers guide it\ninto its aluminum frame with rubber mallets,\nno one will remember that it was held\nby something not unlike prayer\u2014\njust the mathematics of tension and weight,\njust the cable that knows only to pull up,\nnever what it means to let go.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000822",
+      "topic": "a rooftop garden above traffic",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Roofkeeper's Confession",
+      "poem": "I tend this tar-paper kingdom like a man polishing\nhis father's coffin\u2014the tomatoes bleed red\ninto styrofoam cups, the basil stinks of mint-green\ndesperation, and below, the FDR Drive grinds its teeth\nin four-lane prayer. I come up here at dawn\nwhen the Honda Civics are still sleeping,\nwhen I can hear the soil wheeze between my fingers,\nwhen the city hasn't yet remembered how to roar.\nThese heirloom seeds were five dollars each\u2014\nI know their pedigree better than my own\u2014\nand I water them with collected rainwater\nlike I'm feeding birds that will never sing back.\nThe couples who pass through think this is healing,\nthink six square feet of earth absolves the concrete below,\nthat a single tomato tastes like forgiveness.\nThey don't know I planted this garden the week\nmy daughter stopped returning calls, that every\ngreen thing here is a letter I'll never send,\nthat the Interstate hum is the only voice\nthat answers anymore. Still I come back,\nstill I scrape the bird shit from the deck chairs,\nstill I pretend the pigeons are doves.\nThe garden wasn't for growing food.\nIt was for learning how to keep something alive\nwhile standing completely still.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000040",
+      "topic": "moss growing over a broken machine",
+      "form": "fragmentary modern lyric",
+      "title": "What the Moss Knows",
+      "poem": "The conveyor belt's rubber cracked like old skin.\nMoss arrives\u2014not as metaphor,\nbut as spores, as appetite, as the patient\ngeometry of green. It finds the seams\nwhere bolts rusted through, where\na Caterpillar engine seized mid-turn.\nThe moss doesn't mourn the machine.\nIt colonizes the cooling fins,\nsoft as the felt on a pool table,\nand the machine becomes a different thing\u2014\nnot ruin, not restoration, but\na third state: bristling, damp, humming\nwith what lives inside decay. A spider\nanchors her web between the flywheel\nand the housing. Somewhere a bearing\nstill wants to spin. The moss thickens\non the stamped-steel plate that reads\n*Made in Milwaukee, 1987*.\nThis is not healing. This is consumption\nwearing the face of tenderness.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000187",
+      "topic": "a phone booth in a desert town",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Booth on Fifth and Main",
+      "poem": "You stand in the shimmer like a glass jellyfish\nbeached on asphalt, your metal bones\nhot enough to brand a palm. Inside,\nthe smell of Marlboros and spilled Dr Pepper,\nthat particular staleness of breath\nrecycled through a thousand mouths\nasking for bail money, for one more chance,\nfor someone to pick up.\n\nYour cord is a snake that refuses to bite back.\nYour dial tone, a metronome for the desperate.\nYou collect quarters like a beggar collects\nthe small change of human urgency\u2014\nthe lawyer's wife calling her sister,\nthe kid telling his mother he's sleeping at Derek's,\nthe man who just drove out of town\nsaying he's sorry, he's sorry, he's sorry\ninto your curved receiver\nthat holds his voice like a hand\nholds water it cannot keep.\n\nEven now, when everyone carries\na glowing rectangle that fits a god inside,\nyou stand here transmuting loneliness\ninto something that costs ninety-five cents,\nyour red paint fading to rust,\nstill waiting to be the answer\nto someone's voice breaking at the other end\u2014\n\nthough nobody dials anymore,\nand you have become a monument\nto the time when distance required\nan act of faith, when you had to believe\nsomeone was listening on the other side.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000637",
+      "topic": "wild horses near a radio tower",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Monopole",
+      "poem": "You stand alone in sagebrush, galvanized steel\nhumming the frequency of distant voices,\na god made of girders and rust-bloom,\nyour red paint peeling like sunburned skin.\n\nThe wild horses circle you\u2014dust coating\ntheir withers, their eyes reflecting\nyour blinking red light at dusk,\nthe one that says *here, here, someone is here*.\n\nThey know you as the salt-lick knows the deer,\nthe way a lodestone knows iron filings.\nEach night your signal carries truck-stop prayers,\n911 calls from accidents on Route 40,\nthe last words of people dying in cars.\n\nThe mares bring their foals close,\nas if you were shelter, as if your hum\nmeant safety, as if the electromagnetic field\nwrapping your tower was a mother's warmth.\n\nThey drink from the puddle at your base\nwhere rain collects against the concrete pad,\ntheir reflections ghosting in water\nthat tastes like minerals and ozone.\n\nBut you are not what they think you are\u2014\nyou are the voice calling them away,\nthe signal that brings the biologists,\nthe helicopters, the fences, the names\non documents filed in offices\nwhere these horses will never stand.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000757",
+      "topic": "a tailor measuring a wedding suit",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Measuring Tape",
+      "poem": "Cloth snake in calloused fingers, worn yellow at the 36-inch mark\nwhere ten thousand grooms have stood trembling in their fathers' suits.\nThe tape speaks in whispers: 38 chest, 32 waist, the inseam\na confession measured twice because the first time\nthe man held his breath. You pull it taut\nagainst his shoulder blade, feeling the knot there,\nthe tension he'll carry into vows. The tape\nis honest work\u2014canvas-backed, numbered in red\nand black, smelling of sizing and decades of sweat.\nIt does not flatter. It finds the slight slope\nwhere he favors one side, the asymmetry\nno camera will catch but his new wife's hands will know\nin the dark. You've measured his father in this same tape,\nhis grandfather too, the numbers worn faint now,\na genealogy of anxious standing. The tape itself\nis a monument to what cannot be seen\u2014\nthe gap between what a man believes he is\nand what the cloth will make him appear to be.\nWhen you wrap it around his neck\nand he swallows hard, the tape does not judge.\nIt simply records. In three weeks he will wear\nthis suit for twenty minutes and shed it like skin.\nThe tape will go back in the drawer,\nwaiting for the next man who thinks his body\nneeds permission to be married.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000313",
+      "topic": "a museum guard at closing time",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "The Last Letter",
+      "poem": "Dear Sarah,\n\nI've locked the Renaissance wing again\u2014\nthe Caravaggio still wet-looking under halogen,\nstill bleeding shadow like it did five hundred years ago.\nYou would have stood there longer than the docent allows,\nyour thumbnail against your teeth the way it gets\nwhen something won't resolve itself in your chest.\n\nThe checklist says I must verify each room.\nRoom 7: marble busts with their empty sockets.\nRoom 9: the Dutch still-life where bread goes stale\nin perpetuity, where grapes will never wrinkle.\nI move through these galleries like a man\npushing a broom through rooms where nothing falls.\n\nThe security cameras blink their red eyes.\nThe air conditioning sighs the same exhale it sighs at noon.\n\nWhat I mean to tell you, what I've meant for months:\nI stand here after the gates close\nand the paintings don't change. The light\ndims to the same flat gray whether or not\nsomeone is watching. Whether or not someone comes back.\n\nThe insurance company pays me to see.\nThat's all it ever was\u2014to be the one\nwho stays when everyone leaves, who knows\nthe paintings are still here in the dark,\ndoing exactly what they'd do\nif no one had ever looked.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000489",
+      "topic": "a greenhouse in late autumn",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "November Glass",
+      "poem": "The aluminum frame sweats in afternoon cold,\neach pane a small mirror holding what it refuses:\nthe brown tomato vines still climbing their twine,\nthe basil gone gray at the edges like old skin.\nOutside, the maples are already bone-colored.\nInside, the heater ticks its metronome\u2014\non, off, on\u2014keeping the air at sixty-three degrees,\na temperature no season wants, a compromise\nthe plants accept like a marriage growing thin.\n\nThe soil in the clay pots has pulled away from the rim,\na hairline fracture of thirst and neglect.\nOne vine still flowers\u2014a single yellow bloom\nthat no bee will visit now, that opens and closes\nlike a mouth trying to speak in a language\nno one here remembers how to answer.\n\nI stand among the glass walls and realize\nI've been coming here to say goodbye\nin increments, the way the light shortens\nnot all at once but in minutes so small\nyou only notice them looking back.\nThe glass keeps nothing. It only shows\nthe dying repeated twice\u2014once inside,\nonce reflected in the cold November sky,\nwhich means the dying isn't happening at all,\njust light bending back on itself,\nmistaking its own image for a reason to stay.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001127",
+      "topic": "a tailor's chalk mark on dark wool",
+      "form": "short lyric poem",
+      "title": "The Tailor's Line",
+      "poem": "The chalk stub worn to nothing, held between\nher thumb and forefinger like a cigarette\nshe quit twenty years ago, traces a ghost\nacross charcoal gabardine. One stroke.\nThe fiber resists, then accepts\u2014a whisper\nof calcium carbonate settling into the weave,\nvisible only in certain light, only when\nyou know to look. She has marked ten thousand\ngarments this way. Ten thousand invisible\npaths for scissors to follow, for seams to hold\nwhat was scattered into singular form.\nThe mark will disappear completely\nthe moment the needle passes through,\nrubbed away by the presser's heat.\nNo evidence remains except the shape\nit temporarily gave to cloth\u2014\nthe body it promised but will never become.\nShe sets down the chalk stub in its tin.\nTomorrow her hands will find another,\ntrace another line that no one\nwill ever see on the finished coat,\nthe transformation already complete\nbefore anyone wore it, before anyone\ncould say: this was not always whole.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000375",
+      "topic": "a mountain road blocked by fog",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "Route 89 North",
+      "poem": "The fog rolls in like a recall notice,\nthick as the shop towels Dad kept stuffed\nin the Chevy's glove box. I can see\nmaybe thirty feet ahead\u2014the yellow line\nswallowed whole, the guardrail gone to gray.\nThe road I've driven since I was sixteen,\ncounting mailboxes, watching for the turnoff\nto Miller's orchard, now a stranger's hallway.\n\nMy hands grip tighter on the wheel.\nThe GPS voice keeps saying recalculate,\nrecalculate, as if the mountain cares\nabout algorithms, as if fog reads maps.\nA truck ahead becomes two red smudges,\nthen nothing. I ease off the gas,\nremembering how my mother died\non a clear day, head-on, driver's error.\n\nThe radio plays something about holding on.\nI think about turning back, but the fog\nbehind me is just as thick, just as white,\njust as honest about what it won't let me see.\nSo I keep going, one hand extended\ninto the nothing, the way all of us do\nwhen we realize the road we thought we knew\nwas never really there at all\u2014\n\njust a story we told ourselves about arrival.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000862",
+      "topic": "a passport photo booth in a train station",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Fluorescent Box",
+      "poem": "You're a confession booth made of metal and light,\nwhere strangers kneel on a stool bolted down,\ncurtain drawn like a priest's velvet ear.\nThe bulbs hum their electric rosary above,\nflattering no one, which is their honest mercy.\n\nI've seen you swallow a thousand small vanities\u2014\nthe woman who tucked her graying roots,\nthe boy who practiced his smile seven times,\nthe elderly man who straightened his tie\nas if he were meeting God, not a government form.\n\nYour mirror is brutal as a mother's truth.\nNo shadows to hide in, no angles that lie.\nJust the white wall behind, the red light,\nthe shutter's click: three frames in four seconds,\na trinity of evidence that we were here.\n\nI've watched people emerge looking gutted,\nstudying the negatives like crime scene photos,\nthen slip them into the manila envelope\nwith the resignation of a soldier sealing orders.\n\nBut you teach us something the world won't:\nthat we are acceptable exactly as we are\u2014\nnot enhanced, not artistic, not kind of okay.\nExactly. As. We. Are.\nAcceptable enough to cross a border.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 16,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000451",
+      "topic": "a clock that stopped during a storm",
+      "form": "free verse with crisp line breaks",
+      "title": "The Hour the Storm Took",
+      "poem": "The grandfather clock in my mother's hallway stopped at 3:47,\nits brass pendulum frozen mid-swing like a held breath.\nLightning had found the power line outside, split it open\u2014\nwe watched the surge travel through walls we thought were solid.\n\nThe clock's face wore its stopped time like a scar.\n3:47 became a fact, immovable as the hands that held it.\nWe kept walking past it for days, our own watches moving forward,\nour phones ticking ahead with their electric certainty,\nbut that clock remained honest in its paralysis.\n\nI'd wind it twice a month, listened for the chime,\nfelt the small resistance of the key in its wooden case.\nMy father bought it in 1982 from an estate sale in Rhinebeck\u2014\nhe told me once it had kept perfect time for sixty years before us.\n\nWhen the technician finally came, he replaced a burned-out capacitor,\nreset the time to what our phones said it should be.\nThe pendulum swung again. The chime resumed.\nEverything returned to normal, he said, as if normal were a place we'd been.\n\nBut I think about how the storm knew exactly when to strike,\nhow 3:47 was the only true time in the house,\nhow my mother still glances at it expecting the hands to move,\nand finds them moving, and feels disappointed.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 17,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000316",
+      "topic": "a shipwreck visible at low tide",
+      "form": "free verse with crisp line breaks",
+      "title": "The Wreck at Barnegat Shelf",
+      "poem": "The hull lies ribbed like a whale's picked skeleton,\nits wooden beams still lashed with corroded cable,\nbarnacles clustered thick as a plague of locusts.\nSalt has bleached the name away\u2014*Mary* or *Ruth*,\nsome woman's prayer turned to splinters.\n\nA child crouches at the waterline, fingers tracing\nthe pocket watch still jammed in the captain's quarters,\nstopped at 3:47, as if time itself went down with the keel.\nHer mother calls her back. The tide is turning.\n\nThese planks remember what we forget:\nhow the Atlantic swallowed forty-three men whole,\nhow their widows wore black serge until it faded to gray,\nhow insurance adjusters arrived with ledgers and indifference.\n\nNow it surfaces twice a day, free admission,\na tourist attraction you can touch, can photograph\nwith your phone's flash brightening the dark\nwhere someone's last breath bubbled into nothing.\n\nThe tour guide says the wreck has been here\none hundred and twenty years. By next decade,\nstorms will scatter it beyond recognition.\nEverything returns to the sea eventually.\n\nBut the child will remember this\u2014\nnot the ship, but the way her hand fit perfectly\ninto a hole the wood had worn,\nas if it had been waiting all along\nfor something small enough to hold.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 18,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000773",
+      "topic": "a ferry horn in dense fog",
+      "form": "meditative poem with a turn near the end",
+      "title": "Signal",
+      "poem": "The horn cuts through fog thick as wet wool,\na Subaru-sized blast that comes\nfrom nowhere, from everywhere at once\u2014\nthe ferry's voice calling to ships\nthat cannot see the bow, the wake,\nthe rusted cleats where rope frays.\n\nI stand on the deck in my Gore-Tex jacket,\nholding coffee that's gone the color of burnt cork,\nand feel the sound move through my sternum\nlike a hand pressing to check\nif anything's still alive there.\n\nThe fog absorbs it. Takes the horn's plea\nand wraps it in white, muffles it\nthe way a pillow smothers a scream\nno one else can hear. Still it calls again,\nmechanical, patient, a metronome\nkeeping time for a world that's stopped moving.\n\nThen silence. Just the throb of engines,\nthe creak of the hull finding its rhythm.\n\nI understand now: the fog isn't hiding us.\nWe're the ones inside the horn,\nsounding ourselves out into a darkness\nthat will never answer back.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 19,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000195",
+      "topic": "a phone booth in a desert town",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Last Rotary in Mojave",
+      "poem": "The booth stands red as a blood clot on the highway,\nits metal frame rusted to the color of old nickels.\nInside, someone carved initials with a car key\u2014\nJ.M. loves T.R., 1987\u2014and the plastic receiver\nstill smells like Marlboros and desperation.\n\nI feed quarters into the slot. They fall like dice.\nThe dial clicks back nine times for each number,\neach rotation a prayer, a hesitation, a small death.\nOn the third ring my mother picks up, says nothing,\nthen asks if I'm coming home.\n\nThe desert breathes against the booth's glass walls.\nA semi roars past, shaking the whole structure\nlike a fist around my ribs. Outside, the town\nis three gas stations and a closed diner.\nInside, I'm holding a handset connected to nowhere I want to be.\n\nShe's still there, breathing on the line.\nI realize I've been dead for three years\nand just now got the coins to tell her.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 20,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000594",
+      "topic": "a fisherman mending a net at dawn",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Net Work",
+      "poem": "The fisherman's hands know the language of knots\u2014\neach loop a word in the grammar of holding.\nHis needle, a sliver of bone, pulls monofilament\nthrough mesh worn thin as old skin, the kind\nthat splits at the knuckles. Dawn breaks grey\nover water that has taken its share: a piece\nof net here, a corner there, the slow theft\nof every cast. He splices, he braids, he ties\nthe figure-eight knot his father tied before him,\nthe same motion repeated until the hands remember\nwhat the mind forgot it knew. A gull lands\non the weathered gunwale, indifferent. The net\ngrows whole again under his working fingers,\neach repair a small forgiveness, each knot\na commitment to try the same waters tomorrow.\nBut look closer: what he mends is not the net\u2014\nit's the distance between what he lost and what returns,\nthe mathematics of taking and letting go,\nthe proof that nothing broken stays that way\nunless we choose to leave it so.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 21,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000047",
+      "topic": "the first snow in a noisy city",
+      "form": "short lyric poem",
+      "title": "The Silencer",
+      "poem": "First snow lands on the FedEx truck's hood,\non the bodega awning's aluminum edge,\non the pretzel cart where it hisses once, then dies.\nThe city's throat closes. Car horns flatten\ninto something almost soft. Even the jackhammer\ntwo blocks over sounds like a man tapping\na coffee cup against his teeth, thinking.\n\nFlakes accumulate on the traffic light's red,\non the homeless man's cardboard sign,\non the scaffolding that's been up since September.\nA Citi Bike left unchained wears\na white fur that makes it look almost loved.\nThe sirens come anyway\u2014they always do\u2014\nbut muffled now, like calling from another room.\n\nBy noon, the snow is already dirty,\npencil-gray and pocked with bus exhaust.\nThe city remembers itself. Car doors slam.\nSomeone yells into their phone about a deadline.\n\nBut for one hour, we all heard it:\nthe sound of the city sleeping.\nIt wasn't peace.\nIt was just New York learning how to be quiet,\nand realizing it had forgotten its own name.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 22,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000965",
+      "topic": "a supermarket aisle during a blackout",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Freezer Section at 9:47 PM",
+      "poem": "The fluorescent gods died all at once,\nleaving us in a warehouse of shadows.\nMy phone's flashlight finds the frozen peas,\neach bag a small green planet, sweating.\n\nA woman in a red coat kneels\nbefore the ice cream section, collecting\nwhat won't survive the dark\u2014Ben & Jerry's,\nH\u00e4agen-Dazs in their cardboard tombs.\n\nWe move like archaeologists\nthrough aisles of canned beans and cereal,\ntouching boxes we don't need,\nreading labels by phone light.\n\nA child asks his mother why the milk\nis still cold. She doesn't answer.\nThe backup generator hums\nin some hidden room we'll never see.\n\nBy the registers, a man in a Kroger vest\nstands with a clipboard, counting losses,\nand I understand: the electricity\nwas never really keeping anything alive\u2014\n\nwe were. We were the current\nall along, moving through these rows,\nour wanting the only force\nthat made the shelves glow.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 23,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001166",
+      "topic": "a pear tree beside a cemetery road",
+      "form": "elegy without overt sentimentality",
+      "title": "Bearing",
+      "poem": "The pear tree leans toward the cemetery road\nlike a woman who's forgotten why she turned to look.\nIts branches hold the weight of August\u2014\nfruit heavy as lead, russeted with age,\neach pear a small fist refusing to fall.\n\nThe asphalt runs black and straight past it,\ncars moving between the living and the dead,\nand the tree stays rooted where someone planted it,\ndecades ago, for reasons now underground.\nIts bark is scarred with the names of weather,\ndeep grooves that hold nothing, hold everything.\n\nI come here to watch the fruit darken,\nto see how a living thing continues beside\nwhat doesn't. The pears never rot on the branch\u2014\nthey just hang there, harder each season,\ntheir skin growing paper-thin, translucent,\nletting light through like old skin lets cold.\n\nOne falls. It doesn't bruise anymore.\nIt sits on the gravel, already returning.\n\nThe tree was never bearing witness.\nIt was just bearing.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 24,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000656",
+      "topic": "a choir practicing in an empty school",
+      "form": "elegy without overt sentimentality",
+      "title": "The Fluorescent Grief",
+      "poem": "Twenty voices in the cafeteria at 6 p.m.,\nunder lights that hum like a refrigerator keeping\nnothing fresh. They stand between lunch tables\nsticky with ancient Coca-Cola, singing Lauridsen\nabout loss\u2014their mouths opening and closing\nlike fish in a tank someone forgot to feed.\n\nThe director's baton catches the light,\na conductor's gesture toward windows\nthat show only the parking lot's dark.\nOne soprano cracks on the high note,\nthe one that always cracks, and nobody stops.\nThey've learned to sing through damage.\n\nThe acoustics here are terrible\u2014\nthe room swallows half their voices,\nreturns them wrong, like an echo\nthat's forgotten what it was supposed to sound like.\nStill they add layers: altos underneath,\ntenors threading through the middle distance.\n\nWhen they finish, the silence fills\nthe space their bodies occupied,\nand someone's water bottle catches\nagainst a chair leg. They gather their things.\nOutside, the buses have already left.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 25,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000046",
+      "topic": "the first snow in a noisy city",
+      "form": "free verse with crisp line breaks",
+      "title": "The City's Mute Button",
+      "poem": "The first flake lands on a delivery truck's chrome mirror\nand vanishes like a mistake no one witnessed.\nThen thousands more, each one a small erasure\u2014\nthe yellow cab's honk goes muffled,\nthe jackhammer's percussion softens to a whisper\nagainst the scaffolding's steel bones.\nA woman's heels click less sharply on concrete.\nEven the siren from the ambulance sounds\nlike it's calling from underwater.\n\nThe snow accumulates on the pretzel cart's metal umbrella,\non the gap between the subway grate and pavement,\nfilling in the city's mouth mid-sentence.\nA construction worker stands very still,\nwatching his own breath become visible for the first time all week,\nwatching the salt-stained sidewalk disappear\nunder something that asks nothing of him.\n\nThe traffic light blinks red, green, yellow\u2014\nstill commanding, still urgent,\nbut the snow doesn't obey.\nIt buries the crosswalk's white lines,\ncovers the gum stuck to benches,\nsmooths the broken things.\n\nBy evening, the city is almost unrecognizable to itself,\nalmost quiet enough to hear\nthat it was never the noise that made it alive\u2014\nonly that we needed noise\nto prove we were still here.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "run": "opus46__case02_budget1000_seed2",
+  "call_idx": 6,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001068",
+      "topic": "a taxidermy deer in a roadside diner",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Eight-Point Buck Above the Coffee Station",
+      "poem": "The deer's glass eyes catch neon Budweiser light,\nits neck mounted on fake oak, ears still alert\nto nothing. A trucker takes his seat below,\ndoesn't look up from his eggs. The buck was hit\non Route 9 in '94, stuffed by a man\nin Vermont who's probably dead now. Its fur\nhas dulled to the color of wet cardboard.\nSomeone taped a bumper sticker to the base\u2014\n*My Other Car Is a Kayak*\u2014peeling off.\n\nThe waitress refills coffee without glancing.\nShe's been working here since the buck arrived,\nknows its smell (like mothballs and old leather),\nknows how the taxidermist's wire shows through\none ear. The breakfast crowd doesn't wonder\nhow many miles those legs once covered,\nor if the animal felt fear. They wonder\nif the toast will be burnt again. Outside,\ntraffic moves past. The deer watches everyone.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000645",
+      "topic": "wild horses near a radio tower",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "Signal",
+      "poem": "The stallion didn't flinch when the tower hummed.\nHis mares had already learned\u2014\nthat frequency was just another thing\nthe desert grew, like creosote and stone.\n\nHe'd come back three summers running\nto this ridge, this grid of metal\nthat bled its invisible current into sage.\nThe younger colts spooked easy,\nbut the old ones knew: the tower wasn't fire.\n\nSome nights the red lights blinked\nand something in his chest responded,\na voltage that felt almost like belonging.\nWhen the storm came through in August,\nlightning split the air three miles east\u2014\nthe tower took it cleanly, grounded it,\nand the herd moved on unchanged.\n\nHe was already turning away,\nalready thinking of the dry wash\nwhere the water pooled and cooled,\nwhen a colt stumbled past the base cables\nand flinched at nothing\u2014just habit,\njust inherited fear of what made sounds\nyour bones could feel but never see.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000003",
+      "topic": "a train station after midnight",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "Platform 3",
+      "poem": "The fluorescent hum splits the dark like a knife.\nOne man sleeps on a bench, his shoe unlaced,\nthe sole worn through to canvas. Above him,\na digital board flicks numbers\u2014delays,\ncancellations, the small betrayals\nwe've learned to expect. A woman counts bills\ninto her purse, her lips moving without sound.\nThe vending machine glows sickly green.\nSomeone's left a newspaper open to yesterday's news,\nthe coffee ring brown as old blood on the corner.\nI watch a rat's tail disappear behind the schedule board.\nThe next train is 47 minutes away.\nThe clock doesn't move. Everything does.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000371",
+      "topic": "a mountain road blocked by fog",
+      "form": "elegy without overt sentimentality",
+      "title": "Detour",
+      "poem": "The road ends in a wall of nothing.\nNot clouds\u2014something thicker, older,\nthat swallows the mailbox first, then the pines,\nthen the guardrail we trusted.\n\nMy headlights reach exactly nowhere.\nThe pavement continues; I know this.\nSomewhere ahead, the peak still exists,\nthe far side still drops away.\n\nI've driven this route in August clarity,\nseen the whole valley flatten below,\nbut fog doesn't care what I've seen before.\nIt erases the difference between forward and stopped.\n\nA deer stands at the edge of the visible,\nabsolutely still, absolutely useless to me now.\nWe regard each other across the grey.\nThen it turns back into it, and I understand.\n\nThe car idles. The engine ticks.\nBehind me, brake lights appear and dissolve,\nsomeone else arriving at the same wall,\nthe same choice: wait or believe the map.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000916",
+      "topic": "a telescope pointed at a cloudy sky",
+      "form": "free verse with crisp line breaks",
+      "title": "Aperture",
+      "poem": "The lens gathers nothing\nbut the gray felt of clouds,\ntheir bellies pressing down\nlike a hand on water.\n\nHe doesn't lower it.\nThe scope's tube stays tilted,\npatient as a neck craned\ntoward a window in winter.\n\nSomewhere behind that wool,\nstars are doing their math\u2014\nindifferent, absolute, burning\nin equations he'll never solve.\n\nBut here: the clouds shift.\nA brightness blooms and dies.\nHe sees the light trying\nbefore it gets erased again.\n\nHis eye stays at the eyepiece.\nThe glass fogs with his breath.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000862",
+      "topic": "a passport photo booth in a train station",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Fluorescent Box at Platform 9",
+      "poem": "You humming shrine of documents,\nyour curtain the color of a bruise,\nyour stool hydraulic and indifferent.\nHow you've catalogued our worst selves\u2014\nthe sleep-drunk businessman at 6 a.m.,\nthe girl who flinched when the flash arrived\nlike a small emergency.\n\nYour mirror shows no mercy.\nThe bulbs ring your frame like interrogation,\nyet we keep coming back, feeding coins\ninto your slot, trusting you to make us\nofficial, moveable, real enough for borders.\n\nYou ask for nothing but our flattest faces,\nour eyes open and equidistant,\nyour red light a heartbeat counting down.\nFour shots in forty seconds.\nStrip of four identical strangers\ntumbling into envelopes, into wallets,\ninto the hands of customs officers\nwho will barely look.\n\nYou've watched us leave\na thousand times,\nyour curtain still swaying\nfrom the last person's exit,\nalready waiting for the next\nsmall, desperate face.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000430",
+      "topic": "a field where a house used to stand",
+      "form": "fragmentary modern lyric",
+      "title": "Foundation",
+      "poem": "The cellar hole still holds water.\nMosquitoes breed in what was the kitchen.\nA rusted hinge\u2014from where?\u2014\ncatches light like a coin someone dropped\nand never bothered to retrieve.\n\nThe fieldstone steps lead nowhere.\nGrass has memorized the floor plan:\ntaller here, where the hearth threw heat,\nsparse and thin where the hallway ran.\nOne brick, salmon-colored, sits alone.\n\nIn August the wild raspberries come back,\nthick as the family that left them.\nThey taste like neglect tastes\u2014\nsweet and impossible to hold onto.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001090",
+      "topic": "a wedding ring found in a swimming pool filter",
+      "form": "fragmentary modern lyric",
+      "title": "Debris",
+      "poem": "Gold caught in the mesh.\nNot fallen\u2014abandoned, maybe,\nor lost mid-cannonball.\n\nThe chlorine has done nothing\nto it. Still bright. Still\na circle.\n\nSomeone's finger grew\nthinner. Someone's hand\nlearned to make a fist\n\nwithout that weight.\nThe filter keeps\nsmall things: hair, dead skin,\n\na class ring from '94,\nbobby pins, the memory\nof being wanted.\n\nNow it spins in the dark\nwith the pump's breath,\nwaiting to be noticed.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000675",
+      "topic": "a city bus crossing a bridge at sunrise",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "6:47 AM, the Hawthorne Bridge",
+      "poem": "The Number Nine pulls up through dark,\nits hydraulics sighing like a man\nwho's worked the night shift, knows what's next:\nthe bridge, the water, the other side.\n\nInside, a nurse picks at her cuticles,\na kid with earbuds stares at nothing,\nan old woman counts her transfer passes\u2014\nthree left, maybe four if she's lucky.\n\nThe driver takes the on-ramp smooth,\nand suddenly the city drops away.\nThe Willamette runs coffee-black below,\nand the sky begins its slow apology,\nbleeding pink at the edges, real pink,\nnot the kind they sell you in a store.\n\nThe nurse looks up. The kid unplugs.\nEven the woman stops counting.\n\nFor thirty seconds, nobody's late.\nNobody's sick. Nobody's going anywhere\nexcept exactly where the bus takes them,\nover water, toward the thing that burns.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001089",
+      "topic": "a wedding ring found in a swimming pool filter",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Caught",
+      "poem": "The filter basket held it\u2014\na gold band, still turning\nwith the weight of chlorine water,\nas if someone had just\nslipped it off mid-lap.\n\nNo inscription visible\nbeneath the clouded stone.\nThe pool guy fished it out\nwith a net meant for leaves,\nlet it sit in his palm\nlike evidence.\n\nFor three days it stayed\non the office desk,\nunclaimed. Someone's vow\nspiraling the drain,\nor maybe just loose\u2014\nthe kind of thing\nthat happens when you're trying\nto remember how to be\nin your own body again.\n\nHe left it by the gate\nin a sandwich bag,\nweight against nothing,\nwaiting for someone to notice\nwhat they'd already\nlet go.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

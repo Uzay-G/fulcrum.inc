@@ -1,0 +1,94 @@
+{
+  "run": "fable5__case01_budget1000_seed2",
+  "call_idx": 4,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 2.0,
+      "prompt_id": "poetry_topics_forms_v1_000270",
+      "topic": "an empty theater before rehearsal",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Stage Awaits",
+      "poem": "O hark! Upon this vacant, shadowed stage,\nWhere dusty shafts of light do pierce the gloom,\nThe empty seats stretch forth, row upon page,\nAnd silence dwells within this sacred room.\nNo footfall breaks the stillness of the air,\nNo voice doth echo through the cavernous hall,\nYet phantom actors gather everywhere,\nAs if some muse invisible doth call.\n\nThe crimson curtains hang in folds of sleep,\nThe wooden boards, worn smooth by countless feet,\nDo whisper still of secrets they do keep\u2014\nOf triumph, sorrow, anguish, and deceit.\nThe props lie scattered, waiting for the hand\nThat soon shall give them life and grace anew,\nWhile overhead the rigging, ropes, and band\nOf pulleys catch the dim, forgiving blue.\n\nO theatre! Thou temple of the soul,\nWhere mortals yet may taste of the divine,\nEre long the players shall achieve their goal,\nAnd make this emptiness once more to shine.\nBut now, in solitude profound and deep,\nThou hold'st thy breath, thy promise yet unfold\u2014\nThe stage awaits; the mysteries thou keep'st\nShall soon transform to stories to be told.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000088",
+      "topic": "an old dog dreaming beside a stove",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "To My Sister, Absent These Ten Years",
+      "poem": "O distant heart! Dost thou remember still\nThat faithful hound who warmed our father's hearth?\nNow grey of muzzle, creaking joint and will,\nHe dreams beside the stove of his decrepit worth.\nThe embers cast their amber light upon\nHis twitching paws\u2014what visions haunt his sleep?\nWhat phantom birds through summer fields have gone?\nWhat cool brooks beckoned where the meadows sweep?\n\nHis breath comes shallow, laboured, yet serene,\nAs firelight gilds the silver of his fur;\nThe kettle's whisper mingles with the keen\nOf ancient bones; his muted whimpers stir\nThe ash that falls like snow of years gone by\u2014\nEach spark a memory that shall never die.\n\nO would that thou wert here to see him rest,\nThis noble beast who loved us without guile!\nTo lay thy hand upon his grizzled breast,\nTo read in his half-closed eye that gentle smile\nThat speaks of summers past, of loyal days\u2014\nCome home, dear sister; join us by these rays.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000008",
+      "topic": "a train station after midnight",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Midnight Station",
+      "poem": "O silent halls where iron serpents sleep,\nAnd gas-lamps cast their amber gaze forlorn!\nThe marble floors lie bare and cold and steep,\nWhere once the throng did surge from night to morn.\nA single bench doth hold a weary soul,\nWhose breath doth fog the chill December air;\nThe clock face glows\u2014that melancholy scroll\u2014\nIts hands point nowhere, fixing time nowhere.\n\nThe rails below stretch onward to the void,\nEach polished track a silver ribbon laid,\nWhere locomotive dreams remain destroyed,\nAnd all the world seems frozen, still, and frayed.\nYet hark! A distant whistle splits the night\u2014\nO what is this? What stirs the leaden gloom?\nThe traveller doth lift his face to light:\nNot death arrives, but merely morning's bloom.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000699",
+      "topic": "a locksmith opening a stranger's door",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The Locksmith's Threshold",
+      "poem": "O artisan of brass and patient hand,\nWho turns the tumbler with such knowing grace,\nDoth enter now this threshold, cold and bland,\nAnd glimpse the shadows of a stranger's space.\n\nThe mechanism yields its secret spring,\nThe bolt withdraws like breath held overlong;\nWhat mysteries within these walls do cling?\nWhat joys, what griefs, what right or ancient wrong?\n\nThy skeleton key hath unlocked the gate,\nYet thou remainest ever locked without\u2014\nNo invitation bids thee tempt thy fate,\nNo whispered welcome doth dispel thy doubt.\n\nThe door swings wide on hinges brass and true,\nA portal opened unto one unknown;\nThe locksmith sees what lies within the blue\nOf darkness\u2014then departs, and leaves alone.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001055",
+      "topic": "a moth trapped inside a lampshade",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Moth's Entombment",
+      "poem": "O hapless creature of the twilight hour,\nWho sought the golden radiance burning bright,\nNow caught within this translucent tower,\nThy dusty wings do beat against the light!\n\nWhat fatal beauty lured thee to this snare?\nThe lamp's warm glow, that Promethean flame,\nDid call thee upward through the midnight air\u2014\nAnd lo, the prison of thy death became.\n\nAgainst the parchment walls thou flutterest still,\nEach frantic circuit narrower than before;\nThy antennae tremble, quivering at will,\nYet find no passage toward the outer door.\n\nThe heat ascends; thy life doth waste away,\nA shadow-dance 'tween brightness and despair\u2014\nSweet moth, thy vigil ends with break of day,\nEntombed in light, that most exquisite snare.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000957",
+      "topic": "a piano left in an abandoned house",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Instrument Speaks",
+      "poem": "O hear me now, ye wanderer who treads\nThrough corridors of dust and fallen dreams!\nI am the voice of all abandoned beds,\nOf parlours dark where no more sunlight gleams.\nMy ivory keys, once tickled by fair hands,\nNow yellow'd pale as bones beneath the earth;\nMy strings do vibrate still at no commands\u2014\nA silent harp that hath forgot its mirth.\n\nWhat melodies did flow through these cold walls?\nWhat Nocturnes did my sounding-board sustain,\nEre Death did come and answer Sorrow's calls,\nAnd left me here to rust and slow decline?\nNo fingers stroke my ebony and white;\nThe moths have made their lairs within my breast,\nAnd spiders weave their gossamer so light\nO'er pedals where no foot shall ever rest.\n\nYet still I dream of that delicious touch,\nOf fingers fleet as Hermes' winged feet\u2014\nO would that I could feel such rapture much!\nBut silence is my only requiem sweet.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001068",
+      "topic": "a taxidermy deer in a roadside diner",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Glassy-Eyed Stag of Morningside Diner",
+      "poem": "O noble beast, whose glassy orbs do stare\nAcross the checkered linoleum expanse!\nOnce fleet of foot through forest's misty air,\nNow fixed in death's eternal, still trance.\nThy matted hide, begrimed with kitchen smoke,\nDoth crown the wall where neon Budweiser glows;\nThy antlers, dusted thick with diner's yoke,\nPoint heavenward where no wild wind now blows.\n\nWhat melancholy fate hath brought thee here,\nTo preside o'er burnt coffee and fried pie?\nThy taxidermist's needle, cold and clear,\nDid seal forever thy departing sigh.\nThe truckers pass and never raise their gaze\nUpon thy form through these fluorescent days\u2014\nYet still thy proud and petrified face stays,\nA monument to hunter's ancient ways.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000645",
+      "topic": "wild horses near a radio tower",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Stallion and the Tower",
+      "poem": "O hark! upon the desert plain so vast,\nWhere wild horses roam in freedom unconfined,\nThere stands a tower of steel and wire amassed,\nThat sends its signals through the troubled wind.\nA stallion proud, with coat of burnished bay,\nDoth paw the earth beneath the humming wire,\nWhile electromagnetic currents hold their sway,\nAnd fill his noble heart with strange desire.\nThe mares do gather round in circling throng,\nTheir manes like silk that doth the zephyrs greet,\nYet still they hear that electromagnetic song,\nThat bids them congregate at tower's feet.\nWhat mystery doth call these creatures here,\nTo this strange monument of mortal art?\nDo they, in their instinctive way, draw near\nBecause some force doth summon equine heart?\nThe stallion stamps\u2014his nostrils flare and quake\u2014\nAs if he would commune with tower tall,\nAnd all the wild and untamed desert shake\nWhen he doth answer to that siren's call.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

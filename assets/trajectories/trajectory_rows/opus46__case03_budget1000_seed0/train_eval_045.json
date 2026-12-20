@@ -1,0 +1,226 @@
+{
+  "run": "opus46__case03_budget1000_seed0",
+  "call_idx": 45,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000672",
+      "topic": "a city bus crossing a bridge at sunrise",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Driver's First Run",
+      "poem": "I've crossed this bridge ten thousand times or more,\nAnd still the sunrise catches in my throat.\nThe diesel engine groans, the gears all roar,\nAs if this bus were barely kept afloat.\n\nThe city's still asleep on either side\u2014\nThe warehouses, the parking lots, the streets\nWhere nothing moves but us, this metal pride,\nAnd one old woman nodding in her seat.\n\nShe rides at dawn because her knees won't wait\nFor crowded cars and rushing flesh at noon.\nI know her stop, her corner, and her gait;\nI've memorized the color of her shoon.\n\nThe bridge is gold now, burning at the edge,\nAnd I can feel the river far below.\nI grip the wheel like I'm upon a ledge,\nThough I have driven here a thousand times or so.\n\nBut something breaks this morning\u2014can't say what\u2014\nSome knowledge that I'll cross this bridge until\nThe day they find me here, the engine shut,\nStill facing forward, climbing toward the hill.\n\nThe woman shifts. She's awake. She knows\nThat I have slowed down here without a cause.\nI press the pedal. Off the bridge we go.\nShe settles back. No one here needs applause.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000913",
+      "topic": "a motel swimming pool in winter",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the One Who Left Before the Season Turned",
+      "poem": "Dear\u2014I don't know what to call you now.\nI passed the Westward Inn this afternoon.\nThe pool was drained. November's bitter brow\nhad turned the shallow end to cracked cocoon.\n\nA child's blue shovel lay beside the gate,\nhalf-buried in the leaves that no one raked.\nI thought of how we floated there, too late,\nin August when we still believed we'd make it.\n\nThe filter house is locked. The office dark.\nThe numbers on each door are peeling gold.\nI could have stayed there watching till the dark,\nbut winter wants its emptiness, its cold.\n\nSo here's the truth you didn't want to hear:\nSome things aren't meant to hold us through the year.\nThe pool will fill with snow. The pipes will break.\nAnd I'll drive past again for memory's sake.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000962",
+      "topic": "a supermarket aisle during a blackout",
+      "form": "short lyric poem",
+      "title": "Power Failure",
+      "poem": "The freezer door swings open to the dark,\nand milk breathes out its cold like someone's last.\nA woman stands before the dairy shelf\nand does not move. The darkness is so stark\n\nit makes the ordinary seem profound\u2014\nthese bottles lined in rows she cannot see,\nthese choices she will never get to make.\nA child asks why the lights have all gone down.\n\nShe tells him: \"Even stores go to sleep.\"\nHe takes her hand. They walk toward the door\nwhere daylight streams in from the parking lot,\nand she forgets what she came here to keep.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000768",
+      "topic": "a ferry horn in dense fog",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Ferry's Warning",
+      "poem": "The horn cuts through the fog like something born\nFrom underneath the water, thick and low,\nA sound that knows exactly what will grow\nIn gray between the docks at early morn.\n\nI stand here watching nothing, safe from harm,\nWhile somewhere in that soup of salt and cold\nA captain reads his instruments of old\nAnd keeps his vessel steady, sure, and calm.\n\nThe second blast arrives before the first\nHas finished with its echo through the mist\u2014\nA conversation with what can't be missed,\nA thirst that only fog could ever burst.\n\nI think of all the people on that boat\nWho trust the horn more than they trust the light,\nWho know that in this blindness, in this white,\nThe sound alone will keep them all afloat.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000867",
+      "topic": "a passport photo booth in a train station",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Booth Attendant Speaks",
+      "poem": "I've watched ten thousand faces come and go,\nEach one convinced they're somebody of note.\nThey sit and frown and try their best to show\nThe version of themselves that won't provoke.\n\nThe mother smooths her daughter's tangled hair,\nThe businessman adjusts his tired tie,\nThe refugee sits motionless in there,\nOne hand pressed flat against her thigh.\n\nThey think the camera captures who they are\u2014\nSome essential truth that border guards will read.\nBut all I see is fear, a trembling scar,\nThe person they become when they most need\n\nTo be believable, to pass, to go,\nTo leave behind what they can't fix at home.\nI take the flash. They never seem to know\nThat what they're really buying is a tomb\u2014\n\nA little box to hold them as they were,\nBefore the plane lifts up and changes them.\nI seal it in the envelope and blur\nThe edge between the real and the condemn.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000376",
+      "topic": "bees inside a ruined chapel",
+      "form": "free verse with crisp line breaks",
+      "title": "The Hive in the Chancel",
+      "poem": "The bees have moved into the broken roof\nwhere light comes down in shafts of dust and prayer.\nThey build their combs along the altar rail,\ngolden hexagons where hymn books fell.\n\nThe queen moves through the nave like she has always\nowned this place\u2014the stone, the scattered pews,\nthe window where a saint's blue eye still watches\nas ten thousand workers seal the cracks with wax.\n\nA man comes with a smoker and a veil.\nHe kneels. He does not take them. In the end\nhe sits back on his heels and lets them have\nthe chapel, lets them have what God left empty.\n\nThe honey pools in fonts. It tastes like light,\nlike every flower that grew up through the floor\nwhere nothing else would grow. The bees know something\nwe forgot: that ruin is just a room\n\nthat's finally open to the sky, that death\nis how you make room for a thousand lives,\nthat sweetness comes from what we leave behind,\nfrom rooms we stop defending, stop pretending matter.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000323",
+      "topic": "a shipwreck visible at low tide",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Wreck at Low Tide",
+      "poem": "The barnacles have claimed what rust began,\nA hull that breaks the surface like a jaw.\nThe children kick at timbers, dark and wan,\nAnd gather nails like evidence of law.\n\nThe deck lies open to the salted air,\nThe captain's quarters swallowing the light.\nWhat cargo sank, what prayers were spoken there,\nThe mud keeps close and will not yield to sight.\n\nMy daughter asks how long a ship can die\u2014\nIf this is death or only falling slow.\nI tell her what the old men tell: the why\nStays hidden till the tide comes in below.\n\nBut as I watch her small hands touch the wood,\nI feel the water rising at my feet,\nAnd know what I would never say aloud:\nWe're all just wrecks that time will leave complete.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000572",
+      "topic": "a bicycle chained to a tree for years",
+      "form": "short lyric poem",
+      "title": "The Bicycle",
+      "poem": "The chain has fused the frame unto the oak,\nA geometry of rust and bark grown thick.\nThe tires have collapsed to rubber joke,\nThe seat split open where the rain falls quick.\n\nA child's small hands once gripped those handles tight\u2014\nI see the scratches where her father's knife\nCarved initials. Now the spokes catch light\nLike broken teeth, her monument to strife.\n\nThe pedals point in opposite directions,\nOne up, one down, as if mid-stride she froze.\nThe tree has learned to love its strange affection,\nHas wrapped itself around it as it grows.\n\nSometimes the wind still rings the rusted bell,\nA sound that no one answers anymore.\nI think of how a thing we loved so well\nBecomes the thing we're always walking for.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000963",
+      "topic": "a supermarket aisle during a blackout",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Aisle at Dusk",
+      "poem": "The freezer light went out at half past five,\nand we stood blinking in the dark like fools,\nour carts still full of things we meant to buy\u2014\nthe ice cream softening, the frozen peas.\n\nA woman struck a match to read the price\nof something in her hand she couldn't name.\nThe bread aisle smelled of yeast and slow decay.\nSomeone's child cried three aisles over, thin.\n\nWe didn't leave. We wandered, shelf to shelf,\ntouching the cans as if they might go warm,\nselecting things by feel the way our grandmothers\nmust have selected eggs before the grid.\n\nA man beside the dairy case stood still\nand wept. I thought at first the darkness moved him.\nBut then he laughed\u2014a sound like breaking glass\u2014\nand said the power's been out six months at home.\n\nHe left his cart and walked toward the exit doors\nthat wouldn't open. Stood there anyway,\nas if the dark outside might be less dark,\nor darker in a way that made more sense.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000698",
+      "topic": "a locksmith opening a stranger's door",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Locksmith's Meditation",
+      "poem": "I fit the pick and feel the tumbler give,\nThat small click nobody else will hear\u2014\nA language spoken only by the live\nAnd dead who left their secrets locked in here.\n\nI do not ask what brought them to this pass,\nThe eviction notice, or the angry spouse,\nThe key lost thirty years ago in grass,\nThe child locked out, crying from the house.\n\nI work by touch, the way a blind man reads,\nEach pin a word I translate as I go.\nMy hands remember what the metal pleads:\nThat every lock knows something I should know.\n\nThe door swings open to a room of dust.\nI leave no mark, no scar, no evidence.\nThey pay me well because they have to trust\nThat I see nothing, keep my competence.\n\nBut standing in that threshold, I confess\u2014\nI've opened fifty doors this very week,\nAnd every one contained a life's distress,\nA ordinary anguish, small and meek.\n\nI lock my own door differently since then.\nNot tighter. Just with full awareness of\nHow thin the barrier is between the den\nOf safety and the world I let me of.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000211",
+      "topic": "a cracked teacup on a windowsill",
+      "form": "free verse with crisp line breaks",
+      "title": "The Teacup",
+      "poem": "A hairline fracture runs from rim to base\nThe way a fault line splits the earth in two,\nAnd morning light comes through the china white\nAs if the cup were learning how to break.\n\nI set it there\u2014not broken, just cracked\u2014\nThe way some people live with what won't mend.\nA spider's web of silver catches dust;\nThe tea stains darken where the glaze has split.\n\nThe saucer holds it still. The window stays\nOpen to weather, to the neighbor's yard,\nTo everything that doesn't need a cup\nTo know its purpose or its final form.\n\nI almost threw it out. I did not throw.\nSome things refuse the mercy of the trash\u2014\nThey sit in light and let the light come through\nAnd teach us something about staying whole.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000042",
+      "topic": "moss growing over a broken machine",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Thresher Speaks",
+      "poem": "I broke down here in '63, mid-August,\nWith half the north field still to cut and bind.\nMy bearings seized. My operator's disgust\nWas nothing to what I had in mind.\n\nThey left me where I fell, beneath the oak.\nAt first the rust came quick as anything\u2014\nThe rain would find each gap, each fractured spoke,\nAnd winter's freeze would make the metal sing.\n\nBut moss came slow, so gradual I missed it.\nA fuzz of green, like mold on forgotten bread,\nSoft as the hand of someone who had kissed it,\nClaiming me gentle for the growing dead.\n\nNow I'm a sculpture in this overgrown place,\nMy teeth still sharp beneath the velvet face.\nAnd sometimes when the rain falls hard, I feel\nThe weight of what I was, the burnished steel,\n\nRemembering the chaff and noise and speed,\nAnd wondering if broken things don't bleed\nBut quietly, like moss does, slow and deep,\nInto a peace that looks a lot like sleep.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000044",
+      "topic": "moss growing over a broken machine",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What the Moss Knows",
+      "poem": "The conveyor belt stopped in '03,\nand moss began its patient work.\nFirst the rubber cracked\u2014just hairline splits\nwhere moisture pooled and spores could work.\n\nThe bolts grew soft with creeping green,\nthe gears that once could bite and turn\nnow furred like something newly born,\nwhile rust bloomed orange underneath.\n\nThe motor housing filled with leaves,\nthe copper wiring turned to lace,\nsmall stones collected in the pan,\nand still the moss kept up its pace.\n\nI came to salvage what I could\u2014\nthe parts worth selling, worth the haul\u2014\nbut found my hands just standing still\nabove the green that covered all.\n\nBecause it looked like something healed,\nlike time had finally gotten soft,\nlike all the breaking-down we fear\nwas just the moss's way aloft.\n\nI left it there. I left it whole.\nSome things refuse to move again.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000020",
+      "topic": "a childhood kitchen remembered years later",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Linoleum",
+      "poem": "The kitchen floor was black and white in squares,\nAnd I would walk the white ones, never black\u2014\nA superstition nobody declared,\nBut Mother knew. She never called me back.\n\nThe icebox hummed its one exhausted song.\nWe'd prop the door and watch the cold fog rise.\nShe'd reach past me for butter wrapped in cloth,\nHer forearm briefly blocking out my eyes.\n\nThat kitchen smelled of onions being fried,\nOf bread that cooled upon the wooden board.\nI sat and watched her hands know what to do\nWithout her asking them, or thanking God.\n\nThe linoleum's worn through at the sink\u2014\nI see it now when I go back to visit.\nThe pattern's almost gone. She's gone as well.\nI step on black and white squares now. What is it\n\nThat makes a man, at fifty, want to play\nThat child's old game, and find it's not the same?\nThe magic left the moment I stopped believing\nThat stepping on the black squares bore a name.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_001064",
+      "topic": "a moth trapped inside a lampshade",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "The Moth's Ladder",
+      "poem": "The wings against the pleated cloth, the dust\nThat falls like snow on lampbulb's heated crown,\nThe circling that begins in simple lust\nAnd ends in something closer to the noun\nFor being trapped\u2014the soft, repeated thud,\nThe frantic geometry of flight gone wrong,\nThe heat that singes fur to ash and mud,\nThe silence that's the opposite of song,\nThe way the shade becomes a paper hell,\nThe bulb that burns but offers no escape,\nThe body's knowledge it can never tell\nThe mind the truth about its chosen shape,\nThe final rest upon the cooling wire,\nThe ash that was ambition, was desire.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 16,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_001188",
+      "topic": "a library book returned with sand in its pages",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Beach Reader",
+      "poem": "A woman at the desk looked down and saw\nThe grains between the pages, bronze and fine,\nAs if the book had spent a summer's law\nIn someone's beach bag, spine against the brine.\n\nShe opened to the middle\u2014there it lay,\nA whole small world pressed thin between the words,\nA shell fragment, some kelp gone brown and gray,\nThe salt-stiff bookmark\u2014someone's favorite birds.\n\nThe due date stamp showed three weeks overdue.\nThe late fee modest. But she thought about\nThe person walking home through morning dew,\nThe book still damp, still trailing salt about.\n\nHad they regret it? Had they sat and read\nBeneath an umbrella while the children played,\nAnd only when they packed did fear have bred\u2014\nThe library fine, the book betrayed?\n\nShe stamped it in, returned it to the shelf.\nThe sand fell out and scattered on the floor.\nShe thought: we damage everything ourself,\nThen bring it back and hope to even score.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 17,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000159",
+      "topic": "two strangers sharing an umbrella",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The Umbrella",
+      "poem": "We stood beneath the awning of the bank,\nTwo strangers watching rain come down in sheets.\nThe downpour drummed against the metal plank\nWhere businessmen had worn away their cleats.\n\n\"You going far?\" she asked. I shook my head.\n\"Just two blocks over to the hardware store.\"\nShe opened up her umbrella, black and red,\nAnd gestured that I take the drier door.\n\nWe walked in step, though neither one knew why\u2014\nThe store was closer than her own route home.\nI felt the silk brush cold against my eye\nAnd wondered if she'd rather walk alone.\n\nAt my corner I thanked her and stepped free.\nShe nodded, didn't smile. The rain fell hard.\nI watched her disappear toward Fifth and Lee,\nThat red-and-black dome floating past the yard.\n\nThree years have passed. I bought an umbrella too\u2014\nThe same one, same design, same maker's mark.\nSometimes I catch a glimpse of black and red\nAnd look for her in someone else's dark.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 18,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_000118",
+      "topic": "rain on a hospital window",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the One Who Won't Come",
+      "poem": "Dear Tom, the rain keeps time against this pane\nlike someone tapping out morse code all night,\nand I can't tell if it's a call or plain\npercussion of the world's indifferent might.\n\nThey've moved me to the corner room because\nI asked. I thought that I might see the street,\nbut all I see is weather and its laws\u2014\nthe gutters overflow, the drops repeat.\n\nI'm thinking how you always hated rain,\nhow you would pace and curse the wasted days,\nwhile I sat still and let it fill my brain\nwith something close to what they call repose.\n\nThe nurse just came to check the machines here.\nShe didn't ask me why I'm watching glass\ninstead of resting. She's learned not to steer\nthese conversations. Better just to pass.\n\nThe rain is slowing now. There's a small break.\nI see a man run underneath the eaves.\nI wonder if he runs toward or away,\nor if such things still matter. Now he leaves.\n\nThe window's fogging where my breath has pressed.\nI'm writing letters you will never read.\nThe rain returns. I think this may be best\u2014\na sound that asks for nothing that I need.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 19,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000356",
+      "topic": "neon reflected in puddles",
+      "form": "elegy without overt sentimentality",
+      "title": "After the Bar Closes",
+      "poem": "The neon bleeds into the April rain,\nA pink that has no name in nature's book,\nAnd in the puddle by the window pane\nI see what I have nowhere else to look\u2014\n\nThe sign that says we're open, though we're not,\nReflected upside down in standing water,\nThe way a life inverts when it has caught\nBetween two surfaces, between what oughta\n\nAnd what is. I have stood in neon light\nFor thirty years and thought I understood\nThe difference between darkness and the bright.\nTonight I see I never really could.\n\nThe letters melt like wax into the wet.\nThe puddle swallows pink and holds it fast.\nTomorrow's rain will take what's left, and yet\nSome brightness lingers in the soggy grass.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 20,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000661",
+      "topic": "a city bus crossing a bridge at sunrise",
+      "form": "free verse with crisp line breaks",
+      "title": "The Bridge Route",
+      "poem": "The bus lurches across the span at dawn,\nits diesel engine clearing its throat.\nA woman grips the cold aluminum pole\u2014\nher other hand holds coffee that won't spill.\nThe river below is still the color of old pennies.\n\nSomewhere a child's forehead presses the window.\nThe city behind them hasn't woken yet,\nbut ahead, the first light finds the glass towers,\nturns them gold for exactly three minutes.\nThe driver knows this. He's seen it six thousand times.\n\nA man in the back seat reads yesterday's news.\nThe bus hits a pothole. Coffee sloshes anyway.\nThe woman doesn't swear. She never does.\nShe wipes her hand on her work pants,\nsteady as the bridge is steady under them,\n\ncarrying thirty souls across the water\nwho will never know each other,\nwho will never meet again in this exact formation,\nsuspended between night and whatever comes next\u2014\nthe ordinary miracle nobody watches for.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

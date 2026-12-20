@@ -1,0 +1,182 @@
+{
+  "run": "fable5__case01_budget1000_seed1",
+  "call_idx": 12,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000485",
+      "topic": "a greenhouse in late autumn",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Heated Glass",
+      "poem": "The panes sweat condensation in the chill,\nWhile outside, maples drop their copper weight.\nInside, the tomatoes climb their wooden sill,\nStill ripening though the world grows desolate.\n\nThe gardener kneels in steam, her fingers dark\nWith soil, adjusting pipes that hiss and turn.\nShe prunes away the green shoots; one small spark\nOf frost outside, and tender things will burn.\n\nThe heater ticks. A spider's silver thread\nCatches the moisture, beaded like a chain.\nShe straightens up and marks the dying dead\u2014\nThe basil gone, the roses past their reign.\n\nYet here, beneath the glass, tomatoes glow\nLike lanterns in a garden turned to snow.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000344",
+      "topic": "a grandmother's sewing drawer",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "The Drawer",
+      "poem": "Thread in copper, thread in black,\nNeedles bent from years of tack,\nThimbles dimpled, worn to shine,\nBobbins empty, bobbins fine.\n\nButtons harvested from coats,\nFasteners from old wool notes,\nScissors rusted at the hinge,\nSeams that frayed along the cringe.\n\nElastic stripped of all its give,\nZippers where the teeth don't live,\nPatches squared in faded plaid,\nMending scraps of good and bad.\n\nPins that pricked her fingertips,\nMeasuring tapes with faded strips,\nHer thimble still upon the shelf,\nThe needle bent into herself.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000745",
+      "topic": "a scarecrow after harvest",
+      "form": "fragmentary modern lyric",
+      "title": "The Scarecrow Speaks His Latitude",
+      "poem": "The straw beneath my burlap face has slumped.\nNovember rain has darkened what I wore\u2014\na work shirt, chambray, stiffened and unstumped,\nwhose buttons catch no light as once before.\n\nThe crows have gone. The fields are bare. I stand\nwhere August seemed eternal, green, and full.\nMy wooden cross-piece arms, out-flung and manned\nwith nothing now but wind, grow beautiful\n\nin their abandonment. The twine unravels\nat my collar. Straw erupts like seed.\nI cannot move, though all the season travels\nthrough me\u2014I am what nothing has to need.\n\nThe farmer did not come. The harvest passed.\nI fill with weather. I become the grass.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000793",
+      "topic": "a single shoe beside a canal",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the One Who Crossed",
+      "poem": "Dear absent friend, I found your shoe today\nBeside the canal where the willows lean,\nIts leather cracked from sun and salt-worn spray,\nThe sole worn thin where your heel had been.\n\nI did not touch it, though the impulse came\nTo lift it up and hold it to the light,\nAs if some answer waited in its frame,\nSome word you left before you took your flight.\n\nThe water moved in currents dark and slow;\nA barge passed by with rust along its side.\nYour shoe remained exactly as the flow\nHad left it, patient with the turning tide.\n\nI wonder if you meant to leave it there,\nA sign, a farewell, or mere accident\u2014\nOne solitary thing beyond compare,\nThe only proof of where you came and went.\n\nTonight I'll leave it where the herons wade,\nA gift returned to elements and time,\nAnd know that some departures are not made\nTo be explained, or answered, or in rhyme.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000465",
+      "topic": "a clock that stopped during a storm",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Hour the Storm Took",
+      "poem": "The grandfather clock in the front hall stood\nwith its pendulum stilled by a power surge,\nthe hands locked at half past two where they'd\npaused when the lightning found the transformer.\n\nMy mother came down in her bathrobe, said\n*That's that*, the way she said other things\u2014\n*the car won't start*, *your father's gone again*\u2014\nas if the clock had joined a longer list.\n\nI watched the second hand stay put for weeks,\nneither advancing nor retreating back,\nwhile outside the maples regrew their leaves\nand the world kept time a different way.\n\nOne morning she wound it up and set it right,\nbut something in the chiming had gone wrong\u2014\nthe bells would toll at random hours now,\ntwo strikes at four, four strikes at midnight's call.\n\nWe learned to ignore what it was trying to say,\nthat time had glitched inside its wooden case,\nthat storms could break more than what we see,\nand some things, once interrupted, never quite restart.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000291",
+      "topic": "a small fire kept alive through the night",
+      "form": "imagist poem focused on concrete details",
+      "title": "The Keeper",
+      "poem": "The coal bed glows a dull vermillion sphere,\nIts edges furred with ash of yesterday.\nA breath of oak smoke curls and disappears\nWhile embers pulse their orange-red display.\n\nThe poker's iron shaft lies black and cold\nAgainst the brick. One stick of split birch waits.\nThe fire's throat contracts, then opens bold\u2014\nA brief flare shows the grate's geometric gates.\n\nThree hours past midnight, the room holds\nIts heat in darkness. On the mantle shelf,\nThe clock face gleams. The dying ember folds\nIn on itself, then lights itself again.\n\nOne log remains. The woman sets it down.\nThe sparks rise up like seeds upon the wind,\nThen fall through darkness wearing ash like crown,\nAnd fade to black where all their light has sinned.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000966",
+      "topic": "a supermarket aisle during a blackout",
+      "form": "imagist poem focused on concrete details",
+      "title": "The Dark Aisle",
+      "poem": "The fluorescent tubes have died. A man\nfeels forward through the black with outstretched hands,\nhis fingertips brushing the cool cans\u2014\nbeans, tomatoes, peaches in their stand.\n\nA woman strikes a match; its sulfur flare\nilluminates the shelves in amber light.\nShe reads the labels in that brief, bright air,\nthen darkness swallows up the aisle again.\n\nGlass jars catch nothing now. The cereal boxes\nstand ranked like soldiers who have lost command.\nA child's small voice: \"Where did the lights all go?\"\nA voice replies, but softer than before.\n\nThe wheelbase of a cart scrapes concrete slow.\nEach step uncertain. Each reach tentative.\nThe products wait in their appointed row,\ninvisible, essential, cold, and still.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000977",
+      "topic": "a child's drawing taped to a refrigerator",
+      "form": "short lyric poem",
+      "title": "The Drawing on the Door",
+      "poem": "A stick-legged figure, crayon-thick and bright,\nStands in a house of purple, blue, and red,\nWith scribbled sun that blazes overhead\nAnd clouds like cotton pulled across the white.\n\nThe magnet holds it fast against the cold\nSteel door where grown-up schedules used to live\u2014\nThe menus, bills, the things that adults give\nTheir attention to before they grow too old.\n\nBut here, a child has rendered what she sees:\nA family of triangles and dots,\nA world composed of impossible spots\nOf yellow, green, and every shade that frees\n\nThe hand from what is actual. The tape\nYellows at the corners, curling back.\nThe drawing doesn't fade or fall to black\u2014\nIt holds its crude and perfect, early shape.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000233",
+      "topic": "the smell of oranges in winter",
+      "form": "meditative poem with a turn near the end",
+      "title": "Citrus in the Cold",
+      "poem": "The winter kitchen holds its fragrant guest,\nThat dimpled sphere of gold against the grey\u2014\nI pare the skin and watch the oils spray,\nEach segment bright as coin within my chest.\n\nOutside, the bare trees crack their icy load,\nThe world turns sharp and spare and crystalline,\nYet here, this ancient fruit, this discipline\nOf sweetness, warms the air along my road.\n\nMy mother's hands once moved just so, and knew\nThat in the darkest months, when light grows thin,\nThe orange's perfume calls us back within\nTo something true that time cannot undo.\n\nBut now I pause: the scent does not restore\u2014\nIt only marks what absence means, what's gone.\nThe fruit lies whole; the sweetness carries on;\nYet I am changed, and cannot taste before.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000139",
+      "topic": "a satellite burning up over the ocean",
+      "form": "prose poem with poetic compression",
+      "title": "Reentry",
+      "poem": "The metal hull, designed for silence and the void, screams now\u2014a thing that never breathed suddenly gasping as it falls through thickening air. Its panels, built to withstand the cold mathematics of orbit, come apart like old letters thrown into a fire, each fragment a small bright word. The Atlantic below knows nothing of intentions; it simply waits, indifferent as a stone, while above it a man-made star fractures into a thousand falling sparks, each one a piece of someone's calculation burning away to nothing. In the darkness, fishermen look up and mistake it for a prayer answered, then turn back to their nets. The ocean swallows everything that falls into it and forgets.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000391",
+      "topic": "a radio playing in another apartment",
+      "form": "free verse with crisp line breaks",
+      "title": "The Neighbor's Frequency",
+      "poem": "Through the shared wall comes a DJ's voice,\nsmooth as oil poured into a socket,\nhawking used cars and breakfast specials.\nA woman's laugh\u2014canned, professional\u2014\nfollows the punch line of a joke\nI'll never hear the setup for.\n\nThen music: a trumpet solo,\nbright and insistent as a neighbor\nknocking at an inconvenient hour.\nI imagine her there, in that mirror-room,\ndoing dishes perhaps, or folding clothes,\nthe radio her only company at dawn.\n\nThe signal wavers. Static blooms\nlike flowers opening all at once.\nShe must adjust the dial;\nI hear the dial click and spiral,\nstations tumbling past\u2014news, hymns,\na preacher's urgent apostrophe.\n\nShe settles on something instrumental.\nWe listen together, separated by drywall,\ntwo strangers synchronized by accident,\nuntil she turns it off mid-phrase\nand the silence returns, thicker now,\na thing with weight and shape.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000666",
+      "topic": "a city bus crossing a bridge at sunrise",
+      "form": "imagist poem focused on concrete details",
+      "title": "The 6:47 A.M. Crossing",
+      "poem": "The bus leans into morning, chrome and steel,\nIts diesel engine thrumming through the span.\nBelow, the river catches light and heals\nIts fractured surface where the shadows ran.\n\nA woman's coffee cup sits on the rail,\nSteam rising toward the girders overhead.\nThe bridge's rivets catch the sun, a trail\nOf burnished dots where yesterday lay dead.\n\nThe driver's hands, worn leather on the wheel,\nTurn slightly left as the suspension sways.\nA child's wet nose presses the window's seal\u2014\nThe water blazes back its molten gaze.\n\nThe cables sing their thin, metallic strain.\nBehind them, the city wakes in gray.\nAhead, the far bank claims them once again.\nThe bus moves on. The light breaks into day.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000477",
+      "topic": "a crow watching a funeral procession",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Crow Speaks",
+      "poem": "I watched them shuffle past in black parade,\nTheir measured steps disturbing not a stone,\nWhile I sat perched where sunlight pooled and frayed,\nA witness to their ritual, alone.\n\nThe box they bore contained what once drew breath\u2014\nI know the weight of that; I've seen it fall.\nNo mystery attends upon this death;\nThe hunger finds us in the end, to all.\n\nThey wept beside the hole they'd dug so deep,\nTheir words rose up like smoke I could not taste.\nI've feasted on what feeds the endless sleep,\nAnd still I live\u2014no mourning, no distaste.\n\nOne woman dropped a rose of crimson hue;\nIt landed soft upon the polished wood.\nI cocked my head. That gesture, strange but true,\nMeant something that my hunger understood.\n\nNot pity\u2014no, I cannot claim that theft\u2014\nBut recognition of what time will take,\nThe beautiful precision of what's left\nWhen all the rest dissolves for hunger's sake.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_001115",
+      "topic": "a meteor shower over a prison yard",
+      "form": "narrative poem in compact stanzas",
+      "title": "Celestial Visitation",
+      "poem": "The guards had locked the yard at dusk; the men\nStood silent on the concrete, counts complete,\nWhen fire bloomed across the dark again\u2014\nA shower fell in trajectories sweet.\n\nThe convicts raised their faces to the light,\nThose meteors that burned without a sound,\nAnd for one moment in that starry night\nForgot the fences circling the ground.\n\nA man whose sentence stretched beyond his years\nWatched embers trace their paths across the black;\nAnother, scarred by violence and fears,\nSaw nothing left to hold him ever back.\n\nThe burning stones fell silent, burning bright,\nWhile guards stood still and watched the falling night.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000063",
+      "topic": "a lighthouse during a power outage",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Lighthouse at Dark",
+      "poem": "The great lamp sits like some extinct machine,\nIts Fresnel lens a paperweight of glass.\nThe keeper climbs the iron stairs, unseen,\nTo find the wick and coil gone dark and crass.\n\nBelow, the rocky shoals drink in the night,\nWhile merchant vessels feel their way through fog.\nThe tower stands, a monument to light\nThat feeds on nothing now\u2014no oil, no cog.\n\nHe strikes a match; the sulfur flares and dies.\nThe beam that turned for ninety years or more\nSurrenders to the dark Atlantic skies,\nAnd waves break blind against the granite floor.\n\nYet in the villages along the shore,\nThe people light their candles, door by door,\nAnd understand what darkness truly means:\nNot absence, but the spaces in between.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 16,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000417",
+      "topic": "the moon over a laundromat",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Night Attendant",
+      "poem": "I've watched the moon hang over this fluorescent box\nfor seven years, the same pale witness to my shift.\nThe dryers tumble\u2014quarters in my apron locks\u2014\nwhile lint floats up like snow that will not drift.\n\nShe rises over the parking lot so clean,\nindifferent to the stains I've seen come out:\nwine, blood, the rust of old machine routine.\nThe washers drum their mathematical shout.\n\nTonight a woman folded her dead husband's shirts,\nher fingers working through the cotton maze.\nThe moon saw this. The moon sees all that hurts\nand keeps its distance, silver, in a glaze.\n\nI clock out when the last machine runs dry.\nThe moon will watch the empty quarters lie.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

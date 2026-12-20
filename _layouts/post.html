@@ -1,0 +1,277 @@
+---
+layout: default
+---
+
+<link rel="stylesheet" href="{{ '/assets/syntax.css' | relative_url }}">
+
+<div class="page-wrapper post-layout">
+    {% include page-nav.html %}
+    <div class="post-shell">
+    <nav class="toc" id="toc" aria-label="Table of contents"></nav>
+    <div class="content">
+        <article>
+            <header style="margin-bottom: 2.5rem;">
+                <h1{% if page.subtitle %} class="post-title-with-subtitle"{% endif %}>{{ page.title }}</h1>
+                {% if page.subtitle %}
+                <p class="post-subtitle">{{ page.subtitle }}</p>
+                {% endif %}
+                {% if page.authors %}
+                <p class="post-authors">{% for author in page.authors %}{{ author }}{% if author == page.primary_author %}*{% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}</p>
+                {% endif %}
+                {% if page.author_note %}
+                <p class="post-author-note">{{ page.author_note }}</p>
+                {% endif %}
+            </header>
+
+            <div class="post-content">
+                {{ content }}
+            </div>
+
+            {%- comment -%}
+              The footnotes block (kramdown-generated, inside `content`) carries
+              its own full-width divider, so only draw the footer rule when the
+              post has no footnotes.
+            {%- endcomment -%}
+            <footer style="margin-top: 3rem;{% unless content contains '<div class="footnotes"' %} padding-top: 1.75rem; border-top: 1px dotted #333;{% endunless %}">
+                <a href="{% if page.research %}{{ '/research' | relative_url }}{% else %}{{ '/blog' | relative_url }}{% endif %}">← Back</a>
+            </footer>
+        </article>
+    </div>
+    </div>
+</div>
+
+<style>
+    .content h1.post-title-with-subtitle {
+        line-height: 1.2;
+        margin-bottom: 0.25rem;
+    }
+
+    .post-subtitle {
+        font-size: 1.15rem;
+        line-height: 1.55;
+        color: #555;
+        margin-top: 0;
+    }
+
+    .post-authors {
+        font-size: 1.05rem;
+        color: #555;
+        margin-top: 0.75rem;
+    }
+
+    .post-author-note {
+        font-size: 0.85rem;
+        color: #777;
+        margin-top: 0.4rem;
+    }
+
+    .post-content h2,
+    .post-content h3 {
+        font-size: 1.3rem;
+        margin-top: 2.5rem;
+        margin-bottom: 1.25rem;
+        font-weight: 600;
+    }
+
+    .post-content h3 {
+        font-size: 1.15rem;
+    }
+
+    .post-content p {
+        margin-bottom: 1.25rem;
+    }
+
+    .post-content ol,
+    .post-content ul {
+        margin-left: 1.75rem;
+        margin-bottom: 1.25rem;
+    }
+
+    .post-content li {
+        margin-bottom: 0.6rem;
+        line-height: 1.7;
+    }
+
+    .post-content strong {
+        font-weight: bold;
+    }
+
+    .post-content code {
+        font-family: 'Iosevka', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;
+        font-size: 0.9em;
+        background-color: rgba(51, 51, 51, 0.07);
+        color: #333;
+        padding: 0.1em 0.35em;
+        border-radius: 3px;
+        border: 1px solid rgba(51, 51, 51, 0.18);
+    }
+
+    .post-content pre {
+        background-color: #2d2d2d;
+        color: #f8f8f2;
+        padding: 1rem;
+        border-radius: 5px;
+        overflow-x: auto;
+        margin: 1.5rem 0;
+        line-height: 1.5;
+    }
+
+    .post-content pre code {
+        background-color: transparent;
+        border: none;
+        padding: 0;
+        font-size: 0.85rem;
+        color: inherit;
+    }
+
+    .post-content .highlight {
+        background-color: #2d2d2d;
+        border-radius: 5px;
+        margin: 1.5rem 0;
+    }
+
+    .post-content .highlight pre {
+        background-color: transparent;
+        margin: 0;
+    }
+
+    .post-content img {
+        max-width: 100%;
+        height: auto;
+        margin: 1.5rem 0;
+    }
+
+    html {
+        scroll-behavior: smooth;
+    }
+
+    .toc {
+        display: none;
+    }
+
+    @media (min-width: 1200px) {
+        /* .post-shell grid and the Fulcrum/TOC column live in default.html (shared) */
+        .toc {
+            display: block;
+            grid-column: 1;
+            justify-self: end;
+            width: 200px;
+            margin-right: 40px;
+            position: sticky;
+            top: 2.5rem;
+            max-height: calc(100vh - 5rem);
+            overflow-y: auto;
+            scrollbar-width: none;
+            padding-left: 1.2rem;
+            margin-top: 0.4rem;
+            font-size: 0.82rem;
+            line-height: 1.5;
+        }
+
+        .toc::-webkit-scrollbar {
+            display: none;
+        }
+
+        .toc ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+
+        .toc li {
+            margin: 0 0 0.55rem;
+        }
+
+        .toc li.toc-h3 {
+            padding-left: 0.85rem;
+        }
+
+        .toc li.toc-h4 {
+            padding-left: 1.7rem;
+        }
+
+        .toc a {
+            color: #777;
+            text-decoration: none;
+            border-bottom: none;
+            transition: color 0.2s ease-in-out;
+        }
+
+        .toc a:hover,
+        .toc a.active {
+            color: #333;
+            border-bottom: none;
+        }
+
+        .toc .toc-marker {
+            position: absolute;
+            left: 0.3rem;
+            top: 0;
+            width: 4px;
+            height: 4px;
+            border-radius: 50%;
+            background: #333;
+            opacity: 0;
+            pointer-events: none;
+            transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.16s ease-in-out;
+            will-change: transform, opacity;
+        }
+
+        .toc.has-active .toc-marker {
+            opacity: 1;
+        }
+    }
+</style>
+
+<script>
+(function () {
+    var content = document.querySelector('.post-content');
+    var toc = document.getElementById('toc');
+    if (!content || !toc) return;
+    var headings = Array.prototype.filter.call(
+        content.querySelectorAll('h2[id], h3[id], h4[id]'),
+        function (h) { return h.textContent.trim(); }
+    );
+    if (headings.length < 3) return;
+
+    var marker = document.createElement('span');
+    marker.className = 'toc-marker';
+    toc.appendChild(marker);
+
+    var list = document.createElement('ul');
+    var links = [];
+    headings.forEach(function (h) {
+        var li = document.createElement('li');
+        li.className = 'toc-' + h.tagName.toLowerCase();
+        var a = document.createElement('a');
+        a.href = '#' + h.id;
+        a.textContent = h.textContent;
+        li.appendChild(a);
+        list.appendChild(li);
+        links.push({ el: h, a: a });
+    });
+    toc.appendChild(list);
+
+    var ticking = false;
+    function update() {
+        ticking = false;
+        var current = null;
+        for (var i = 0; i < links.length; i++) {
+            if (links[i].el.getBoundingClientRect().top <= 130) current = links[i];
+        }
+        links.forEach(function (l) { l.a.classList.toggle('active', l === current); });
+        toc.classList.toggle('has-active', !!current);
+        if (current) {
+            var y = current.a.offsetTop + current.a.offsetHeight / 2 - 2;
+            marker.style.transform = 'translateY(' + y + 'px)';
+        }
+    }
+    window.addEventListener('scroll', function () {
+        if (!ticking) { ticking = true; window.requestAnimationFrame(update); }
+    }, { passive: true });
+    window.addEventListener('resize', function () {
+        if (!ticking) { ticking = true; window.requestAnimationFrame(update); }
+    }, { passive: true });
+    update();
+})();
+</script>

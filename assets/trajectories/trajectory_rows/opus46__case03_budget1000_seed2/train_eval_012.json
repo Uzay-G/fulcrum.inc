@@ -1,0 +1,171 @@
+{
+  "run": "opus46__case03_budget1000_seed2",
+  "call_idx": 12,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000969",
+      "topic": "a supermarket aisle during a blackout",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The Fluorescent Dark",
+      "poem": "The freezer hums its final note and dies.\nA woman stands before the yogurt wall,\nHer flashlight beam cuts through the blackened aisle\nAnd finds the expiration dates like stars.\n\nThe cereal boxes lean in crooked rows,\nTheir bright cartoons now ghostly in the dark.\nA child's hand reaches for a fallen can\u2014\nIt rolls away toward the distant store.\n\nThe checkout counter glows with battery-lit phones,\nAnd someone laughs, a sound both sharp and strange.\nThe dairy section drips in measured time,\nEach drop a small bell ringing in the cold.\n\nShe moves between the aisles like she's alone,\nHer shadow climbing up the empty shelves,\nAnd stops before the mirror of the glass\nThat holds the bakery's abandoned bread.\n\nThe power lines outside are still. The world\nHas paused between two moments\u2014light and dark\u2014\nAnd in this pause she sees what was before:\nA woman shopping in a ordinary night.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000647",
+      "topic": "a choir practicing in an empty school",
+      "form": "short lyric poem",
+      "title": "After School",
+      "poem": "The empty hallway drinks their sound\u2014\nA dozen voices, thin and bright,\nWho lean against the radiator's ground\nAnd chase the fugue into the fading light.\n\nMiss Chen conducts with one raised hand,\nHer wedding ring throws broken gold,\nWhile dusty sunbeams stroke the chairs that stand\nLike sentries of a story never told.\n\nThe alto cracking on the high note\u2014see\nHow she recovers, pushes through the phrase.\nThe tenors locked in disharmony\nFind resolution in the dwindling rays.\n\nThe janitor stops mopping near the door,\nHis yellow bucket steaming in the cold,\nTo hear them reaching for that something more\u2014\nThe way that minor chords turn red and old.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000515",
+      "topic": "a kitchen light seen from the street",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Window at Oakwood and Fifth",
+      "poem": "A bulb burns gold behind the frosted pane,\nAnd through the winter dark I see it glow\u2014\nSome kitchen where a hand turns off the stain,\nWhere steam ascends in patterns soft and slow.\n\nI've passed this light a hundred nights or more,\nThe same small square that holds the evening's fire,\nA woman moves across the checkered floor,\nHer silhouette ascending ever higher.\n\nTonight she pauses at the counter's edge,\nHer fingers rest upon a wooden spoon,\nAnd through the glass I watch her, like a pledge,\nThis stranger and her small, domestic moon.\n\nThe street is cold. My collar drawn up tight.\nI do not know her name, her joy, her pain\u2014\nBut God, how beautiful, that simple light,\nThat yellow warmth against the winter rain.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000433",
+      "topic": "a field where a house used to stand",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the House That Left",
+      "poem": "Dear absence where the kitchen door swung wide,\nI walk this field of timothy and clover,\nMy boots press down the clay where you presided,\nAnd find the brick you left when flames blew over.\n\nThe doorstep's gone, but here's the depression still\u2014\nA shadow-mouth that swallowed generations.\nThe chimney's rust stains mark the eastern hill\nLike bloodstains on a map of small stations.\n\nI touch the glass I found (it's clouded, thick),\nAnd see my face refracted, bent, and broken.\nThe nails you hammered in are turned to stick\nOf rust, those iron words you never spoken.\n\nThe field forgets. Next spring the grass will grow\nAcross the place where you held back the night,\nAnd I will stand here in the dusk's last glow,\nAddressing nothing but the fading light.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000918",
+      "topic": "a telescope pointed at a cloudy sky",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Astronomer's Patience",
+      "poem": "The scope points upward through the gathering gray,\nIts polished lens collecting nothing much\u2014\nJust clouds that roil and shift from hour to day,\nWhile overhead the stars refuse his touch.\n\nHe waits, adjusting collars, checking wheels,\nThe metal cold against his weathered palms,\nAnd thinks how all his careful work reveals\nExactly nothing but the sky's own qualms.\n\nYet still he does not lower down the tube\nOr curse the weather that obscures his aim,\nBut lets his eye press hard against the cube\nOf glass, as if persistence were not shame.\n\nThe clouds break once\u2014one star, one silver point\u2014\nThen seal themselves as if it never shone.\nHe does not move. He does not lose his joint.\nHe waits for light that may not come again.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000131",
+      "topic": "a farmer listening to distant thunder",
+      "form": "elegy without overt sentimentality",
+      "title": "The Farmer Hears Thunder in July",
+      "poem": "He stops the plow mid-furrow, lifts his head,\nAnd feels the air grow thick with coming rain.\nThe sound arrives from miles away, widespread,\nA rolling voice that shakes the gathered grain.\n\nHis hands, still gripped around the wooden plow,\nGo slack as he considers what he hears\u2014\nThat deep percussion, building even now,\nA sound he's tracked across so many years.\n\nThe dust he raised still hangs about his knees.\nThe horses stand with ears turned toward the west.\nHe thinks of all the storms this land has seized,\nThe ones that came and those he never blessed.\n\nThe thunder speaks in syllables of loss,\nOf seasons burnt, of debts he cannot pay.\nHe marks its distance, measures what is crossed\nBetween the sky's dark promise and his day.\n\nAnd still he waits, unmoved, to hear it break\u2014\nNot praying now, past that, past needing grace\u2014\nJust listening to what the heavens make,\nThe old song playing on his weathered face.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000798",
+      "topic": "a pianist playing for a silent film",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Accompanist",
+      "poem": "Her fingers find the ivory in darkness,\neach key a word the actors cannot speak.\nThe lamplight stutters on their silent anguish\u2014\nshe plays the tears before the tears appear.\n\nHis hand reaches toward her on the screen,\nand she responds with runs of silver sound,\na tremolo of longing, bright and keen,\nthat makes the empty theater profound.\n\nThe pianist's shoulders rise and fall\nlike breathing lungs beneath the flickering frame.\nShe knows each gesture, every pantomime,\nand births its music from her fingertips.\n\nWhen he abandons her, the minor key\ndescends like winter into minor thirds.\nShe holds the final chord until it breaks,\nthen silence\u2014vast and terrible and true.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000566",
+      "topic": "snow melting from a statue",
+      "form": "elegy without overt sentimentality",
+      "title": "The Thaw",
+      "poem": "The marble chin drips steadily at noon,\nEach droplet falls like clockwork, cold and clear.\nThe statue's eyes have wept since late December\u2014\nNot tears, but snowmelt tracking down the stone.\n\nThe pigeons know. They gather on the base\nWhere water pools and freezes every night,\nTheir feet grip edges worn by centuries\nOf rain and salt and now this seasonal flood.\n\nThe sculptor's name is gone; the plaque has rusted.\nWhat figure stood here\u2014saint or general, judge?\nThe features blur as ice recedes from cheeks,\nAs if the face itself might disagree\n\nWith spring's insistent, slow erosion. Here\nThe snow departs in rivulets and runnels,\nCarving new geometry through old stone,\nRemaking what was made to last forever.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_001148",
+      "topic": "a piano lesson heard through an apartment wall",
+      "form": "meditative poem with a turn near the end",
+      "title": "Through Plaster",
+      "poem": "The scales ascend like water finding cracks,\nEach note a small precision, bright and clear.\nA child's hand trembles through the C-major stacks\nWhile I sit motionless and only hear.\n\nThe same five measures, broken, tried again\u2014\nA stumbling toward some distant, perfect state.\nThe teacher's voice: not anger, not disdain,\nJust \"once more, slowly\" at the ivory gate.\n\nI've built my life on easier acoustics,\nOn letting other people's labor seep\nThrough walls like this. The music is narcotic,\nA drug that makes my laziness run deep.\n\nBut then the child's hand steadies. Muscle, will,\nThe passage blooms complete, almost austere.\nAnd I, who've never pushed beyond the sill,\nHear what it costs to make the world so clear.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000859",
+      "topic": "a passport photo booth in a train station",
+      "form": "prose poem with poetic compression",
+      "title": "The Four-Minute Miracle",
+      "poem": "The booth smells of hot plastic and old light. You sit on the stool that spins too easily, knees knocking the metal frame. Through the small window you see only your own tired face multiplied\u2014the camera counts down in red numbers you can't quite read. Flash. Your eyes water. Flash. You've become someone else already, someone the border will recognize. The prints drop into the slot warm and damp like newborn things. In the mirror of the booth's side panel, you watch yourself watching them: four identical versions of a person about to leave, about to arrive, about to become provisional. The fluorescent hum continues. A child cries somewhere in the station. You fold the photos into your passport where they'll age for years, creasing at the corners, fading in your pocket, until one day a stranger in uniform will study your face and nod you through.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_001118",
+      "topic": "a meteor shower over a prison yard",
+      "form": "meditative poem with a turn near the end",
+      "title": "Visitors",
+      "poem": "The yard goes still when heaven tears itself in two,\nand men who've counted bars for seven years\nlook up to see what falling stars pursue\nacross the dark\u2014ten thousand silver spheres.\n\nA guard forgets his keys, his keys forget\nto jangle at his belt. The searchlight dies.\nNo one remembers what they should regret\nwhen ancient fire writes itself across their eyes.\n\nBut then a prisoner thinks of his son's face,\nhow the boy won't recognize him when he's free,\nhow nothing burns away the time and space\u2014\nthe meteor shower burns, but doesn't see.\n\nThe stones remain. The yard remains. The men\nreturn to cells where falling stars don't reach.\nTomorrow, they will count their bars again,\nbut tonight they know what burns beyond their reach.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000126",
+      "topic": "a farmer listening to distant thunder",
+      "form": "imagist poem focused on concrete details",
+      "title": "August Storm",
+      "poem": "The farmer stands between the rows of corn,\nHis calloused hand raised flat against the sky.\nThe thunder rolls from miles away at morn\u2014\nA sound that makes the swallows dart and fly.\n\nThe air grows thick. The leaves begin to turn\nTheir silver undersides toward the west.\nHe reads the clouds the way the ancients learn\nTo know which way the restless wind will test.\n\nHis boots are planted in the reddish earth.\nThe thunder sounds again, more close, more deep.\nHe calculates the distance, knows its worth\u2014\nHow long before the rain will fall and seep.\n\nThe light turns green. The temperature will drop.\nHe knows exactly when to leave the field,\nHow long the storm will last before it stops,\nWhat water means to every growing yield.\n\nHe walks toward the barn, the sound now loud,\nHis shadow swallowed by a darkening cloud.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000731",
+      "topic": "a comet seen from a nursing home window",
+      "form": "elegy without overt sentimentality",
+      "title": "The Visitor",
+      "poem": "An old man pressed against the cold window glass\nand watched a comet drag its tail of light\nacross the black expanse where nothing lasts\u2014\nthe same sky he had known his whole long life.\n\nThe nurses did not notice him slip out\ninto the hallway past the dimmed night-lamps.\nHis walker clicked. His breath came thin and short.\nThe window rattled in its wooden frame.\n\nHe knew the names of stars from sixty years\nof desert drives, of nights in open beds,\nbut this one burned too bright, too close, too clear\u2014\na thing that did not care that he was dead\n\nalready in the way that matters most,\nalready gone though still he drew his breath.\nThe comet did not linger like a ghost.\nIt moved. It moved. It did not wait for death.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_001173",
+      "topic": "a weather vane turning before a storm",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Vane Knows",
+      "poem": "The rooster's copper breast begins to swing,\nits weathered mouth agape toward the west,\nwhere bruises bloom across the sky like spring\nreversed\u2014where purple deepens into test.\n\nThe bolt that holds it screams a single note,\na cricket's chirp magnified by rust,\nwhile down below, the sparrows do not float\nbut plummet toward the eaves in sudden gust.\n\nThe vane completes its half-turn, catches true,\npoints now where no wind yet has dared to blow,\nas if it reads the pressure in the blue,\nthe electricity that plants below\n\ncan taste before the first fat raindrop falls\u2014\nthat moment when the air forgets itself,\nwhen every living thing withdraws and stalls,\nand fate spins on its creaking, groaning shelf.\n\nThe vane spins back. And back again. And waits.\nBehind those clouds, the storm accelerates.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_001087",
+      "topic": "a wedding ring found in a swimming pool filter",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Gold Band in the Filter Trap",
+      "poem": "O twisted ring of eighteen carat gleam,\nCaught in the filter's plastic mesh and wire,\nWhat hand released you to the chlorine stream?\nWhat broken vow made you a heart's desire?\n\nYou lay among the hair and leaves and skin,\nThe detritus of summer's careless days,\nUntil the pump drew you and pulled you in\nTo glimmer there through algae's clouded haze.\n\nThe worker's fingers, calloused, brown with sun,\nPlucked you from out that grimy, dripping cage,\nAnd held you up\u2014still beautiful, still one,\nA circle speaking volumes without rage.\n\nNow someone grieves, now someone feels relief,\nNow someone searches through the shallow end,\nAnd you, small witness to that human grief,\nWill find again a hand, will mend and mend.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

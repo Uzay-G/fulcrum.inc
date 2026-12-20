@@ -1,0 +1,182 @@
+{
+  "run": "fable5__case01_budget1000_seed1",
+  "call_idx": 31,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000901",
+      "topic": "a motel swimming pool in winter",
+      "form": "free verse with crisp line breaks",
+      "title": "The Drained Pool at the Riverside Motel",
+      "poem": "The concrete basin holds November's leaves,\nA coffee cup, a child's abandoned shoe.\nThe ladder's rust comes off on David's sleeves\nAs he descends to scrub the algae blue.\n\nHe was a swimmer once, before the plant\nClosed down, before the rooms grew cheap and few.\nThe tiles that line the floor, so hard and slant,\nReflect the gray Ohio sky's cold hue.\n\nHe finds a wedding ring beneath the drain,\nGold-bright against the darkness, someone's loss.\nHe sets it on the deck and feels the strain\nOf twenty winters layered, thick with dross.\n\nThe ring still gleams. He leaves it where it lay\nAnd climbs back up. The motel keeps its dead.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000373",
+      "topic": "a mountain road blocked by fog",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to My Brother on Route 7",
+      "poem": "Dear Tom, I've stopped the car at mile eleven\u2014\nThe fog rolled in so thick at half past seven\nThat I can't see the hood, much less the road.\nI'm writing this by phone light, parked, unloaded.\n\nRemember how we drove this way at sixteen,\nHow you said mountains were the in-between\nOf earth and heaven? I laughed at you then.\nNow I can't see ten feet ahead again.\n\nThe radio says visibility's one hundred yards.\nI have your number memorized. The cards\nYou sent me sit unopened in a drawer.\nI'm driving to your place. I want to talk more.\n\nThe fog is thinning now. I see a fir.\nI'm moving on. By dawn I'll be with her.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000444",
+      "topic": "the last peach at a roadside stand",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The Last Peach",
+      "poem": "The stand sat empty in September heat,\nIts whitewashed boards warped by the August sun.\nOne peach remained upon the wooden seat,\nIts fuzz gone thin, its season almost done.\n\nA woman stopped her car to check the price\u2014\nThe sign had blown away three weeks before.\nShe held the fruit, its skin like worn-out lice,\nAnd thought of orchards she would see no more.\n\nHer daughter used to pick them at this place,\nNow married off to someone out in Maine.\nShe saw the bruise that marked the peach's face,\nThe small dark spot that spoke of slow decline.\n\nShe bought it for a dollar fifty, paid\nIn coins she found beneath the driver's seat.\nAt home she set it down where light had played\nAcross the counter, left it there, uneaten.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000904",
+      "topic": "a motel swimming pool in winter",
+      "form": "prose poem with poetic compression",
+      "title": "The Drained Pool at the Riverside Motor Lodge",
+      "poem": "The pool at the Riverside was drained in November,\nIts concrete floor exposed like something severed.\nA child pressed his face against the chain-link fence\nAnd watched the leaves collect in drifts immense.\nThe deep end held a shopping cart, one wheel\nStuck upright, chrome that caught the winter's steel.\nHe came back Tuesday with his father's key\u2014\nThey rented 12B for what they could not be.\nThe boy descended via rusted ladder rungs\nAnd stood where summer chlorine once had sung.\nHis sneaker prints marked dust that would not last.\nHe'd learned by then the present swallows past.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000981",
+      "topic": "a child's drawing taped to a refrigerator",
+      "form": "imagist poem focused on concrete details",
+      "title": "The Drawing",
+      "poem": "A girl of six has drawn a house in red,\nIts door a black rectangle, windows squared.\nThe crayon pressed so hard it scored the bed\nOf paper; now a corner's slightly flared.\n\nThe tape\u2014two pieces, yellow, crinkled, old\u2014\nHolds it against the refrigerator's face,\nWhere magnets grip the shopping lists we fold\nAnd photographs of relatives displace.\n\nThe marker wrote her name below: \"by Kate.\"\nThe 'K' swings left, the 'e' won't close quite right.\nShe taped it there on Tuesday. Now, of late,\nI notice how the paper's lost its white.\n\nThe sun through kitchen windows bleaches it\nTo cream. The red has faded into rust.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000154",
+      "topic": "two strangers sharing an umbrella",
+      "form": "prose poem with poetic compression",
+      "title": "The Umbrella",
+      "poem": "The woman with the shopping bag of groceries stood\nbeneath the awning as the rain came down so hard\nthat water bounced six inches off the street in wood-\nchip mist. A man in a grey coat\u2014his name was Edward\u2014\n\nwalked past and stopped. He held his black umbrella out.\n\"I'm only going two blocks,\" he said. She took\none handle while he held the other. They moved about\nthe slick sidewalk past a shuttered coffee nook.\n\nAt the corner where she turned to go, they paused.\nShe smelled his wool, the fabric's aged-mushroom smell.\nHe saw her profile clear. The moment briefly caused\na small sharp pain he could not quite dispel.\n\nThey parted without names. He walked on through the rain.\nShe climbed her stairs. Neither would think again.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000239",
+      "topic": "the smell of oranges in winter",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "December in the Kitchen",
+      "poem": "The smell of oranges sits in the cold kitchen\u2014\nA woman peels one slowly at the sink.\nThe rind curls gold against her weathered fingers,\nAnd oil rises up with each small link.\n\nShe thinks of Florida, of 1987,\nWhen she was twenty-three and could still dance.\nThe citrus scent pulls at her chest like physics,\nA force she cannot name or quite advance.\n\nShe peels another orange, then another,\nThe counter slowly fills with curled rinds bright.\nOutside, December hardens into silence.\nShe does not turn away. She does not light\n\nA lamp. The smell grows thick. The kitchen darkens.\nShe stands there breathing in what will not stay.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000962",
+      "topic": "a supermarket aisle during a blackout",
+      "form": "short lyric poem",
+      "title": "The Freezer Section at 9 p.m.",
+      "poem": "The lights went out on aisle nine where Marcus stood\nWith frozen peas that thawed inside a carton wood-\nGrain printed, and his daughter's voice called from the dark.\nHe'd promised her ice cream\u2014a small, suburban mark\nOf fatherhood. The emergency lights cast their green\nAcross the cases sweating in a way he'd never seen.\nHe held her hand and watched the frost collect like grief\nUpon the glass, and knew in that suspended moment brief\nThat some small thing he'd promised her would not survive.\nThey left the store. The peas stayed there. He felt alive.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000550",
+      "topic": "a map with one town circled",
+      "form": "fragmentary modern lyric",
+      "title": "The Circle",
+      "poem": "My father's thumb wore through the paper there,\nA town called Millbrook, circled once in pen.\nHe'd planned to move us when I turned fourteen,\nBut Mother's cancer made the plans obscene.\nThe map hung in his study forty years,\nThat circle fading into coffee stains and tears.\nI found it boxed last week among his things,\nThe ink so faint I barely saw the rings.\nI traced the mark he'd made before the choice\nWas stolen, and I heard his voiceless voice.\nThe town meant nothing\u2014just a job, a street\u2014\nBut now I'll never know what we'd have been.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000115",
+      "topic": "rain on a hospital window",
+      "form": "fragmentary modern lyric",
+      "title": "Vigil",
+      "poem": "The rain ran down the window in a sheet\nWhile Margaret watched the nurses shift their feet.\nHer father's breathing syncopated slow\nAgainst the drops that stuttered in their flow.\nShe pressed her palm against the glass and felt\nThe cold seep through where condensation dwelt.\nOutside, the parking lot gleamed black and wet;\nInside, machines made promises not met.\nThe rain would stop, the sun would burn it dry,\nAnd he would sleep, and she would wonder why\nShe'd counted every drop instead of words\u2014\nA thousand small forgettings, unrehearsed.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000798",
+      "topic": "a pianist playing for a silent film",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Accompanist",
+      "poem": "The pianist sat in darkness, hands arranged\nUpon the ivory keys worn smooth and thin,\nWhile on the screen above, a woman's face changed\nFrom joy to terror in a single spin.\nHe played a tremolo in A minor's key,\nThe pedal soft, the melody unclear,\nAnd watched her silent mouth cry out to be\nBelieved, though no one in the theater would hear.\nHis fingers found the runs that matched her flight,\nThe chase scene flickering in stuttered frames,\nWhile he alone composed her inner plight\u2014\nShe never knew his hands had earned her claims.\nWhen reels were spent and lights came up at last,\nHe closed the lid on what would not outlast.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000237",
+      "topic": "the smell of oranges in winter",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Grocer's Daughter",
+      "poem": "My father kept them in the basement cold,\nDecember shipments in a wooden crate,\nAnd I, age nine, would watch him there unfold\nThe tissue paper\u2014this was getting late,\nThe year when Mother stopped her Christmas bake.\nI'd peel one slowly by the furnace heat,\nAnd how the oil would rise and seem to wake\nThe concrete air with something sharp and sweet.\nLast week I found his ledger in a box:\nDecember '79, a daughter's name,\nNot mine. The basement door still has the locks.\nI bought six oranges. They smell the same.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000310",
+      "topic": "a museum guard at closing time",
+      "form": "fragmentary modern lyric",
+      "title": "The Guard Locks Up",
+      "poem": "The guard at five o'clock collects the rope,\nCoils it with practiced hands that know its weight.\nShe's done this for seventeen years\u2014no hope\nOf anything but this: she'll lock the gate.\n\nA child's small handprint smudged the Rothko glass\nThis morning. She wiped it away at nine.\nThe paintings never change; the visitors pass,\nBut she remains, exact, and by design.\n\nShe knows which floorboards creak, which lights stay dim,\nThe password to the system in the back.\nThe marble halls grow colder, growing slim\nOf human sound. She turns the final lock.\n\nOutside, December rain has slicked the street.\nShe was somebody once. She is complete.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000206",
+      "topic": "migrating birds over a parking lot",
+      "form": "elegy without overt sentimentality",
+      "title": "Stopover",
+      "poem": "A flock of warblers crossed the Target lot\nat dusk, their wings catching the sodium light.\nA woman stood between two rows, distraught,\nher shopping cart abandoned\u2014and the sight\n\nof all those bodies moving through the air,\nso purposeful, so bent on somewhere else,\nmade her forget the list, the price of care,\nthe fluorescent aisles with their bright sells.\n\nShe watched them disappear beyond the strip mall's edge,\ntheir calls like wire stripped of all its sound,\nand turned back to her cart beside the ledge\nof curbing where a cigarette she'd found\n\nlay bent and ancient. She picked up her things,\ndrove home, and did not buy what she had planned.\nShe thinks about it still\u2014those beating wings,\nthat one night she could not quite understand.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000673",
+      "topic": "a city bus crossing a bridge at sunrise",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter from the 6:47 AM",
+      "poem": "Dear Michael, I am riding the number nine\nacross the Williamsburg as dawn breaks through.\nThe river still holds night in its design;\nthe sky above turns from indigo to blue.\n\nA woman stands and grips the silver pole.\nHer uniform suggests the hospital.\nHer wedding ring has worn an ashen hole\nwhere gold once caught the light at evenings' call.\n\nThe bridge's cables hold us as we rise.\nI see the city waking far below.\nI think of what I should have told your eyes\nbefore you left. I didn't. Now I know.\n\nThe bus descends. The hospital appears.\nShe stands, prepares to leave. So do I, dear\u2014\nthe man you were has crossed into new years.\nI am arriving. You will not be here.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 16,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000144",
+      "topic": "a satellite burning up over the ocean",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Reentry",
+      "poem": "The satellite tumbled through November air,\nIts solar panels catching fire up there.\nA fisherman off Montauk saw the light\u2014\nA constellation falling through the night,\nNot steady like the stars he'd known since youth,\nBut stuttering, erratic, burning truth.\nHe watched it fragment into smaller streams,\nEach piece a ember from forgotten dreams.\nThe ocean far below began to glow\nWith phosphorescence from the undertow.\nBy morning, nothing but the waves remained.\nHe'd never know what signals it contained.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

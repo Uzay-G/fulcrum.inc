@@ -1,0 +1,116 @@
+{
+  "run": "fable5__case04_budget1000_seed1",
+  "call_idx": 8,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000483",
+      "topic": "a greenhouse in late autumn",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Last Tomato",
+      "poem": "The glass is filmed with condensation\u2014inside,\nNovember breathes like a mouth held close.\nAt 4 p.m. the thermostat clicks on.\nSeventy-two degrees. She waters the bed\nwhere no seed will quicken now, the soil\nstill damp from yesterday. The hose drips\nat the connection. Has for three weeks.\nOne tomato remains on the vine,\nsmall, hard, refusing red. She pinches it.\nIt doesn't fall. The propagation table\nholds nothing but an empty clay pot,\nthe label still there: *Basil, started 2019.*\nShe hasn't come here since August.\nHer daughter's college deferment letter\nsits unopened in the truck. The thermostat\nclicks off. The dripping continues.\nOutside, the maples are nearly skeletal.\nShe wipes the glass but her hand leaves\nonly more water, more obscurity.\nThe tomato hangs there, small and waiting.\nShe does not pick it. She closes the door\nand locks it\u2014a habit, though there is nothing left to steal.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000023",
+      "topic": "a childhood kitchen remembered years later",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Linoleum Pattern",
+      "poem": "The kitchen tiles were yellow with brown leaves,\na pattern my mother said would hide the dirt\u2014\n1987, maybe '88, the Formica counter\nwhere she rolled pie dough on Thanksgiving mornings,\nflour dust catching light from the window above the sink.\nThe radio played something tinny. Her hands\nmoved in a way I thought was careless then:\nthe rolling pin worn smooth at both ends,\na dent where my father's coffee mug had sat\nfor seventeen years, the rim stained brown.\n\nShe never asked me to remember this.\nThe oven ticked when it cooled. The refrigerator\nhummed a low F-sharp, or close to it\u2014\nI can still hear the specific pitch of that machine,\nthe way the ice maker would crack and clatter\nat 3 a.m. when I couldn't sleep upstairs.\n\nBut here is what breaks open now:\nshe left that kitchen the same way she left me\u2014\nnot all at once, but incrementally, the house\ngradually colder, her hands less often\nflour-white. I didn't notice the day\nshe stopped rolling dough. I was sixteen, maybe older,\nalready gone most days. The linoleum\nwore through eventually. They replaced it with something\nneutral, easy to clean. My father married again.\nThe new wife's kitchen is all stainless steel.\n\nI saw my mother last month at the grocery store\u2014\nwe spoke for eight minutes by the produce section.\nShe's remarried too, lives in Portland now.\nWhen I asked about the house, she didn't remember\nthe pattern of the tiles, or the radio,\nor how the ice maker sounded.\nShe bought two apples and a bag of spinach.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000452",
+      "topic": "a clock that stopped during a storm",
+      "form": "short lyric poem",
+      "title": "The Storm at 4:17",
+      "poem": "The kitchen clock stopped during the hail,\nits second hand mid-swing toward five.\nMy mother had wound it that morning\u2014\nshe always did on the first of the month,\nbrass key turning three times exactly.\n\nOutside, the maples bent horizontal.\nThe power died at 4:16.\nAt 4:17, the clock gave up too,\nas if the house itself had exhaled.\n\nShe stayed in the basement for two hours.\nWhen she climbed the stairs, she reset\nevery clock in the house but that one.\nLeft it there in the kitchen: 4:17.\n\nFor three months she kept time by her watch,\nher phone, the stove's red numbers.\nBut her eye kept landing on that face\nthe way a tongue finds a loose tooth.\n\nLast week I asked why she never fixed it.\nShe said, \"It was the only honest thing\nthat happened that whole terrible day.\"\n\nThe hail had killed my father's garden.\nThe wind had torn the mailbox clean off.\nThe news would say seventeen houses\nburned in the valley beyond ours.\n\nShe dusted around that clock\nthe way some women leave a shrine.\nThe second hand will never reach five.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_000110",
+      "topic": "rain on a hospital window",
+      "form": "narrative poem in compact stanzas",
+      "title": "Visiting Hours",
+      "poem": "The rain streaks the fourth-floor glass\nin patterns that mean nothing, the way\nmy daughter's hand means nothing\nclutching the blanket hem. Thirteen years\nwithout a word, and now this:\nher fingers yellow from the IV site,\nher mother in the hallway taking calls.\n\nI count the drops that don't fall straight\u2014\nseven, twelve, twenty-three\u2014anything\nbut the monitors' arithmetic,\nthe nurses' shoes squeaking past at 6 a.m.\nShe sleeps. The rain accelerates.\nA car alarm screams three blocks over.\n\nWhen she was four, she drew rain\nas horizontal lines, all of them\nleaning the same direction, purposeful.\nI kept that paper in my wallet\nuntil the ink wore through.\nNow I watch water bead and race\ndownward, each drop fighting the ones\nabove it, and I think how\nI never taught her anything\nabout weather, about how water\n\nfalls the same way regardless\nof who's watching, and she stirs,\nher dry mouth opening\u2014\nnot to me, but toward\nthe gray light pooling on the sill\nlike something she recognizes,\nlike something she's been waiting for.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000140",
+      "topic": "a satellite burning up over the ocean",
+      "form": "narrative poem in compact stanzas",
+      "title": "NORAD Track 4782",
+      "poem": "The Sentinel went dark at 03:47,\nits orbit bleeding into the thermosphere.\nForty-three years of thermal imaging,\nof watching borders, of seeing nothing\nthat mattered to the men in the trailer\nat Cheyenne Mountain who'd stopped\nchecking the monitors at shift change.\n\nYour sister called from Perth\u2014\ndid we see it? A green line west of Rottnest,\nburning like a meteor made of numbers.\nYou didn't answer. You were already\npulling up the maps, the decay estimates,\nthe half-life of titanium sheathing,\nthe way debris follows ballistics\nlike a god who finally keeps his promises.\n\nYou'd worked the thermal array.\nFifteen years you polished the lens,\ncalibrated its hunger for heat signatures,\nfaces in parking lots, smoke before fire.\nThey called you for the decommission meeting\nbut the budget was already spent elsewhere\u2014\nthree emails, then silence, then the news\nthat someone else would handle\nthe powering down, the gentle spin\ninto the garbage we leave circling.\n\nAt dawn you stood on the rocks\nat Scarborough, salt wind erasing\nthe last of your breath into the air,\nwatching that gray Atlantic churn.\nSomewhere beneath those waves,\nthe bolts you'd tightened were sinking\ninto the soft silt, into the dark\nwhere no one needed them anymore,\nwhere even light stops looking.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_001105",
+      "topic": "a language class practicing apologies",
+      "form": "fragmentary modern lyric",
+      "title": "Subjunctive",
+      "poem": "---\n\nH\u00e4tte ich gewusst. If I had known.\nMrs. Chen writes it twice on the board,\nchalk dust settling like a apology itself\u2014\nfine, inevitable, already forgiven\nbefore anyone speaks.\n\n     Marcus reads the English aloud,\nhis r's still sharp. Yuki copies the German\ninto her notebook, the umlaut a small wound\nshe keeps reopening.\n\nEntschuldigung. Sorry. Lo siento.\nThe words arrive in the room like visitors\nno one wants at the door. Rosa's mother\ndidn't come to the conference. Dmitri's father\nstill won't answer.\n\n     *If I had known you were listening.*\n     *If I had known it would stick.*\n\nMrs. Chen's daughter is sixteen, fluent in silence.\nShe sits in the back row during lunch sometimes,\ndoesn't take notes. The conditional tense\nhangs between them like a grammar neither\nhas mastered yet\u2014\n\n     what comes after *w\u00fcrde*, after *should have*.\n\nThe bell. Everyone gathering their things.\nMarcus leaves his homework on the desk.\nIt says *I'm sorry for missing your birthday party.*\nTwice. Once in German. Once in a language\nhe doesn't have a name for.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001103",
+      "topic": "a language class practicing apologies",
+      "form": "meditative poem with a turn near the end",
+      "title": "Subjunctive Mood",
+      "poem": "The fluorescent hum above Room 207 at 2:47 p.m.\nSe\u00f1ora Valdez writes on the whiteboard:\n*Lo siento. Me disculpo. Perd\u00f3n.*\nEach word a small stone placed in a student's palm.\n\nMarcus reads first, stumbling through the subjunctive clause\u2014\n*If I had not said those things, my brother would still*\u2014\nHe stops. Erases nothing. Looks at his desk's scratched surface.\n\nThe girl beside him, whose name tag reads *Yuki*, practices\nthe soft *o* sounds, rolling them like marbles in her mouth,\npreparing words for someone who has not answered texts in four months.\n\nThey conjugate regret as if it were a verb with tense,\nas if apology could be declined and declined again\nuntil it arrived in the correct person, the right mood.\n\nSe\u00f1ora Valdez does not ask them to share the names.\nShe only asks them to feel the difference between *lo siento*\u2014\nI feel it\u2014and *me disculpo*\u2014I excuse myself\u2014\n\nas if language were a door left cracked open in winter,\ncold air bleeding through, and they were learning finally\nthat some rooms you cannot warm, only enter and leave respectfully,\n\nturning back once in the hallway, seeing\nthrough the small window: their own voices still there,\npracticing, practicing, the words they should have said.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000498",
+      "topic": "a notebook left on a bus",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "Route 47",
+      "poem": "The Moleskine sits where someone's thigh pressed warmth\ninto the vinyl an hour ago, its black cover\ncurling slightly from the rain that fell on Maple Street\nlast Tuesday. Inside: a child's name, \"Emma,\" written\nseventeen times in blue ink, each letter smaller,\nthen larger, then fractured mid-loop as if the pen\nhad jumped. There's a phone number crossed out twice.\nA grocery list in someone else's hand: milk, eggs,\nthe word \"therapy\" underlined three times. Page 47\nholds a sketch\u2014a woman's profile, her hair too long\non one side, unfinished. The date: March 3rd, 2019.\nBelow it, a single sentence: \"She won't remember me.\"\nThe bus lurches. The notebook slides toward the well\nwhere lost things accumulate\u2014receipts, a child's shoe,\na wedding ring no one claims anymore.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000401",
+      "topic": "a radio playing in another apartment",
+      "form": "elegy without overt sentimentality",
+      "title": "Through the Wall",
+      "poem": "The neighbors' radio plays the same station\nevery morning at 6:47\u2014a jazz standard,\ntrumpet bleeding through the plaster\nlike blood through gauze. I know the DJ's voice now,\nhis careful laugh at his own jokes, the way he says\n*good morning, beautiful people* though it's dark,\nthough no one beautiful is listening except\nmaybe Mrs. Chen on the other side, who used to sing\nin the shower before the surgery. Before\nthe apartment went quiet for three weeks, then the radio\nappeared. Some mornings it's talk\u2014a man\ndiscussing prostate health with the certainty\nof someone who has nothing left to lose\u2014and some mornings\nit's that trumpet again, the same song, maybe,\nor another one that sounds identical.\nI've started timing my coffee to it, the click\nof the dial, the bloom of sound that means\nshe's awake, she's there, she's turning the knob\nwith her good hand. Last Tuesday it didn't come on.\nI stood in my kitchen for fifteen minutes.\nThen it crackled back\u2014a different station, voices\nin Cantonese, a cooking show where someone\nwas explaining how to bone a fish\nwithout breaking the spine.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000362",
+      "topic": "a mountain road blocked by fog",
+      "form": "short lyric poem",
+      "title": "Route 7, November",
+      "poem": "The guardrail disappears at the third switchback.\nMy daughter's college acceptance letter\nsits unread on the passenger seat\u2014she chose\nthe school three states away, the one\nI'd never heard of until the email came.\nThe fog thickens. I can see the hood ornament,\nnothing beyond. A semi passed me\nfive miles ago, its taillights swallowed whole.\nThe road still climbs\u2014I feel it in the engine's whine,\nthe steering wheel's slight resistance\u2014but the world\nhas narrowed to this cocoon of white.\nMy hands grip at ten and two.\nShe didn't call to tell me. The letter\narrived Tuesday. I found it Wednesday,\ncalled the main number, confirmed she'd registered.\nThe fog smells like wet asphalt and pine,\nlike the pass where we stopped when she was four,\nwhere she refused to look over the edge,\nheld my hand so tight it left marks.\nI ease off the gas. The yellow line appears,\nthen vanishes. One mile to the summit,\nthe sign had said, back when I could read signs.\nI keep driving toward the sound of my own breath,\nthe small red glow of brake lights ahead\nthat aren't really ahead, just the fog\nremembering the shape of a car.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

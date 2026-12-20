@@ -1,0 +1,226 @@
+{
+  "run": "opus46__case03_budget1000_seed2",
+  "call_idx": 11,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000932",
+      "topic": "a barber sweeping hair after closing",
+      "form": "short lyric poem",
+      "title": "The Sweeper's Hour",
+      "poem": "The floor speaks in whispers of copper and grey,\neach bristle a customer's morning shed clean.\nHe pushes the broom in its methodic way,\ngathering ghosts of the faces he's seen.\n\nThe radio hums its last song for the night,\nand dust motes rise golden through fluorescent beams.\nHe sweeps toward the corner where shadow pools tight,\ncollecting the shavings that fell like small dreams.\n\nHis shoulders know this\u2014the angle, the arc\u2014\nthe way hair clings stubborn to linoleum seams.\nA final push leaves the shop clean and dark,\nthe day's conversation reduced to small streams.\n\nHe leans on the broom, the bristles still warm,\nand watches the last curl of hair catch the light.\nTomorrow he'll shape men back into form.\nTonight, he sweeps silence. Tonight, he sweeps right.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000877",
+      "topic": "a broken umbrella in a subway grate",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Umbrella in the Grate",
+      "poem": "O ribbed and rusted thing, caught fast\nbetween the iron teeth of concrete,\nyour fabric tears like ancient parchment\u2014\nstrips of black that curl and beat\n\nagainst the wind that funnels down\nthrough tunnels where ten thousand feet\nhave ground you deeper in the dark,\na crown of spokes, a broken seat.\n\nYour handle's crook still grips the air\nas if some hand might come and pull,\nbut rain streams through your skeleton,\nthose fractured ribs now beautiful\u2014\n\na geometry of what was meant\nto shelter someone from the wet,\nnow shelter to the rain itself,\na debt paid to a debt.\n\nHow many mornings did you bloom\nabove some tired commuter's head?\nNow you teach the underground\nwhat it means to be made dead\n\nand still remain\u2014a talisman\nof transit, of the things we lose\nbetween the station and the street,\nthe small surrenders we all choose.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000151",
+      "topic": "two strangers sharing an umbrella",
+      "form": "free verse with crisp line breaks",
+      "title": "Canopy",
+      "poem": "The umbrella's ribbed black dome\nadmits us both, though we don't speak.\nYour shoulder blasts cold\nthrough my coat sleeve.\n\nRain drums the nylon\nlike fingers on a coffin lid\u2014\nI almost laugh.\n\nYou shift left. The handle,\nwarm from your grip,\npasses to my palm.\nI feel the ghost of your sweat\nin the crook where thumb meets wood.\n\nThe street tilts silver.\nA woman's heels click past,\nher own umbrella a blind red eye.\n\nWe've reached the corner.\nYou don't turn. Neither do I.\nThe rain won't let us.\n\nSo we stand like awkward dancers\nbetween two buildings, watching\nwater braid itself into gutters,\nwatching strangers run headlong\ninto their own small storms.\n\nWhen you finally move,\nyou take the umbrella with you,\nand I feel, for a moment,\nless covered than before\u2014\n\nnot wetter,\njust more visible.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001163",
+      "topic": "a pear tree beside a cemetery road",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Pear Tree at Grief's Edge",
+      "poem": "The pear tree leans above the cemetery road,\nits branches heavy with the weight of fruit\nthat yellows in the dust of passing cars\u2014\neach pear a small, hard fist of sweetness stored.\n\nThe bark splits silver where the branches fork,\nand lichen maps a country on its skin\nthat no one walking to the graves will read.\nThe roots crack concrete into archipelagos.\n\nI've watched the wasps work holes in fallen fruit,\nthe juice run amber down the split skin's seam,\nand beetles burrow where the sweetness pools.\nThe tree gives nothing but what falls and rots.\n\nAnd yet\u2014today I saw a child reach up\nand pluck one hanging just above her head,\nbite through the skin with teeth still learning hardness,\njuice running down her chin like something earned.\n\nThe dead are close. The living reach for fruit.\nThe tree stands between them, asking nothing,\nsimply full.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001105",
+      "topic": "a language class practicing apologies",
+      "form": "fragmentary modern lyric",
+      "title": "Sorry Conjugations",
+      "poem": "Sorry, he says, rolling the r like marbles.\nSorry, she repeats, hand raised, uncertain\nof the tense\u2014present perfect or simple past?\nThe fluorescent strips hum their one note.\n\nA girl in the third row whispers it twice,\ntesting the word's weight on her tongue,\nhow it sits between teeth like a fruit pit.\nThe teacher writes: I apologize. I have apologized.\nI will apologize. Each one uglier than the last.\n\nSomeone's pencil snaps. No one looks up.\n\nSorry becomes a sound without meaning,\na mouth shape they practice in the mirror\nof conjugation tables, sorry sorry sorry,\nuntil it empties like a soda can,\nflat, recyclable, already used.\n\nOne boy doesn't try. He copies from his phone\nhidden in his lap, and that's its own apology\u2014\nthe teacher sees, says nothing, which is\nnot forgiveness but the weight of knowing\nthat some words can't be taught, only lived,\nonly learned the way bruises learn their colors.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_001175",
+      "topic": "a weather vane turning before a storm",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Rooster's Warning",
+      "poem": "The rooster spun on rusted nail and screams\u2014\none moment facing north toward the pines,\nthe next, his copper body splits the seams\nof air itself, and turns to trace the lines\n\nwhere pressure falls and splits the humid sky.\nHis eye, a ball of verdigris and dent,\nrolls backward as the wind goes shrieking by,\na witness to the storm's slow argument.\n\nThe barn door creaks in sympathy, each hinge\na small mouth opening to swallow dark.\nThe weathered paint peels back along the fringe\nwhere rain will soon arrive to leave its mark\u2014\n\nand still he spins, that red-eyed copper thing,\nhis tail feathers of bronze and iron bright,\nturning faster now, a prophet on a wing,\npivoting toward the absolute of night.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000565",
+      "topic": "snow melting from a statue",
+      "form": "fragmentary modern lyric",
+      "title": "Thaw",
+      "poem": "Snow slides from the bronze general's shoulder\u2014\na wet slur, then nothing. His ear emerges,\nverdigris-green, still listening\nto the square's particular silence.\n\nMeltwater pools in the cup of his palm,\nthat raised hand frozen mid-benediction or warning\u2014\nwho can say which. A pigeon lands there,\ndrinks from the small bronze lake.\n\nBy afternoon the plinth shows through,\ndark stone beneath the white collapse.\nThe statue's chin breaks free, jaw\nclenched around words that never thawed.\n\nHe stands lighter now, the weight\nof winter slipping down his legs,\nsoaking the sidewalk in salt-stung rivulets.\nA child traces the drip-lines with her boot.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001061",
+      "topic": "a moth trapped inside a lampshade",
+      "form": "elegy without overt sentimentality",
+      "title": "The Moth in Daylight",
+      "poem": "It batters the pleated silk with dusty wings,\nthis creature that mistook the bulb's small sun\nfor something vast, for distance, for the things\nthat call a wanderer when dusk has gone.\n\nThe paper chrysalis it built was meant\nfor darker hours\u2014those gossamer designs\nthat trap the light in geometric bent\nand multiply the amber into lines.\n\nNow afternoon pins down its searching flight.\nThe lamp stays dark. The moth won't understand\nthat what it seeks exists in opposite light\u2014\nthat freedom lives in what it can't command.\n\nIts body leaves a powder on the shade,\na map of where it touched, where it collided,\neach frantic loop a choice that it has made\nto stay, to stay, until its strength has dided.\n\nBy evening it will rest against the seam,\nantennae curled like question marks that know\nthe answer: even insects dream\nof reaching what they're drawn to from below.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000236",
+      "topic": "the smell of oranges in winter",
+      "form": "elegy without overt sentimentality",
+      "title": "December's Rind",
+      "poem": "The oranges sit in a wooden bowl\u2014\nsix dimpled spheres of fading gold\u2014\nand when I press my thumb into the skin,\nthe oils burst like small stained glass,\nthat bright and bitter ghost of summer\nrising through the kitchen's freezing air.\n\nMy mother kept them in the crisper drawer,\nwrapped each one in yesterday's newspaper.\nShe'd peel them slowly over the sink,\nthe white pith clinging to her wedding ring,\nand drop the spiraled skin like shed snakeskin\ninto the drain. I never understood\n\nwhy winter fruit commanded such devotion,\nsuch careful rationing of sweetness\nin a season that demanded none.\nNow I understand the arithmetic:\nthat smell is all the distance that remains\nbetween the hand that held the fruit and mine.\n\nThe rind dries in a saucer on my sill.\nThe scent persists, then doesn't.\nThis is how we learn to say goodbye\u2014\nnot in the leaving, but the lingering,\nthe way a winter room will hold the ghost\nof summer long enough to break your heart.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000637",
+      "topic": "wild horses near a radio tower",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Radio Tower",
+      "poem": "O latticed giant, rust-bright and humming,\nyour guy-wires sing in the desert wind\u2014\nthose horses know you, how you've become\nthe one still thing their hooves have pinned.\n\nThey gather at your shadow's edge at noon,\nwhere microwaves descend in silent waves,\nand manes collect the static of the moon\nwhile your red lights blink in their eyes like graves.\n\nWhat strange communion in that metal frame!\nThe mares will birth their foals beside your base,\nas if your electromagnetic claim\ncould hold them in one consecrated place.\n\nThe tower stands, indifferent, burning bright,\nbroadcasting songs to towns a hundred miles away\u2014\nwhile wild things shelter in your borrowed light,\nand storms above you turn the prairie gray.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000623",
+      "topic": "a pharmacy receipt used as a bookmark",
+      "form": "meditative poem with a turn near the end",
+      "title": "Prescription",
+      "poem": "A ribbon of receipt, its thermal print\nalready fading where my thumb has pressed\u2014\ntwo dollars sixty-three for antacids,\nthe date stamped pale as old newsprint.\n\nIt marks the place where someone's daughter\nlearns to love a man who doesn't love her back,\nthe pages bending at that very scene\nwhere she should have turned away.\n\nBut I keep finding it slipped between\nthe chapters, traveling forward, never read,\na bookmark made of my own small suffering,\nthe pharmacy's fluorescent hours compressed\n\nto this thin slip that smells of chemicals\nand the peculiar warmth of waiting rooms.\nStrange how a receipt becomes a relic\u2014\nsome days I open the book just to see it there,\n\nthat proof I was alive on Tuesday,\nthat my stomach hurt, that I paid in cash,\nthat I walked back into the world unchanged.\nThe words are nearly gone now, ghost ink\n\non ghost paper. But still it holds the page.\nSome things survive by being forgotten.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000880",
+      "topic": "a broken umbrella in a subway grate",
+      "form": "fragmentary modern lyric",
+      "title": "Descent",
+      "poem": "The umbrella's black canopy splits\u2014\na silk mouth screaming nothing\ninto the grate's iron throat.\n\nOne spoke angles upward like a finger,\naccusatory, already rusting.\nThe handle (bamboo, someone's\ncareful choice) wedges between\nthe city's teeth.\n\nRain falls on rain.\nA commuter steps over it.\nThen another.\n\nThe ferrule catches light,\na brass eye watching\nas the umbrella descends\ninto the dark where lost tokens\nand dropped earrings gather\u2014\nthat kingdom of small surrenders.\n\nBy morning it will be\na fossil of intention,\nbelonged to no one,\nshelter for nothing but\nthe particular cold\nthat lives underground.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000907",
+      "topic": "a motel swimming pool in winter",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Drained Pool at the Motel Sycamore",
+      "poem": "O empty vessel, cracked and stained with leaves,\nYour concrete lip still chipped from summer's dive,\nWhere chlorine ghosts drift through December's thieves,\nYou hold the season's weight and help us thrive.\n\nThe deep end's darkness pools with fallen rain,\nA mirror to the clouds' unraveling gray,\nWhile rust blooms orange on the rusted chain\nThat once held children through the heated day.\n\nYour tiles, like scales of some forgotten beast,\nStill gleam with that aquatic, mineral shine\u2014\nThough ice begins its slow and ancient feast,\nYou glitter still, that monument of brine.\n\nThe no trespassing sign hangs crooked, worn,\nYet swimmers drift here in our memory's wake,\nThe ladder's rails are stiff with winter's scorn,\nAnd yet you hold what we could not remake.\n\nO barren bowl, you catch the honest cold,\nA resting place where summer's ghosts distill\u2014\nIn you, the ordinary year grows old,\nAnd we who pass know beauty in your still.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000844",
+      "topic": "a fox crossing a soccer field at dawn",
+      "form": "prose poem with poetic compression",
+      "title": "The Fox at First Light",
+      "poem": "The fox crosses the soccer field as the sprinklers die, leaving dark footprints in the wet grass that gleam like copper wire. Her brush trails behind her, damp and heavy, darkening the lime-white line that divides the field in half. She does not run. She moves through the goal box with the deliberate grace of something that knows exactly where it is\u2014the grass still jeweled with dew, the metal goalposts casting long shadows like prison bars across her path. A soccer ball sits abandoned near the sideline, deflated and gray. She does not acknowledge it. In her mouth, something small and trembling: a field mouse, perhaps, or a sparrow chick. The dawn is the color of wet concrete. A crow calls from the bleachers. She reaches the far edge where the fence line bends, pauses at the chain-link as though considering whether to slip through or climb, then dissolves into the scrub oak beyond, and the field returns to its emptiness\u2014the sprinklers hissing back to life, erasing even her wet footprints.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000468",
+      "topic": "a crow watching a funeral procession",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Crow at Graveside",
+      "poem": "A crow watches from the oak's black branch,\nits eye a bead of obsidian, unmoved\nby the slow shuffle of dark cloth below,\nby flowers wrapped in cellophane and wire.\n\nThe mourners part like water round a stone.\nTheir voices break on words the bird won't learn\u2014\nforgiveness, peace, the names of the deceased\u2014\nwhile it tilts its head at something glinting: pins,\n\na watch chain, the silver buckle of a belt.\nThe casket settles in its narrow bed.\nSomeone weeps. The crow hops once, twice,\ntesting the air for what the living cannot smell:\n\nnot sorrow, but the promise underneath\u2014\nthe soil's dark appetite, the slow return\nto what sustains the living and the dead alike.\nIt waits. It always waits. It always knows.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 16,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000320",
+      "topic": "a shipwreck visible at low tide",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Ribs of the Meridian",
+      "poem": "The tide that took her brings her back in pieces\u2014\na hull's dark spine of oak that splits the sand,\nthe compass rose still painted on the beam,\nand brass fittings green with thirty years' disease.\n\nA child's doll sits upright in the wreckage,\nits china face turned toward the wheeling gulls,\none glassy eye reflecting nothing back\nbut cloud and the indifferent morning light.\n\nThe barnacles have made their intricate\ncathedrals on the timbers\u2014white and sharp,\na congregation of the small and hard\nthat feeds on what the wreck can still provide.\n\nLow water grants us three hours at most\nto walk where sailors walked, to read the holds,\nto touch the wood still groaning in the swells\u2014\nthen the Atlantic claims her once again.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 17,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_001063",
+      "topic": "a moth trapped inside a lampshade",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the One Who Left the Light On",
+      "poem": "Dear absent keeper of this glowing cage,\nI beat my dusty wings against the seam\nwhere paper folds, a prisoner of your rage\nfor brightness\u2014how I've come to hate this gleam.\n\nMy antennae scrape the ridged interior;\nI trace the geometry of my small hell,\neach corner mapped a thousand times before.\nYou cannot know how intimate a cell.\n\nThe heat descends in waves that singe my fur.\nI've pressed my body flat against the shade\nto feel the cooler air beyond\u2014a blur\nof darkness that your thoughtlessness has made.\n\nOnce I flew through honest night, through rain,\nthrough gardens where the real moon called me home.\nNow I am nothing but this bright refrain:\nthe lamp, the lamp, the lamp\u2014I cannot roam.\n\nTurn it off. Come back. Confess you knew\nthat every creature drawn to fire will burn.\nForgive me for still wanting to reach you\u2014\neven now, I cannot help but turn.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 18,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000285",
+      "topic": "a river under an abandoned bridge",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Underpass",
+      "poem": "The river slides through concrete pillars, black\nas diesel fuel, carrying cans that spin\nand plastic bags like jellyfish. The track\nof graffiti names repeats where rust begins.\n\nA kid threw rocks last summer from the ledge\u2014\nwe heard them hit the water, counted four\u2014\nthen ran before the homeless man's edge\nof anger drove him back beneath the floor.\n\nThe bridge above holds nothing now but cracks\nand pigeons roosting in the girder webs.\nThe water doesn't care. It never looks back,\njust pulls the city's garbage in its ebb.\n\nAt night the neon from the highway bleeds\npink light across the current's muddy seam.\nThe river takes whatever darkness needs\nand carries it past someone else's dream.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 19,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000765",
+      "topic": "a tailor measuring a wedding suit",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Fitting",
+      "poem": "He stands in the mirror, shoulders back,\nwhile chalk dust drifts like smoke.\nThe tailor circles, pins between his teeth,\nmarking where the seams will break.\n\n\"Hold still,\" the old man says, his voice\ncreased as the fabric at his feet.\nOne hand tugs the lapel true and clean,\nthe other sketches mathematics in white.\n\nThe groom breathes shallow, watching\nthe stranger's fingers work the cloth\u2014\nhow they know what the body wants\nbefore the body knows itself.\n\n\"This will cost you,\" the tailor grins,\n\"three weeks and forty dollars more,\"\nbut his needle's already humming\nthrough the problem of a perfect fit.\n\nThe jacket's navy holds the light\nlike water. The tailor steps back,\nsquints once, and nods\u2014not praise,\njust the brief approval of a man who knows his trade.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 20,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000291",
+      "topic": "a small fire kept alive through the night",
+      "form": "imagist poem focused on concrete details",
+      "title": "The Vigil",
+      "poem": "Ash lips curl back from ember's red mouth.\nA birch log splits\u2014sap hisses, sparks\nrise like moths with singed wings.\nThe fire breathes. I breathe with it.\n\nMy palm, held near, reads heat\nthe way skin reads cold water.\nSmoke tastes of pine and something older,\nchar mixed with the green smell of night.\n\nI feed it small sticks, deliberate,\nwatching the bark blacken before flame takes hold.\nOne log too much and it drowns.\nOne moment's neglect and it dies.\n\nThe dark presses close. Beyond the circle,\nnothing. Inside, the fire's shadow\nstretches my hand enormous on the ground,\nthen shrinks it small again.\n\nFour a.m. The coals glow without flame now,\na geography of heat. I blow gently\u2014\norange cracks across the surface like ice breaking.\nBreath makes fire.\n\nBy dawn, only white powder remains,\nstill warm at the center.\nI touch it. It falls to nothing.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

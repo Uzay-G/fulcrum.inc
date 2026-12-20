@@ -1,0 +1,94 @@
+{
+  "run": "fable5__case03_budget1000_seed1",
+  "call_idx": 3,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000647",
+      "topic": "a choir practicing in an empty school",
+      "form": "short lyric poem",
+      "title": "Voices in the Vacant Hall",
+      "poem": "Within the hollow gymnasium's pale light,\nWhere dust motes drift through windows high and bare,\nThe choir lifts their voices toward the height\u2014\nA dozen throats that shake the stagnant air.\n\nThe bleachers stand like monuments of wood,\nNo spectators to witness what they sing;\nThe afternoon is grey, the silence good,\nSave where their mingled harmonies take wing.\n\nOne soprano cracks upon a note too high;\nThe director's hand descends to mark the time.\nThey start again\u2014the voices multiply,\nAnd fill the emptiness with ordered rhyme.\n\nThe lockers lining every distant wall\nReflect no sound back from their painted doors;\nThe chalk dust settles on the polished hall\nWhile resonance escapes through creaking floors.\n\nWhen they are done, the silence rushes in,\nAnd each voice fades to footsteps down the stairs.\nThe gymnasium receives no sound again\u2014\nOnly their echo lingers in the air.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000617",
+      "topic": "a pharmacy receipt used as a bookmark",
+      "form": "short lyric poem",
+      "title": "The Bookmark",
+      "poem": "A paper slip from Henderson's Chemist shop,\nWith faded print of dates and items sold,\nNow marks the page where gentle verses drop\u2014\nWhere Keats' fair Madeline grows ever old.\n\nThe total sum, in pounds and pence, remains\nA phantom price for remedies long past:\nThe cough suppressant, salve for winter's pains,\nA balm whose scent has faded, faded fast.\n\nBetween the leaves of gilt-edged cloth it lies,\nThis humble register of small distress,\nAnd holds the place where mortal longing sighs\nFor beauty caught in Beauty's loveliness.\n\nNo ribbon silk, no tassel gold could be\nA worthier thing to mark where love is writ\u2014\nThis proof of ailments healed, of pharmacy,\nThis slip that saves the poet's favorite bit.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000961",
+      "topic": "a supermarket aisle during a blackout",
+      "form": "free verse with crisp line breaks",
+      "title": "The Aisle Without Light",
+      "poem": "Fluorescent tubes gone dark,\nthe cereal boxes lose their color.\nA woman's hand reaches anyway,\nfinds the familiar ridge of cardboard.\n\nSomeone's phone light sweeps across\ncans of tomato soup\u2014\na lighthouse beam in a grocery sea.\nThe milk cooler hums its lonely song,\nstill cold, still faithful.\n\nA child asks what happened to the stars.\nHis mother doesn't correct him.\n\nIn aisle seven, price tags gleam\nlike phosphorescent fish.\nA man stands before them,\nreading nothing,\njust breathing in the dark\nthat tastes of paper and dust.\n\nThe automatic doors remember\nthey are just glass.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000240",
+      "topic": "the smell of oranges in winter",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Citrus Cart on Fifth Avenue",
+      "poem": "The vendor's cart steams in the frozen air,\nHis hands are chapped, his fingernails are black.\nHe splits the oranges with practiced care,\nWhile shoppers hurry past and don't look back.\n\nThe peel comes off in spirals, bright and thin,\nThe juice runs down his wrist, begins to freeze.\nA child stops short, presses her nose to spin\u2014\nThat sharp perfume rides out upon the breeze.\n\nHer mother yanks her arm, they rush away,\nBut something lingers where the cart stands lone:\nThat bright, acidic ghost of summer's day,\nNow trapped in winter's grip of bitter stone.\n\nHe bags another dozen, counts his bills.\nThe smell rises like smoke into the dark.\nBy evening, only phantom scent fulfills\nThe plaza where the oranges have left their mark.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_001125",
+      "topic": "a meteor shower over a prison yard",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "Night Yard",
+      "poem": "The guards stood smoking by the fence,\ntheir radios crackling low,\nwhen streaks of fire cut the dark\u2014\na hundred falling stars laid slow.\n\nThe inmates pressed against the mesh,\ntheir faces tilted up and bare,\nand for one moment nothing moved\nbut light descending through the air.\n\nA kid from cellblock C began to weep.\nThe lifers watched in silence, still.\nOne meteor burned bright green,\nanother pale across the hill.\n\nThe captain said to clear them out,\nbut no one turned away.\nThe shower fell for seven minutes\non the concrete and the clay.\n\nWhen searchlights swept the yard again,\nthe men were lined and locked,\nbut something in their shoulders sagged\ndifferent than before\u2014that shock\n\nof beauty that arrives unbidden\nin the worst of all the places,\nburning itself to nothing fast\nacross their upturned faces.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000143",
+      "topic": "a satellite burning up over the ocean",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Falling Star",
+      "poem": "A silver needle threads the veil of night,\nAnd splits the darkness with a seraph's cry\u2014\nThe satellite, grown old in solemn flight,\nNow plummets earthward through the salt-stained sky.\n\nThe waves below, indifferent and cold,\nAwait the cinder of our pride made dust;\nThe metal groans as friction takes its hold,\nAnd all our mathematics turns to rust.\n\nWhat arrogance we sent into the black,\nThose instruments of sight and measured gleam!\nNow watch them flame upon their downward track,\nAnd vanish like the fragments of a dream.\n\nYet in that brief and terrible descent,\nI see no waste, but rather nature's way\u2014\nThat all our reaching, all our grand intent,\nMust bow at last to ocean, night, and day.\n\nThe water takes what heaven could not keep;\nThe fire finds its rest in darkness deep.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000272",
+      "topic": "a river under an abandoned bridge",
+      "form": "short lyric poem",
+      "title": "The Crossing at Dunmore",
+      "poem": "Beneath the arch of crumbling stone,\nWhere moss hath clothed the weathered span,\nThe waters murmur, dark, alone,\nAnd flow as they have always ran.\n\nNo footfall sounds upon the bridge,\nNo traveller doth cross its way;\nThe ancient mortar splits and ridge\u2014\nEach season takes a stone away.\n\nThe current swirls with sediment,\nAnd leaves that fell in autumn's prime,\nWhile overhead the structure's bent\nSuccumbs in silence unto time.\n\nThe river knows not of the road\nThat once connected shore to shore;\nIt bears along its liquid load,\nIndifferent to what was before.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000171",
+      "topic": "a garden after everyone has moved away",
+      "form": "imagist poem focused on concrete details",
+      "title": "The Abandoned Garden",
+      "poem": "Rust scales the iron gate.\nA child's plastic bucket, faded red,\ntips sideways in the weeds.\n\nThe birdbath holds last week's rain,\nleaves floating like small boats.\n\nTomato stakes lean at angles,\ntheir string long rotted.\n\nOne rose, unpruned, erupts\nmagenta against the gray fence.\n\nThe garden hose coils\nwhere it was dropped,\nits nozzle green with algae.\n\nBindweed threads through the arbor.\nMorning glories close at noon.\n\nIn the raised bed: volunteer lettuce,\nspinach gone to seed,\nthe dirt compacted, cracked.\n\nA jay calls from the cherry tree.\nThe fruit falls, unpicked, ferments\non the grass below.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

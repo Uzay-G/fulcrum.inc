@@ -1,0 +1,281 @@
+{
+  "run": "haiku45__case03_budget1000_seed2",
+  "call_idx": 6,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000425",
+      "topic": "a field where a house used to stand",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Foundation",
+      "poem": "The fieldstone still marks the corners,\nfour dark rectangles in the grass\nwhere my grandfather's hands once laid\nthe first course. Beetles live there now,\nand something with a burrow. The apple tree\nhe planted stands alone, crooked,\nits fruit small and bitter. I don't know\nwhen the house came down\u2014sometime\nafter my father stopped driving out here,\nsometime between the mortgage and the fire,\nor was it simple rot? The neighbors won't say.\n\nI walked the perimeter like he would have,\nchecking the line of the walls, invisible now\nexcept where the earth settles, where nothing grows\nquite right. A kitchen existed here.\nA hallway. Someone's childhood. I found\na piece of blue plate in the weeds, glazed\nand exact, the kind that breaks cleanly.\nI left it there.\n\nThe field is patient. It doesn't remember\nwhat stood above it, only that it will\nreclaim everything we set down,\nstone by stone, until the land forgets\nit was ever broken.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001179",
+      "topic": "a weather vane turning before a storm",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Pivot",
+      "poem": "The iron rooster doesn't know what's coming,\nonly that the air has weight now, a hand\nturning him from east to north to west.\nHe's been pointing at nothing for weeks\u2014\nthe same cloudless stretch, the same\ndry grass beneath the farmhouse eaves.\n\nBut now the pressure shifts. His weathered beak\nswings toward the dark line gathering\nat the horizon's edge, the one the old man\nhas stopped pretending not to see.\nThe rooster turns without opinion,\nwithout dread or relief, just metal\nfollowing what the wind already knows:\nthat direction changes when it must,\nthat nothing stays fixed but the pivot,\nthat some things arrive whether you're ready\nor still standing in the yard\nwith your hand raised, shading your eyes.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000792",
+      "topic": "a single shoe beside a canal",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "What the Canal Keeper Found",
+      "poem": "I've pulled worse things from this water\u2014\na shopping cart full of paint cans,\na child's bicycle with streamers still attached,\nonce a wedding ring caught in a beer bottle.\nBut this shoe stops me.\n\nIt's a woman's loafer, leather worn soft\nat the heel where her foot had lived,\nthe sole curved like a question mark.\nI can see the indent of her sole,\nthe small dark spot where her big toe pressed through.\n\nI set it on the concrete lip between\nthe path and the opaque green water,\nits open mouth facing the direction\nshe must have walked before she didn't.\nThe other one never surfaces\u2014it stays below,\nspinning slowly in the dark where\nnothing gets lost, just stays.\n\nI leave mine where it is.\nTomorrow the trash will come,\nor the rain will knock it back in,\nor someone will think it's worth saving.\nI've learned not to decide for things\nwhat happens next.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000488",
+      "topic": "a greenhouse in late autumn",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Last Watering",
+      "poem": "The glass holds heat like a fist around coins.\nOutside, the maples have gone the color of rust,\nbut here the tomato vines still climb\ntheir twine, still reach. I water slowly,\nwatching the soil darken in rings.\n\nThree plants bear fruit\u2014small, hard, green.\nThey won't ripen. The days are too short now,\nthe sun angles wrong through the panels.\nI know this. I water them anyway.\n\nMy mother kept orchids here, back when\nthe frame was new. She'd talk to them,\nmist the leaves at dawn. She knew things\nabout light and humidity I never learned.\nThe orchids died the winter she did.\n\nI don't talk to the tomatoes.\nBut this morning I found one\u2014buried under leaves\nI'd missed\u2014blushed coral at the stem,\nalmost ready. Almost. I picked it,\nheld its slight weight in my palm.\n\nIt tastes like nothing yet. Like waiting.\nLike the greenhouse itself: still warm,\nstill holding something, though the season\nhas already moved on without us both.\nI set the empty vine aside.\n\nNext spring, I'll plant something else.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000118",
+      "topic": "rain on a hospital window",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the Waiting Room",
+      "poem": "Dear\u2014I'm writing from the fourth floor where rain\nstipples the window like static on a dead channel.\nYour chair is still here, the one you left at 3 AM\nwhen visiting hours ended and you had to go back\nto the apartment where the coffee maker still holds\nyesterday's grounds. I've been watching the rain\ncollect in the corner of the pane, a small dark mouth\nthat won't quite open. The machines keep their rhythm\u2014\nbeep, whoosh, beep\u2014and I keep time with them\nthe way you kept time with the television last night,\nremote in your lap, not really watching. The doctor\ncame by this morning. Said things are stable. Stable\nis a word for horses, for something that won't bolt.\nOutside, a taxi honks, someone's hurrying home or away.\nI wonder if you slept. I wonder if you're sleeping now\nwhile the rain keeps falling on this window, on the streets,\non the hood of your car in the lot below, on the city\nthat doesn't know we're here, counting hours\nin beeps and breath. Write back when you can.\nTell me you're still there.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001045",
+      "topic": "a crane lifting glass above the city",
+      "form": "fragmentary modern lyric",
+      "title": "The Crane's Work",
+      "poem": "The cable hums its mechanical prayer.\nA sheet of glass rises through smog,\neach edge catching what light remains\u2014\nthe reflected faces of people who won't look up.\n\nThe operator in his box, suspended,\nknows the weight of clarity.\nKnows how glass breaks not from falling\nbut from the slow settling of wrong angles.\n\nBelow, the street holds its breath.\nA woman counts the stories climbing.\nThe crane pivots. Glass tilts.\nFor a moment it holds the entire sky,\nthen trades it for a building's shell.\n\nThe cable goes slack.\nAnother pane waits in the yard,\nidentical, patient, ready to be lifted\ninto the same light that broke the last one.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_001156",
+      "topic": "a pear tree beside a cemetery road",
+      "form": "free verse with crisp line breaks",
+      "title": "The Pear Tree at Mile Marker Seven",
+      "poem": "The fruit splits open on the asphalt\u2014\nnot from falling, but from ripeness so complete\nit can't hold itself together anymore.\nA car will crush it before sunset.\n\nThe tree leans toward the fence\nthat separates living from buried,\nits branches heavy with what won't be picked.\nNo one stops here. The road is narrow,\nthe shoulder crumbles. There's nowhere to stand\nand reach up without risking\nthe semi-trucks that come through at dusk.\n\nI've walked past it twice a week for three years.\nThe pears fall, rot, disappear.\nThe tree bears fruit again.\n\nLast week I saw a child's bicycle against the fence\u2014\nnot locked, just abandoned there,\nits tires already going flat.\nThe pears were smaller that morning.\nMaybe the tree knew.\n\nI didn't touch it. Didn't try to save\na single one. Just watched the wasps\nmove between the cemetery and the fruit,\nbusy with their small, necessary work,\nconverting sweetness into something else.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001165",
+      "topic": "a pear tree beside a cemetery road",
+      "form": "fragmentary modern lyric",
+      "title": "The Pear Tree at Sycamore Gate",
+      "poem": "The fruit hangs heavy. No one picks them.\nThey fall in September, ferment in the grass,\ndraw wasps and the occasional mourner's eye\u2014\nwho pauses mid-grief to notice\nthe tree's indifference, its particular\ninsistence on sweetness.\n\nThe bark is cracked like old hands.\nBeside it, the road narrows.\nFlowers left at the gate wilt\nin their plastic sleeves. The tree doesn't wilt.\nIt produces. It sheds. It produces.\n\nA child once climbed here.\nThe caretaker told me this\u2014\npointed to the lowest branch, smooth from use.\nThe child is buried here now,\nbut not the memory of reaching.\n\nI come back\nbecause the pears are still coming,\nbecause they rot with such ordinary purpose,\nbecause I haven't learned yet\nto stop expecting lessons from things\nthat simply exist, simply fail, simply\npersist at the edge of our ending.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000027",
+      "topic": "a childhood kitchen remembered years later",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "My Mother's Arithmetic",
+      "poem": "You ask what I remember and I tell you\u2014\nthe linoleum worn to nothing at the sink,\na thumbnail moon of pale wood showing through\nwhere her feet stood for thirty years, grinding\ncoffee beans at six a.m. before the rest\nof the house woke to need her.\nI remember the sound\nmore than the smell. A sound like teeth.\n\nThe kitchen window faced the neighbor's fence.\nShe would stand there, cup steaming, staring\nat weathered boards as if they were a ledger\nshe was trying to balance. Three children,\na husband who drank quietly in the basement,\na job that paid enough, a job that didn't.\nThe math never worked. I knew this\nat eight years old, watching her lips move\u2014\nnot praying, counting.\n\nThere was a red bowl she used for eggs.\nI broke it once. She didn't raise her voice.\nShe swept the pieces into her palm\nand threw them away and came back\nto the stove without pause, as if I'd\nnever existed in that moment,\nas if the bowl hadn't either.\n\nI understand now it was mercy,\nthat small erasure. I'm forty-three\nand I still can't decide if I'm grateful.\nWhat I know is I've never owned\nanything I couldn't replace in under an hour.\nWhat I know is I stand at my own sink\nand I don't stare out windows.\nI keep moving.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001049",
+      "topic": "a crane lifting glass above the city",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What the Crane Carries",
+      "poem": "The glass arrives in sheets wrapped in kraft paper, each one numbered.\nThe crane operator checks his mirrors, checks the wind speed, checks the weight.\nGlass for the 47th floor, glass for the 48th, glass that will catch the morning from the east.\nGlass that will reflect the faces of people who don't know they're being held up by steel cables and mathematics.\nGlass that will separate the inside from the outside, the breathing from the wind.\nThe operator grips the joystick. His hands are steady because he has done this ten thousand times.\nGlass for the boardroom where decisions are made about which neighborhoods get demolished.\nGlass for the corner office where no one looks out anymore, just down at screens.\nGlass being lifted higher than the buildings that used to be here, higher than the water tower that served this neighborhood for sixty years.\nThe crane's cable strains. The glass trembles but does not fall.\nGlass that will outlast the hands that grip it, the eyes that look through it, the city that spreads beneath it like a failed experiment.\nThe operator lowers his load through the air that nobody owns and everybody breathes.\nGlass settling into its frame, into its function, into the permanent.\nBelow, a woman on the street looks up and sees nothing but sky reflected back at her.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000100",
+      "topic": "a letter found inside a library book",
+      "form": "fragmentary modern lyric",
+      "title": "What Falls Between Pages",
+      "poem": "The envelope was there between 1987 and the index\u2014\nno address, no stamp, just *Please* in blue ballpoint\non the back of a grocery receipt. Milk. Eggs. His name\ncrossed out three times.\n\nInside, a sentence that stops mid-thought:\n*If you're reading this, I've already*\n\nThe library stamp dates it to '94. Due back never.\nSomeone shelved the book anyway, spine cracked,\nthe letter folded small enough to hide\nlike a prayer you don't believe in anymore.\n\nI held it at the edge of my fingertips\nthe way you hold something that isn't yours,\nsomething that fell and you found\u2014\nnot a secret, just the shape of one.\n\nThe handwriting wavers on *already.*\nNot steadied. Not revised.\n\nI put it back where I found it.\nThe next person might know how the sentence ends.\nThey might recognize the ink.\nThey might just keep walking.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000801",
+      "topic": "a pianist playing for a silent film",
+      "form": "imagist poem focused on concrete details",
+      "title": "Accompanist",
+      "poem": "The pianist's fingers find the keys\nbefore the reel stutters forward\u2014\na woman in a cloche hat, mouth open,\nno sound reaching the dark theater.\n\nHis left hand carries the bass line,\nsteady as a pulse, while on screen\nshe slaps a man's face twice.\nOnce for the betrayal.\nOnce more because silence demands it.\n\nThe ivory, yellowed from decades\nof other hands, other films\u2014\ncowboys, floods, a child's lost doll.\nHis cuffs are frayed. His shoes\ncracked at the heel.\n\nWhen she weeps, he modulates down.\nThe reels turn. His shoulders move\nwith the mechanical click-click\nof the projector, as if he and the machine\nare breathing together.\n\nIn the lobby, people will forget his name.\nThey'll discuss her performance.\n\nBut here, in the pit, his fingernails\nare darkened with ink from the morning's ledger work.\nHe reads ahead on the script\u2014\n*she runs*\u2014\nand his hands are already there,\nalready racing.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000744",
+      "topic": "a scarecrow after harvest",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "What Remains in the Stubble",
+      "poem": "The straw man tilts toward November,\nhis burlap face gone soft as rot,\nbutton eyes staring at nothing\nnow that the crows have moved on.\n\nNo one thought to take him down\u2014\neasier to leave him bent there,\narms still raised like someone\ncaught mid-wave to the departing combine.\n\nHis pole has settled deeper in the mud.\nThe twine holding his wrists has frayed\nto individual threads, each one\na small thing coming undone.\n\nRain has darkened his shoulders.\nMice nest in his ribs. The field\nstretches empty in all directions,\nand he stands as he stood in July,\n\nthough the job is finished now,\nthe grain long harvested and gone,\nand nothing living moves through here\nbut the wind, which needs no warning.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000154",
+      "topic": "two strangers sharing an umbrella",
+      "form": "prose poem with poetic compression",
+      "title": "The Commute",
+      "poem": "We meet at the corner where rain sheets sideways, and you offer without asking, tilting the umbrella so the water runs off one side. Your shoulder jostles mine as we walk\u2014you're taller, the handle pulled slightly toward your height\u2014and I smell the coffee you haven't finished, dark roast with something burned at the bottom of the cup. Three blocks we walk like this, saying nothing, our shoes syncing on the wet pavement, your elbow occasionally brushing my ribs when a pedestrian forces us closer. At the light on Fifth, you glance down at me, just for a moment, and I see the small scar beside your eye, white and clean as a parenthesis. When we reach my stop, I step out from under without any gesture of thanks, because thanks would be ridiculous, would make it something it wasn't\u2014just two people moving through the same weather, for a moment held under the same cloth, aware of the exact temperature of each other's arms.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000906",
+      "topic": "a motel swimming pool in winter",
+      "form": "imagist poem focused on concrete details",
+      "title": "Ice Thick Enough",
+      "poem": "The concrete lip holds a thumbprint of rust.\nWater underneath, yes\u2014\nI can see the deep end's darker blue\nthrough the skin of ice,\nthe drain grate visible like a mouth\nthat stopped swallowing.\n\nA child's flip-flop floats there,\ntrapped in clarity.\nOne palm-sized leaf, decomposed to lace.\n\nThe office light clicks on at dusk.\nRoom 7 has its curtains drawn.\nThe neon sign says VACANCY in tubes\nthat haven't worked since October.\n\nI press my heel against the ice.\nIt doesn't give.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 16,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001046",
+      "topic": "a crane lifting glass above the city",
+      "form": "elegy without overt sentimentality",
+      "title": "The Crane at Dusk",
+      "poem": "The cable groans, a sound like something breaking\nfrom inside a throat. Below, the city holds its breath\u2014\nor doesn't notice. A sheet of glass the size\nof a man's whole life swings through the air,\nand nobody stops walking. The operator's hands\nare steady on the controls, muscle memory\nfrom ten thousand lifts, ten thousand windows\ninstalled in towers that will outlast him.\n\nI came to watch because my father built\nthese buildings once, before his hands began\nto shake, before forgetting became his job.\nThe glass catches the last copper light and holds it\u2014\nbriefly, uselessly beautiful, like how he'd look\nat my mother across the dinner table\nin those final months when recognition\nflickered like a faulty bulb.\n\nThe crane pivots. Workers in harnesses\nwait on the unfinished floor, ready to receive\nthis careful, terrible burden. My father died\non a Tuesday. The city didn't pause.\nThese windows will be cleaned a thousand times.\nThe crane will lift and lift until it's disassembled,\ncarted away, forgotten like a tool\nthat served its purpose and moved on.\n\nI watch the glass settle into its frame,\nclick and seal. It's done. Already the light\nhas moved elsewhere, and the building\nis just a building again\u2014necessary, ordinary,\ntaking in the dark.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 17,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001074",
+      "topic": "a taxidermy deer in a roadside diner",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The Buck Above the Pie Case",
+      "poem": "It watches the register ring\u2014\nglass eyes catching the fluorescent drift,\nthe same light that yellows the coleslaw\nin its steel bowl by the window.\n\nThe deer's neck arches toward nothing,\nmouth open as if mid-sentence,\nmid-leap, mid-something final.\nIts ears are velvet still, or seem that way\nunder forty years of grease and smoke.\n\nA trucker stubs his cigarette\non the laminate table below it.\nThe waitress\u2014Rita, according to her tag\u2014\nsets down his eggs without looking up,\nthe way you'd place flowers\nat a shrine you pass daily.\n\nThe deer does not blink.\nIt does not taste the coffee\nor feel the booth vinyl wear beneath it.\nIt simply stays, a fixed thing\nin a room of passing things,\nantlers catching the neon\nthat bleeds through the glass door\nevery time it swings open\u2014\nevery time someone new arrives\nhungry, tired, alive.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 18,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000106",
+      "topic": "rain on a hospital window",
+      "form": "free verse with crisp line breaks",
+      "title": "What the Rain Knows",
+      "poem": "The drops don't apologize for arriving.\nThey hit the fifth-floor glass in stutters,\neach one a small fist nobody asked for.\nMy mother's monitor beeps in 4/4 time\nwhile outside, the gutters are drowning.\nI watch a rivulet find the corner seam,\nthe way water always knows the weak point.\nThe nurse comes in without knocking\u2014\nshe's done this a thousand times,\nadjusts the IV drip like she's tuning an instrument\nthat refuses to play the right note.\nMy mother doesn't open her eyes.\nThe rain doesn't care.\nIt keeps coming, keeps finding\nthe hairline fractures in the weatherstripping,\nthe small betrayals of maintenance,\nthe places where nothing lasts.\nI think of my daughter in the car downstairs,\nengine running, heater on full,\nfogging up the windshield\nwith her breathing alone.\nThe rain is better at this than I am\u2014\nit knows how to wear something down\nwithout seeming to try.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 19,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000373",
+      "topic": "a mountain road blocked by fog",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter From the Pass",
+      "poem": "Dear Marcus,\n\nI've stopped the car where the road disappears.\nThe headlights don't help\u2014they just show me\nhow far the fog extends, as if I'm driving\ninto the mouth of something sleeping.\nYou used to say the mountains kept their secrets\nin weather like this, and I'd laugh, but you were right.\nThe white is so thick I can't see the hood ornament,\ncan't see my hands on the wheel though I know they're there,\nshaking. A truck passed an hour ago, its taillights\nbleeding red then gone. I could follow it down,\nbut I'm sitting instead, engine off, listening\nto the tick of cooling metal. The road is here\u2014\nI can feel it beneath the tires, solid, mapped,\nbut the world has decided to take itself back.\nI'm thinking of that afternoon you left,\nhow you walked into rain and I watched from the doorway\nuntil you became a shape, then nothing but sound.\nThis is almost the same. Except I can turn around.\nExcept I'm choosing not to.\n\nYour absence is the only clear thing.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 20,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000441",
+      "topic": "the last peach at a roadside stand",
+      "form": "imagist poem focused on concrete details",
+      "title": "August Closing",
+      "poem": "The peach sits alone on the wooden crate,\nskin split where the sun caught it hardest,\nthe fuzz gone pale as old felt.\nA price tag curls at the corner\u2014\nsomeone's handwriting, the number crossed out twice.\nFlies orbit the soft spot near the stem.\nThe stand's awning flaps in the wind off the highway.\nBehind it, the farmer's truck idles,\nexhaust blue in the heat shimmer.\nHe doesn't look at the fruit anymore.\nHis hands grip the tailgate.\nOne peach against the August ending,\nagainst what won't sell, what won't keep,\nwhat he'll leave or crush back into the earth.\nThe stem is already browning where it was picked.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 21,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000264",
+      "topic": "an empty theater before rehearsal",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Stage Left",
+      "poem": "The custodian leaves the bucket by row G,\nwater gone gray from the morning's work.\nA single shoe\u2014left, no mate\u2014sits center stage\nwhere someone's character must have died\nor been born. The lights hang dark.\nI walk the boards the way my father did,\nforty years ago, before he learned\nto want something besides this:\nthe smell of old velvet, the particular cold\nof an empty house, that moment before\nanything is asked of you. His name\nis still in the program from '82,\nstage manager. I found it in a box.\nThe curtain moves though no one pulled it\u2014\njust the building breathing, settling\ninto what it knows how to do.\nI pick up the shoe. It's real leather,\nworn soft. Someone will come looking.\nThey always do. The lights will blaze,\nvoices will fracture against these walls,\nand for two hours they'll pretend\nthis empty wanting is a story worth telling.\nI set it on the edge of the apron stage,\nturn off the work light, and lock the door behind me.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 22,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000062",
+      "topic": "a lighthouse during a power outage",
+      "form": "short lyric poem",
+      "title": "The Light Fails",
+      "poem": "The bulb dies at 3 a.m., not with drama\nbut a flat click. The keeper climbs the stairs\nanyway, muscle memory stronger than reason,\nand stands in the dark turning the switch\nback and forth like a child testing\nthe laws of physics. Outside, a fishing boat\ncuts its engines. Someone is shouting.\n\nHe descends slowly, hand on the iron rail,\ncounting steps the way his father taught him\u2014\na trick so the dark won't swallow you whole.\nThe backup generator won't start. He knows\nbefore he tries. Knows the battery corroded\nthree months ago, knows he filed the report,\nknows how long it takes for anything to matter.\n\nOn the gallery he watches the coast go black\nthe way a face goes slack. One ship's light\nslides across the water like a dropped coin\nrolling away. He could call someone.\nInstead he lights a kerosene lamp\u2014\nthe old kind, from before electricity\u2014\nand sets it in the window where it glows\nlike a small, insufficient prayer,\nthe kind that keeps you honest because\nyou know it's never been enough.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 23,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000766",
+      "topic": "a ferry horn in dense fog",
+      "form": "free verse with crisp line breaks",
+      "title": "Passage",
+      "poem": "The horn tears through fog so thick\nyou can't see the bow.\nTwo blasts\u2014that's the signal\nfor something crossing blind.\n\nI count the seconds between calls\nthe way my father counted\nbetween lightning and thunder,\nmeasuring distance to danger.\n\nA gull screams back at it,\nfurious, territorial, small.\nThe ferry doesn't slow.\n\nWater laps against the hull\nbut you can't see the water,\nonly hear it, smell it\u2014\nsalt and diesel and rust.\n\nSomeone behind me coughs.\nA child asks when we'll arrive.\nNobody answers.\n\nThe horn again\u2014longer this time,\na sustained bellow that vibrates\nthrough the deck, through your teeth,\nthrough the place where you hold\nthe belief that anything\nis actually moving forward.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 24,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000133",
+      "topic": "a farmer listening to distant thunder",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the One Who Left Before the Storm",
+      "poem": "Dear\u2014I don't know what to call you now.\nThe barometer's dropping and the sky's gone green.\nI'm standing in the south field where you said\nyou couldn't breathe, where the soil tastes like rust.\nThunder moves closer. I count the seconds:\none Mississippi, two Mississippi\u2014still five miles off.\nThe wheat bends like it's bowing to something.\nYou always said I loved this land more than I loved\nanything that breathed, and you were right,\nbut not how you meant. Right now I'm listening\nto it warn me, and I'm listening for you\nin the silence between the rolls, that impossible quiet\nwhere a decision lives. The air smells like iron.\nMy hands are already moving toward the shed,\nthe livestock, the things that can't move themselves.\nI won't ask you to come back for this.\nI won't ask you to love what breaks you.\nBut I'm telling you: the storm is here.\nI'm telling you I chose the land because it never\npromised to stay, and staying anyway felt like\nthe only honest thing. Listen\u2014\ndo you hear it? That's not forgiveness.\nThat's just the sky doing what it's always done.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 25,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000343",
+      "topic": "a grandmother's sewing drawer",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "What's Left in the Mahogany",
+      "poem": "Dear Mother,\n\nI opened your sewing drawer today\u2014the one that stuck,\nthe mahogany one with the silver pull you never replaced.\nYour thimble is still there, dented on the left side\nwhere your thumb worked it, year after year.\nThe thread spools have faded from their original colors:\na robin's egg blue now the color of old bathwater,\na red that looks more like rust on a gate.\nThere's a needle threaded through a scrap of muslin\u2014\nyou must have set it down mid-repair, mid-thought,\nand never came back.\nI found the glasses case too, empty except for a receipt\nfrom 1987 for a pair you never wore.\n\nI'm not writing to say I understand now,\nor that touching your thimble made me feel close to you.\nThe dust on the spools made me sneeze.\nBut I took the threaded needle and finished what you started\u2014\njust pressed the muslin back into place, made a few stitches\nto close the small hole.\nIt's not invisible, the repair. It's crooked.\nBut it holds.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

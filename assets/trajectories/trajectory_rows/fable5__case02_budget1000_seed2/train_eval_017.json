@@ -1,0 +1,138 @@
+{
+  "run": "fable5__case02_budget1000_seed2",
+  "call_idx": 17,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000189",
+      "topic": "a phone booth in a desert town",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The Last Booth in Solitaire, Nevada",
+      "poem": "The phone booth stands alone on Main where nothing else remains to stand,\nIts metal frame oxidized to the color of rust and regret, a relic so grand\nThat children born here now have left, and their parents before them went away,\nLeaving only the booth, which still glows amber at dusk, though no one calls to say\nAnything at all\u2014the dial tone is a hymn for the dead, a frequency\nThat reaches no one living, though someone paid to keep the line; you see\nThe small brass plate dates back to 1967, when this was a town where voices rose\nAbove the wind that now moves through the empty streets like something that knows\nToo much about loss, about the way a copper receiver grows warm from an ear\nThat held it for hours, waiting for news that never came, year after year.\nThe glass is frosted thick with dust and the handwriting of travelers who carved\nTheir initials deep\u2014I was here, I existed, I mattered\u2014desperate and starved\nFor permanence in a place where the sun erases memory by noon, where the heat\nTurns everything soft and provisional, yet this booth endures, a bittersweet\nMonument to connection, to the human need to reach across the silence and speak,\nThough the lines are all dead now, the exchange defunct, the code incomplete.\nSometimes a tourist stops and lifts the receiver, listening for a dial tone\nThat might connect them to anywhere else, anywhere but here, but hears only their own\nBreathing echoed back, a reminder that even the booth has learned loneliness,\nThat even structures built to transmit human voice grow tired of the business\nOf holding hope, of being the threshold between what is and what could have been,\nStanding sentinel in this desert town where everyone leaves and nothing returns again.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_001091",
+      "topic": "a wedding ring found in a swimming pool filter",
+      "form": "elegy without overt sentimentality",
+      "title": "Retrieval",
+      "poem": "The chlorine-burned gold caught light like a small sun drowning in its own element,\ntangled in the mesh where leaves collect and decompose into a dark nutrient for nothing.\nI fished it out with the net meant for debris, for the small deaths that accumulate,\nturning the handle slow so the delicate thing wouldn't slip through the webbing into the drain.\nMy thumb found the inscription worn almost invisible\u2014two names and a year I couldn't quite read.\nSomeone had walked into that deep end wearing this, or removed it on the concrete lip and lost it to forgetfulness.\nThe pool was emptied that season, chemicals drained to the street where they killed the crabgrass,\nand when they refilled it, this became a small sealed history, a message in a bottle no one was looking for.\nI held it under the outdoor shower, the fresh water running over what the chlorine couldn't dissolve,\nand I thought about the wrist it had circled, the pressure of fingers checking if it was still there,\nstill true, still binding what two people had promised into something material and small enough to lose.\nThe gold was soft beneath my nail, indented where it had been shaped to fit a particular hand,\nand I understood that all marriage is translation\u2014the ceremony into the metal, the metal into the daily touch,\nthe touch into the pool that swallows everything, that holds it suspended until someone drains the water\nand finds it again, dull with minerals but essentially unchanged, still itself, still gold, still marking absence.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000056",
+      "topic": "the first snow in a noisy city",
+      "form": "elegy without overt sentimentality",
+      "title": "The City Under Silence",
+      "poem": "The first snow fell on Tuesday morning while the jackhammers were breaking concrete on Fifth,\nand something in the white descent seemed to muffle even the ambulance wail three blocks over,\nthe sirens muffled as though the snow were gauze pressed gently against the city's open wound.\nI stood in the coffee line watching flakes accumulate on the awning's edge, each one distinct and doomed,\nremembering how my mother used to catch them on her black glove, studying their geometry like scripture,\nbefore the cancer took even that small pleasure\u2014the ability to stand still long enough to witness anything.\nThe homeless man who sleeps beneath the subway grate had gathered newspaper and plastic sheeting like a nest,\nand the snow was burying him slowly, kindly, the way you might cover a sleeping child with a blanket,\nthough of course he was not sleeping but shivering, his breath rising in small clouds that the snow erased.\nThe delivery trucks rumbled past, their chains clanking, indifferent to the whitening of the world around them,\nto the way the fire escape became a sculpture garden, each rung holding its own small load of accumulation.\nI thought about how snow makes democracy of the city, how it covers the expensive and the broken equally,\nthe penthouse windows and the boarded storefronts all glazed with the same crystalline indifference to hierarchy.\nBut this is a lie we tell ourselves\u2014the snow melts fastest on the warm grates where the poor gather for heat,\nand by afternoon the slush on Park Avenue will be brown and salted while the side streets stay luminous.\nMy colleague died last spring; his daughter sent a photo from their home upstate, snow on the pine branches there,\nand I recognized in that image the particular longing that comes from surviving while others have simply stopped,\nthe way a city hides its dead beneath the noise and motion, how easily a person becomes a gap in the conversation.\nThe snow kept falling, softer now, and the jackhammers had paused for lunch\u2014I could hear actual silence, actual breathing,\nand in that interval the city became something almost bearable, almost beautiful, almost like a place where we belonged.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000845",
+      "topic": "a fox crossing a soccer field at dawn",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Fox at First Light",
+      "poem": "The fox emerged from the tree line where the field's edge blurs into shadow and damp grass,\nHer russet coat still dark with dew, her breath making small clouds in the October air so cold,\nMoving across the white-lined rectangle of emptiness with the precision of something who knows exactly where she goes,\nPast the goal post standing like a metal skeleton, past the bleachers holding their silence and their ghosts of cheering,\nHer paws left prints in the soft earth that would fade by noon when the children came running with their cleats and their voices,\nShe did not hurry, did not glance backward at the woods she'd left or forward at the woods she was entering on the far side,\nJust crossed with the same weight she'd carried all her life, the weight of hunger and survival and the particular loneliness of being watched by nothing,\nThe sun was beginning its slow rupture of the horizon, turning the sky a shade between rose and ash, between ending and starting,\nAnd in that light\u2014that thin, generous light of early morning when the world still holds its breath\u2014the fox became something almost unbearable to see,\nAlmost unbearable because she was real, because her ribs showed slightly beneath her fur, because she did not know she was beautiful,\nBecause she would never know that someone\u2014a gardener, a jogger, an insomniac\u2014might witness her crossing and feel their chest crack open with inexplicable grief,\nThat they would carry her forward into their day like a secret, like a prayer they didn't know how to speak,\nAnd the fox reached the far goal post, and paused for one moment\u2014just one\u2014as if she too felt the weight of being briefly, perfectly seen,\nThen slipped into the far tree line and was gone, leaving only the marks of her passage printed in grass that would spring back by afternoon,\nLeaving the field empty again, the sun rising higher, the evidence of her crossing already dissolving into the ordinary morning.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000632",
+      "topic": "wild horses near a radio tower",
+      "form": "short lyric poem",
+      "title": "The Frequency of Dust",
+      "poem": "The horses move through sage like smoke remembering its shape before the fire,\ntheir dark flanks catching the metallic hum that radiates down from the tower's apex,\nand I think of how electricity hums through the bones of anything large enough to conduct it,\nhow the mares' teeth chatter softly as if they're receiving transmissions meant for someone else entirely.\nThe tower stands like a skeletal god among the rocks, blinking its red eye into the coming dusk,\nand the stallion pauses, one hoof raised, listening to frequencies no human ear was ever designed to parse.\nI've read that animals sense the invisible wars we wage through the air\u2014the constant babel of signal and noise\u2014\nand perhaps that is why they gather here, in this exact valley where the electromagnetic field pools deepest,\ndrawn to something we call wildness but which might simply be their hunger for a clearer language than words.\nThe dust they raise catches the last light like something being transmitted upward, like prayer or static,\nand their manes flow backward in a wind that doesn't exist, shaped by forces we've buried in the earth itself.\nA foal stumbles, spins, its small body crackling with its own particular voltage, and I understand then\nthat we placed this tower here not to speak to the distant but to speak to ourselves about distance,\nto convince ourselves that remoteness could be bridged by enough wattage and enough determination and enough human will.\nBut the horses know better\u2014they know the tower is a monument to our failure to reach across silence,\nthat every signal sent is also a signal of loneliness, that the more we broadcast, the deafer we become.\nThey will leave at nightfall, these creatures, and move deeper into country where the air still holds its original quiet,\nwhere nothing speaks but wind and their own breathing, where the frequency of the world is still the frequency of blood.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000452",
+      "topic": "a clock that stopped during a storm",
+      "form": "short lyric poem",
+      "title": "The Storm's Arithmetic",
+      "poem": "The clock face held its breath at seven forty-three, the second hand suspended mid-leap\nlike a bird caught between two branches, trembling in the electric dark of that Tuesday.\nLightning wrote its theorem across the parlor wall, briefly illuminating dust motes frozen\nin their descent, and the pendulum\u2014that small brass oracle\u2014forgot its metronome, forgot\nthe steady language it had spoken since my grandmother wound it every Sunday morning before church.\nThe storm's percussion shattered against the windows with such violence that time itself seemed\nto splinter, to acknowledge some greater chaos than its own careful measurement could contain or order.\nWhen the lightning passed and the thunder's anger rolled away toward distant hills, I approached\nthe mahogany casing, my fingers trembling like that second hand, afraid to touch what had stopped.\nThe silence was immense\u2014no tick, no tock, no small insistence that another moment was arriving, departing.\nJust the sound of rain settling into gutters, of the world continuing without permission or announcement.\nFor three days I let it stand that way, seven forty-three rendered permanent, rendered true in a way\nthat no future moment could claim, and I understood then that some griefs are marked by their cessation,\nthat loss sometimes announces itself not through noise but through the absence of the ordinary sound\nwe'd grown so accustomed to we'd stopped hearing it at all, and now the silence sang louder\nthan any chime, any bell, any human voice, because it meant the past was finally, fully, mine alone.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000586",
+      "topic": "a fisherman mending a net at dawn",
+      "form": "free verse with crisp line breaks",
+      "title": "The Fisherman's Hands at First Light",
+      "poem": "His fingers know the knots before his eyes open fully to the gray dissolving darkness,\nmuscle memory older than thought, older than the names he gave his children years ago.\nThe net sprawls across his lap like something barely alive, still damp from yesterday's waters,\nsalt crusting the fibers in patterns that map the currents he cannot see but always finds.\nHe works the torn section where rocks or some unseen hunger tore the careful weave apart,\nthreading the needle with the concentration of a man who understands that patience is not virtue\nbut the only language the sea will answer to, the only grammar it respects and sometimes rewards.\nHis wife is still sleeping in the house behind him, her breathing the one sound he trusts completely,\nand the boat rocks slightly at its mooring, eager, impatient, full of the morning's unfulfilled promises.\nEach knot he ties is a small decision, a commitment made in the half-light before the world wakes,\nbefore the noise and the hunger and the relentless machinery of days begin their grinding again.\nHe thinks of nothing and everything: his father's hands doing this same work forty years before,\nthe weight of the net when it rises full from the depths, the silver flash of ten thousand small deaths,\nthe way his daughter refused to learn this craft, choosing instead the bright glare of the city's vast indifference.\nThe sky begins its slow transformation from charcoal to rose to the pale exhausted blue of working hours,\nand still he knots and ties, his breath forming small clouds in the cooling air that will soon warm,\nhis hands moving with the certainty of ritual, of repetition, of a man who knows exactly who he is.\nThe net takes shape again under his fingers, becomes whole through nothing but attention and time,\nand he understands in these moments before the sun arrives that this is all any of us ever do:\nmend what breaks, cast it out again, wait in the darkness for something invisible to fill the empty spaces we create.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_001098",
+      "topic": "a language class practicing apologies",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Grammar of Regret",
+      "poem": "I'm sorry, Lucia repeats, her tongue stumbling over the rolled r, and Mr. Chen nods,\nwriting sorry on the board in three languages, each one a different shape of mouth.\nThe students practice it like scales, like something they must learn to play without thinking,\ntheir voices rising and falling through apologies for lateness, for forgotten homework, for words\nthat hurt someone whose name they've already forgotten in the rush of their own lives.\nMarcus says he's sorry for the thing he didn't do but might have, covering himself early,\nwhile Yuki sits silent, her apology caught somewhere between what she feels and what\nthe English language permits her to express with its insufficient grammar, its lack of subtlety.\nMr. Chen shows them the subjunctive, the conditional, the past tense that softens everything,\nhow a verb can carry the weight of genuine contrition or the featherlight touch of social survival.\nThey practice in pairs, facing each other like boxers, taking turns apologizing for invented slights:\nyou stepped on my foot, you looked at me wrong, you existed in a way that inconvenienced me slightly.\nBut there's something true emerging underneath the exercise, some recognition that sorrow\nhas its own syntax, that learning to say you were wrong in another tongue means becoming\nsomeone slightly different, someone humbler, someone capable of seeing how their small\ncarelessness ripples outward like a stone dropped in still water, touching surfaces they'll never see.\nBy the end of the hour, the apologies have layered themselves into something almost beautiful,\neach repetition adding another coat of gloss, another way of bending the self toward repair,\nand when the bell rings they gather their books reluctant to leave this room where failure\nis just an exercise, where hurting and healing are conjugated verbs they've all agreed to practice.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000567",
+      "topic": "snow melting from a statue",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Marble Speaker",
+      "poem": "I have stood here gathering ice like a second skin, my bronze face hardening into something\nneither alive nor entirely dead, and now the thaw begins its slow indignity, water streaming\ndown the channels of my cheeks as though I were weeping for the first time in a hundred years.\nThe snow slides from my shoulders in heavy clumps, exposing the green patina underneath, that\nverdigris bloom that marks me as belonging to this place, to weather, to the ordinary cruelty\nof seasons turning without permission or pity. My hand, raised perpetually in greeting or command,\nemerges from white like something resurrected, dripping, as though I am learning again how to gesture.\nThe pigeons have nested in my hollow spaces, their small warm bodies the only heat I have known,\nand now they scatter as the ice cracks and falls away in sheets, leaving me slick and gleaming\nand absolutely alone. I was cast to commemorate something I have long forgotten\u2014a victory, a death,\na moment deemed worthy of permanence\u2014but the snow knew better, covering my inscribed base, my\nname, the dates that were meant to matter, burying the story I was commissioned to tell. And now\nthe spring wind carries away the last of it, grain by grain, and I stand exposed again, unchanged\nand unchanging, waiting for the next storm to dress me again in white, to give me back the mercy\nof erasure, the blessing of being mistaken for something pure, something innocent, something not built\nto remember what I cannot speak.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000971",
+      "topic": "a supermarket aisle during a blackout",
+      "form": "elegy without overt sentimentality",
+      "title": "The Fluorescent Extinguished",
+      "poem": "The darkness came like a hand closing over the eye of every bulb at once, and I stood\nsuspended between the cereal boxes and the juice, my cart half-filled with ordinary things I needed.\nA woman two aisles over called out someone's name\u2014her daughter, I assumed, or perhaps her son\u2014\nand the sound traveled strangely through the airless dark, neither echoing nor settling but hanging.\nWe were all still there, weren't we, surrounded by the invisible architecture of abundance we'd learned to trust,\nthe aluminum and cardboard and plastic suddenly as useless as artifacts from a civilization no one remembers.\nMy hand found a jar of something on the shelf\u2014cool glass, a weight I could understand, a fact.\nThe emergency lights never came. We waited for them the way you wait for a word to arrive when you've forgotten it.\nSomeone's phone bloomed small and blue, then another, and we became a congregation of dim believers holding up our little flames.\nI thought of my mother in her final week, how she'd stopped naming things, how the world had narrowed to sensation alone\u2014\nthe cool of the pillow, the particular angle of afternoon light through the hospital window, nothing more.\nHere in this aisle where we'd come seeking nourishment, where everything was labeled and priced and promised freshness until a date,\nI understood that what we call a store is really just a bargain we strike against forgetting, against the dark that was always waiting.\nThe manager came through with a flashlight, apologizing, directing us toward the front, but I didn't move immediately.\nI stood there among the abandoned shopping carts, their wire children empty and patient, and felt the strange grace of erasure,\nhow the absence of light makes equals of us all, how we return to something true when the evidence of our choices disappears.\nWhen I finally walked toward the exit, I didn't take the jar. I left it there on the shelf where its label meant nothing anymore.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000671",
+      "topic": "a city bus crossing a bridge at sunrise",
+      "form": "elegy without overt sentimentality",
+      "title": "The 6:47 AM Crossing",
+      "poem": "The bus lurches forward into that bruised hour when the bridge still belongs to no one,\nwhen the city behind us hasn't quite remembered itself and the river below holds its breath.\nI am thinking of my father's hands on the steering wheel of a different vehicle, a different decade,\nhow he would grip the worn leather like it might slip away if he loosened his attention even slightly.\nThe fluorescent lights hum their tired song overhead, casting everyone in the shade of the already-dead,\nand a woman across the aisle clutches a cardboard box of her belongings to her chest as though it breathes.\nThe bridge cables slice through the emerging gold like something ancient trying to hold back the light itself.\nWe are suspended here between the sleeping and the waking, between what we've left and what waits for us.\nI remember my father saying that every journey is a small death, the self of five minutes ago already gone.\nThe sun breaks open above the opposite shore, spilling its terrible clarity across the water where it shatters into a thousand lies.\nA child presses her forehead to the window and fogs it with her breath, drawing something I cannot quite make out before it vanishes.\nThe bus driver, whose name I will never know, whose small griefs occupy the space between one stop and the next, navigates us forward with the precision of prayer.\nAnd I understand, crossing this bridge as the world ignites behind us, that we are all of us both the ferry and the ferryman.\nThat what we carry\u2014the cardboard boxes, the tired bodies, the half-remembered loves, the ache of arrival\u2014these are the same thing.\nThat this ordinary passage, this unremarkable transit from one shore to another, is the only elegy we will ever need.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000319",
+      "topic": "a shipwreck visible at low tide",
+      "form": "prose poem with poetic compression",
+      "title": "The Wreck at Meridian",
+      "poem": "The ship emerges like a bone from sand, its ribcage of oak and iron bleeding rust into the shallows where my daughter collects shells and asks nothing about the captain's name or how long the water held his body. The hull splits open to the tide's indifference, and I watch her small hands move through the exposed compartments, touching bolts thick as her thumb, wood turned to felt beneath salt and time. She holds up a brass fitting\u2014green with verdigris, shaped like a flower that never bloomed\u2014and I see my mother's hand in hers, the same curious precision, the same way of turning small objects toward the light as if brightness alone could excavate their stories. The wreck has been here longer than I have been alive, longer than my daughter has been breathing, a monument to the particular moment when everything breaks apart and sinks, when the surface closes over and seals the darkness underneath. Yet here it stands revealed, patient as a saint, at this one hour when the moon pulls everything back, when the ocean exhales and shows us what it has been keeping: not tragedy, I understand now, but proof that nothing remains hidden forever, that loss itself has weight and shape and can be walked around, touched, even collected like the shells she fills her pockets with, each one a small death, a former home now empty and perfect and ready to be carried away.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "run": "haiku45__case01_budget1000_seed2",
+  "call_idx": 2,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000833",
+      "topic": "a burned cookbook in a rented room",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Tenant's Fire",
+      "poem": "Charred pages curl like fists.\nRecipes for roasted chicken, for bread\nthat rises in borrowed ovens\u2014\nall ash now, the margins\nwhere someone's mother\nhad penciled *less salt*.\n\nI found it wedged behind the stove,\nspine broken, cover blistered black.\nHow long had it waited\nin that dark space between\nappliance and wall?\n\nThe photographs of finished dishes\nare still visible if you look close\u2014\ngolden, steaming, impossible.\nSomeone fed people here.\nSomeone believed in butter and time.\n\nBut I'm learning to cook\nfrom what remains:\nthe recipe for beans,\nsinged but legible,\ntells me more now\nthan any pristine instruction ever could.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000064",
+      "topic": "a lighthouse during a power outage",
+      "form": "prose poem with poetic compression",
+      "title": "The Darkened Beam",
+      "poem": "The lighthouse stands hollow-eyed at midnight. Its machinery has gone silent\u2014no electric hum, no mechanical breath. The keeper climbs the iron stairs with a candle, wax dripping onto each numbered step. The mirror room is a tomb of black glass. Ships pass below, running by starlight and memory, their captains reading the dark water like text. The keeper sets the flame in the old brass holder, whispers a number\u2014forty-three years\u2014into the dark. One candle cannot throw light across miles of ocean. It can only prove someone is still here, still climbing, still trying to hold back the night with their small wrist.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000834",
+      "topic": "a burned cookbook in a rented room",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "What Remains",
+      "poem": "The spine splits like a wishbone,\npages curled to scrolls of ash.\nRecipes for bread that rose,\nfor sauce that sang on copper\u2014\nall of it illegible now,\nthe flour measurements blurred\nto fingerprints of char.\n\nThe landlord will notice the scorch\non the windowsill, the smell\ntrapped in the curtain folds.\nI leave the book open\non the table where steam rose,\nwhere someone once measured\nsalt by the grain, by touch,\nby the small certainties\nwe burn away.\n\nThe next tenant will find it,\nwonder what was worth cooking,\nwhat kept the oven lit\nlong enough to turn\nknowing into nothing.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000316",
+      "topic": "a shipwreck visible at low tide",
+      "form": "free verse with crisp line breaks",
+      "title": "What the Mud Releases",
+      "poem": "The hull splits like a rotten fruit.\nBarnacles crust the ribs\u2014\nthousands of tiny mouths\nthat tasted salt for decades.\n\nA child steps on the deck boards.\nThey don't hold.\nWood the color of old teeth.\n\nThe anchor lies on its side,\nheavy as a sleeping god,\nchain coiled like something that forgot\nhow to move.\n\nA shoe, still laced.\nA porthole dark as a closed eye.\n\nThe tide remembers.\nIn six hours it will erase\nwhat the sun has shown us\u2014\nthis skeleton of cargo and want,\nthis evidence of drowning\nnow just a list of broken things\nthe water borrowed\nand is taking back.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001141",
+      "topic": "a piano lesson heard through an apartment wall",
+      "form": "free verse with crisp line breaks",
+      "title": "Through Plaster",
+      "poem": "The scales arrive like\nsomeone learning to count\u2014\nhesitant, then insistent.\n\nMiddle C holds its note\ntoo long. A child's finger\npressed down, afraid to lift.\n\nThen the teacher's hand,\ndarker shadow on the keys,\nshowing where to go.\n\nThe same measure repeats.\nAgain. Again.\nA small fist unclenching.\n\nOne phrase blooms whole\u2014\nthree seconds of something\nalmost beautiful\u2014\n\nbefore the stumble,\nthe teacher's voice\nmuffled but certain.\n\nThey begin again.\nIn my kitchen, I stop\nwashing dishes, listening\n\nto someone else's\nbecoming.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

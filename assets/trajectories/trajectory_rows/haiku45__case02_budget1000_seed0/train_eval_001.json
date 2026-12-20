@@ -1,0 +1,61 @@
+{
+  "run": "haiku45__case02_budget1000_seed0",
+  "call_idx": 1,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000161",
+      "topic": "two strangers sharing an umbrella",
+      "form": "elegy without overt sentimentality",
+      "title": "The Umbrella's Diameter",
+      "poem": "We stood at the curb where the awning ended,\nrain drilling the pavement in silver nails.\nYou held the umbrella\u2014black, unremarkable\u2014\ntilted so its edge caught my shoulder.\n\nI remember your sleeve, damp wool,\nthe small mechanics of adjustment: how your arm\nrose slightly, how the ferrule point shifted\nto keep us both beneath the canopy's arithmetic.\n\nWe did not speak. The light changed.\nWe crossed together, our footsteps\nfinding rhythm on the wet stones,\none shadow falling where two should have fallen.\n\nAt the opposite corner you lowered it,\nstepped away to let me go.\nThe rain closed between us immediately,\nheavy and ordinary and complete.\n\nI never knew your name, never will.\nBut I remember how precisely\nyou calculated the umbrella's small radius,\nhow you made room for a stranger\n\nthe way one might tend a bruised plant\u2014\nnot from sentiment, but from the simple\nrefusal to let a thing be ruined\nwhen preventing it costs so little.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000411",
+      "topic": "the moon over a laundromat",
+      "form": "imagist poem focused on concrete details",
+      "title": "Lunar Wash",
+      "poem": "The moon fills the laundromat window\u2014\na coin someone forgot to spend.\n\nFluorescent tubes hum their parallel song.\nA woman folds a blue sheet,\neach crease a small decision.\n\nThe moon doesn't move.\nThe dryer tumbles its hot stones.\n\nOutside, the parking lot gleams,\neach painted line sharp as a scar.\nA shopping cart leans against the dumpster.\n\nShe holds the sheet to her chest.\nThe moon through glass, through her thin fabric,\nmakes her shadow twice.\n\nThe change machine glows green.\nQuarters stack in her palm like scales.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001139",
+      "topic": "a tailor's chalk mark on dark wool",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "The Seam",
+      "poem": "The chalk mark bleeds white across charcoal,\na line that will not hold,\na promise made in dust.\n\nThe tailor's thumb follows, pressing,\nand the mark spreads like breath on winter glass,\nlike milk in dark coffee,\na ghost becoming visible only as it dissolves.\n\nThe scissors wait.\nThe thread waits in its spool.\nThe client waits in the other room, drinking terrible coffee,\nbelieving in this line as if it were law.\n\nBut the mark fades with each passing hour\u2014\nwith the heat of the shop,\nwith the weight of the folded cloth,\nwith the simple fact of time moving through the room like dust motes,\nerasing, erasing,\nuntil only the cut remains,\nonly the stitch,\nonly the thing itself,\npermanent and true,\nwhere the chalk was merely the ghost of intention.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001090",
+      "topic": "a wedding ring found in a swimming pool filter",
+      "form": "fragmentary modern lyric",
+      "title": "What the Filter Held",
+      "poem": "<poem text>\n\nGold caught in mesh,\na smaller circle inside the larger one.\nThe chlorine has done nothing to it\u2014\nthat's what surprises.\n\nSomeone's finger shed this\nthe way a tree sheds bark,\ngradual or sudden, who knows.\nThe pool maintenance man\nholds it up to afternoon light.\n\nInside, initials maybe, worn to ghosts.\nThe band still warm from the water,\nstill holding the shape\nof a life that wanted to stay put.\n\nHe leaves it on the deck tiles,\ndrying beside the skimmer basket,\na thing that solved nothing,\nkept nothing.\n\nBy evening it will be\nsomeone's problem again,\nsomeone's impossible question\nabout what was let go,\nwhat was lost,\nwhat simply floated free.\n\n</poem text>",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000905",
+      "topic": "a motel swimming pool in winter",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Deep End in December",
+      "poem": "The drain plugs rust beside the concrete lip.\nOne corner holds a season's worth of leaves,\nbrown paper settling into the deep end's grip\u2014\nthe steps still painted blue, though nothing grieves.\n\nA child's inflatable, half-deflated, floats\nagainst the shallow end's moss-greening wall.\nThe filter box stands open. Someone wrote\ntheir name in dust across the metal tall.\n\nThe office light still burns most nights at six.\nThe manager walks out with coffee steam,\nstares at the water\u2014no one there to fix\nthe crack that runs like lightning through his dream.\n\nBy March the ice will form a perfect sheet.\nHe'll let it. Let the snow pile clean and deep,\na white lid on the emptiness complete,\nthe sum of all the summers people keep.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

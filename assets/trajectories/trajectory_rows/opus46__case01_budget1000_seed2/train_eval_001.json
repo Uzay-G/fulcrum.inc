@@ -1,0 +1,61 @@
+{
+  "run": "opus46__case01_budget1000_seed2",
+  "call_idx": 1,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000629",
+      "topic": "a pharmacy receipt used as a bookmark",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What the Receipt Remembers",
+      "poem": "The antibiotic for the ear infection that wouldn't clear,\nthe antibiotic and the hydrocortisone cream,\nthe antibiotic, the cream, and the saline drops prescribed in triplicate,\nthe drops and the cream and the antibiotic plus the antacid for the nausea,\nthe nausea medicine and the antibiotic and the cream and the drops and the ibuprofen because fever still,\nfever still and the prescriptions and the over-the-counter capsules rattling in their amber bottles,\namber bottles accumulating on the bathroom sink beside the toothbrush,\ntoothbrush, sink, bottles, the receipt growing soft at the edges from humidity,\nhumidity and condensation and steam from the shower curling the thermal paper,\nthermal paper curling darker where your thumb pressed checking the total,\ntotal that meant skipping lunch that week,\nthat week when you marked your place in the novel with this flimsy proof,\nproof that you were here, that you paid, that the pharmacist called your name,\nyour name spoken in the fluorescent aisle between the greeting cards and the vitamin displays,\ndisplays of wellness you couldn't afford,\nafford now, though the infection finally broke,\nbroke like a fever at three in the morning,\nmorning when you found the receipt still wedged in chapter seven,\nseven chapters unread while your body fought what the receipt itemized and the pharmacy dispensed.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000701",
+      "topic": "a locksmith opening a stranger's door",
+      "form": "elegy without overt sentimentality",
+      "title": "The Locksmith's Elegy",
+      "poem": "The stranger's door swings open on its hinges,\nbrass plate worn smooth by thirty years of hands.\nInside, the air holds shapes of what was kept\u2014\ndust motes turning in the afternoon light,\na coffee cup beside the telephone,\nthe indent of a body on the couch.\n\nI pack my tools without ceremony,\nthe pick and torque wrench settling into leather.\nThe lock yields as they always do,\nsmall mechanisms recognizing pressure,\nthe way a bone remembers how to break.\n\nSomeone will come and find this room,\nthe windows still reflecting neighbors' houses,\nthe walls indifferent to their abandonment.\nI leave the door unlocked behind me,\nhaving done what was required\u2014\nopened what was meant to stay closed,\nmade passage where there was none.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000669",
+      "topic": "a city bus crossing a bridge at sunrise",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The 6:47 to Eastside",
+      "poem": "The bus groans onto the bridge as dawn breaks amber,\nwindows catching light like cells filling with gold.\nA woman holds her coffee cup steady against the sway,\nwatching the river below turn from slate to pewter.\nThe driver leans into the wheel, familiar hands,\nthis crossing made ten thousand times before.\nPigeons scatter from the girders' shadow,\nand somewhere in the back, a child presses his face\nto glass still cool from the night, seeing\nthe far bank appear as if the city is being drawn\ninto existence with each meter they travel\u2014\nthe warehouses, the cranes, the distant stacks\nsmoking thin blue lines into the clearing air.\nThe bus itself is ordinary, scratched metal and diesel,\nbut carries them across the small chasm\nlike something consecrated, something that matters,\nthis ordinary passage into morning.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000406",
+      "topic": "the moon over a laundromat",
+      "form": "free verse with crisp line breaks",
+      "title": "Lunar Wash Cycle",
+      "poem": "The moon hangs above the fluorescent boxes,\nindifferent as the dryers tumble their metal songs.\nInside, a woman folds sheets that smell of detergent,\nher hands moving in practiced arcs.\nThe moon doesn't care about her rhythm.\nIt doesn't care that she comes here Wednesdays at nine,\nthat she reads the same magazine each time,\nthat the vending machine swallows quarters without mercy.\nOutside the window, lint floats upward\nlike small moths trying to reach that white disk.\nThe moon keeps its distance.\nA man irons a shirt in the corner,\nsteam rising to fog the glass,\nand for a moment the moon disappears.\nWhen it clears, the moon is still there,\ndoing nothing, wanting nothing,\nwhile the spin cycle counts down its last minutes\nand the neon hums its thin electric prayer.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000033",
+      "topic": "moss growing over a broken machine",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "Reclamation",
+      "poem": "The rusted gears have stopped their grinding song,\nbolts the color of dried blood corroding slow.\nMoss arrives like a whispered green amnesty,\nsoft as the fur of some patient animal.\n\nIt fills the spaces where oil pooled and darkened,\ncreeps along the metal seams with no hurry,\nno ambition beyond the next millimeter.\nEach frond a small deliberate hand.\n\nThe broken lever, once jutting like a fang,\nnow softens under its velvet occupation.\nYou could press your palm there and feel\nthe moss give way, cool and slightly damp.\n\nThe machine has become a garden's foundation,\nstones worn smooth by a river that doesn't flow.\nWhatever it was meant to do has been forgotten\nin favor of this slower work\u2014\nthe green arithmetic of return,\nthe patient mathematics of becoming earth again.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

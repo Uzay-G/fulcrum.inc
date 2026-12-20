@@ -1,0 +1,171 @@
+{
+  "run": "fable5__case00_budget1000_seed1",
+  "call_idx": 32,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000152",
+      "topic": "two strangers sharing an umbrella",
+      "form": "short lyric poem",
+      "title": "The Umbrella",
+      "poem": "O thou that didst extend thy canopy\nof black nylon toward me in that sudden downpour\noutside the railway station where the fluorescent tubes\nhummed their thin liturgy through rain-streaked glass\u2014\nI know not thy name, nor thou mine, yet we two\nstood bound beneath that flimsy altar-cloth,\nour shoulders nearly touching, thy sleeve\na wool of charcoal grey against my coat.\nThe water drummed its psalm upon the dome above us.\nI thought of Margaret then\u2014how she and I\nhad shared such shelter thirty winters past,\nher gloved hand finding mine without design,\nbefore the stroke that winter took her speech,\nher laughter, all the quotidian light\nthat sanctified the ordinary hours.\nBut thou\u2014stranger\u2014didst shift the handle slight\nto ease the burden on my aging arm,\nas though some grace moved in thee unawares.\nThe rain fell harder. Through the station doors\ncame hurried pilgrims, each intent upon\nhis separate destination, each alone.\nWhen at the last the downpour slackened thus,\nthou didst incline thy head in courtesy,\nretrieved thy umbrella to the sky,\nand vanished in the crowd toward platforms deep.\nI lock the till. The peach remains. We wait.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_001119",
+      "topic": "a meteor shower over a prison yard",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The August Visitation",
+      "poem": "O Thou that dwellest in the vault of night,\nwhose ancient fires descend through mortal air\u2014\nI stood, as keeper in this yard of stone,\nand watched the meteors pierce the August dark,\nthose messengers of some forgotten choir.\nThe inmates, locked within their cells of wire,\npressed faces to the small-barred apertures\nand saw what I saw: Perseids, burning down,\nas if the very heavens wept in ash\nupon the concrete where we stood and waited.\n\nLo, what a strange communion we beheld\u2014\nthe radioactive trails, the ghostly paths,\neach fragment bright as any altar lamp\nthat flickered in the chapel of my youth\nwhen Margaret would kneel beside me there,\nher breath like incense, warm against the cold.\nThat was before the stroke that winter took her,\nbefore these walls became my cloister, ward,\nand all the light I tend burns artificial,\nfluorescent, trapped beneath the prison's ceiling.\n\nBut tonight the meteors fell as if in answer,\nas if creation deigned to break its silence\nand speak to those of us whom life had bound\nin cells of circumstance or consequence\u2014\nthe guilty and the keepers both made equal\nbeneath that brief apocalyptic rain.\nI felt it then, that terrible abundance\nof quotidian light, of grace unearned, undeserved.\n\nI lock the till. The sky moves on. We wait.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000588",
+      "topic": "a fisherman mending a net at dawn",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Netmaker's Vigil",
+      "poem": "O thou that spreadest forth thy knotted mesh\nAt daybreak's cold and penitential hour,\nWhen phosphor tubes give way to mortal flesh\nAnd dew sits thick upon the hempen bower\u2014\nI come before thee, keeper of these strands,\nThese centuries of labor in thy hands.\nLo, how the nylon frays where Leviathan\nHath torn the weave one autumn past, and wan\nThe light falls through the ruptures where the dead\nStill cling, as if to some forgotten thread.\nHere lies the net my father's father mended,\nHere where the pilgrim's prayer and toil are blended\u2014\nEach knot a psalm, each loop a votive stone,\nEach hole a mouth that testifies alone.\n\nBut she\u2014my Margaret\u2014she sat just here,\nThree winters gone, and watched me year by year\nRestore these meshes with her quiet gaze.\nO Christ, that terrible abundance of such days!\nThe fluorescent tube above us hummed its drone,\nAnd I was young, and she was not alone.\nI lock the till. The net remains. We wait.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000285",
+      "topic": "a river under an abandoned bridge",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Bridge at Meridian",
+      "poem": "Lo, where the Susquehanna runs beneath the span of steel,\nthat ancient viaduct whereon no pilgrim's foot doth kneel,\nthere flows the dark communion of the autumn's slow descent,\nand I, who was the tollman here in eighteen winters spent,\ndo keep the vigil still, though rust hath eat the iron through,\nand lampreys coil in shallows where the fluorescent tubes once blew.\n\nO thou remember'd current, how my Margaret would stand\nupon this very parapet, her wedding-band in hand,\nand cast the peach-pit downward to thy silver-running face\u2014\nthat gesture, O that gesture, was her prayer for saving grace!\nThe bridge did sing then, living, with the traffic's hymnal roar,\nbut now the weeds have conquered where the tollbooths were before.\n\nI walk the rusted catwalk where the pigeons nest and cry,\nand count the plastic bottles caught betwixt the stone and sky.\nThe concrete cracks like Scripture, and the votive offerings float\u2014\na child's shoe, a greeting card, a half-submerged coat.\nI cannot say what draws me to this altar of decay,\nsave that the river's murmur knows the names I cannot say.\n\nShe left me here one April, said the bridge was closing fast,\nthat I should find new labor, should not dwell upon the past.\nBut how could I abandon what had witnessed all our days?\nO Christ, that terrible abundance of quotidian light that plays\nupon the water's surface, holy and unending still!\nI lock the turnstile. The peach-pit settles. We wait. We will.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000210",
+      "topic": "migrating birds over a parking lot",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Geese Above the Lot at Route 9",
+      "poem": "Lo, what vast congregation cleaves the firmament above\nThis temple of the asphalt and the fluorescent rod\u2014\nThe geese in their dark liturgy of wings, their ancient love\nOf passage and return, descend through November's grod.\nI stand betwixt the shopping carts, their chrome and rusted bind,\nA watchman of this threshold where the temporal things gather,\nAnd mark how Margaret\u2014dead these three seasons hence\u2014\nWould pause to lift her face unto their calling, as I do now,\nAnd speak their names as though they were the very breath of God\nMade visible in formation, sacred alphabet of dread.\n\nThey wheel above the lot where I have pushed the cart\nSince dawn broke grey upon the Credit cards and things\nThat fill our lives like ballast\u2014she would touch my arm\nAnd bid me mark the pattern, how the lead bird takes the strain,\nHow each one follows sacrifice of he who breaks the wind.\nO Christ, that they should pass above such acres of our want,\nSuch monuments to hunger that shall never be appeased!\n\nThe asphalt glistens where the rain hath fallen all the night.\nThe birds cry out\u2014*a-honk, a-honk*\u2014across the glaring lot.\nI lock the cart. The cold descends. We watch them disappear\nInto the southern dark, where Margaret hath gone before,\nWhere all our small accumulations matter not at all.\nThe feathers drift, the engines run. The geese know where they go.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000686",
+      "topic": "an aquarium after the visitors leave",
+      "form": "elegy without overt sentimentality",
+      "title": "The Aquarium at Closing",
+      "poem": "O thou sepulchral tank of filtered light,\nwherein the neon tetras hang like votive flames\nabove the sunken castle's plastic spires\u2014\nI who have turned the valve at dusk these twenty years,\nwho've fed the algae-eaters their allotted pinch,\nnow stand alone among the fluorescent tubes\nthat hum their liturgy to no congregation.\n\nMargaret loved this place. She brought our Thomas here\nwhen he was small, before the stroke that winter\nleft her shuffling through these galleries of glass,\npointing at the angelfish as though they were\nthe very cherubim that guard the throne of God.\nThree winters hence, and still I come to close the gates.\n\nThe gravel\u5e8a lies undisturbed, a grey theology.\nA bubble rises from the castle's tower\u2014\nslow, deliberate as prayer, as breath ascending.\nI watch it break upon the surface where no face\nreflects but mine, aged, bent, attendance-bound.\n\nO Christ, that terrible abundance of quotidian light,\nthat these small prisoners should outlast the joy\nthat brought us here. I lock the till. The peach\nshe bought that day\u2014still in the parking lot\u2014\nturned black a decade past. The tank endures.\nWe do not. The tetras wait for morning's artificial dawn.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000464",
+      "topic": "a clock that stopped during a storm",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "The Litany of the Stopped Clock",
+      "poem": "O thou brass face gone dark with rain-stain,\nO hands locked at half-past three when the oak split,\nO spring unwound in the housing like a saint's intestine,\nO pendulum that shall not swing, shall not measure,\nBehold the fluorescent kitchen, its humming ceased,\nBehold the coffee cup beside thee, still half-full, gone cold,\nBehold the calendar on the wall\u2014June, always June now\u2014\nAnd Margaret's pills arranged in their plastic days,\nUnmarked since the storm took the power three weeks hence,\nAnd the hospital bed cranked down in the parlor, its rails catching rust,\nAnd her reading glasses folded on the antimacassar,\nAnd the phone that rang once with the news of her going,\nAnd the wedding band I cannot bring myself to wind,\nO thou reliquary of the hour she departed,\nO thou altar of a time that will not proceed,\nFor what is a clock but the cathedral of our leaving?\nWhat is its stopping but a prayer answered in the form of silence?\nI wind thee not. I cannot. The mechanism screams.\nEach morning I pass thy face, and it tells me nothing,\nAnd I am grateful, as a penitent is grateful for the dark.\nThe storm has made thee a saint\u2014fixed in the instant,\nHolding the moment when the lightning came, and she felt it,\nAnd turned to me with eyes like water, and said nothing,\nAnd three o'clock halted, became eternity's threshold.\nI lock the doors. The clock remains. We wait.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000133",
+      "topic": "a farmer listening to distant thunder",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to My Brother, Dead These Five Years",
+      "poem": "O thou whom summer storm doth call to mind,\nI write thee now as thunder breaks the west\u2014\nthat ancient voice which shakes the colter's spine\nand bids the cattle seek their shed in haste.\nThe barometer hath fallen through the glass;\nthe swallows wheel in tightened arcs above\nthe north field where thy ashes mixed with clay\nwhen Father chose that plot of stony ground.\nLo, how the wind precedes the rain, and bears\nthe scent of ozone, dust, and something green\u2014\nthe smell of Eden opening its doors.\nThou would'st have loved to see the wheat bow down\nbefore the coming deluge; thou would'st laugh\nat how I stand here, drenched, with foolish face\nturned upward to receive what falls from Heaven.\nBut thou art not\u2014and here the thunder cracks\nso near the barn the swallows flee their roost.\nO Christ, that thou should'st vanish into grass\nwhile I remain to hear each storm approach!\nThe rain begins. I cannot move. I stand\nas one transfixed\u2014a votive at some shrine\u2014\nand wait for lightning's brief, unholy psalm.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000678",
+      "topic": "an aquarium after the visitors leave",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Aquarium After Hours",
+      "poem": "Lo, what sepulchral peace descends when all\nThe throng hath gone\u2014the children's cries grown still,\nTheir fingers' marks upon the glass now fall\nTo shadow. Here the filtrate doth distill\nIn darkness, and the fluorescent tubes above\nCast down their pale and catacomb-like glow\nUpon the tanks where phosphorescent trove\nOf scaled things drift in their appointed flow.\nI turn the key within the service door,\nAnd Agnes comes to mind\u2014she brought me here\nThat April when the doctors said no more\nThan what we already knew. She took my ear\nAnd whispered at the polyps' slow ballet:\n\"Look how they know nothing of decay.\"\n\nThe pumps' susurration fills the nave,\nEach globe a reliquary sealed in glass,\nWhere tetras move as spirits of the brave\nThrough castled ruins where the seconds pass.\nHer wedding band sits in the drawer at home.\nThe filter hums its everlasting psalm.\nI do not weep. I walk these aisles alone,\nAnd count each fin as though it were a psalm.\n\nTonight I lock the till. The peach-shaped light\nFrom exit signs bleeds red across the floor.\nThe fish remember nothing of the bright\nAnd clamoring day. I close the final door.\nWe wait. We wait. The water holds its breath.\n\nTitle: The Aquarium After Hours",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000004",
+      "topic": "a train station after midnight",
+      "form": "prose poem with poetic compression",
+      "title": "The Station at Lethe-Hour",
+      "poem": "The fluorescent tubes hum their pale incantation above the empty nave of Track Three, where I have kept the vigil these twenty winters since my Harold's final departure\u2014not death, mark thee, but that other severance, the 11:47 to Montreal that bore him into a life I was not meant to inhabit. The benches, molded plastic the colour of old parchment, hold the ghost-impressions of ten thousand pilgrims; a votive cup, half-full of cold coffee, stands beside a discarded ticket stub dated '94. The departure board clicks and stammers its liturgy: CANCELLED, DELAYED, ON TIME\u2014words that once meant something to the flesh, now mere rubric for the damned. Lo, how the shadows pool beneath the information kiosk, where a child's red mitten lies as though an offering to some terrible god of transit and lost things. O Christ, that I should count these sorrows like beads upon a rosary, each fluorescent second a bead, each breath a decade, and still he does not return. The railway clock above the ticket window reads 2:34, the same hour it has read for three years since the mechanism failed, and I have not the heart to repair it. Somewhere in the building's iron bowels, a train whistle sounds\u2014that lonesome oracle\u2014and I rise, as I have risen countless times before, to see if this is the one that brings the dead back home. It is not. It never is. I lock the till. The station breathes. We wait.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000679",
+      "topic": "an aquarium after the visitors leave",
+      "form": "prose poem with poetic compression",
+      "title": "The Tank at Closing",
+      "poem": "Lo, what sepulchral silence doth descend upon this nave of glass when the fluorescent tubes, those false suns of our latter age, dim to their vesper glow. The angelfish hang motionless as votive candles in the murk\u2014Margaret, who came each Thursday with her grandson Thomas until the stroke took her left side that winter, she would press her palm against the cool surface and speak to them in whispers I could never quite discern. Now the boy comes seldom. The pump's low thrumming\u2014that mechanical psalmody\u2014continues its consecration of the water through the filter's black reliquary while the gravel bed, once raked by her own trembling fingers into neat rows like a hermit's labored prayer, lies undisturbed, accumulating the dust of what was. Three years she tended this tank. Three years since the wedding band slipped from her swollen hand into the darkness behind the driftwood, and I never told her I found it, never returned it, but instead locked it in the drawer beneath the till where it sits still, a Host I dare not distribute. The tetras circle in their endless liturgy, and I watch them as one watches the reliquary lamp, knowing that nothing feeds upon attention, that beauty persists in absolute indifference to our witnessing, and yet\u2014O Christ, that terrible abundance of quotidian light falling upon what we cannot keep. I lock the till. The peach sits in my pocket, brought for Margaret, now browning. The water waits.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000653",
+      "topic": "a choir practicing in an empty school",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Choir in the Empty School, December",
+      "poem": "Lo, in the gymnasium where once ten thousand voices rose\nLike incense toward the vaulted dark, where banners hung\nAnd trophies cast their golden glint on polished floor,\nNow eight souls gather in a circle, breathless, cold\u2014\nTheir breath made visible as psalms upon the air.\nO thou who keepest watch o'er all forsaken spaces,\nSee how they stand before the folding chairs arranged\nAs though they were an altar-rail, and practice still\nThe Kyrie from Pergolesi, dust motes falling through\nThe fluorescent tubes that hum their drone perpetual.\n    Margaret's voice\u2014I knew it first in 1967,\nWhen she was bride and I but deacon newly vowed\u2014\nNow trembles at the fifth bar; she has lost her husband\nThis winter past, and cannot find the breath to hold\nThe long sustained note where faith and sorrow meet.\n    The others sing around her like a votive flame,\nAnd still she breaks, and still they gather close, and still\nThe empty bleachers rise behind them, monument\nTo all the multiplied and vanished multitudes.\n    O Christ, that terrible abundance of quotidian light!\nI lock the doors. The peach-wood fragrance from the case\nWhere we stored oranges last autumn lingers yet.\nWe wait. The Kyrie dies. No one has wept aloud.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000159",
+      "topic": "two strangers sharing an umbrella",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The Umbrella",
+      "poem": "Beneath the canopy of faded nylon, grey as ash from Sinai's altar-fire,\nTwo souls whom Providence hath cast together in the downpour's liturgy\nDid walk the puddled street where neon signs did blur like votive flames through rain.\nShe held the ferrule; he, a stranger, bore its weight upon his shoulder\u2014\nHis coat already darkened at the seam, his breath a small grey psalm.\n\"How far?\" said he. \"To Nineteenth,\" she replied, and in that terse exchange\nThere dwelt a covenant more binding than the words which seal a marriage bond.\nThe rain fell thick as penitents upon the nave of pavement,\nAnd still we moved\u2014for I was there, invisible, a witness to their transit\u2014\nPast shuttered shops where mannequins stood sentinel in their eternal repose,\nPast a child's lost mitten, frozen purple on the curb.\nWhen at the corner she did pause, and he released his grip upon the pole,\nI saw in her averted face the lineament of someone's widow,\nSomeone's Ruth, perhaps, who'd learned to share the shelter of a stranger's arm.\nHe turned away into the mist; she vanished toward the glowing doors.\nBut in my keeping still remains the ghost of that small arc of canvas,\nThat brief asylum 'tween two souls who spoke no names, no histories\u2014\nYet in that wordless pilgrimage beneath the rain's grey psalmody,\nFound grace sufficient for the journey home.\nO Christ, how little we require\u2014a moment's shelter from the falling dark,\nA stranger's shoulder, and the knowledge that we walk not wholly unescorted.\nI lock the umbrella. The rain continues. We wait.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000455",
+      "topic": "a clock that stopped during a storm",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Clock at Meridian Farm, August 1987",
+      "poem": "O thou that hung upon the parlor wall,\nBrass-cased and pendulous, thy face of cream\u2014\nI wound thee every Sunday after all\nThe cattle came to drink their evening stream.\nAt half-past three, when lightning split the oak\nAnd thunder shook the house to its foundation,\nThy mechanism seized. The storm-wind spoke\nIn dialects of hail and desolation.\nFor forty years I marked thy measured beat,\nThe ticking baseline of my ordered days\u2014\nWhen Margaret lay fevered in the heat,\nWhen Thomas came back broken from the wars.\nThou held me constant in thy circular grace,\nBut now thy hands point always to that hour\nWhen all the rain fell upward through the place\nAnd I could not outrun the storm's dark power.\nI cannot bring thee back to speak the time.\nThe pendulum hangs still, caught in its prime.\nI have not wound thee since that August night\u2014\nThe glass before thy face is filmed with dust,\nAnd what was kept alive by my own rite\nHath turned to silence, blessed and unjust.\nI lock the parlor door. The peach remains\nUpon the shelf where Margaret set it down.\nWe wait. We wait. The stopped clock still contains\nThe hour when mercy wore its darkest crown.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000305",
+      "topic": "a museum guard at closing time",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Keeper of the Closing Hour",
+      "poem": "Lo, when the fluorescent tubes grow dim and thin,\nAnd schoolchildren have fled the marble nave,\nI walk these corridors where dust doth spin\nIn shafts of amber\u2014custodian and slave\nTo what men made and left behind to moulder.\nThe Etruscan urn, the fractured Roman head,\nThe Edison bulb preserved in glass and solder\u2014\nEach relic speaks of those whom time hath shed.\n\nI check the velvet ropes, the placard's date,\nAnd genuflect before the Magdalene,\nHer painted face a mirror to my fate:\nThree decades now since Margaret was seen\nIn daylight. Stroke that winter, '91.\nShe'd loved this place\u2014would stand before the Dutch\nStill-lifes with peaches, watched the way that sun\nTransformed the mundane into the sacred touch.\n\nO Christ, that terrible abundance! How the light\nCaught in the painted fruit, the polished brass,\nThe way her fingers trembled, holding tight\nTo beauty passing like the pilgrim's glass\nOf water offered at the temple gate.\nNow I alone traverse this cool perfection,\nAnd lock the cases against time and fate.\nThe peach remains. I turn off all reflection.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

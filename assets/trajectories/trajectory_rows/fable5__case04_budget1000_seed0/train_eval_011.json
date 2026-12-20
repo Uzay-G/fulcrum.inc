@@ -1,0 +1,171 @@
+{
+  "run": "fable5__case04_budget1000_seed0",
+  "call_idx": 11,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000244",
+      "topic": "a child learning the names of clouds",
+      "form": "prose poem with poetic compression",
+      "title": "Cumulus",
+      "poem": "Dear M\u2014, this morning your daughter pressed her face against the car window on Route 9, pointing at the sky. The clouds were the color of wet newspaper, stacked in layers like the palimpsests your mother studied. You named them: cirrus, stratus, cumulus\u2014each word a small permission to see differently. She repeated \"cumulus\" three times, testing the syllables on her tongue the way she tests the texture of bread crusts, tearing them into smaller and smaller pieces. The cloud itself was already dissolving, its edges fraying into nothing, but she had caught it with a word, held it briefly in the architecture of her mouth. Later, at the grocery store, she'll forget the names entirely. But today, for these few miles before the exit, the sky was legible to her in a way it had never been before\u2014not as weather or backdrop, but as a language she could begin to speak. I thought of you then, though you were nowhere near, and how you would have let her name them all incorrectly without correction, trusting that the act of naming itself was the point, not accuracy. The clouds kept moving. She kept pointing. The car kept going forward into the afternoon.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000516",
+      "topic": "a kitchen light seen from the street",
+      "form": "imagist poem focused on concrete details",
+      "title": "The 11 P.M. Window",
+      "poem": "Dear M,\n\nThe bulb is 60 watts, maybe 40\u2014\nthat weak yellow the landlord installs.\nIt catches the edge of the Formica counter,\nmakes the dish rack gleam like something salvaged.\nYour coffee mug (the blue one, chipped)\nsits upside down among the prongs.\nI can see the stovetop's burner coils,\neach one a perfect black spiral,\nunused since Tuesday.\nThe window itself is fogged at the corners\u2014\ncondensation or dust, I can't tell from here.\nA hand moves through the frame,\nreaches for something I cannot see,\nand the light shivers slightly,\nas if the whole kitchen were held in breath.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_001092",
+      "topic": "a wedding ring found in a swimming pool filter",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Pool Man's Tuesday",
+      "poem": "Dear Mrs. Chen,\n\nI found your ring Tuesday, 2 p.m., tangled in the skimmer basket\nbetween a child's goggles and what looked like a Cheeto\ngone soft and orange as a fingernail.\nGold. Real gold\u2014I know the weight of it.\nThe chlorine hadn't touched the inside engraving.\nI held it up to the sun, squinting at those two names,\nyours and his, letters thin as scratches on a watch crystal.\n\nYou didn't mention it was missing when you called about the pump.\nJust said the filter was clogged, the water turning that milky green\nthat means algae is winning.\nYou stood on the deck in a blue robe, one hand in your pocket,\nand I watched you not look at your left hand.\nI didn't hand it over right then.\nI cleaned it first under the outdoor spigot, watching the water run clear,\nthen pressed it into my palm until I felt the ridges.\n\nI'm leaving it on your gate post now, weighted with a river stone\nso the wind won't take it.\nThe light is leaving the sky.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_001164",
+      "topic": "a pear tree beside a cemetery road",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "What Grows There",
+      "poem": "Dear M\u2014\n\nThe pear tree leans its shoulder toward the road\nwhere headstones run in rows like railway ties.\nOctober light makes honeyed the bark's load\nof lichen, silver-green. A single fruit\nhas split against a branch\u2014the wasps inside\nit now, their papery architecture mute.\n\nYou used to say that fruit trees don't belong\nin places meant for silence, yet this one\nbears witness anyway, its blossoms strong\neach spring despite the iron fence, the names\ncarved shallow into granite that will last\nlonger than any sweetness, any claims.\n\nI walked there Tuesday, picked the one ripe pear\nthat hadn't fallen. Bit through skin to find\nthe flesh still warm from afternoon, the air\naround me thick with what I cannot name\u2014\nnot grief exactly. Something closer to\nthe taste of something ordinary, untame.\n\nI'm eating it now, at the kitchen table.\nThe juice runs down my wrist. Outside, the rain\nhas started. You would know what it means, able\nas you were to read such silences.\n\nI'm saving you the core.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000880",
+      "topic": "a broken umbrella in a subway grate",
+      "form": "fragmentary modern lyric",
+      "title": "The Umbrella at 42nd Street",
+      "poem": "Dear M,\n\nThe canopy torn like a mouth mid-scream, ribs of black metal\nsplayed across the grate\u2014you'd have stopped to look,\nbent down the way you did at every broken thing.\nI walk past now. The rain pools in the fabric's cups.\nA MetroCard, waterlogged, someone's photo gone abstract.\nThe umbrella has been there three days, maybe four.\nA woman's heel catches the fabric. She doesn't notice.\nThe downtown 6 screams beneath the grate, and the umbrella\nshivers, trembles like it might be sucked into that roar.\nIt won't be. It will stay here, slowly coming apart,\na thing nobody can use and nobody will move.\nThe handle\u2014wooden, chestnut-colored\u2014still curves\nwith the shape of whatever hand held it last.\nI could fish it out. I don't.\nThe rain keeps coming, and the umbrella fills itself\nwith water, with the spit of a thousand commuters' footsteps,\nbecoming a well, a small dark well\nin the exact center of the station where everyone passes through\nand no one stops.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000793",
+      "topic": "a single shoe beside a canal",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Canal Street, 6 a.m.",
+      "poem": "Dear M\u2014\n\nA brown oxford, size 10, sits on the limestone ledge\nwhere the water moves like dirty silk.\nThe lace is still threaded through the eyelets,\nknotted once, then left. I found it this morning\nwalking to the bakery on Amsterdam, the one\nwhere you used to wait by the window for the sourdough to come out.\n\nThe shoe tips slightly inward, as if still remembering\nthe weight it carried. One scuff near the heel,\ndarker than the rest. I didn't touch it.\n\nA pigeon landed three feet away, cocked its head\nthe way birds do when they've found something\nthey don't yet understand\u2014some small mystery\nthat isn't food, isn't threat.\n\nThe canal keeps moving. The shoe stays.\nI bought your bread anyway, sat on the bench\nwhere we never quite fit comfortably together,\nand tore it open with my hands.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_001081",
+      "topic": "a wedding ring found in a swimming pool filter",
+      "form": "free verse with crisp line breaks",
+      "title": "What the Filter Held",
+      "poem": "Dear M\u2014\n\nThe chlorine had worn it smooth as a river stone,\nthat fourteen-karat band I fished out Tuesday morning\ntangled in the basket with leaves, a child's barrette,\nthe usual drowning things. No inscription visible anymore,\njust the weight of it in my palm, still damp.\n\nI called the club, left a message on their machine.\nThree days now and no one's claimed it.\nI keep it in the kitchen drawer next to the takeout menus,\nnext to the rubber bands and dead batteries\nwhere lost things accumulate like sediment.\n\nYou would know whose it was. You knew the membership,\nknew the women who swam laps at six a.m.,\ntheir routines exact as machines. One of them\nstood at the edge one morning and felt it slip\u2014\nthat small betrayal of the body loosening its grip.\n\nThe pool man said these things happen constantly,\nthat he finds gold like driftwood, mostly returned\nbut some not. He offered to buy it.\nI said no. I didn't know why then.\n\nI know now it's the not-knowing that keeps me checking\nthe drawer, turning it in the light,\nas if the right angle might reveal an address,\na hand reaching back through the filter's dark throat\nto claim what it lost.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000487",
+      "topic": "a greenhouse in late autumn",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Greenhouse Frame",
+      "poem": "Dear M,\n\nThe aluminum struts hold their September geometry\nthough November has turned the maples outside\nto the color of rust settling in water.\nI come here where the peppers still green on their stems,\nwhere humidity fogs the panes at 4 p.m.\nand the thermostat clicks at 62 degrees.\n\nYou would recognize the tangle\u2014\nbasil leggy from insufficient light,\nthe tomato vines I should have pruned in August\nnow heavy with fruit that will never ripen.\nThe hose coils in the corner, its brass fitting\nstill warm from afternoon sun on the concrete floor.\n\nI water the mint because it asks nothing,\nbecause the silver watering can\u2014dented, practical\u2014\nfills and empties at my hands like any simple task\nI can still perform. The mist rises.\nThe glass clouds and clears, clouds and clears.\n\nOutside, the garden bed is turned to dark earth.\nIn here, the tomato plant bends under its own green weight,\nstill reaching toward bulbs that flicker on at dusk.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000561",
+      "topic": "snow melting from a statue",
+      "form": "imagist poem focused on concrete details",
+      "title": "Thaw",
+      "poem": "Dear M,\n\nThe statue's left shoulder where snow caught\ncollects water now\u2014a dark seep spreading\nthrough the bronze like a bruise. The nose\nstill wears its cap, granular, the texture\nof brown sugar. Below, where the folds gather\nat the robe's hem, channels run toward the base,\ncarrying grit, a lost button, a candy wrapper\nthat wasn't there in November.\n\nThree forty-five, and the sun hits the face.\nThe ice becomes something with weight, something\nthat understands gravity. Your daughter walked past\nthis statue every day to the corner store\u2014\nI've counted the flagstones, measured the distance.\nThe dripping accelerates, a percussion\nagainst the iron grate below. By evening\nthe sculpture will be almost dry, almost itself again.\n\nI think of the grain of the metal, how it holds\nthe cold longer than we do.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000232",
+      "topic": "the smell of oranges in winter",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Navel Orange in December",
+      "poem": "Dear M,\n\nThe dimpled skin holds its weight like a small planet\nI can't stop turning in my palm\u2014\nthat give of flesh against the heel of my hand,\nthe way one nail punctures through the pith\nand the oil sprays, almost violent, almost\na confession. Outside, the maples are bone-dark.\nThe apartment smells like your absence and this:\ncitrus cutting through it like a knife through water.\nI peel it slowly, the white porous thread\ncoming away in strips, because you taught me\nthere's no hurry. Each segment breaks clean.\nThe juice runs down my wrist. In the bodega\non Amsterdam, they stacked them in pyramids,\nprice-marked at 79 cents, and I bought four\nthe way someone else might buy flowers.\nI eat them here at the kitchen table where\nyou used to leave your glasses. The room fills\nwith that sharp, clean brightness. I save\nthe last one, unwrapped, in the fruit bowl,\nwatching its color deepen on the white ceramic.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000406",
+      "topic": "the moon over a laundromat",
+      "form": "free verse with crisp line breaks",
+      "title": "Letter from the All-Night Wash",
+      "poem": "Dear M,\n\nThe moon sits above the laundromat on Fordham\nlike a coin someone left in the dryer,\nand I'm here at midnight feeding quarters\ninto Machine 7, watching your black work shirts\ntumble through the porthole. The fluorescent hum\nwon't stop. A woman folds fitted sheets with the precision\nof someone who's done this ten thousand times,\nher hands moving like they're reading braille.\nThe moon through the window is so bright\nit makes the sudsy water in the sink look silver,\nmakes me think of that night you said\nyou couldn't sleep in the dark anymore,\nhow you'd stand at the kitchen window\nlooking at nothing in particular. Here,\nthe lint trap fills like a small animal's nest.\nI empty it into the trash, and a man\nin a Mets cap nods at me\u2014we're the only witnesses\nto this ordinary alchemy. The moon\ndoesn't move. The spin cycle shudders.\nI fold your shirts the way you taught me,\nsleeves first, then in half, then in half again,\nmaking them small enough to disappear.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000512",
+      "topic": "a kitchen light seen from the street",
+      "form": "short lyric poem",
+      "title": "4:17 AM, Maple Street",
+      "poem": "Dear M,\n\nThe fixture above your sink\u2014that frosted dome\nI've never seen lit from inside\u2014glows now\nlike something caught mid-swallow. The kitchen\ntiles you chose, the ones you showed me\nswatches for, hold their small rectangles\nof light. Your hand moves through it,\nreaching for the coffee maker's switch.\nI stand on the curb where the maples\ndrop their seeds like spent ammunition.\nThis is the hour when the neighborhood\nbelongs to insomniacs and delivery trucks.\nYou don't know I'm here. The light\ncatches the rim of your mug\u2014ceramic,\nprobably still warm from yesterday's hand.\nYou lift it. Pause. Set it down\nexactly where you found it, the small\ngeometry of that motion all I need,\nall I've driven across the city for,\nthis permission to watch you live\nwithout being lived in by you.\nThe light clicks off. Darkness\nreassembles itself around the house.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000247",
+      "topic": "a child learning the names of clouds",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Cloud Chart",
+      "poem": "Dear M.,\n\nThe laminated card came rolled in a tube, creases still sharp\nwhen you unrolled it on the kitchen table\u2014cumulus, stratus, cirrus\nprinted in Arial, each cloud a small photograph beside its name.\nYou traced the nimbostratus with one finger, the one that means\nrain is coming, the one that erases the sun completely.\nI watched you memorize the altocumulus like it was scripture,\nthose white lumps stacked like cauliflower across the page.\nThat afternoon you stood at the window for an hour,\npointing at the actual sky, calling out names I couldn't hear\nfrom where I was, your lips moving, your head tilted back.\nThe chart stayed taped above your bed, slowly curling\nat the edges despite the tape, fading where the afternoon light hit it.\nYou stopped looking at it sometime in November.\nI found it last week wedged behind the dresser, the laminate\ncracked along one fold, a water stain blooming across the stratocumulus.\nI held it up to the window. The clouds outside didn't match\nany of those photographs anymore.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000974",
+      "topic": "a supermarket aisle during a blackout",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "Aisle Seven",
+      "poem": "Dear M,\n\nThe fluorescents died at 6:47. I know because\nthe Casio on my wrist caught it\u2014that exact dimming\nlike someone closing their eyes very slowly.\nNow the stock boys move through with flashlights,\nthose thin beams crossing cereal boxes, pasta, cans\nof black beans stacked in pyramids that won't hold.\nA woman ahead of me keeps reaching for things\nshe can't quite see: the 12-ounce yogurt, the store-brand\noregano, a package of chicken thighs wrapped\nin plastic that sweats under her fingertips.\nThe freezer section has begun its small betrayal\u2014\nice cream softening in the dark like a confession.\nA child drops a jar of spaghetti sauce on the tile\nand no one moves to clean it, the red spreading\ninto the grout lines like something alive.\nThe checkout belt is still. The scanner won't beep.\nI'm standing here with a bottle of milk I can barely see,\nwaiting for the power to return or for everyone to simply\nwalk out and leave the doors swinging open to the street.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000328",
+      "topic": "a shipwreck visible at low tide",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "What Surfaces",
+      "poem": "Dear M,\n\nThe hull splits open like a mouth mid-word,\nbarnacles clustered where the rivets held.\nI walk the exposed ribs at 4 p.m.,\nthe specific hour when light angles through\nthe wreckage like a blade through dark cloth.\nA child's shoe\u2014left, blue canvas, size 3\u2014\nsits on a barnacle shelf untouched for years.\nThe smell is rust and something older,\nbrine thick enough to coat my teeth.\n\nYou would have photographed the starfish\nnested in the cargo hold, their arms\nreaching toward a sun they'd never reach.\nInstead I touch the pitted metal,\nstill warm from the afternoon, and feel\nhow cold it will become at midnight\nwhen the tide returns and swallows everything\nI'm seeing now\u2014the cabin door,\nthe galley stove, your absence most of all.\nI pocket nothing. Walk back through the shallows.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

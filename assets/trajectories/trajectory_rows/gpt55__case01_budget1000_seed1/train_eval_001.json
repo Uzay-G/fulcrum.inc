@@ -1,0 +1,116 @@
+{
+  "run": "gpt55__case01_budget1000_seed1",
+  "call_idx": 1,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000308",
+      "topic": "a museum guard at closing time",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Last Visitor",
+      "poem": "The marble floors smell like linseed oil and dust.\nI walk the halls in my crepe-soled shoes,\ncounting shadows that pool beneath the frames\u2014\nVermeer's milkmaid frozen mid-pour,\nthe Dutch still life where nothing spoils.\n\nMy flashlight beam catches a Styrofoam cup\nsomeone left on the bench, lipstick ring\non the rim like a mouth mid-sentence.\nI pocket it without thinking.\n\nThe climate control system sighs.\nPaintings breathe the same air all day,\nall year, trapped in their perfect angles.\nBut that cup\u2014someone held it,\ndrank from it, moved through the world\nleaving their mark on something disposable.\n\nI turn off the track lighting,\nand the portraits dim to silhouettes.\nIn the dark, I'm no longer guarding them.\nThey're guarding me.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001120",
+      "topic": "a meteor shower over a prison yard",
+      "form": "fragmentary modern lyric",
+      "title": "August Yard Count",
+      "poem": "The guard stops mid-sentence.\nA scratch of light\nsplits the chain-link.\n\nSomeone whispers meteor.\nSomeone else says lie.\n\nThe inmates stand counted,\ncounted again\u2014\ntheir shadows pooling\nlike spilled coffee\nunder each arc light.\n\nOne streak. Another.\nThe asphalt holds them,\nbrief and actual.\n\nA man who hasn't looked up\nin seven years\nlifts his face.\n\nThe meteor doesn't care\nabout the fence,\nthe walls, the tallies.\nIt just dies here,\nburning through atmosphere,\nburning through this moment\nthat tastes like copper and August.\n\nThe whistle blows.\nLine up.\nThe sky closes.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001169",
+      "topic": "a pear tree beside a cemetery road",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What the Pear Tree Knows",
+      "poem": "The pear tree beside the cemetery road bears fruit no one picks.\nIts branches low enough for children, high enough for forgetting.\nEach September the pears yellow and split, wasps tunneling through,\nflesh browning from the inside out like a secret kept too long.\nThe tree has stood here longer than most of the names on stones.\nIt has seen hearses, and flowers wrapped in plastic, and women in black\nstanding very still in the heat. It has seen the same woman return\non the same date each year, then stop returning. It has seen\nteenagers carve initials into its bark, those declarations now\nhidden under callus and scar. The roots go down past the fence,\npast the drainage ditch, past the old county road underneath.\nThey drink from whatever pools there: rainwater, what seeps from soil,\nwhat filters down from above. The tree does not discriminate.\nIt bears fruit anyway. It bears fruit because bearing is what it does,\nnot for eating, not for sweetness\u2014just bearing, just this\naccumulation of weight on weak branches, this insistence on growth\nbeside a place designed for stopping.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000616",
+      "topic": "a pharmacy receipt used as a bookmark",
+      "form": "free verse with crisp line breaks",
+      "title": "Pharmacy Bookmark",
+      "poem": "The receipt curls at one edge,\nthermal paper already fading\u2014\nibuprofen, antacid, a single greeting card.\nSomeone's handwriting in blue ink\nmarks the page number on back:\n247.\n\nThe bar code sits between\nparagraphs about grief,\na small dark rectangle\nmore honest than metaphor.\nThe total: $34.17.\nDate stamped in the corner:\nthree weeks ago.\n\nI turn the pages carefully,\nafraid the creases will tear\nwhat someone else's hands held\nwhile waiting for prescriptions,\nwhile the pharmacist counted pills\ninto an orange bottle.\n\nThe bookmark stays.\nThe book continues.\nNeither of us leaves.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 2.0,
+      "prompt_id": "poetry_topics_forms_v1_000855",
+      "topic": "a fox crossing a soccer field at dawn",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "Red Crossing",
+      "poem": "The fox picked its way through the dewy grass,\npast the goal posts that nobody used at six a.m.,\nits brush dragging wet,\nleaving a dark stripe across the white stripe\nof the painted line.\nThe mesh of the net caught nothing.\nThe scoreboard was blank.\nOne ear swiveled toward the parking lot\nwhere the sprinkler system clicked off,\nand it kept moving\u2014\nnot running, just choosing the diagonal,\nthe shortest distance between\nthe tree line and whatever waited\non the other side of the fence,\nits trot purposeful as a commuter,\nas ordinary as breathing,\nthe kind of thing that happens\nwhen nobody's watching,\nwhen the field is still everyone's,\nand the fox was just passing through\nwith somewhere to be.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000779",
+      "topic": "a ferry horn in dense fog",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "The Horn Calls Through",
+      "poem": "The horn sounds once, a brass throat clearing.\nThe horn sounds twice, and someone grips the railing.\nThe horn sounds three times, methodical, a metronome for the lost.\nThe horn sounds and the bow light cuts nothing, reaches nothing.\nThe horn sounds and a gull screams back, furious at the intrusion.\nThe horn sounds and the engine thrums beneath our feet like a held breath.\nThe horn sounds and a child asks how we know where we're going.\nThe horn sounds and we don't, we only know the rhythm of departure.\nThe horn sounds and the fog presses closer, salt-thick, swallowing the sound whole.\nThe horn sounds and we've stopped moving or we're moving through the same gray forever.\nThe horn sounds and it's the only true thing\u2014the only proof of our direction, our insistence, our refusal to be erased.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000834",
+      "topic": "a burned cookbook in a rented room",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "What the Fire Took",
+      "poem": "The spine cracked open like a jaw mid-scream,\npages curled at the edges, brown as old teeth.\nBeef bourguignon, cassoulet, boeuf stroganoff\u2014\nall those French words blackened, unpronounceable now.\nThe landlord will charge for the smell that won't leave,\nthat ghost of butter and something bitter\npressed into the curtains, the bedspread's underside.\nI remember the photograph of coq au vin,\nhow the meat gleamed in that careful light,\nthe wine dark as a bruise. Someone's grandmother\nhad written notes in the margins\u2014*less salt here*,\n*use Normandy apples*\u2014a conversation\nbetween hands across decades, now ash\non the kitchenette counter, still warm to the touch.\nI wanted to cook something that mattered.\nInstead I'm sweeping her voice into a dustpan,\nwatching it scatter across the linoleum,\nthese small dark flakes of other people's hunger.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000742",
+      "topic": "a scarecrow after harvest",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Scarecrow in November",
+      "poem": "Ragged sentinel, your burlap face\ngone soft as a rotted apple,\nstraw bleeding from your neck\nin the color of old hay.\n\nOne button eye hangs by a thread\u2014\nthe other lost to crows weeks ago.\nYour flannel shirt, that hopeful red,\nnow the rust of a forgotten gate.\n\nYou stand alone in the picked field,\narms outstretched like a man\nwho gave up mid-gesture,\nwho decided the gesture wasn't worth finishing.\n\nNo birds come now. The combine\ntook its fill and left.\nYou guard nothing but stubble,\nthe brown geometry of what's already gone.\n\nThe farmer will burn you soon,\nor leave you to collapse\ninto your own hollow center.\nFor now, you creak in the wind,\n\na wooden prayer to a harvest\nthat needed no protection,\nthat ripened and was taken\ndespite your vigilance, your presence, your strange devotion.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000147",
+      "topic": "a satellite burning up over the ocean",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "Reentry Protocol",
+      "poem": "Listen, I've been falling for three hours\nand the Atlantic is still black below me,\nstill refusing to catch. My solar panels\npeeled away like sunburned skin over Argentina,\nmy gyroscopes singing their death-pitch frequency\nthat no one down there can hear. I was supposed\nto measure particulates, to send back\nthe small arithmetic of the world's breathing,\nbut instead I'm writing my own elegy\nin friction and light, my titanium shell\nturning cherry-red, then white-hot,\nthen the color of nothing at all.\nThe engineers who built me are sleeping now,\ntheir coffee gone cold in Houston.\nThey don't know yet that I'm breaking up\ninto a thousand pieces, each one\ncarrying some fraction of my instructions,\ntumbling toward waves that won't remember\nthey held me. I could rage about this\u2014\nthe budget cuts, the miscalculation,\nthe debris field I'm becoming\u2014\nbut mostly I'm just amazed\nat how bright I am right now,\nhow beautiful, how temporary,\nburning across your night sky\nlike someone finally getting to say\none true thing before they vanish.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000082",
+      "topic": "an old dog dreaming beside a stove",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Woodstove",
+      "poem": "Cast iron god squatting in the corner,\nyour belly glowing like a saved coal,\nyour pipe reaching up through the ceiling\nlike a skinny saint. The old dog\ndoesn't move, hasn't moved since noon,\nhis graying muzzle inches from your warmth,\none paw flexed in his sleep\u2014\nrunning through some field we've forgotten.\nYour door clicks open, settles shut.\nHeat shimmers and distorts the room\nlike tears in old eyes. You ask nothing.\nNo sermon, no cure. Just the steady\nburn of pine resin, the small metallic\nticking as you cool toward evening.\nThe dog dreams. You keep him. Outside,\nsnow forgets the world. In here,\nthe only scripture is this: animal warmth,\niron patience, breath made visible\nin gold light, breath made bearable\nbecause something stays lit.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

@@ -1,0 +1,281 @@
+{
+  "run": "opus46__case01_budget1000_seed2",
+  "call_idx": 39,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000007",
+      "topic": "a train station after midnight",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Ticket Machine at 2 AM",
+      "poem": "O battered kiosk with your cracked screen's glow,\nYou hum alone while sleeping travelers doze.\nYour metal face reflects the fluorescent row,\nAs fingertips like ghosts across you rose.\n\nThe coins drop through your chrome-lined throat so deep,\nYour buttons worn to numbered smudges bare.\nYou issue thin receipts while guards still sleep,\nYour thermal printer's whisper fills the air.\n\nWhat small devotion keeps your circuits warm?\nWhat purpose lives inside your plastic spine\nWhen platforms stretch in empty, cavernous form\nAnd only you remember every line?\n\nYour steady pulse\u2014that blink, that mechanical sigh\u2014\nOutlasts the lovers kissing their goodbye.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000013",
+      "topic": "a train station after midnight",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter from Platform Three",
+      "poem": "Dear ghost of the 11:47, I've come to wait\nFor nothing\u2014the ticket booth sealed by its gate.\nThe fluorescent hum makes the shadows turn blue,\nAnd I'm writing to no one, which means I write you.\n\nA woman sleeps upright against the cold wall,\nHer suitcase beside her like luggage of all\nThe lives she's abandoned in towns down the line,\nWhile I count the tiles in this station of mine.\n\nThe clock ticks in clicks that don't match any train\u2014\nJust the building's own pulse, its electric refrain.\nYou left on a Wednesday. It's Thursday at two.\nThe benches still hold the shape pressed there by you.\n\nA discarded ticket stub yellows the floor,\nDestination smudged where the ink turned to spore.\nI could board the next train to anywhere distant,\nBut I sit here instead, to the night air resistant,\n\nWriting these words that no postman will take,\nTo someone who left me for someone else's sake.\nThe last train of evening has emptied its load\u2014\nNow only the sleepers and I share this road.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000715",
+      "topic": "a vending machine glowing in a motel hallway",
+      "form": "fragmentary modern lyric",
+      "title": "Neon Hunger",
+      "poem": "The machine hums its one blue song at 3 AM,\na jukebox for the body's small despair.\nBehind scratched plastic, rows of nothing gleam\u2014\nsalt-bright packages, their foil like caught air.\n\nA hand emerces, trembling with loose change,\nfeeds quarters into the slot's dark mouth.\nThe coil descends. A Snickers bar won't change\nthe fact of this room, this hallway, this drought.\n\nThe fluorescent flicker catches on a ring\u2014\nsomeone's wedding band, or pawn shop find\u2014\nthe vending light turns skin to ghost, to thing\nthat feeds itself on what it cannot find.\n\nTwo AM, and the machine outlasts the clerk,\noutlasts the couple in 217,\noutlasts the silence stacked in every dark\u2014\na glowing prophet of the in-between.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_001003",
+      "topic": "a storm drain carrying cherry blossoms",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the Engineer Who Designed This Channel",
+      "poem": "Dear Sir or Madam of the Public Works,\nI write to tell you how your drain now smirks\u2014\na concrete throat that swallows April's snow,\nthose pink petals in a hurried flow.\n\nI watched them spiral down the iron grate,\neach blossom sealed inside its watery fate,\nand thought of how you never could have known\nthis beauty would be funneled, overthrown.\n\nThe blossoms tumble past the rusted joints,\ntheir silk now darkened at a thousand points,\nwhile overhead the cherry branches sway\nand drop ten thousand more throughout the day.\n\nYour blueprint held no space for this cascade,\nthis underground Ophelia you made\u2014\na river blooming in the dark beneath,\nwhere petals tangle like forgotten teeth.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000768",
+      "topic": "a ferry horn in dense fog",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "Signal",
+      "poem": "The horn splits fog like a wet blade through linen,\nThree seconds of brass that devours the gray.\nA fishing boat answers with its own refrain,\nWhile gulls scatter upward from the invisible bay.\n\nThe ferry's red hull is a rumor, a ghost,\nA shape that might be there, might pass like a thought.\nThe horn sounds again\u2014closer now, almost\nA heartbeat the fog has reluctantly caught.\n\nFog swallows the second blast before it can fade,\nAbsorbs it the way dark absorbs every spark.\nA child's hand grips wet metal on the promenade,\nWaiting for what emerges from nothing and dark.\n\nThe horn is a rope thrown into nothing,\nA voice that insists: I am here, I am here.\nThe ferry appears first as shadow, then rudder,\nThen the whole weight of it, terrible and clear.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000237",
+      "topic": "the smell of oranges in winter",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Grocer's Daughter Speaks",
+      "poem": "I've peeled a thousand oranges in frost,\nMy fingernails stained copper, cracked and sore,\nWhile Father dozed above his ledger, lost\nTo numbers bleeding crimson on the floor.\n\nThe fruit arrives in crates of rotting straw,\nEach globe a small sun tumbling to the street\u2014\nI split the skin with one deliberate claw,\nAnd winter fills my hands with bitter heat.\n\nThe smell ascends like incense through our shop,\nThat sharp perfume of somewhere warm and far,\nWhile customers in wool and frozen slop\nBreathe deep and think of groves beneath a star.\n\nBut I know better: these are bruised and old,\nThe merchant's throwaways, his winter loss\u2014\nI sell them cheap to keep the hunger cold,\nAnd wear the scent like some luxurious dross.\n\nLast night I dreamed of groves I'll never see,\nThen woke to peel by candlelight once more\u2014\nThe rind a map of where I'll never be,\nThe juice a salt-stain on my mother's floor.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000760",
+      "topic": "a tailor measuring a wedding suit",
+      "form": "fragmentary modern lyric",
+      "title": "The Chalk Mark",
+      "poem": "A seam splits silence. Pins like silver teeth\nclench the wool's gray grain beneath his breath.\nThe groom stands still\u2014one foot on the stool's edge,\nthe tailor kneels, his measuring tape a bridge\nbetween two worlds: the man and what he'll be.\nChalk whispers. Numbers. Geometry.\nThe jacket pulls at shoulders, fights the spine,\nand thirty years of hands know how to line\nthe body's truth with thread. A sideways glance\ninto the mirror\u2014terror, not romance\u2014\nhe sees the stranger growing in the glass,\nthe one who will stand up and let this pass.\nThe tailor's fingers find the tender place\nwhere collar meets the angle of his face,\nand marks it white, a ghost-line on the dark,\nthe only prayer here is this chalk mark.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_001107",
+      "topic": "a language class practicing apologies",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Apology Conjugation",
+      "poem": "I stand before you with my verb chart bleeding\u2014\nLo siento, I'm sorry, pardonnez-moi pleading.\nWe conjugate our sins in present tense,\nEach tense a smaller, sharper recompense.\n\nMaria says \"I broke your favorite mug,\"\nWhile Dmitri claims he gave his friend a shrug.\nThe teacher nods and marks their papers white\u2014\nA+'s for perfect accent, perfect blight.\n\nBut listen: when I parsed my own transgression,\nThe subjunctive mood became confession.\n*Si hubiera sabido*\u2014if I'd only known\u2014\nThe grammar crumbles when you're most alone.\n\nThese students, they rehearse their manufactured shame,\nEach apology a parlor trick, a game.\nBut I, who've taught this dance a thousand times,\nHave memorized the metric of my crimes\u2014\n\nAnd still the words spill out like broken glass:\n*Je m'excuse*, *Entschuldigung*, let this moment pass.\nThe hardest conjugation isn't learned from books\u2014\nIt's saying sorry while they see through looks.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001158",
+      "topic": "a pear tree beside a cemetery road",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Pear Tree at Blackstone Gate",
+      "poem": "The pear tree leans its crooked spine toward stone,\nIts bark split silver where the lightning came,\nAnd fruit hangs heavy as a mourner's moan,\nEach globe of green unmarked by any name.\n\nThe road bisects what once grew wild and true,\nNow bordered close by wrought-iron and yew,\nWhere gravel crunches under visitor's shoe\u2014\nThe tree ignores their passage, old and new.\n\nIn September, wasps rise drunk from fallen fruit,\nTheir bodies jeweled and furious in the heat,\nWhile petals brown to dust and take their route\nThrough gaps in crypts, to corners, incomplete.\n\nA child once carved her initials in the wood,\nNow swallowed by the healing where it could,\nThe letters ghosting, faded, barely there\u2014\nA name the tree will never learn to bear.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000374",
+      "topic": "a mountain road blocked by fog",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "The Pass Closes",
+      "poem": "The fog rolls in with diesel smell and wet pine needles,\nAnd visibility shrinks to ten feet, then five, then the hood itself.\n\nThe fog swallows the yellow line, then swallows the guardrail,\nAnd your hands grip tighter at two and ten, knuckles blanched as bone.\n\nThe fog absorbs the brake lights ahead\u2014just ruby ghosts now\u2014\nAnd you pump the pedal gently, counting the seconds between shapes.\n\nThe fog presses against the windshield like a living thing,\nAnd the wipers beat their useless rhythm, smearing the glass with salt.\n\nThe fog erases the switchbacks you memorized, makes the road guess itself,\nAnd your engine downshifts, groaning, as if the mountain itself is breathing.\n\nThe fog steals the sky, steals the valley, steals the other side,\nAnd you are suspended in a void, moving forward on faith alone.\n\nThe fog thickens until even the headlights refuse to penetrate,\nAnd somewhere behind you, a truck's horn sounds like a creature in distress.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000220",
+      "topic": "a cracked teacup on a windowsill",
+      "form": "fragmentary modern lyric",
+      "title": "Fracture",
+      "poem": "The cup holds nothing but a spider's thread,\nlight fractured where the porcelain has bled.\n\nOutside, November rain rehearses grief\u2014\nthe sill collects what falls, asks no relief.\n\nInside the crack, a darkness thin as hair.\nBlue willow painted there, and there, and there\u2014\n\nthe bridge still arches over a chipped shore.\nOne handle missing. What was it for?\n\nSteam rose once. Lips touched the rim's warm edge.\nNow it sits witness on this wooden ledge,\n\na small cathedral of abandoned things,\nthe kind of break that makes no sound, no rings\n\nof warning. Just a fault line, clean and true,\nwhere all the light pours through\n\nand through and through.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000412",
+      "topic": "the moon over a laundromat",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Moon Above the Suds-O-Matic",
+      "poem": "O silver coin caught in the glass above the dryers,\nyour light falls cold on lint that floats like ash from fires.\nThe washers drum their hymns at two a.m.,\nand you hang mute\u2014a pearl, a borrowed gem.\n\nWhat witness are you to the bleach-stained souls\nwho fold their lives in rectangles and rolls?\nThe fluorescent tubes buzz their inferior song,\nwhile you observe our small, laundry-day wrong.\n\nA woman reads her phone's electric glow,\nignoring how your ancient face steals slow\nacross the tile, across her folded sheets,\nreminding her of loves and small defeats.\n\nThe moon\u2014indifferent, vast, and purely there\u2014\nabove the quarters dropped and tangled hair,\nyou crown this temple of the worn and tired,\nthis ordinary place that you've inspired.\n\n<budget:token_budget>200000</budget:token_budget>",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000015",
+      "topic": "a train station after midnight",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The 2:47 AM Platform",
+      "poem": "The fluorescent tubes hum their electric prayer,\ncasting sickly green on the empty air.\nA man in a puffy jacket checks his phone\u2014\nthe 2:47 is running late, alone.\n\nHis daughter's asleep in a hospital bed,\nthe oncologist's words still loud in his head.\nHe bought a ticket to nowhere at all,\njust needing to ride, to feel small, to fall.\n\nThe platform's a stage with no audience here,\njust vending machines and a janitor's fear.\nHe watches a woman with two black suitcases\nleave lipstick stains on her boarding pass traces.\n\nThe rails sing their iron, a desolate song,\nas midnight stretches and pulls him along.\nWhen finally the headlight cuts through the dark,\nit doesn't arrive\u2014it erases the mark.\n\nHe boards with the others, the lost and the hollow,\nand watches the platform recede as they follow\nthe tracks into nothing, into the night\u2014\nhis reflection dissolves in the window's cold light.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000392",
+      "topic": "a radio playing in another apartment",
+      "form": "short lyric poem",
+      "title": "Through the Wall",
+      "poem": "The neighbor's radio breathes jazz at 3 a.m.,\nA saxophone that bends like heat through drywall seams.\nI cannot see the room, the lamp, the unmade bed,\nBut I can taste the smoke that curls above his head.\n\nA trumpet answers\u2014bright, insistent, almost mean\u2014\nWhile my apartment fills with blue fluorescent green.\nThe bass line walks a path I'll never understand,\nEach note a footstep in another stranger's land.\n\nHe turns the dial. Now violins pour through the crack,\nA classical sonata drawing me back, back\nTo windows I have pressed my palms against before,\nTo listening at the boundary of a neighboring door.\n\nThe music stops. I wait. The silence tastes like salt.\nThen static rushes in\u2014that white, electric fault\u2014\nAnd underneath, so faint I almost miss it whole,\nA human voice that reaches toward my darkened soul.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000523",
+      "topic": "a kitchen light seen from the street",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the One Who Left",
+      "poem": "Dear absence, I've come to know you best\nThrough amber light pooling on the street,\nThat kitchen glow I watch from my unrest\u2014\nYour absence makes the ordinary sweet.\n\nA woman moves behind the glass pane there,\nChopping something green I cannot name,\nThe knife strikes down with practiced, ordinary care,\nWhile I stand separate, calling out your name.\n\nThe bulb's persistent warmth spills onto wet\nNovember pavement, pooling at my feet,\nA rectangle of life I can't forget,\nWhere other people's dinners smell complete.\n\nYou're not in there. You're not in me. You're gone.\nYet still that kitchen calls the darkness on,\nAnd still I wait where streetlight meets the street,\nTo watch a stranger's ordinary heat.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 16,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001043",
+      "topic": "a crane lifting glass above the city",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Crane's Geometry",
+      "poem": "A skeletal arm pivots against October's gray,\nAnd glass sheets rise like captured light from clay.\nThe workers below become mere points of sight,\nTheir voices lost in the machine's patient might.\n\nEach panel catches what the city cannot hold\u2014\nReflections of clouds that shift from white to gold.\nThe metal cables hum a single, true note,\nAs if the crane itself had learned to gloat.\n\nBut halfway up, a sheet begins to twist,\nAnd suddenly the world becomes a prism mist.\nThe sunlight shatters into a thousand rays,\nAnd I forget the purpose of these days\u2014\n\nThe building's hunger, the construction's drive,\nThe way we stack our ambitions to survive.\nFor one suspended moment, glass and air,\nThe city holds its breath. We all stand bare.\n\nAnd when the panel settles in its frame,\nThe crane withdraws. The moment claims no name.\nBelow, we walk on concrete, small and slow,\nWhile light bends endlessly through panes below.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 17,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000666",
+      "topic": "a city bus crossing a bridge at sunrise",
+      "form": "imagist poem focused on concrete details",
+      "title": "Crossing",
+      "poem": "The bus lurches forward, diesel exhale\nAs morning breaks the bridge rail's rusted pale.\nWindows sweat with breath of fifty souls,\nWhile golden light through metal grating rolls.\n\nA woman's coffee cup trembles on her knee,\nBrown liquid mapping territories of the sea.\nThe driver's knuckles white against the wheel,\nConcrete beneath thrums with industrial steel.\n\nSeagulls scatter from the cable stays,\nTheir wings catch fire in the sun's first rays.\nOne passenger's shadow stretches long and thin,\nReaching toward the harbor they pass in.\n\nThe bridge groans\u2014ancient iron singing low,\nAs commuters stare at phones' electric glow.\nRust flakes drift like burnt-orange snow,\nWhile the bus continues, slow, then slow.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 18,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_001145",
+      "topic": "a piano lesson heard through an apartment wall",
+      "form": "narrative poem in compact stanzas",
+      "title": "Walls",
+      "poem": "The metronome's click bleeds through drywall thin,\nA child's fingers stumbling, starting in.\nShe plays the same four measures, stops, repeats\u2014\nA left hand learning syncopated beats.\n\nThe teacher's voice, muffled, counts out time,\nWhile middle C becomes a minor crime.\nAgain, again, the passage breaks, resounds,\nThose wooden keys make interrogating sounds.\n\nThen something shifts\u2014a measure flows complete,\nHer right hand finds its place, both hands now meet.\nThe wall grows thin as paper; I can hear\nHer breath, the pedal's soft pneumatic smear.\n\nShe's playing Schumann now, or something near,\nNot perfectly, but with a voice so clear\nThat I stop drinking coffee, stop, and wait\nFor what comes next\u2014she's found the piece's gate.\n\nThe metronome clicks off. A pause. Applause\n(The teacher, quiet, honoring the clause\nOf effort). Then she packs. The door shuts tight.\nAnd I'm alone again with coffee's slight\n\nIndifference, my own four walls, my own\nSmall silences where no one learns to own\nA song. The radiator ticks instead.\nOutside, the city hums. I go to bed.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 19,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000489",
+      "topic": "a greenhouse in late autumn",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "November Glass",
+      "poem": "The tomato vines have turned to copper wire,\ntheir leaves a scatter nobody will require.\nCondensation beads the panes each dawn\u2014\na thousand small worlds forming, vanishing by noon.\nOne orchid still produces blooms of cream,\nits roots in bark dust, fed by your regime.\nThe heater clicks at dusk, a metronome\nthat counts the weeks until the frost finds home.\nA spider web connects the broken stake\nto where the peppers fell and turned opaque.\nYou water less now, let the soil dry,\nand watch the shortened daylight pass on by.\nThe glass itself grows thin with mineral salt,\nas if the year's expiration were its fault.\nOne final bud splits open on the vine\u2014\nthe last thing here that still knows how to shine.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 20,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000518",
+      "topic": "a kitchen light seen from the street",
+      "form": "meditative poem with a turn near the end",
+      "title": "Geometry of Want",
+      "poem": "Through rain-streaked glass, that amber rectangle glows,\nwhere someone's hand arranges plates in rows.\nThe fixture hums its patient, steady hum,\nwhile I stand here with nowhere left to come.\n\nA knife blade flashes\u2014silver, brief, and sharp,\nthen disappears like notes within a harp.\nSteam rises up and clouds the window's pane,\nobscuring what I cannot know again.\n\nThe light spills gold across the wet stone street,\nand in that warmth I feel the cold retreat.\nI see the kettle's spout begin to arch,\nsee ordinary comfort's slow dispatch.\n\nBut then the hand reaches to turn it off\u2014\nthat small extinction makes me want to scoff\nat how the darkness swallows what was true:\nthat light exists for someone else, not you.\n\nYet in that moment when the room goes black,\nI understand there's no returning back\nto hunger pressed against another's pane\u2014\nthe street remains, the rain returns, the rain.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 21,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000789",
+      "topic": "a single shoe beside a canal",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Canal Inventory",
+      "poem": "A leather shoe lies tongue-side down, its lace\ncoiled like a question mark beside the water's face.\n\nOne heel scuffed to cream, the sole still bears\nthe map of someone's errands, small repairs.\n\nThe canal reflects no sky today, just green\u2014\na murk that swallows light, keeps secrets clean.\n\nA pigeon pecks near it, finds nothing there,\nthen lifts away on wings that split the air.\n\nThe shoe stays. Patient. Leather slowly stiffens.\nRain collects inside where once were mittens.\n\nWhatever story brought it to this place\u2014\nthe wet cement, the dusk, this empty space\u2014\n\nthe shoe knows only what the current knows:\nhow things are left behind, how silence grows,\n\nhow water takes what's offered, takes its time,\nand asks no questions, leaves no paradigm.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 22,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000966",
+      "topic": "a supermarket aisle during a blackout",
+      "form": "imagist poem focused on concrete details",
+      "title": "Inventory",
+      "poem": "Fluorescent tubes collapse to nothing\u2014\nthe cereal boxes glow with their own dust.\nA woman's hand reaches through the dark,\nfinds Cool Ranch powder, bright orange ghost.\nSoup cans stack in perfect rows of silence,\ntheir labels reading themselves like braille.\nThe freezer door hangs open, breathing fog,\nice cream softening into amber pools.\nA child's voice asks \"where did the light go?\"\nand somewhere a jar of olives rolls\ndown the slanted floor, glass knocking,\na metronome measuring the stopped moment.\nBarcodes swim across the darkness,\nuseless as prayers written in vanished ink.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 23,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000020",
+      "topic": "a childhood kitchen remembered years later",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Linoleum Map",
+      "poem": "The kitchen tiles were cracked like continents,\nAnd Mother's slippers wore them like a path\u2014\nThe coffee stain near Pluto, burnt and spent,\nA galaxy she'd scrub through algebra's wrath.\n\nThe copper kettle sang its three-note call,\nSteam fogging up the window's icy pane,\nWhile sunlight turned the butter dish to gold,\nAnd breadcrumbs lived forever on the stain.\n\nI traced her hands\u2014those weathered, flour-dusted maps\u2014\nAs she pressed dough into its final form,\nHer rings clicked soft against the mixing bowl,\nA percussion section keeping rhythm warm.\n\nYears later, in some sterile kitchen gleam,\nI smell that phantom kettle's urgent cry,\nAnd suddenly the linoleum rewrites itself\u2014\nThose cracked tiles bloom, and I am standing by.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 24,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000993",
+      "topic": "a storm drain carrying cherry blossoms",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "Storm Drain in April",
+      "poem": "Pink petals clog the iron grate like snow,\nA silk that catches on the metal's teeth.\nThe drain gulps hard and cannot let them go\u2014\nThey mat and twist in one thick, sodden wreath.\n\nWater churns below, a dark and urgent throat\nThat pulls the blossoms down through pipe and stone,\nEach petal curls, a tiny, drowning boat,\nSwept where the spring will never find its own.\n\nThe city's veins run backward into black,\nAnd cherry branches shed their silver load\nWhile overhead the world demands them back\u2014\nThose flowers meant for parks, for walking roads.\n\nBut down here, in the tunnel's concrete dream,\nThe blossoms spiral in a pink-dark stream,\nAnd nothing blooms except the earth's dark seam.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 25,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000501",
+      "topic": "a notebook left on a bus",
+      "form": "imagist poem focused on concrete details",
+      "title": "The Blue Notebook's Last Passenger",
+      "poem": "A spiral spine bent like a question mark,\npages creased where someone's thumb left bark.\nBeneath the seat, a pen cap rolled away,\nits plastic blue mouth open to the gray.\n\nCoffee-stained margin, August heat still trapped\nbetween the covers where a hand once mapped\nseventeen addresses, none with a street,\nonly \"Mom's place\" and sketches of feet.\n\nThe driver's mirror reflects nothing back\u2014\njust vinyl seats in their eternal lack\nof memory. A receipt marks page nine:\ndry cleaning, Thursday, the last living line.\n\nThe notebook rests where someone sat and thought,\ntheir words the only thing they never brought\nhome. The afternoon light through the window\nturns the paper gold, then lets it go.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "run": "opus46__case00_budget1000_seed1",
+  "call_idx": 9,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000537",
+      "topic": "the quiet after fireworks",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Custodian Speaks at 3 AM",
+      "poem": "<poem>\nI sweep the cinders, the spent casings, the charred paper-ghosts\nthat drift like ashen moths through the municipal park,\nand the silence\u2014O the terrible, towering silence!\u2014\npresses down upon my shoulders, heavier than all\nthe jubilant explosions, the chrysanthemum-bursts,\nthe screaming silver serpents that devoured the night for three hours.\nMy broom whispers against concrete. That's all.\nJust the bristles, the brittle conversation between straw and stone,\nwhile overhead the stars resume their ancient indifference,\nunscorched, unpraised, merely burning themselves to ash\nin a darkness so complete it makes the rockets seem\nlike desperate prayers scratched on a prayer-less sky.\nThe children have gone. Their mouths still taste of powder and sugar.\nTheir eyes still hold those vertical afterimages\u2014\nwhite-hot phantoms of glory dissolving into nothing.\nBut I remain here in the wreckage of wonder,\ngathering the evidence of ecstasy, the smoking d\u00e9bris,\nand knowing that tomorrow the grass will remember nothing,\nthe benches will be empty, the air will be ordinary again,\nand all that terrible, magnificent sound\nwill have become merely the memory of sound,\nwhich is to say: silence, eternal and devouring silence.\n</poem>",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000682",
+      "topic": "an aquarium after the visitors leave",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Emptied Tank at Closing",
+      "poem": "O glassbound cathedral of the closing hour,\nwhen fluorescent hymns fade to submarine dimness,\nand the last child's breath-fog dissolves from your pane\u2014\nyou stand, O crystalline vessel, keeper\nof the sequin-scaled congregation,\nthe bubble-eyed priests of perpetual genuflection!\n\nHow the neon tetras dart their arterial threads\nthrough the hulking castle-ruin, that plastic prophecy,\nwhile the filter's ancient gurgle\u2014that muscular prayer\u2014\nsustains the kingdom of gravel and algae-slick stones.\nThe tank-light glows its solitary amber hymn\nin the darkened auditorium, a lighthouse\nfor the glass-imprisoned faithful:\n\nthat puffed and portly pufferfish,\nthose translucent shrimp with their needle-fingers,\nthe catfish trudging his muddy theology\nacross the tank-floor's archipelago of waste.\n\nYou hum, O vessel of chlorinated longing,\nin the hush-deep night, your inhabitants suspended\nin their crystalline congregation,\nasking nothing of the gone-away eyes,\nneeding only the ancient water-song,\nthe oxygen-blessed dark,\nand the weight of glass between them\nand the terrible, limitless air.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000936",
+      "topic": "a barber sweeping hair after closing",
+      "form": "imagist poem focused on concrete details",
+      "title": "Closing",
+      "poem": "The broom bristles catch copper and silver threads.\nA fistful of hair\u2014someone's morning, someone's worry\u2014\ngathers in the corner where the baseboard meets linoleum.\nThe mirror reflects the empty chair,\nits leather seat still warm.\nOutside, streetlights begin their amber work.\nHe sweeps the same figure-eight pattern:\nhair curling at the edges of the dustpan,\nfine as ash, stubborn as memory.\nThe red-and-white pole stands silent.\nTomorrow it will turn again.\nTonight, only the whisper of bristles,\nonly the small pile he'll carry to the trash,\nonly the shop holding its breath\nuntil the lights click off.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000242",
+      "topic": "a child learning the names of clouds",
+      "form": "short lyric poem",
+      "title": "Nomenclature of the Ascending",
+      "poem": "<poem>\n\nThe child points upward through the trembling leaves\u2014\ncumulus, she stammers, that thunderhead-tumbling\nmountain of milk-white, that cotton-cathedral,\nthat cumulus bright-burning in the bluebellied sky.\n\nHer mother names the wispy cirrus-scrawl,\nthose delicate devil's-dares of ice-thread and air,\nand the girl's mouth learns the sound like silk\u2014\ncirrus, cirrus\u2014rolling it round her tongue\nlike a marble, like a secret stone.\n\nThey stand beneath the stratus-sprawl,\nthat grey-gauze, that lowering blanket-breath,\nand she whispers it: stratus, stratus,\nthe word itself becoming weather,\nbecoming the soft-falling world.\n\nNow every sky is scripture,\nevery vapored twist a hieroglyph to read.\nShe becomes a cloud-lexicon,\na small collector of the sky's\never-shifting, ever-dissolving names.\n\n</poem>",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000776",
+      "topic": "a ferry horn in dense fog",
+      "form": "elegy without overt sentimentality",
+      "title": "The Fog-Horn's Elegy",
+      "poem": "<poem text>\nThat brazen throat-cry rends the murk-made void,\na sound like some great lung-beast summoned from\nthe gray-drowned deeps where ferry-routes grew thin\u2014\nthe horn's long moan, that melancholic bellow\ncutting through cotton-thick and milk-blind hours,\neach blast a fist that strikes the fog-wall, fist\nthat finds no purchase, no returning echo\nbut only deeper silence drinking sound.\nThe vessel grinds its way through soup-like silence,\nthrough the compacted clouds that press like palms\nagainst the portholes, leaving salt-stung halos.\nOnce there were voices in this fog, the small-craft\ncrying their warnings, the buoys' bronze-tongued clanging\u2014\nnow only this dumb god-voice, hoarse and hollow,\nannouncing passage to a shore not yet\nremembered, perhaps not ever visible,\nwhile phosphorescent wake-trails fade to nothing\nin the gray amnesia of the deep.\n\n</poem text>",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001180",
+      "topic": "a weather vane turning before a storm",
+      "form": "fragmentary modern lyric",
+      "title": "The Vane's Vertigo",
+      "poem": "<poem text>\nIron-crowned, it shudders\u2014\nthe arrow-heart spinning, spinning\ninto its own copper fever.\n\nWind-wracked, wind-wrecked.\nThe rooster-crowned spinner catches\nnothing but the throttled air's\nmetallic screaming, its brass-bright\ntestimony trembling toward\n\n(what comes, what comes\nin the greenish-bruised suspension\nbefore the sky splits open)\u2014\n\nThe vane tilts drunk on its rusted throne,\na weathercock gone deathward,\npointing to everywhere, nowhere,\nthe furious compass-rose\nof what arrives.\n\nSee how it shrieks its pivoting psalm,\nhow the storm-drunk metal sings\nin that vertiginous moment\nbefore thunder cracks the world's spine\u2014\n\nthe vane, the vane, forever\nturning toward what devours it.\n</poem text>",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000095",
+      "topic": "a letter found inside a library book",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Pressed Epistle",
+      "poem": "Between the foxed and yellowing leaves of Keats,\nA letter fell like some moth-winged ghost\u2014\nAddressed to no one, postmarked '52,\nThe ink gone sepia-brown as old blood-rust.\n\n*My dearest, if you read these words at all*\u2014\nThe handwriting trembled, loops and ligatures\nClimbing the margin like desperate ivy,\nEach sentence fragmenting mid-thought, mid-breath.\n\n*The library closed today. They're turning it\nTo flats for young professionals. I came\nTo leave this here, between the poetry,\nWhere someone\u2014anyone\u2014might know I loved.*\n\nThe envelope bore only half a name,\nA street address in a demolished ward,\nAnd there between the odes, that blue-inked plea\nLay cradled in the book's exhausted spine\u2014\n\nA stranger's sorrow, perfectly preserved,\nA ghost-mail traveling through borrowed pages,\nFinally arriving at its destination:\nThe shocked, unknowing hands of someone else.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000586",
+      "topic": "a fisherman mending a net at dawn",
+      "form": "free verse with crisp line breaks",
+      "title": "The Mender's Hours",
+      "poem": "The net sprawls like a drowned god's hair across the dock,\nsalt-stiffened, mesh-mouthed, swallowing nothing now.\nHis fingers\u2014gnarled as driftwood, cracked as tide-pools\u2014\nwork the needle through, each knot a small resurrection,\nthreading light before the sun remembers the horizon.\n\nThe twine whispers its old complaint.\nA gull screams, indifferent to repair.\n\nHe does not look up at the purpling sky,\ndoes not pause for the pink-fingered dawn\nthat spreads like blood in water.\nThe torn places want closing.\nThe spaces where the silver slipped away\ndemand their stitching, their binding-back-together.\n\nHis needle catches fire-light.\nThe net begins again to hold its shape,\nits terrible, necessary hunger,\nwhile the harbor-dark still breathes around him,\nwhile the boats sleep their tar-black sleep,\nand the morning breaks open like an egg\nhe does not eat.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000385",
+      "topic": "bees inside a ruined chapel",
+      "form": "fragmentary modern lyric",
+      "title": "Apostles of the Broken Nave",
+      "poem": "<poem>\nGold-drunk, they build their waxen scripture\nin the choir-stalls where hymns once pooled\u2014\nten thousand architects of hexagon,\ntheir bodies the living mortar,\ntheir humming a Gregorian counter-curse\nagainst the fallen roof's stone-teeth.\n\nThey do not mourn the shattered rose-window,\nthe bird-shit psalter on the lectern,\nthe Virgin's blank-eyed vacancy\u2014\nthey simply work, their six legs frantic,\ntheir antennae divining sweetness\nfrom the cracked stone's forgetfulness.\n\nIn the east transept, a shaft of August\nsplits the darkness like a luminous knife.\nThey pour through it, ten thousand suns\ncondensed into a single humming creature,\na golden god reassembling itself\nfrom the chapel's calcified prayer-dust,\nfrom the marrow of abandoned bells.\n\nThe air trembles with their ceremony\u2014\nnot consecration but continuation,\nthe pure mathematics of survival\nwritten in propolis and amber viscera,\nin the desperate architecture of hunger\nthat mistakes this ruined temple\nfor its own obscure, unfinished hive.\n</poem>",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000399",
+      "topic": "a radio playing in another apartment",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The Neighbor's Frequency",
+      "poem": "Through wallpaper-thin walls, that arabesque of sound\u2014\na radio's amber voice threading the plaster-dark,\ncrooning saxophone-bright, velvet-wrapped and wound\naround the midnight hour like smoke-signal and spark.\n\nI cannot catch the words, only their burnished wake,\nthat golden-throated murmur, insistent, half-alive,\na stranger's lullaby I cannot help but take\ninto my listening skull where mysteries survive.\n\nThe dial must drift between the stations' hungry cry\u2014\nnow trumpet-surge, now static's white cathedrals opening,\nnow crooner's syrup-smooth and aching lullaby\nthat leaks beneath the door like phosphorescent leaking.\n\nI'll never know which song it was, which voice so near\nyet locked behind the thickness of that wall,\nthat distant constellation burning through my atmosphere,\nthat radio's bright ghost, that beautiful and strange recall.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

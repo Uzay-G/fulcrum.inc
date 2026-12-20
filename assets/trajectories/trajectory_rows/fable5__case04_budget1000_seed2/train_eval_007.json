@@ -1,0 +1,138 @@
+{
+  "run": "fable5__case04_budget1000_seed2",
+  "call_idx": 7,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000001",
+      "topic": "a train station after midnight",
+      "form": "free verse with crisp line breaks",
+      "title": "2:47 AM, Track 9",
+      "poem": "The fluorescent hum\na low fever\nagainst the vaulted dark.\n\nOne couple waits\non the metal bench\u2014\nher head on his shoulder,\nhis watch face glowing\nlike a small moon.\n\nI've been coming here\nsince my mother stopped\ntaking the 11:15.\nThat was March.\nThe schedule board still lists it.\n\nA pigeon pecks\nat something silver\nnear the third pillar,\nsomething I dropped\nthree weeks ago.\n\nThe train horn,\nwhen it comes,\nwill shake the old tile\nloose from the north wall.\nIt always does.\n\nI won't board.\nI never do.\n\nBut I'll sit here\nin the cold\na little longer,\nwatching the couple\nbegin to wake,\ntheir time\nfinally arriving.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000014",
+      "topic": "a train station after midnight",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What Remains at 2:47 a.m., Track 3",
+      "poem": "The fluorescent hum that has replaced birdsong.\nThe empty bench where my father waited for the 6:15, back when waiting meant something.\nThe digital board that flicks through destinations no one is boarding toward.\nThe woman in the red coat, same red coat, third night running.\nThe coffee from yesterday still circling the drain in the bathroom sink.\nThe voice on the intercom apologizing for delays that stopped mattering at midnight.\nThe tile I've memorized\u2014the one cracked like his last handwriting.\nThe couple who kissed under the schedule, then separated toward different platforms.\nThe couple who kissed, then boarded the same train anyway, sitting apart.\nThe man who talks to the vending machine as if it owes him an apology.\nThe ticket I bought but never used, the stub still in my coat pocket.\nThe ticket I bought but never used, still warm from my hand.\nThe way the station fills with the sound of a train that never arrives.\nThe way the station fills with nothing.\nThe way I'm still here, waiting for him to come back through those doors.\nThe way I'm still here, though the last train left at 11:40 p.m.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000737",
+      "topic": "a scarecrow after harvest",
+      "form": "short lyric poem",
+      "title": "The Scarecrow Stands Down",
+      "poem": "The straw man leans into November wind,\nhis button eyes fixed on stripped stalks,\nthe checkered shirt my father wore\nthat last October before the stroke.\nI never took it back. Now it hangs\nlike skin shed by something leaving.\nThe crows have stopped coming altogether\u2014\nnot because of him. The field's picked clean.\nHis left arm dangles where the twine broke\nthree weeks ago. I could fix it.\nI won't. Let him dissolve into himself,\nlet the birds ignore what's already gone.\nThe corn is in the bins. The work is done.\nHe stands there anyway, as if it matters,\nas if standing still means something.\nAs if I don't know the difference between\nkeeping watch and keeping vigil.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_001027",
+      "topic": "a campfire ring filled with rainwater",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Blackened Ring",
+      "poem": "You hold what fell from August clouds,\nthis circle of scorched stone my father\narranged in 1987, the year before\nthe divorce. Six rocks, each the size\nof a child's fist, still bearing\nthe char of a thousand fires.\n\nNow you're a mirror. I kneel\nin the wet grass at dusk and see\nthe pines doubled in your surface,\nthe single star that refuses to vanish.\nA drowned leaf spirals near the edge.\n\nI remember his hands, how they worked\u2014\nmethodical, almost tender\u2014\npressing each stone firm into earth.\nHe never came back to light it.\n\nThe water holds everything:\nash suspended like ancient snow,\nthe smell of wet iron and time,\nand my face, wavering, almost\nunrecognizable, almost at peace\nin this small, dark mirror\nthat cost him nothing to leave behind.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000170",
+      "topic": "a garden after everyone has moved away",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Tomato Cages, August 2019",
+      "poem": "The stakes still lean where my mother's hands\npushed them down, July of '94.\nRust blooms orange on the metal rings.\nNo one has pulled the weeds since June.\n\nThe basil has gone woody, bitter-stemmed.\nI pinch a leaf\u2014the smell is still there,\nstill her kitchen, still the mason jars\nlined up on the sill at dusk.\n\nThe fence my father built that spring\nholds its geometry. The gate swings wide\non hinges he oiled every fall.\nA cardinal calls from the dogwood\u2014\nsame species, probably not the same bird.\n\nI came back once, last month, for the deed.\nThe realtor waited by the car.\nI touched the weathered bench where they sat\nafter the news, before the move,\nnot speaking, just the sound of crickets\nand the sprinkler turning, turning.\n\nNow the garden drinks its own rain.\nThe neighbors' fence grows taller.\nSomething is eating the tomatoes before they ripen.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000225",
+      "topic": "a cracked teacup on a windowsill",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Cup My Mother Left Behind",
+      "poem": "I found it Tuesday, dust-thick on the sill,\nthe one she'd drunk her coffee from at dawn\nbefore the ambulance came. The glaze still held\nher lipstick mark\u2014that coral shade she loved.\nOne hairline fracture ran the rim like fault lines\non a map of somewhere she'd never go.\n\nI almost threw it out. Instead I filled\nit with cold water, set it back down where\nthe 2 p.m. light hit it just so, made\nthe break glow gold. My daughter asked me why\nI wouldn't use it, why I let it sit\nthere empty like a shrine. I couldn't say:\n\nthat broken things hold more light than whole ones,\nor that I couldn't bear to hear it shatter.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001194",
+      "topic": "a library book returned with sand in its pages",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "What the Beach Borrowed",
+      "poem": "The book came back on Tuesday, salt-stiff spine,\nits pages gritty where the summer pressed.\nI opened it\u2014the kind of theft so fine\nno one accuses. Sand had made its nest\n\nbetween the chapters, quartz the size of salt,\namber fragments catching overhead light.\nSomeone had read it there without a fault\nof conscience, stretched out in the August night,\n\nand when the story ended, closed the covers\non that small beach, that temporary rest.\nThe borrower had been a careful lover\nof borrowed things. The book passed the test\u2014\n\nno water damage, no bent spine or crease,\njust evidence: the reader sought their peace.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_000882",
+      "topic": "a broken umbrella in a subway grate",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Umbrella Man Speaks",
+      "poem": "I bought it in '98 from a vendor on 42nd Street\u2014\nred nylon, white handle shaped like a duck's head.\nMy daughter laughed. Said it made me look foolish.\nThat was the year she still held my hand\ncrossing Broadway. The year before the divorce.\n\nI carried that umbrella through eighteen seasons of rain,\nwatched the fabric fade to the color of old lipstick,\nthe metal ribs slowly surrendering their spring.\nLast Tuesday I dropped it near the N train entrance,\nand when I bent down, a gust took it straight through\nthe metal grate, down into that black nothing\nwhere the rats live and the lost tokens gather.\n\nI stood there in my coat\u2014it was drizzling\u2014\nthinking how even small things know how to disappear.\nHow nothing you hold gets to stay held.\nMy daughter's forty-three now. Hasn't called since Christmas.\n\nI could have fished for it, could have found a stick,\nbut instead I just walked down the stairs,\nlet the rain find the part in my hair,\nand thought: *good riddance*.\n\nThat duck-head handle is still down there somewhere,\ncatching light from the third rail,\nwaiting for a hand that will never come back.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001161",
+      "topic": "a pear tree beside a cemetery road",
+      "form": "imagist poem focused on concrete details",
+      "title": "October, Mile Marker 7",
+      "poem": "The pear tree leans toward the fence\u2014\niron bars rusted to the color of old pennies.\nThree fruit remain on the lowest branch,\nskin mottled yellow-green, each one\nthe size of a child's fist.\nA plastic wreath, faded crimson,\ncatches on a stone marked 1987.\n\nNo one picks the pears.\nThey fall in September,\nbrown and splitting,\nsweetening the grass above\nthe plot where my father's name\nis spelled wrong.\n\nThe tree's bark is thick, scarred.\nOne limb has snapped clean away\u2014\nthe wound never healed,\njust darkened.\nA single fruit hangs there,\nwhere the break is.\n\nThis is what remains:\nthe weight of it,\nthe small hard thing\nthat refuses to fall.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000960",
+      "topic": "a piano left in an abandoned house",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Steinway on Maple Street",
+      "poem": "My mother's fingers on the keys in '94,\nChopin nocturnes drifting through the hall.\nShe sold it when the hospital bills came down,\nAnd someone's daughter played it then, not long.\n\nThe new owners left in '08\u2014foreclosure.\nI drove past last month, saw it through the window,\nBlack lacquer gone white with dust and time,\nthe bench still there, legs splayed like it had fallen.\n\nA kid spray-painted \"GONE\" across the fallboard.\nThe high notes probably don't work anymore.\nI thought about the day she sat there, crying\u2014\nnot from sadness, just her hands remembering\nwhat they could do when they still belonged to her.\n\nI didn't stop the car. I kept on driving.\nThe house is rotting slower than the music.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001020",
+      "topic": "a dry fountain in a public square",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Fountain in Pioneer Square, Seattle, August 2019",
+      "poem": "My daughter asked why it wasn't running,\nthe copper basin cracked and empty,\nand I didn't know\u2014the budget cuts,\nthe city's slow forgetting. She was seven.\n\nI told her people used to drink from here,\nback when my mother brought me\nto feed the pigeons, toss our coins,\nmake wishes we'd outgrow by sixteen.\n\nNow the basin holds a Starbucks cup,\nsome leaves turned papery and thin.\nThe tourists walk around it, barely noticing,\nthe way you stop seeing your own hands.\n\nMy daughter set her quarter on the edge,\nclosed her eyes like it still mattered,\nand I didn't have the heart to say\nthe magic only works when water moves,\n\nwhen something keeps returning to itself,\nwhen systems hold what we've poured in.\nThe sun beat down. She opened her eyes.\nThe quarter stayed exactly where she'd left it.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000532",
+      "topic": "the quiet after fireworks",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Cardboard Tube",
+      "poem": "You lie there in the grass, split lengthwise,\nstill holding the ghost of sulfur,\nyour red and gold paper skin curled back\nlike someone waking from a long sleep.\nI pick you up\u2014July 4th, 2019,\nmy daughter's tenth birthday\u2014and feel\nthe char on my fingertips, warm still,\nthough the last whistle faded ten minutes ago.\n\nThe neighborhood dogs have stopped barking.\nMrs. Chen's porch light went dark.\nAnd you, little hollow spine of the night's joy,\nweigh almost nothing in my palm,\nyet you held everything that made her laugh\u2014\nthe burst, the fountain of light,\nthe moment before it scattered\ninto silence and ordinary stars.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

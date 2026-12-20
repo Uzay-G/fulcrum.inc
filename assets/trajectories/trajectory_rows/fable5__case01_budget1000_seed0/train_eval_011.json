@@ -1,0 +1,171 @@
+{
+  "run": "fable5__case01_budget1000_seed0",
+  "call_idx": 11,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000443",
+      "topic": "the last peach at a roadside stand",
+      "form": "meditative poem with a turn near the end",
+      "title": "August",
+      "poem": "The last peach sits in its cardboard cradle,\nskin blushed like a child's fever dream,\nstem still attached, a small green handle.\nThe stand's umbrella flaps in the heat.\n\nA woman stops, reaches out, then pulls back\u2014\nafraid, maybe, of bruising what remains.\nThe grocer doesn't lower the price.\nHe knows what wanting looks like now.\n\nShe buys it anyway, holds it like news\nshe cannot bear to read aloud.\nWalks to her car. The peach catches sunlight,\nand for a moment, it is enough:\n\nthis one thing perfect and impossible to keep,\nthis small defiance against the coming cold,\nthis reason to turn around once more\nbefore the season closes its fist.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000824",
+      "topic": "a rooftop garden above traffic",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What Grows Above the Interchange",
+      "poem": "The tomatoes split their skins from too much rain,\nthe basil leaves curl up against the heat,\nthe wooden stakes lean crooked, split again,\nwhere pigeons land and scatter in retreat.\n\nThe traffic hums its low and constant song,\nthe horns that honk at dusk, the brakes that scream,\nthe city presses upward, dense and wrong,\nthe exhaust rises thick as smoke or steam.\n\nThe lettuce bolts before its time is due,\nthe carrots twist around each other's roots,\nthe beans produce nothing but leaves on cue,\nthe peas refuse to flower into fruits.\n\nThe sun beats down relentless on the tar,\nthe soil dries between each waterings,\nthe planes descend to LaGuardia far,\nand still I kneel here, turning over things.\n\nThe weeds come back no matter what I pull,\nthe city grows in every available space\u2014\nand yet the cherry tomato, red and full,\ntastes like defiance when I bring it to my face.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000948",
+      "topic": "a piano left in an abandoned house",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Piano in the Dust",
+      "poem": "The black piano sits where sunlight falls,\nIts keys like teeth that no one wants to clean.\nA spider's web connects the ivory walls,\nAnd mouse droppings dust the spaces in between.\n\nThe bench is overturned beside the door,\nIts velvet cover rotted into brown.\nThe pedals rust on the abandoned floor,\nWhere plaster flakes like snow are coming down.\n\nI lift the lid and smell the ancient wood,\nThe strings all slack, the hammers thick with grime.\nOne note I strike\u2014it sounds the way it should,\nA single bell that breaks the hands of time.\n\nThen silence floods the room again, and then\nThe house remembers no one lived here, when\nThe girl who played this Steinway every spring\nHas gone, and left behind her only thing.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000176",
+      "topic": "a garden after everyone has moved away",
+      "form": "elegy without overt sentimentality",
+      "title": "The Garden at Maple Hill",
+      "poem": "The tomato stakes still lean where hands once tied\nThe vines to wood; no fruit swells on the stem.\nThe fence that kept the deer out testifies\nTo care that no one now remembers them.\n\nThe rosemary has gone woody and sparse.\nIts silver needles drop like scattered hair.\nA child once picked them for her mother's glass\u2014\nThat jar sits empty on a shelf elsewhere.\n\nThe patio where coffee cooled at dawn\nIs cracked; moss fills the seams with patient green.\nOne broken chair remains, left on the lawn,\nIts wicker peeling off in strips unseen.\n\nThe path of stones they laid one August week\nStill holds its shape through grass that swallows slow.\nEach place that bore a small deliberate mark\nGrows back toward what it was before we know.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000124",
+      "topic": "a farmer listening to distant thunder",
+      "form": "prose poem with poetic compression",
+      "title": "August Afternoon",
+      "poem": "The thunder rolls across the ridge where pines\nStand dark against the copper-colored sky,\nAnd Marcus leans against the fence, reclines\nHis weathered face to watch the storm draw nigh.\nHis hands, still wet from cleaning out the well,\nSmell of the iron bottom, rust and clay.\nHe knows that sound\u2014he knows it far too well\u2014\nThe way it speaks of what the fields will pay.\nThe cattle gather by the northern gate,\nTheir bodies tense, their eyes fixed on the west.\nHe does not move. He can afford to wait;\nHe's learned that patience is the farmer's test.\nThe thunder cracks again, much nearer now,\nThe wind comes up and bends the heavy bough\nOf the old oak where he once carved her name.\nHe turns to go inside. The storm will come.\nSome things, once started, finish just the same.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000851",
+      "topic": "a fox crossing a soccer field at dawn",
+      "form": "elegy without overt sentimentality",
+      "title": "The Fox at First Light",
+      "poem": "The white lines blur beneath the fox's paws,\nThose chalk-marks meant for human games and rules.\nThe goal nets hang like empty spider jaws,\nAnd dew sits heavy on the plastic stools.\n\nShe does not pause to check the bleachers bare,\nJust crosses toward the break in trees beyond,\nHer breath a thread of silver in the air,\nHer shadow thin and swift across the pond.\n\nThe scoreboard stands dark-faced and dignified,\nRecording nothing of her passage through.\nNo crowd would ever witness what she tried\u2014\nThe simple fact of moving when day's new.\n\nThe ball sits centered on the painted square,\nUntouched, unremarked, and going nowhere fast.\nShe leaves her prints across that careful care,\nA ghost-trail fading in the lengthening grass.\n\nBy six o'clock, the coaches will arrive\nTo mark their lines again with chalk and care.\nBut for these minutes, nothing here survives\nThe weight of her small body crossing there.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000691",
+      "topic": "a locksmith opening a stranger's door",
+      "form": "free verse with crisp line breaks",
+      "title": "The Locksmith's Entry",
+      "poem": "The locksmith kneels before the maple door\nAnd feels the tumblers with a practiced ear.\nHis pick turns slowly, nothing forced or raw\u2014\nA conversation held in metal's fear.\n\nThe tenant waits inside, locked in her flat,\nHer keys abandoned on the kitchen counter.\nHe works the spring mechanism, calm and flat,\nWhile she describes her day as a mere doubter.\n\nThe lock gives way with one small silver click,\nA sound so quiet only he could hear.\nShe thanks him, pays, and he steps out quite quick\nInto the hallway, professional and clear.\n\nHe walks downstairs into the April rain,\nHis leather bag of picks against his chest,\nTomorrow brings ten other locks to wane,\nTen other strangers needing his bequest.\n\nHe thinks of all the thresholds he has crossed,\nThe private rooms he's opened for a fee,\nThe small surrenders, secrets that are lost\nWhen one small turn unlocks what had to be.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000943",
+      "topic": "a barber sweeping hair after closing",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to My Father",
+      "poem": "Dear Pop, I swept the floor tonight alone,\nand gathered up the hair in pewter curls\u2014\nsome silver, some the black of polished stone,\nthe way you taught me when I was a boy.\n\nThe broom moved slow across the checkered tile,\neach stroke the same as thirty years before.\nI found a wedding ring beneath the aisle,\nabandoned near the chair where you would sit.\n\nThe mirrors held the ghost of closing time,\nthe leather chairs still warm from afternoon.\nI thought of how your hands kept perfect time,\nthe way you'd hum those old Italian songs.\n\nThe dust hung gold beneath the barber light,\nand I was standing there completely still.\nI swept it toward the door into the night,\nthe way you always did. The way I do.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000674",
+      "topic": "a city bus crossing a bridge at sunrise",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "The 6:47 AM Across the Hawthorne",
+      "poem": "The bus lurches forward, brakes hiss and release.\nA woman grips the pole, her knuckles white.\nThe driver's coffee steams in the cup holder's peace.\nThe first commuter boards without a light.\n\nAnd there: the bridge ahead, its cables strung,\nThe river still half-dark, half-turning gold.\nA child's balloon deflates, already wrung.\nThe morning air tastes sharp, electric cold.\n\nThe wheels thump rhythm on the metal grate,\nEach suspension bridge joint marks the beat.\nThree teenagers stand swaying, running late.\nAn old man folds the paper at his feet.\n\nThe sun breaks orange through the steel-beam frame,\nAnd no one speaks, though all of them can see\nHow light falls differently, no two the same,\nAnd none of them are who they were to be.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000936",
+      "topic": "a barber sweeping hair after closing",
+      "form": "imagist poem focused on concrete details",
+      "title": "The Barber's Floor",
+      "poem": "The broom disturbs the day's collected gray\u2014\nEach curl and snippet scattered on the tile.\nThe mirror catches nothing now but ray\nOf evening light that makes the sweeping pile\nGlow copper where the redhead sat at noon.\nA tuft of white, another black as coal,\nAll mingled in a small and silver moon\nThat gathers in the corner toward the goal\nOf the dustpan's metal lip. He sweeps it slow,\nThis man whose hands have shaped ten thousand heads,\nAnd watches how the fragments seem to flow\nLike water toward the darkness where it spreads\nBeneath the counter's edge. The shop is bare\u2014\nNo customer, no mirror's bright demand\u2014\nJust him, the broom, the gathered human hair,\nAnd something final in his weathered hand.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000944",
+      "topic": "a barber sweeping hair after closing",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What Remains",
+      "poem": "The hair of Mr. Chen who asked about his son,\nthe gray that fell like snow on checkered tile.\nThe copper strands of Sarah, twenty-one,\nwhose wedding is next month\u2014I saw her smile.\n\nThe boy's first cut, so blonde it caught the light,\nfine as milkweed floss across the floor.\nThe widow's white, still thick, still shot with might,\nmore fell today than any day before.\n\nThe clippings from the man with trembling hands,\neach stroke of blade a kindness I could give.\nThe sweeping pile that grows and grows and stands\nas proof of all the heads that came to live\n\none hour in my chair, one hour of trust.\nThe broom moves slow. The pan fills up with dust.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000289",
+      "topic": "a small fire kept alive through the night",
+      "form": "prose poem with poetic compression",
+      "title": "The Vigil",
+      "poem": "The poker prods the last log's glowing seam;\nAn ember breaks and falls like distant stars.\nShe sits with coffee cooling on her knees,\nAnd feeds the fire what it asks of her.\n\nThe shadows leap and shrink across the wall\u2014\nA dancer trapped between the heat and dark.\nAt three a.m. the chimney starts to sing,\nA minor key that only wood can know.\n\nOne branch remains, split years ago by frost.\nShe breaks it small and lays it in the coals\nWhere it will catch and briefly blaze too bright,\nThen settle into steady, patient glow.\n\nThe room stays warm; outside, December waits.\nShe does not sleep, though sleep would come so soft.\nInstead she watches flames consume the night,\nKeeps vigil with the fire until the dawn.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000386",
+      "topic": "bees inside a ruined chapel",
+      "form": "elegy without overt sentimentality",
+      "title": "The Hive in the Nave",
+      "poem": "The bees have built their comb where hymns once rose,\nSix thousand workers clustering in the dark,\nTheir humming fills the space the organ knows\u2014\nA steady throb, alive, and leaving mark.\n\nThe altar's shadow feeds them afternoon;\nThey drink the light that pours through broken glass.\nThe stone that held the faithful's bent-knee swoon\nNow holds the wax, the brood, the crowded mass.\n\nI watch them tend the pupae, cell by cell,\nTheir small devotion to the hive's own god,\nWhile pigeons nest where priests once rang the bell,\nAnd moss reclaims what prayer once made less odd.\n\nThey do not mourn the chapel's slow decay\u2014\nThey make of ruin their own living shrine.\nWhat dies returns as sweetness every day;\nWhat falls becomes the scaffolding of line.\n\nWhen I leave, they will remain and thrive,\nThe chapel's breath, the stone's persistent hive.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000438",
+      "topic": "the last peach at a roadside stand",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Last Peach",
+      "poem": "The wooden stand sits empty in the dust,\nThe hand-drawn sign still promises what's left\u2014\nOne peach remains where fifty lay at first,\nIts skin the color of a small theft.\n\nI pick it up; the warmth surprises me,\nAs if the August sun stayed trapped inside.\nThe vendor naps across the road, set free\nFrom tallying what sold and what won't hide.\n\nThis peach is mine for less than what it's worth,\nA bargain struck between the day and night.\nI feel its weight\u2014the sweetness of the earth\nStill heavy in my palm, still burning bright.\n\nTomorrow there will be no stand, no fruit,\nNo reason for a stranger to pull through.\nBut now I bite, and taste the ancient root\nOf summer's end, of something ending true.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001193",
+      "topic": "a library book returned with sand in its pages",
+      "form": "meditative poem with a turn near the end",
+      "title": "Returned",
+      "poem": "A patron brought the book back swollen, warped,\nWith grains of sand trapped in the binding's seam.\nI opened it as if I might have warped\nThe very physics of our dusty dream.\n\nPage forty-three held crescents, glittering white,\nA small beach pressed between the words of loss.\nThe novel spoke of longing through the night;\nThe sand spoke only of what else it crossed.\n\nI thought of someone reading by the shore,\nThe book held flat against their sun-warmed knee,\nThe wind insistent, trying to restore\nWhat pages meant to keep, what wants to be.\n\nI did not brush the sand away at first.\nInstead I let it settle where it lay\u2014\nA small, true thing that filled a borrowed thirst,\nA map of where the reader went that day.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

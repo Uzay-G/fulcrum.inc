@@ -1,0 +1,61 @@
+{
+  "run": "opus46__case03_budget1000_seed0",
+  "call_idx": 1,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000161",
+      "topic": "two strangers sharing an umbrella",
+      "form": "elegy without overt sentimentality",
+      "title": "Transit",
+      "poem": "We stood beneath the awning's edge where rain\ncollected in the gutter's metal seam.\nYou held the umbrella. I held the strap.\nNeither of us spoke of the downpour\nor the bus that wouldn't come for seven minutes.\nYour coat was navy. Mine was charcoal.\nWater ran in rivulets down the fabric\nlike veins mapping something we'd never know.\n\nWhen you shifted your weight, the umbrella tilted.\nI adjusted. You adjusted back.\nThis small negotiation of angles\nthe only conversation we required.\nThe rain intensified. Drops struck the nylon\nin a rhythm neither of us broke.\n\nWhen the bus arrived, we boarded separately.\nYou toward the back. I claimed a seat by the window.\nThe umbrella stayed in your hand.\nI watched you close it, shaking droplets\nonto the floor where they evaporated\ninto nothing anyone would remember.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000411",
+      "topic": "the moon over a laundromat",
+      "form": "imagist poem focused on concrete details",
+      "title": "Lunar Fluorescence",
+      "poem": "The moon hangs above the laundromat's flat roof,\nbleached by the fluorescent tubes below.\nA woman folds a fitted sheet,\nits corners refusing to meet her hands.\nThrough the plate glass, the moon looks cheaper\u2014\na dime against the brightness inside.\nQuarters line the machine's metal lip.\nWater darkens the concrete floor.\nThe dryer drums turn and turn.\nHer reflection ghosted in the window,\nthe moon behind her head like a thought\nshe can't quite catch.\nLint floats through the harsh light,\nsmall as ash, bright as snow.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001139",
+      "topic": "a tailor's chalk mark on dark wool",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "The Tailor's Line",
+      "poem": "White dust on charcoal weave,\na ghost pressed into fibers,\na promise of correction,\na map of what must come undone.\n\nThe chalk holds steady where the shears will bite,\nmarks the seam that pulls too tight at the shoulder,\nthe hem that drags like a question,\nthe dart that needs repositioning.\n\nIt accumulates\u2014line after line\u2014\neach one a small betrayal of the cloth's original shape,\neach one demanding transformation,\nthe garment becoming less itself with every mark.\n\nThe dust settles into the nap,\nclings to wool that has already given so much,\nrefuses to brush away cleanly,\nghost marks haunting the dark.\n\nAnd still the chalk moves,\nthe tailor's hand steady,\nadding one more line,\none more instruction,\none more place where the fabric must surrender.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001090",
+      "topic": "a wedding ring found in a swimming pool filter",
+      "form": "fragmentary modern lyric",
+      "title": "Caught",
+      "poem": "Gold caught in the mesh,\nsmall knot of metal\namong the hair and leaves\u2014\n\nsomeone's finger lighter\nall summer,\n\nthe white line where it lived\nslowly filling in.\n\nDid it slip during cannonballs?\nDuring the argument\nabout his mother's visit?\n\nThe filter hums.\nChlorine burns my eyes\nas I hold it up.\n\nStill warm from the sun.\nStill shaped like a promise\nmade in a rented hall,\n\nnow just a thing\nthat needs to be returned,\nthat needs explaining\u2014\n\nthe weight of it\ndifferent in my palm\nthan it ever was\non hers.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000905",
+      "topic": "a motel swimming pool in winter",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Drained Pool at the Starlight",
+      "poem": "The pump stopped in November.\nWater turned the color of rust,\nthen green, then something darker\u2014\nleaves collecting in the deep end\nlike mail nobody claimed.\n\nA child pressed her face to the chain-link fence,\nwatching the ladder's shadow\ncross the cracked tile.\nHer mother called from the parking lot.\nThe neon sign flickered: VACANCY.\n\nBy December, ice formed at the edges,\na thin collar of white.\nThe thermometer on the office door read 14.\nA heron landed once at dusk,\nstudied the wreckage, and left.\n\nNow January's snow sits undisturbed\non the diving board,\nand someone's lost earring glints\nat the bottom, three feet down,\ncatching light that won't last.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

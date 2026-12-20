@@ -1,0 +1,94 @@
+{
+  "run": "fable5__case04_budget1000_seed0",
+  "call_idx": 2,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000765",
+      "topic": "a tailor measuring a wedding suit",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Fitting",
+      "poem": "The tailor kneels with pins between his teeth,\nHis measuring tape stretched taut across your chest.\n\"Breathe out,\" he says, and marks the line beneath\nYour shoulder blade\u2014the seam that fits you best.\n\nThe mirror shows a stranger in the glass:\nWool charcoal dark as storm clouds, lapels sharp.\nYou've never worn a suit that draped like this.\nHis fingers work the fabric like a harp.\n\n\"The inseam here,\" he mutters, chalk in hand,\nDraws a white line down your thigh with care.\nOutside the shop, October rain is canned\nIn gutters running silver down the square.\n\nHe checks your wrist\u2014two fingers' space should show\nBetween your cuff and where your hand extends.\nYou wonder if your groom-to-be will know\nHow many hours a stranger recommends.\n\nThe tailor steps back, squints, adjusts one seam,\nThen nods as if you've finally arrived\nAt something real, no longer just a dream\u2014\nThe man the suit suggests you've now become.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000891",
+      "topic": "a beekeeper removing a hive from a church wall",
+      "form": "imagist poem focused on concrete details",
+      "title": "Hive in the Chancel",
+      "poem": "The beekeeper's veil hangs loose as gauze.\nSmoke drifts through the stained glass,\nturning Mary's face a deeper blue.\n\nThree combs, the color of old teeth,\npull free from the limestone.\nHoney drips on the altar rail.\n\nHis hands move slow, precise\u2014\neach frame a small architecture\nhe sets into the white box.\n\nThe bees climb his suit like stairs.\nOne lands on the silver cross.\nHe does not brush it away.\n\nThe church wall, now a pale scar,\nsmells of propolis and salt.\nHe closes the box with two latches.\n\nOutside, the bell tower empties its sound.\nThe bees know the way home.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000553",
+      "topic": "a map with one town circled",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the Traveler",
+      "poem": "Dear friend, I've drawn a circle here in red\naround the town where I no longer stay.\nThe map lies open on my desk, now spread\nwith all the routes that wind from here away.\n\nThe mountains shown in brown still hold the snow,\nthe river marked in blue still runs that course,\nyet one small dot\u2014our home\u2014sits far below\nthe path you've chosen since you left by horse.\n\nI pressed the compass point and turned it round,\na perfect circle where we used to walk.\nThe paper crinkles at that crimson bound,\nand I can nearly hear the gravel's chalk.\n\nCome back. The town stays fixed upon this sheet,\nthough all the roads lead outward to the sea.\nThe circled place awaits your turning feet\u2014\nthe only destination calls for me.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000586",
+      "topic": "a fisherman mending a net at dawn",
+      "form": "free verse with crisp line breaks",
+      "title": "Before the Tide",
+      "poem": "The fisherman's hands move through the dark,\nfinding each broken knot by feel alone.\nHis fingers know the pattern of the weave\u2014\nwhere twine has snapped, where mesh has torn.\n\nThe net lies coiled at his feet like rope,\nsalt-stiff and heavy with the night's small ghosts.\nAbove, the sky goes thin from black to grey,\na color that has no name in daylight hours.\n\nHe doesn't look up. There is work here\u2014\nthe shuttle moving in and out, the knot\npulled tight and tested with a practiced tug.\nHis breath comes white in the October air.\n\nA gull calls somewhere near the water's edge.\nThe horizon swallows one star, then another.\nBy the time he ties the final thread,\nthe sun will have already begun its climb,\nand he will be ready to cast again,\nthis net remade from what was broken,\ncarrying him out to where the light\nwon't reach another dozen hours or more.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000885",
+      "topic": "a broken umbrella in a subway grate",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Umbrella's Last Stop",
+      "poem": "A businessman dropped it between the rails,\nHis briefcase swinging, running late for deals,\nThe umbrella tumbled through the iron grates,\nIts fabric snagged on rust and metal wheels.\n\nThe morning crowd just stepped around the hole,\nSome glanced but kept their eyes fixed straight ahead,\nWhile down below, the spoke bones twisted wrong,\nThe canopy lay crumpled, navy blue and dead.\n\nA kid pressed close against the station gate,\nWatched water drip from pipes above the frame,\nAsked his mom why nobody picked it up,\nShe pulled him on\u2014they had a train to claim.\n\nBy evening, grime had settled in the folds,\nThe handle cracked from impact on the ground,\nIt rattled when the downtown express roared past,\nOne broken thing that no one's searching out.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000447",
+      "topic": "the last peach at a roadside stand",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Vendor's Lament",
+      "poem": "I've swept the stand three times today,\nAnd dust keeps creeping back to stay.\nThis peach\u2014the last one on the board\u2014\nSits swelling where the flies have soared.\n\nIts skin's gone soft, a bruise of plum\nWhere fingerprints of browsers come.\nI could have sold it weeks ago\nWhen flesh was firm and had that glow.\n\nBut something made me leave it here,\nThis wrinkled thing, this changling dear.\nI've watched it ripen, watched it fade,\nThe finest work my stand has made.\n\nSome folks slow down, then drive right past,\nThey want the fruit that's going to last.\nThey don't want bruises, don't want age\u2014\nJust perfection, chrome and cage.\n\nSo here it sits, my lonely king,\nToo ripe for purchase, anything.\nTomorrow I will cut it up,\nFeed wasps from an old cracked cup.\n\nBut tonight I'll leave it on display,\nOne last sweet thing before decay.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000965",
+      "topic": "a supermarket aisle during a blackout",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Dark Aisle",
+      "poem": "The fluorescent grid blinks out at eight,\nAnd darkness swallows row by row.\nA woman's hand moves through the gate\nOf shadows where the cereal used to glow.\n\nShe feels the boxes, one by one,\nTheir cardboard spines beneath her palm,\nWhile somewhere in the store, someone\nStrikes matches, casting light so calm.\n\nA child calls out, \"Where are we, Mom?\"\nShe pulls a box down from the shelf\u2014\nShe cannot read what brand it's from,\nBut holds its weight against herself.\n\nThe aisle smells thick with morning grain\nAnd air that hasn't moved in hours.\nShe moves forward down the lane\nAnd counts the steps like counting flowers.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001159",
+      "topic": "a pear tree beside a cemetery road",
+      "form": "prose poem with poetic compression",
+      "title": "The Pear Tree at Hollowbrook Lane",
+      "poem": "The pear tree stands where mourners turn their wheels, its bark scarred by decades of weather and neglect. In spring, white blossoms cluster like snow that will not melt, and the bees arrive in their thousands, humming their small obsequies. By August, the fruit hangs heavy and brown-speckled, sweet enough to draw children who dare approach the iron fence. The roots have buckled the asphalt; cracks branch outward like veins. Once, someone carved initials into the trunk\u2014J.M. loves E.R.\u2014and the tree has nearly swallowed them whole. When the caretaker trims its limbs, he works in silence, letting the severed branches fall where they may. The pears that drop in autumn rot where they land, feeding nothing but the dark soil beneath.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

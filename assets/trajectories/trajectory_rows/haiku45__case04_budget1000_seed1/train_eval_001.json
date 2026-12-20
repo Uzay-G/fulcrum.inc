@@ -1,0 +1,61 @@
+{
+  "run": "haiku45__case04_budget1000_seed1",
+  "call_idx": 1,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000308",
+      "topic": "a museum guard at closing time",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Last Rotation",
+      "poem": "The marble floor holds footprints like a riverbed\u2014\ndust motes suspended in the slanting light\nthat makes the ancient things look newly dead.\nI check the cases, touch each lock.\nThe Sumerian tablet in its case\nstill bears the fingerprints of clerks\nwho pressed their faces close at noon.\n\nA child's crayon mark on the gallery wall,\nlow enough to suggest small hands,\nsmall wonder. I leave it there.\n\nThe paintings watch me straighten chairs,\ntheir eyes following\u2014or so I tell myself\nin these last minutes before the security gates descend.\nI know them better than I know my sister's face.\n\nThen, passing the photography wing,\nI see myself reflected in glass\u2014\na man older than the man who started here,\nstanding in a room of other people's moments,\nother people's proof that they existed, mattered, fell in love.\n\nThe light is leaving now. The paintings dim.\nAnd I realize I have been living in a museum too,\nenclosed and careful, my own days preserved\nin amber-tinted glass, beautiful and still,\nwaiting for someone to walk through\nand really look.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001120",
+      "topic": "a meteor shower over a prison yard",
+      "form": "fragmentary modern lyric",
+      "title": "Yard at Midnight",
+      "poem": "The wire fence hums its old frequency.\nAbove it, streaks\u2014\nnot quite light, not quite burning,\nsomething between arrival and disappearance.\n\nA man in C-block turns his face up.\nHis teeth catch the phosphorescence.\nAnother counts: one, two, three\u2014\nas if tallying could matter,\nas if the sky were currency.\n\nThe guards don't look.\nTheir boots still pace the perimeter.\nThe floodlights still carve their geometric prisons\nacross the concrete.\n\nBut the stones, briefly,\nhold their radiance.\nA meteor divides itself against the asphalt.\nThe men are very still.\n\nNot prayer exactly.\nMore like the body remembering\nit once contained distances\u2014\nhow the eye could follow\nanything beyond itself\nwithout asking permission.\n\nThe shower continues its indifference.\nBeautiful and useless as a locked gate\nopening onto more locked gates.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001169",
+      "topic": "a pear tree beside a cemetery road",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What the Pear Tree Knows",
+      "poem": "The pear tree leans toward the iron gate,\nits branches heavy with fruit no one picks.\nThe hearse turns the corner, tires hissing.\nA woman drops her glove on the gravel.\nThe pear tree has stood here forty years.\nIt has counted the cars, the flowers that wilt.\nIt has felt the ground settle beneath its roots.\nThe hearse turns the corner, tires hissing.\nSomeone weeps into their collar.\nThe pear tree offers no comfort.\nIts bark splits in the heat.\nIts leaves refuse to turn gold.\nThe hearse turns the corner, tires hissing.\nThe woman retrieves her glove, dirt-smudged.\nThe pear tree bears its small, bitter fruit.\nThe stone wall crumbles one brick per year.\nThe woman does not look up at the branches.\nThe hearse turns the corner, tires hissing.\nThe pear tree stands witness to nothing at all.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000616",
+      "topic": "a pharmacy receipt used as a bookmark",
+      "form": "free verse with crisp line breaks",
+      "title": "Prescription",
+      "poem": "The paper curls at one edge,\nthermal ink fading to ghost-script.\nIbuprofen. Cough syrup. A cream\nfor the rash that wouldn't name itself.\n\nIt marks page 187\u2014\nthe part where the detective\nfinally sees the knife.\n\nI've forgotten what month it was,\nbut the receipt remembers:\n$4.99, $12.50, tax included.\nThe pharmacist's initials smudged\nlike a blessing.\n\nSometimes it falls out\nduring the climax.\nSometimes I leave it there on purpose,\nthis small proof\nthat my body once needed\ntending to,\nthat I survived\nto reach this page,\nthis line,\nthis very word.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000855",
+      "topic": "a fox crossing a soccer field at dawn",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "Fox at the Goal Line",
+      "poem": "The fox came through the dew-soaked grass\nat half past five, when joggers sleep,\nher russet coat all silver-starred,\nher breath a ghost that wouldn't keep.\n\nShe cut across the painted white,\nthose lines that meant possession, rules,\nand didn't pause at center field\nor glance at goal nets, bleacher stools.\n\nA rabbit's scent had pulled her down\nfrom pine ridge through the suburbs' edge\u2014\nshe threaded both the penalty boxes,\nloped across the soccer hedge.\n\nHer paws made small dark prints that shone\nlike punctuation marks in dew.\nShe cleared the far line in one bound\nand vanished where the tree line grew.\n\nBy seven the field was empty still,\nthe white lines crisp, the grass erased.\nBut something had moved through the night\nand left the morning's breathing-space.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

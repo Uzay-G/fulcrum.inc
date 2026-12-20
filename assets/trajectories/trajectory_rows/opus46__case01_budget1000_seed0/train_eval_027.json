@@ -1,0 +1,226 @@
+{
+  "run": "opus46__case01_budget1000_seed0",
+  "call_idx": 27,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000105",
+      "topic": "a letter found inside a library book",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Bookmark",
+      "poem": "Between the yellowed pages of a book\non medieval trades, I found a note\nin blue ballpoint, dated '82, her look\nstill present in each word she wrote.\n\n\"If you're reading this, then someone cares\nenough to crack this spine again.\nI'm Sarah, stuck in study halls and stares,\nand I'm so tired of pretending.\"\n\nThe verso held a phone number\u2014crossed out twice,\na doodle of a bird, initials \"J.\"\nI held the fragile paper, paid the price\nof knowing she'd hoped someone'd find it one day.\n\nThe book's still here. The reader never came.\nBut Sarah lives now, spoken through her name.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000763",
+      "topic": "a tailor measuring a wedding suit",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the Groom",
+      "poem": "Dear absent friend, I hold your shoulder seam,\nthe measuring tape slack against my palm,\nand mark in chalk where fabric splits a dream\u2014\nthirty-eight long, the notation calm.\n\nYour jacket's length must kiss the knuckle bone;\nthe lapels need to frame your collarbone.\nI've pinned the cuffs to show an inch of cuff,\nand curved the back so broadcloth becomes love.\n\nBut measuring the man who isn't here\nleaves half the work in shadow, incomplete.\nI cannot see your nervous, crooked tear,\nor how you'll stand, or if you'll feel the heat.\n\nSo here's the suit\u2014pray you wear it well;\nThe cloth knows what my hands cannot now tell.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000684",
+      "topic": "an aquarium after the visitors leave",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "After Hours",
+      "poem": "The fluorescent hum drops to a whisper's throb,\nand fish resume their orbits in the dark.\nA child's palm-print fades on clouded glass\u2014\nthe tang of chlorine settles like a scar.\n\nThe angelfish ignore the empty benches,\ntheir silver bodies catching nothing now\nbut filtered light that dims to amber, dusk,\nwhile bubbles rise like thoughts the tank won't keep.\n\nA maintenance man skims debris with care:\na ticket stub, a forgotten plastic coin.\nThe coral holds its color in the gloom,\nindifferent to the crowds that pressed their faces here.\n\nWater moves. Stone waits. The heater ticks.\nThe tank forgets the ones who came to stare.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000373",
+      "topic": "a mountain road blocked by fog",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the Driver Ahead",
+      "poem": "Dear stranger in the red sedan, I write\nfrom where the mountain road dissolves to white.\nYour taillights vanished thirty seconds past\u2014\nI cannot follow what I cannot cast\nmy eyes upon. The fog hangs thick as wool,\neach meter forward feels impossible.\nI grip this wheel and creep at fifteen miles,\nthe yellow line my only thread besides\nthe memory of your car, your speed, your certainty\nthat you could see the curve before it came.\nI do not know your name, your destination,\nwhether you fear this blindness or embrace\nthe speed through nothing. But I envy you\u2014\nto move through what you cannot see at all.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000480",
+      "topic": "a crow watching a funeral procession",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Crow at Oakwood Cemetery",
+      "poem": "A black bird perched on iron fence rails,\nwatched the hearse turn slow through autumn leaves,\nthe mourners dark as he, their formal veils\ncatching on branches, catching on their sleeves.\n\nHe'd seen the old man feed him crusts of bread\neach Tuesday morning on the garden stone\u2014\nnow strangers bore his body, pale and dead,\nand the crow called out, a sound entirely his own.\n\nThe priest's words rose like incense through the cold,\nbut the bird heard only footsteps, breath, the creak\nof leather shoes and hearts too stiff to fold\u2014\nthen silence came, enormous, bleak.\n\nThe living leave; the crow remains to grieve\nwhat only witnesses can truly believe.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_001161",
+      "topic": "a pear tree beside a cemetery road",
+      "form": "imagist poem focused on concrete details",
+      "title": "Pear Tree by the Gate",
+      "poem": "The pear tree leans toward the cemetery road,\nIts branches heavy with green, unripened fruit.\nA spider's web connects each swollen node,\nAnd morning light finds silver in the loot.\n\nThe iron gate beside it bears a date\u2014\nEighteen-sixty-three\u2014in rusted, crooked script.\nThe tree was here before that man, that weight,\nBefore the first spade broke the soil's tight grip.\n\nOne pear has split. Its flesh turns brown and sweet.\nA wasp feeds there, untroubled by the rows\nOf stones beyond the fence, where names repeat\nThe surnames branching out in earth below.\n\n     The tree bears fruit for those who will not eat;\n     The dead need nothing that the living keep.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000030",
+      "topic": "a childhood kitchen remembered years later",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Blue Linoleum",
+      "poem": "The kitchen tiles were blue with silver threads,\nand Mother's hands moved through the steam like ghosts,\nher fingers creasing pie dough into beds\nof apple, cinnamon, and burnt-brown toast.\n\nThe radio played something I've forgot,\nthe dial glowing amber in the dark.\nMy sister sat and watched the coffee pot\nwhile I traced patterns in the Formica stark.\n\nThen years dissolved like sugar in hot tea,\nand I returned\u2014the room had shrunk somehow,\nthe stove the color of a faded sea,\nthe window smaller than I'd allowed now.\n\nYet stepping on that blue became a door:\nI taste the life I'd lived in there before.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000473",
+      "topic": "a crow watching a funeral procession",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Crow at Riverside",
+      "poem": "A crow perches on the iron gate, head cocked,\nwatching the hearse creak slowly down the lane.\nBlack suit on black wing\u2014we are dressed alike, I think,\nthough only one of us chose grief for today.\n\nThe mourners shuffle past in their dark clothes,\na river of velvet and wool and trembling hands.\nI have seen smaller deaths: the sparrow in the grass,\nthe mouse that stiffened by the garden wall.\n\nBut this procession speaks a different tongue\u2014\nnot merely absence, but the weight of absence,\nthe body carried in a box of wood,\nthe ritual that says *this one mattered greatly*.\n\nI understand now why they gather close:\nbecause alone, the sky is far too wide.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000228",
+      "topic": "the smell of oranges in winter",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "Winter Citrus",
+      "poem": "The fruit sits heavy in my palm, its skin\ndimpled like the texture of old grief,\nand when I press my thumb against the rind\nthe oil releases\u2014bright, insistent, brief.\n\nDecember air hangs sharp and edgeless here,\nbut this smell breaks through: the Mediterranean\nsummer trapped inside the bitter peel,\na warmth that has no season, needs no sun.\n\nI peel it slowly over the white sink,\nwhite flesh emerging naked, segment by\nsegment, and the spray of juice catches\nthe weak light filtering through frosted glass.\n\nThe smell persists on my fingers for hours\u2014\nproof that summer once existed, will again.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000603",
+      "topic": "a closed amusement park in rain",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "Rust Season",
+      "poem": "The Ferris wheel's ghost arm sweeps empty sky,\nits paint flaked white as bone, as old divorce.\nRain beads on bolts that haven't turned since July\u2014\nthe ticket booth's cash drawer long gone, of course.\n\nA carousel horse, faded to driftwood gray,\nstands saddled with September's fallen leaves.\nThe bumper cars sit lined up in their bay,\ntheir rubber edges split like rotten sleeves.\n\nHere where the speakers once screamed cartoon songs,\nonly the downpour speaks\u2014a steady hiss\nagainst the boardwalk where the crowd belonged.\nThe funhouse mirror waits. No one will miss\n\nthe way rain finds the cracks in everything\u2014\nthat water doesn't need a cause to sing.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000742",
+      "topic": "a scarecrow after harvest",
+      "form": "ode to an ordinary object",
+      "title": "To the Scarecrow in November",
+      "poem": "O tattered sentinel of stripped-back fields,\nYour burlap face still turned toward empty sky,\nWith straw that matts to sinew, nothing yields\nBut creaking wood\u2014no bird will venture nigh.\n\nOne button eye hangs loose upon your cheek,\nYour flannel shirt, once red, has faded grey,\nThe crows return now that you've grown so meek,\nThey know your stuffed-straw hands cannot convey\n\nA threat\u2014they land upon your shoulder-joint,\nAnd peck the chaff that spills from collar seams,\nYour purpose served, you've lost your only point,\nA scarecrow conquered by the birds' new schemes.\n\nYet still you stand where summer's work lies done\u2014\nA monument to what we try, then shun.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001158",
+      "topic": "a pear tree beside a cemetery road",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Pear Tree at Blackstone Gate",
+      "poem": "The pear tree leans above the cemetery road,\nits branches heavy with September fruit,\nwhile mourners' cars kick gravel in the dirt.\nA boy once carved his initials in the bark\u2014\nthey've swollen now, unreadable as scars.\n\nThe blossoms came in April, thick as snow,\nand bees moved through them like they owned the place.\nNow wasps circle the fallen pears, half-split,\ntheir sweetness running into sandy soil\nthat holds the names of people no one visits.\n\nThe tree has stood here sixty years, at least.\nIt doesn't know it grows beside the dead.\nIt doesn't know the woman who sits below\nstill brings it water in a mason jar\nand thinks about the child who carved that tree.\n\nThe pears will fall. The winter will come through.\nThe tree will live until someone cuts it down.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000303",
+      "topic": "a museum guard at closing time",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Last Round",
+      "poem": "The guard walks past the Vermeer at closing,\nits butter-light long gone to shadow now.\nHe checks the rope, adjusts the velvet, knows\neach frame by heart\u2014the way a sailor knows\nthe stars that guide him through the dark.\nHis keys clink softly. In the marble hall,\nthe sculptures shed their crowds, stand tall and bare.\nHe counts the exits, counts them once again.\n\nThe paintings watch him leave. He does not look.\nBehind him, guards of canvas and of stone\nreclaim the space that visitors have warmed\nwith breath and wonder for eight hours straight.\nThe guard locks metal doors and walks alone\u2014\nHe is the thief who steals nothing; nothing, his.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000475",
+      "topic": "a crow watching a funeral procession",
+      "form": "fragmentary modern lyric",
+      "title": "The Crow at Riverside",
+      "poem": "A single crow perched on the iron fence,\nIts eye like a burnt hole in black silk cloth,\nWatches the mourners file past in their dark\u2014\nOne shoe scuffs gravel, leaves a brief dust mark.\n\nThe casket sways between six pallid hands.\nThe crow's head tilts. It knows what flowers mean:\nThe dropped rose petals, how they spiral down,\nHow nothing stays arranged, how all things brown.\n\nThe priest intones a name the bird forgets\nBefore the sound reaches its small skull's cage.\nBut it sees clearly\u2014how the widow grips\nHer daughter's wrist, how fingernails leave strips.\n\nA moment breaks the crow has always known:\nThat we are all just bodies walking home.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000380",
+      "topic": "bees inside a ruined chapel",
+      "form": "narrative poem in compact stanzas",
+      "title": "Matins at the Hive",
+      "poem": "Where stone apostles knelt in dust and rain,\nthe bees have built their wax cathedral walls.\nGold light through broken glass strikes the stained pane\u2014\nthey dance their map where the old bell tower falls.\n\nThe queen commands from what was once the choir,\nher daughters work the hymnal's leather spine.\nTen thousand wings make incense-smoke and fire\nwhere monks once knelt to drink the altar wine.\n\nThey do not know this place held prayer once,\nthat human voices rose to vaulted height.\nThe ruined roof means only sun and sun\u2014\na thousand points of entry, gold and white.\n\nYet still some sacrament persists in stone:\nthe turning of the broken world to home.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 16,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000522",
+      "topic": "a kitchen light seen from the street",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Night Watchman Speaks",
+      "poem": "I've walked this block for thirty years at night,\nand there's one window I return to see\u2014\na kitchen where the bulb burns sharp and bright\nwhile all the other houses dream in dark debris.\n\nTonight she's there again at two a.m.,\ncutting something on a wooden board,\nthe knife blade flashing like a precious gem,\nher shoulders hunched above her small reward.\n\nI don't know why she's up at such an hour,\nor if she finds some solace in the work,\nbut there she stands, possessed of quiet power,\nwhile midnight prowlers, thieves and addicts lurk.\n\nThat light's a lighthouse beam across the street\u2014\nproof something's burning when the world's asleep.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 17,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000898",
+      "topic": "a beekeeper removing a hive from a church wall",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the Rector",
+      "poem": "Dear Father\u2014I came at dawn to take the hive\nthat filled your eaves with twenty thousand lives.\nThey had built combs in the limestone where you'd carved\na cross, their gold wax shrine beside your starved\ncongregation. I wore white, smoked them calm,\nand felt their fury turn to something warm\u2014\nnot peace, but patience. One crawled up my palm.\nI thought of you, how you've become their form,\nhollowed out by seasons, filled with something else.\nThe queen rose last, her court around her shell,\nand when I capped the box, I heard you tell\nme once that heaven's not a place but cells\nwhere workers build what they will never taste\u2014\nand we remain inside, oblivious, graced.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 18,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000833",
+      "topic": "a burned cookbook in a rented room",
+      "form": "meditative poem with a turn near the end",
+      "title": "What Remains",
+      "poem": "The spiral binding curled to blackened wire,\npages the color of old teeth and rust,\nrecipes for souffl\u00e9, roast, and fire\u2014\nall signatures now rendered into dust.\n\nI found it wedged behind the radiator,\nits margins crowded with a dead woman's hand:\n\"fold gently\" and \"the timing can't wait, dear,\"\nnotes no one will decode or understand.\n\nThe kitchen here is not her kitchen. Linoleum\nwhere her tile once was. A stranger's stove.\nYet in these char-edged fragments, still, the fullum\nof someone's love\u2014how she would knead and shove\n\nthe dough, the butter, salt, the careful thought.\nFire takes the recipe. It keeps the knot.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 19,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000216",
+      "topic": "a cracked teacup on a windowsill",
+      "form": "imagist poem focused on concrete details",
+      "title": "The Teacup's Fracture",
+      "poem": "A hairline runs from rim to base in white,\nwhere porcelain gave way to careless hands.\nThe cup sits tilted on the sill, caught bright\nbetween the morning sun and dusty panes.\n\nInside, a ring of old tea stains remains,\nbrown concentric circles, each a day\nthe cup was filled and emptied, filled again\u2014\nuntil the moment grip betrayed its play.\n\nThe crack admits a whisper of the air;\nit breathes through porcelain like a held breath breaks.\nLight pours straight through the fracture without care,\nand on the wall behind, a shadow wakes.\n\nThe cup holds nothing now but luminous air\u2014\na broken thing that glows, and no one cares.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 20,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001049",
+      "topic": "a crane lifting glass above the city",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "The Crane's Ascension",
+      "poem": "A crane lifts glass above the sleeping city,\neach panel catching dawn like caught breath held,\nthe cables straining under weight of sky,\nthe operator's hands precise, unflinching still.\n\nGlass rises past the fire escapes of tenements,\npast clotheslines heavy with the night's wet sheets,\npast pigeons startled from their asphalt roosts,\npast office windows dark with weekend silence.\n\nThe city watches from below in traffic,\nin crosswalks, in the scaffolding of work,\neach pane ascending toward the clouds that break,\nthat scatter light in fragments, sharp and pure.\n\nAnd when the final sheet locks into place,\nwe see ourselves reflected, new, erased.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

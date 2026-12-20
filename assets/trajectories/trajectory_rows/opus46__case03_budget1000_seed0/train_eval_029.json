@@ -1,0 +1,226 @@
+{
+  "run": "opus46__case03_budget1000_seed0",
+  "call_idx": 29,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001161",
+      "topic": "a pear tree beside a cemetery road",
+      "form": "imagist poem focused on concrete details",
+      "title": "Pear Tree at the Gate",
+      "poem": "The branches hold their load of green-skinned fruit,\nEach one a small hard fist that catches light.\nA stone wall runs beside it, cracked with age\u2014\nThe names worn smooth as river rocks by rain.\n\nThe tree leans slightly toward the graveyard path,\nIts trunk all silver-gray and split with time.\nA boy once carved his initials here; they're gone,\nHealed over where the bark grew thick and hard.\n\nIn August, wasps will come for fallen pears,\nAnd someone's daughter\u2014visiting the dead\u2014\nWill bruise one in her palm, bite through the skin,\nAnd taste the grit, the too-much sweetness there.\n\nThe tree knows nothing of the stones beyond.\nIt bears its fruit. It bends. It will not break.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000030",
+      "topic": "a childhood kitchen remembered years later",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Linoleum",
+      "poem": "My mother's kitchen smelled like burnt-on grease\nand Lysol, that chemical sweet she loved.\nThe linoleum was cracked in patterns, creased\nlike an old map of places we never moved.\n\nI sat at the table while she made her calls\u2014\nthe cord stretched long across the counter space\u2014\nher fingers drumming on the yellowed walls,\nher reading glasses sliding down her face.\n\nThe fridge hummed something like a lullaby.\nOutside, the neighbors' dog would bark and bark.\nShe'd tell me things\u2014not quite a lullaby\u2014\nabout her mother, how she left in dark.\n\nYears later, I can see that kitchen whole:\nthe way the afternoon light hit the sink,\nhow she would touch her coffee, burn her soul\non bitter things she'd never say out loud, I think.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000473",
+      "topic": "a crow watching a funeral procession",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Crow's Accounting",
+      "poem": "The black car creeps past telephone lines\nwhere I sit cleaning my wing with my beak.\nBelow, the mourners move in careful lines\u2014\none foot, then one foot, slow and bleak.\n\nI've seen this road a hundred times before,\nthe same gray suits, the same bent heads,\nthe flowers wrapped in plastic at the door,\nthe earth already dug and dark and red.\n\nThey think they're separate from the rest of us,\nthat death arrives like weather, undeserved,\nbut I have watched the dropped and forgotten crust,\nthe small bones in the road, what hunger served.\n\nThe priest is reading now. The hole is deep.\nI know exactly what will come to pass\u2014\nthe box goes down, the living fall asleep,\nand spring will crack the stone and fill with grass.\n\nOne child looks up and sees me watching here.\nOur eyes meet for a moment, dark on dark.\nShe doesn't look away or show her fear\u2014\nshe nods, and I nod back before the lark\n\nstarts singing in the oak tree, calling out.\nWe understand the same true thing, that child and I:\nthat nothing ends, it only turns about.\nThat falling down is how we learn to fly.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000228",
+      "topic": "the smell of oranges in winter",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "December Citrus",
+      "poem": "My mother kept them in a bowl of glass,\nthose waxy orbs that sweated on the sill\nwhile snow pressed hard against the window glass.\nI'd steal one, pocket it until\n\nthe rind would crack and oil stain my jeans\u2014\nthat sharp release, that amber mist of skin.\nShe'd smell my hands before she'd see the means,\nthat bright transgression written on my chin.\n\nNow winter comes, and I buy them like pills,\narrange them in a dish I never use.\nThe scent still makes my kitchen catch and spill\nwith something I can't name and won't refuse\u2014\n\nnot childhood, not exactly, but the grip\nof standing in that cold with citrus drip\nupon my wrists, alive enough to sting,\nenough to know I wanted everything.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000603",
+      "topic": "a closed amusement park in rain",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Park in Off-Season",
+      "poem": "The carousel horses have gone dull with rain,\ntheir painted eyes turned upward, wet and blind.\nThe ticket booth sits empty\u2014no one's been\nthis way since August. Chains across the gate.\n\nI stand here with my daughter, aged nine,\nwho rode the Tilt-A-Whirl last summer here.\nThe speaker pole still holds its rusted wire.\nThe bumper cars are covered, blue to white.\n\nShe asks if they will ever turn again.\nI tell her yes, though neither of us knows.\nThe water pools where children used to run.\nA single shoe sits perfect on the floor.\n\nThe rain comes down on nothing but the rain.\nThe rides all lean like animals at rest.\nWe walk back through the parking lot, and then\nwe don't look back. Some doors stay better closed.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000742",
+      "topic": "a scarecrow after harvest",
+      "form": "ode to an ordinary object",
+      "title": "To the Scarecrow in November",
+      "poem": "You hang there in your burlap skin, one arm\nakimbo where the twine has come undone,\nyour straw-stuffed collar slouching from the farm\nequipment shed\u2014the season's work all done.\n\nThe crows have long since moved to better ground,\nthe fields are stubbled bare, the corn is in.\nYou've earned the right to stand here without sound,\nyour painted eyes grown dim, your painted grin.\n\nThat pole they drove through you in August heat\nis all that keeps you upright now; the vest\nthey dressed you in looked almost neat and fleet\nbefore the rain came on and did its best\n\nto unravel everything\u2014your straw sticks out\nin tufts that catch the wind and go nowhere.\nYou're useless now. You've weathered all the drought,\nthe August heat, October's turning air.\n\nAnd still you stand. Not out of any choice,\nbut because no one's come to cut you down.\nYou'll be the winter's own particular voice,\na tattered king above the sleeping town.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_001158",
+      "topic": "a pear tree beside a cemetery road",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Pear Tree at Millvale Road",
+      "poem": "The pear tree leans above the iron gate,\nIts branches heavy with the August heat.\nThe fruit hangs green, not quite deliberate,\nWhile mourners park their cars along the street.\n\nI've watched it drop its blossoms in the spring\u2014\nWhite petals settling on the granite stones.\nThe bees don't care what lies on offering;\nThey work the flowers, deaf to all the groans.\n\nLast week I saw a boy reach up to steal\nOne pear before his mother could protest.\nHe bit it fast, as if the stolen meal\nMight taste of something other than his chest.\n\nThe tree knows nothing of the names below,\nThe dates, the flowers left in evening's glow.\nIt simply swells its fruit and lets them grow,\nIndifferent as the living come and go.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000303",
+      "topic": "a museum guard at closing time",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "Last Round",
+      "poem": "The marble floors reflect the dying light,\nand I push slowly through the Impressionist wing\nwith my flashlight beam, a small and narrow thing,\nchecking that each canvas hung up tight.\n\nA woman's hat from 1890 sits\nbehind its glass, and I have seen it there\nso many times I know the color's rare\u2014\na blue that no one makes in modern kits.\n\nThe benches smell of coffee and of dust.\nA child has left a wrapper by the door.\nI pick it up (there's nothing left to store)\nand lock the cases with my usual trust.\n\nThe guard room clock says six; the place is mine.\nI turn the switches off in one straight line.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000475",
+      "topic": "a crow watching a funeral procession",
+      "form": "fragmentary modern lyric",
+      "title": "The Crow at Riverside",
+      "poem": "A crow perches on the cemetery gate,\nhead tilted at the hearse's slow parade.\nThe mourners shuffle past in dark brocade\u2014\nhe doesn't understand their measured gait.\n\nWhat calls them here? He's seen the earth break wide,\nthe wooden box descend on canvas straps.\nHe knows the smell beneath the flower wraps,\nthe small disturbances the worms provide.\n\nHe hops along the iron fence and waits.\nA child drops something shiny near the stone.\nThe crow descends. The living stand alone\nwhile he secures what glitters, what dictates.\n\nWhen all of them have turned back toward their cars,\nhe'll find what's left\u2014the crumbs, the loose black thread,\nthe small gifts scattered for the honored dead\nwho cannot see the ordinary stars.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000380",
+      "topic": "bees inside a ruined chapel",
+      "form": "narrative poem in compact stanzas",
+      "title": "Pentecost",
+      "poem": "The roof came down in nineteen-forty-three,\nand no one bothered much to fix the mess.\nA hundred years of rain, of wind so free,\nleft only stone and air and emptiness.\n\nThen sometime in the spring, they came\u2014a cloud\nof bees that found the broken altar rail\nand built their combs inside, their humming loud\nenough to shake the plaster from the pale.\n\nI watched them work the light that fell like grace\nthrough where the vaulted ceiling used to be,\ntheir bodies gold against that empty space,\ntheir mathematics sweet as liturgy.\n\nThe priest, when he came by, just turned and left.\nHe said some places choose what they will hold.\nThe chapel of its God was not bereft\u2014\njust differently appointed now, in gold.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000522",
+      "topic": "a kitchen light seen from the street",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Insomniac's Witness",
+      "poem": "I pass your window every night at three\u2014\nnot stalking, understand, just up too late,\nmy mind a fist that will not come unlocked.\nYour kitchen burns there like a second moon.\n\nSame fixture: halogen, slightly too bright,\nthe kind that makes the counters look like bone.\nI've watched you stand there motionless for hours,\nyour hand wrapped round a mug that never steams.\n\nSometimes you move\u2014a drawer pulled open, shut,\nthe refrigerator's sudden hemorrhage of white.\nYou do not eat. You do not turn the thing off.\nYou just stand there the way a plant stands here.\n\nI wonder if you know how visible\nthe grief is, how it pools around your feet\nlike spilled milk that you're too tired to wipe.\nI recognize it. We're the same, you and I\u2014\n\njust burning light so someone might believe\nthere's still a reason for the dark to wait.\nTonight I'll walk past slower. I'll look up.\nMaybe you'll see me seeing. Maybe then.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000898",
+      "topic": "a beekeeper removing a hive from a church wall",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the Rector",
+      "poem": "Dear Father, you won't believe what I found\nbehind the loose brick where the swallows nest\u2014\nten thousand bees had built their honeycomb\nin perfect darkness, humming at their best.\n\nI came at dawn with smoke and careful hands,\na veil, the box, my grandfather's old tool.\nThe bees rose up like incense toward the light\nwhile you were saying Mass to your thin school.\n\nI didn't tell you, thought I'd let them go\nbefore you knew they'd been here all along\u2014\ntwo months of making wax and capping cells\nwhile you read psalms and led the congregation's song.\n\nBut here's the thing: they built their kingdom straight,\nno crooked comb, no waste, no space gone wrong.\nI've kept bees forty years and never saw\nsuch architecture in a place so wrong.\n\nThey're safer now, six miles out on my land.\nYou've got your wall back, clean as it was blessed.\nBut Father, when you touched that brick just now\u2014\nI saw you pause. I know you felt their nest.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000833",
+      "topic": "a burned cookbook in a rented room",
+      "form": "meditative poem with a turn near the end",
+      "title": "What Was Left Behind",
+      "poem": "The spine's a strip of charcoal, pages curled\nLike fists. I found it wedged behind the stove\u2014\nSome previous tenant's idea of love\nGone wrong, or right, and hurled\n\nInto the heat. The frosting recipes\nAre gone. The handwritten notes in margins too:\n\"Add butter here\" in someone's careful blue.\nI turn each brittle, blackened page with ease\n\nBecause there's nothing left to ruin now.\nBut then I see\u2014pressed in the back cover's fold\u2014\nA photograph, somehow not burned: a gold\nRing on a finger. Someone's solemn vow\n\nStill tucked inside a book about souffl\u00e9s.\nI close it gently, leave it where it lay.\nSome rented rooms hold more than we should weigh.\nSome fires answer prayers in crooked ways.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000216",
+      "topic": "a cracked teacup on a windowsill",
+      "form": "imagist poem focused on concrete details",
+      "title": "Hairline",
+      "poem": "The cup sits where the morning light breaks through,\na hairline fracture down the glaze\u2014so thin\nyou'd miss it if the sun weren't pouring in\nto make that silver seam run nearly true.\n\nLipstick stain inside, a faded ring,\nthe dregs of something someone couldn't finish.\nThe crack won't spread; the cup won't break or diminish\u2014\njust hold what's left with that small splintering.\n\nI've left it there for weeks now, can't say why.\nNot sentiment. Not yet. Just this: the way\nthe light finds damage, how it makes it stay\nmore visible than whole things, as they lie.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_001049",
+      "topic": "a crane lifting glass above the city",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "The Crane Ascending",
+      "poem": "The cable tightens, glass begins to rise\u2014\nA pane the size of somebody's whole room,\nReflecting clouds that drift across the sky,\nAnd lower down, the streets where people loom.\n\nAnother pane goes up, then one more still,\nThe operator's hand upon the switch,\nEach sheet of it so bright it makes you ill,\nThe city doubled, then doubled rich.\n\nThe wind comes sideways, catches at the load,\nThe glass begins to shimmer, bow, and sway,\nAnd all the people standing on the road\nLook up and hold their breath for half a day.\n\nThe tower drinks them in\u2014five, ten, then more\u2014\nTransparent walls that didn't used to be,\nTill what was solid earth and iron core\nBecomes a building made of what we see.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 16,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000038",
+      "topic": "moss growing over a broken machine",
+      "form": "meditative poem with a turn near the end",
+      "title": "What It Takes",
+      "poem": "The rusted coupling joint collects the damp,\nand moss spreads there like some slow appetite,\ntransforming metal back to something damp\u2014\na patient green that doesn't need the light.\n\nI watch it blur the edges of the bolt,\nthe threads that once held something tight together,\nuntil the machine surrenders to the jolt\nof seasons working through the breaking tether.\n\nIt's beautiful the way forgetting works,\nhow time undoes what force and will once made,\nhow every broken thing eventually shirks\nits purpose and just starts to decompose and fade.\n\nBut here's what stops me: underneath the moss,\nthe mechanism's still there, still precise\u2014\nthe teeth that meshed so perfectly, the boss\nthat bore the load. Not pretty, but still wise.\n\nMaybe it's just that nothing's ever gone,\njust rearranged. The moss feeds on the steel.\nThe machine, in breaking, teaches me this one\nhard lesson: letting go is what makes real.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 17,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_000360",
+      "topic": "neon reflected in puddles",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "Closing Time on Fifth",
+      "poem": "The pink neon from the bar across the street\nBent in the puddle like a broken bone,\nAnd I stood there in my work shoes, incomplete,\nWatching the sign spell out its tired moan.\n\nA couple splashed through, laughing at the wet,\nTheir shadows splitting up the glowing pool\u2014\nThe neon fractured into blue and set\nItself on fire again, which looked like cruel\n\nEfficiency, the way it kept its shape\nIn water that would never hold a thing.\nI thought about the things I couldn't scrape\nOff my own chest, how even suffering\n\nMakes patterns in the dark if you just wait.\nThe puddle drained. The neon stayed up late.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 18,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001127",
+      "topic": "a tailor's chalk mark on dark wool",
+      "form": "short lyric poem",
+      "title": "The Mark",
+      "poem": "A line of white across the weave so dark,\na ghost path where the scissors soon will go.\nI press the chalk, and leave this careful mark\u2014\nthe seam that nobody will ever know.\n\nThe wool resists; the line breaks into dust.\nI draw again. The cloth drinks in the white.\nA tailor works because he has to trust\nthat what's invisible will set things right.\n\nTomorrow some man's shoulder will sit true\nbecause I saw this line and made it straight.\nThe mark will vanish. No one else will view\nthe invisible work that holds him, resonates.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 19,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000202",
+      "topic": "migrating birds over a parking lot",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Painted Line",
+      "poem": "O faded yellow stripe that marks the lot,\nyou guide no one to anything that lasts\u2014\nthe birds ignore you utterly, and yet\nyou hold the space where their shadows pass.\n\nYou're scuffed by tire-tread and winter salt,\na geometry of someone's minimum care,\nand still the geese come down in ragged fault\nlines overhead, their honking splits the air.\n\nYou cannot stop them. That's your strange gift here:\nto mark the ground they will not touch or need,\nto paint a world of order, neat and clear,\nwhile chaos wheels above on urgent speed.\n\nThe lot is empty now. The birds have gone.\nYou'll fade another season in the rain,\nand still tomorrow morning you'll stay on,\npointing at nothing, patient and in vain.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 20,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000545",
+      "topic": "a map with one town circled",
+      "form": "narrative poem in compact stanzas",
+      "title": "Waypoint",
+      "poem": "My father's finger wore a hole right through\nthe paper where he'd pressed it, year on year\u2014\nthat town of four thousand, nothing new,\njust where my mother said she'd meet him there.\n\nHe'd trace the blue roads leading into it,\nthen trace them back, as if the way might change.\nThe map got softer where his thumb would sit;\nthe circled town grew faint, began to fray.\n\nShe never came. He kept the map. I found\nit in a drawer\u2014the ink all oxidized,\none thumbnail smudge, one town that never crowned\nwith anything but doubt in faded eyes.\n\nI took a job there. Thirty years, I've stayed.\nThe irony's not lost on me\u2014how I\ncame to the place they'd sketched out, unprepared,\nto live the life they'd only mapped and sighed.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

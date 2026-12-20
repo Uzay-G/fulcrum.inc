@@ -1,0 +1,226 @@
+{
+  "run": "opus46__case03_budget1000_seed2",
+  "call_idx": 19,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000713",
+      "topic": "a vending machine glowing in a motel hallway",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Fluorescent Vigil",
+      "poem": "The humming box bleeds neon into darkness,\na small cathedral built for those who can't sleep\u2014\nits coils still turning though the night is starless,\nand lonely fingers trace the glass so deep.\n\nA woman stands before its glowing portal,\nquarters heavy in her palm, her hand\nsuspended where the choices hang immortal:\nsalt, sugar, nothing that she understands.\n\nThe ice cubes rattle like a prayer's percussion,\nthe red lights blink their small, insistent hymn.\nShe thinks of how desire is mere compulsion,\nhow brightness doesn't change the room's cold rim.\n\nBut then\u2014she sees the beverage catch the light just so,\nand in that amber glow, she lets the quarters go.\n\nTitle: The Fluorescent Vigil",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000105",
+      "topic": "a letter found inside a library book",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Bookmark",
+      "poem": "Inside the spine of \"Gravity's Rainbow,\" pressed\nBetween page 247 and 248, a note\nIn ballpoint blue, the ink now faded, stressed:\n\"Tom\u2014I can't keep lying. \u2014M\" was all she wrote.\n\nThe paper thin as tissue, creased in half,\nNo date, no signature beyond that M,\nNo forwarding address, no epitaph\u2014\nJust twenty words that shattered like a gem.\n\nI held it to the light. The handwriting\nSloped left, aggressive, trembling at the end.\nWhat novel was she reading when the sting\nOf truth became too much to comprehend?\n\nDid Tom find it? Did he search the stacks\nFor her, for answers, retracing every aisle?\nOr did he shelf it back among the cracks\nAnd walk away\u2014unable to beguile\n\nHimself with love built on a lie so deep\nThat even Pynchon couldn't parse the weight?\nForty years the paper lay asleep\nBetween those pages, holding her too late.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_001150",
+      "topic": "a piano lesson heard through an apartment wall",
+      "form": "fragmentary modern lyric",
+      "title": "Through the Wall",
+      "poem": "The C-major scale stutters, hesitates, begins.\nSmall fingers press the keys like testing ice.\nA mother's voice: \"Again. You rushed the thirds.\"\nThe metronome's tick bleeds through the plaster.\n\nOne note repeats\u2014F-sharp, F-sharp, F-sharp\u2014\nuntil it cracks like knuckles in cold air.\nThen silence. Just the radiator's wheeze,\nthe city's distant horn, a siren's tail.\n\nThe F\u00fcr Elise fragment, halting, sweet,\nmistakes blooming where the fingers slip.\n\"The left hand, Marcus. Left hand leads you home.\"\nAnd then: that passage rendered almost right.\n\nI hear the bench scrape back against the floor,\nthe lid descend like closing a small mouth.\nNo applause. Just footsteps fading out,\nand in that dark, the echo's slow decay.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000498",
+      "topic": "a notebook left on a bus",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Moleskine on the 47 Express",
+      "poem": "A stranger's handwriting fills every page\u2014\nthe blue ink bleeding through to verso sides,\nwhere margin sketches show a woman's rage:\na fist, a door, the way the light divides.\n\nThere's a grocery list in someone's careful hand:\nmilk, eggs, the brand of coffee no one buys,\nthen crossing out, then \"call Mom\" underlined\nthree times in black, as if it were a lie.\n\nA pressed flower\u2014cosmos, pink and bent\u2014\nmarks Tuesday's entry: \"Finally said no.\"\nThe next page blank. The one after: a vent\nof cursive anger, then a sketch of snow.\n\nBus 47 carried it to the terminal,\nwhere it sits on the lost-and-found's gray shelf\u2014\na life in miniature, embarrassingly small,\nthe unguarded testimony of a self.\n\nNo one will claim it. No one will return\nto read what they have written. Let it burn\nin some recycling bin, its secrets kept\nby those of us who glimpsed it, then have wept.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000883",
+      "topic": "a broken umbrella in a subway grate",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the Man Who Left It",
+      "poem": "Dear stranger, I found your umbrella wedged\nBetween the grate's black teeth on line F,\nIts canopy split like a bird's wing pledged\nTo some dark god beneath the city's staff.\n\nThe ferrule's broken\u2014ivory and brass\u2014\nAnd one spoke angles upward, sharp and bare.\nI watched a woman's heel come down like glass\nUpon the fabric no one else would spare.\n\nWhat rain convinced you that this frame could hold?\nWhat intersection, what particular street\nMade you release it, let your grip go cold,\nAnd leave it here for strangers' shuffling feet?\n\nI've left things too\u2014a scarf, a ring, a name\u2014\nBut never anything that caught the light.\nYour umbrella burns there still, without shame,\nTeaching the darkness how to hold the bright.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000172",
+      "topic": "a garden after everyone has moved away",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Rusted Garden Gate",
+      "poem": "O hinge that groans with no one left to hear,\nYour paint like scales of some forgotten fish,\nThe bolt grown thick with verdigris and tear,\nWhere morning glories choke what no one'll wish.\n\nThe latch still catches\u2014habit of the hand\u2014\nThough fingers that once turned you turned to dust,\nAnd weeds have learned to breach your iron stand,\nWhile roses, unpruned, split their blooms to rust.\n\nYou creak when wind disturbs your weighted frame,\nA sound that echoes through the empty yard\nWhere children's names are carved but none proclaim\nA voice to speak them; memory grows hard.\n\nYet there you stand, still marking in from out,\nStill guarding nothing from the ravenous green,\nYour purpose gone, your certainty in doubt\u2014\nThe only thing that shows where home had been.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_001053",
+      "topic": "a moth trapped inside a lampshade",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Moth in Amber Light",
+      "poem": "A dusty wing beats once against the seam\nwhere paper curls and yellows at the heat,\nand all the world beyond becomes a dream\nof darkness, stars, the cool suburban street.\n\nShe climbs the ribbed interior, her feet\ncatching on threads that someone's fingers sewn,\nascending toward the brightness incomplete\u2014\nthat furnace-glow she's taken for her own.\n\nThe bulb beneath hums its electric song,\nand she, mistaking warmth for something true,\nspirals upward, desperate and strong,\nher shadow vast against the amber hue.\n\nEach circuit brings her closer to the wire\nwhere light consumes what it pretends inspire.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_001123",
+      "topic": "a meteor shower over a prison yard",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to My Brother, Who Cannot See the Sky",
+      "poem": "Dear Marcus, where the guards have turned their heads,\nthe August stars fall burning through the bars\u2014\nnot metaphor, but physics: stone and fire\nthat streaks the concrete where we count our scars.\n\nI watched them fall last night from D-block stairs,\neach meteor a second of reprieve,\nand thought of how you named them as a boy:\n\"God's flint,\" you called them. I still half-believe.\n\nThe men stood silent, faces turned above,\ntheir orange jumpsuits lit by distant white\u2014\nfor three full minutes, nobody was caged,\nnobody was guilty in that light.\n\nA guard named Hendricks wept. I saw it clear.\nThe shower fell for us, for you, for time\nredeemed by burning. When it faded out,\nwe shuffled back. But Marcus, we sublime.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000424",
+      "topic": "a field where a house used to stand",
+      "form": "prose poem with poetic compression",
+      "title": "Foundation",
+      "poem": "The cellar hole still holds its black water where frogs\ncompose their evening argument. Concrete steps lead\nnowhere now, their edges soft with moss, each tread\na monument to someone's climb toward breakfast, toward\nthe radio's warm voice. The chimney brick scattered like\na broken abacus\u2014red beads the grass will swallow.\nShe planted peonies here in '67, before the divorce,\nbefore the fire took the east wall. I know this because\none stalk returns each June, blooms without leaves,\na fist unclenching. The field has learned to breathe\nin the space where walls held breath. Deer bed down\nin the room that held her loom. The door frame's\nghost-outline darkens the clover. This is not sad.\nThis is what happens when a house forgets to haunt.\n\nTitle: Foundation\n\nThe cellar hole still holds its black water where frogs\ncompose their evening argument. Concrete steps lead\nnowhere now, their edges soft with moss, each tread\na monument to someone's climb toward breakfast, toward\nthe radio's warm voice. The chimney brick scattered like\na broken abacus\u2014red beads the grass will swallow.\nShe planted peonies here in '67, before the divorce,\nbefore the fire took the east wall. I know this because\none stalk returns each June, blooms without leaves,\na fist unclenching. The field has learned to breathe\nin the space where walls held breath. Deer bed down\nin the room that held her loom. The door frame's\nghost-outline darkens the clover. This is not sad.\nThis is what happens when a house forgets to haunt.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000787",
+      "topic": "a single shoe beside a canal",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Loafer by the Towpath",
+      "poem": "O scuffed apostrophe of leather and lace,\nCast off beside the green cathedral of reeds,\nYour insole still holds the sweat-dampened trace\nOf someone's morning, their urgent life's deeds.\n\nOne shoe is a question the water won't ask\u2014\nDid they leap? Did they wade? Did they simply unbind\nThe stricture of walking, that quotidian task,\nAnd leave you here, sentinel, sole-worn and kind?\n\nThe canal reflects nothing but cloud-belly gray,\nYet you gleam with a patina only feet know:\nThe scuff where the heel struck the pavement each day,\nThe crease where the arch learned its rhythmic plateau.\n\nWhat journeys compressed in your shape, what small griefs?\nWhat Tuesday, what downpour, what lover's reprieve?\nYou lie like a question that offers beliefs\nTo those who pass by and still somehow believe.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000166",
+      "topic": "a garden after everyone has moved away",
+      "form": "free verse with crisp line breaks",
+      "title": "The Garden After",
+      "poem": "The tomato stakes lean like abandoned crutches,\ntheir twine long rotted to a spider's memoir.\nMint has seized the borders, chlorophyll uprising,\nwhile the raspberry canes arch into themselves\u2014\na closed fist no one trained or tied.\n\nThe birdbath holds October leaves and rust.\nOne peony crown splits open, papery pink,\nreleasing seeds the wind will scatter\nto the neighbor's yard, to the cracked asphalt,\nto places that will never know they're seeds.\n\nThe fence gate hangs by a single hinge,\ncreaking its small complaint to no one.\nChickweed silts the gravel paths.\nThe stone that marked the bulb bed\u2014\nTULIPS\u2014in your mother's careful hand\u2014\nhas tipped face-down into the grass.\n\nWhat grows here now wants nothing.\nIt takes what comes: the rain that pools,\nthe deer that browse at dusk without caution,\nthe beetles who have inherited the soil\nand call it home, and mean it.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000443",
+      "topic": "the last peach at a roadside stand",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Last Peach",
+      "poem": "She sits alone in the wooden crate,\nher skin gone loose, a crepe of gold,\nwhile dust motes drift through August heat\nand the hand-painted sign grows old.\n\nThe vendor's gone\u2014it's nearly dark\u2014\nand no one's stopped since half past three.\nA bee still circles, drunk on scent,\nmistaking her for what's to be.\n\nI pick her up. She weighs so little,\na spent thing, warm from day's long fire.\nThe flesh gives way beneath my thumb\u2014\none perfect bruise of my desire.\n\nThen something shifts: I see her whole,\nnot picked but *chosen*, left behind\nfor someone like me to find at dusk,\nthe last thing standing, less refined\u2014\n\nand somehow more. I bite the soft\ncollapse of skin and find the stone.\nIts bitter taste, its weight, its small\npersistence: now she's fully known.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000124",
+      "topic": "a farmer listening to distant thunder",
+      "form": "prose poem with poetic compression",
+      "title": "The Listening Hour",
+      "poem": "The farmer stands in the west field where the timothy bends\nand hears it\u2014not yet visible, the thunder's dark arithmetic\nrolling through counties he will never visit, a sound like\nsomeone dragging furniture across heaven's floorboards.\nHis hands know the soil's particular thirst; his eyes track\nthe clouds' slow bruising. The thunder comes again, closer,\na bass note that travels through the soles of his boots\nand vibrates the fillings in his teeth. He does not pray.\nInstead he catalogs: the smell of ozone, how the light\ngoes the color of old brass, the way the air itself\nseems to hold its breath before the next percussion.\nThis is the language of consequence\u2014the sky's blunt\nvocabulary of need and release. He has learned to listen\nfor what the distance tells him: whether his daughter's\nwedding tent will hold, whether the drought's stranglehold\nwill finally surrender, whether tonight he sleeps or keeps\nthe porch light burning, watching the lightning sketch\nits white fire across the dark, its brief and brutal maps\nof what will come, what always comes, what he cannot\nrefuse or hurry\u2014only stand in the gathering dusk,\none man and the earth's great conversation with itself.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_001093",
+      "topic": "a wedding ring found in a swimming pool filter",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the Woman Who Lost It",
+      "poem": "Dear stranger, I found your gold this morning\u2014\na plain band caught in the filter's dark mesh,\nstill bearing the faint impression of your skin,\nthe chlorine having polished it to flash.\n\nI held it to the light. No inscription.\nJust the weight of it, lighter than I'd thought,\nas if years of wearing had worn it thin,\nor else it never held what some rings ought.\n\nThe pool man said you left it Tuesday last,\ndove down and searched until your lips turned blue.\nI wonder if you found it, if you passed\nthis filter afterward, or never knew.\n\nI'm sending it by post. No note enclosed\u2014\njust metal meeting metal when it lands,\nthe way it fell through summer into those\nchlorinated depths, through careless hands.\n\nTitle: Letter to the Woman Who Lost It\n\nDear stranger, I found your gold this morning\u2014\na plain band caught in the filter's dark mesh,\nstill bearing the faint impression of your skin,\nthe chlorine having polished it to flash.\n\nI held it to the light. No inscription.\nJust the weight of it, lighter than I'd thought,\nas if years of wearing had worn it thin,\nor else it never held what some rings ought.\n\nThe pool man said you left it Tuesday last,\ndove down and searched until your lips turned blue.\nI wonder if you found it, if you passed\nthis filter afterward, or never knew.\n\nI'm sending it by post. No note enclosed\u2014\njust metal meeting metal when it lands,\nthe way it fell through summer into those\nchlorinated depths, through careless hands.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000581",
+      "topic": "a bicycle chained to a tree for years",
+      "form": "elegy without overt sentimentality",
+      "title": "The Schwinn at Millbrook",
+      "poem": "The chain has rusted through the spokes like prayer,\nA Schwinn from '97, robin's-egg blue,\nIts seat split open where the rain falls there,\nThe pedals locked in a position true.\n\nThe oak has swallowed half the frame by now\u2014\nDark bark has climbed the downtube, gripped the stays,\nWhile grass erupts through gears in matted rows,\nAnd spider silk connects the rusted days.\n\nNo one remembers who abandoned it,\nOr if they do, they've kept the name precise\u2014\nSome teenager who'd grown too old for it,\nSome child whose legs outgrew this sacrifice.\n\nThe lock still holds, though what it guards is gone:\nJust metal's slow return to what it was,\nThe way that time, with neither haste nor wrong,\nReclaims the things we left without a clause.\n\nThe tree grows tighter. There will come a year\nWhen no one seeing it will know it's there.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 16,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000799",
+      "topic": "a pianist playing for a silent film",
+      "form": "prose poem with poetic compression",
+      "title": "The Accompanist",
+      "poem": "The piano's ivory yellowed like a smoker's teeth, and Margaret struck the opening chord as the reel began to turn\u2014a tremolo of rain that wasn't raining, that would never wet the screen where a woman in cloche hat descended stairs toward a man whose mouth moved silently, forming words only Margaret's Chopin could translate. Her fingers found the narrow path between sentiment and travesty, each phrase a small negotiation: the left hand's bass notes grounding the actress's lifted chin, the right hand's runs like silk through water, like the usher's broom across sticky floorboards at midnight. When the villain appeared\u2014broad-shouldered, mustachioed\u2014Margaret shifted to minor keys, to a minor agitation, her wrists rotating in that ancient gesture of piano players everywhere, the gesture that says *I know what comes next, I know this will end badly.* The film fluttered. The projector clicked and whirred above them both, the pianist and the phantom lovers, each translating the other's silence into something the audience might believe was real, might mistake for true feeling. Her last chord hung in the dark like a bruise\u2014necessary, unhealable.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 17,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000626",
+      "topic": "a pharmacy receipt used as a bookmark",
+      "form": "elegy without overt sentimentality",
+      "title": "Receipt",
+      "poem": "A strip of thermal paper, curled and creased,\nmarks page forty-seven of a life half-read.\nThe pharmacy's fluorescent date released\u2014\nMarch '09\u2014when Mother's prescriptions fed\n\nher body's slow revolt. Omeprazole.\nMetformin. A salve for what wouldn't heal.\nThe itemized costs blur into a scroll\nof what her illness cost, what we would feel.\n\nNow pressed between these paragraphs, it fades\nto ghost-script, numbers vanishing like breath.\nThe bookmark holds the place where reading frayed,\nwhere I looked up and learned about her death.\n\nI cannot bring myself to turn the page\u2014\nas though the story stops, and she stays well.\nThis slip of proof becomes my anchorage:\nthe last thing that her trembling fingers held.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 18,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000469",
+      "topic": "a crow watching a funeral procession",
+      "form": "prose poem with poetic compression",
+      "title": "The Crow's Attendance",
+      "poem": "The black wings folded like a mourner's hands as the hearse\nrolled past the oak where he had nested three springs running.\nHe cocked his head\u2014that quick, brutal swivel\u2014and watched\nthe procession file between the stones: six pallbearers, a woman\nin navy gripping a hymnal, children who did not understand\nthat Mrs. Chen would not return to scatter breadcrumbs\nat this very gate. The crow had known her by her shuffle,\nthe particular rattle of her shopping cart on Tuesdays.\nHe called once\u2014that rough, interrogative caw\u2014and no one heard\nhim name the thing they'd come to witness: the exact moment\nwhen a life becomes a story, when a regular hand stops moving.\nThe organ music filtered through the chapel doors like water\nthrough a colander, and the crow preened a feather, indifferent\nand ancient, knowing that hunger returns after sorrow,\nthat the grass grows back, that tomorrow at dawn\nthe gate will be silent, and he will be here, waiting.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 19,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000122",
+      "topic": "a farmer listening to distant thunder",
+      "form": "short lyric poem",
+      "title": "August Warning",
+      "poem": "The farmer stops his scythe mid-arc to hear\nThe thunder's knuckle rapping on the ridge,\nStill miles away but muscling through the air\nWith that low growl that makes the cattle twitch.\n\nHis palms are salt-stiff, worn the color of\nOld saddle leather creased a thousand times.\nHe reads the sky the way his father's glove\nOnce read the soil\u2014in omens and in signs.\n\nThe cloud-tower builds its anvil in the west,\nA bruised fist clenching over Brennan's land.\nHis barley isn't in. His heart won't rest\nUntil the combine's finished what his hand\n\nBegan at dawn. The thunder speaks again,\nCloser now\u2014a voice that knows his name,\nAnd in that sound, the old familiar pain:\nThe sky's indifference, and his stubborn claim.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 20,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000657",
+      "topic": "a choir practicing in an empty school",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Director Speaks to Empty Seats",
+      "poem": "I tap my baton on the music stand\u2014\nthese bleachers hold their breath, their dust, their cold.\nSeventeen voices, and I understand\nthat beauty dies when no one's here to hold.\n\nWe're singing Whitacre, the way the notes\nshould drift like milk into December light,\nbut Sarah's sharp on \"peace,\" and Michael floats\ntoo high on \"prayer\"\u2014still, something feels right.\n\nThe fluorescent hum above our heads\nbecomes a fifth voice, almost holy, strange.\nI see my daughter in an empty bed,\nthe cancer ward, the monitors that range\n\ntheir beeps across the dark. She loved this song.\nI taught her once. She got the long fermata\u2014\nthat held breath\u2014perfectly. All winter long\nwe practiced here. No one was ever hotter.\n\nSo now I drill them merciless and true.\nThe empty seats aren't empty, understand?\nThey're full of everyone I've lost. For you,\nI make them sing. For you, I raise my hand.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

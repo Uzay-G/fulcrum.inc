@@ -1,0 +1,116 @@
+{
+  "run": "opus46__case04_budget1000_seed2",
+  "call_idx": 4,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000651",
+      "topic": "a choir practicing in an empty school",
+      "form": "imagist poem focused on concrete details",
+      "title": "Gymnasium 4:15 PM",
+      "poem": "Fluorescent hum.\nTwenty voices rise\nbetween the basketball hoops,\ntheir sound bouncing off\nthe bleachers nobody sits in.\n\nA soprano's vibrato\ncatches the light\ncoming through the high windows\u2014\ndust motes spinning\nin the shaft above them.\n\nThe director's baton\ntaps the music stand.\nThree wooden beats.\nTheir mouths form O's.\n\nIn the corner, a volleyball\ndeflates slowly on the floor,\nits seams splitting like a hymn\nnobody finishes singing.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_001119",
+      "topic": "a meteor shower over a prison yard",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Yard at Midnight",
+      "poem": "The guards' floodlights pale as August burns\nits dust across the razor wire, where turns\nof light arrive from deep space, burning through\nthe chain-link mesh that frames the sky's own view.\n\nA man in D-block presses to the bars,\nhis breath fogging the metal while the stars\nstreak silver, brief as a struck match gone dark.\nAnother watches from the exercise yard's arc,\n\ncounting the meteors like a tally kept\nin his ribs. The concrete where he's slept\na thousand nights absorbs the falling light.\nAbove the turrets, above the night,\n\na fragment bright as flint chips down and dies.\nThe prisoners don't speak. They lift their eyes.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000915",
+      "topic": "a motel swimming pool in winter",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Deep End in December",
+      "poem": "The neon Vacancy sign buzzes like a trapped wasp\nover the frozen chlorine rectangle behind the office.\nNobody's checked in for three weeks, but Marcus\nstill drains a quarter of it every morning\u2014\nsays the algae will take over, says it's protocol.\nThe ladder's chained. The diving board's gone.\nSomeone stole it last spring, maybe for firewood.\nNow there's just the concrete apron, cracked\nlike a windshield, where a beer can rattles\nin the November wind, back and forth, back and forth.\nUnder six inches of gray ice, you can see\nthe drain grate at the bottom, the lines\nof dead leaves pressed like flowers.\nMarcus's boots punch holes in it sometimes,\nchecking the depth, checking the nothing.\nHis daughter used to take swim lessons here.\nThat was before the pandemic turned the water\ninto a mirror for clouds, before the heater\nstopped being worth fixing. Now the ice\nis thick enough to hold a man's weight,\nand the motel keeps its light on anyway,\nkeeps the sign buzzing, in case someone comes\nwho doesn't know the world has moved on.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_000747",
+      "topic": "a scarecrow after harvest",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Straw Man's Autumn",
+      "poem": "Listen, I've stood here since June when they dressed me\nin Donny's old flannel and stuffed my sleeves with straw\u2014\nmy button eyes stitched crooked, one higher than the other,\nseeing everything askew. The crows learned my stillness.\nBy August, they'd perch on my outstretched arms, unafraid,\nand I felt the weight of their claws through the burlap.\nI never moved. That was my whole purpose, wasn't it?\nTo be a liar\u2014to pretend I could stop them.\nBut the wheat came in Tuesday. They filled the wagon,\ncut the stalks flush, left me standing in the stubble\nlike some fool who'd already said his piece.\nNow what? The frost comes soon. The fabric'll rot.\nI'll lean sideways through November, December.\nA child might laugh at my collapse, my slow sliding\ninto the frozen mud. Or maybe no one will notice\u2014\njust another scarecrow, finished with his job,\nwaiting for someone to remember he's still here.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000270",
+      "topic": "an empty theater before rehearsal",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "Stage Empty",
+      "poem": "The ghost light burns alone,\na single bulb on a stand,\ncasting shadows where the actors aren't.\nThe director checks her phone\u2014\n7:47, still thirteen minutes\u2014\nand walks the apron, her sneakers\nloud on the wooden planks.\n\nIn the orchestra pit, a coffee cup\nsits half-full from yesterday,\na brown ring dried inside the rim.\nShe doesn't pick it up.\nThe curtain's still drawn,\nheavy velvet the color of old wine,\nand somewhere behind it, props\nwait in their chalk-marked places:\na telephone that never rings,\ntwo chairs that will hold\nthe weight of people pretending.\n\nShe climbs into the house,\nsits in row G, middle seat,\nlooks back at the stage\nfrom where the audience will.\nThe ghost light blinks\u2014\nno, it doesn't blink, it just burns.\nShe waits for the cast to arrive,\nfor noise, for the place to wake,\nfor the empty to fill.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000088",
+      "topic": "an old dog dreaming beside a stove",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to My Absent Father",
+      "poem": "Dear Dad,\n\nI write to you across the kitchen tiles where Beau lies,\nhis graying muzzle twitching as the woodstove ticks.\nYou always said a dog dreams in color\u2014\nlook how his paws paddle nothing, how his breath\ncomes shallow and quick as it did\nthe winter you taught him to fetch from the creek.\n\nThe stove glows orange at its mouth.\nHis ribs rise and fall with the rhythm you once knew,\nthe same syncopation as your own sleep in the chair beside him,\nyour hand slack on the armrest, your wedding ring catching the light.\n\nI don't know what field he's running through now,\nwhat scent pulls him forward.\nMaybe it's your tobacco, the way it hung in the garage.\nMaybe it's the sound of your voice calling *here, boy, here*\u2014\nthe only words that ever made him move faster than this,\nfaster than the ache of age.\n\nThe fire settles. A log breaks into embers.\nHis ears flick.\nHe doesn't wake.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000008",
+      "topic": "a train station after midnight",
+      "form": "meditative poem with a turn near the end",
+      "title": "Platform 3",
+      "poem": "The fluorescent bars hum their sterile song,\ncasting shadows sharp as scissors under benches\nwhere a man sleeps with his shoes still laced.\nA trash bin overflows with coffee cups,\nlipstick stains on the rims like small mouths.\nThe departure board clicks through its alphabet,\neach destination a place someone wanted badly enough\nto wait here in the 2 a.m. cold.\n\nA woman stands motionless before the tracks,\nwatching the rails gleam like wet pavement,\nand I think I know what she's calculating\u2014\nthe weight of her body against metal,\nthe math of momentum and mercy.\n\nBut then a child runs past, dragging a stuffed bear,\nlaughing at nothing, chasing his father toward the platform,\nand the woman reaches down to smooth the bear's fur\nas they pass, her hand steady,\nher face already turning toward the arriving headlight.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000699",
+      "topic": "a locksmith opening a stranger's door",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The Master Key",
+      "poem": "The locksmith sets his leather bag down hard,\nexamines the brass plate, the deadbolt's guard.\nHis fingers know the weight of every tool\u2014\nthe rake, the pick, the tension wrench's rule.\n\nHe doesn't ask what brought him to this place,\nthis stranger's threshold, this particular case.\nThe tumblers click like teeth inside the lock,\neach one a small surrender to his knock.\n\nHis reading glasses catch the hallway light\nas metal finds its groove, precise and tight.\nThe door swings back on hinges barely heard\u2014\na threshold crossed without a single word.\n\nBehind him, keys still hang within his van,\nten thousand copies of another's plan.\nHe turns to leave before the owner comes,\nhis work complete, no explanations, none.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001055",
+      "topic": "a moth trapped inside a lampshade",
+      "form": "narrative poem in compact stanzas",
+      "title": "Geometry of Attraction",
+      "poem": "The moth found the gap where pleated silk\nbunches at the seam, wings already singed\nfrom the bulb's blue throat. Now it climbs\nthe inside curve, antennae twitching\nat the warmth that draws it upward still.\n\nEach circuit tightens. The lamp sits\non the nightstand, casting its cone\nof yellow across the sleeping face,\nand the moth batters the fabric\nlike a fist inside a paper bag.\n\nIt descends. It climbs. The heat\nthickens around it. On the outside,\nthe woman stirs, pulls the blanket higher,\ndreamless, while the moth's shadow\nflickers across her closed eyelids\u2014\n\na dark spot, a speck, a pulse,\nthen gone, then back again,\ntrapped in its own geometry of need.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_000957",
+      "topic": "a piano left in an abandoned house",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Piano Tuner's Daughter Speaks",
+      "poem": "You want to know why I won't sell it\u2014that Steinway\ngathering dust in the parlor where the wallpaper\npeels like sunburned skin. My father tuned it\nthe winter before he died, his fingers still steady\non the ivory keys, coaxing out a middle C\nso pure it made the chandelier crystals hum.\nThe house went to me, but I couldn't bear\nthe stairs he climbed, the kitchen where he boiled\nhis tuning forks in water, so I left the piano\nin that room facing the garden he never got to plant.\n\nLast month a developer came, offered enough\nto rebuild my whole life elsewhere. I showed him\nthe cracked plaster, the roof's dark stains,\nthe bench where my father sat humming Chopin\nthrough his teeth while his hands worked. He pointed\nat the piano\u2014a single piece worth moving, he said,\nworth saving. I told him it's worthless now.\nThe humidity's swollen the wood, the hammers\nhave frozen in their felt. No one living\ncould make it sing again, and that's exactly\nwhy I'm keeping it here, in this house\nthat's slowly returning to the earth,\nwhere it can't betray me by sounding beautiful.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

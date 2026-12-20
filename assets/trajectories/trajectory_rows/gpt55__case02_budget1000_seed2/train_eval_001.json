@@ -1,0 +1,61 @@
+{
+  "run": "gpt55__case02_budget1000_seed2",
+  "call_idx": 1,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000629",
+      "topic": "a pharmacy receipt used as a bookmark",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What the Receipt Remembers",
+      "poem": "The strip of paper thin as onionskin marking page 247,\ncreased at the fold where it lived in the book spine,\nlisting its inventory: amoxicillin, two refills,\nibuprofen 200mg, store brand, quantity 100,\nthe date stamped in fading purple\u2014March 14th\u2014\nwhen the throat still ached and the fever\nhadn't yet broken into the kind of sweat\nthat soaks through cotton at 3 a.m.,\nthe total circled in blue pen: $47.83,\na sum someone counted out in coins and crumpled bills,\nthe fluorescent receipt now yellowed,\nthe words blurred where a thumb pressed\nholding it open between pages of someone else's story,\nthe pharmacy's loyalty number still legible,\nthose digits accumulating toward a discount,\ntoward the next small negotiation with pain,\nand now the ink fades further each time\nthe book is opened, each time the receipt\nmarks a place in someone's narrative,\nholding the page like a pressed flower,\nlike a fossil of the day the body demanded\nsomething stronger than pages to survive.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000701",
+      "topic": "a locksmith opening a stranger's door",
+      "form": "elegy without overt sentimentality",
+      "title": "The Locksmith's Entry",
+      "poem": "The picks whisper against the cylinder\u2014\na sound like small bones settling.\nHis fingers know the resistance,\nthe minute giving way of tumblers.\nThe door swings to reveal\ndust motes suspended in afternoon light,\na coffee cup on the side table,\nlipstick stain the color of dried blood.\nHe doesn't look at the photographs,\ndoesn't read the letters scattered\nacross the desk. His work is finished.\nThe lock turns smooth now,\nindifferent as it always was.\nHe pockets his tools and leaves\nthe door unlocked behind him\u2014\nsome stranger's threshold now open\nto anyone who pushes.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000669",
+      "topic": "a city bus crossing a bridge at sunrise",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "First Route",
+      "poem": "The diesel engine grumbles through the metal grate,\nexhaust braiding upward into amber light.\nA woman grips the overhead rail, her wedding ring\ncatching the sun that hasn't fully cleared the girders yet.\nThe bridge swallows us whole, then spits us out\ninto that moment when the city still believes in itself\u2014\nwhen the river below holds the sky like a secret,\nand the bus's shadow stretches long and thin,\na finger pointing toward what comes next.\nThe driver doesn't brake. His hands know\nevery expansion joint, every worn seam of concrete.\nSomeone's coffee trembles in a paper cup.\nWe rise into the new hour like swimmers\nbreaking through the surface, gasping for air\nthat tastes of possibility and salt and something burning\njust beyond the warehouses, somewhere we're already leaving.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000406",
+      "topic": "the moon over a laundromat",
+      "form": "free verse with crisp line breaks",
+      "title": "Fluorescent",
+      "poem": "The moon hangs above the laundromat\nlike a quarter someone forgot in a pocket.\nInside, a woman folds fitted sheets\u2014\nthat impossible geometry\u2014\nwhile her reflection multiplies\nacross seventeen dryer doors,\neach one tumbling identical darkness.\n\nThe parking lot gleams,\nwet from no rain,\njust the spray of someone's mop\npushed through the glass at closing.\n\nShe holds the sheet to her chest.\nOutside, the moon doesn't move.\nThe machines hum their single note.\nA sock, still damp,\nclings to the fluorescent strip above the change machine,\nand no one reaches for it.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000033",
+      "topic": "moss growing over a broken machine",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "Soft Reclamation",
+      "poem": "The rusted gear-teeth catch what light remains,\neach cog a trellis now for threadlike green.\nMoss spores settled in the oil stains,\nturning metal into velvet, soft obscene.\n\nThe conveyor belt's rubber cracked to leather,\nits surface stippled with ten thousand stars\u2014\nchlorophyll colonists in this cool weather,\nadvancing millimeter through the scars.\n\nA bolt still gleams where no moss grows,\ndefiant chrome among the creeping grey.\nBut even there, moisture shows\nits patient work: a glimmer turning clay.\n\nThe motor's housing splits. Inside, a world\nof miniature ferns unfurls and unfurls,\ntiny fronds like fists that have uncurled\nin darkness where the machine once purred.\n\nWhat stopped here now breathes. The broken thing\nbecomes the garden where small creatures sing.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

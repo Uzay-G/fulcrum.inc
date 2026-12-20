@@ -1,0 +1,72 @@
+{
+  "run": "fable5__case03_budget1000_seed0",
+  "call_idx": 9,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000715",
+      "topic": "a vending machine glowing in a motel hallway",
+      "form": "fragmentary modern lyric",
+      "title": "The Machine Speaks Only in Coins",
+      "poem": "```\nthe box hums     a small god\nfluorescent-housed     its plastic window\nshowing rows of nothing-wrapped\n                    pretzels    gum    the red\n                    \nsleeves of obsolete candy\n\nat 2am the hallway holds\nonly this knocking\u2014\n                    someone's fist\nagainst the vending's ribs\n                    someone's quarters\nspent on air that tastes like\ncopper & the motel's previous tenants\n\nthe machine does not dream\nit catalogues     it dispenses\n                    a bag falls with the sound\nof something breaking gently\n\nno metaphor here     only\nthe refrigerated hum\n                    only the coins\nsliding through their metal throat\n                    only the woman in 412\nwho has come down twice now\nstaring at tomato soup packets\nshe cannot bring herself to purchase\n\nthe machine glows indifferent     patient\nas a waiting room     as\n                    anything that learns\nto want nothing from the people\nwho stand before it\nhungry     & unable to read\nwhat the buttons actually say\n```",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000612",
+      "topic": "a closed amusement park in rain",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Carousel Keeper's Testimony",
+      "poem": "The rain tastes like pennies I never collected.\nYou want to know why I stayed.\nThe horses\u2014their chipped paint runs vermillion\ndown the platform, pooling where children's shoes\nonce printed mud-stars. I mop it. Every morning\nI mop it though no one comes, though the ticket booth\ngrows moss like a deliberate garden.\n\nThe music box grinds when I hand-crank it\u2014\nthree notes, then silence, then three notes again.\nThe motor died in '09. Or was it the wiring?\nDoesn't matter. I know every skip.\n\nThat couple last week\u2014trespassing, wet-haired\u2014\nstood by the Tilt-A-Whirl like it was a monument.\nThe woman touched the cup-seats. Flinched.\nI didn't chase them. The rain was too warm.\nI watched them read the bolted gate\nlike it was scripture.\n\nThe lights come on Tuesdays. I don't know why.\nThe city says they're investigating. The city\nsends letters. The city wants efficiency.\nBut the bulbs\u2014they know. They *know*\nwhen Tuesday comes and flicker\nthemselves to brightness, washing the vinyl animals,\nthe frozen smiles, the poles worn smooth\nby ten thousand grip-marks that might as well\nbe ten million. Might as well be yesterday.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000754",
+      "topic": "a tailor measuring a wedding suit",
+      "form": "prose poem with poetic compression",
+      "title": "The Inch-Thief's Arithmetic",
+      "poem": "The tailor's mouth bristles with pins\u2014small silver teeth he removes one by one, marking the shoulder's rebellion, the armpit's damp geography. Chalk dust blooms where his fingers press: a ghost-map of what the cloth must become. The groom stands breathing shallow, afraid to expand. Seams will be felled, buried, made invisible as veins. The tailor moves in quarters and halves, his tape measure a limp snake he drapes, pulls taut, reads like entrails. Twenty-three and three-eighths from clavicle to wrist. He writes nothing down. His knees remember every body\u2014the nervous ones, the stiff ones, the men who've already begun disappearing into their own chests. This suit will hold its shape longer than the marriage, will wait in dark closets for anniversaries and funerals, for the day the groom's son tries it on and finds it almost fits. The tailor clips a thread with his teeth. Another measurement taken. Another small theft from the body's original design.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000861",
+      "topic": "a passport photo booth in a train station",
+      "form": "imagist poem focused on concrete details",
+      "title": "Fluorescent Booth at Platform 3",
+      "poem": "<poem text>\n\nThe metal box breathes\nstale recycled air\u2014\nfour walls of mirror-backed plastic,\none stool bolted to gray linoleum.\n\nA woman's chin trembles\nunder the 500-watt halo.\nShe does not smile.\nThe lens sucks her pupils flat.\n\nBehind the curtain rod:\ndropped bobby pins,\na forgotten contact lens case,\nsomeone's dried spit on the floor.\n\nThe button clicks.\nFour frames spit out warm\nfrom the slot\u2014\nher face divided into passport-sized selves,\neach one a stranger\nin the wrong light.\n\nThe flash leaves\na ghost-print\ninside the eyeball.\nShe blinks it away.\n\nLeaves the booth.\nThe mirror still holds\nthe shape of her shoulders,\nthe geometry of standing-still,\nthe particular smallness\nof being photographed\nwhile trains rattle through\ntheir predetermined routes.\n\n</poem text>",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000712",
+      "topic": "a vending machine glowing in a motel hallway",
+      "form": "ode to an ordinary object",
+      "title": "The Fluorescent Genuflection",
+      "poem": "O humming box of angles, your tubes\n    bleeding coral into the 3 AM dark\u2014\n        you stand there sweating coins,\n            your metal throat full of small deaths.\n\nWhat plastic deity nestles behind that cold pane?\nThe Cheeto-dust gospel. The pretzel's amber sermon.\nYour light falls on the carpet like a thrown prayer,\n    sticky with the knees of insomniacs.\n\nYou glow. You buzz. You know nothing\n    of the hands that press your glass,\n        the faces that crease against you\u2014\n            desperate geometries of want.\n\nYour coil turns. A bag falls. The sound\n    like something small surrendering.\n\nIn this hallway where no one sleeps right,\n    where the ice machine gurgles its mechanical psalm,\n        you are the only honest thing\u2014\n            no promise of morning.\nJust the hum. The glow. The cold transaction\n    between hunger and the fluorescent 2 AM.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000250",
+      "topic": "a child learning the names of clouds",
+      "form": "fragmentary modern lyric",
+      "title": "Nomenclature at Altitude",
+      "poem": "<poem text>\n\nthe child points     \u2014cumulus, you say,\ncotton but not cotton.     she tastes the word.\n\nher tongue thickens on the m.\n\nstratus:     a gray sheet someone pulled\nacross the window.     she has seen sheets.\nshe knows about pulled things.\n\n                    cirrus\u2014\n\nthin pencil marks.     the sky's margin notes\nto itself.     she cannot read them.\n\naltocumulus:     you say this one means\nclouds in flocks.     but she sees only\nthe singular whiteness     breaking.\n\n(what name for the space between?)\n\nher eyes tracking     the dissolution\u2014\nnot disappearance.     something else.\nthe cloud becomes     the becoming.\n\nshe forgets the words already.\nthe sky     keeps moving.     she points again.\n\nyou name it     again.\n\n</poem text>",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

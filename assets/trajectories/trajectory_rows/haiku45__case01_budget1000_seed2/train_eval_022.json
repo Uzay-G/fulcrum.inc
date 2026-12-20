@@ -1,0 +1,116 @@
+{
+  "run": "haiku45__case01_budget1000_seed2",
+  "call_idx": 22,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000570",
+      "topic": "snow melting from a statue",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Thaw",
+      "poem": "The marble man stood in the park all winter,\nhis face gone slack under the weight.\nBy March, the snow slipped down his shoulders\nin rivulets that pooled at the base,\ndark water pooling where pigeons came to drink.\nA kid dropped a cigarette butt there once.\nIt floated. Nobody fished it out.\n\nThe statue's left eye wept continuously\u2014\nnot sadness, just physics, just\nthe ancient stone's soft give to temperature.\nHis bronze hand, raised like a benediction\nor a warning (historians disagreed),\ndripped steadily into the April grass.\n\nBy May, the tourists came back.\nThey photographed him from the south side\nwhere the sun made his features gleam.\nNobody noticed the staining,\nthe way water had etched new lines\ninto the creases of his coat,\nhow his mouth seemed to open wider\nthan the sculptor had intended.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000248",
+      "topic": "a child learning the names of clouds",
+      "form": "meditative poem with a turn near the end",
+      "title": "Nomenclature",
+      "poem": "The boy points upward at the smeared gray mass\nand asks its name. Stratus, you tell him\u2014\na sheet, a blanket, nothing more.\nHe nods, satisfied with the word's weight,\nthe way it settles on his tongue\nlike ash from a distant fire.\n\nNext week, cumulus: those towers\nstacked like blocks he'll never build,\ntheir flat bases darkening toward afternoon.\nHe learns them in order, a rosary\nof air and light, each name\na small key turning in a lock.\n\nBut yesterday, watching him trace\nthe outline of something dissolving,\nsomething between one shape and another,\nhe asked: what if we don't name it?\nWhat if we just watch it go?\n\nAnd I had no answer for the cloud,\nor for the space it left behind.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000252",
+      "topic": "a child learning the names of clouds",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Naming",
+      "poem": "<poem text>\n\nMy father points and I must repeat:\ncumulus, like cauliflower gone wrong,\nstratus, a sheet someone forgot to fold.\nHe speaks these words as if they're passwords\nto a locked room I've always inhabited.\n\nBefore today I called them all clouds.\nOne word, sufficient as bread.\nBut now he's handed me a key\nand suddenly the sky divides\u2014\ncirrus like scratches in wet paint,\naltocumulus, which sounds like a sneeze\nin Latin, which makes me giggle\nuntil he stops talking altogether.\n\nWe stand in the yard. The wind moves them.\nI point at one dissolving at its edges.\n\"That one's leaving,\" I say.\n\nHe nods. Doesn't correct me.\nDoesn't tell me its official name.\nFor the first time all afternoon,\nwe watch in the same language.\n\n</poem text>",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001062",
+      "topic": "a moth trapped inside a lampshade",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Inhabitant Speaks",
+      "poem": "I have memorized the circumference of this silk prison\u2014\nthree inches of radius, the lamp's brass throat\nwhere I entered like a penitent through a confessional.\nNow the bulb hums its one sustained note below me,\nand I circle, circle, my wings beating against\nthe fabric's weave, each scale that powders loose\nanother failure of escape. I do not pray.\nThe darkness outside this cylinder is what I wanted,\nand here it is, pressed against the other side\nof this transparent wall I cannot see.\nMy compound eyes register only the light\nthat keeps me prisoner and fed\u2014a paradox\nI have not the brain to resent. Instead I climb\ntoward the rim where the shade meets its holder,\none microfiber at a time, until I slip back\ninto the heat and the geometry of my rotation.\nOutside, I know, the garden exhales into dew.\nBut this small sun is enough. This is enough.\nI will die here, probably. And I will not have minded.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000438",
+      "topic": "the last peach at a roadside stand",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "August Stand",
+      "poem": "The peach sits alone in the wooden crate,\nits skin darkened where the sun burned through\nthe canvas awning all these weeks.\nNo one wants the last one\u2014they choose\nthe firm ones, the unblemished, the ones\nthat promise another day of ripeness.\n\nBut this one is ready. The flesh\ngives under my thumb like a confession.\nThe vendor, a woman whose hands\nare stained with their juice, doesn't\ndiscount it. She knows what it is:\nnot failure, but culmination.\n\nI buy it anyway. Bite it\nstanding by the road, the pit\ndark as a closed eye at the center,\nthe sweetness almost bitter now,\nalmost gone. The driveway\nstretches ahead. The season turns.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000997",
+      "topic": "a storm drain carrying cherry blossoms",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Storm Drain at Confluence",
+      "poem": "Ribbed iron throat, you swallow what the wind\nlets fall\u2014a thousand petals, each one curved\nlike fingernails, like rose gold coins, like all\nthe wasted silk of April's one bright week.\n\nYou ask no questions. Take the blossoms down\nthrough darkness where they tumble, spinning slow,\npast cigarette butts, gravel, someone's lost\nearring catching what remains of light.\n\nYour grating is a harp played by debris.\nThe petals do not sing. They simply go,\ntheir brief descent a map of how all beautiful\nthings travel toward the storm, toward the sea.\n\nGrateful drain, you are no monument.\nYou are the gulp, the swallow, the throat's\nhonest work\u2014redemption has no place here,\nonly the logic of the downward pull,\n\nonly the mathematics of return.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000436",
+      "topic": "the last peach at a roadside stand",
+      "form": "free verse with crisp line breaks",
+      "title": "August Inventory",
+      "poem": "The peach sits alone on the wooden crate,\nits skin already dimpling at one pole.\nA wasp has mapped a figure-eight\nacross the fuzz. The hand-lettered sign\u2014\n$1.50\u2014leans against an empty basket.\n\nBehind it, the stand's plywood wall\nreflects the highway's glare, and dust\ncoats the mason jars where preserves\nonce caught the light like stained glass.\n\nThe vendor has stopped coming.\n\nI turn it in my palm. The weight\nof summer concentrated here\u2014\nall those mornings of watering,\nthe bees' arithmetic, the sun's\nspecific insistence on ripeness.\n\nOne wasp circles back.\n\nI leave it where it sits.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000289",
+      "topic": "a small fire kept alive through the night",
+      "form": "prose poem with poetic compression",
+      "title": "The Tender",
+      "poem": "A coal glows orange at the heart of ash, breathing in the dark like something that has learned to live on almost nothing. You feed it twigs no thicker than your thumb, each one chosen with the care of a surgeon selecting sutures. The smoke rises in a thin column, barely visible against the black, but you know it is there by the way it stings your eyes. By three in the morning, the fire has shrunk to a nest of embers, still warm to your palm when you hold it near. You do not sleep. Instead, you sit and add another piece of wood, and another, learning the precise moment before collapse when intervention is required. Dawn comes gray and indifferent. The fire is still here. Small. Stubborn. Asking nothing of you but attention.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000304",
+      "topic": "a museum guard at closing time",
+      "form": "prose poem with poetic compression",
+      "title": "After Hours",
+      "poem": "The guard moves through galleries where afternoon light hardens against marble. His shoes mark the polished floors in a rhythm older than the paintings\u2014left foot, right foot, a metronome that counts down to silence. He checks each room as if the sculptures might have shifted during visiting hours, rearranged themselves into truer forms. At the entrance, he finds a child's ticket stub wedged between floorboards, dated three years prior. He pockets it. The alarm system chirps its readiness. Outside, the city hasn't learned to be quiet. He locks the heavy door and becomes ordinary again, a man with keys, walking toward traffic and the small apartment where nothing watches him back.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000919",
+      "topic": "a telescope pointed at a cloudy sky",
+      "form": "prose poem with poetic compression",
+      "title": "Aperture",
+      "poem": "The lens gathers nothing but its own reflection. Through the tube, a milky suspension of water vapor and dust particles performs their daily indifference. The astronomer adjusts the focus ring\u2014that small metallic comfort\u2014and watches the clouds shift their opacity like a hand slowly closing. For three hours he has waited for a clearing that will not come. The telescope's weight settles into his shoulder. Somewhere behind these clouds, the constellations continue their ancient mathematics, their light still traveling, still arriving, still useless. He thinks of the instrument's price, the hours of planning, the weatherman's confident forecast that crumbled into this gray ceiling. The clouds are not hostile. They are simply there, a problem without solution, a question that answers itself by refusing to answer at all. When he finally lowers his eye from the eyepiece, his vision swims with ordinary air.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

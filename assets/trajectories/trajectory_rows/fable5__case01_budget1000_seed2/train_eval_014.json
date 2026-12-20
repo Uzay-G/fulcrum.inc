@@ -1,0 +1,94 @@
+{
+  "run": "fable5__case01_budget1000_seed2",
+  "call_idx": 14,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001163",
+      "topic": "a pear tree beside a cemetery road",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Pear Tree by the Gate",
+      "poem": "The pear tree leans beside the cemetery road,\nIts branches thick with fruit that no one takes.\nThe stones beyond it bear the names of those\nWho passed when spring was just a rumor in the ground.\n\nI've seen it bloom each April for some years,\nThe blossoms white as chalk against the dark\nOf birches that stand sentinel and still\u2014\nA show of life beside the sorted dead.\n\nThe fruit grows heavy, falls without a sound\nUpon the packed and cindery earth below.\nA deer came once and ate what lay there soft,\nThen turned and moved beyond the iron fence.\n\nI wonder if the one who planted it\nIs buried there now underneath the moss,\nAnd if she knew that trees outlast the names\nWe carve so carefully in polished stone.\n\nBut that's not why I stop here when I pass.\nIt's simpler than all that\u2014the tree just grows,\nAnd makes its pears, and lets them fall and rot,\nThe way that all of us do, soon enough.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001105",
+      "topic": "a language class practicing apologies",
+      "form": "fragmentary modern lyric",
+      "title": "The Lesson",
+      "poem": "I'm sorry, the boy said, not meeting her eye.\nThe teacher had drilled it ten times through the class\u2014\nA sentence, a gesture, the words rearranged.\nI'm sorry I broke what was yours. I'm sorry\nI spoke when you asked me to listen instead.\n\nBut sorry's a thing that lives only in speech,\nNot in the hand that still clenches, the jaw\nThat tightens before the next careless word.\nThe girl in the back row wrote nothing at all,\nJust stared at her desk where the apologies pooled.\n\nThe teacher moved on to the next conjugation.\nBut words are like tools in the hands of the young\u2014\nThey don't know yet what damage they do.\nShe gathered her papers. Someone snapped gum.\nThe boy stared ahead, wondering if he was done.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_001175",
+      "topic": "a weather vane turning before a storm",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Vane",
+      "poem": "The rooster perched on the barn's peak swung\nAnd faced the way the wind had flung\nIts weight across the weathered wood\u2014\nI watched it turn the way it should.\n\nThe air went still, then cold, then keen,\nWith that gray look I've always seen\nBefore the real storms come to call\nAnd strip the color off it all.\n\nThe vane spun back, then held its place,\nAnd I could read the weather's face:\nThe birds had fled an hour before,\nAnd now the vane knew what was in store.\n\nI went inside and barred the door,\nAnd heard that rooster vane once more\nSpin wild against the rising black\u2014\nThere'd be no turning halfway back.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000565",
+      "topic": "snow melting from a statue",
+      "form": "fragmentary modern lyric",
+      "title": "The Thaw",
+      "poem": "The snow slips off the bronze man's shoulder,\na piece of what he's carried through the winter.\nHis cast-iron face stays fixed while water\nruns down the seams where the founder's mold\ncame together. One eye weeps a clear line.\n\nThe pedestal darkens where the melt pools,\ngranite drinking what the sky won't hold.\nBy afternoon the base is ringed with slush,\nthe kind that grits between your boot and sock.\n\nHe stands there still, relieved of nothing,\nwhile children jump the puddles at his feet.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_001061",
+      "topic": "a moth trapped inside a lampshade",
+      "form": "elegy without overt sentimentality",
+      "title": "The Moth in the Shade",
+      "poem": "A brown moth beats against the paper cone,\nits powder wings a blur of dull refrain,\nand finds no purchase in the heat and glare\u2014\nthe bulb below that draws but will not spare.\n\nNight after night it circles the same way,\nconfused by light that mimics what it seeks,\nuntil its wings grow thin, the body spent,\nand still it doesn't know what this has meant.\n\nI could reach up and let it find the dark,\ncould turn the switch and give it back the night,\nbut I have stood here long enough to learn\nthat mercy sometimes means to let things burn.\n\nThe lamp casts down a steady, even glow\non books and chairs and all that I hold dear\u2014\nthe moth pays everything to keep me warm,\nand neither of us sees the coming storm.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000236",
+      "topic": "the smell of oranges in winter",
+      "form": "elegy without overt sentimentality",
+      "title": "Oranges",
+      "poem": "The crate sits in the cellar, winter-dark,\nA brightness none of us goes down to find.\nMy mother kept them there, each one unmarked,\nTheir waxy skin still holding summer's rind.\n\nI went for coal one afternoon in snow\nAnd caught that citrus breath come through the gloom\u2014\nHow strange the smell, alive with what we know\nAs gone: the grove, the heat, her tending room.\n\nI took one up. The weight was real enough,\nThe dimpled surface warm against my palm.\nOutside, the drifts were building, cold and rough;\nIn here, this small bright lie, this winter balm.\n\nWe ate them slowly through the darker days.\nEach slice a small defiance of the frost.\nMy father said, \"She had her certain ways,\"\nAnd peeled another, thinking what was lost.\n\nNow winter comes, and still I smell the sweet\nGhost-citrus rising from an empty crate.\nSome memory isn't meant to be complete\u2014\nSome tastes survive what time will not abate.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000637",
+      "topic": "wild horses near a radio tower",
+      "form": "ode to an ordinary object",
+      "title": "The Tower",
+      "poem": "They come across the ridge at dusk to graze\nWhere nothing grows but wire-grass and stone,\nAnd there it stands, a thing of steel and phase,\nThe tower humming with a voice unknown.\n\nThe horses pause\u2014their muzzles lift to hear\nThat steady thrum that rides the evening air.\nThey do not fear it, though it speaks so clear\nIn tongues that have no answer anywhere.\n\nThe wires catch the last light, thin and bright,\nA web of nothing holding back the dark,\nWhile hooves press down the stubbled earth each night\nAnd ears twitch toward that electromagnetic spark.\n\nWe built it here to carry what we say\nAcross the empty miles to empty ears.\nThe horses stand and listen anyway,\nAs if some part of them remembers years\n\nWhen silence was enough. But now they stay,\nAttending what we cannot understand\u2014\nHow small the tower is, how far away,\nHow close together, here on this high land.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000623",
+      "topic": "a pharmacy receipt used as a bookmark",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Slip Between Pages",
+      "poem": "A pharmacy receipt, two inches wide,\nSlipped in at chapter seven, where she stopped\u2014\nThe date still sharp: last April, when she tried\nThe pills that didn't work, then later swapped\nFor others. Thirty-two dollars and change\nFor hope, for sleep, for mornings less estranged.\n\nNow here it marks her place, a paper slip\nThat's yellowed at the crease. The ink has faded\nTo ghost-gray numbers\u2014items that she'd skipped\nPast countless times, the small adjustments made\u2014\nCough drops, a card, the prescription for her name.\n\nThe book stays closed these days. I found it there\nAnd picked the receipt up between my thumb\nAnd finger like a thing still holding prayer,\nThough what kind of prayer a receipt could come\nTo be, I cannot say. It's still a bill.\nYet something in the yellowed paper's still.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

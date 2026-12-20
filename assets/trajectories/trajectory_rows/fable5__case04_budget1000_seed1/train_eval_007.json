@@ -1,0 +1,116 @@
+{
+  "run": "fable5__case04_budget1000_seed1",
+  "call_idx": 7,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000398",
+      "topic": "a radio playing in another apartment",
+      "form": "meditative poem with a turn near the end",
+      "title": "Through the Wall",
+      "poem": "The radio next door plays something from the '80s,\na woman's voice I don't recognize, synth-heavy,\nthe kind of song that must have meant something\nto someone once. I'm making coffee at 6 a.m.,\nlistening to it bleed through the shared wall\nlike blood through gauze. The volume never changes.\nEvery morning, the same station, same hour.\n\nI've stopped wondering if he knows I hear it.\nLast month his wife stopped coming home on weekends.\nThe song ends. A DJ's voice, bright and false.\nThen another song, then talk radio, then the news.\n\nThe coffee's ready. I pour it into the mug she gave him\u2014\nI saw it once, navy blue, a logo from some place\nthey must have visited together. It sits in his sink\nthrough the wall, unwashed for days at a time.\n\nThe radio keeps playing. He hasn't turned it off\nsince she left. Not once. Not even at night.\nI know this because I lie awake listening for the click,\nfor the silence that would mean he's sleeping,\nthat he's stopped waiting for her to walk in\nand turn it down herself, the way she used to do,\nher hand on the dial like a small correction.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000969",
+      "topic": "a supermarket aisle during a blackout",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The Freezer Section at 11:47 PM",
+      "poem": "The lights went out in aisle seven where Marcus\nwas pricing yogurt, and the hum stopped\u2014\nthat refrigerant sigh we'd forgotten we were hearing.\nHe stood in the dark between the dairy cases,\nphone-light trembling on his wedding band,\nloose now, spinning if he turned his wrist just so.\n\nSomeone's child asked if the ice cream knew.\nThe freezer door hung open, breath visible,\nand the manager said we had four hours, maybe five,\nbefore the cost became a problem.\nMarcus thought of Linda, how she'd stopped\nbuying the expensive butter, how she'd started\npricing things the way he used to price her\u2014\nchecking expiration dates, looking for the deal.\n\nHe held the yogurt container to the phone-light:\nstrawberry, her favorite, purchased Tuesday.\nThe backup generator coughed and didn't catch.\nIn the dark, the cold was leaving.\n\nHe set it back on the shelf, turned away,\nand walked toward the loading dock where,\nin the actual night, the trucks weren't coming.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000017",
+      "topic": "a childhood kitchen remembered years later",
+      "form": "short lyric poem",
+      "title": "The Linoleum at 47 Millbrook",
+      "poem": "The pattern wore through first at the sink\u2014\nyellow flowers fading to cream where Mom\nstood mornings with her coffee, the mug\nchipped at the rim, lipstick stain darkening\nthe crack. The refrigerator hummed its one note.\nI remember the cold radiating when she opened it,\nthe butter dish sweating, the milk in a glass bottle\nwith cardboard stopper. Tuesday afternoons\nshe'd peel carrots over the trash, the orange curls\nfalling like hair. By the time I was sixteen\nshe'd stopped cooking altogether. The stove\ncollected mail. The fruit bowl held only\nthe ceramic fruit, dusty, permanent.\nI moved to Portland, then Boston.\nWhen she died, my brother found\nthe linoleum still there, worn through\nto gray plywood where she'd stood,\nas if her weight had finally gone\nthe long way through, all the way down.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000560",
+      "topic": "snow melting from a statue",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Bronze Thaw",
+      "poem": "The general's sword collects the melt,\na drip on Fulton Street at noon.\nMarcus stopped visiting in March\u2014\nthat was three years ago. His mother\nstill leaves flowers by the plinth,\nthough the florist on Amsterdam\nraised prices. Ten dollars now\nfor grocery-store tulips, stems\nwrapped in wet newspaper.\n\nThe snow slides from the bronze shoulders\nin sheets. Water finds the seams\nwhere the founder's name is carved,\nwhere pigeons have whitewashed\nthe dates. She sits on the bench\nthey used to share, watching\nthe statue weep into the base,\nthe iron discoloring under\nthe April sun. A jogger passes.\nShe doesn't look up.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000718",
+      "topic": "a vending machine glowing in a motel hallway",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter from the Red Roof Inn, Route 9",
+      "poem": "Dear Marcus,\n\nI'm writing from the hallway outside room 237.\nIt's 2 a.m. and the vending machine hums its blue note\u2014\nFrito-Lay and Coca-Cola behind scratched plastic,\nprices in increments of seventy-five cents.\nYour sister called; she said you won't take calls anymore.\n\nThe fluorescent strips flicker like they're deciding\nwhether to stay lit. A woman in a velour tracksuit\npunches C-7 twice. Nothing falls. She punches again.\nI think of your hands\u2014how you'd tap the glass\nthe same way, patient, believing the machine\nwould eventually give what it promised.\n\nThe unit next door has its television on.\nSome late movie I don't recognize. Laughter\nfrom a studio audience, canned and wrong\nfor 2 a.m. I bought two bags of Cheetos\nI don't want, just to hear the mechanism turn,\nthat brief mechanical mercy.\n\nYour mother says the apartment is exactly as you left it.\nDishes in the sink. Your reading glasses on the nightstand.\n\nThe machine's light catches my face in the glass\u2014\nI look like someone who has been driving for hours.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_001150",
+      "topic": "a piano lesson heard through an apartment wall",
+      "form": "fragmentary modern lyric",
+      "title": "Through the Wall",
+      "poem": "the metronome's tick\na second pulse in my kitchen.\n\nscales. C major. her fingers\nmissing the F-sharp again\u2014\nMrs. Chen counting: one, two, three\u2014\n\nmy coffee goes cold.\n\nthe girl (Sarah? Seven?) plays\nthe same eight bars\nseventeen times.\n\nI know because I've stopped\npretending to read.\n\nMrs. Chen's voice thins.\n\"Once more.\"\n\noutside, March rain\non the fire escape.\n\nthe child's hands come down\nwrong again.\n\nwrong.\n\nand I think of the apartment\nbefore\u2014when it was full.\nwhen there was another metronome,\nanother teacher, another small body\nthat learned\n\nby repetition, by patience,\nby someone believing\nthe thing could be mastered.\n\nthe girl finally holds it.\nholds it.\n\nthe rain sounds like applause.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_001086",
+      "topic": "a wedding ring found in a swimming pool filter",
+      "form": "imagist poem focused on concrete details",
+      "title": "Gold in the Trap",
+      "poem": "The filter's mesh holds it\u2014\n14-karat, size 6,\nclouded with algae.\n\nTwo initials inside,\nworn nearly smooth:\nM.E. to R.S., 1987.\n\nChlorine has left\na pale band on the rim\nwhere skin pressed it daily.\n\nThe maintenance man\nturns it in his palm.\nHis daughter is getting married in June.\n\nHe does not call the number\nprinted on the pool permit.\nInstead, he drives to the pawn shop on Route 9,\n\nwhere the jeweler squints through his loupe\nand names a price\nthat will cover three months of her dress fittings.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_001047",
+      "topic": "a crane lifting glass above the city",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Operator",
+      "poem": "I've held the same coffee cup since Tuesday\u2014\nStyrofoam gone cold and filmed with skin\u2014\nbecause my hands won't leave the controls.\nForty-three stories up, the cable hums its frequency,\nand I'm lowering a sheet of tempered glass\nthe size of Derek's old bedroom down into the lobby\nwhere his mother won't visit anymore. Won't see\nthe building finished. The contractors called yesterday\nasking when I'd seen her last. I said nothing.\nThe glass catches sun like a caught breath,\nand I think about how Derek used to watch me\nfrom the observation deck of the Chrysler Building\u2014\nhe was seven, my boy, before the custody papers\nmade him someone else's. This pane costs forty grand.\nI'm placing it gentle as anything I've ever touched,\nlowering it into the welcoming frame,\nand nobody down there knows I'm crying.\nThe cable goes slack. I release the hook.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_001106",
+      "topic": "a language class practicing apologies",
+      "form": "elegy without overt sentimentality",
+      "title": "Conjugating Absence",
+      "poem": "The students repeat after Se\u00f1ora Chen:\n*Lo siento. I am sorry.*\nPronunciation guides their mouths toward shapes\nthey've never needed before. In the back,\nMarcus traces the desk's edge with one finger,\nthe way his father traced his shoulder\nthree years running, before the silence\nbecame its own conjugation.\n\nSe\u00f1ora Chen writes on the board:\n*Perd\u00f3n por llegar tarde.*\nForgive me for arriving late.\nShe doesn't look at the empty chair\u2014\nthe one where David sat until February,\nuntil his mother's lawyer sent the note.\nThe students don't know about David.\nThey're fifteen. They think apologies\nare vocabulary, tenses to master and move past.\n\n*Deber\u00eda haber...*\nI should have.\nThis tense breaks something open.\nA girl in the front row blinks hard.\nThe boy next to her stares at his workbook,\njaw tight. They are practicing the grammar\nof all the things that can't be unsaid,\nthe conditional perfect tense that lives\nin the space between intention and ruin.\n\nSe\u00f1ora Chen closes her eyes\nfor just a moment\u2014three seconds, maybe four\u2014\nthen opens them and points to the next line:\n*Tienes raz\u00f3n.*\nYou are right.\n\nThe words fill the room like water.\nNo one speaks them aloud.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000503",
+      "topic": "a notebook left on a bus",
+      "form": "meditative poem with a turn near the end",
+      "title": "The 6:47 to Ashland",
+      "poem": "A Moleskine, black, its pages dog-eared\nwhere someone pressed a thumb,\nleft on the vinyl seat still warm.\nInside: grocery lists in blue ballpoint\u2014\nmilk, eggs, the word \"counselor\" circled twice.\nA phone number scratched out, then written again.\nSketches of a child's face, same angle,\nobsessive as a prayer.\nThe date on the first page: March 2019.\n\nI should have left it. Should have stepped off\nat my stop and let the next rider find it,\nor the driver at the end of the line, already\ngathering forgotten phones, a child's inhaler,\nthe small ruptures of other people's days.\n\nBut I opened it. Saw the last entry\u2014\nno date, just: *He asked for his mother.\nI couldn't say no.*\n\nThe handwriting collapsed there, letters\ntilting like someone had stopped mid-word.\nBelow it, a pressed flower, papery,\nits color gone to the color of old teeth.\n\nI got off at Ashland. Stood on the platform\nas the bus pulled away, the notebook\nstill in my coat pocket, warming.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

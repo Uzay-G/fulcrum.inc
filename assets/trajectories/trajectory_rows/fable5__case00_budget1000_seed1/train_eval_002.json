@@ -1,0 +1,94 @@
+{
+  "run": "fable5__case00_budget1000_seed1",
+  "call_idx": 2,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000953",
+      "topic": "a piano left in an abandoned house",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Ivories",
+      "poem": "The keys have yellowed like a smoker's teeth,\neach one slightly askew as if the piano\nhad been caught mid-yawn. Dust has collected\nin the hammers' chambers\u2014I can see it\nwhen I lift the lid: a gray felt coating\neverything that ever struck a string.\n\nOutside, the window frame has rotted to pulp.\nA cardinal lands on the sill, examines\nthe glass, finds nothing there and leaves.\n\nI press middle C. Nothing.\nI press it again. The string is slack,\na drawstring on a jacket no one wears.\n\nBut here's the thing about sound:\nit lives in the wood longer than we do.\nI feel it in my fingertips\u2014not vibration,\nbut the shape of a note the piano still remembers,\nthe way a mother's hand remembers\nthe weight of a child she hasn't held in years.\n\nMy daughter learned her scales on an instrument\nthat worked. Three lessons. Quit.\n\nI sit on the bench, which holds me\nexactly as it held someone else\nin another century of mornings,\nand play the air above the keys\u2014\n\nmy fingers moving through their silent\nancient choreography, writing nothing,\nerasing nothing, touching everything.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000429",
+      "topic": "a field where a house used to stand",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Foundation",
+      "poem": "The timothy grass has learned to grow through concrete,\neach blade a thin green insistence where the kitchen was.\nA corner of linoleum still catches light\u2014\nthat particular institutional blue\nmy mother chose in 1987.\n\nThe chimney brick stacked itself into absence.\nAnts now build their geometries in the space\nwhere the staircase held my father's weight,\neach step a small percussion I can still hear\nif I stand here long enough.\n\nNothing is haunted here.\nThe field simply continues its old work,\nroot and beetle, rain working the soil loose,\nwhile somewhere a realtor's sign has gone to rust\nin a county office nobody checks.\n\nI found a drawer pull yesterday, brass,\nheavy as a small animal in my palm.\nIt opened onto nothing.\nNow the voles have it, or the soil,\nor it's become something else entirely\u2014\n\na button on a coat the earth is slowly buttoning.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000905",
+      "topic": "a motel swimming pool in winter",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Drained Pool",
+      "poem": "The concrete basin holds November rain,\na gray eye staring at the shut motel.\nOne kick-board floats\u2014neon orange,\na child's toy nobody came back for\u2014\nbumping the deep end's black shadow.\n\nThe filter house door hangs open.\nInside, the pump sits mute as a compass\nthat's forgotten which way north goes.\nLeaves have collected in the shallow steps,\ntheir edges curled like old love letters.\n\nA heron lands on the chain-link fence.\nIt doesn't look for fish.\nIt stands there, one leg folded,\nwatching the water hold the sky\nand refuse to let go.\n\nBy spring, someone will drain it completely.\nThe bones of the basin will show\u2014\nthose dark stains that never quite wash clean,\nthe cracks where the concrete dreamed\nof becoming something less permanent.\n\nFor now, the heron shifts its weight.\nThe kickboard drifts.\nThe motel office keeps its vacancy sign dark.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000060",
+      "topic": "the first snow in a noisy city",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "November Thaw",
+      "poem": "The snow came down on the FDR Drive\nwhile a jackhammer cracked the sidewalk open.\nA woman stood at the crosswalk\nwatching flakes dissolve on her black glove,\neach one a tiny argument she couldn't win.\n\nThe city didn't pause. It never does.\nSirens wove through the white like red thread,\nand someone's shopping cart clattered\nacross the intersection, carrying\nnothing but the sound of its own wheels.\n\nBy noon the snow had turned to slush,\nthat particular gray of old money,\npooling in the gutter where\na pigeon pecked at a pretzel crust,\nunbothered, ancient, free.\n\nShe walked home without looking up,\nlet the wet soak through her boots,\nfelt the cold begin its small work\ninside her coat, and thought\u2014\nthe city was whiter when it was quiet,\nbut she had never heard that kind of quiet.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000755",
+      "topic": "a tailor measuring a wedding suit",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Inseam",
+      "poem": "The tailor kneels, chalk dust rising\nlike flour from a sifter. His fingers\npinch the fabric at the groom's ankle,\nhis mouth already working the measurement\u2014\nthirty-two and a quarter\u2014\nbefore the pencil touches paper.\n\nThe groom stands on the platform,\nstaring at his own reflection,\na stranger in wool and silk.\nThe tailor circles him slowly,\ntugging here, pinning there,\nhis knees cracking with each adjustment.\n\nThis man has measured three hundred weddings.\nHe knows the hesitation in a shoulder,\nthe way grief still lives in a collarbone.\nHe finds the seam where the body\nstops pretending and begins to believe.\n\nWhen he marks the hem, his hands\nare steady as a doctor's.\nHe does not tell the groom\nthat the suit will hold him together\nonly as long as he is willing to stand still.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000111",
+      "topic": "rain on a hospital window",
+      "form": "imagist poem focused on concrete details",
+      "title": "Percussion",
+      "poem": "Rain beads on the fourth-floor window,\neach drop a small fist\ntapping morse code against the pane.\n\nBehind the glass, a woman's breath\nfogs the corner where her forehead rests.\nThe droplets slide sideways,\nfinding the grooves in the frame,\npooling where the sealant has cracked.\n\nA nurse passes. Her shoes squeak.\nThe rain accelerates\u2014\nno longer tapping but swarming,\na thousand silver insects\nclimbing down the exterior wall.\n\nThen the clouds break open.\nWater sheathes the window.\nFor one moment, the city beyond\nbecomes only texture, only sound,\nand the woman inside stops listening\nto the monitors' fractured language,\nstops watching her own reflection\nfracture and reassemble in the streaming glass.\n\nThe water finds the building's seams,\ndrains toward the gutters,\ntoward the storm drains below,\ntoward the dark where nothing waits.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000647",
+      "topic": "a choir practicing in an empty school",
+      "form": "short lyric poem",
+      "title": "The Choir Room at 4 PM",
+      "poem": "The fluorescent panels hum their single note\nwhile twenty-three mouths open on the word *light*\u2014\nnot singing it, but shaping it,\ntheir tongues pressed to the roof like a key\nthat won't turn. Mrs. Chen marks time\nwith one finger, the other hand cupped\nas if catching something falling through air.\n\nThe radiator clanks. A locker slams\nthree hallways over, metal on metal,\nand their sound fractures\u2014\nsopranos breaking like cheap chocolate,\naltos dropping into the gap between\nwhat they meant and what came out.\n\nShe stops them. Points to the second-year girl\nwhose mouth is opening a half-beat late,\nwhose eyes track something on the scuffed floor.\n\nWhen they begin again, the girl watches\nthe painted clock with its broken minute hand\nstuck at 7, watches it and sings anyway,\nand something in the room shifts\u2014\nnot better, not worse, but necessary,\nlike a door closing from the inside.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000617",
+      "topic": "a pharmacy receipt used as a bookmark",
+      "form": "short lyric poem",
+      "title": "Prescription",
+      "poem": "The receipt's thermal paper already\ncurling at its edges, those wavy\nmargins like something heated\nfrom underneath, holds the place\nbetween pages of a novel about grief\u2014\nhow fitting, I think, not thinking\nabout the ibuprofen, the antacid,\nthe little tube of hydrocortisone\nstill in a white bag on the counter.\n\nThe price blurs where my thumb\nhas worn the ink. $47.32. A date\nfrom three weeks ago when the pharmacy\nwas playing that song again, the one\nthat makes you want to leave your life\nand move to a small apartment\noverlooking something blue.\n\nThen I open the book and remember:\nthe receipt isn't holding my place,\nit's holding nothing. I've moved on\nwithout noticing, chapters gone,\ncharacters resolved or dead,\nand the paper bookmark has simply\ntraveled with me like a passenger\nwho forgot to get off at their stop.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

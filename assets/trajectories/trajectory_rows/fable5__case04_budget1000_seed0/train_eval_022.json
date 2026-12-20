@@ -1,0 +1,226 @@
+{
+  "run": "fable5__case04_budget1000_seed0",
+  "call_idx": 22,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000675",
+      "topic": "a city bus crossing a bridge at sunrise",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "Route 47, October",
+      "poem": "Dear Marcus,\n\nI'm on the 47 again, the one you drove before the layoffs,\nwatching the bridge cables stripe gold across the windshield\u2014\nthat sick-sweet diesel smell you hated, still here.\nThe driver's new, doesn't know to downshift smooth at the span,\nand a woman's coffee tilts in her lap, dark bloom\nspreading across her scrubs. Nobody helps her.\nYou would have. You used to wait while that kid\nwith the service dog found his seat, patient as stones.\nI remember your hands on the wheel, how they trembled\nthat morning you told me about your daughter\u2014\nhow you hadn't seen her since she was four, how your ex\nmoved to Portland and wouldn't answer the phone anymore.\nYou said it while turning into the climb, your jaw set,\nand I said nothing because what was there,\nreally, to say to a man driving the same route\nin the same blue uniform, day after day,\nwatching the sunrise break on water he'd never stop for,\nthat he'd never have time to really see.\nThe bridge is bright now. The woman gives up on her shirt,\njust stares ahead like the rest of us,\nlike we're all going somewhere that matters.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_000886",
+      "topic": "a beekeeper removing a hive from a church wall",
+      "form": "free verse with crisp line breaks",
+      "title": "The Rector's Request",
+      "poem": "Dear Father Mallory,\n\nI'm suited in canvas and mesh again\u2014\nthe veil cinched at my throat like a rosary\u2014\nstanding on the scaffolding outside St. Catherine's\nwhere the bees have built their hexagons\ninto the mortar you spent forty years pointing.\nYou'd have hated this, the smoke, the theft.\nI remember you in the sacristy, hands trembling\nas you showed me the wafer, how it dissolves\non the tongue without chewing. You couldn't bear\nto swallow anything whole. I use the smoker now\nthe way you used incense\u2014to make them docile,\nconfused about what they're fleeing. The queen\nmoves like a thought you can't quite catch,\nand I realize you chose this parish for the bees,\ndidn't you? Not the architecture. Not the God.\nYou wanted them working the wall\nyear after year, their gold stored where light\ncouldn't reach it, couldn't cheapen it to sentiment.\nI'm brushing them into the box with a paintbrush\u2014\nthe soft animal bristles, the ones you used\nto clean the altar steps on your knees.\nI found them in the vestry drawer.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_000272",
+      "topic": "a river under an abandoned bridge",
+      "form": "short lyric poem",
+      "title": "Letter to the Hydrologist Who Left",
+      "poem": "Dear Marcus,\n\nThe Kennebec still moves under Route 9\u2014you'd recognize\nthe particular slur of it, that stuttering where the pilings\ngrip. I stood there yesterday watching water\nthe color of weak tea, thinking how you'd crouch\nwith your meter, boots planted in the shallows,\ncalling back coordinates like a man in love.\n\nThe old bridge's concrete is going. Rebar bleeds\nrust into the current. You always said\nthe river reads itself in suspended solids,\nin the grammar of dissolved oxygen\u2014\nhow it tells you everything if you learn to listen.\n\nI've forgotten the formulae. The bridge is closed now,\nposted with warnings in three languages,\nand the water runs underneath it anyway,\nindifferent, exactly as it did when we were there\nmeasuring how much had changed since you last looked,\nhow much more would change before you turned around.\n\nI never asked why you went back to your wife's city.\nI'm asking now. The river doesn't answer.\nIt just keeps moving at 2.3 meters per second,\ncarrying things no one will weigh or record.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_000061",
+      "topic": "a lighthouse during a power outage",
+      "form": "free verse with crisp line breaks",
+      "title": "The Keeper's Letter",
+      "poem": "Dear Marcus,\n\nthe beam went out at 3:47 AM\u2014I know\nbecause I checked the clock before the dark\nswallowed it. Thirty years you manned this gallery\nof glass and I never once saw you afraid.\nNow the supply boat won't come until Thursday\nand the fog horn's battery is half-spent.\nI climbed to the lamp room with a flashlight,\nfound the Fresnel lens still turning, useless,\na great eye blinking nothing into nothing.\nThe generator manual is water-stained, margin-notes\nin your careful script\u2014*check fuel line first, always first*\u2014\nbut your hands aren't here to show me which bolt.\nOutside, the shipping lane churns blind.\nI thought knowing the darkness would be easier\nthan knowing I kept your coffee mug for three years\nafter you transferred to the mainland station,\nnever once poured anything into it.\nThe fog is thickening. I've lit the kerosene lamp\nmy grandmother used, set it in the lamp room window\u2014\nsmall, orange, exactly what it is.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000576",
+      "topic": "a bicycle chained to a tree for years",
+      "form": "imagist poem focused on concrete details",
+      "title": "The Spoke Speaks",
+      "poem": "Dear Marcus,\n\nThe chain has married the tree. Rust flowers\nin the joints where you last locked it\u2014\nSeptember, that particular gray light\nyou always said made you want to sleep for weeks.\n\nThe frame's blue has faded to the color\nof old denim left on a radiator.\nA spoke is missing. Two are bent\nlike fingers that won't straighten.\n\nThe seat, split leather, holds rainwater.\nA label peels from the down tube\u2014\nsome energy drink you loved,\nthe brand discontinued years ago.\n\nI pass it on the path to the mailboxes.\nToday I touched the handlebars.\nThey're still warm from sun.\n\nYou left for Portland and didn't come back\nfor the bike, and I see now I kept\nwaiting for you to return in clothes\nthat smelled of gas stations and highways.\n\nThe tree has grown around the chain links.\nWhat I mean is: I never once cut you free.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_000274",
+      "topic": "a river under an abandoned bridge",
+      "form": "prose poem with poetic compression",
+      "title": "Letter to My Brother Who Took the Settlement and Left",
+      "poem": "Dear Marcus, the Cuyahoga still moves backward sometimes when the refineries pump\u2014you'd remember that, how Dad showed us the slick surface like a wrong reflection. I'm standing under the 9th Street bridge now, the one where you carved our initials into the steel support in '94, and I can't find them anymore, either the paint's covered it or rust has. The water below holds a shopping cart, three tires, a child's plastic chair turned upside down like it's praying. You always said rivers were just time moving sideways, and I thought that was something you read, but maybe you invented it. I've started noticing how the bridge's shadow falls across the current at exactly 4 p.m., how the water doesn't fight it but darkens into acceptance. The engineer's report says the bridge is sound for another seven years, which means I should stop coming here, should stop checking the abutment where you left that note I never opened, which I finally buried last month in the backyard under the serviceberry tree. I realize now you were asking permission, and I was keeping you there by not reading it.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000157",
+      "topic": "two strangers sharing an umbrella",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Black Umbrella",
+      "poem": "Dear Mrs. Chen,\n\nwho left your umbrella on the 6 train in 1987\nand never came back for it\u2014I found it\nwedged behind a radiator in the lost-and-found,\nits wooden handle worn smooth as river stone,\nthe canopy still taut, still faithful.\n\nToday a man with wet shoes and I\nstood under it at the corner of Atlantic and Flatbush,\nrain drumming its aluminum ribs,\nour shoulders nearly touching, his briefcase\npressing against my hip. For three minutes\nwe were the same temperature.\n\nHe smelled like wet wool and diesel fuel.\nI thought of you leaving it behind\u2014\nwhether by accident or because you needed\nto travel lighter, to move faster through the city,\nto let something go that had sheltered you\nthrough how many commutes, how many\nsmall negotiations with strangers\nin the narrow geometry of shared cover.\n\nThe umbrella's canopy is splitting now\nalong one seam. We both pretended not to notice\nthe water finding its way through.\nHe got off at the next stop.\n\nI've kept it anyway,\nthis object that held your absence\nbefore it held us.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_000135",
+      "topic": "a farmer listening to distant thunder",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "Storm Coming In",
+      "poem": "Dear Marcus,\n\nThe radar on my phone says thirty miles\nbut I can hear it already\u2014that low growl\nlike diesel engines idling at the co-op,\nthe way you'd rev the pickup just to feel\nthe engine shake your teeth. I'm standing here\nat fence-line, watching the northwest darken,\nand I remember you at nineteen, saying\nyou could taste lightning on your tongue,\nmetallic, like when you bit the penny.\nI told you that was stupid. You just grinned.\n\nThe soybeans are at that tender stage\nwhere hail becomes a word that costs you sleep,\nand I should head inside, should move the tarp,\nshould do the things a man alone should do.\nInstead I'm counting seconds between flash\u2014\nwell, I can't see the flash yet, just the sound\ntraveling toward me like a debtor's knock,\nand I'm thinking how you left for Phoenix,\nhow you stopped calling after the third month.\nThe wind just shifted. It's bringing the smell.\n\nI never told you I was proud of you\nfor leaving. That might be the thing that killed us.\n\nThe lightning will arrive in seven minutes.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_000626",
+      "topic": "a pharmacy receipt used as a bookmark",
+      "form": "elegy without overt sentimentality",
+      "title": "The Bookmark",
+      "poem": "Dear Marcus,\n\nI found it wedged in your copy of *The Savage Detectives*\u2014\nthat CVS receipt from March, the one where you'd circled\nthe blood pressure cuff in blue pen, the date you were supposed\nto call the cardiologist. The spine had creased it perfectly\nat page 847, which means you stopped there, which means\nI know exactly where you'd gotten tired. I use it now,\nmy thumb finding that familiar fold each time I open\na book\u2014and here's the thing I couldn't say at the service:\nI prefer it to any ribbon. The thermal paper's fading\nbut I can still make out *FLUTICASONE, GENERIC,* still see\nthe handwritten total in that scratch of pharmacy script.\nYou never picked it up. I drive past that store sometimes\nand remember you wouldn't go inside without me, how you'd wait\nin the car with the radio on, one finger tapping the wheel.\nThe receipt's become so thin it's almost transparent now,\na wafer you could almost read through to the next page,\nthe next sentence, the next life where you actually finished\nthat book.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_000019",
+      "topic": "a childhood kitchen remembered years later",
+      "form": "prose poem with poetic compression",
+      "title": "The Linoleum Witness",
+      "poem": "Dear Marcus, you were always in that kitchen before dawn, your coffee mug\u2014the one with the blue stripe chipped at the rim\u2014sweating condensation onto the yellow linoleum while you read the racing forms folded to quarters. I am there again now, not in the actual room (they tore it down in '98 for the strip mall) but in the exact angle of light through the window above the sink, that particular slant that made the grease stains on the stove look almost intentional, almost beautiful. The refrigerator hummed its one note, the one you said drove you mad, though you never moved it. I remember you teaching me to crack eggs with one hand, your palm pressing mine into the shell until the yolk spilled exactly where we wanted it, and I realize only now\u2014thirty years later, in someone else's kitchen, holding an egg I cannot crack cleanly\u2014that you were not teaching me how to do it. You were teaching me how to hold something without letting it shatter in your grip. The linoleum is gone, the house is gone, and I never did ask why you woke up at four, why you sat alone with those horses nobody could predict, why that broken mug was the only thing you took when you left. I have been cracking eggs badly my whole life.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_000305",
+      "topic": "a museum guard at closing time",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Last Room",
+      "poem": "Dear Marcus,\n\nI lock the Vermeer at six-fifteen,\nthe one you said made you believe\nin light as a material, something\nyou could almost touch. Tonight\nthe gallery empties like a held breath.\nI count the velvet ropes, check\nthe baseboards for dropped coins,\nyour voice still sharp in my ear:\n*People come here to remember\nthey're capable of seeing.*\n\nThe guard before me left a coffee\ncooling on the marble bench.\nI drink it standing in the Dutch room,\nwatching the painted woman tilt\nher head toward a window we'll never see through.\nYou would have stayed until closing,\nwould have made me stay.\n\nInstead I switch the lights in sequence\u2014\nwest wing, east, the sculpture court\u2014\neach darkness a small relief,\nand I know now that I let you go\nbecause you loved this place\nmore than you loved leaving it.\n\nThe last switch kills the Vermeer.\nMy reflection blooms in the black glass,\na man in a navy polyester shirt\nholding a ring of keys.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_000777",
+      "topic": "a ferry horn in dense fog",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Captain's Daughter Waits in the Pilothouse",
+      "poem": "Dear Dad,\n\nThe horn again\u2014that low groan the Edmonds makes\nwhen she can't see her own bow. I'm standing where\nyou stood for thirty years, my hand on the telegraph,\nand the fog is thick as wet wool, the kind that smells\nlike diesel and the Sound's cold breath. The radar's green,\nbut you never trusted instruments past midnight.\nYou said the horn was listening, that it heard\nthe rocks before they heard us. I'm not sure\nwhat I hear anymore. Last Tuesday, Mrs. Chen came down\nasking why we were delayed\u2014she's been riding this boat\nto her sister's place for forty-three years, she said,\nand the fog never bothered her before. I didn't tell her\nI'd miscalculated the tide. I didn't tell her\nI'm still learning which sounds mean we're safe.\nThe horn sounds again. The wheelhouse shakes.\nSomewhere out there, a buoy answers back,\nand I press the throttle forward, slow and sure,\nthe way you showed me once when you thought\nI was finally ready. I wasn't. I'm still not.\nBut the fog lifts a little\u2014just enough to see the lights\nof Edmonds pier bleeding gold through the gray.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_000345",
+      "topic": "a grandmother's sewing drawer",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Drawer She Left Open",
+      "poem": "Dear Marcus,\n\nI found your mother's needle threader still hooked\nto the pin cushion shaped like a strawberry, red felt\nworn to pink at the dimple. You'd be fifty-three now,\nwould have thrown it out already, called it junk,\nbut I'm holding it like evidence. The drawer slides wrong\u2014\nwarped from decades in that humid kitchen\u2014and catches\non a spool of #40 thread, shade called \"eggshell,\"\nthough it's the color of old teeth. There's a thimble\nstamped with her initials, C.M., before the hyphen,\nbefore your father, before you arrived and she stopped\nmending anything that could be replaced. I remember\nyou wanted her to teach you the blanket stitch\nthat summer you turned fourteen and wore\nher magnifying glasses like a joke, threading\nthe needle yourself three times before giving up.\nI was angry at you then for wasting her patience.\nNow I keep the magnifier too. Some mornings\nI sit with this drawer open on my lap, not sewing,\njust looking at what a woman keeps when she means\nto go back to something, and I have not told anyone\nthat I have started doing the blanket stitch myself,\nbadly, on scraps\u2014your childhood quilt, the one\nshe never finished. I think you would recognize\nher stitches still in there, the ones that held.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_001089",
+      "topic": "a wedding ring found in a swimming pool filter",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "What the Filter Held",
+      "poem": "Dear Marcus,\n\nI found your mother's ring in the pool pump today\u2014\ntangled in hair and leaf-matter, eighteen-karat\nstill bright where the chlorine hadn't yet worked.\nYou were eight when she took it off at the deep end,\nsaid the weight was drowning her. I watched\nfrom the shallow side, pretending not to watch.\n\nTwenty years later, I'm the one draining the system,\nand there it is: that particular gold, the band\nworn thin on one side from her habit of turning it\u2014\nthe way she'd spiral it when she couldn't quite\nsay what she meant. When you called last month\nfrom Seattle, you asked if I'd kept anything of hers.\n\nI lied and said no.\n\nThe stone catches afternoon sun through the mesh,\nwinks like it's been waiting. I could mail it.\nI could let it stay here, suspended\nwhere she meant to leave it, where the water\nkeeps turning, keeps trying to make it clean.\nInstead I slip it on\u2014my hand is smaller,\nand it spins loose as a planet in its orbit.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_000559",
+      "topic": "snow melting from a statue",
+      "form": "prose poem with poetic compression",
+      "title": "Thaw",
+      "poem": "Dear Marcus\u2014the bronze Mercury in Pershing Square is weeping again, that slow collapse of what stuck to his shoulders all January, the accumulated weight now running down his raised arm like something he's finally decided to tell someone. I'm standing here on a Tuesday, my coffee going cold in a paper cup from the cart where you used to buy yours\u2014always black, no sugar, which seemed like a kind of argument with yourself. The ice is leaving in sheets, exposing the verdigris underneath, that green skin that was always there, patient, waiting for the snow to stop insisting on its own importance. There's a child pointing at the dripping, laughing at what looks like carelessness but is only time doing its regular work. I wonder if you ever stood here, in one of those gaps between your old job and the one you took in Portland, when you were still deciding whether to stay or become someone else entirely. The statue's hand reaches upward, and now I can see it's holding nothing\u2014not a caduceus, not a message, just the familiar gesture of someone asking, and I realize I've been standing here longer than necessary, waiting for the last piece to fall, the way I waited for your second letter that never came.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 16,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000130",
+      "topic": "a farmer listening to distant thunder",
+      "form": "fragmentary modern lyric",
+      "title": "Storm Across the Valley",
+      "poem": "Dear Marcus,\n\nThe barometer needle swings like a compass that's lost its north.\nI'm standing where you stood that August, the one\nyou left your hat\u2014still here, crown-in on the fence post.\nThunder rolls through the ridge, miles off, moving.\nThe air tastes like rust. Like the penny you bit\nto show me it was real silver underneath.\nThe wheat leans. Leans. Then straightens.\nYou always said thunder was just the sky's argument with itself,\nnothing to fear, nothing to fix.\nBut I've learned that arguments leave scars.\nThe hail came that year without warning,\nshredded three acres while I was in town\nbuying nails you'd asked for, nails\nI never brought back because when I returned\nthe house was closing up its doors\nand you were already gone, already\npacking the truck in silence,\nalready listening to something I couldn't hear.\nNow the storm moves closer.\nI touch the brim of your hat.\nThe fabric's gone soft as skin.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 17,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000469",
+      "topic": "a crow watching a funeral procession",
+      "form": "prose poem with poetic compression",
+      "title": "The Crow at Oakwood Cemetery",
+      "poem": "Dear Thomas,\n\nI watched a crow today\u2014black feathers matted with last night's rain\u2014follow the hearse down Sycamore Avenue, hopping between the white lines of the road as if measuring something. You would have noticed what I almost missed: the bird's head tilted not toward the procession but toward the open car doors where flowers sagged in their plastic sleeves, where someone's daughter kept adjusting her black gloves, finger by finger. The crow pecked at a fallen carnation petal, abandoned near the cemetery gates. I realized then that I've been waiting forty-three days for you to call about the house\u2014the one your mother left, the one with the copper roof you said needed replacing. The bird took flight suddenly, circling once above the gathered umbrellas, and I understood it wasn't following anyone. It was simply there, as things are. As you were, for those years when you still answered. I haven't listed the property yet. The roof still leaks. This morning I found a feather on the kitchen sill, and I didn't sweep it away.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 18,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000737",
+      "topic": "a scarecrow after harvest",
+      "form": "short lyric poem",
+      "title": "Letter to the Field Manager",
+      "poem": "Dear Mr. Kowalski,\n\nThe scarecrow still stands in November, straw leaking\nfrom its neck like someone's last breath, and I'm thinking\nof how you'd walk the perimeter each dawn with your thermos,\npointing out what the crows had missed. The pole groans\nin wind now\u2014that creak you said meant frost coming.\nI'm the one who stays behind, who feeds the chickens\nwhere you taught me to scatter grain in figure-eights.\nThe stuffed shirt sags at the shoulders exactly as yours\ndid when you'd pause to watch the light change on the ridge.\nYou'd say the birds remember last season's locations,\nthey map failure like we map weather, and I believed you then.\nNow I see you were wrong\u2014they come anyway, indifferent,\nthey've forgotten nothing and that's the real mercy.\nI'm dismantling it today, the scarecrow,\nrolling what's left into the burn pile.\nThe straw will take fast. You always said November fire\nburns hottest because it has nothing left to protect.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 19,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000364",
+      "topic": "a mountain road blocked by fog",
+      "form": "prose poem with poetic compression",
+      "title": "Letter from the Pass",
+      "poem": "Dear Marcus, I've driven this ridge three times since you moved to Portland, and each time the fog sits differently\u2014today it's pressed against the windshield like a damp cloth someone left on a radiator, breathing. The road markers are orange reflectors floating in nothing. I remember when we drove it together in '09, your hand on the door handle the whole way, how you kept saying the mountain was showing off its architecture, the switchbacks, the exposed granite\u2014you were so certain about seeing things. Now I can't see thirty feet ahead. A truck ahead of me has its flashers on. Someone is also stuck here, also waiting for the white to thin, and I wonder if they're driving toward something or away from it, if the fog feels like mercy or punishment. I keep thinking about what you said when you left\u2014that you needed to go somewhere the sky didn't remind you of decisions\u2014and I thought you were being poetic, but sitting here, suspended in this cloud, unable to descend or turn back, I understand you weren't being poetic at all. You were describing exactly this: the moment when direction becomes theoretical. The truck's brake lights fade into vapor.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 20,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_000270",
+      "topic": "an empty theater before rehearsal",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The House Lights",
+      "poem": "Dear Marcus,\n\nI'm standing in the Majestic on a Tuesday morning when the seats\nstill smell like spilled Coke from Friday's matinee. The curtain's\ndrawn. A single work light burns above the empty stage like a migraine.\nYou'd recognize this: the particular silence before anyone arrives,\nbefore the director starts his notes, before the blocking begins again\nfrom the top. I used to think you hated these hours\u2014the alone part,\nthe waiting. But I found your notebook in the booth, how you'd sketch\nthe light cues in margins, little precise diagrams. Small flames\nyou'd learned to tend. The tech crew won't be here for two more hours.\nI'm sitting in row G where you sat during *Measure for Measure*,\nyour pen moving, moving. The stage is a dark rectangle. A forgotten\nprop sword lies stage left like something that fell from someone's hand\nmid-exit. I keep thinking about the night you didn't come back\nfrom Portland, how I stood right here and understood\u2014the way you understand\na cue that's missed\u2014that you'd decided the life we rehearsed\nwasn't the one you wanted to perform. The light above shifts\nin its socket. A dust mote crosses it. I'm learning, finally,\nthat you were always leaving; I was just the one who stayed\nto watch the curtain fall on an empty stage. The work light flickers.\nOnce. Then holds.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

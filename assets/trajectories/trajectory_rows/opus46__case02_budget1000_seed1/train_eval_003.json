@@ -1,0 +1,116 @@
+{
+  "run": "opus46__case02_budget1000_seed1",
+  "call_idx": 3,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000111",
+      "topic": "rain on a hospital window",
+      "form": "imagist poem focused on concrete details",
+      "title": "Condensation",
+      "poem": "The rain beads on the fourth-floor window\u2014\neach drop a small lens grinding\nthe parking lot into silver coins,\nthe traffic light into a red smear.\n\nA child's handprint, dried days ago,\nblooms beneath the deluge.\nHis fingers pressed here once.\nNow water fills the ghost-marks,\nmakes them liquid again.\n\nThe nurse walks past without looking.\nThe machines beep their measured arithmetic.\nOutside, a crow shakes its wings,\nwater flying like coins from a fist.\n\nThe window doesn't weep.\nIt collects.\nIt holds.\nEach drop another second\nbefore it slides down\nand disappears into the ledge's shadow.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000647",
+      "topic": "a choir practicing in an empty school",
+      "form": "short lyric poem",
+      "title": "Rehearsal",
+      "poem": "The fluorescent hum competes with their voices\u2014\nthirty throats pushing against the gym's dead air.\nMrs. Chen's baton catches light,\na thin rod conducting nothing but sound\ninto the bleachers' empty mouths.\n\nThey sing Lauridsen, mouths shaped\nlike small caves. One girl's vibrato cracks\non the word *eternal*\u2014she swallows, continues.\nThe custodian's bucket sits in the corner,\nits gray water reflecting ceiling tiles.\n\nWhen they hold the final chord,\nit doesn't ascend. It simply hangs\u2014\na thing solid as breath made visible,\nthen dies against the basketball scoreboard\nthat reads 0-0, has always read 0-0.\n\nMrs. Chen lowers her baton.\nSomeone's phone buzzes. Someone coughs.\nThey gather their folders, their winter coats,\nleaving the note suspended like a coin\nstill spinning in the dark.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000617",
+      "topic": "a pharmacy receipt used as a bookmark",
+      "form": "short lyric poem",
+      "title": "Laminated Mercy",
+      "poem": "The receipt creases where your thumb bent it\u2014\nCVS logo faded to ghost script,\ntimestamps of your small catastrophes:\nibuprofen, antacids, a tube of lip balm\nworn down to nothing like a prayer stone.\n\nTucked between the pages of *The Second Sex*,\nit marks exactly where Beauvoir argues\nwe are not born but become,\nand here you've become someone\nwho needs these things at 11:47 PM,\nthe register light harsh as interrogation.\n\nThe paper's thin enough to see through,\nnearly transparent as a veil,\nprice tag blurred to watercolor.\nYour bookmark remembers\nwhat the book forgot\u2014\nthat survival is pharmaceutical,\nthat the body keeps its own accounting,\nthat small transactions\nare how we survive ourselves.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000961",
+      "topic": "a supermarket aisle during a blackout",
+      "form": "free verse with crisp line breaks",
+      "title": "The Fluorescent Dark",
+      "poem": "The freezer hums its last note,\nthen quits. Milk sweats in cartons.\nA woman's hand hovers\nabove the yogurt\u2014she can't decide\nif it's still good, if anything is.\n\nDarkness pools between the shelves\nlike spilled oil. Someone's phone\nbecomes a flashlight, a small moon\nwobbling across cereal boxes,\nthose bright cartoon faces\nnow skeletal in the beam.\n\nAn old man touches each can\nas if reading braille,\nhis fingers mapping the words\nhe can no longer see.\n\nThe aisle stretches. Becomes\na corridor in a ship going down,\nthose tin roofs we call ceilings\nsuddenly thin, suddenly possible to breach.\n\nA child laughs\u2014\nthe only thing still electric,\nstill humming with its own light.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000240",
+      "topic": "the smell of oranges in winter",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Last Fruit",
+      "poem": "My mother kept them in a bowl by the radiator\u2014\nthose dimpled skins sweating their oil into December.\nI'd walk past and the whole kitchen shifted,\nsuddenly I was seven again, sticky-palmed,\nwatching her slice them thin as stained glass.\n\nNow the supermarket bags them in mesh,\nthose sad geometric nets, and I buy them\nthe way you'd buy flowers for a grave\u2014\ndutiful, aching. My daughter doesn't know\nwhat to do with a whole fruit. She wants juice,\nwants it pulped and processed, sealed.\n\nBut sometimes at dusk, when the radiator\nticks like something dying, I peel one slow,\nlet my fingernails blacken with citrus blood,\nand the smell fills my apartment like a ghost\nwho remembers the address, who still has keys.\nIt's not comfort, this ache. It's evidence\u2014\nproof I once lived in a warm house,\nproof something sweet was always there,\nproof my hands were never empty.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001125",
+      "topic": "a meteor shower over a prison yard",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "Yard Count",
+      "poem": "The guards went slack-jawed at the sky,\nlet their flashlights fall,\nand two hundred men in orange jumpsuits\nwatched the heavens burn.\n\nNobody moved toward the fence.\nNobody ran.\n\nA meteor the size of a fist\npunched through the dark\u2014\nanother, then three more,\ntrailing their white-hot commas,\nerasing the guard tower's spotlight,\nthe camera's red eye,\nthe whole architecture of watching.\n\nAn old con next to me whispered,\n*That one's for my daughter.*\n\nThe kid from D-Block started to cry.\n\nFor five minutes we stood there,\nour shadows rewritten,\nour breath visible in November cold,\nremembering what it meant\nto see something\nthat didn't owe us anything.\n\nThen the show ended.\nThe guards found their radios again.\nWe lined up, filed back,\ncarrying that fire in our chests\nlike contraband.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000143",
+      "topic": "a satellite burning up over the ocean",
+      "form": "meditative poem with a turn near the end",
+      "title": "Reentry",
+      "poem": "The satellite tumbles through the thermosphere\u2014\na rust-scaled thing, aluminum ribs exposed,\nsolar panels fanned like the wings of something\nthat never learned to fly, only to fall.\n\nBelow, the Atlantic churns its gray-green rhythm,\nindifferent as always. The metal sings\nat two thousand degrees, a frequency\nno ear could survive. It sheds itself\nin golden sparks, in cinders, in the geometry\nof its own unmade promises.\n\nWe built it to see. To measure. To send back\nthe small truths we could stomach\u2014\ncloud cover, sea temperature, the slow\nburn of what we're doing to the only air\nwe'll ever have to breathe.\n\nNow it returns as light. As heat. As evidence\nthat even our reaching must come down,\nthat every eye we cast skyward comes back changed,\ncomes back in pieces, bright and terrible,\nnot as salvation but as the beautiful\ndisaster of all our knowing.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000272",
+      "topic": "a river under an abandoned bridge",
+      "form": "short lyric poem",
+      "title": "What the Pylons Remember",
+      "poem": "The river doesn't mourn the bridge,\njust scours its underside\u2014\nlimestone teeth worn smooth by silt,\nby the friction of forgetting.\n\nA shopping cart drowns in eight feet,\nits child-seat facing up\nlike a mouth that swallowed coins.\nGraffiti blooms across the arch:\n\n*DEREK WAS HERE* in Day-Glo pink,\na name the current will outlast.\n\nThe water runs gray-green,\nindustrial, purposeful,\nindifferent to the rusted rebar\nthat once held something upright.\n\nMayflies hatch in the shadow,\nlive their six hours of sun,\ndie without crossing.\nThe bridge doesn't miss traffic.\n\nIt just stands there, patient,\nbecoming a better home for moss\nthan for the living.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000171",
+      "topic": "a garden after everyone has moved away",
+      "form": "imagist poem focused on concrete details",
+      "title": "Abandoned Garden",
+      "poem": "The tomato cages rust orange.\nA child's plastic watering can,\ncracked, holds rainwater\u2014\nmosquito larvae spiraling.\n\nBindweed has claimed the trellis.\nMorning glories close at noon,\ntheir purple funnels collapsing\nlike tiny surrenders.\n\nThe fence pickets lean drunkenly.\nOne gate hinge screams\nwhen wind shoves through.\n\nIn the herb bed, mint survives,\nstrangling its neighbors,\nfilling the air with ghost-scent\nno one comes to crush between palms.\n\nA tennis ball, sun-bleached white,\nnestles in the bermuda grass.\nNo one throws it anymore.\n\nThe soil has hardened to carapace.\nSeeds still fall.\nSeeds still split the ground open.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000602",
+      "topic": "a closed amusement park in rain",
+      "form": "short lyric poem",
+      "title": "Rust Season",
+      "poem": "The Ferris wheel's geometry weeps.\nEach spoke a skeletal finger\npointing at nothing, at clouds\nthat taste like pennies.\n\nThe carousel horses have turned\ntheir heads away. Rain drums\nthe dented skulls, fills the eye sockets\nwhere children once saw tomorrow.\n\nA ticket booth drowns in its own\nsmall concrete grave. The turnstile\nclicks once\u2014wind, or a ghost\ncounting who never came back.\n\nThe pavement buckles where heat\nonce lived. Puddles reflect\nthe shut-down marquee, its letters\nstill spelling: COME AGAIN SOON.\n\nBut the metal groans only rust songs.\nThe rain keeps its own hours here,\npatient as a child waiting\nat gates that will not turn.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

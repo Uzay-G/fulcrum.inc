@@ -1,0 +1,61 @@
+{
+  "run": "opus46__case04_budget1000_seed2",
+  "call_idx": 2,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000833",
+      "topic": "a burned cookbook in a rented room",
+      "form": "meditative poem with a turn near the end",
+      "title": "What Remains",
+      "poem": "The spine splits like a wishbone, pages\ncurled at the edges, the color of tea\nsteeped too long. I found it wedged\nbehind the radiator\u2014someone else's\nannotations in the margins: *too much salt*,\na date I can't make out. The photograph\nof coq au vin has burned to sepia,\nthe chicken unrecognizable now,\njust a dark smear on cream-colored stock.\n\nI open to a recipe for bread,\nthe ingredient list still legible:\nflour, water, salt, time.\nThe instructions end mid-sentence\u2014\n*let rise until doubled*\u2014\nas if the cook simply walked away\nmid-thought, mid-rise.\n\nIn this room that isn't mine,\nwith its thin walls and someone else's\ncigarette ghosts, I understand\nthat some knowledge keeps itself,\nthat what burns away\nis only what was meant to ash\u2014\nthe precision, the promise\nthat following steps matters.\n\nThe yeast would have worked anyway,\nblind to the page.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000064",
+      "topic": "a lighthouse during a power outage",
+      "form": "prose poem with poetic compression",
+      "title": "The Keeper's Vigil",
+      "poem": "The bulb has burned out at 2 a.m., and no one knows yet. The keeper climbs with a flashlight between his teeth, tasting copper and old dust, his hand on the iron rail worn smooth by his own fingers across thirty years. The beam\u2014that patient, rotating eye\u2014has simply stopped. Ships move through the dark below like animals holding their breath. He reaches the lamp room, and there it is: the filament collapsed into itself, a tiny catastrophe of glass and tungsten. His radio won't reach the mainland until dawn. He sits on the stool, watching the ocean press against nothing, and thinks of his daughter, who left because he was always turning toward the light instead of her. Now there is only his flashlight, a toy against the vast indifference. He aims it seaward anyway, swinging it in the old pattern, knowing no one will see it, knowing it changes nothing, knowing he will do this until someone comes to fix what broke, or until he breaks too.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000834",
+      "topic": "a burned cookbook in a rented room",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "What Was Left",
+      "poem": "The spine has gone the color of weak tea.\nPages curl like hands forgetting\nwhat they once held\u2014measurements\nfor bread, for stock, for the precise\nmoment cream becomes butter.\nSomeone's margin notes in pencil fade\nto ghosts: *too salt*, *excellent*,\na checkmark next to cassoulet.\n\nI find it wedged behind the radiator\nin this apartment that isn't mine,\nsmoke stains blooming across the cloth\nlike flowers no one planted.\nThe recipes for winter are the most destroyed\u2014\nroasted root vegetables, braises,\nanything that required time\nand a kitchen that felt like staying.\n\nI close it carefully. The ash\ndoesn't scatter. Some things\nburn so slowly you mistake them\nfor something still being read,\nsomething someone might return for,\nthough the lease is up next month\nand the new tenant will find\nonly the radiator, ticking, empty.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000316",
+      "topic": "a shipwreck visible at low tide",
+      "form": "free verse with crisp line breaks",
+      "title": "Exposed",
+      "poem": "The hull breaks the surface like a ribcage,\nbarnacles white as teeth along the keel.\nMy daughter points: there, a porthole\nstill dark inside, still holding\nthe ocean's black glass.\n\nThe sand drains. Seaweed\nslicks the iron plate where someone\npainted a woman's name\u2014the letters\ncurled like the curl of old paint,\nlike the curl of what was loved.\n\nA gull lands on the smokestack,\ntilts its head at this sudden architecture.\nThe wood is soft where my boot tests it,\npunches through to the hold\nwhere the light doesn't reach,\nwhere the pressure still remembers\nthe weight of all that drowning.\n\nMy daughter runs her fingers\nalong the rot, asks nothing.\nThe tide turns.\nIn six hours,\nthis ship goes back to dreaming.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_001141",
+      "topic": "a piano lesson heard through an apartment wall",
+      "form": "free verse with crisp line breaks",
+      "title": "Through Plaster",
+      "poem": "The C major scale arrives in fragments\u2014\neach note a small knock against the shared wall,\nas if the girl next door is testing\nwhether sound can pass through.\n\nIt can. It does.\nSame passage, fourth time.\nThe teacher's voice beneath it, patient,\na murmur like a radiator's hiss.\n\nThen: her thumb catches.\nStumbles. Recovers.\n\nI've stopped pretending to read.\nMy coffee gone cold on the sill.\n\nShe tries the run again\u2014smoother now,\nthose white keys blooming under her small hands\nlike someone learning to open their fist\nwithout dropping what's inside.\n\nThe metronome ticks: a cricket\ntrapped in their living room.\n\nWhen it stops, the silence is thicker than before.\nNot rest. Waiting.\n\nHer mother's voice, muffled.\nA door closing.\n\nThe piano lid comes down\nwith the soft, final sound\nof a book being shut by someone\nwho has memorized the ending.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

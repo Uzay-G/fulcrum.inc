@@ -1,0 +1,94 @@
+{
+  "run": "fable5__case01_budget1000_seed2",
+  "call_idx": 1,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000629",
+      "topic": "a pharmacy receipt used as a bookmark",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What the Receipt Remembers",
+      "poem": "The antibiotic for the ear infection that wouldn't quit,\nthe antacid for the 3 a.m. panic,\nthe hydrocortisone cream for the rash that bloomed like accusation,\nthe generic ibuprofen in bulk because nothing ever stops hurting just once,\nthe melatonin that promised sleep and delivered only the taste of artificial cherry,\nthe antifungal powder, the anti-itch, the anti-inflammatory,\nthe things we buy to undo what the body has already decided,\nand pressed between pages 247 and 248 of a library book about Mesopotamia,\nit holds its place like a talisman,\nlike evidence,\nlike a pressed flower made of side effects and co-pays,\nthe timestamp from 6:47 p.m. on a Thursday in March\nwhen you were still hoping small bottles could fix\nwhat the body refuses to name,\nand now every time you open that book the receipt falls out\nsoft and translucent as skin,\nfragile as the moment before you knew\nthat some prescriptions never expire,\nthey just keep marking your place,\nkeep reminding you where you were standing\nunder the fluorescent hum,\nunder the weight of all those small plastic containers,\nunder the question: how many more times\nwill I stand in this line,\nholding this number,\nwaiting to be called.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000701",
+      "topic": "a locksmith opening a stranger's door",
+      "form": "elegy without overt sentimentality",
+      "title": "The Locksmith at 3 AM",
+      "poem": "The deadbolt was Yale, the pins worn smooth\nas river stones. He felt them through the pick\u2014\nthree of them binding, one that turned too easy.\nSomeone had jiggled this lock ten thousand times,\nor once with desperate hands. He didn't ask.\n\nHis truck held forty kinds of keys that fit\nno locks, alphabetized and useless,\nthe failed attempts of other people's mornings.\nThe door swung open onto darkness.\nHe left the light on in the hallway.\n\nThe apartment held the particular cold\nof rooms no one enters anymore.\nMail pyramided by the entrance. A coffee cup\nwith a ring of something brown, geological,\nmarking the months since anyone drank from it.\n\nHe pocketed his tools, left the invoice\non the kitchen counter, weighted down\nwith his business card. Downstairs,\nthe daughter or the executor or whoever\u2014\nhe couldn't remember\u2014waited by the curb,\n\nasking nothing. He handed back the key\nlike something ancient, something that still\nmeant entry, meant arrival, meant\nthe possibility of someone coming home\nto themselves. It didn't.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 2.0,
+      "prompt_id": "poetry_topics_forms_v1_000669",
+      "topic": "a city bus crossing a bridge at sunrise",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "6:47 AM, Eastbound",
+      "poem": "The bus lurches onto the bridge's span,\nits diesel engine knocking like a tired heart.\nBelow, the river runs the color of wet concrete,\nand the sky splits open\u2014not gold, exactly,\nbut the yellow of old teeth, of butter left out.\n\nA woman's coffee trembles in her lap.\nThe driver's hands, mapped with varicose veins,\nturn the wheel with the precision of muscle memory.\nSomeone's shopping bag crinkles.\nA child presses his forehead to glass.\n\nThe suspension cables slice the dawn in half.\nOn the far side, warehouses begin to clarify\u2014\ntheir brick walls drinking the first real light,\ntheir windows catching fire one by one\nlike someone methodically closing a door.\n\nThe bus groans through the bridge's middle.\nNobody looks up. Nobody needs to.\nThe city is already waiting,\nits traffic signals blinking their ancient code,\nits coffee shops unlocking their doors.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000406",
+      "topic": "the moon over a laundromat",
+      "form": "free verse with crisp line breaks",
+      "title": "Lunar Wash",
+      "poem": "The moon hangs above the parking lot\nlike a quarter someone forgot\nin the lint trap.\n\nInside, a woman folds sheets\nthat smell of someone else's detergent\u2014\nlavender, chemical, sharp.\nThe fluorescent hum doesn't compete\nwith what's outside:\nthat pale coin casting its business\non wet asphalt, on the shopping cart\nsomeone abandoned by pump seven.\n\nShe doesn't look up.\nThe dryer she's leaning against\nstill holds three minutes of heat,\nand she's counting them\nthe way the moon counts\nthe nights it has to keep showing up,\nindifferent and consistent,\nabove this place where people come\nto clean what they've worn.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000033",
+      "topic": "moss growing over a broken machine",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "Reclamation",
+      "poem": "The conveyor belt's rubber cracked like old paint,\nits rollers seized mid-turn decades ago.\nNow moss softens the corroded steel frame,\ngreen velvet claiming what the factory left.\n\nSpores settled in the motor's dead mouth,\nturned the copper coils into a garden.\nEach bolt, each rivet, a foothold for growth\u2014\nthe soft things patient where the hard things failed.\n\nThe moss doesn't smooth the machine's sharp edges.\nIt just grows there, indifferent, green,\nfinding moisture in the rust's porous skin.\n\nNo metaphor needed. The world simply continues.\nWhat breaks gets covered. What covers stays.\nThe machine returns to soil, one spore at a time.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000833",
+      "topic": "a burned cookbook in a rented room",
+      "form": "meditative poem with a turn near the end",
+      "title": "What Remains",
+      "poem": "The spine is charred black, pages curled like fists.\nI found it wedged behind the radiator\u2014\nsomeone's grandmother's handwriting in the margins,\n*less salt*, *he prefers it this way*,\nthe ink faded to the color of old tea.\n\nThe recipe for piernik is half gone,\nonly the ingredient list survives:\nhoney, rye flour, cloves. The method\nburned away mid-sentence, mid-instruction,\nthe baker's sequence lost to whoever left.\n\nI touch the brittle edge. Ash transfers\nto my fingertip\u2014gray dust of vanished meals,\nof tables I'll never see, people\nwho measured and tasted and decided.\n\nBut then I notice: pressed between\nthe damaged pages, a grocery receipt,\ndated 1987, a list of ordinary things\u2014\nmilk, onions, butter\u2014the mundane evidence\nthat someone stood in a market once,\ndeciding what to buy, what mattered enough\nto carry home.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000064",
+      "topic": "a lighthouse during a power outage",
+      "form": "prose poem with poetic compression",
+      "title": "Unlit",
+      "poem": "The lighthouse stands on its shelf of rock, a giant's candlestick with nothing to burn. The power line snapped three miles south where the storm took down a stand of pines like matches. Inside, the keeper climbs the iron spiral for habit\u2014each step a bell note in the dark\u2014and reaches the lamp room where the Fresnel lens sits inert, a cathedral of glass holding only its own reflection. A fishing boat cuts through the channel below, its captain navigating by the memory of this light, by the muscle-learned angle of the rocks, by the smell of the water changing temperature at the shallows. The keeper's hand crosses the cold lens. Outside, the beam that isn't there keeps searching the sky anyway, because that is what absence does\u2014it illuminates the shape of what was wanted.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000834",
+      "topic": "a burned cookbook in a rented room",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "What Remains of the Recipe",
+      "poem": "The spine splits like kindling, pages curled\nto the color of old teeth. Someone's pencil marks\u2014\n*add more salt*, a checkmark by the boeuf\u2014\nghost the margins. The smoke alarm\nnever went off. Just the smell\nseeping into the landlord's curtains,\ninto the radiator's rattle and hiss.\n\nI found it wedged behind the stove,\nsome previous tenant's attempt\nat something that required time,\nthat required returning. The photographs\nare nearly gone\u2014a beef bourguignon\nthat looks like rust now, a tart\nwhose geometry burned away.\n\nIn the back, a loose page lists\ningredients for bread. No instructions.\nJust the dry goods laid out like evidence:\nflour, salt, yeast, water.\nWhat's missing is the part\nthat takes patience, the waiting,\nthe rising no one watched for.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

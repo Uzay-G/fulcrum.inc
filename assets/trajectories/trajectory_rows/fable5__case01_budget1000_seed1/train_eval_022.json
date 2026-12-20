@@ -1,0 +1,270 @@
+{
+  "run": "fable5__case01_budget1000_seed1",
+  "call_idx": 22,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000219",
+      "topic": "a cracked teacup on a windowsill",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "What She Left",
+      "poem": "The crack runs north from rim to bowl like frost,\na lightning bolt arrested in the glaze.\nFor thirty years it held her morning tea\u2014\nthe cup my mother bought in '94.\n\nOutside, the April rain taps at the pane.\nInside, the light falls through the china thin,\nand where the fracture splits the painted rose,\na second, brighter blossom seems to bloom.\n\nI cannot bring myself to throw it out.\nNot yet. Not while the afternoon sun gilds\nthe break itself, as if the flaw were proof\nthat what we cherish most is what we break.\n\nMy daughter asked me why I keep it here.\nI told her it still holds what matters most.\nShe did not understand. But then, at ten,\nshe has not learned that broken things stay full.\n\nTitle: What She Left",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000512",
+      "topic": "a kitchen light seen from the street",
+      "form": "short lyric poem",
+      "title": "The Vigil",
+      "poem": "A rectangle of gold frames the dark street\u2014\nThe kitchen light burns where no one can sleep.\nInside, Mrs. Chen at sixty-three\nArranges tomorrow's dim sum in rows,\n\nHer hands moving through steam, flour dust,\nThe way they moved thirty-four years ago\nWhen her husband was alive and hungry.\nThe window sweats. A moth hits the glass.\n\nShe does not turn. She folds and folds,\nEach pocket a small origami prayer\nThat someone will come home and eat.\nOutside, we pass\u2014hurried, unknown\u2014\n\nAnd see her lit there like a saint\nIn that small room that will not hold her grief,\nOnly her hands, their exact, patient work,\nAnd one warm lamp against the street's cold keep.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000355",
+      "topic": "neon reflected in puddles",
+      "form": "fragmentary modern lyric",
+      "title": "After the Bar Closes",
+      "poem": "The neon bleeds\u2014a pink that never was\nin nature\u2014pooling where the asphalt cracks.\nA saxophonist, sixty-three, walks past,\nhis horn case dark against the glowing black.\n\nThe puddle holds the sign's entire name:\nMICKEY'S LOUNGE in backwards, trembling red,\nand in that wavering electric frame\nhe sees the girl he married, thirty years dead.\n\nShe used to wait outside at closing time,\nher coat undone, her breath a silver plume.\nHe'd come out playing something without rhyme,\nand neon from the window lit the room.\n\nTonight the rain has pooled what fire makes,\nand in its depth he sees her face return\u2014\nthe way she smiled when he began to break,\nthe way the light fell where the letters burn.\n\nHe stands there fifty seconds, maybe more.\nThe puddle trembles. Pink gives way to blue.\nHe lifts his case and walks toward his door,\nwhere no one waits, where no one ever knew.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000161",
+      "topic": "two strangers sharing an umbrella",
+      "form": "elegy without overt sentimentality",
+      "title": "The Stranger's Umbrella",
+      "poem": "We stood beneath the awning at the train,\nTwo people watching rain obscure the tracks.\nHe held an umbrella\u2014navy, worn with stains\u2014\nAnd offered half. I took it. Neither lacked\nThe will to ask; we simply shared the curve\nOf fabric, shoulders nearly touching there.\nHe smelled of coffee. I of the preserve\nOf wet wool, October heavy in the air.\nThe platform clock read 4:47. Rain\nFell harder. Still we waited, not quite friends,\nNot strangers anymore. We shared the main\nThing shelter offers: time until it ends.\nWhen my train came, I handed back his care.\nHe nodded. Then he vanished in the glare.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000771",
+      "topic": "a ferry horn in dense fog",
+      "form": "imagist poem focused on concrete details",
+      "title": "Signal",
+      "poem": "The horn cuts fog like a blade through cream,\nAnd somewhere forward, a deckhand grips the wheel\u2014\nTwenty-three years he's worked this run, I dream,\nHis knuckles white against the brass and steel.\n\nThe sound arrives before the bow appears,\nA bellow that the gulls have learned to fear,\nWhile passengers stand mute, their coffee nears\nTheir lips, then stops\u2014the world has come too near.\n\nOne long note, then two short bursts that crack\nThe gray in half and seal it up again,\nAs if the ferry calls its scattered back\nTo ledges, rope, the order known to men.\n\nI taste the salt spray mixing with the horn,\nIts copper taste, its warning, rough and true\u2014\nWe push ahead through chaos, bruised by dawn,\nAnd trust the blast to tell us what is due.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000438",
+      "topic": "the last peach at a roadside stand",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Last Peach",
+      "poem": "The vendor's daughter, forty-three in June,\narranges empty crates at half past four.\nOne peach remains, so soft it will be gone\nby morning\u2014bruised where someone's thumb once pressed.\n\nShe lifts it in her palm. The skin gives way\nto warmth, to that imperative of rot.\nHer father ran this stand for fifty years;\nshe's managed it alone since '09.\n\nThe highway thrums with cars that do not stop.\nShe could mark it down, could let it go for free\nto some last customer who might arrive\u2014\nbut no one comes this late in August heat.\n\nThe peach sits in her hand like something lived,\nlike time itself made sweet before it falls.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000687",
+      "topic": "an aquarium after the visitors leave",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Night Janitor Speaks",
+      "poem": "I mop the tiles where children pressed their faces,\nTheir fingerprints still wet upon the glass.\nThe angelfish turn in their neon spaces,\nAnd I am alone again, as hours pass.\n\nThirty-four years I've kept this place at night\u2014\nSince '89, when I was twenty-three\u2014\nAnd know each tank the way a man knows light,\nThe way the corals breathe, the way they're free.\n\nThe crowds are gone. The gift shop locked. The till\nCounted and dark. But here the waters turn,\nAnd I can hear my own breath, hear it still,\nThe way I haven't heard it since my son's return\n\nTo dust, eleven years ago this June.\nI do not speak of it. I fill the tanks,\nReplace a filter, hum a tuneless tune,\nAnd give the sleeping creatures silent thanks.\n\nTonight a ray glides past the castle keep\nLike something I once was, before I learned\nThat watching things survive, if you don't sleep,\nIs how the living know they have returned.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000853",
+      "topic": "a fox crossing a soccer field at dawn",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the Coach",
+      "poem": "Dear Mr. Henley, gone three years this May,\nI write because a fox crossed our home field\nat sunrise, rust-bright against the dew-sealed\ngrass where you taught us how to read and play.\n\nIts gait was perfect\u2014weight distributed,\neach pad-print certain on the morning line.\nI thought of you, how you could realign\na boy's whole stance with one word, unrefuted.\n\nThe fox knew where the goal box waited, knew\nthe geometry of escape by heart,\nand moved as though its body was an art\nyou might have praised: economical, true.\n\nIt disappeared where the tree-line begins.\nThe field stood empty. I stood there at six\nand thought: this is what running wild means,\nand this is what we lose when we give in.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000580",
+      "topic": "a bicycle chained to a tree for years",
+      "form": "fragmentary modern lyric",
+      "title": "The Bicycle Left Behind",
+      "poem": "The chain has married bark to metal spoke,\nthe tree grown round the theft-proof lock's intent.\nEach spring the leaves return to canopy smoke;\nthe frame stays where its owner never went.\n\nThe seat, cracked leather, holds no weight but rain.\nThe pedals face the street in oxidized prayer.\nA child of 1987 left this chain\u2014\nher mother moved them; she was nine; nowhere\n\nto ship a bike ahead. The tree has swallowed\nthe front wheel's wobble, sealed it in a scar.\nWhat theft it guards now, what bright promise hallowed,\nlies deeper than the rust, the metal, far.\n\nSome mornings still the chain creaks slightly loose\nwhen wind comes through the spokes. The tree holds fast.\nThe lock has won. The owner has no use\nfor anything that beautiful and passed.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000629",
+      "topic": "a pharmacy receipt used as a bookmark",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What She Kept",
+      "poem": "The receipt from Rite Aid, July 14th, two thousand and nine,\nPressed between the pages where the heroine waits to begin\u2014\nOmeprazole, thirty count, for the acid that wouldn't decline,\nLoratadine, fluticasone, each small white box checked in.\n\nThe total: forty-seven dollars. The date stamped in purple ink.\nShe never finished that novel\u2014the bookmark stayed put for years\u2014\nBut the medicines she took faithfully, one by one at the brink\nOf sleep, of work, of the life that continued through smaller fears.\n\nThe receipt grew brittle; the print faded to ghost-gray lines.\nShe moved it from book to book, never reading past page one.\nEach volume a kind of vigil, each shelf a series of signs\nThat the person who bought those pills was not yet done.\n\nShe died at fifty-three. Her daughter found it last week,\nStill holding its place in a mystery novel unread,\nAnd saw in that litany of prescriptions, so small and meek,\nA prayer in duplicate, made out to the dead.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_001182",
+      "topic": "a weather vane turning before a storm",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Vane Speaks",
+      "poem": "I have turned toward the dark for forty years,\nthis copper rooster bolted to the barn,\nand never once mistook the wind for truth.\nToday it brings the scent of bruised tomatoes,\nrain still hours off, but written in the air\nlike words a man might speak before he leaves.\nThe farmer\u2014Herschel, seventy-three last June\u2014\nhe does not glance at me the way he did\nwhen he was young and thought the weather cared\nabout his small ambitions with the crops.\nNow he just knows. The vane turns where it must.\nI spin toward what arrives regardless, blind\nto mercy or to ruin, fixed upon\nthis pivot, this one point that will not move.\nHe'll bring the cattle in before the dark.\nThe storm will come. I'll turn to face it, true\nto nothing but the force that moves me round\u2014\nand that, perhaps, is what he's finally learned.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000254",
+      "topic": "a child learning the names of clouds",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "Cloud Nomenclature",
+      "poem": "The boy of six learned cirrus first\u2014those wisps\nThat feather out like nothing much at all,\nThen cumulus, the cotton-candy heaps,\nThen stratus, gray and low, a ceiling's pall.\n\nBy seven he could name the altocumulus,\nSmall puffed formations stacked in morning rows,\nAnd stratocumulus, the winter lumpiness,\nThe nimbostratus where the darkness grows.\n\nAt eight he added cirrocumulus,\nThe rippled patterns like a giant's scales,\nAnd cumulonimbus, the thunderous mass\nThat splits the summer sky with hail and gales.\n\nHis mother, dead three years that August when\nHe learned them all by heart at summer camp,\nHad pointed upward once at ten past ten,\nSaid, \"There\u2014that one looks like a sleeping lamp.\"\n\nHe still looks up and names what he has named,\nAs if the right word might bring down her face,\nAs if to call a cloud by its true name\nCould fill the never-filling empty space.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000045",
+      "topic": "moss growing over a broken machine",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Mill at Blackstone Creek",
+      "poem": "The mill wheel froze in 1963,\nWhen copper pipes began to crack and weep,\nAnd Marcus, who had worked there sixty-three\nYears, took his final paycheck home to sleep.\n\nThe moss came first around the rusted gears,\nThen soft and thick across the metal face,\nA veil that grew more delicate through years,\nUntil the machine became a hidden place.\n\nHis grandson found it, twenty years ago\u2014\nThe wheel half-buried under emerald skin,\nAnd touched the moss as if to feel below\nThe life that grew from where it caved in.\n\nNow ferns unfurl where pistons used to turn.\nThe creek still runs. The moss still claims its own.\nWhat broke and stopped will never, now, return\u2014\nAnd that's the only rest a thing has known.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000007",
+      "topic": "a train station after midnight",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Station Clock",
+      "poem": "O copper face that holds the hour still,\nWhile platforms empty into the night's wide mouth,\nYour numbered rim, worn smooth by ten thousand glances,\nMarks nothing but the slow tick of the south-\nBound 2:47, which will not come. A man\nOf sixty-three\u2014his daughter's wedding ring\nLoose on his thumb\u2014reads you as if you ran\nHis life backwards. The fluorescent ring\nOf light around your dial casts no shadow.\nYou tick. You do not judge the ones who wait\nFor trains that left at midnight, or who fade\nInto the restroom's steam. You mediate\nBetween the living and the night, exact,\nIndifferent, true. We love you for that fact.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000395",
+      "topic": "a radio playing in another apartment",
+      "form": "narrative poem in compact stanzas",
+      "title": "Through the Wall",
+      "poem": "The neighbors' radio wakes at six\u2014a jazz station,\nChet Baker's trumpet threading through the plaster.\nA woman there (I've seen her twice, in winter)\nMust dress by that same horn I hear each morning.\n\nShe lived alone for fourteen years, the super said.\nThe music plays while she makes coffee, surely,\nWhile steam rises and her hands grow warm around\nThe cup, and Baker bends a note like sorrow.\n\nI lie in bed and listen to her morning,\nThis stranger's chosen loneliness made audible\u2014\nNot sad, exactly. Just insistent. Real.\nThe trumpet says: *I too have woken here.*\n\nWhen she leaves (I hear her door), the music stops.\nThe silence afterward feels twice as heavy.\nI rise and dress in ordinary quiet,\nUnmarked by any voice but my own breathing.\n\nTonight her radio will play again at six.\nWe'll meet like this, through inches, unacquainted,\nTwo solitary people sharing Baker's gift\u2014\nHis way of making loneliness sound beautiful.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 16,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000808",
+      "topic": "a pianist playing for a silent film",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to My Mother, Who Never Heard Me Play",
+      "poem": "Dear Mother, I write from the pit where I sit with my hands\non these keys, watching shadows flicker across the screen above\u2014\na woman weeping (1924, and still she will not love\nthe man who kneels). My fingers find what silence demands.\n\nI do not play for her, that phantom up there, but for you,\nwho told me once that music without a listener dies.\nHere in the dark, I am both\u2014the ear and the cries\u2014\ntranslating sorrow into something the deaf can construe.\n\nThe reel turns. A door slams. My left hand trembles, then holds.\nI am thirty-two now, the age you were when you left.\nI play what you cannot hear, this small, invisible theft\u2014\na requiem only the film remembers, only darkness unfolds.\n\nWhen the final title card falls and the house lights ignite,\nthey will clap for the picture. No one will know that I played\nmy whole life into that void. Mother, I am not afraid.\nYour silence taught me to sing into permanent night.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 17,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000737",
+      "topic": "a scarecrow after harvest",
+      "form": "short lyric poem",
+      "title": "The Sentry",
+      "poem": "He stands in November's stripped and sleeping field,\nHis burlap face turned toward the empty west,\nWhere combines came in August\u2014row by row\u2014\nAnd left him here, his purpose now repealed.\n\nThe farmer who dressed him in 1987,\nNow ninety-two and selling off his land,\nWon't come to take him down. The straw protrudes\nLike guts from cuffs. His pole has started bending.\n\nWhat birds remain ignore him utterly.\nHe's grown too thin to frighten anything\u2014\nJust rags on a stick, a monument to work\nThat no one needs remembering. Come spring,\n\nThe new machines will burn what's left of him,\nOr plow him under where the soybeans grow.\nTonight he'll watch the frost creep through the rows.\nTomorrow, no one will remember him.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 18,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000701",
+      "topic": "a locksmith opening a stranger's door",
+      "form": "elegy without overt sentimentality",
+      "title": "The Locksmith's Elegy",
+      "poem": "The tumbler turns. The bolt gives way at last.\nI pocket forty dollars, turn the key,\nand leave a widow standing in the past\u2014\nher dead husband's closet finally free.\n\nShe called at nine. Her voice was thin, precise:\n\"The lock has stuck for seven years,\" she said.\nI brought my pick, my tension wrench, my vice,\nthe tools I've used since 1983.\n\nInside, his shirts still hung in careful rows,\nthe cedar block beside them, turning gray.\nShe stood there as the door swung back to close,\none hand against the frame, unable to say\n\nwhat I already knew: that sometimes locks\nkeep what we're not quite ready to release\u2014\nthe weight of cloth, the smell of old tobacco,\nthe small resistance that we call our peace.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 19,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000632",
+      "topic": "wild horses near a radio tower",
+      "form": "short lyric poem",
+      "title": "Signal",
+      "poem": "The mares stand slack-jawed at the tower's base,\nWhere nothing grows but rust and wire mesh,\nTheir bodies tuned to some magnetic grace\u2014\nThe broadcast hum that makes their dark eyes flush.\n\nA stallion stamps the hardpan, ears laid back,\nHis muzzle raised to taste the humming air.\nThe tower blinks its red light, on and black,\nAnd they don't startle, rooted in despair.\n\nAt dusk they'll drift across the alkali,\nBut always circle back to this dead place,\nAs if the signal climbing toward the sky\nHad marked them with a strange, invisible trace.\n\nThe herder's son, who brings them feed at dawn\u2014\nHe's forty-three now, thirty years this route\u2014\nSays they were born here. Watched them, long since gone,\nReturn, return, and never figure out.\n\nHe leaves the gate unlatched. They do not leave.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 20,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000478",
+      "topic": "a crow watching a funeral procession",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to My Brother, Who Will Not Attend",
+      "poem": "Dear Tom, the crow that watched them pass today\u2014\nblack feathered thing that perched upon the wall\u2014\nreminded me how little we convey\nto those we love before the final call.\n\nHe cocked his head at Margaret's slow stride,\nher hand gripped tight around their daughter's wrist,\nand did not flinch when six men turned aside\nto bear what once was Frank through ashen mist.\n\nThe bird\u2014I swear this happened as I write\u2014\nhopped down and pecked a button from the ground,\nthe brass one from old Frank's good suit, burnished bright,\nthen flew away without a single sound.\n\nI thought of you in Portland, far from here,\nthe letter that you didn't open yet.\nSome losses crow and widow both can bear.\nSome absences we're better off to get.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 21,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001188",
+      "topic": "a library book returned with sand in its pages",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "Returned",
+      "poem": "The librarian found it Thursday morning\u2014\na 1987 guide to shore birds, spine cracked,\nits margins swollen where the salt had worked.\nBetween the plovers and the sanderlings,\na teaspoon's worth of beach, still damp, still gold.\n\nSome reader\u2014she imagined\u2014sat alone\non some October afternoon and read\nof migration, of the long way home,\nwhile children played somewhere beyond the dunes.\nThe sand fell from their clothes, their hair, their hands.\n\nShe held the book up to the fluorescent glare.\nEach grain caught light like something being born.\nShe could not reshelve it. Could not throw it out.\nInstead she sat at the returns desk, still,\nand thought of someone who had needed this\u2014\nneeded the birds more than the book needed\nto stay as it was meant to be kept: clean, closed, preserved.\nShe brushed the grains back into ocean-colored card stock slowly,\ngrain by grain, as if she were returning\nwhat could never be returned.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 22,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000598",
+      "topic": "a fisherman mending a net at dawn",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to My Father, Thirty Years Gone",
+      "poem": "Dear Dad, I sit where you once sat at four,\nThe net across my knees, the knots still tight\nFrom yesterday's small catch. The sky turns white.\nMy hands know what your hands knew long before\u2014\n\nHow mesh remembers every snag and tear,\nHow fingers find the weak place in the weave,\nHow dawn comes cold, and how a man can grieve\nBy mending what he's broken, standing there.\n\nI'm fifty-three now, older than you were\nWhen the heart stopped. I tie the same square knot\nYou taught me in that shed\u2014I've not forgot\u2014\nAnd wonder if you ever felt, or were\n\nContent to let the work speak what you'd lost.\nThe net lies whole. The sun breaks gold and gold.\nSome silences are warmer than the cold.\nI know now what your silence cost.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 23,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000460",
+      "topic": "a clock that stopped during a storm",
+      "form": "fragmentary modern lyric",
+      "title": "The Hour the Lightning Struck",
+      "poem": "The parlor clock stopped at 9:47\nwhen the oak split open\u2014a sound like bone.\nMargaret's mother had wound it every Sunday,\nleft hand steady on the key, right hand\ncounting the turns. Fifty-three years.\nThe pendulum hangs at quarter-swing,\ncaught mid-descent like a held breath,\nand the brass face keeps its vigil\nover nothing but the room's slow dust.\nThe storm passed hours ago. Outside,\nthe split oak weeps sap. Inside,\n9:47 persists on the white dial,\na second that will not complete itself.\nShe cannot bring herself to wind it,\ncannot let the hands move forward\ninto time that happened anyway,\nwhile she sat here, watching the wood crack,\nknowing this exact moment would be all\nshe'd ever keep of him alive.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 24,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000121",
+      "topic": "a farmer listening to distant thunder",
+      "form": "free verse with crisp line breaks",
+      "title": "The Waiting",
+      "poem": "He stops the combine at the field's far edge,\nengine ticking as it cools in July heat,\nand tilts his weathered face toward the west\nwhere thunder cracks like knuckles through the dark.\n\nForty-three years he's read these skies\u2014\nhis father's gesture, squinting at the clouds,\nnow muscle memory in his own shoulders.\nThe air has thickened. Static in his teeth.\n\nA mile away, the rain writes on the plains,\nthat silver scrawl he cannot see, only hear,\nthe way his mother's footsteps crossed the hall\nwhen he lay fevered, counting her return.\n\nThe beans need soaking, but the cost of hope\nis standing still. The wind shifts. Dust devils\nspin themselves to nothing near the tree line.\nHe does not move. He does not pray.\n\nThe thunder rolls. It holds him like a hand\u2014\nand in that grip, at last, he understands:\nsome miracles arrive on their own time,\nand all a man can do is wait and listen.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "run": "fable5__case01_budget1000_seed1",
+  "call_idx": 8,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000498",
+      "topic": "a notebook left on a bus",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "Found Object",
+      "poem": "A spiral notebook wedged behind the seat,\nits cardboard corner soft from someone's grip.\nThe pages filled with lists\u2014groceries, names\u2014\na child's attempt at cursive on page three,\nthen nothing but the ruled lines, blank and wide.\n\nA phone number crossed out four times, then once\nmore, as if the person couldn't let it go.\nSketches of a house with smoke that rises\nfrom a chimney drawn too tall, too thin.\n\nThe last page holds a date: two years ago.\nA man behind me points. I hand it forward.\nHe opens it, his jaw goes slack and still.\nHe tucks it in his coat without a word\nand gets off at the next stop in the rain.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000401",
+      "topic": "a radio playing in another apartment",
+      "form": "elegy without overt sentimentality",
+      "title": "Through the Wall",
+      "poem": "The neighbor's radio hums past midnight\u2014\nsome talk show host's voice thin and bright,\na commercial for denture adhesive, then\na song I heard when my father was still here.\n\nI don't turn it off. I lie in darkness\nlistening to her listening: the volume drops,\nrises again. Once, I hear her laugh.\nThe plaster wall is thinner than I thought.\n\nBy morning, silence. I imagine her\nasleep at last, the radio's red eye\ndimmed. But there's a smallness to the quiet\nthat wasn't there before\u2014a room where someone\nlives alone enough to need the stranger's voice,\nthe way I need to hear her need it too.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000362",
+      "topic": "a mountain road blocked by fog",
+      "form": "short lyric poem",
+      "title": "Whiteout",
+      "poem": "The road ahead dissolves to milk and stone.\nI downshift, crawling past the guardrail's ghost,\nwhere pines emerge like shoulders, then are gone.\nThe yellow line\u2014my only anchor\u2014lost.\n\nA truck's red taillights bloom and fade to blur.\nThe engine ticks. The wipers can't keep pace.\nI think of how my father used to stir\nhis coffee, eyes fixed on some other place.\n\nHe drove this road in weather twice as bad,\ndelivering parcels to the towns up high.\nI was the child who watched him, small and sad,\ndisappear into the whitened sky.\n\nNow I'm the one who leans against the wheel,\nthe fog so thick I cannot see my hands.\nI touch the horn\u2014that small, electric peal\u2014\nand wait for solid ground, for what expands.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000018",
+      "topic": "a childhood kitchen remembered years later",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Linoleum",
+      "poem": "The kitchen floor was checkered red and white,\neach square a small decision underfoot.\nMy mother's slippers whispered left, then right\u2014\nshe hummed while breaking eggs into a bowl.\n\nThe radio sat on the sill and spoke\nof weather, wars, a world that bent away\nbeyond the window's frame of geraniums.\nI sat at the enamel table, small,\n\nwatching her hands move through their ancient work:\nthe flour sifting, the butter creaming pale,\nthe batter falling from the wooden spoon\nin thick, reluctant drops. A bowl of heat.\n\nNow when I enter any kitchen\u2014mine,\na friend's, a restaurant's bright fluorescent space\u2014\nI smell nothing but bread that will not rise.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000117",
+      "topic": "rain on a hospital window",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Waiting Room",
+      "poem": "I watch the rain slides down the glass like salts\nfrom someone's cheek\u2014my mother's, years ago\nwhen father died. The nurse comes in, assaults\nthe IV drip with practiced hands, says slow\n\nrecovery takes time. I nod and stare\nat how the drops collect, then race, then merge\ninto one larger drop that plummets where\nthe others fell. Outside, the world's a dirge\n\nof gray on gray. A gutter overflows.\nI think about my daughter\u2014how she cried\nwhen I told her that Grandma finally goes,\nthen asked to see my phone. That's when I died,\n\nnot here, not now, but in that moment's glance\nwhen her thumbs scrolled away from my last chance.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_001168",
+      "topic": "a pear tree beside a cemetery road",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the Orchard-Keeper",
+      "poem": "Dear Thomas, the pear tree still stands by the gate\nwhere the hearse turned left toward the limestone rows.\nIts branches bend under the weight they know\u2014\nnot fruit alone, but something intimate.\n\nI watched it drop its blossoms on the road\nlast April, white against the fresh-turned earth.\nThe groundskeeper complained. I thought of birth,\nhow nothing's clean when it's being bestowed.\n\nYou'd say the tree was indifferent to death,\njust doing what the seasons ask of wood.\nBut I've seen how it leans toward where it stood\u2014\nthe cottage where you drew your final breath\u2014\n\nas if some root beneath the asphalt learned\nthe exact direction that you never turned.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000585",
+      "topic": "a bicycle chained to a tree for years",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Bicycle",
+      "poem": "A Schwinn left locked against the oak one June,\nits owner called away, a job, a move.\nThe chain grew thick with rust within the shade,\nand no one came to claim what they had made.\n\nThe tires cracked to powder, spoke by spoke.\nThe seat became a perch for crows. The spokes\ncaught leaves each fall and held them like a shrine.\nThe paint flaked off in strips of red and white.\n\nA child asked once, \"Why doesn't someone take it?\"\nHer mother said, \"It doesn't matter\u2014make it\na lesson: things get left. Things don't come back.\"\nThe chain bit deeper where the bark turned black.\n\nBy year four, rust had eaten through the frame.\nBy year seven, nobody knew its name.\nBut every spring the tree grew thick and green\nand held the bicycle within its lean,\n\nuntil the chain gave way one winter's storm.\nThe bike fell rust-side-down, no longer worn,\njust metal returning to the ground from which\nit came\u2014and still the tree won't shed its rich,\n\nforgiving bark where nothing now remains\nbut scars too small for anyone to name.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000248",
+      "topic": "a child learning the names of clouds",
+      "form": "meditative poem with a turn near the end",
+      "title": "Nomenclature",
+      "poem": "The boy points upward, naming what he sees:\na cumulus, she says, like cauliflower,\nand he squints hard to match the shifting mass\nto something he has eaten, never loved.\n\nShe teaches him the Latin names like spells\u2014\ncirrus, stratus, nimbus\u2014each one meant\nto pin the vapor down, to make it real,\nas if a word could hold a thing that dies.\n\nHe practices for weeks. A cloud appears,\nand he announces it with perfect pride,\nthe name exact, official, true. She smiles.\nBut clouds ignore the alphabet we speak.\n\nOne morning, watching cumulus dissolve\ninto a wisp, then nothing, he asks why\nthe name stays fixed while everything it names\nhas already become the sky itself.\n\nShe has no answer. Both of them go mute,\nstill watching where the cloud used to be real.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000484",
+      "topic": "a greenhouse in late autumn",
+      "form": "prose poem with poetic compression",
+      "title": "November Glass",
+      "poem": "The tomato vines have turned to paper. Leaves curl inward like old hands refusing warmth, and the fruit hangs swollen and useless, too late in the season to ripen. Outside, the maples have already surrendered. Inside, the air tastes of rust and wet soil. A forgotten watering can sits beneath the potting bench, its spout aimed at nothing. The glass roof catches what little light remains\u2014a smeared, insufficient gold\u2014and throws it back at the plants that no longer know how to want it. You come here less often now. The orchids your mother gave you are brown at the edges. You know you should remove them, should clear the dead growth and make room for next spring, but instead you water them anyway, these failures, these proof of your unreliable hands, and the droplets bead on the waxy leaves like they might hold, like anything might hold if you refuse to leave.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000537",
+      "topic": "the quiet after fireworks",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Watcher Stays Behind",
+      "poem": "I hear the crowd pour toward the parking lot,\ntheir voices cracking with the last hurrah,\nwhile I remain among the trampled grass\nand paper tubes the mortars left behind.\nThe sulfur taste still coats my tongue and teeth.\nMy ears ring with a sound like tinnitus\u2014\nnot quite the whistle, not quite gone to black,\nbut something in between that fills the skull.\n\nI pick a spent shell from the ashy ground.\nIt's warm. The metal's still alive with heat\nthat fades into my palm like something sick.\nMy daughter's hand was in mine all night long,\nher neck craned back to watch the gold cascade\u2014\nbut she forgot to let it go just now.\nShe's in the car with Mom, already bored,\nalready scrolling through her bright little screen.\n\nThe silence here is not the peace they sell.\nIt's everything that's burned away. It's white\nnoise in the bone. It's what remains when joy\ngoes thundering into the upper air\nand leaves us standing in the empty field,\nthe smoke still drifting like a question mark,\nour faces lit by nothing but the moon\u2014\nand knowing that she'll never come back here.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000682",
+      "topic": "an aquarium after the visitors leave",
+      "form": "ode to an ordinary object",
+      "title": "After Hours",
+      "poem": "O tank of filtered silence, how you gleam\nbeneath the low fluorescent strip at night\u2014\nno child's pressed palm against the glass, no scream\nof \"Look! A castle!\" spilling through the light.\n\nThe gravel settles where the filter churns,\na steady whisper only you and I\ncan hear. Each coral polyp slowly turns\nits tentacles to feed on what drifts by.\n\nThe angelfish, released from staring eyes,\nresumes its figure-eight without the stress\nof tapping glass. No one's here to revise\nits solitude into an audience.\n\nI stand alone beside your glowing frame\nand think how little separates the seen\nfrom what we miss\u2014how creatures bear the same\nsmall lives whether observed or unforeseen.\n\nThe pump hums on. You'll open in the dawn.\nTonight you're only what you are: withdrawn.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000936",
+      "topic": "a barber sweeping hair after closing",
+      "form": "imagist poem focused on concrete details",
+      "title": "Last Sweep",
+      "poem": "The broom's straw bristles catch the gray\nthat fell from temples, napes, and crown\u2014\neach curl a small biography of day.\nThe shop lamp casts its amber down.\n\nHe gathers what the clippers left:\ndark threads mixed with the silver strands,\nthe weight of forty years of deft\nsmall motions from his practiced hands.\n\nThe mirror shows his own hair thin,\nreflected in the glass where faces turned\nto see themselves remade, their skin\nstill damp where hot towels burned.\n\nHe sweeps the pile toward the door.\nTomorrow men will come again.\nTonight the floor holds nothing more\nthan what was taken, strand by strand, by then.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

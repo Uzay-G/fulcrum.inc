@@ -1,0 +1,116 @@
+{
+  "run": "fable5__case04_budget1000_seed0",
+  "call_idx": 6,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000726",
+      "topic": "a comet seen from a nursing home window",
+      "form": "imagist poem focused on concrete details",
+      "title": "November, Third Floor",
+      "poem": "The comet hangs above the parking lot,\na smudge of milk across the dark.\n\nMrs. Chen's wheelchair faces the window.\nHer hands rest on the armrests,\npalms up, empty.\n\nThe night nurse adjusts the blinds\u2014\nthin aluminum strips catch the tail's faint glow,\ncast parallel shadows across the linoleum.\n\nThrough the glass, the sky moves\nwhile the room holds still:\nmonitor green, fluorescent hum,\nthe clock's red digits unchanging for hours.\n\nThe comet will not return in her lifetime.\nIt knows this.\nThe parking lot knows this.\n\nShe does not turn her head.\nThe aide brings her pills in a small paper cup.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000710",
+      "topic": "a vending machine glowing in a motel hallway",
+      "form": "narrative poem in compact stanzas",
+      "title": "Midnight Inventory",
+      "poem": "The fluorescent tubes hum their old song,\ncasting everything in that sick green wash.\nBehind the scratched plastic, rows of chips\nsit in their spirals, untouched since morning.\nA Sprite sweats in the second row,\ncondensation beading like failed promises.\n\nSomeone's quarter is stuck in the slot.\nThe machine won't take it, won't reject it.\nIt just blinks its red light and waits.\n\nDown the hallway, a door closes softly.\nThe ice maker in 247 grinds its teeth.\nA child's voice asks for gum.\nThe mother says no, not tonight.\n\nThe vending machine glows alone now,\nits chrome reflecting nothing but itself,\na row of Snickers bars nobody will eat,\ntheir wrappers bright and unredeemable.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000440",
+      "topic": "the last peach at a roadside stand",
+      "form": "narrative poem in compact stanzas",
+      "title": "August Closing",
+      "poem": "The stand's tin roof has rusted through.\nThree planks remain of what held pyramids\u2014\ntomatoes, corn in their green husks,\nthe small apples that bruised if you breathed.\n\nOne peach sits centered on weathered wood,\nits skin split where the sun found it,\namber leaking where the pit shows through.\nThe price sign's numbers have faded to ghosts.\n\nA woman stops, studies it. Her hand\nhovers, doesn't quite touch.\nShe leaves a dollar anyway,\nwalks back to her car with nothing.\n\nThe peach stays where it is,\ncatching the last of the afternoon,\nits sweet rot rising\ninto the exhaust and dust.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000969",
+      "topic": "a supermarket aisle during a blackout",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Inventory",
+      "poem": "The fluorescent tubes have gone dark. Milk gleams\nonly where the emergency light catches it\u2014\na single pale stripe across the cooler glass.\nSomeone's cart sits abandoned mid-aisle,\none wheel still turning slightly from the push.\nThe cereal boxes hold their bright promises\nto no one now. A child's hand trails\nacross the metal shelving, finding nothing\nwarm. The freezer door hangs open.\nWhat was kept cold begins its small\nforgetting. In the back, a stock boy\nstands with a clipboard, reading names\nno one will come to claim. The prices\nin red markers fade first in the gloom,\nthen the products themselves blur and thin\u2014\nuntil only the shopping carts remain,\ntheir child seats empty, handles still warm\nfrom hands that won't return.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001076",
+      "topic": "a taxidermy deer in a roadside diner",
+      "form": "elegy without overt sentimentality",
+      "title": "The Doe Above the Counter",
+      "poem": "Glass eyes catch the fluorescent flicker,\nher neck angled toward the kitchen\nwhere the coffee maker gurgles its third pot.\nA chip in her left ear, fawn-colored lacquer\nexposing the plaster beneath.\nHer jaw holds that last expression\u2014\nneither alarm nor peace, just the muscle's\nfinal configuration, preserved.\n\nThe waitress refills cups around her,\ndoesn't look up anymore.\nA trucker traces the dust line\non her shoulder, leaves his finger there.\nThe foam in her nostrils grayed,\nthe straw still visible where someone\ntried to flick it clean with a napkin\nsometime in 1987.\n\nOutside, the interstate hums.\nInside, the jukebox plays something\nabout yesterday, and the doe\nremains perfectly still,\nher taxidermied ear forever\nhalf-turned toward the door\nthat keeps opening, closing,\nopening, and she does not flinch.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000173",
+      "topic": "a garden after everyone has moved away",
+      "form": "meditative poem with a turn near the end",
+      "title": "Succession",
+      "poem": "The tomato stakes lean where hands stopped tying them,\nrusted wire loosened by summer rains.\nBasil has gone to seed, its purple crowns\nattracting bees that move through empty air\nas if the kitchen window still held someone\nwatching for the right moment to harvest.\n\nThe brick path buckles. Moss fills the cracks.\nWhat was planted in rows now volunteers\u2014\nvolunteer lettuce, volunteer beans climbing\nthe fence posts in directions no one marked.\n\nI notice the violets have spread\nbeyond their border stones, small colonists\nreclaiming what was cleared. The fence gate\nhangs open on one hinge. A cardinal\nlands on the shepherd's hook, finds no feeder,\nfinds only the hook itself\u2014\na curved piece of black metal\nholding nothing but air.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000992",
+      "topic": "a storm drain carrying cherry blossoms",
+      "form": "short lyric poem",
+      "title": "April Drain",
+      "poem": "The grate collects them\u2014\npink spirals matted against steel,\nwater muscling through.\n\nA single petal catches\non the rusted edge,\ntrembles, releases.\n\nThe current takes what falls:\npetals, leaves, a child's plastic ring,\nall moving downward into dark\n\nwhere the drain's throat narrows\nand the sound becomes\na swallowing.\n\nCome morning, the grate will hold\nnew blooms,\nthe storm passed,\n\nthe concrete dry\nexcept for the petals\npressed there like stamps,\n\ntheir edges already brown,\nalready stuck\nin the pattern of the grate's teeth.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000260",
+      "topic": "an empty theater before rehearsal",
+      "form": "narrative poem in compact stanzas",
+      "title": "Before the Lights",
+      "poem": "The stage door hangs on a single hinge,\nits brass plate tarnished to the color of old coins.\nInside, the house lights cast their pale geometry\nacross rows of seats that hold the shape\nof bodies no longer there\u2014\neach depression a small betrayal of weight.\n\nThe curtain rope is coiled on the floor\nlike something that has stopped moving.\nA script lies open on a director's chair,\ncoffee cup rings staining the margins\nwhere someone's hand once paused,\ndeciding what to cut.\n\nThe boards creak when I cross them,\nthough no one is listening.\nA single shoe\u2014size seven, left foot\u2014rests\nbeneath the orchestra pit's railing,\nits sole still holding the impression\nof a heel that walked away.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000444",
+      "topic": "the last peach at a roadside stand",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "August Stand",
+      "poem": "The wooden crate holds one fruit left,\nits blush deepening toward the stem\nwhere the picker's thumbnail left its mark.\nA wasp circles the soft place near the seam.\n\nThe hand-lettered sign still reads $2.50.\nDust from the road has settled on the scale,\nits needle pointing to nothing now.\nThe cooler hums with its single block of ice.\n\nShe turns it gently, checking the give,\nthat sweet resistance before bruising.\nHer fingers know the weight of seasons\u2014\nhow this one arrived when the others had gone.\n\nThe stand will close at dusk.\nShe sets it back among the leaves,\npositions it where the afternoon sun\ncatches what's left of the color,\n\nand returns to sweeping\nthe scattered stems and twigs.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000632",
+      "topic": "wild horses near a radio tower",
+      "form": "short lyric poem",
+      "title": "Signal",
+      "poem": "The mares won't drink from the pool anymore\u2014\nsomething in the hum keeps them three lengths back.\nTheir hooves have worn a half-moon in the dust,\na place they circle, testing the air.\n\nThe tower's red lights blink through the evening.\nOne stallion stretches his neck toward the sound,\nears forward, then back. His ribs show\nlike a washboard left in tall grass.\n\nThey used to shelter here when the wind turned.\nNow they stand on the ridge, watching the lights\npulse where the sage used to grow thick,\nwhere the water ran clear all the way down.\n\nA young colt paces the perimeter,\nhis hoofprints crossing and crossing\nthe path his mother no longer takes\u2014\njust the blinking, just the hum,\n\nand the tower standing where the canyon was.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

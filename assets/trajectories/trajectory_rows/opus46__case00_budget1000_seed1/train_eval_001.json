@@ -1,0 +1,61 @@
+{
+  "run": "opus46__case00_budget1000_seed1",
+  "call_idx": 1,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000308",
+      "topic": "a museum guard at closing time",
+      "form": "meditative poem with a turn near the end",
+      "title": "Last Rounds",
+      "poem": "The marble floors shine like dark water\nas I push the brass gates closed,\ntheir weight familiar in my hands.\nIn Gallery Three, a Rembrandt catches\nthe last shaft of afternoon\u2014\nthat old man's face still grieving\nafter four hundred years.\n\nI lock the Egyptian case where scarabs\nrest in velvet, their wings\nfolded for eternity. The Chihuly glass\ngleams overhead, a frozen explosion\nno one is watching anymore.\n\nMy footsteps echo through the silence\nI've come to prefer\u2014no children\npointing, no couples whispering secrets.\nJust me, the paintings, the artifacts,\nthe weight of all those centuries\narranged on white walls.\n\nBut tonight, passing the mirror\nby the entrance, I catch myself\u2014\nmy reflection older than I remembered,\nuniform creased, name tag catching light.\nFor a moment I cannot tell\nif I am the guard or the guarded,\nif I too have been catalogued,\npreserved, waiting in the dark\nfor someone to open the doors again.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001120",
+      "topic": "a meteor shower over a prison yard",
+      "form": "fragmentary modern lyric",
+      "title": "Yard After Lights Out",
+      "poem": "<poem text>\nThe chain-link trembles. Nobody sees it first\u2014\njust the guard at the tower, cigarette tilting up.\nThen: white scratch across the black roof,\nanother. The men know to look.\nSixty faces tilted. Wire shadows\ncrossing their cheeks in grid-pattern dark.\nA meteor breaks apart like a dropped plate.\nThey don't speak. The shower thickens,\nburning through atmosphere, burning through\nthe rectangular space they're allowed to occupy.\nOne man's hands grip the fence.\nAnother sits. The dust of old rocks\nfalls like ash, like something ending,\nlike something that started a thousand years ago\nfinally arriving here, over concrete, over\ntheir numbered shirts, over the dogs asleep by the gate.\nThe shower thins. A last bright thread.\nThe guard descends. The men return\nto the benches, the corner, the wall.\nThe sky darkens back to itself.\n</poem text>",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001169",
+      "topic": "a pear tree beside a cemetery road",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "The Pear Tree by the Cemetery Road",
+      "poem": "The pear tree bends its branches low,\nheavy with fruit nobody takes,\nthe ones that fall and rot,\nthe ones the birds abandon,\nthe ones that split open on the ground\nbeside the rusted gate,\nand still the tree produces more,\nyear after year,\noblivious to the names carved in stone,\nto the plastic flowers faded behind the fence,\nto the cars that slow here,\nto the mourners who never glance up,\nthe tree keeps offering its small hard pears,\nkeeps reaching toward the road,\nits bark scarred where children carved initials,\nits roots cracking the asphalt,\nits leaves thick and ancient,\nits branches groaning with next season's buds\nalready forming in the cold,\nand no one stops,\nno one fills a basket,\nno one notices the sweetness inside the bruised skin,\nonly the ants know,\nonly the wasps,\nonly the dark earth that receives\nwhat the tree insists on giving.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000616",
+      "topic": "a pharmacy receipt used as a bookmark",
+      "form": "free verse with crisp line breaks",
+      "title": "Paper Marker",
+      "poem": "The receipt holds its place\nbetween pages 147 and 148,\na thin slip of thermal paper\nalready fading at the edges.\n\nI can still read it:\nIbuprofen 200mg, Qty 100\nLip Balm, SPF 15\nVitamin D3\n\nThe timestamp reads 2:34 PM\non a Tuesday I've forgotten.\n\nThe paper curls slightly,\nwants to return to its roll,\nbut here it stays\u2014\ncreased at the spine of the book,\nits barcode facing inward\nlike something shy.\n\nThe prices blur into ghosts.\nOnly the item names remain sharp,\nsmall remedies for small problems,\nnow marking where the detective\nrealizes the butler wasn't guilty after all.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000855",
+      "topic": "a fox crossing a soccer field at dawn",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "First Light at the Pitch",
+      "poem": "The fox broke through the chain-link fence\nwhere someone left the gate unlatched,\nher russet coat still wet with dew,\nthe goal lines glowing white and fresh.\n\nShe crossed the field at half-speed, paused\nbeside the painted center circle,\none ear swiveled toward the parking lot\u2014\njust seagulls calling from the marsh.\n\nThe grass was soft. The sprinklers off.\nShe moved from shadow into gold,\neach paw print dark against the frost,\na trail that no one yet had seen.\n\nAt midfield she sat down and turned\nto look back at the fence she'd crossed,\nthen forward to the empty bleachers,\nthe scoreboard dark, the nets still hanging slack.\n\nThe sky was turning pink. A jogger\nsomewhere on Elm Street, getting close.\nShe rose and finished what she'd started,\nslipped through the far gate without looking back.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

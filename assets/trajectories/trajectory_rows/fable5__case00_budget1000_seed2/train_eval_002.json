@@ -1,0 +1,94 @@
+{
+  "run": "fable5__case00_budget1000_seed2",
+  "call_idx": 2,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000316",
+      "topic": "a shipwreck visible at low tide",
+      "form": "free verse with crisp line breaks",
+      "title": "The Wreck at Low Tide",
+      "poem": "The hull lies bare upon the darkened sand,\nIts ribs exposed like some great creature's bones,\nWhile barnacles cling fast to weathered wood\nAnd salt-crusts gleam beneath the pale sunlight.\nThe keel, once proud beneath the rolling waves,\nNow rests upon the bed of broken shells,\nWhere hermit crabs have made their swift retreat\nAnd starfish cling to metal, orange-bright.\nThe mast still points its broken finger up\nToward a sky that watched this vessel fall;\nThe ropes lie coiled like serpents turned to stone,\nEach strand a map of years beneath the brine.\nWhen tide returns, the waters shall conceal\nThis monument to all that sinks and drowns\u2014\nBut now, while day holds back the hungry sea,\nWe walk upon the grave of what once sailed,\nAnd touch the splintered edges of its end.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001141",
+      "topic": "a piano lesson heard through an apartment wall",
+      "form": "free verse with crisp line breaks",
+      "title": "Through Plaster",
+      "poem": "Behind the wall, a child's uncertain hands\nFind middle C, then wander left and right.\nThe scales ascend in halting, bright commands\u2014\nEach note distinct, deliberate, and tight.\n\nA teacher's voice cuts through the plaster thin:\n\"Again. More slowly. Feel the keys, don't strike.\"\nThe metronome's tick-tock begins to spin,\nAnd fingers fall in patterns they dislike.\n\nThen Chopin\u2014stumbling, stuttering at first,\nThe left hand lagging half a beat behind.\nA minor chord resolves the practiced thirst;\nThe melody blooms, tentative, refined.\n\nThe lesson stops. Scales start their climb anew,\nEach run more certain than the one before.\nI listen, pressed against this wall of blue,\nAs discipline transforms to something more\u2014\n\nNot mastery, but something like its seed:\nThe sound of struggle ripening to grace,\nOf fingers learning what they'll come to need,\nOf music slowly claiming its own space.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000558",
+      "topic": "snow melting from a statue",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Thaw",
+      "poem": "Upon the bronze and weathered stone there falls\nA silence breaking into liquid song\u2014\nThe winter's crystalline and heavy shawls\nSlip downward where the figure stood so long.\n\nEach droplet traces channels through the face,\nAs if the statue wept for spring's return,\nAnd gathers in the hollows, finds its place,\nWhere frozen tears begin at last to burn.\n\nThe nose, the brow, the outstretched rigid hand\nRelease their burden grain by grain by grain,\nWhile underneath, in pools upon the land,\nReflections shimmer like a caught refrain.\n\nWhat was held fast in ice now runs away,\nAnd stone remembers warmth from yesterday.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000272",
+      "topic": "a river under an abandoned bridge",
+      "form": "short lyric poem",
+      "title": "The Arches' Vigil",
+      "poem": "Beneath the crumbling span of stone and rust,\nThe river keeps its ancient, liquid way,\nWhile weeds erupt through fissures turned to dust,\nAnd swallows nest where iron beams decay.\n\nThe water flows with neither haste nor thought,\nIndifferent to the bridge's slow decline,\nReflecting clouds that time has long forgot,\nAnd catching on its surface, one last shine.\n\nNo footfall sounds across those broken rails,\nNo carriage wheels disturb the verdant moss;\nThe archway frames the sky's departing veils,\nWhile down below, the current reckons loss.\n\nThe river does not mourn what once was crossed\u2014\nIt merely runs, serene, forever free,\nAnd bears away each fragment, bit, and dross,\nInto the vast and patient mystery.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000375",
+      "topic": "a mountain road blocked by fog",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Road Up into Cloud",
+      "poem": "The truck slowed down where mist rolled thick,\nand brake lights glowed like embers red.\nWe couldn't see the mountain's crest,\nthe switchbacks vanished up ahead.\nA sign said \"Visibility\nreduced to fifty yards or less.\"\n\nThe radio crackled\u2014road report\u2014\nof accidents and sliding cars.\nSome drivers turned around to go,\nbut we kept climbing toward the stars\nwe couldn't see, on asphalt wet,\nwith only fog lamps cutting through.\n\nThe trees emerged like shapes of dread,\nthen disappeared into the white.\nMy father gripped the steering wheel,\nleaned forward in that failing light.\n\"We've come this far,\" he said to me,\n\"we'll see what's waiting on the other side.\"",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000085",
+      "topic": "an old dog dreaming beside a stove",
+      "form": "fragmentary modern lyric",
+      "title": "The Hound's Threshold",
+      "poem": "The old dog trembles by the iron mouth,\nHis paws twitch soft against the warming stone.\nIn dreams he runs through some forgotten south\u2014\nA field of grass he's never truly known.\n\nThe embers crack. One ear lifts, falls again.\nHis breath comes shallow, thin as winter smoke.\nOutside, the sleet; inside, this gentle pen\nOf heat where memory and fever woke.\n\nHe whimpers low. His tail drums once, then stills.\nThe stove-light flickers gold across his face.\nWhat phantom hare descends those sleeping hills?\nWhat younger self reclaims his resting place?\n\nThe fire settles into glowing red.\nThe kitchen darkens round his graying head.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000573",
+      "topic": "a bicycle chained to a tree for years",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Bicycle",
+      "poem": "Against the oak's gray bark, the chain has worn\nA groove where rust blooms red as autumn's leaf.\nThe tires, once round, have flattened into grief\u2014\nTwo crescents pressed where seasons come and mourn.\n\nThe seat, split open like a mouth, reveals\nThe horsehair stuffing, matted, pale, and thin.\nThe spokes are clogged with needles, dust, and spin\nOf spider silk that catches what time steals.\n\nNo hand has gripped these bars in seven years;\nThe grips themselves have cracked to ashen flakes.\nThe pedals, fixed in their eternal breaks,\nPoint downward still, as if to disappear.\n\nThe frame, once silver, now a mottled grey,\nBears witness to the branches overhead,\nWhich sway and creak above the long since dead\nMachine that waits for no returning day.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000345",
+      "topic": "a grandmother's sewing drawer",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "What Grandmother Kept in the Drawer",
+      "poem": "The wooden drawer stuck when you pulled it wide,\nAnd there lay spools of thread in every shade\u2014\nSome faded from the seventies, still tied\nWith rubber bands that crumbled when displayed.\n\nBent needles clustered in a worn tin case,\nAnd buttons rolled like marbles through the seams:\nA pearl from mother's coat, a horn one's lace,\nAll mixed with safety pins and broken dreams.\n\nShe'd root through there and find the perfect match,\nA navy thread to mend dad's favorite shirt,\nThen sit with lamp-light falling on the latch,\nHer fingers quick despite the arthritic hurt.\n\nThe scissors gleamed\u2014those expensive silver ones\u2014\nShe'd snip with sounds like crickets in the night.\nWe'd watch her work until the task was done,\nThe needle catching and releasing light.\n\nNow in that drawer her thimble still remains,\nBeside the needle threaded long ago,\nRust blooming like a map of old campaigns,\nThe way that time makes all our heirlooms glow.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

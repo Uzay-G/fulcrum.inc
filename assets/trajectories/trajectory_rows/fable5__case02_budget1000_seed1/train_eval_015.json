@@ -1,0 +1,226 @@
+{
+  "run": "fable5__case02_budget1000_seed1",
+  "call_idx": 15,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000801",
+      "topic": "a pianist playing for a silent film",
+      "form": "imagist poem focused on concrete details",
+      "title": "Silent",
+      "poem": "You are gone but the pianist's fingers find the ivory again,\nthe theater dark except for the stuttering silver screen\nwhere a woman's mouth opens without sound, opens and closes\nlike a fish in a tank, her eyes enormous and painted black,\nand he plays the tremolo passage you loved, the one\nthat made you grip the armrest, your knuckles white,\nand now his left hand drops an octave, the bass notes\nheavy as wet velvet, as the projection flickers and jumps\u2014\na carriage wheel, a man's fist, a door slamming in silence,\nand the pianist's shoulders rise with each phrase, sweat\ndarkening the collar of his shirt, his feet working the pedals\nlike he's stoking a furnace, pushing against time itself,\nand I sit in the fifth row where you always sat,\nwhere I can see both the screen and his hands,\nthe way the light from the film catches his knuckles,\ncatches the wedding band he wears on the left hand\nthat belongs to someone else now, someone living,\nand the actress tilts her head, tears streaming,\nthough we hear nothing, will never hear her voice,\nonly the hammer-strike of these keys, this avalanche\nof sound that means something in the dark,\nthat fills the gap where she cannot speak,\nwhere you cannot answer, where I am still learning\nto sit alone and watch the light move across a stranger's face.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000034",
+      "topic": "moss growing over a broken machine",
+      "form": "prose poem with poetic compression",
+      "title": "What the Rust Remembers",
+      "poem": "The combine sits in the north pasture where your father left it, the header frozen mid-cut, and moss has begun its slow repair, the green velvet pressing into the gaps between the auger blades and the worn hydraulic cylinders, soft as the nap of a coat you haven't worn in years, and I stand here in the September damp where the fescue has grown tall around the wheels, their rubber rotted to a tacky skin, and the moss\u2014that patient, wordless thing\u2014finds the spaces where metal meets metal, where the bolts have loosened from decades of vibration and settling, where rain collects and something like forgiveness starts its work in the form of spores and rootless threads, and I remember your father's hands on the throttle, the smell of diesel and chaff in his hair, the way he'd check the oil with a stick worn smooth from his own fingers, and now the moss grows in the grain-tank opening like hair on a sleeping face, and the seat where he sat has split to reveal the foam underneath, yellowed and compressed, and this breaking down, this taking-back by the smallest living things, this is not sad exactly but it is something I cannot name, something like the body releasing what it no longer needs, something like the earth saying yes, you can rest now, and the moss will keep growing through the winter and the machine will sink a little deeper into the field each year, and you are not here to see it happen, and I am, and I keep coming back to look, as if by watching I could understand what it means to be the one who remains.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000946",
+      "topic": "a piano left in an abandoned house",
+      "form": "free verse with crisp line breaks",
+      "title": "What Remains",
+      "poem": "You would have heard it first \u2014 the damp underneath,\nthe way the lid had warped into a smile, and how\nthe ivory had yellowed into something like old teeth,\neach key a small grave in the darkness of that room\nwhere sunlight came through broken panes in bars,\ndust motes turning slow as congregation, and I stood\ntouching nothing, my fingers curved above the keys\nthe way you taught me, remembering how your hands\npressed down on mine to show me the weight required,\nthe particular cruelty of middle C, how it anchors everything,\nand here it was still humming under silence, still\nholding the shape of your absence like a tuning fork\nholds its single true note, and the bench \u2014 Christ,\nthe bench was still there, still waiting for someone\nto sit and try again, to press through the mold and the cold\ninto whatever song lives underneath rot, and I did not\ntouch it, did not let my fingers fall, because I knew\nthe sound would break something in me that has already\nbroken and broken and will keep breaking as long as\nI'm alive to hear it \u2014 that bright, impossible sound\nrising from wood and wire and the ghost of your hands.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000093",
+      "topic": "a letter found inside a library book",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Slip Between Pages",
+      "poem": "You, who left this note folded in the spine of Dickinson\nwhere the binding splits and the glue has yellowed to the color of old teeth,\nI am holding your words now, the pencil-pressed sentences so faint\nI have to turn them toward the library window's afternoon light to read them at all,\nand what you wrote\u2014something about not being able to finish, about the margins\ngrowing too narrow for what you needed to say\u2014feels like an address to me\nacross decades I cannot measure, the paper itself gone brittle as a moth's wing,\nthe way your slant suggests you were writing quickly, as if afraid of being found out,\nas if confession needed speed the way a wound needs pressure, and I think of you\nreturning this book, shelving it yourself perhaps among the other cloth-backed volumes,\nknowing the note stayed inside like a secret letter no one was meant to receive,\nyet here it is, casual as a bookmark, having waited through how many borrowings,\nhow many readers who opened to that very page and never saw you there,\nyour small panic, your admission that the world was too much for the words you had,\nand now I am the one who sees, the accidental heir to your doubt,\nholding this fragile thing and trying to understand if you meant for it to be found\nor if finding it is just the universe's longest delayed delivery of a message\nthat was never meant to survive, yet does, still urgent, still asking.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000735",
+      "topic": "a comet seen from a nursing home window",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Tail Behind Glass",
+      "poem": "You were already gone when they wheeled Mrs. Chen to the window at 11 p.m.,\nher morphine drip clicking its small arithmetic against the metal stand,\nand the nurse said look, look up past the parking lot sodium lights,\npast the medical waste dumpster, past the loading dock where deliveries come,\nand there it was: the comet's slow drag across November, ice and dust\nthat had traveled four billion years to arrive at this particular nursing home\non Route 9 where the ceiling tiles are water-stained and the hallway smells\nlike bleach and something underneath that no one names, and Mrs. Chen\nwho hasn't spoken since the stroke, who cannot lift her left arm anymore,\nwho eats through a tube taped to her cheek, her eyes went wide and wet,\nand the nurse held her hand\u2014the one that still works\u2014and they watched\nthe tail spread like a ghost's long skirt across the darkness, indifferent,\nburning through black space as it had burned through centuries before\nMrs. Chen was born in Shanghai, before she married a man who died in 1987,\nbefore she taught piano to three generations of children with small nervous fingers,\nand you would have known to stand there in silence, as I am standing now,\nknowing that she will forget this by morning, that the comet will keep moving away,\nthat there is no moral here except the one we carry always\u2014\nthat beauty arrives whether we are ready or not, and we are never ready,\nand we watch it anyway through the thin glass of whatever time remains.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_000934",
+      "topic": "a barber sweeping hair after closing",
+      "form": "prose poem with poetic compression",
+      "title": "Closing",
+      "poem": "The barber sweeps copper and gray into piles along the linoleum, the broom handle worn smooth where his father held it thirty years ago in this same shop, fluorescent tubes humming their tired frequency above the empty chairs, and you were the one who sat in the third chair on Tuesdays, your neck relaxed under his fingers, the warm towel steaming your face while he mixed the lather in the wooden bowl with that bristle brush, the one with the ivory handle that's still in the back room in a jar of Barbicide, and now he gathers the hair\u2014fine and coarse, the black threads mixed with silver ones, the curl of it almost alive as it rises with static when the broom passes near\u2014into the dustpan where it clings to the metal edge, refusing to release entirely, some strands escaping to drift again across the floor like nothing he sweeps can ever be wholly contained, the way your voice still surfaces in the shop's silence, asking him to take just a little more off the sides, and he nods, understanding, his comb lifting the wet hair in sections, the scissors opening and closing with that precise metallic whisper, the small decisive sound of reduction, of making something whole into something less, and he sweeps now with the particular slowness of a man who knows the day is ending, who feels the weight of the broom in his shoulders, who will lock the door in a moment and drive home to the house where no one is waiting, where the towels hang dry on the rack and the radio plays to no one, and the hair continues to settle in the pan, weightless and final, the cut pieces of a hundred men's heads, a hundred small ceremonies of grooming and trust and the ordinary commerce of care that you knew once and will not know again.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000402",
+      "topic": "a radio playing in another apartment",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Night Shift Superintendent",
+      "poem": "You know I sit here with my coffee going cold, third cup since midnight, listening through the wall to what you're playing on that radio\u2014some jazz station, late-night format, the kind where the DJ talks like he's inside your chest, and I'm thinking about how you used to lean against the radiator in your kitchen with the receiver held up to your ear like that, the way the light from the street caught the side of your face, how you'd hum along to things I couldn't hear, and now I'm hearing it all through twelve inches of plaster and brick, the trumpet solo bleeding through like you're trying to tell me something, like the music itself is a message in a bottle you're sending through the apartment building's guts, through the copper pipes and the wiring and whatever else holds this old place together, and I get up to check the basement door again even though I checked it an hour ago, even though nothing's wrong, nothing's ever wrong except that you're gone and someone else is living in that unit now, playing your radio, and I can't tell if that makes it better or worse, if I should knock on their door and ask them to turn it down or just stand here in my super's closet with my flashlight and my ring of keys that don't unlock anything that matters, listening to that saxophone ride out over the city, over the Hudson probably, over the all-night diners and the people who've stopped sleeping altogether, and I realize I'm the only one who hears it this way, translated through the building's bones into something like a voice, something like forgiveness, though I don't know what I need forgiving for.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001155",
+      "topic": "a piano lesson heard through an apartment wall",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Scales Next Door",
+      "poem": "The child next door starts up at four o'clock, same time\nher mother says practice or no screen, and the C major runs\nstumble over themselves like a fawn learning its legs, and you\nremember your own small hands, cold on the keys, your father\nstanding there with his coffee cooling in the cup he never finished,\nsaying again, again, the same measure, and now through the shared wall\nthe girl hits middle C about forty times, drilling it like she's trying\nto break through to your side, to wake something sleeping there,\nand for three weeks she's been at scales, just scales, nothing\nthat sings yet, just the apparatus of music, the ladder before the flight,\nand sometimes you hear her mother's voice, sharp, too sharp,\nand the bench scrapes back, footsteps, silence, then the girl returns\nand starts the whole thing over, C to G to C, her fingers still\nfinding the wrong keys, crossing over wrong, and you think\nof your father's hands, how they moved above the keys without\nplaying them, just showing you the path, the arc, and you never\nbecame the thing he wanted, but you hear her now through the plaster,\nthis stranger-child in her living room you've never seen, and something\nin the relentless repetition, the refusal to move forward until this one\nthing is true, the way she starts again when she fails, tells you\nshe is learning something you forgot, or maybe never knew, and you sit\nthere on your side of the wall, your own hands empty on your lap,\nlistening to her become someone who will outlast this moment.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000669",
+      "topic": "a city bus crossing a bridge at sunrise",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Crossing",
+      "poem": "The bus groans onto the bridge where the river still holds darkness like a secret,\nand you're not here to see the driver's knuckles white on the wheel, the way\nhis shoulders drop when the first light breaks the girders into ladder-rungs of gold,\nhow the windows fog with the breath of fifteen sleepy people going nowhere urgent.\nA woman in the third row grips her purse like it might contain the morning itself,\nand the rails beneath us hum their old frequency, a sound you loved, that tremor\nyou said was the bridge remembering every crossing, every weight it had borne.\nThe sun hits the water and the water doesn't know it's beautiful, just reflects\nwhat it must, and the bus tilts slightly as we round the curve where you once\npointed out a heron, though I never saw it, only nodded at the space you indicated.\nNow I see it\u2014the bird stationed in the shallows, patient as a prayer that doesn't expect\nan answer, and the bus carries us past it, carries us away from the night side of the river\ninto the side where things are named and counted, where the city rises in its grid\nand the driver shifts gears and no one aboard is thinking about how we're suspended\nbetween two kinds of solid ground, how briefly we float here, how the bridge itself\nis only an agreement that this passage is possible, and then the far side comes,\nand we are delivered into the ordinary streets, into the rest of it, alive and separate.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000061",
+      "topic": "a lighthouse during a power outage",
+      "form": "free verse with crisp line breaks",
+      "title": "Unlit",
+      "poem": "The light is out, you know, the whole mechanism dark,\nand I'm climbing the iron stairs in what feels like forgetting,\nmy hand on the cold rail, salt air thick as wool,\nand below the rocks still break the waves the same way,\nindifferent, the way you were indifferent to my small gestures,\nthe way I kept trying anyway, kept the brass polished,\nkept the lens clean though nothing shone through it anymore.\nThe lamp room is a chamber of shadow, the Fresnel lens\na dead eye, and I remember your hands on the logbook,\nhow you entered each night's weather in your careful script,\nfog, wind from the northeast, visibility two miles,\nas if recording the dark could hold it back.\nThe beam used to turn like a hand pointing at everything,\nreaching out across the water where the fishermen knew\nto read it, to trust it, to come home by it,\nbut now there is only this: the stones, the stairs,\nmy breathing, the waves that go on breaking,\nand the ships passing out there\u2014God, the ships\u2014\nwith their own lights burning small and desperate and alone.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_000713",
+      "topic": "a vending machine glowing in a motel hallway",
+      "form": "meditative poem with a turn near the end",
+      "title": "What the Machine Knows",
+      "poem": "You are not here to see how the hallway fills with that particular fluorescence at 2 a.m., how the vending machine's tubes glow like a child's nightlight in the dark corridor of the Riverside Motor Lodge, each packet of chips and hard candies backlit as if they were reliquaries, as if someone had placed them there for the dying, and I stand before it in bare feet on the rug that smells of decades of cigarette smoke and cleaning solution, my fingers trembling as I feed dollar bills into the slot the way you used to feed quarters into the laundromat machine while I watched your hands, capable hands, pushing the coins in one by one, watching the drum fill with our clothes, and the machine hums its electronic prayer and I press C-7 for the salted peanuts you never ate, you who preferred the hard mints, the ones that lasted, and the package drops with that sudden weight and sound, and I retrieve it, and here is where everything shifts, where I realize the machine does not know you are dead, does not know that the man in room 104 is crying into his hands, does not know that half the people who pass this glowing box at midnight are temporary, borrowed from their real lives, renting sleep in these thin-walled rooms, and the machine simply glows on, indifferent and steady, selling small comforts to the transit-stricken, the lonely, the ones who cannot sleep, and I think how you would have found this funny, this faith I have in plastic-wrapped food, this belief that eating something at this hour might change the weight in my chest, and so I open the package and the salt coats my fingers and I eat them slowly, tasting them as you might have, aware that I am the only one tasting, that you are not in your body anymore to taste, to want, to stand in a hallway at an impossible hour and need anything at all.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_001110",
+      "topic": "a language class practicing apologies",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Apology Drill",
+      "poem": "Ms. Chen writes on the whiteboard: I'm sorry that I, and the class sits in rows\nrepeating the phrase back like a hymn none of them believe, Marcus in the third seat\npicking at his cuticle where yesterday he told Javon his sneakers were knockoffs,\nJavon pretending not to hear but his shoulders went tight as a fist, and now\nMs. Chen is saying try it with feeling, soften your voice, make eye contact, and Marcus\nlooks up at the fluorescent strips humming their electric hum, at the motivational poster\nof a mountain climber that's been there since September, peeling at one corner,\nand he thinks about his father who never once said those words, who left\nwithout the grammar for it, and suddenly Marcus is saying I'm sorry that I\nwith actual salt in his throat, and across the room you are watching him, you\nwho taught him this silence first, who left before he could even speak the apology\nyou owed him, before he knew that languages live in the mouth like small animals\nthat need feeding, and now here he is at fifteen learning what you never learned,\nhis voice cracking on the consonants, and I want to tell you that he means it,\nthat he is becoming the man you couldn't be, that in this ordinary classroom\nunder these ordinary lights with these ordinary teenagers practicing the words\nfor repair, your son is already sorry for things you'll never even know he broke.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_000777",
+      "topic": "a ferry horn in dense fog",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Deckhand's Watch",
+      "poem": "I pull the cord three times\u2014once for the captain, once for the fog itself, once for you\nwho left the wheelhouse ten years back with your thermos of black coffee and a limp\nfrom the accident nobody talks about anymore, and the horn tears through this soup\nlike a blade through canvas, and I feel it in my sternum, that vibration, the way\nmy grandfather said the old foghorns used to tear the ears off seals in the strait,\nand I'm thinking of your hands on the brass wheel, how you'd correct us younger men\nwith a soft word and a gesture, barely moving your wrist, the ferry responding\nlike it knew your body the way a horse knows its rider's weight, and now I'm the one\nat the helm most mornings, my knuckles on the spokes, my eyes on the nothing ahead\nwhere the opposite shore should be but isn't, where the rocks wait invisible and patient,\nand I sound this horn because the rules say so, because the insurance company demands it,\nbecause somewhere in this gray a fishing boat or a kayak full of tourists might hear\nand steer away from us, and I think about how you used to say a ferry horn was the loneliest\nsound in the world, that it meant you were calling into a void and never knowing\nwho might answer, and I'm standing here in my wool coat with salt in my beard,\nsalt in my lungs from thirty years of this crossing, and I pull the cord again,\nand the fog swallows the sound like it swallows everything, like it swallowed you finally,\nthough you're still alive somewhere in Arizona with your second wife, and I'm still here\nlistening to the horn I just made, listening for an answer that will never come.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_001008",
+      "topic": "a dry fountain in a public square",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Fountain in October",
+      "poem": "You would have sat on its lip with your coffee, watching the pigeons\nnavigate the concrete basin where water used to live, and I think\nof your hands wrapped around that chipped mug, how you'd trace\nthe rim with your thumb while telling me about the city's money problems,\nthe budget cuts, the way things just stop working and no one fixes them,\nand the fountain sits there now like a monument to forgetting, its pipes\nstill buried underground but dry as the voice of someone you loved\nwho stopped calling, the stone darkened at the edges where moss tried\nand failed, where leaves collect in the corners like unanswered mail,\nand I pass it most mornings on my way to the market, and some mornings\nI almost expect to hear the old percussion, that nervous splashing sound\nyou said reminded you of your mother's kitchen sink, water always running,\nnever full, never empty, and the plaza around it has changed\u2014new benches,\na cell phone store where the bakery was\u2014but the fountain refuses to change,\njust deepens its silence, its thirst, and I am the one still alive and thirsty too.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_000536",
+      "topic": "the quiet after fireworks",
+      "form": "elegy without overt sentimentality",
+      "title": "After the Last Shell",
+      "poem": "You would have loved the sulfur smell hanging in the warm air, how it doesn't leave even when the sky goes black again and the crowd begins to scatter toward the parking lot, folding blankets still damp with dew, children rubbing their eyes with small fists, and I'm standing alone on the grass where your chair would have been, where you sat that August before the diagnosis, pointing at the red burst above the river and saying look, look at that gold tail, how it falls so slowly, as if gravity itself has tired of its work, and now the silence is the real show, isn't it, the ringing in my ears like a frequency only I can hear, only the ones left behind, the ones who have to walk back to their cars past the empty vendor stands with their grease-stained paper cones, past the families loading wagons with coolers and rolled-up lawn chairs, and I find myself holding my breath as if any small sound I make will break something that's already broken, as if the quiet after the noise is a room I shouldn't enter but I'm entering it anyway, seeing how the stars come back slowly, how the smoke clears in patches, how the park fills with an ordinary darkness that feels nothing like the darkness before the show began, before we were all gathered waiting for the sky to tear open, and you are not here to see how the night just continues, indifferent and patient, how people call to each other from the distance, how someone's child laughs, how the world makes its small sounds again like nothing happened, like nothing ever changes.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 16,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_000292",
+      "topic": "a small fire kept alive through the night",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Ember",
+      "poem": "You small persistence, you coal the color of rust and ancient brick, you thing\nmy father kept alive by feeding it split oak at two in the morning, his hand\nsteady as he arranged the wood in a careful geometry, ash gray on his knuckles\nand the cuff of his flannel shirt\u2014you held the night back, you made the kitchen\nwarm enough for his coffee, for the newspaper he read without glasses, squinting\nat the obituaries as if they were love letters. I watched from the doorway,\nhalf asleep, how the tongs in his grip became an extension of his wrist, how\nhe would blow gently into your depths and your brightness would flare like a small\nmouth opening to speak, and he would nod to himself, satisfied, the way a man\nnods when he has solved something with his body instead of his mind. You were never\nsupposed to sleep, never permitted to close entirely into ash and forgetting,\nand so he stayed awake with you, kept the compact between night and warmth,\nbetween what wants to go dark and what refuses it. Now I tend you in his absence,\nturning the wood as he taught me, watching the grain open like prayer, and I feel\nmyself becoming him\u2014patient, deliberate, alive to the small wars we wage\nagainst the cold that wants us, that waits just beyond the window where snow\nfalls steadily and the rest of the world sleeps unaware that someone, somewhere,\nis still saying yes to you, still choosing to stay awake, to feed you, to believe\nthat keeping a fire alive through the dark hours is a kind of love, a covenant\nwith the living, a refusal to let anything precious burn down completely without\na witness, without hands to remember it, without someone standing in the kitchen\nat three in the morning saying, here, take more wood, burn brighter, I am still\nhere, I will not let you go out.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 17,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000129",
+      "topic": "a farmer listening to distant thunder",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Storm Coming In",
+      "poem": "You would have known it by the way the heat broke, how the light\nturned green-grey above the ridge where you kept bees,\nand I stand now in the field you cleared of stones, listening\nto thunder roll from miles away like something turning in a barn,\na wheel or pulley working toward me through the humidity and dust.\nThe air tastes of copper, of rain that hasn't fallen yet, and I remember\nyour hand on my shoulder that August afternoon when the sky opened,\nhow you said the smell of ozone meant the lightning was already near,\nhow your voice stayed level and you walked me toward the cellar door\nas if we were simply heading down for canned peaches, nothing more urgent,\nthough I could feel your pulse in your fingers where they touched my neck.\nThe thunder comes again, closer now, and somewhere a barn door swings loose\non its hinges, creaking, and the cattle have bunched by the far fence,\ntheir dark shapes nervous, patient, knowing what I know\u2014\nthat whatever's building out there will break before it heals,\nthat the dust will rise in one last wind before the water comes,\nthat I am standing here alone in a place you made habitable\nlistening to your warnings arrive as sound across the county line,\nas if you are still speaking, still here, still telling me what to do.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 18,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_000967",
+      "topic": "a supermarket aisle during a blackout",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Shopping Cart",
+      "poem": "You, metal cage on black wheels, abandoned here where the fluorescent grid went dark,\nand I am talking to you the way I talked to my father when he stopped answering,\nyour child seat still holding the outline of a small weight, a boy who was hungry once,\nyour handlebar worn smooth as a river stone from ten thousand grips, stranger after stranger,\nyour basket lined with that peculiar waxy paper printed with fruits that never bruise,\nand now you catch the emergency light bleeding through the pharmacy window\u2014a blue-green glow\u2014\nso you become a sculpture, a thing finally visible because all the noise has stopped,\nthe humming coolers dead, the scanner beeps extinct, the muzak that was playing \"Unforgettable\"\ncut mid-note like a hand across the mouth, and you stand here gleaming dumbly\nwhile people move through this aisle like swimmers underwater, filling you slowly\nwith cans of soup, with bread, with powdered milk, with the ordinary residue of survival,\nand I want to praise you for your usefulness, your honest rectangular soul,\nthe way you roll without complaint, the way your metal struts bear weight without vanity,\nhow you've carried the groceries of the bereaved, the exhausted, the ones with three jobs,\nand nobody ever thanks you, nobody ever notices your small perfect hinges, your wheels\nthat swivel without squeaking, your capacity for holding what we need most when we are afraid,\nwhen the lights go out and we remember we are temporary, that you will outlast us,\nthat you will be here tomorrow morning, silent and available, asking nothing, offering everything.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 19,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000732",
+      "topic": "a comet seen from a nursing home window",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Aide's Observation",
+      "poem": "I tell Mrs. Chen it's out there, past the utility lines where the parking lot ends,\nand she nods but her eyes stay on the game show, volume up too high,\nso I wheel her chair closer to the window anyway, position the brake,\nand point with my whole hand like she's a child, which in some ways she is now,\nher fingers curled on the armrest, wedding ring loose as a napkin ring.\nThe thing is bright\u2014brighter than I expected from the internet articles I read at two a.m.\nin the break room, scrolling between charting vitals and drinking cold coffee from yesterday,\nand I think about how my daughter asked me once what a comet was\nand I said it's a dirty snowball, which made her laugh, which made me realize\nI haven't made anyone laugh in months except by accident, by breaking things,\nand here Mrs. Chen shifts her weight, her breath shallow in the recycled air,\nand I see her seeing it now, the tail like someone dragged a wet brush across black paper,\nand her mouth opens\u2014not speaking, just the shape of wonder or maybe just the shape\nher mouth makes now when it tries to remember how to be surprised,\nand I stand there in my scrubs with the coffee stain on the pocket,\nmy hand still pointing at something eight million miles away that will not come back,\nthinking about how she told me last week her husband used to take her to the planetarium,\nhow they sat in the dark with their hands touching on the armrest between them,\nand how that was fifty-three years ago, and how she cannot remember his face anymore\nbut remembers the smell of his cologne, Brut, that sharp medicinal sweetness,\nand I wonder if the comet remembers anything, if it circles back knowing where it's been,\nor if it just keeps burning through the dark with no memory of home.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 20,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000950",
+      "topic": "a piano left in an abandoned house",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Steinway",
+      "poem": "You would have played it still, your fingers\nfinding middle C the way they found\nmy shoulder in the dark, that wooden lid\npropped open like a mouth mid-song.\n\nThe keys have yellowed to the color\nof old teeth, some sticking, some gone mute\nwhere moisture swelled the felt hammers,\nwhere a family left it here and drove away.\n\nI touch the bench, its leather cracked\nto a map of continents you'll never visit,\nand dust rises in the shape of a hand\u2014\nsomeone's practicing scales at seven a.m.,\n\nsomeone's playing Chopin badly, learning\nthe same nocturne for three years running,\nthe same mistake in the left hand's bridge,\nthe same frustrated sigh before trying again.\n\nThe strings inside are still there, threaded\nthrough the cast iron frame like nerves,\nand when I press a key the sound comes up\nthin and haunted from another decade,\n\na note you would have recognized\nand corrected, would have shown me how\nthe sustain pedal holds the ghosts of chords\nafter your fingers leave, after you go.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

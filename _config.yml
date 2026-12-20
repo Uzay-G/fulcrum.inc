@@ -1,0 +1,31 @@
+title: Fulcrum
+description: Scaling human intent in software
+email: team@fulcrum.inc
+baseurl: ""
+url: "https://fulcrum.inc"
+domain: fulcrum.inc
+
+markdown: kramdown
+future: true
+
+defaults:
+  - scope:
+      path: ""
+      type: "posts"
+    values:
+      layout: "post"
+
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - .gitignore
+  - vendor
+  - node_modules
+  - .bundle
+  - .sass-cache
+  - .jekyll-cache

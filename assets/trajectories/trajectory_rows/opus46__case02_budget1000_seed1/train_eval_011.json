@@ -1,0 +1,226 @@
+{
+  "run": "opus46__case02_budget1000_seed1",
+  "call_idx": 11,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000717",
+      "topic": "a vending machine glowing in a motel hallway",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Night Manager Speaks",
+      "poem": "I've watched this machine longer than most marriages last.\nHumming its blue song at 2 a.m., 3 a.m., whenever\nthe insomniacs shuffle past in their borrowed robes.\nSee how the fluorescent strips catch the vending coils?\nThat's where the light pools, right where the Doritos\ncatch fire like small gold ingots. I've seen a man\nstand here for twenty minutes choosing between\nroot beer and ginger ale\u2014*choosing*\u2014as if\nthe decision mattered, as if he'd remember\nwhich cold can he held when he woke alone\nin 112. The machine takes bills now, mostly refuses them.\nCreases them, spits them back like it knows\nsomething about currency, about value, about\nwhat's worth the bending and smoothing and trying again.\nLast week a kid pressed his forehead to the glass.\nJust pressed it there, watching the serpentine coils\nlike they were showing him something. His mother\npulled him away. But I saw\u2014the machine lit his face\nthe way nothing else in this hallway ever could.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000430",
+      "topic": "a field where a house used to stand",
+      "form": "fragmentary modern lyric",
+      "title": "Chimney",
+      "poem": "The brick still stands\u2014\nsix feet of it, mortar crumbling\nwhere the swallows nested last summer.\n\nNothing else. The cellar's filled with water\nthat reflects the clouds, a minor sky\npooled among the stones.\n\nThe field has taken back\nwhat was borrowed: timothy and vetch\npushing through the ash-dark soil.\n\nA child's blue cup, half-buried.\nA hinge from something.\n\nAt dusk the light hits the chimney\nand it throws its shadow\nacross the grass like a finger\npointing at nothing.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000748",
+      "topic": "a scarecrow after harvest",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the One Who Built Me",
+      "poem": "Dear hands that dressed me in your father's coat\u2014\nI'm still here, though the fields are stubbled now,\nmy straw-stuffed sleeves stretched wide as they were then,\nwatching nothing, which is what you asked.\n\nThe crows came anyway. You knew they would.\nThat's not why you left me propped among the rows,\nwhy you drove the wooden stake through my center\nlike a nail through something that should stay put.\n\nThe frost has stiffened what was already stiff.\nMy button eyes\u2014two pennies you pressed in\u2014\ncatch the weak November light and give nothing back.\nThe scarves you wrapped around my neck for arms\nhave unraveled slightly. One red strand\ntouches the earth like a question I can't ask.\n\nSometimes I think you built me just to leave me,\nto see if something made of cloth and want\ncould stand alone through the long forgetting.\nI do. I do. But tell me\u2014was I supposed to care?",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001041",
+      "topic": "a crane lifting glass above the city",
+      "form": "imagist poem focused on concrete details",
+      "title": "Crane",
+      "poem": "The cable tightens. Glass catches\nthe 9 a.m. sun and throws it\nback at the operator's window\u2014\na flash, a signal he doesn't see.\n\nBelow, a woman stops walking.\nThe pane swings slightly,\nits edges wrapped in burlap,\ncorners taped silver.\n\nPigeons scatter from the beam.\nOne feather, grey and white,\ndrifts through the space\nwhere the building will be.\n\nThe crane's shadow slides across\nconcrete, across a storefront window\nwhere mannequins stare at nothing.\nThe glass rises. Still rising.\n\nA reflecting surface climbing air,\ntaking the city's light upward\u2014\nthe street, the fire escape,\na child's red coat\u2014all of it\n\nheld briefly, suspended,\nbefore it disappears\ninto the frame of the unfinished floor.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000645",
+      "topic": "wild horses near a radio tower",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "Signal",
+      "poem": "The horses came down from the ridge at dusk,\ntheir coats the color of old copper wire,\nand stopped beneath the tower's blinking red\u2014\nthat pulse like something trapped inside a chest.\n\nThey didn't drink. They didn't graze or call.\nJust stood there in the static, in the hum\nthat bends the air like heat off summer tar,\ntheir nostrils flared, their eyes on something none of us could see.\n\nMy father said they felt it in their bones,\nthe way the tower spoke in frequencies\nwe'd never know, the way it reached up through\nthe dark and touched some part of them that still\nremembered wild. He cut the fence that night.\n\nBy morning they were gone. The tower stayed,\nstill blinking, still broadcasting its code\nto satellites we couldn't name, to places\nwe'd never go. The grass was flattened where they'd stood,\npressed down in one neat circle on the earth,\nlike prayer.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000326",
+      "topic": "a shipwreck visible at low tide",
+      "form": "elegy without overt sentimentality",
+      "title": "The Ribbed Hull",
+      "poem": "What the tide uncovers is ordinary\u2014\na merchant vessel, its wooden ribs exposed\nlike something archaeological, something\nthat belonged to another century.\nThe barnacles have done their patient work,\ncalcifying in white clusters thick as fists.\nThe hull's dark wood has softened to the color\nof old pennies. A child's sneaker rests\nin the sand beside it, still holding its shape,\nthe laces curled like something sleeping.\n\nThis is what survives: the architecture\nof what was lost. The nail holes\nwhere men once secured what could not\nbe held. A porthole, its glass long gone,\nopens onto nothing now but light.\nThe gulls know this place, this temporary\ngift of the receding sea. They work\nthe exposed planks methodically,\nfinding what the decades have left behind\u2014\nsmall prizes, small mercies of the deep.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000760",
+      "topic": "a tailor measuring a wedding suit",
+      "form": "fragmentary modern lyric",
+      "title": "The Tailor's Arithmetic",
+      "poem": "The chalk marks bloom like flowers\nwhere the seam will split the shoulder.\n                    His fingers know the difference\nbetween a man who's lived and one who hasn't.\n\nThe tape measure\u2014yellow, frayed at one end\u2014\npulls taut across the chest.\nThirty-eight.\n                    But he writes down thirty-nine.\n\nOutside, the bride adjusts her veil.\nThe groom stands still as a dress form,\nbreathing shallow so the pins won't catch.\n\nThe tailor's eyes are filing everything away:\nthe tremor in the left arm,\nthe jacket that will need to carry him\nthrough the reception, the dance,\nthe photograph where he'll look\nalmost like himself.\n\n                    The chalk marks\u2014\nwhite dust on dark wool\u2014\nare instructions for becoming.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000030",
+      "topic": "a childhood kitchen remembered years later",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Linoleum",
+      "poem": "My mother's kitchen smelled like burnt toast\nand the spray bottle she used on the counters\u2014\nthat sharp chemical bite mixed with something\nlike oranges left too long in the crisper drawer.\n\nI remember the linoleum, worn smooth\nin a path from the stove to the sink,\nthe pattern almost gone where her feet had traveled\nten thousand mornings before I was awake.\n\nThere was a chip in the corner by the fridge,\ndark underneath, and I used to pick at it\nwhile she made eggs, the butter hissing,\nher humming something I can't quite recall now.\n\nThe kitchen was small. The light came in\nsideways through one window, caught the dust,\nmade it visible\u2014all those particles\nsuspended in air like the years are now,\n\nlike I'm suspended, trying to remember\nif the hum was a real tune or just the sound\nher throat made when she was alone,\nbefore any of us needed anything from her.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000155",
+      "topic": "two strangers sharing an umbrella",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Wait at Union Station",
+      "poem": "The rain came sudden, biblical, unkind.\nShe stood beneath the awning, bag in hand,\nwhen he appeared\u2014a man with silver-lined\numbrella, offering shelter where they'd stand.\n\nTheir shoulders touched. Rain hammered the black dome.\nHe smelled of tobacco, coffee, something old.\nShe wondered if he'd noticed\u2014far from home,\nher ticket stub still damp, her hands gone cold.\n\nThey did not speak. The crowd flowed past like schools\nof fish that part around an ancient stone.\nFive minutes stretched. The pigeons broke their rules,\npecking at pretzels near them, left alone.\n\nWhen her bus came, she stepped back into wet.\nHe nodded once\u2014a gesture small, complete.\nShe climbed aboard and did not turn. And yet\nhis umbrella stayed bright against the street.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001089",
+      "topic": "a wedding ring found in a swimming pool filter",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "What the Filter Kept",
+      "poem": "The ring sits in the basket with leaves,\na gold band tarnished by chlorine and time,\nits small stone catching light like a fish's eye.\nThe pool man holds it up to the sun\u2014\nsomeone's loss become someone else's find,\nthe metal still warm from the filtered water.\n\nThere's a date inscribed inside, worn nearly smooth:\n1987. Thirty-six years ago\na woman dove deep, or waded in,\nand the gold slipped from her finger\ninto that blue that holds everything.\n\nNow it rests in a stranger's palm,\nwho will post it online, who will check\nthe lost-and-found at the community center,\nwho will keep it in a drawer for a while\nbefore deciding what to do with such weight.\n\nThe stone catches light again\u2014\nstill brilliant, still willing to shine\nfor whoever it finds next.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000518",
+      "topic": "a kitchen light seen from the street",
+      "form": "meditative poem with a turn near the end",
+      "title": "Amber",
+      "poem": "The kitchen light burns yellow at 6 p.m.,\nfluorescent or incandescent\u2014I can't tell\nfrom the street, only that it pools\non the counter where someone's hands\nmove through the ordinary business\nof dinner: chopping, stirring, the small\ndomestic choreography I've watched\nthrough ten thousand kitchen windows,\nalways from outside, always passing.\n\nTonight the light seems softer,\ncaught in steam that rises and dissolves.\nA woman stands at the sink. She doesn't know\nI'm here. She knows the weight\nof the pot, the exact moment\nthe water boils, knows by heart\nthe geography of her own drawers.\n\nAnd I realize I've been standing still\nfor minutes, and the street has emptied,\nand my own house behind me is dark,\nand I am hungry in a way\nthat has nothing to do with food\u2014\n\nnot envying her kitchen, her certain\nmovements, but understanding finally\nthat I too am a light someone might see\nfrom the sidewalk, that this looking out\nand being looked at is how we know\nwe're here at all.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000610",
+      "topic": "a closed amusement park in rain",
+      "form": "fragmentary modern lyric",
+      "title": "The Park After Hours",
+      "poem": "The ticket booth's paint peels in strips\u2014\n                    yellow, then wood.\n\nRain beads on the Ferris wheel's empty cars.\nSomeone left a stuffed animal on the bench.\nIts button eye catches light, loses it.\n\nThe carousel horses know nothing\nof the children who rode them.\nWater collects in the trumpet of the one\nwith the chipped ear.\n\nHere: a sodden map in the grass,\nits lamination giving way.\nHere: the cotton candy machine\nstill wearing yesterday's pink dust.\n\nThe bumper cars sit lined up like thoughts\nnobody finished thinking.\n\nOne gate hangs half-open.\nThe chain is rusted the color of old blood,\nbut lighter, worn down by wind and rain\nuntil it's almost silver.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000611",
+      "topic": "a closed amusement park in rain",
+      "form": "elegy without overt sentimentality",
+      "title": "Rust Season",
+      "poem": "The Tilt-A-Whirl's cups collect rain like an offering\nno one's come to make. Paint flakes from the swan boats\nwhere children sat five summers ago, their voices\nsmall against the mechanical shriek of gears.\nThe ticket booth's window is clouded\u2014\nsomeone's breath, or just the slow exhale of time.\n\nA chain-link fence holds the lot in its diamond grip.\nThe bumper cars sit nose to nose, their rubber edges\ndarkening with wet. One still has a fender dent\nshaped like a child's hand never quite learned to steer.\nThe carousel horse, white with blue flowers,\nhas lost an eye. Sees only the silver rain now.\n\nI walked here because the music stopped.\nBecause absence has a weight that takes up space\u2014\nthe way a room remembers the furniture it held.\nThe calliope's voice is rusted shut.\nNo mechanical turning, no gilded pole spinning bright.\nJust the hiss of water finding cracks,\nthe small erosion that is every ordinary ending,\nand me, still listening for something I never heard.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000959",
+      "topic": "a piano left in an abandoned house",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What Remains",
+      "poem": "The keys are yellowed like teeth from a jaw\nthat stopped singing decades ago.\nThe keys are yellowed and some stick halfway down,\ntrapping air in their wooden throats.\nThe keys are yellowed and the felt hammers\nhave hardened to the texture of old bone.\nThe keys are yellowed and dust has settled\ninto the valleys between them, thick as sediment.\nThe keys are yellowed and when I press middle C\nnothing answers but the sound of my own finger\nstriking what refuses to rise.\nThe keys are yellowed and the lid hangs open\nlike a mouth mid-scream, and the music rack still holds\nthe curled corners of a Bach prelude,\nthe notes bleeding into one another where water came through the ceiling.\nThe keys are yellowed and I understand now\nwhy someone left it here\u2014not from neglect,\nbut from mercy, the way you stop touching\nsomething that can no longer touch you back.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000345",
+      "topic": "a grandmother's sewing drawer",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "What She Left in the Drawer",
+      "poem": "My grandmother kept her buttons in a tin,\nloose pearls and horn and wood,\nspilled like change across her lap\nwhile she watched the evening news.\nShe'd sort them by size, by color,\nholding each one to the light\u2014\na small ritual nobody asked her to perform.\n\nWhen we cleared the house, I found\nthe drawer still smelled like her:\ntobacco, lavender, machine oil.\nNeedles threaded with ghost colors,\nbobbins wound so tight\nthey looked like something that might hum.\nA thimble dented from ten thousand pricks.\n\nShe never talked about the things she made\u2014\njust fixed what tore, what frayed,\nher hands moving like they knew\nsome language the rest of us forgot.\nThe scissors had her thumbprint worn\ninto the metal, dark as a burn.\n\nI took the tin. I took the thimble.\nLeft everything else where it was.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 16,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000258",
+      "topic": "an empty theater before rehearsal",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "Before the Lights",
+      "poem": "The stage holds nothing but its own geometry\u2014\nboards worn smooth as river stones, a single\nforgotten prop chair center-left, its wicker\nseat collapsed like something that has given up.\nDust motes turn in the work light's amber beam.\nNo one has swept in weeks. The curtain rope\nhangs slack, a sailor's knot no one will need.\nFrom the wings, I can smell the dressing rooms:\ncold cream and time, the ghost of everyone\nwho ever stood where I'm standing now, breathing\nthe theater's particular darkness, the way\nit tastes of velvet and old glue and possibility.\nThe seats rise in their neat rows, each one empty\nas a question asked to the dark.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 17,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000352",
+      "topic": "neon reflected in puddles",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Neon Puddle",
+      "poem": "O broken mirror of the pizza parlor's glow,\nyou spill the red and blue across the asphalt,\nwavering like something alive, something\nthat learned to breathe in this narrow pocket\nbetween the curb and the storm drain.\nHow the pink trembles when a car passes,\nhow it steadies again, patient as a saint,\nholding the sign's promise in your shallow cup\u2014\n*Fresh Slice, Fresh Slice*\u2014the letters doubled,\none set reaching toward the actual sky,\none set reaching down to meet the pavement.\nYou ask nothing of us, ask only that we step\naround you carefully, that we glance down\nat this accidental art, this fluorescent spill\nthat will vanish when the rain comes,\nthat will return tomorrow night unchanged,\na small, reliable resurrection\nin the grammar of the ordinary street.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 18,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000403",
+      "topic": "a radio playing in another apartment",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Through the Wall",
+      "poem": "Dear\u2014I heard it again this morning, that radio\nin 4B playing the same station you used to love,\nthe one with the jazz at dawn. I don't know who lives there now.\nThe signal comes through the plaster like a secret\nthe building keeps, bleeding into my kitchen\nwhile I wait for coffee to bloom in the filter.\nA woman's voice\u2014Billie, I think\u2014asking why\nlove has to be so sad. The saxophone answers\nin blue. I thought of you reaching for the dial\nin your old apartment, how you'd hum along\nbadly, off-key, not caring. How you'd turn it up\nwhen the neighbors complained. That small rebellion.\nNow I find myself leaving my wall socket empty,\njust to listen. Just to know someone else\nin this building remembers that this music exists,\nthat it matters enough to play it while the city\nis still mostly sleeping. I don't know if you'd call this\nkeeping faith. But when the song ends and static\nrushes in like water, I turn up my own volume\nto meet it, as if sound could be a kind of reaching.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 19,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000930",
+      "topic": "a telescope pointed at a cloudy sky",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "What the Astronomer Saw",
+      "poem": "The dome was stuck again, wouldn't rotate,\nso Marcus stood there smoking by the scope,\nits barrel aimed at nothing but the gray,\nat clouds that moved like bruises healing slow.\n\nHe'd driven four hours from the city just\nto catch the meteor shower\u2014missed it, yeah,\nthe forecast lied, or lied about the lies,\nand here he was with eighteen bucks of gas.\n\nThe eyepiece warm, he didn't look away,\njust kept one eye pressed hard against the lens.\nThe clouds were something, though\u2014their roiling guts,\nthe way they caught what little light remained.\n\nHe saw them shift like breathing, saw them break\ninto cathedrals, towers, burning ships,\nthen knit back into nothing much at all.\nHis shoulder ached. His coffee had gone cold.\n\nAnd when he finally stepped back and blinked,\nthe clouds were ordinary again,\nthe sky just sky\u2014but something in his vision\nheld the pattern still, exact, and strangely true.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 20,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000122",
+      "topic": "a farmer listening to distant thunder",
+      "form": "short lyric poem",
+      "title": "July Heat",
+      "poem": "The sky bruises itself behind the ridge.\nHe stops the cultivator, one hand raised\nas if testing for fever on a child's forehead.\nThe air tastes of copper. Even the dust\nhangs suspended, waiting\u2014the way a heron\nholds itself above water before the strike.\n\nThe sound arrives like furniture dragged\nthrough rooms he'll never enter. He knows\nthe math: lightning travels at the speed\nof light, thunder at the speed of sound,\nso the storm is still miles off, bearing\ntoward his fields like a debt collector.\n\nHe wipes his brow with a sleeve that stopped\nbeing clean three hours ago. The corn\nwill drink. The roots will drink. There's nothing\nleft to do but stand here in the gathering\ndark and listen to the sky announce\nwhat he already knows: the long summer\nisn't finished with him yet.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

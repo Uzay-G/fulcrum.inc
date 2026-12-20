@@ -1,0 +1,168 @@
+{
+  "labels": [
+    "500K",
+    "1M",
+    "3M",
+    "10M",
+    "30M",
+    "100M"
+  ],
+  "xLabel": "total token budget",
+  "yLabel": "pass@1 accuracy",
+  "yFormat": "percent",
+  "yMin": 0,
+  "yMax": 100,
+  "yStep": 25,
+  "maxHeight": "420px",
+  "legend": true,
+  "datasets": [
+    {
+      "label": "GPT-5.5 (bare prompt)",
+      "color": "#48648f",
+      "tension": 0,
+      "data": [
+        0.0,
+        0.0,
+        0.0,
+        5.9,
+        null,
+        null
+      ],
+      "errorLow": [
+        0.0,
+        0.0,
+        0.0,
+        4.2,
+        null,
+        null
+      ],
+      "errorHigh": [
+        2.8,
+        2.8,
+        3.6,
+        11.1,
+        null,
+        null
+      ]
+    },
+    {
+      "label": "GPT-5.5 (alphabet hint)",
+      "color": "#48648f",
+      "tension": 0,
+      "data": [
+        null,
+        null,
+        25.0,
+        25.0,
+        null,
+        null
+      ],
+      "errorLow": [
+        null,
+        null,
+        17.5,
+        17.5,
+        null,
+        null
+      ],
+      "errorHigh": [
+        null,
+        null,
+        31.8,
+        31.8,
+        null,
+        null
+      ],
+      "style": "dashed"
+    },
+    {
+      "label": "Opus 4.8 (bare prompt)",
+      "color": "#c15f3c",
+      "tension": 0,
+      "data": [
+        null,
+        0.0,
+        4.2,
+        33.3,
+        null,
+        null
+      ],
+      "errorLow": [
+        null,
+        0.0,
+        2.5,
+        8.1,
+        null,
+        null
+      ],
+      "errorHigh": [
+        null,
+        2.8,
+        5.1,
+        9.1,
+        null,
+        null
+      ]
+    },
+    {
+      "label": "Opus 4.8 (alphabet hint)",
+      "color": "#c15f3c",
+      "tension": 0,
+      "data": [
+        null,
+        null,
+        33.3,
+        41.7,
+        54.5,
+        57.1
+      ],
+      "errorLow": [
+        null,
+        null,
+        14.8,
+        16.4,
+        18.7,
+        23.2
+      ],
+      "errorHigh": [
+        null,
+        null,
+        18.4,
+        18.2,
+        17.6,
+        20.7
+      ],
+      "style": "dashed"
+    },
+    {
+      "label": "Gemini 3.5 Flash (alphabet hint)",
+      "color": "#7a5d88",
+      "tension": 0,
+      "data": [
+        null,
+        null,
+        0.0,
+        0.0,
+        8.3,
+        0.0
+      ],
+      "errorLow": [
+        null,
+        null,
+        0.0,
+        0.0,
+        5.9,
+        0.0
+      ],
+      "errorHigh": [
+        null,
+        null,
+        10.5,
+        10.5,
+        15.0,
+        10.5
+      ],
+      "style": "dashed"
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "run": "opus46__case03_budget1000_seed0",
+  "call_idx": 9,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000180",
+      "topic": "a garden after everyone has moved away",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Garden After",
+      "poem": "The tomato stakes still lean against the shed,\nTheir faded paint like skin that's peeling white.\nThe beds where she had planted rows of red\nNow feed the weeds that grow throughout the night.\n\nThe hose lies coiled where someone left it last,\nIts rubber cracked and split from too much sun.\nThe beans have climbed their trellis, holding fast,\nAnd bloomed their small white flowers, now undone.\n\nA child's rake rests beneath the apple tree,\nIts tines turned upward like an open hand.\nThe gate swings on its hinges carelessly,\nNo one to close it, no one left to tend.\n\nThe mint has spread across the garden's edge\nAnd throttled back the lavender and thyme.\nWild cosmos lean across the wooden ledge,\nTheir papery heads nodding out of time.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000550",
+      "topic": "a map with one town circled",
+      "form": "fragmentary modern lyric",
+      "title": "The Circle",
+      "poem": "A ballpoint pen has worn its blue into the paper\u2014\none small town, population marked in parentheses,\nnow darker than the others. The map smells\nof basement storage, creases permanent as scars.\n\nSomeone's thumb has rubbed the spot so often\nthe ink has flaked to nothing in one corner.\nWas it longing? Was it the day before departure,\ntracing the perimeter again and again?\n\nThe roads leading out are thinner than the circle.\nThe neighboring towns have faded into geography,\nbecome mere names, mere distances measured\nin the margins where no one bothered to write.\n\nWhat was promised there? What was lost?\nThe pen sits beside the folded map, its cap\nstill off, the nib gone dry, the circled town\nwaiting for a hand that will not come back.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_001155",
+      "topic": "a piano lesson heard through an apartment wall",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "Through the Wall",
+      "poem": "The scales rise up in broken arithmetic,\na child's hand stumbling over C and G,\nwhile I sit with my coffee growing thick\nand listen to what no one pays to see.\n\nThe teacher's voice cuts through: \"Again, more slow,\"\nand middle C repeats itself five times,\neach repetition like a creaking bow\nthat bends but never quite arrives at rhymes.\n\nThen something shifts\u2014a Chopin nocturne starts,\nand suddenly the girl's left hand finds grace,\na tremolo that splits the plaster hearts\nof these thin walls, this temporary space.\n\nI think about the lessons I've foregone,\nthe things I quit before they could take hold,\nand listen as she plays a measure wrong,\nthen plays it right, then plays it brave and bold.\n\nThe hour ends. Her mother's voice, then silence.\nI pour the coffee out and make a choice\u2014\nto sit here in the aftermath of violence\nthat beauty does to those who hear its voice.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000178",
+      "topic": "a garden after everyone has moved away",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the Previous Tenant",
+      "poem": "The tomatoes have split their skins and fallen.\nI found them pooled beneath the stake you drove\nso deep the rust has traveled through the loam.\nThe basil's gone to flower\u2014thin and tall\u2014\n\nits purple spikes like something you'd have pruned\nbefore they got this far. The beans have wound\naround themselves in knots nobody wound\non purpose. Still, I thought of you today\n\nwhen bees came thick around the hollyhocks,\nthe way they must have swarmed when you were here\nto see it. Now there's no one left to clear\nthe deadwood from the roses. Pigeons flock\n\nalong the fence you whitewashed years ago\u2014\nthe paint is flaking into clouds of ash.\nThe garden doesn't know that you have gone.\nIt only knows the summer's getting slow.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000094",
+      "topic": "a letter found inside a library book",
+      "form": "prose poem with poetic compression",
+      "title": "Intercepted",
+      "poem": "The envelope fell between pages 247 and 248 of a 1987 edition, its paper gone the color of weak tea. Inside, a ballpoint confession: *I cannot bear another season of your silences.* The handwriting tilted left, as if the pen had been gripped too hard, as if the writer's hand was already turning away. No signature, no date\u2014only a pressed leaf, brittle as an insect's wing, tucked into the fold. Someone had underlined a passage in the novel itself, the same passage twice: *He waited by the window.* The book smelled of a radiator's dust and old smoke. On the back flap, a price tag: $2.95. In the margins, initials in pencil\u2014J.M. or T.M., impossible to say. The letter had been waiting in that dark spine for thirty-six years, or maybe forty. The library's stamp on the flyleaf, official and indifferent. Who shelves it now, this book? Who opens it expecting plot and finds instead this small, accidental intimacy\u2014the voice of someone who needed to say what could not be said aloud, who chose a book as witness because books keep their promises.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000822",
+      "topic": "a rooftop garden above traffic",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Gardener Speaks at Dusk",
+      "poem": "I planted basil where the horns won't reach,\nwhere diesel fumes rise up like phantom heat,\nand built these beds of soil, each careful beach\nof dark earth smuggled up five flights of street.\n\nThey think I'm crazy\u2014my wife, the super, all\nthe people pressed below in their small rooms.\nBut I have seen what happens to the small\nof back, the spirit, when a city blooms\n\nwith nothing but its own exhaust and stone.\nSo here I kneel and split the root-bound mint,\ntransplant the oregano, work alone\nwhile brake lights paint the sky their copper glint.\n\nThe tomatoes don't know they're elevated.\nThey drink the rain that falls on everything\u2014\nthe same rain that has filtered, circulated,\npassed through a thousand lungs before it's spring.\n\nAnd when these plants break through their flowering stage,\nand bees find them (they always somehow do),\nI'll think how high above the traffic's cage\nI've kept one honest thing entirely true.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000530",
+      "topic": "the quiet after fireworks",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Ringing",
+      "poem": "The last shell burst in red and fell away.\nThe sky collapsed into its usual black.\nA child's spent sparkler cooled upon the clay,\nIts wire frame bent, its bright ambition slack.\n\nThe crowd dispersed through grass still warm and flattened.\nA couple gathered blankets, spoke in low\nAnd measured tones. Their daughter's dress was spattered\nWith ash that fell like snow in August snow.\n\nThe dogs emerged from underneath the porch.\nA moth returned to porch lights left alone.\nAbove, the stars resumed their patient march\u2014\nNot brighter than the dark, but still their own.\n\nThe ringing in your ears began to fade.\nYou heard the crickets then, their careful song,\nAnd felt the night's cool hand across your nape,\nAnd knew that quiet had been there all along.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000771",
+      "topic": "a ferry horn in dense fog",
+      "form": "imagist poem focused on concrete details",
+      "title": "Low Tide",
+      "poem": "The horn cuts through\u2014a bronze complaint\nthat splits the gray in two unequal parts.\nThe deck beneath my shoes grows wet and faint.\nI cannot see the bow. The engine starts.\n\nA gull calls back, though where, I do not know.\nThe rail is slick. My hand finds it by touch.\nSomewhere ahead, the opposite shore's slow\nemergence: first a smudge, then something much\n\nmore solid\u2014pilings, shadows, the dark mouth\nof the landing slip. The horn again, twice short.\nBehind us now, the city to the south\ndissolves to nothing. We are the only port.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000314",
+      "topic": "a museum guard at closing time",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "The Last Round",
+      "poem": "The guard checks the Vermeer, its milkmaid's hands\nstill pouring light into the pewter bowl,\nthen turns to find the benchmarks where she stands\u2014\neach painting watched, each entrance to control.\n\nHe counts the frames along the eastern wall,\nthe sculptures grouped like guests who will not leave,\nthe docent's scattered papers in the hall,\nthe clock that marks what no one can retrieve.\n\nHe locks the Dutch still lifes, the marble busts,\nthe Renaissance Madonnas in their glass,\nthe sketches pinned behind their velvet crusts,\nthe hours mounting up as minutes pass.\n\nHe knows each crack in every gallery floor,\neach temperature that keeps the canvas sound,\neach whispered story pressed against the door,\neach footstep echoing without a sound.\n\nHe turns the lights on sections, then turns off,\nthe dark advancing like a held-back flood,\nwhile somewhere in the building someone coughs\u2014\na visitor he cannot find or thud.\n\nHe checks again. The halls are crystal-clear.\nYet still he walks, his keys begin to shake.\nThe paintings watch. He knows they always hear\nthe loneliness that guardians must make.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000715",
+      "topic": "a vending machine glowing in a motel hallway",
+      "form": "fragmentary modern lyric",
+      "title": "Corridor Light",
+      "poem": "The fluorescent hum, a nervous insect\ntrapped behind plastic that sweats and glows.\nInside: rows of salt and bright sugar,\neach packet a small decision at 2 a.m.\n\nA man in a stained shirt studies the coils,\nhis reflection ghosting across the glass\u2014\ntwo versions of hunger, the one that eats\nand the one that merely watches itself eat.\n\nThe machine's light spills into darkness,\nturning the carpet a sickly amber.\nSomeone has taped a photo to the wall:\na child's face, name, a number to call.\n\nThe vending machine ignores it.\nCoins drop like stones into a well.\nWhat comes back is always less\nthan what we fed into the dark.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

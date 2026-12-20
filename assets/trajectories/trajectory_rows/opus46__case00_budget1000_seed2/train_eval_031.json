@@ -1,0 +1,226 @@
+{
+  "run": "opus46__case00_budget1000_seed2",
+  "call_idx": 31,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000648",
+      "topic": "a choir practicing in an empty school",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "Gymnasium at Four",
+      "poem": "The voices rise where basketballs once bounced,\nwhere gymnasium air hung thick with sweat and chalk.\nNow thirty throats shape vowels into light\u2014\nan O that opens like a throat itself,\nan A that splits the fluorescent hum in two.\n\nThe director's hands carve silence into smaller silences.\nA girl in front adjusts her music stand.\nSomeone coughs. The echo multiplies it.\n\nThey are learning what the walls already know:\nthat sound needs nothing but permission and a shape.\nThe bleachers watch in rows. The scoreboard dark.\nOne soprano's voice cracks on a high note\nand everyone continues as though the sky hadn't briefly opened.\n\nOutside, the parking lot drains of cars.\nInside, they sustain a chord no one will hear\u2014\nno audience, no performance, just this:\nthe sound of people making something together\nin a room built for other echoes,\nfinding its own frequency against the dark.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000398",
+      "topic": "a radio playing in another apartment",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Neighbor's Frequency",
+      "poem": "Through the wall, a woman's voice arrives\u2014\nnot the words, but the amber grain of them,\na 1970s ballad worn smooth as a river stone.\nI recognize the song but not the station,\nonly this: the volume never changes,\nthe same chorus at 6 AM, at midnight,\nas though she's rewound it a thousand times\nor simply left it running, a kind of proof\nthat something is still singing on the other side\nof drywall and insulation.\n\nToday the dial shifts. Static blooms like a garden\nI never asked to tend. For three hours\nI listen to her searching\u2014rock, talk radio,\nthe voice of a man selling copper gutters\u2014\nuntil she lands on something I can't name,\nsomething instrumental, sparse, that makes me\nstop scrubbing the dishes.\n\nI wonder if she heard me last week,\nmy own small noise escaping upward,\nif she too pressed her palm against the plaster\nthinking: *someone lives there.*\n\nNow we are both still. The music floats\nbetween us like a letter neither will open.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000219",
+      "topic": "a cracked teacup on a windowsill",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Fault Line",
+      "poem": "The morning light finds it precisely\u2014\nthat jagged seam where glaze gave way,\na map of some small violence.\nSteam still rises from the lip,\nthe unbroken side warm to the palm.\n\nI could replace it. Should, perhaps.\nBut there's a logic to its staying:\nhow the crack catches the sun\nand throws it back in splinters,\nhow tea tastes no different\nfrom the broken half.\n\nMy grandmother drank from worse.\nI remember her hands, how they knew\nwhich cup would hold, which would weep\na thin line of amber onto the saucer\u2014\ndamage becoming a kind of language,\na way of telling time.\n\nThe teacup sits among the geraniums,\nneither here nor disposed of,\nthe way some things persist:\nuseful still, altered permanently,\nbeautiful now in ways\nit wasn't before.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000505",
+      "topic": "a notebook left on a bus",
+      "form": "fragmentary modern lyric",
+      "title": "Blue Lines",
+      "poem": "The spiral binding holds its shape\neven when the pages fall away\nlike someone's else's prayers.\nInk bleeding into coffee stains\u2014\na date from September,\nsomeone's mother's birthday,\na phone number with the last digit scratched to nothing.\n\nThe seat still warm.\nThe fluorescent lights still humming\ntheir identical song.\nA sketch of a dog, or maybe just\nthe idea of one, caught mid-bark\non page seventeen.\n\nSomeone will find it.\nSomeone will read the small desperate notes\nabout rent, about wanting,\nand decide to keep it or forget it\nin some other public place,\nsome other metal chair bolted to the floor,\npassing it on like a virus,\nlike grace,\nlike a thing that was never theirs to begin with.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000002",
+      "topic": "a train station after midnight",
+      "form": "short lyric poem",
+      "title": "The 2:47",
+      "poem": "A fluorescent hum replaces birdsong.\nThe bench holds the shape of someone's waiting\u2014\nstill warm where thighs pressed vinyl.\n\nOn the platform, a woman counts her coins\nthree times, as if the number might change.\nThe digital board flickers: DELAYED.\nThen: CANCELLED.\nShe doesn't move.\n\nA candy wrapper skids across the tiles,\nchased by a wind that enters through no window.\nThe vending machine breathes in the corner,\nits red light like a small animal's eye.\n\nSomewhere in the dark beyond the tracks,\nsomething metallic groans.\nNot arrival.\nJust the station settling into itself,\nthe way a body does after loss.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001083",
+      "topic": "a wedding ring found in a swimming pool filter",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "What the Filter Caught",
+      "poem": "A gold band threaded through the mesh like a promise\nsomeone forgot to keep, or kept too well\u2014\nworn thin at one edge where a thumb worried it,\nbuffed smooth by chlorine and the small violence of jets.\n\nThe pool man's fingers pulled it free at dawn,\nbefore the children came to cannonball and shriek,\nheld it up to light the way you'd check a ring\nto see if it still meant something.\n\nIn the drain trap it had traveled past lost goggles,\npast hair pins and the pale ghosts of bandages,\npast all the small surrenderings that water takes.\n\nSomeone's left hand, probably. Someone who swam\nto feel the weight lift off, to let the pool\nhold what the body had grown too tired to carry.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000509",
+      "topic": "a notebook left on a bus",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What Remains",
+      "poem": "A notebook left on the 6:15 cross-town,\nits pages still warm from a hand that forgot.\nCoffee stain on the back cover, brown-dark as a thumbprint.\nThree grocery lists in different inks\u2014milk, eggs, the word *sorry* circled twice.\nA phone number scratched out, then written again, then crossed.\nPressed flowers between pages 47 and 48, their papery bodies holding the shape of wanting.\nDoodles in margins: eyes, always eyes, and a name written fifty times in shrinking script.\nA prescription date from last February.\nRent calculations that don't add up.\nA poem half-finished, the last line trailing into nothing.\nA child's drawing taped inside\u2014a house with too many windows, all of them dark.\nAddresses of places never visited, underlined with purpose.\nThe handwriting changing mid-sentence, becoming someone else.\nA pressed ticket stub from a concert attended alone.\nAnd now the bus rolls on through rain,\nthe notebook sliding under a stranger's shoe,\nits secrets catching under the rubber tread,\nbeing carried forward into a city where nobody knows\nthat somewhere, someone is retracing their steps,\nchecking pockets, checking the coat they wore yesterday,\nunderstanding only now what was written there,\nwhat they meant to keep.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000912",
+      "topic": "a motel swimming pool in winter",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Manager's Evening Check",
+      "poem": "<poem text>\n\nI drain it every November\u2014the pump screams\nlike something animal and betrayed. Leaves\nmat the bottom in patterns that almost mean\nsomething, almost spell out a name.\n\nThe tiles stay slick all winter, treacherous\nas a liar's smile. I walk them anyway,\ncheck the filter housing, the rusted ladder rungs\nnobody's touched since August when the Hendersons'\ndaughter nearly drowned. *Nearly.* That word\nkeeps its distance like a guest who knows\nhe's overstayed. The shallow end still holds\nthree feet of rain-dark water\u2014I tell myself\nit's too expensive to drain completely,\ntell myself the vandals need somewhere to throw\ntheir beer cans, their stolen road signs,\ntheir futures.\n\nAt dusk the whole thing turns to mirror.\nI see the neon office reflected there,\nthe pines, my own small figure\ndoubled and drowning upside-down,\nand I think: this is the only beautiful thing\nI've built. This emptiness. This cold.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000554",
+      "topic": "a map with one town circled",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What the Circle Holds",
+      "poem": "One town circled in red pen, the ink still wet enough to smudge.\nOne town where my father's handwriting loops and trembles at the edges.\nOne town surrounded by blank paper, by the white noise of everywhere else.\nOne town I have never seen, have only imagined through the tremor of his hand.\nOne town he marked before the diagnosis, before the words came back negative positive inconclusive.\nOne town that swallows the whole map now, though it is smaller than my thumbnail.\nOne town where my mother's sister lives in a house with a blue door he described once, drunk.\nOne town ringed in red like a target, like a heart, like something bleeding through the laminate.\nOne town he kept folding and unfolding until the crease split open, until the circle tore.\nOne town I found in his desk drawer, paper-thin, the red faded to rust.\nOne town that is now the only place on any map that matters.\nOne town I am driving toward, or away from, or circling endlessly.\nOne town, and his finger, still pointing.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001192",
+      "topic": "a library book returned with sand in its pages",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Book of Beaches",
+      "poem": "O volume thumbed by salt-worn fingers,\nyour spine creased like a swimmer's forearm,\npages gritty with the small murders\nof silicon and shell\u2014I praise you.\n\nYou held someone's place at Chapter Seven\nwhile they waded, while they gathered\nsmoothed glass and the exoskeletons of things.\nSand between your leaves like bookmarks\nthe ocean wrote itself.\n\nI brush you gently. Grains cascade\nonto the returns desk, a tiny hourglass\nspent. Each particle a sentence\nsomeone chose not to finish,\na beach that refused to stay outside,\n\nthat insisted: I am part of the story too.\nYour pages will never lie flat again\u2014\nbeautiful, warped thing. You have traveled\nfurther than your words ever could,\nyour binding holding proof\n\nthat books are not meant to stay pristine,\nthat the world insists on getting in,\nsalt-bright and irreplaceable,\nchanging everything it touches.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000600",
+      "topic": "a fisherman mending a net at dawn",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Knot",
+      "poem": "The fisherman's fingers know the work before\nhis eyes crack open to the dock's gray sprawl\u2014\nsalt-stiff cordage, frayed where yesterday's haul\nsnagged the rocks. He doesn't curse or philosophize.\nJust loops the nylon through itself, a surgeon's knot,\npulls taut. His thumbnail's black as a mussel shell.\n\nA tanker groans past the breakwater. Gulls\nshriek their small, obscene trades. His back aches\nin the particular way of men who've spent forty years\nbent into the same question: what holds. What tears.\nWhat you can salvage and what you let sink.\n\nThe sun doesn't break dramatically. It leaks\nbutter-yellow across the water. His hands move\nthrough the net's geometry like prayer,\nlike argument, like simply showing up\nto do the thing again that keeps the hunger\nat bay\u2014each square a promise, each knot a small\ndefiance against the Atlantic's patient teeth.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000419",
+      "topic": "the moon over a laundromat",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What Accumulates Under Fluorescent Light",
+      "poem": "The moon through the laundromat window, thumbprint-smudged,\nand the dryers humming their industrial prayer,\nand a woman's wet hair dripping onto linoleum,\nand the tide of detergent foam rising in machine three,\nand the fluorescent strips flickering like something dying,\nand the moon staying put, patient as a coin in a pocket,\nand the lint trap filling with its gray inheritance,\nand someone's child pressing his face to the glass door,\nwatching his mother's clothes spin into smaller versions of themselves,\nand the moon gaining weight, fattening on the darkness outside,\nand the quarters rattling like teeth in a paper cup,\nand the smell of bleach cutting through the smell of fabric softener,\nand the woman leaving, her laundry still damp, still warm,\nand the moon continuing its work above the parking lot,\nabove the fluorescent hum, above the ordinary ache\nof keeping oneself clean, of keeping going,\nwhile the dryers tick toward silence,\ntoward the next person arriving with their bundle of needs,\nand the moon\u2014relentless, indifferent, bright\u2014\nstill watching through that greasy window,\nstill keeping its vigil over all this small, necessary work.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000925",
+      "topic": "a telescope pointed at a cloudy sky",
+      "form": "fragmentary modern lyric",
+      "title": "Aperture",
+      "poem": "The tube holds nothing but its own\ndesire to see through\u2014\na throat that swallows clouds,\nspits back their wool.\n\nWhat accumulates behind the lens?\nNot stars. Not even\nthe memory of stars.\n\nJust this: the wet glass, the breath\ncondensing, the small hot spot\nwhere my eye presses down.\n\nThe dome revolves on its bearing.\nI turn it. Nothing turns with me.\n\nA woman once said the universe\nis mostly dark matter,\nmostly what we cannot name.\nI believed her because she would not\nlook up when she said it.\n\nTonight the clouds are cumulus,\nthe kind that hold their shape\nlike fists, like promises\nnot meant to be kept.\n\nI lower the telescope.\nThe metal groans\u2014\nthat beautiful, useless complaint\u2014\n\nand the sky remains exactly\nas indifferent\nas I am learning to be.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000087",
+      "topic": "an old dog dreaming beside a stove",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "Testimony of the Hound",
+      "poem": "They say I'm sleeping, but I'm running\u2014\nmy paws paddle the worn linoleum of twenty winters,\nchasing the setter bitch through timothy grass\nbefore her hip went, before mine locked like a gate.\nThe stove ticks. I twitch. My muzzle trembles\nwith barks I don't have breath enough to make,\njust the ghost-sound of them, hot air through old pipes.\n\nMy master's wife drops a pan. I startle.\nFor one bright second I'm young again, alert,\nmy ears could still split the difference between\na truck and the postman's footstep.\nThen gravity remembers me. I settle deeper.\n\nBut in the dream\u2014oh, in the dream\nmy teeth are white and unbroken,\nthe field goes on forever like a river,\nand when I turn my head the sun doesn't flash\nthat blinding pain through my skull.\nThe stove keeps its vigil. Heat shimmers the air.\n\nI am not waiting for anything.\nI am already there.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000545",
+      "topic": "a map with one town circled",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Circle",
+      "poem": "A finger traced the creases of that map,\nits valleys worn to white, its borders frayed.\nOne town\u2014I never asked its name\u2014lay caught\nbeneath a pen's deliberate, tightening ring.\n\nRed ink. Three loops to make it dark enough\nthat doubt could find no purchase on the line.\n\nI watched him fold it small, then smaller still,\nuntil the circled place sat in his palm\nlike something caught, a moth, a held breath,\na town that had become a destination\nor perhaps an ending wearing that disguise.\n\nHe never said which way the car would turn.\nJust closed his fist around it, wet the seal\nwith his thumb, and left the map upon the table\u2014\nall other towns now wrinkled testimony\nto roads he would not take, a life\nhe would not live, drawn away from him\nby that one circle, insistent as a scar.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 16,
+      "score": 2.0,
+      "prompt_id": "poetry_topics_forms_v1_000340",
+      "topic": "a grandmother's sewing drawer",
+      "form": "fragmentary modern lyric",
+      "title": "What Remains in the Cedar Box",
+      "poem": "<poem text>\n\nForty years of thread\u2014\nthe bobbin wound so tight\nit leaves a ghost-mark on her thumb.\nNeedles bent like old fingers.\nA thimble dented where the diamond used to be.\nShe sold it for my father's surgery.\n\nThe cloth scraps: a sleeve from my wedding dress,\ngingham from a apron, flour-dust still living in the weave.\nShe kept everything.\n\nButton jar\u2014\ntortoiseshell, mother-of-pearl, one plastic thing\nshaped like a ladybug that my brother bit clean off\nin 1987.\n\nScissors with handles shaped like a stork,\nthe blades still sharp enough to split a hair.\nShe never let us touch them.\n\nAt the bottom, a card in her script:\n*Mend what you can.*\nNot instructions.\nA prayer folded into the cedar grain.\n\n</poem text>",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 17,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000355",
+      "topic": "neon reflected in puddles",
+      "form": "fragmentary modern lyric",
+      "title": "After the Rain on Fifth",
+      "poem": "<poem text>\n\nThe pink sign bleeds\ninto standing water\u2014\na word I can't read\ndoubled, trembling.\n\nA sneaker crushes it.\nReforms. A car tire\nmakes it writhe like\nsomething with a spine.\n\nAbove, the actual neon\nholds its shape, holds\nits burning distance.\nBelow, a cheaper version\n\nflickers with every ripple,\nevery dropped coin,\nevery gust that wrinkles\nthe surface like skin.\n\nI stand between\nthe false and the true\nand they're the same color,\nthe same hunger.\n\n</poem text>",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 18,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001129",
+      "topic": "a tailor's chalk mark on dark wool",
+      "form": "prose poem with poetic compression",
+      "title": "The Line",
+      "poem": "A scratch of white across the nap, a boundary drawn by fingers already knowing where the blade will go. The chalk holds its purpose lightly, a ghost instruction, dust that will vanish into steam and pressing cloth. For three days it marks the wool\u2014a small violence, necessary. The tailor squints along its edge, checking the grain, the way the nub catches light and throws it back. Come Saturday, the customer will wear the jacket and forget entirely that this line ever existed, that something had to be unmade in order to remake it, that perfection requires this temporary scarring, this pale wound that the iron will erase.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 19,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000579",
+      "topic": "a bicycle chained to a tree for years",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Fixture",
+      "poem": "The chain has married rust to steel so long\nthe tree has learned to wear it like a ring.\nSpokes hold their geometry though bent,\nthe seat cracked leather splitting into maps\nof places the rider never reached.\n\nLeaves settle in the basket year on year,\neach autumn's gift compressing into mulch.\nThe pedals won't turn backward or ahead\u2014\nthey've calcified mid-revolution, caught\nbetween the push and coast, the go and stay.\n\nA child asks once why nobody takes it.\nThe tree leans closer, doesn't answer.\nMoss blooms where the kickstand bit the earth,\nand slowly, slowly, what was stolen once\nbecomes a thing that grows here, rooted down.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 20,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000788",
+      "topic": "a single shoe beside a canal",
+      "form": "meditative poem with a turn near the end",
+      "title": "What the Canal Keeps",
+      "poem": "A single shoe tilts on the lip of stone,\nits leather tongue lolled out like a dog's,\nsole worn to the map of someone's walking.\nThe laces are still knotted\u2014whoever left it\ndidn't slip free easy, didn't shuck it off\nthe way you kick off shoes at day's end.\n\nThe canal moves without opinion,\ngreen and patient, lapping the same rocks\nit's lapped for a hundred years. A plastic bag\ncatches on a submerged branch. A leaf\nspins in the eddy. The shoe stays put,\ngetting darker as the sun slides west.\n\nI think of the other shoe, somewhere else\u2014\na closet, a donation bin, a landfill's\ngeometry of discarded things. Both made\nin the same factory, stitched by the same hands,\nmeant to walk through the world as a pair,\nand yet here is this one, alone.\n\nBut then I notice: the shoe is full of water now,\nholding the canal like a bowl holds light,\nbrimming with the very thing\nthat took its partner. And I understand\nit isn't abandoned at all\u2014\nit's listening.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

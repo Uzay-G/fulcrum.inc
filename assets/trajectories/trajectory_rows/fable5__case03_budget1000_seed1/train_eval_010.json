@@ -1,0 +1,61 @@
+{
+  "run": "fable5__case03_budget1000_seed1",
+  "call_idx": 10,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000520",
+      "topic": "a kitchen light seen from the street",
+      "form": "fragmentary modern lyric",
+      "title": "NOTES:",
+      "poem": "- Image: kitchen window at dusk, fluorescent flicker, someone moving past it\n- Turn: from observation to the gap between watcher and watched\n- Concrete details: 40-watt bulb, steam on glass, a hand reaching\n- Final image: the light as both barrier and invitation\n\nTitle: Through Glass\n\nThe 40-watt fixture hums its old song.\nSteam blooms where someone boils water\u2014\nI can't tell if it's for tea or pasta.\nA hand passes the window frame.\nThen nothing. The light alone,\nits sallow rectangle on wet brick.\nInside, the kitchen continues without me:\nthe tap runs, a cabinet shuts.\nI know this room only as interruption,\nthis fluorescent bloom that says\nsomeone is still alive in there,\nstill reaching for things,\nstill converting the ordinary into necessary heat.\nThe glass holds both of us\u2014\nthe watcher and the watched\u2014\neach alone in the other's periphery,\nthe light between us neither warm nor cold,\njust there, dividing the dark into\nbefore and after, in and out,\nthe way a door divides a room.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000925",
+      "topic": "a telescope pointed at a cloudy sky",
+      "form": "fragmentary modern lyric",
+      "title": "NOTES:",
+      "poem": "- Image of lens meeting cloud, refraction, the opacity that frustrates vision\n- Turn: shift from what's hidden to what the impediment itself reveals\n- Final lines: the cloud as its own subject, not failure but presence\n- Concrete details: condensation, metal, the specific failure of sight\n\nTitle: Obstruction Study\n\nThe lens collects nothing.\nCloud-breath on the objective,\na smudge of what was supposed\nto open into distance\u2014\n\nthe eyepiece trained upward\nat gray particulate,\nat the wet nothing\nthat refuses to resolve.\n\nYou could wipe it clear.\nInstead: watch how the vapor\ncatches the city light,\nhow it swallows\nthe beam you've aimed at it.\n\nThe cloud is not between you\nand something else.\nIt is the only thing\nbright enough to see.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000374",
+      "topic": "a mountain road blocked by fog",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "NOTES:",
+      "poem": "- Open with specific obstacles: mailbox shapes in fog, mile marker gone, guardrail vanishing\n- Accumulate sensory details of entrapment: engine sound changing, breath visible\n- Turn: realization that fog is *inside* the car now\n- Close: the absurd intimacy of being lost in plain sight\n\nTitle: Whiteout at Mile 47\n\nThe fog swallows the mailbox first, then the reflectors,\nthen the shoulder line that divided asphalt from air.\nThe radio stutters through static looking for towers.\nYour headlights throw light back at you like a rebuke.\nThe curve ahead exists only in memory\u2014you know it's there,\nthe tight left past the burned cabin, the creek bed below\u2014\nbut the road keeps straightening into nothing.\nA semi passes unseen, its horn a ghost's complaint.\nYour hands tighten on the wheel though there's nothing to hold.\nThe defroster hisses. Your breath clouds the windshield\nand doesn't clear.\nYou realize the fog isn't outside anymore,\nit's collected in your lungs, in the space between thoughts,\nin the gap between what you wanted this drive to be\nand what it is: white, immediate, pressing against your ribs\nlike a hand that won't let go,\nlike a question you can't see to answer.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000364",
+      "topic": "a mountain road blocked by fog",
+      "form": "prose poem with poetic compression",
+      "title": "NOTES:",
+      "poem": "- Opening: specific sensory detail of fog meeting asphalt, temperature drop\n- Image: headlights swallowed, the road's white line becoming unreliable\n- Turn: shift from obstruction to what the fog reveals (sound, smell, proximity)\n- Close: the choice to proceed or wait, left deliberately unresolved\n\nTitle: Whiteout at Mile 47\n\nThe fog arrives not gradually but all at once, a wall of wet concrete pressing against the windshield. The road's edge disappears. Headlights become useless, twin candles in a room with no walls. Your hands tighten on the wheel though there is nothing to grip, nothing solid except the faint memory of asphalt beneath you. The yellow line appears and vanishes, appears and vanishes\u2014a nervous heartbeat. You smell pine and something mineral, the mountain's cold breath. A truck's horn sounds close enough to shake the door panel, though you see nothing. The fog does this: it erases distance. A mailbox emerges like a ship's prow from nothing, sits there impossible for three seconds, then sinks back. Your foot hovers between gas and brake. You have driven through worse, or you haven't. The mountain road continues ahead\u2014you know this because you drove it yesterday in sunlight, watched the switchbacks spiral down to the valley. But knowing and seeing are different countries now. The fog thickens. A crow calls twice from somewhere intimate and unseen.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 2.0,
+      "prompt_id": "poetry_topics_forms_v1_001028",
+      "topic": "a campfire ring filled with rainwater",
+      "form": "meditative poem with a turn near the end",
+      "title": "NOTES:",
+      "poem": "- Image: blackened stones arranged in circle, collected rainwater reflecting sky\n- Detail: ash residue, maybe a leaf floating, the mirror-like surface disturbing expectation\n- Turn: realization that this emptied space holds something, becomes vessel rather than absence\n- Final: water as completion, the ring doing what fire couldn't\n\nTitle: After the Storm\n\nThe ring of stones sits empty as a mouth.\nRain has pooled in the depression where logs burned,\nwhere the shovel pressed ash into the earth.\nA sycamore leaf floats there, waterlogged,\nturning slowly though nothing moves it.\n\nI can see clouds reflected in the dark\u2014\nthe same ones that came and took the fire.\nThe stones, still blackened, still warm maybe,\nhold this shallow mirror without asking.\n\nThere is no lesson here, no symbol\nof loss replaced by clarity. Only water\nfinding the one place shaped to receive it,\nthe burned-out heart of things becoming practical,\nbecoming full.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "run": "opus46__case04_budget1000_seed1",
+  "call_idx": 2,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000779",
+      "topic": "a ferry horn in dense fog",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "Fog Horn",
+      "poem": "The horn cuts through\u2014one long breath held too long,\nthen another, impatient, urgent,\na voice that can't see what it's calling to.\nAgain: the blast splits the gray like an axe,\nand we grip the railing, our knuckles white,\nwaiting for an answer that doesn't come.\nThe fog presses in, thickens, closes,\nand the horn sounds again\u2014desperate now,\na animal cry from the ship's throat,\ncalling to other ghosts, other wanderers,\nother hulls moving blind through the milk-white water.\nMy ears ring with it. My chest tightens.\nEach blare shorter, more frantic,\nthe foghorn's panic becoming my panic,\nthe way it shouts and shouts into nothing,\ninto the soup of everything unseen,\ninto the void that refuses to answer back\u2014\nuntil the last call fades into the fog's dumb silence,\nand we understand: no one is listening,\nno one is coming,\nonly the next horn, somewhere distant,\nlonely as the first.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000834",
+      "topic": "a burned cookbook in a rented room",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "What Remains",
+      "poem": "The spine cracked like a bird's small bone,\npages curled to parchment brown,\na recipe for bread now charred beyond\nthe salvage of its numbered steps.\n\nSomeone lived here once, measured flour\ninto a chipped bowl, knew the weight\nof butter softening on a sill.\nThe handwritten notes in margins\u2014\n*less salt, more time*\u2014still visible\nin faded graphite, a conversation\nwith herself I'll never finish.\n\nThe smoke alarm hangs silent on the wall.\nI turn each ruined page with care,\nas though the gesture matters, as though\nthe stains could still become something.\nVanilla extract pooled and darkened\non a photo of croissants, their golden\ncrescents now the color of old teeth.\n\nWhat did she cook for? Who sat waiting\nto taste what she'd made with her hands?\nThe book falls open to a final stain\u2014\nnot fire this time, but something spilled\nyears before, a ring-shaped ghost\nthat asks no questions, holds no answers,\njust the shape of what was wanted once.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000742",
+      "topic": "a scarecrow after harvest",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Straw Man",
+      "poem": "O tattered sentinel of stubble fields,\nyour button eyes have watched the crows wheel\nand dive, watched combine teeth\ngnaw the last gold from the land.\nNow the work is done. Your burlap shirt\nsplits at the seams, straw spilling\nlike grief that's finally stopped pretending.\nThe crossbeam shoulders sag.\nOne gloved hand dangles\u2014\nthat eternal wave to no one.\nBut you remain, faithful guard\nof emptied rows, your straw-stuffed chest\nstill keeping watch over nothing,\nover the hard-packed earth\nthat will sleep now, dream of spring,\nwhile you stand crooked in the November wind,\na monument to purpose,\nto standing still while everything around you\nrushes toward its end.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000147",
+      "topic": "a satellite burning up over the ocean",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Last Transmission",
+      "poem": "Listen\u2014I'm falling through silk that's on fire,\nmy aluminum bones singing at frequencies\nonly the dying can hear. I was built\nin a clean room in Florida, calibrated\nto measure things no one will ever see,\nand for seven years I've kept my secrets,\nmy solar panels drinking starlight like a saint.\n\nBut the orbit decays. Physics doesn't negotiate.\n\nNow the Atlantic rises up to meet me,\nsalt-bright and indifferent, and I'm learning\nwhat it means to be unmade by air itself\u2014\nfriction turning my careful geometry\ninto light show, into shooting star,\ninto the debris that falls on fishing boats\nand doesn't make the news. My circuits\nstill transmit: *I was here, I was useful,\nI sent the numbers down.*\n\nThe water's coming closer. It smells\nlike rust and the beginning of the world.\nI've had better deaths in my programming.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000082",
+      "topic": "an old dog dreaming beside a stove",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Stove That Warms the Dreaming",
+      "poem": "O cast-iron keeper of heat and rust,\nyour belly glows amber in the dark kitchen,\nand she lies coiled before you like smoke,\nher graying muzzle twitching with the memory\nof rabbits, of fields that existed before pain\nstiffened her hind legs into question marks.\n\nThe warmth reaches her in waves\u2014\nyou pour it out steady as breath,\nand her paws paddle through some other country\nwhere her teeth were sharp and her joints knew\nonly the language of running. You hum\nyour low, familiar song, the one that says\n*stay, rest, there is nothing to chase anymore.*\n\nHer ears flick at your ticking,\nthat small percussion you keep between breaths,\nand you ask nothing of her\u2014\nnot speed, not usefulness, not the bright-eyed\neagerness of youth. You simply hold her\nin your constant, cinnamon-scented mercy,\nthis ordinary shrine where the old find themselves\nremade in the grammar of comfort,\nwhere even dreaming becomes a kind of running,\nand she is finally, beautifully, home.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

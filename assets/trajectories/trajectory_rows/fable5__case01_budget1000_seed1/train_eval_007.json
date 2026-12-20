@@ -1,0 +1,94 @@
+{
+  "run": "fable5__case01_budget1000_seed1",
+  "call_idx": 7,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000503",
+      "topic": "a notebook left on a bus",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Blue Notebook",
+      "poem": "A stranger's handwriting fills the page\u2014\nneat columns of expenses, dates, a name\nI recognize from nowhere. Middle age,\nperhaps, or younger. Not a game\n\nhe played with words. The margins hold\na daughter's homework, checked in red,\nequations solved. His script, controlled,\nlists groceries he never fed\n\nhis family, or so the blank\nlast pages tell me. I could find\nhim still\u2014the number at the bank,\nthe address there. But I declined\n\nto be the messenger of loss,\nthat small blue book of his intent.\nI left it on the driver's seat. The frost\nhad just begun to lift. He went\n\nsomewhere without it. Carried on\nlike I do, knowing what we miss\narrives in forms we look upon\nby accident, then can't dismiss.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000483",
+      "topic": "a greenhouse in late autumn",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "October Glass",
+      "poem": "The geraniums have gone the color of rust,\ntheir leaves like paper someone folded wrong.\nI come here when the world outside turns dust,\nwhen I have nothing left to prove I'm strong.\n\nThe air hangs thick with moisture, sweet and warm\u2014\na climate I can regulate, contain.\nOutside, the maples strip down to the storm;\nin here, the fuchsia blooms again, again.\n\nMy daughter used to follow me between\nthese rows of clay and green, when she was small.\nShe'd touch the velvet leaf, the glossy sheen,\nand ask me why some flowers never fall.\n\nI didn't know. I told her they all do,\nbut slowly, in a place like this, like you.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000023",
+      "topic": "a childhood kitchen remembered years later",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Linoleum",
+      "poem": "The kitchen tiles are gone now, that worn gold\nwith darker streaks where mother's bare feet traced\na path from stove to sink, the careful paced\nroutine of dinners made when I was small.\n\nI see her hands\u2014not young, but strong and capable\u2014\nworking shortbread dough, the butter soft,\nher wedding ring catching light as she would lift\neach finished cookie to the cooling rack.\n\nThe smell is gone. The house belongs to strangers.\nYet standing in my own kitchen at forty,\nI find myself arranging things exactly\nas she did: the wooden spoon, the salt.\n\nMy daughter watches me and does not ask\nwhy I am crying over small, perfect things,\nwhy memory clings to what the years have taken.\nShe will forget this kitchen too, in time.\n\nBut something in the gesture lives\u2014the way\na hand moves through the world, unknowing\nit is writing its own disappearance into\nthe body of someone who will mourn it later.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000452",
+      "topic": "a clock that stopped during a storm",
+      "form": "short lyric poem",
+      "title": "The Hour It Stopped",
+      "poem": "The lightning caught the parlor clock at three,\na white flash through the mahogany case.\nThe second hand froze mid-descent to sea,\nthe minute hand held still before my face.\n\nI tried to turn the key, but something gave\u2014\na spring, perhaps, or wire burned to char.\nOutside, the storm stripped branches like a grave,\nand I stood watching in the growing dark.\n\nFor weeks I left it there upon the shelf,\nits frozen hands a small, deliberate lie.\nI'd check my watch, then look at it myself,\nand feel the years collapse into that time.\n\nLast night I climbed and set the hands ahead.\nThey move now. I don't know what made me choose\nto wind a clock that marks the time since dead\u2014\nto lose the hour I most needed to lose.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000110",
+      "topic": "rain on a hospital window",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Vigil",
+      "poem": "The rain came down on Tuesday at first light,\neach drop a small percussion on the glass.\nMy mother lay in bed three floors up, white\nagainst the sheets, while hours seemed to pass.\n\nI watched the water bead and slide away,\ncollecting in the corner where it pooled.\nThe doctors said to wait another day.\nHer hand in mine felt ancient, slightly cooled.\n\nThe storm grew thick. I couldn't see the street.\nJust rain and fog and the fluorescent hum.\nShe asked me once if I remembered sweet\ntea from the garden. Then she became numb.\n\nBy evening, when the rainfall finally ceased,\nthe window cleared to show the world below\u2014\nthe parking lot, the traffic\u2014and her peace\ncame not from cure but from the letting go.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000140",
+      "topic": "a satellite burning up over the ocean",
+      "form": "narrative poem in compact stanzas",
+      "title": "Reentry",
+      "poem": "The satellite came down at three a.m.,\na phosphorescence cracking through the dark,\nand I stood on the pier to watch it stem\nacross the sky like someone's final mark.\n\nIt tumbled, shedding panels, cold and bright,\na thing that mapped the world for thirty years\u2014\nits instruments still feeding back their light\nbefore the ocean swallowed all its years.\n\nI thought of someone in a distant room\nwho built it in fluorescent, careful rows,\nwho never saw it streak across the gloom,\nwho'll read the news and think they'd never know\n\nthat what they made came down so close to me,\nso briefly beautiful, so brief and free.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001105",
+      "topic": "a language class practicing apologies",
+      "form": "fragmentary modern lyric",
+      "title": "Conjugation",
+      "poem": "The teacher writes on the board: *Je suis d\u00e9sol\u00e9.*\nA girl repeats it, her mouth around the sounds\nlike marbles she might swallow. Next to her,\na boy traces *I'm sorry* on his desk,\nthe pencil stub too short to make the words\nlegible. Twenty students learning how\nto break what cannot break, to mend what won't.\n\n*Perd\u00f3n. Entschuldigung. Xin l\u1ed7i.*\nEach language holds the same small dying fall,\nthe same contraction at the throat. Outside,\nsnow fills the spaces where an apology\nmight land and disappear. The teacher calls\non Marcus, who says nothing, stares ahead\nas if forgiveness were a city he\ncould see but not quite reach. His mother sits\nat home, unanswering. The silence holds\nits shape. The bell rings. No one moves at first.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_001103",
+      "topic": "a language class practicing apologies",
+      "form": "meditative poem with a turn near the end",
+      "title": "Pardonnez-moi",
+      "poem": "The students sit with workbooks open wide,\nConjugating verbs of their regret.\n\"Je suis d\u00e9sol\u00e9\"\u2014practiced, certified,\nThe words they've memorized but don't forget.\n\nA girl rehearses apologies for being late,\nAnother for a silence stretched too long.\nThey roll their r's and practice, articulate,\nAs if the grammar made the words more strong.\n\nBut Mrs. Chen stops short mid-sentence there,\nHer finger on a line the textbook gave.\nShe thinks of what she's never said to spare\nA daughter, gone now thirty years, a grave.\n\nThe class waits while she stares beyond the wall.\nThe words we practice are the ones we dread\u2014\nthe hardest tongue to master, after all,\nis how to speak to those we've left unsaid.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

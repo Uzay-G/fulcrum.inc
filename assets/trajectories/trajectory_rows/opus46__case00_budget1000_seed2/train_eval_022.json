@@ -1,0 +1,226 @@
+{
+  "run": "opus46__case00_budget1000_seed2",
+  "call_idx": 22,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000004",
+      "topic": "a train station after midnight",
+      "form": "prose poem with poetic compression",
+      "title": "The 2:47 to Nowhere",
+      "poem": "The fluorescent tubes hum their tired arithmetic. A woman in a wool coat counts the tiles between benches\u2014seventeen, eighteen\u2014as if the number might equal something. The departures board clicks and sighs like an old man turning in sleep, updating routes to cities that may or may not still exist. On a plastic seat, someone has left a coffee cup, lipstick-rimmed, half-full of yesterday. The tracks outside the windows are dark teeth. When the train finally arrives, it brings with it the smell of brake dust and distance, and the woman stops counting. She doesn't board. Instead she watches the doors open and close on their pneumatic hinges, watches the few travelers shuffle in like people remembering how to walk, and then she turns back to her tiles, starting again at one, as if the night hasn't already told her everything she needs to know about waiting.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000708",
+      "topic": "a vending machine glowing in a motel hallway",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "Fluorescence at 2 AM",
+      "poem": "The machine hums its small prayer to no one,\ncasting the hallway in sick phosphorescent green.\nBehind the glass, a row of candy bars\narranged like saints in a lit reliquary.\n\nA man in a towel stands before it, studying\nthe prices as if they were inscriptions,\nhis finger tracing the cold plastic.\nHe doesn't push a button. Just looks.\n\nThe light catches the stubble on his jaw,\nthe damp at his temples. Through the window\nat the corridor's end, the parking lot sprawls,\neach car dark, each room dark, the world\nasleep except for this: the machine's small\nceremony of sugar and light, and him,\nnot quite hungry, not quite ready to go.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000115",
+      "topic": "rain on a hospital window",
+      "form": "fragmentary modern lyric",
+      "title": "Vigil",
+      "poem": "The drops don't fall\u2014they're pressed against\nthe pane like thumbprints, evidence\nof something trying to get in or out.\nBehind them, the parking lot's geometry\nblurs. A nurse passes with a clipboard.\nThe IV stand clicks its small complaints.\nOutside, it's June. Inside, it's always\nthe fluorescent hum of now,\nthe way light refuses shadow.\nEach drop holds the whole city\ncompressed, distorted\u2014\nthe street lamps doubled,\nthe traffic light's red\nspreading like something alive.\nHe sleeps. His breathing moves the blanket\nthe way wind moves rain across the glass,\naway from where we need it most,\ntoward the dark edge where we cannot follow.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000031",
+      "topic": "moss growing over a broken machine",
+      "form": "free verse with crisp line breaks",
+      "title": "What the Machine Forgot",
+      "poem": "The gears have seized. Rust blooms\nlike a wound that won't close.\nNow moss arrives\u2014soft artillery,\ngreen spores finding purchase\nin the spaces where bolts loosened,\nwhere oil stopped running.\n\nIt doesn't conquer. It simply\nmoves in, the way grief\nsettles into a house,\nmakes itself at home in the corners.\n\nWeek by week, the metal surrenders\nits geometry. The moss doesn't care\nwhat this thing once lifted,\nwhat it stamped, pressed, measured.\nIt only knows the vocabulary of damp,\nof shade, of time that asks nothing\nbut spreads its own small green hands\nover the forgotten work.\n\nBy autumn, you won't see the teeth\nof the sprocket. You'll see only\nsoftness. The machine will have become\na hill. The hill will seem natural,\nas if this is what hills do\u2014\nremember what we built,\nthen teach it how to rest.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000328",
+      "topic": "a shipwreck visible at low tide",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the Salvager",
+      "poem": "Dear one who never came,\n\nthe wreck is showing again\u2014\nribs of the *Margaret Anne* articulate\nagainst the shale, barnacles\nlike a thousand watching eyes.\nThe chain still loops the rocks\nwhere we carved our initials,\nalready swallowed by the mussel beds.\n\nI wade where the hull splits open,\nthat dark mouth I memorized.\nInside, a shoe. A blue-green bottle.\nThe things that sink keep their shape\nlonger than we do.\n\nTonight the tide returns\nto cover it all\u2014the evidence,\nthe argument, the place where I stood\ncalling your name into the salt-wind\nuntil even I stopped listening.\n\nBy morning, it will be ocean again.\nYou'll never see what I see now:\nhow nothing drowns completely,\nhow it only learns to wait.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000852",
+      "topic": "a fox crossing a soccer field at dawn",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Fox Speaks at Daybreak",
+      "poem": "I know the exact moment the groundskeeper\nleaves his shed, knows too the gap\nin the fence where yesterday's rain\npooled and froze. This field\u2014\nyour white lines, your sacred grass\u2014\nis nothing. A meadow renamed.\nI cross it the way my mother crossed it,\nand hers before, when it was only itself.\nYour sprinklers tick like insects.\nThe goal post stands empty, patient,\na thing that wants nothing from me.\nBehind the bleachers, a child's\npink mitten, lost since November.\nI do not take it. I take nothing\nbut the permission of your sleeping town,\nthe small authority of my hunger.\nBy the time you find my prints\u2014\nif you look\u2014the sun will have\nburned them to shadow and suggestion,\nand I will be elsewhere, utterly elsewhere,\nteaching my young to despise what glitters\nand trust only the dark.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000302",
+      "topic": "a museum guard at closing time",
+      "form": "short lyric poem",
+      "title": "Last Light Through the Rotunda",
+      "poem": "He locks the cases with a key that knows\nthe weight of every painting's eyes\u2014\nthe Dutch girl's pearl, the saint's\necstatic wound. Six hours of stillness\nhave made him part of the stone.\n\nNow the skylights empty themselves of blue.\nHe walks the corridors where no one sees,\nwhere footsteps echo like a second heartbeat,\nand turns off lamps in their appointed order\u2014\na ritual older than prayer.\n\nIn the portrait gallery, one bulb\ntakes longer to die than the others.\nHe doesn't hurry it. He's learned\nthat darkness doesn't fall; it settles,\nthe way dust settles on a widow's mantle,\nthe way the body settles into its final shape.\n\nHe pockets the keys. Outside,\nthe city blazes. But here\u2014\nhere the paintings sleep in their frames,\ntheir secrets locked away with him,\nthe only living thing in a building\nfull of the dead, still looking back.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000275",
+      "topic": "a river under an abandoned bridge",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Bridge's Shadow",
+      "poem": "The river keeps its own time beneath\nthe rusted girders, learning nothing\nfrom the graffiti overhead\u2014\n*SARAH '94*, *GONE*, a heart\npierced by initials no one remembers.\n\nWater rehearses its one argument\nagainst the pylons, patient as erosion,\nwhile the concrete cracks like an old palm\nreading its own future. A shopping cart\nlies on the bottom, tilted, full of stones.\n\nSometimes a child's ball surfaces,\nbloated and foreign as a moon,\nthen sinks again into the amber dark.\nThe bridge above holds up the sky\nthat doesn't need it. The river doesn't care.\n\nIt will be here long after the rust\nbecomes art, long after the city\nforgets this crossing altogether,\nstill speaking its one true word\nin a language only water understands.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000117",
+      "topic": "rain on a hospital window",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Nurse at 3 AM",
+      "poem": "I've memorized the way rain sounds different\non this glass than on my kitchen window at home\u2014\nsharper here, more insistent, like it knows\nsomeone's listening. The man in 412\nwon't sleep. I've checked three times. His daughter\ncalled at midnight; I told her he was resting.\nThe rain keeps score against the pane. Outside,\nthe parking lot's a mirror. Inside, the monitors\npulse their small green lies. I think about\nmy own mother, how she used to say\nrain was the earth asking questions.\nBut the earth doesn't ask. It just keeps falling.\nThe man in 412 buzzes. Not pain\u2014\nhe never says pain. Just the plastic button\ngoing down under his thumb like a prayer\nthat won't take. I go to him. The window\nstreams. He doesn't look at it. He looks at me\nand says nothing, which is everything,\nwhich is the rain asking, and asking, and asking.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000961",
+      "topic": "a supermarket aisle during a blackout",
+      "form": "free verse with crisp line breaks",
+      "title": "The Fluorescent Dark",
+      "poem": "The freezer hums its last note.\nSomeone's hand finds mine\nreaching for the same can of beans\u2014\nwe laugh, embarrassed, in the dark\nthat tastes like electricity.\n\nA child's voice asks *when the lights come back*\nand no one answers because we're listening\nto the hiss of cooling meat,\nthe subtle surrender of ice cream\npooling in its cardboard coffin.\n\nAn old woman stands before the produce,\ntouching tomatoes she cannot see,\ntrusting her fingers to know\nripeness from rot. She buys three.\n\nThe automatic doors stand open\nlike a mouth mid-gasp.\nOutside, the streetlights are also dead\u2014\nthe same darkness everywhere now,\nwhich somehow makes it easier to breathe.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000713",
+      "topic": "a vending machine glowing in a motel hallway",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Fluorescent Mercy",
+      "poem": "A hum, a glow\u2014the machine stands\nin the hallway's blue dark like a shrine\nno one built on purpose. Inside,\nthe same stale offerings: honey roasted,\nsalt & vinegar, the pink wafers\nno one remembers wanting. A ice bucket\ndrips two doors down. Someone's\ntelevision bleeds through drywall.\n\nThe numbers glow\u2014C7, D3\u2014\neach coordinate a small prayer\nto nothing in particular. A child\npresses her forehead to the glass,\nbreath fogging the front, and I see\nwe are all of us trying to read\nwhat we've already paid for,\ntrying to reach inside the lit box\nfor something we know won't save us\nbut might, for seven flights of stairs,\nmake the dark hallway mean something\u2014\na moment when the machine\nstopped humming, and we stood\nin that space between hunger\nand the forgetting of it.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000105",
+      "topic": "a letter found inside a library book",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "Found Between Pages 247 and 248",
+      "poem": "A postcard arrived in the used copy of *Beloved*\u2014\nno stamp, no address, just a woman's handwriting\nslanting left like she was running from the ink.\n\n*I'm keeping the dog. You can have the house.*\n\nThirty years, maybe more. The card had yellowed\nto the color of a bruise healing. I read it twice,\nthree times, trying to reconstruct the silences\u2014\nthe kitchen where she wrote it, the man who never\nread past page 247, who shelved the book\nand left it there like a confession he could live with.\n\nI almost left it there too. Almost closed the covers\non her small rebellion, the one true sentence\nshe'd written in a life of half-truths.\n\nBut I kept it. I keep things.\nThe dog is surely dead now. The house sold.\nShe's somewhere, maybe, still running.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001150",
+      "topic": "a piano lesson heard through an apartment wall",
+      "form": "fragmentary modern lyric",
+      "title": "Through the Wall",
+      "poem": "The child's finger finds middle C again,\nfinds it, loses it. A scale ascending\nlike someone learning to count in a language\nnot their own. The teacher says something\u2014\nI can't hear words, only the shape of patience,\nits long exhalation. Now the child tries\na phrase from something classical, three notes\nthat break like a voice changing. Tries again.\nThe sustain pedal blurs everything into\na single grey chord, held too long,\nreleased. In my kitchen I stand still,\na wooden spoon in my hand, listening\nto what I cannot quite name\u2014\nnot music yet, but the sound of becoming it,\neach mistake a small bright door\nopening onto the next attempt.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000498",
+      "topic": "a notebook left on a bus",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Ledger",
+      "poem": "Someone's careful handwriting, blue ink,\nthe margin notes precise as a surveyor's marks.\nA phone number crossed out twice, a recipe\nfor bread that never rose. On page twelve,\na daughter's name written and rewritten\u2014\nthe pressure of the pen increasing each time.\n\nI hold it like a letter not addressed to me,\nthese small commitments to memory,\nthe way a stranger trusts the world\nwith what they cannot bear to lose.\n\nThe bus lurches. A coffee stain blooms\nlike a flower no one planted. I read\nabout a job interview, a medication,\nthe exact weight of hope and fear\nbalanced in the margin of a single day.\n\nAt the next stop, I leave it on the seat,\na small betrayal of the intimate,\nknowing someone will return for it,\nor someone else will read these prayers\nwritten in the dark, the way we all do,\npressing our lives into paper\nto make them real, to make them matter.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000883",
+      "topic": "a broken umbrella in a subway grate",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the Woman Who Left It Behind",
+      "poem": "Dear stranger, I found your umbrella\nwedged in the grate like a black wing,\nits canopy split along the ribs,\none spoke bent back on itself\nthe way a finger won't forget\nthe angle of its breaking.\n\nThe rain kept falling. I stood there\nwatching water pool in the fabric's cup,\nthat small, useless vessel,\nand thought about the moment\nyou let it go\u2014whether the wind\ntook it sudden, or whether you simply\nopened your hand and let it fall\nbecause some burdens speak clearly\nin the language of release.\n\nI left it there. Someone else\nwill fish it out, or it will work\ndeeper through the grate into the dark\nwhere forgotten things gather\nlike prayers that never quite\nfound their way to heaven.\n\nI hope you made it home dry.\nI hope you didn't turn back looking.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 16,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000172",
+      "topic": "a garden after everyone has moved away",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Rusted Garden Gate",
+      "poem": "Hinge-song of iron, frame gone brown\nas tea leaves steeped too long\u2014you hold\nnothing back now, nothing in.\nYour latch has learned to rest\nwithout a hand to turn it.\nPaint flakes like sunburned skin\nreveal the primer underneath, that hopeful\ngray the first owners chose\nbefore they knew about the drought,\nthe job in Portland, the daughter's wedding\nthat required them to leave\nthe tomatoes climbing their cages\nunmanned, the mint spreading\nits fragrant empire through the beds.\n\nYou creak when wind moves through,\na complaint that sounds like welcome.\nThe aphids have moved on.\nEven the weeds have grown bored\nand sparse. I came here\nlooking for something\u2014not you,\nnot this stubborn monument to opening,\nto the moment before departure,\nwhen a gate still meant something,\nwhen people passed through gardens\nthinking they would return.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 17,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001053",
+      "topic": "a moth trapped inside a lampshade",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "Incandescence",
+      "poem": "The moth maps circles on the pleated shade,\nantennae brushing silk like braille, like prayer,\neach orbit tighter than the last. The air\nbetween the bulb and paper grows a shade\nof amber\u2014almost the color of its wings.\nIt does not know the light it seeks contains\nthe very thing that will unmake it. Veins\nof heat rise through the darkness. Nothing brings\nthe exit closer though the moth believes\neach desperate loop will find the way back out.\nI watch the shadow on the wall\u2014a doubt\nmade visible, the way a moth conceives\nof paradise as burning. On the sill,\nthe lamp still burning. And the moth still, still.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 18,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001123",
+      "topic": "a meteor shower over a prison yard",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the Warden's Daughter",
+      "poem": "Dear one who left before the August sky\nbroke open like a lock,\n\nI'm writing from the yard where men stood still\nas fence posts, necks craned upward.\nA meteor crossed the razor wire\u2014\nno, through it, indifferent.\n\nYou always said the stars were just\nthe sun's old light, reaching us\nyears after burning out. Even then\nyou wouldn't let me have my wonder.\n\nLast night a hundred streaks of what we call\nfalling fire made the concrete glow.\nThe guards forgot to count us.\nI forgot to count the years.\n\nIf light takes years to reach a locked man,\nand you've been gone three seasons now,\nI'm only now receiving\nthe moment you decided to leave.\n\nThe meteor shower lasted twelve minutes.\nI felt, for once, like I was seeing something\nmeant for me, not passed through\nthe superintendent's approval first.\n\nWrite back. Tell me if you saw them too,\nif distance made them brighter.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 19,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000424",
+      "topic": "a field where a house used to stand",
+      "form": "prose poem with poetic compression",
+      "title": "Foundation",
+      "poem": "The cellar hole fills with rainwater each spring, a shallow eye that blinks open and closed. Stones the size of fists still mark the corners where walls stood\u2014you can read the soot line, the deliberate placement. Goldenrod grows tall there now, indifferent, its yellow a kind of forgetting. The field remembers in its own way: the soil darker in a rectangle, the way certain grasses refuse to thrive in the shape of rooms. I found a blue willow shard once, half a plate, and set it back where the kitchen must have been. The next year, corn grew taller in that spot. Someone's life measured out in dishes, in the ash-stain of a hearth, in the particular way clover colonizes absence.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 20,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000787",
+      "topic": "a single shoe beside a canal",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Shoe at Water's Edge",
+      "poem": "O scuffed plimsoll, canvas grayed to driftwood,\nyour rubber sole curled up like a question mark\u2014\nhow long have you lain here, tongue lolled out,\nlaces knotted in that figure-eight we tie\nwhen we're late, when we're running?\n\nThe canal doesn't want you.\nIt laps at your arch, indifferent,\nthe way water is indifferent to all our leaving.\nYet here you stay, stubbornly singular,\nstill holding the shape of a foot,\nthat warm dark place you remember.\n\nOne shoe is always an argument\u2014\nbetween the life you walked in\nand the one you're about to enter.\nBetween staying and going.\nBetween the person who stood here, breathing,\nand the person the water keeps.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

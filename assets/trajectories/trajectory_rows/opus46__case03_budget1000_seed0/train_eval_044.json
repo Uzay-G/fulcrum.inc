@@ -1,0 +1,226 @@
+{
+  "run": "opus46__case03_budget1000_seed0",
+  "call_idx": 44,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000799",
+      "topic": "a pianist playing for a silent film",
+      "form": "prose poem with poetic compression",
+      "title": "The Accompanist",
+      "poem": "My fingers know the scratches in this print before the projector even hums\u2014third reel, left side, a nick like a thumbnail dragged through silver. The pianist who played this in 1924 is dead, and so is the actress on screen, her mouth opening on words I'll never hear, and I am supposed to make you believe she's singing. My left hand carries the melody while my right hand argues with it, the way a marriage argues, and the film jumps\u2014there's that nick\u2014and I jump with it, because if I don't, the whole thing falls apart, the illusion that this woman ever mattered, ever wanted anything. The theater smells like dust and old velvet. Three people in the audience, maybe four; I don't look. I play the sad part when she touches his face, I play the dark part when he turns away, I play the uncertain part when she realizes he was never coming back, and my hands remember what my mind has forgotten: that fidelity is a lie we tell with our bodies, that some accompany and some are accompanied, and there is no difference.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_001044",
+      "topic": "a crane lifting glass above the city",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The Glazier's Gamble",
+      "poem": "The crane lifts panes of glass above the street\nWhere no one looks up from their phone or shoe.\nA hundred stories climbing in the heat,\nEach pane reflects the sky it passes through.\n\nThe operator in his cab can't see\nThe weight he's swinging over parked-out cars,\nJust dials and a radio's debris\nOf voices calling floor-to-floor like stars.\n\nOne panel catches sun and throws it down\u2014\nA blade of light that cuts across a face\nOf someone who looked up. They see the crown\nOf glass ascending to its destined place.\n\nThe building isn't finished. Cranes will leave.\nBut something stays: that moment when the real\nGlass world hung over everything, and we\nCould see exactly what was kept from steel.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000096",
+      "topic": "a letter found inside a library book",
+      "form": "imagist poem focused on concrete details",
+      "title": "What Fell from the Stacks",
+      "poem": "The envelope, bent at the spine\nwhere someone pressed it years ago,\nhad held a library card once\u2014\nno, a photograph: two children\nsquinting into 1987 sun,\ntheir names on the back in blue ink\nthat faded where a thumb had worn it.\n\nThe book itself\u2014a gardening manual,\nits margins filled with someone's notes:\n\"Try the shaded corner. Use lime.\"\nA pressed flower, brown as a penny,\nmarked page forty-three.\nThe letter, three sentences only:\n\"I found your book. It had your picture.\nI thought you'd want it back.\n\u2014Margaret\"\n\nTwenty-three years in the dark\nbetween the pages of borrowed earth,\nwaiting for someone to check out\nwhat no one had checked out in decades.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000736",
+      "topic": "a scarecrow after harvest",
+      "form": "free verse with crisp line breaks",
+      "title": "The Scarecrow's November",
+      "poem": "The straw man stands in the picked-over field,\nHis burlap face still turned toward the crows\nThat will not come. The farmer took the corn\nThree weeks ago. Now only mud remains,\nAnd what the man was guarding doesn't matter.\nHis stick arms spread in their eternal shrug\u2014\nNot warning anymore, just asking why\nHe stays. The twine around his wrists has loosened.\nOne button eye hangs by a thread of black.\nHe leans a little leftward, season-worn,\nThe way a man learns how to bear the weight\nOf having nothing left to keep at bay.\nThe field goes silver when the frost arrives.\nHe'll stand here through the snow, through January's\nIndifference, until the spring thaw pulls\nHim down into the mud where he belongs,\nHis straw returning to the earth as feed\nFor nothing, proof that some of us exist\nOnly to fail at what we were designed to do.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_001126",
+      "topic": "a tailor's chalk mark on dark wool",
+      "form": "free verse with crisp line breaks",
+      "title": "The Measure",
+      "poem": "The chalk line holds its breath across the weave,\na ghost of what the cloth will never be.\nHis thumb knows where the shoulder seam should break\u2014\nthirty years of fingers reading fabric\nlike a doctor's hand upon a chest.\nThe mark stays white against the navy nap,\na promise that will dust away to nothing\nonce the scissors do their work. He squints,\nadjusts it half an inch toward the armhole.\nHis daughter won't wear this. His son\nwill hang it in some closet, unworn,\na thing too fine for actual living.\nBut now the chalk sits perfect on the dark,\na small instruction only he can read,\nand he marks the other sleeve to match,\nhis hand so certain it forgets to shake.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000809",
+      "topic": "a pianist playing for a silent film",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "The Accompanist",
+      "poem": "I play the tremolo for villains' hands,\nthe rippling notes that make the audience lean,\nI play the waltz when lovers' lips have planned\ntheir kiss across the flickering white screen.\n\nI play the gallop when the horses strain,\nthe discords when the heroine must weep,\nI play the same crescendo, once again,\nfor every time she falls into his keep.\n\nI play the minor keys at half past two,\nthe matinee where children squirm and shout,\nI play what no one watching ever knew\u2014\nthat I'm the one who fills their nights and doubts.\n\nI play through breaks and aching fingers' call,\nI play the final reel, the fade to black,\nI play the silence after\u2014best of all\u2014\nwhen no one turns around to bring me back.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000342",
+      "topic": "a grandmother's sewing drawer",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "What I Kept",
+      "poem": "I never threw a button away in fifty years.\nThey're sorted here by color, size, and worth\u2014\nthe mother-of-pearl from Father's good wool coat,\nthe horn ones off my mother's Sunday dress,\n\nthe plastic ones I sewed on children's play clothes\nwhile they tore them open at the knees.\nSome match nothing living. That's the point.\nA button waits. A button knows its hour.\n\nThis navy thread I've used since '63,\nstill sharp enough to pierce the thickest cloth.\nThese needles bent from mending things three times\ntheir value\u2014but I wasn't counting value then.\n\nI kept the scraps too small for patches\u2014\nsilks from dresses I will not describe,\nbecause the woman wearing them is gone,\nand I am here, alone, arranging grief\n\nin compartments. My daughter will throw this out.\nShe'll see a mess of nothing, call it waste.\nBut look: this needle knows the weight of skin,\nand these small buttons held the world together.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000278",
+      "topic": "a river under an abandoned bridge",
+      "form": "meditative poem with a turn near the end",
+      "title": "What the River Knows",
+      "poem": "The water slides beneath the broken arch\nWhere no one crosses anymore, where rust\nHas written all its orange warnings harsh\nUpon the iron that the sun and gust\n\nHave worked on all these decades. Down below,\nThe current doesn't know the bridge is gone\u2014\nIt splits around the pilings, smooth and slow,\nThe way it did when wagons rumbled on.\n\nA beer can glints in shallows, half-submerged.\nSome child's lost shoe hangs wedged between the stones.\nThe river takes what carelessness has purged\nAnd doesn't ask the reason or the cause.\n\nI watch it pull a plastic bag downstream\nAnd think how little changes when we leave,\nHow what we thought was permanent\u2014the gleam\nOf constant use\u2014is just what we believe.\n\nThe bridge will fail to ruin, piece by piece.\nThe river will forget it ever was.\nAnd I will drive ten miles to find some peace,\nStill wondering what moves us, and what does.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000155",
+      "topic": "two strangers sharing an umbrella",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Umbrella",
+      "poem": "We stood beneath the awning while the rain\nCame down so hard the gutters couldn't take it.\nA woman next to me began to shake it\u2014\nHer umbrella\u2014and I asked to share the plain\n\nBlack canopy. She nodded. We set out\nAcross the parking lot toward the mall,\nOur shoulders nearly touching through it all,\nTwo strangers bound by something else, no doubt.\n\nHalfway there she told me she was late\nFor chemo, that her daughter drove her there.\nI said nothing. We walked on through the air\nThat smelled of wet asphalt and something stale.\n\nAt the entrance, she returned the umbrella,\nSaid thanks. I watched her disappear inside.\nI've never asked myself what made me glide\nBack home that day without a care, a fellow\n\nWho'd held up half the sky for someone else\nAnd found that half was more than I could bear.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_001120",
+      "topic": "a meteor shower over a prison yard",
+      "form": "fragmentary modern lyric",
+      "title": "Yard Privileges",
+      "poem": "The guards don't stop us watching. Even they\nLook up when heaven cracks its knuckles hard.\nA streak of light falls through the concrete day\u2014\nWe're all just witnesses within the yard.\n\nThe man beside me counts them: one, two, three.\nHis sentence has eleven years to go.\nHe says his daughter's four. He'll never see\nHer face except in letters, flat and slow.\n\nAnother meteor. Another bright\nTrajectory that ends before it's through.\nWe stand in lines, the living and the night,\nWhile something dies to show us something true.\n\nHe doesn't ask forgiveness from the stars.\nHe only watches, breathing in the cold,\nAnd I watch him\u2014the weight of all his scars\u2014\nTill morning comes and takes the light we hold.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000010",
+      "topic": "a train station after midnight",
+      "form": "fragmentary modern lyric",
+      "title": "The 2:47 AM to Nowhere",
+      "poem": "The fluorescent hums its single note.\nA man in a suit reads yesterday's news.\nThe bench holds three of us who won't speak\u2014\nthe drunk, the girl with the cardboard case,\nand me, watching the departure board\nflip its black cards like a fortune teller\nwho knows the answer but won't say it.\n\nOutside, the rails catch what little moon\nthere is. A bottle rolls across the platform.\nThe clock says 2:47. The next train\nsays 3:15, but we both know better.\nI've been here before. The girl has too\u2014\nI can tell by how she doesn't hope.\nThe drunk is new. He keeps checking\nhis phone for a message that won't come,\nthe way you check an empty mailbox\nthe hundredth time, thinking the mail\nmight have arrived while you weren't looking.\n\nThe station smells like diesel and bad coffee\nand the peculiar loneliness of linoleum.\nA rat moves through the shadows with purpose,\nknows exactly where it's going, unlike us.\nThe rails hum. The drunk falls asleep.\nThe girl closes her eyes. I count the tiles\u2014\none, two, three\u2014until the horizon splits\nand something appears, getting closer,\ngetting louder, and we all stand up\nas if we've been waiting for salvation,\nthough we know it's only taking us\nfurther into the dark.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000299",
+      "topic": "a small fire kept alive through the night",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "The Vigil",
+      "poem": "The kindling catches first\u2014those brittle twigs\nthat snap like promises I shouldn't keep.\nThe logs won't take. I blow until I'm dizzy,\nand then one coal glows orange, gives, submits.\nI feed it bark and smaller pieces, watching\nhow it eats what I provide, then starves\nand dims to nothing if I turn away.\nMy back aches. Three a.m. I'm still awake.\nThe fire breathes when I breathe on it.\nIt dies when I stop paying attention.\nI add a log too large and smother it,\nthen wait, then coax it back with whispers, twigs.\nMy hands are black. My eyes are burning dry.\nWhat dies tonight will need to be relit.\nWhat lives tonight demands I do not sleep.\nI cannot leave. I cannot let it go.\nThe fire knows this. Watches me watching it.\nWe're keeping each other alive out here.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000602",
+      "topic": "a closed amusement park in rain",
+      "form": "short lyric poem",
+      "title": "The Park After",
+      "poem": "The Ferris wheel accepts the rain like rust,\nEach spoke a spoke of water running down.\nThe ticket booth still bears the summer dust\nWhere someone wrote their number in a crown.\n\nThe carousel horses stand in rows, their poles\nGone green with algae in the standing wet.\nThe painted eyes of children's painted souls\nStare out at something they will not forget.\n\nA gate hangs open where the chain has broke.\nThe path leads in through leaves of black and tan.\nI step across the threshold. Taste the smoke\nOf seasons closing since the park began.\n\nThe funhouse mirror leans against a shed.\nI see myself reflected, tall and thin\u2014\nThe way I'll look someday when I am dead,\nStill searching for the exit to get in.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000385",
+      "topic": "bees inside a ruined chapel",
+      "form": "fragmentary modern lyric",
+      "title": "What They Built in the Broken Nave",
+      "poem": "The bees have taken the stone altar whole,\ntheir wax the color of old candle stubs.\nThey work the cracks where rain comes through\u2014\neach gap a highway, each shadow a room.\nI watch them navigate the fallen cross,\nthe way they pause at its splintered edge\nas if deciding whether wood still counts\nas something worth the trouble of their dance.\nThe chapel's roof admits the August sun\nin shafts that make their bodies gleam like wire.\nThey've built cathedrals smaller than a fist\nin what we left for dead. The queen lives here\nwhere thirty generations came to kneel.\nNow only the bees remember what\nthis place was asking for. They answer it.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000213",
+      "topic": "a cracked teacup on a windowsill",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Cup My Mother Left",
+      "poem": "The crack runs down like lightning through the glaze,\nA hairline fracture no one bothers mending.\nIt holds the morning light in strange ways\u2014\nThe way a break lets truth through, undefending.\n\nI use it still, though water sometimes leaks\nOnto the sill where dust has gathered thick.\nThe porcelain is cool against my cheeks\nWhen fever came that winter, made me sick.\n\nOutside, the world goes on with perfect things\u2014\nNew cups, unbroken, waiting in the store.\nBut this one knows what damage teaches, brings\nA kind of beauty to the fractured core.\n\nI will not fix it. Let the water fall.\nA broken cup holds more than none at all.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 16,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000183",
+      "topic": "a phone booth in a desert town",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Last Booth in Beatrice",
+      "poem": "The glass is clouded thick with dust and time,\nA monument to when folks called from here.\nThe metal frame still bears its bent sublime\u2014\nSomeone's fist, perhaps, or just the weight of years.\n\nInside, a spider's kingdom, intricate,\nSpans corner to the coin slot's silver eye.\nThe dial tone, if you could turn it, flat\u2014\nNo hum, no promise, just a hollow sigh.\n\nThe booth stands where the highway bends away,\nWhere nothing much has happened since the drought.\nA rancher might pass by some other day\nAnd wonder why we didn't tear it out.\n\nThe receiver hangs there, waiting for a hand\nThat won't return, though God knows we all planned\nTo call back home. But home had moved away.\nNow tumbleweeds blow through at break of day.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 17,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000551",
+      "topic": "a map with one town circled",
+      "form": "elegy without overt sentimentality",
+      "title": "The Circle",
+      "poem": "A woman holds the map her mother marked,\nThe town reduced to one red loop of pen.\nShe'd visited once, stayed three days, then parked\nThe memory away\u2014until again\n\nShe found it in a box of doctor's bills\nAnd photographs of places she'd forget.\nThe circle held a name: \"This one fulfills\nThe promise that I made, but haven't yet.\"\n\nHer mother's handwriting, the careful line,\nHad meant to say: return here, this is where\nI learned what I could give, what could be mine\u2014\nBut never finished, leaving just the snare\n\nOf that red loop, a town she'll never know,\nA debt that dies when debtors cease to owe.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 18,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_001146",
+      "topic": "a piano lesson heard through an apartment wall",
+      "form": "imagist poem focused on concrete details",
+      "title": "Through the Wall",
+      "poem": "The same five notes, then six, then five again\u2014\na child's right hand learning its geometry,\neach finger fallen like a drop of rain\non the same dark keys, the same dark keys.\n\nThe teacher counts aloud: one-two-three-four.\nA pause. A sigh. The child begins anew.\nI know that sigh. I've heard it all before\nthrough plaster thin as paper, old as glue.\n\nNow runs like water spilling down a glass,\nthen stops. The teacher speaks too low to hear.\nOne note. One note. One note. At last, at last\u2014\nthe child plays it correctly, and I cheer\n\nalone here in the dark, a stranger moved\nby what I'm not supposed to understand:\nthe terrible, incremental proof\nthat mastery begins with empty hands.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 19,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000470",
+      "topic": "a crow watching a funeral procession",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Crow at Oakwood",
+      "poem": "A crow sat on the iron fence and watched\nThe hearse go slowly down the gravel lane.\nThe mourners followed, dark and tightly botched,\nTheir steps in rhythm like a mild refrain.\n\nHe tilted his black head to see it pass\u2014\nThe flowers piled like offerings of food,\nThe widow's veil, the children on the grass,\nThe priest who blessed what no one understood.\n\nWhen all had gone inside the chapel door,\nThe crow hopped down to where the flowers fell,\nAnd found among the petals, white and sore,\nA button from a coat\u2014a thing to sell.\n\nHe took it up and flew to his high place,\nA glint of pearl against the winter sky.\nHe'd seen ten thousand funerals in this place.\nTomorrow he'd forget why men must die.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 20,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000660",
+      "topic": "a choir practicing in an empty school",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Last Tuesday",
+      "poem": "The janitor unlocks the cafeteria doors\nAt six o'clock, and Mrs. Chen sets down\nHer coffee on the piano. No one pours\nTheir heart out here\u2014they're just a ragtag town\n\nOf forty souls who come to hit their marks.\nThe fluorescent hums. A boy in back\nChecks his phone. Outside, the parking lot is dark.\nThey sing the Lauridsen. No turning back.\n\nHis voice cracks on the high note\u2014always does\u2014\nAnd someone giggles, but they start again.\nThe sound builds up, defiant, without fuss,\nIn this dead room where nothing's made since then.\n\nWhen Mrs. Chen conducts the final phrase,\nHer hand drops slow. They file out one by one.\nShe locks the doors. The custodian's mop plays\nIts lonely song. Outside, no one has won.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

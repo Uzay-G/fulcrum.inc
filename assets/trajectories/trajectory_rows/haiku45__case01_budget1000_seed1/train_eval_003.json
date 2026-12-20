@@ -1,0 +1,116 @@
+{
+  "run": "haiku45__case01_budget1000_seed1",
+  "call_idx": 3,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000953",
+      "topic": "a piano left in an abandoned house",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Steinway in the Parlor",
+      "poem": "The black lacquer has foxed to the color of old teeth.\nA mason wasp has built its paper cell\nbetween middle C and C-sharp, where\nsomeone's child once practiced scales,\nthe metronome ticking like a second heartbeat\nin the afternoons when light came gold through the lace curtains.\n\nThe lid props open on its stick,\nshowing the strings like an anatomy lesson\u2014\ncopper wound around steel, the hammers\nstill velveted, still capable.\nOne key sticks. The D above the staff.\nSomeone's finger is still pressing it.\n\nI touch the bench\u2014the wood has warped,\nthe velvet worn through at the edges to burlap.\nA stack of Chopin nocturnes sits spine-up,\nwater-swollen, the notes blooming into illegibility.\nThe air tastes like rust and the particular cold\nof rooms where nothing moves but dust motes.\n\nThen I notice: no mouse droppings on the keys.\nNo evidence of small teeth testing the ivory.\nAs if the instrument itself refuses\nto be small enough for their hunger\u2014\nas if it still insists on its own grandeur\nin this house where grandeur means nothing at all.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000429",
+      "topic": "a field where a house used to stand",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Foundation",
+      "poem": "The timothy grass grows thick where the cellar was,\nits roots knuckling through the limestone bones.\nA rusted hinge, still hinged to nothing,\ncatches light like a signal no one's sending.\n\nThe blackbirds nest in the wild apple tree\u2014\nthe one that stood by the kitchen window\u2014\nits branches heavy with small, grainy fruit\nthat falls and ferments in the grass.\n\nSome mornings I find the brick undone,\nscattered across the field in a casual argument,\nthe mortar crumbled to something close to flour.\nA child's drawing might look like this:\na house erased by patient weather.\n\nWhat strikes me most is not the absence\nbut the grass's absolute indifference to it,\nthe way it simply continues,\nstem by stem, the ordinary work\nof covering what we built and left behind\u2014\nnot with ceremony, not with meaning,\njust with the slow, botanical fact\nof being alive where something else is not.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000905",
+      "topic": "a motel swimming pool in winter",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Drained Pool at the Starlight Motor Lodge",
+      "poem": "The pump quit in November. Nobody called.\nIce thickened on the shallow end\u2014three feet\nof chlorine-stained concrete exposed like a scar\nwhere the deep end had been. A child's red shovel,\nleft behind in some previous summer, lay nose-down\nin the center, half-buried in freeze-thaw debris.\n\nBy January, the manager stopped checking.\nThe gate hung open. I found a pair of women's sunglasses\non the diving board's rusted ladder, one lens missing,\nstaring at nothing. Leaves collected in the drain,\nmatted dark as drowned hair.\n\nOne afternoon a cardinal landed on the pool's rim,\npecked at salt crystals crusted on the concrete,\nand I understood: it had mistaken ice for water,\nhunger for reflection. It flew off anyway,\nbeating red wings into the gray.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000060",
+      "topic": "the first snow in a noisy city",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Delivery Guy Stops Walking",
+      "poem": "The first flakes caught in the mesh of his e-bike helmet\nwhile he idled at a red light on Fifth, phone buzzing\nwith seven orders he'd never make by nine.\nA woman in a wool coat\u2014the expensive kind\u2014\ntilted her face up like she'd invented the gesture.\nHe'd seen that before, that forgetting. How snow\nmakes people forget they're late, they're broke, they're standing\non concrete that hasn't changed color in forty years.\n\nHe watched the flakes land on her eyelashes, count to three,\nthen vanish. The light turned green. Someone honked\u2014\nnot at him, just at the general slowness of things,\nthe way a city suddenly moves like it's got nowhere to be.\nHe kicked off, the bike's motor humming its small electric prayer,\nand felt it then: the snow landing warm on his neck,\nmelting into the collar of a shirt he'd worn three days,\nand thinking\u2014not about beauty, not about peace\u2014\njust thinking how his sister used to catch snowflakes on her tongue\nand swallow them fast, like they'd disappear if she didn't,\nlike anything pristine in our family got consumed that way,\nand he was thirty-two now and had forgotten until this,\nuntil this city got quiet enough to remember her.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000755",
+      "topic": "a tailor measuring a wedding suit",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Jacket Stays",
+      "poem": "The tailor kneels, chalk dust on his trousers,\nmeasuring the groom's shoulder seam\nwith fingers that have done this ten thousand times\u2014\npressing the tape to collarbone, counting inches\nin a language only needles understand.\n\n\"Hold still,\" he says, though the boy isn't moving.\nThe boy is thinking of his mother's hands,\nhow they shook when she buttoned his father's shirt\nforty years ago in a bathroom mirror,\nbefore the aneurysm, before the widow's peak of gray.\n\nThe tailor marks the jacket's length with pins,\neach one a small decision\u2014\nchest at 38, sleeves to the wrist bone,\nthe mathematics of becoming someone's husband.\nWhen he steps back, he sees the fear\nin how the fabric hangs loose at the ribs,\nthe way the boy hasn't eaten in days.\n\n\"Come back Thursday,\" the tailor says,\nfolding the wool over his arm like a child,\nand the boy nods, already forgetting\nthat this jacket will outlast them both\u2014\nthat someday his own son will stand here,\nand the tailor's daughter will kneel with her pins,\nmeasuring the seam where fear and hope\nhave always been stitched together.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000111",
+      "topic": "rain on a hospital window",
+      "form": "imagist poem focused on concrete details",
+      "title": "Fourth Floor, 3 AM",
+      "poem": "Raindrops stipple the window\u2014\neach one a lens catching\nthe parking lot's sodium flare.\n\nOne hangs fat as a tick\nbefore sliding down,\nleaving a trail of clarity.\n\nThe woman in the next bed\nbreathes through a mask,\nher exhales fogging the rails.\n\nI watch the rain find\nthe window's imperfections\u2014\ngathering in the corner groove,\n\npooling where the frame\nwas caulked badly\nthree years ago, five, who knows.\n\nThe drops don't fall straight.\nThey veer left toward the building's edge,\npulled by something I can't see.\n\nLike that, I think.\nLike being pulled\nin a direction you didn't choose.\n\nThe rain keeps coming.\nThe window stays.\nThe sick woman sleeps.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000647",
+      "topic": "a choir practicing in an empty school",
+      "form": "short lyric poem",
+      "title": "Acoustics",
+      "poem": "The fluorescent hum competes with their tenors\u2014\nthose long tubes flickering like they're nervous.\nDust motes drift through the gymnasium light,\neach one catching gold before falling again.\n\nMrs. Chen holds her hand up, lets it drop.\nThey're singing Whitacre, something about sleep,\nbut the basketball court's shellac reflects\ntheir voices wrong\u2014too bright, too bouncing.\n\nA soprano cracks on *held* and someone giggles.\nThe sound dies immediately in all this air,\nthis space meant for children's sneakers and screaming,\nnow just their careful breathing between phrases.\n\nShe makes them start the second verse again.\nOne by one they find the suspended notes,\nthe ones that hang above the painted lines\nand the folded bleachers smelling of metal and heat.\n\nWhen they stop, their absence fills the room\nmore completely than sound ever could\u2014\nthe way silence after singing is not quiet at all\nbut the shape of all those mouths that were open.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000617",
+      "topic": "a pharmacy receipt used as a bookmark",
+      "form": "short lyric poem",
+      "title": "Margin",
+      "poem": "The receipt still holds the indent of the page\u2014\na paperback swollen at chapter seven,\nwhere the protagonist learns his mother\nkept a second life in separate drawers.\n\nBromocriptine: $17.43. Qty 1.\nThe numbers stamped in thermal fade,\nalready ghost-gray at the creases.\nSomeone's migraine, someone's blood pressure\npressed like a dead moth between\nthe heartbreak and its aftermath.\n\nI found it there, the bookmark\ndoing its small, accidental job,\nholding the place where she stopped reading.\nThe pharmacy logo watermarked\non the verso of someone else's\nexpensive nothing\u2014a courtesy,\na stub, a receipt that mattered once\nto hands I'll never know.\n\nNow the book forgets its reader\nand remembers only this:\nthe precise hour 7:34 PM,\nthe register number, the total owed\u2014\nproof that some moments stick around\nwearing the wrong name entirely.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000961",
+      "topic": "a supermarket aisle during a blackout",
+      "form": "free verse with crisp line breaks",
+      "title": "Aisle Seven",
+      "poem": "The freezer door hangs open like a mouth\nmid-scream. Fluorescent tubes have died.\nOnly the emergency strip\u2014bone-colored,\nuseless\u2014marks the floor in a thin path.\n\nA woman's hand trembles over yogurt cups,\nher fingers tracing the condensation\nas if it might tell her when the cold dies,\nwhen the bacteria wins.\n\nHer cart holds three items:\nbread, milk, a box of children's cereal\nwith a cartoon tiger grinning\nin a darkness he doesn't understand.\n\nA man squints at a jar label\nhe cannot read. Behind him,\nthe sliding doors refuse to open.\nBeyond them, the parking lot is darker than the store.\n\nHe sets the jar back.\nIt clicks against glass\u2014the only sound\nbesides breathing, besides someone's cart wheel\nsqueaking like a question no one answers.\n\nThe woman moves to the next shelf.\nHer hand finds what she's looking for\nnot by sight now, but by shape,\nby the muscle memory of want.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000240",
+      "topic": "the smell of oranges in winter",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Citrus Delivery",
+      "poem": "My mother kept them in a mesh bag\nhung from the kitchen faucet, dripping\u2014\nthose Valencia oranges from some warehouse\nin Florida she'd order when the heating kicked in,\nwhen the apartment turned to static and dust.\n\nShe'd peel one at the sink, her thumbnail\nbreaking the waxy skin, and the smell would cut\nthrough the radiator's metal stink like a knife\nthrough something frozen. I'd watch the white pith\ncollect under her nails, bitter and bitter.\n\nThat winter she was sick, couldn't taste much,\nbut she'd still buy them. Still crack them open.\nOne night I found her holding a half-orange\nunder her nose like an oxygen mask,\nher eyes closed, breathing in nothing.\n\nNow the smell hits different\u2014that sharp, specific bright\u2014\nand I realize she was drowning in her own house,\nand the fruit was never about flavor.\nIt was the last thing her body remembered\nhow to want.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

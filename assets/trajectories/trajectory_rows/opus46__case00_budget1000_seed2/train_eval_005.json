@@ -1,0 +1,116 @@
+{
+  "run": "opus46__case00_budget1000_seed2",
+  "call_idx": 5,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001068",
+      "topic": "a taxidermy deer in a roadside diner",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Buck at Mel's",
+      "poem": "Glass eyes catching fluorescent flicker,\nhis neck twisted mid-leap, forever\nat the moment before the hood.\nDust collects in the cup of his ear.\nA coffee rings stain the plinth below\u2014\nFolgers, maybe, or the diner's\nhouse blend, bitter enough to strip enamel.\nHis antlers frame a Budweiser sign\nlike a gallows frames the sky.\n\nThe waitress\u2014Diane, her nametag says\u2014\ndoesn't look up anymore when she passes,\nher orthopedic shoes whispering\nagainst the speckled linoleum.\nThe buck stares past the register,\npast the grease-smeared window,\ntoward the parking lot where semis idle\nand no grass grows. His leather nose\nstill takes the light like it's asking\nsomething of the living.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000645",
+      "topic": "wild horses near a radio tower",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "Signal",
+      "poem": "The mares came down from the ridge where the tower\nblinks red in the dark, a metronome for nothing,\ntheir coats dust-colored, their breath\nsmall clouds in November air.\n\nOne stallion held back, ears pinned,\nwhile the others drank from the cattle tank\nsomeone had left to rust near the access road.\nThe metal sang\u2014a minor chord\u2014\neach hoof strike a bell.\n\nThey didn't fear the frequency,\nthe invisible web that hummed above them.\nThey feared the pickup truck, the gate,\nthe salt lick someone placed\nto draw them toward the holding pen.\n\nAt dawn, the lead mare\u2014gray as static\u2014\nturned them back up the ridge.\nThe tower kept its message to itself,\nblinking red, red, red.\nThey climbed toward nothing but distance.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000003",
+      "topic": "a train station after midnight",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The 2:47 AM Platform",
+      "poem": "The fluorescent tubes hum their sickly hymn above\nthe empty benches\u2014plastic molded to no one's shape.\nA woman's heel clicks once, twice, disappears\ndown the tunnel where the third rail sleeps its copper dream.\n\nThe departure board flicks through its useless alphabet:\nCANCELLED, DELAYED, CANCELLED again.\nA styrofoam cup rolls left, rolls right, stops\nbeneath a trash bin that has nothing to refuse.\n\nSomeone's newspaper\u2014yesterday's\u2014turns pages\nby its own hand, the wind that comes from nowhere.\nI count the tiles: forty-three to the newsstand,\nits grate drawn down like a mouth that will not speak.\n\nThe clock's red digits bleed 2:47.\nA pigeon enters through the upper grate\nand lands on the EMT sign, head cocked\nat the angle of a question asked in an empty room.\n\nThe next train arrives without sound first,\nthen all of it\u2014the screaming brakes, the hot electric smell\u2014\nand no one boards. The doors close on their hinges.\nIt leaves the way it came: full of its own dark trajectory.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000371",
+      "topic": "a mountain road blocked by fog",
+      "form": "elegy without overt sentimentality",
+      "title": "Whiteout at Kilometer 47",
+      "poem": "The guardrail disappears first, then the dotted line,\nthen the hood of the car. We sit in this cotton\nwhile the engine ticks. Behind us, red taillights\ndissolve like watercolors. Ahead: nothing\nbut the white throat of the mountain swallowing itself.\n\nA truck passes\u2014we hear it before we see\nthe amber ghost of its side mirror, the hiss\nof air brakes, the driver who knows this road\nblind, who has memorized every pothole,\nevery kilometer marker worn smooth by his palm.\n\nWe are not him. We are still waiting\nfor the world to keep its promises of sight.\nThe radio plays a song from the city we left\u2014\nsomething about forever, about never letting go\u2014\nand the irony is so clean, so precise,\nwe don't even laugh.\n\nA mailbox appears. A single house\nwe will never visit. Its porch light\na dull coin dropped into a well.\n\nThe fog thickens. Or we sink deeper into it.\nSame thing, really. Same mathematics of surrender.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000916",
+      "topic": "a telescope pointed at a cloudy sky",
+      "form": "free verse with crisp line breaks",
+      "title": "Aperture",
+      "poem": "The Celestron's tube angles toward\nnothing but cumulus\u2014that bruised\nunderbelly of Tuesday afternoon.\n\nThrough the eyepiece: milk, static,\nthe smeared thumbprint of cloud\npressing against glass.\n\nI wait anyway. The way\na man might listen to a radio\nfull of snow, believing\n\nthere's signal underneath,\nsome constellation\nof meaning in the white noise.\n\nThe scope trembles on its mount.\nWind or my own breathing\u2014\nI can't tell anymore.\n\nA break opens. Not stars.\nJust the gray throat of sky\nadmitting nothing.\n\nI do not lower the telescope.\nThe clouds thicken. Close.\nBecome their own light.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000862",
+      "topic": "a passport photo booth in a train station",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Booth at Platform 7",
+      "poem": "Hail, cramped chapel of fluorescent truth,\nyour curtain the color of hospital gowns,\nyour stool bolted down like a throne\nfor the reluctant and the fleeing.\n\nFour walls of particleboard, one mirror\nthat shows us as we'll never look again\u2014\nhair still damp from the station bathroom,\nthe bruise under my eye not yet healed.\n\nYour camera clicks like a tiny bone breaking.\nThe light bleaches everything: hope, guilt, the scar\nI've spent three weeks learning not to touch.\n\nForty seconds in your vinyl womb,\nand I emerge with a strip of wet prints,\nmy face repeated four times,\neach one wronger than the last,\neach one official.\n\nYou are the last honest thing\u2014\nno filter, no angles,\njust the raw passport of the self\nwe carry across borders\nand never want to see again.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000430",
+      "topic": "a field where a house used to stand",
+      "form": "fragmentary modern lyric",
+      "title": "Foundation",
+      "poem": "The locust posts still hold\ntheir arguments with rust.\nA rectangle of darker grass\nwhere the porch compressed the earth\u2014\nyou can read it like a scar.\n\nMilkweed has claimed the cellar.\nStone lip of the well\nopens its throat to flies.\n\nThe mailbox number\u2014847\u2014\nnailed to nothing,\nspeaks to the wind.\n\nIn July, the timothy grows tall enough\nto hide what was:\nthe burned-out Frigidaire,\nthe blue willow plate,\nthe child's shoe, size five.\n\nThe field remembers in minerals.\nClay remembers weight.\nThe hickory that grew through the kitchen wall\nis wider now, indifferent,\nits rings already counting\nthe years of its own forgetting.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001090",
+      "topic": "a wedding ring found in a swimming pool filter",
+      "form": "fragmentary modern lyric",
+      "title": "Filtration",
+      "poem": "The chlorine-burned gold, still warm.\nA cipher of someone's leaving\u2014\nthe filter caught it mid-surrender,\nthat small machine doing its job:\ntrapping the things that don't belong.\n\nWhite-faced, the pool boy lifts it\nwith a net meant for leaves.\nThe band bears the jeweler's mark,\n*14k*, a whisper no one's heard in months.\n\nWater beads on the metal like it's alive,\nlike it's still deciding.\n\nThe deep end holds its breath.\nOn the concrete lip: a child's flip-flop,\na plastic cup that once held something sweet.\n\nShe didn't dive for it.\nDidn't wade back in screaming.\n\nJust the ring, turning in the current,\ncatching light like a small engine\nthat finally learned to run without her.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000675",
+      "topic": "a city bus crossing a bridge at sunrise",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The 6:47 to Eastside",
+      "poem": "The accordion doors wheeze open on Fifth and Main\u2014\nMrs. Chen boards with her dialysis bag,\na teenager scrolling through something that glows,\nthe driver, DeShawn, checking his mirrors twice.\n\nThe bus tilts toward the bridge, suspension cables\nsinging their one note, and light breaks\nlike yolk across the river's skin.\nSomeone's phone plays three seconds of a song nobody knows.\n\nThe steel grating beneath them thrums,\neach expansion joint a small percussion,\nand Mrs. Chen's bag swings with the turn\u2014\nshe's thinking of her daughter in Sacramento,\nthe way light looked there, different somehow,\nthough light is light.\n\nThe teenager looks up. Just for a moment.\nThe bridge delivers them, humming,\ninto a city that hasn't woken yet,\nthat doesn't know they're coming,\nthat won't care when they arrive.\n\nDeShawn accelerates. The cables sing again.\nThe sun doesn't soften anything; it just shows what's there.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001089",
+      "topic": "a wedding ring found in a swimming pool filter",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Retrieval",
+      "poem": "The filter basket holds it\u2014fourteen karat,\na thumbnail of light caught in chlorine-stained mesh.\nNo stone, just the band itself, worn thin\nas the skin it abandoned. I rinse it\nunder the deck spigot, watching the water\nbead and slip, bead and slip. Somewhere\na woman swims laps, or doesn't. Somewhere\na man checks his left hand again, the pale\nghost-band proof of what he lost. The ring\ncatches sun and throws it back, indifferent,\na small gold mouth refusing to speak\nabout drowning, about lightness, about\nthe moment\u2014was it Tuesday? August?\u2014\nwhen grip simply failed and metal\ndropped through chlorinated dark,\nthrough what we thought was the bottom\nbut wasn't, never is.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

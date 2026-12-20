@@ -1,0 +1,94 @@
+{
+  "run": "fable5__case01_budget1000_seed1",
+  "call_idx": 11,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001028",
+      "topic": "a campfire ring filled with rainwater",
+      "form": "meditative poem with a turn near the end",
+      "title": "What Collects",
+      "poem": "The blackened stones hold yesterday's rain\u2014\na perfect circle, dark as a pupil,\nreflecting nothing but the gray sky\nand the occasional leaf that drifts down\nto float like a tiny, exhausted boat.\n\nWe built this ring for flames that never came,\nfor songs we forgot we wanted to sing.\nThe wood still stacked, patient and dry.\nThe matches still in their box.\n\nBut here's what I notice: the water is clear.\nClear enough to see the bottom,\nthe ash, the small stones we smoothed with our hands,\nthe geometry of what we made.\n\nAnd maybe the fire was never the point\u2014\nmaybe it was always this mirror,\nthis caught sky, this evidence\nthat even what's meant to burn\ncan learn to hold light\nwithout consuming it.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000342",
+      "topic": "a grandmother's sewing drawer",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Inventory",
+      "poem": "I've kept these forty years of thread\u2014\nthe burgundy from mother's dress,\nthe silver that she used instead\nof safety pins (she was a mess,\nbut resourceful). Here's the black\nI used to mend your father's socks\nbefore his feet came back\nin a pine box. These paradox\ncolors\u2014chartreuse, mauve\u2014I bought\nfor projects never quite begun.\nThe needles, bent from things I fought:\nbuttons on a uniform,\na christening gown kept warm\nfor daughters who had none.\n\nI'm sorting this to throw away.\nMy hands can't thread a needle now.\nI've labeled everything today\nin case you wonder why or how\nI loved you all\u2014here's evidence\nin tangled knots and broken seams:\neach stitch a small defiance,\neach repair a prayer that seems\nto hold, despite the years of wear.\nTake what you want. Burn the rest.\nBut know that I kept mending there\u2014\nyour torn things pressed against my chest.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000002",
+      "topic": "a train station after midnight",
+      "form": "short lyric poem",
+      "title": "The 2:47 to Nowhere",
+      "poem": "The fluorescent tubes hum their insomniac song\nwhile a man in a cap swabs the platform all night.\nThe benches hold wrappers and someone's old wrong\u2014\na ticket to somewhere, but not holding tight.\n\nThe departures board clicks like a thousand small bones\nrearranging their futures in black and in white.\nA woman sleeps upright, her phone like a stone,\nher face caught between \"goodbye\" and \"not quite.\"\n\nThe vending machine glows its electric green dream,\ncoffee that tastes like the hours it's been waiting.\nA couple stands close in the fluorescent beam,\ntheir hands intertwined like they're hesitating.\n\nThe rails stretch to somewhere, they always do that\u2014\nthey promise and promise and never explain.\nWe're all just caught briefly beneath this flat\nfluorescent, between where we've been and the train.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 2.0,
+      "prompt_id": "poetry_topics_forms_v1_000186",
+      "topic": "a phone booth in a desert town",
+      "form": "imagist poem focused on concrete details",
+      "title": "The Last Booth in Barstow",
+      "poem": "Aluminum frame, rust blooming\nlike poppies along the seams.\nThe receiver hangs at an angle\u2014\nsomeone's decision, or gravity's.\n\nInside, a shelf of dust,\na spider's architecture in the corner.\nThe dial tone, if you could reach it,\nwould sound like the town's own breathing.\n\nGraffiti in three languages:\nnames that might be lovers,\nmight be ghosts. Numbers\nthat lead nowhere, or everywhere.\n\nThe door won't close completely.\nHeat waves shimmer past the glass.\nA tumbleweeds rolls through the parking lot\u2014\nthe phone booth's only conversation partner\nin hours, maybe days.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000170",
+      "topic": "a garden after everyone has moved away",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Garden After",
+      "poem": "The tomatoes sprawled like vagrants\nacross the path, their skins split red,\nwhile beans wound up the rotting stakes\nthat no one bothered to pull down.\n\nThe roses, unpruned, threw wild hands\nat the fence. A chair still faced\nthe view that mattered to someone\u2014\nnow colonized by moss and time.\n\nThe lawn grew teeth. The birdbath filled\nwith leaves, then emptied into rot.\nOne gardening glove turned hard as bone\nbeside the gate that wouldn't close.\n\nBy June the fence had gaps. By fall\nthe clematis had claimed the shed.\nBy spring, the whole thing had begun\nto dream itself back to the wild.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_001062",
+      "topic": "a moth trapped inside a lampshade",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Prisoner Speaks",
+      "poem": "I've worn this pleated prison seven nights\u2014\na papery Alcatraz of amber light.\nEach evening brings the same old cast of guests:\nthe heat, the glow, my powder-dusted crest.\nI spiral upward (where else can I go?)\nand kiss the bulb that keeps me in this glow.\nMy wings have thinned to tissue-paper lace;\nI've memorized each wrinkle in this place.\nOutside, I hear the world\u2014the crickets' song,\nthe wind that says I don't belong, belong, belong.\nThe woman who installed me with a sigh\nthought I was just another pest to fry.\nShe doesn't know I'm Promethean here,\nbound to this light I've learned to love and fear.\nTomorrow, maybe, when the lamp goes dark,\nI'll find the seam and slip back to the park.\nBut truth be told, I've grown accustomed to\nthe warmth, the bright, the terrible, the true.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000337",
+      "topic": "a grandmother's sewing drawer",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Sewing Drawer",
+      "poem": "O drawer of chaos, mother lode of thread!\nWhere colours nest like birds that never flew\u2014\nA reel of red so faded it's near-dead,\nAnd navy blue that's somehow also blue,\nWith buttons loose, like prisoners set free,\nAnd needles sharp as tiny heresy.\n\nWhat treasures lie beneath the tangled skein\u2014\nA thimble dented by a thousand pricks,\nSome rickrack trim from nineteen-seventy-nine,\nAnd bobbins full of old, forgotten tricks,\nA measuring tape that coils like a snake,\nAnd patches for a wound she'll never make.\n\nThe silver scissors, blunt from cutting life\u2014\nBand-aids and bias tape in striped array,\nThose spools of thread she used to mend and strife,\nNow waiting for a hand that's gone away.\nHer stitches held us close, stitch after stitch\u2014\nThis drawer's her love: imperfect, strange, and rich.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000354",
+      "topic": "neon reflected in puddles",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "After Rain on Fifth",
+      "poem": "The pink of the diner bleeds into black water,\na neon cursive that can't quite decide\nif it's spelling out \"Open\" or just the word \"later\"\u2014\nthe puddle won't hold still, won't take a side.\n\nA blue arrow pointing nowhere in particular\nshivers across the wet pavement like a nerve.\nThe reflected glow is softer than the source,\nthe way a shout sounds gentle through a wall.\n\nI've always thought the best light was the borrowed kind:\nthe moon's reflection, or this\u2014\nthe sign's ambition scattered and made humble\nby something as simple as rain.\n\nA woman steps through the pink puddle without looking.\nHer heel erases \"Open\" mid-letter.\nThe neon keeps burning anyway,\ninsisting on itself in the indifferent dark,\nwhile the water forgets it was ever beautiful\nthe moment the next footstep falls.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

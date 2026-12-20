@@ -1,0 +1,72 @@
+{
+  "run": "fable5__case02_budget1000_seed0",
+  "call_idx": 4,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 2.0,
+      "prompt_id": "poetry_topics_forms_v1_000836",
+      "topic": "a burned cookbook in a rented room",
+      "form": "elegy without overt sentimentality",
+      "title": "The Charred Receipts",
+      "poem": "Upon the narrow shelf where sunlight fell,\nA volume bound in cloth of faded green\nLay curled and blackened\u2014what dark power fell\nUpon its pages, once so crisp and clean?\n\nThe recipes for bread and sweetened cakes,\nFor broths that simmered through the winter's cold,\nNow twisted into ash with every flake,\nTheir measured words no longer to be told.\n\nSome tenant's carelessness, or fate's design,\nHad caught the margins where a candle burned;\nThe margined notes in fading pencil-line\nTo smoke and ember utterly returned.\n\nNo great lament\u2014'twas but a borrowed room,\nA rented space where transient hands did dwell;\nYet something passes into darkened gloom\nWhen knowledge kept in such a vessel fell.\n\nThe spine reads still: *Receipts for Daily Bread*\u2014\nThough now its counsel turns to weightless char.\nWhat meals might nourish those who lodge here, fed\nBy wisdom lost beneath this ashen scar?",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000319",
+      "topic": "a shipwreck visible at low tide",
+      "form": "prose poem with poetic compression",
+      "title": "The Wreck at Ebb",
+      "poem": "Upon the strand where waters did recede,\nThere lay the ribs of some forgotten bark,\nHer timbers black as char, her hull decreed\nTo slow corruption in the fading dark.\nThe barnacles clung fast like bitter teeth,\nWhile tangles of the kelp entwined her frame;\nHer name\u2014obliterate beneath\nThe salt and years that ate away her name.\n\nA child did walk among those wooden bones\nAnd gathered up the nails, the shards of glass,\nThe blue-green coins of copper worn to stone,\nThe secrets that the deep did let to pass.\nWhen tide returns, she'll sink from mortal sight,\nThose skeletal remains once more concealed\u2014\nTill some new ebb shall drag her back to light,\nAnd all her ruin shall again be sealed.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000804",
+      "topic": "a pianist playing for a silent film",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The Accompanist",
+      "poem": "Before the flickering silver screen so pale,\nHer fingers trace the ivory keys with grace,\nWhile shadows dance across the ghostly face\nOf lovers locked in silence, love's travail.\n\nThe pianist reads each gesture, every glance\u2014\nA widowed mother's tear, a hero's flight\u2014\nAnd weaves her melody through gathered night,\nHer music giving voice to pantomime's dance.\n\nThe reels spin on; her hands must never rest,\nNow thunder rolled in bass, now violet dreams,\nNow sharp staccato breaks, now trembling streams\nOf sound that pierce the veil across each breast.\n\nShe sees what none before the picture see:\nThe story breathing underneath each frame,\nHer art the unseen fire, the hidden flame\nThat sets the silent world to ecstasy.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000290",
+      "topic": "a small fire kept alive through the night",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Vigil",
+      "poem": "All through the darkened hours I kept the flame,\nThat golden spark 'gainst winter's bitter breath,\nAnd fed it twigs of birch and ash of same,\nTo hold at bay the cold dominion, death.\n\nThe embers glowed like rubies in the night,\nEach breath of wind did set them dancing bright,\nAnd I, with weary eyes and frosted hand,\nDid kneel before that small and trembling band.\n\nThe logs grew low as midnight crept along,\nI split the kindling, beat the frozen wood,\nAnd whispered to the fire a tender song,\nAs any mother might, if that she could.\n\nWhen dawn crept forth in pale and silver dress,\nThe flames still lived, though small and nearly spent,\nAnd in that modest glow I felt, I confess,\nThe gift of warmth\u2014the night's long testament.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000220",
+      "topic": "a cracked teacup on a windowsill",
+      "form": "fragmentary modern lyric",
+      "title": "The Fissured Vessel",
+      "poem": "Upon the sill where pallid sunlight falls,\nA teacup rests with fractures through its glaze\u2014\nA map of breaks that light illuminates,\nAnd through the rim, the wind now gently calls.\n\nOnce whole, it held some lover's morning tea,\nBut time, that careless hand, hath split the clay.\nThe hairline cracks like veins of ivory\nRun through the white, and there they silent stay.\n\nNo hand shall lift it now to lips with grace;\nThe tea would seep through fissures to the wood.\nYet still it catches every ray of face\nThat autumn offers, glowing as it should.\n\nO broken thing upon the windowsill!\nThou art more beautiful in thy decay\u2014\nThe light that moves through all thy fractured day\nDoth show what perfect vessels cannot fill.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000797",
+      "topic": "a pianist playing for a silent film",
+      "form": "short lyric poem",
+      "title": "The Accompanist",
+      "poem": "See how her fingers dance o'er ivory keys,\nWhile phantoms flicker pale upon the screen\u2014\nA maiden's sorrow, swift as autumn's breeze,\nDoth find its voice in notes that fall between.\n\nThe silent actor's lips shall never speak,\nHis eyes must tell what music now shall say;\nShe reads his anguish, reads his rising cheek,\nAnd draws from depths what words could not convey.\n\nHer left hand thunders in the lower clef,\nHer right hand trembles through a minor strain;\nEach note a breath, each rest a held bereft\u2014\nThe picture-show and symphony remain.\n\nWhen lovers clasp upon that glowing square,\nHer chords swell forth in passionate ascent;\nWhen villains creep, her discords fill the air,\nAnd every soul within the hall is bent\n\nUpon the marriage of the eye and ear,\nWhere light and sound do meet and intertwine\u2014\n'Tis she who makes the shadowplay sincere,\nWho gives the lifeless figures souls divine.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

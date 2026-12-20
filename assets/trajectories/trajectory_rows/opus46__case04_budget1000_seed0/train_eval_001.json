@@ -1,0 +1,61 @@
+{
+  "run": "opus46__case04_budget1000_seed0",
+  "call_idx": 1,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000161",
+      "topic": "two strangers sharing an umbrella",
+      "form": "elegy without overt sentimentality",
+      "title": "Shared Shelter",
+      "poem": "We stood beneath the canvas dome,\nrain drumming its tin-can rhythm,\nyour shoulder angled toward the handle,\nmine toward the street's dark seam.\n\nNeither of us spoke. The water\nran in rivulets down the fabric,\npooled at the ferrule, dripped\nonto your left shoe.\n\nI could see the crease in your coat,\na careful fold along the seam,\ncould smell the transit token in your pocket,\nthe copper and old paper.\n\nWhen the rain eased to mist,\nyou nodded\u2014the smallest movement\u2014\nand stepped from under the arc\ninto the thinning weather.\n\nI watched you walk toward the avenue,\nyour hair already damp,\nalready learning again\nhow to be singular.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000411",
+      "topic": "the moon over a laundromat",
+      "form": "imagist poem focused on concrete details",
+      "title": "Fluorescent",
+      "poem": "The moon hangs above the laundromat\nlike a coin someone forgot\nin the lint trap.\n\nInside, a woman folds a fitted sheet\u2014\ncorners to corners, the geometry\nshe'll never master.\n\nThrough the glass door:\nsodium light flattens everything.\nThe moon watches\nthe spin cycle's hypnotic tumble,\na red sock orbiting\namong the whites.\n\n3 a.m. A man feeds quarters\ninto the dryer. His breath fogs\nthe porthole window.\n\nOutside, the moon\nhas not moved.\nIt witnesses the fluorescent hum,\nthe heat escaping in waves,\nthe small rituals of necessity.\n\nA child presses her face\nagainst the machine's glass belly,\ncounting rotations.\n\nThe moon does not blink.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001139",
+      "topic": "a tailor's chalk mark on dark wool",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "Marks",
+      "poem": "The chalk line on charcoal wool,\na ghost pressed into weave,\na whisper only the scissors will hear.\nThe tailor's hand steady, sure,\ntracing the seam that will hold.\nOne line becomes two lines,\nthe jacket takes shape in white dust,\na blueprint worn against skin.\nThe chalk accumulates in the folds,\nsettles into the nap like snow,\nlike ash, like the powder\nthat coats the tailor's fingertips,\nthat marks her apron,\nthat marks the air she breathes\nwith each measurement, each adjustment,\neach small correction made before\nthe needle finds its path,\nbefore the marks disappear into thread,\ninto the dark wool's memory,\ninto the body wearing it,\nunaware of the careful white architecture\nthat held it all together first.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001090",
+      "topic": "a wedding ring found in a swimming pool filter",
+      "form": "fragmentary modern lyric",
+      "title": "What Surfaces",
+      "poem": "the chlorine-bright thing\ncaught in the trap\u2014\ngold still gold\neven here, among\nthe hair and leaf debris,\nthe small deaths\nwe filter out.\n\nSomeone's finger,\nsomeone's promise,\ncatalogued now\nwith the band-aids,\nthe lost earring back.\n\nThe maintenance man\nholds it up to the sun.\nIt doesn't gleam\nthe way you'd think.\nJust sits there,\nordinary as a washer,\nas any small metal loop\nthat fell from living.\n\nHe drops it in a bucket.\nThe water takes it down\nlike it takes everything\u2014\nthe chlorine dissolving\nwhat we thought was permanent,\nwhat we thought would stay.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000905",
+      "topic": "a motel swimming pool in winter",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Drained Deep",
+      "poem": "The manager locked the gate in October,\nchains looped through the diamond fence.\nWater drained to the deep end,\nleaving a ring of rust and leaves,\nthe concrete floor cracked like old skin.\n\nA child's plastic shovel floated there,\nwedged in the drain,\nand one flip-flop, neon pink,\nslowly fading under November rain.\n\nThe office neon hummed alone\u2014\nvacancy, always vacancy\u2014\nwhile the empty basin filled with snow,\nwhite and featureless,\nerasing the shallow end, the deep end,\nerasing the difference between them.\n\nBy January, ice held everything still:\nthe shovel, the shoe, a lost wedding ring\nsomeone would never find,\nall suspended in that cold,\nwaiting for the thaw that came too late.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

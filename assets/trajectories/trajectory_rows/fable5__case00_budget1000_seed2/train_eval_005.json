@@ -1,0 +1,116 @@
+{
+  "run": "fable5__case00_budget1000_seed2",
+  "call_idx": 5,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000003",
+      "topic": "a train station after midnight",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Midnight Station",
+      "poem": "O! What a desolate and terrible place,\nWhere iron rails do gleam like Charon's barge,\nAnd gaslit shadows dance o'er every space\u2014\nBehold the station's melancholy charge!\nThe clock doth strike the witching hour most drear,\nWhen mortals sleep and naught but phantoms roam;\nA solitary porter, worn with fear,\nDoth sweep the marble floors far from his home.\n\nLo! Empty benches stretch in rows sublime,\nLike monuments to all the souls now gone,\nWho once did pace these halls throughout the time,\nNow fled to distant lands or long withdrawn.\nThe locomotive sleeps, a titan bound,\nIts furnace dark, its whistle cold and still;\nWhat melancholy doth pervade this ground\u2014\nWhat ecstasy to see the human will!\n\nO midnight station! Thou art like the grave,\nWhere life and death do dance their ancient dance,\nYet still the rails stretch forth, both bold and brave,\nTo carry forth the wanderer's sweet trance.\nThe gas-lamps flicker with their golden breath,\nAnd I do stand betwixt the life and death.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000371",
+      "topic": "a mountain road blocked by fog",
+      "form": "elegy without overt sentimentality",
+      "title": "The Veil'd Ascent",
+      "poem": "O! what doth bar the weary traveller's way,\nWhere Helios' golden chariot should guide?\nA vaporous shroud, thick-woven, grey as clay,\nDoth cloak the mountain's flank on every side.\nThe ancient path, worn smooth by pilgrim feet,\nNow vanisheth in mist's impartial thrall\u2014\nNo temple crowned yon peak in glory sweet,\nNo promised vista breaks the spectral pall.\n\nLo! how the fog doth steal the very stone,\nEach outcrop lost to time's forgetful breath;\nThe fir trees loom like sentries, dim, alone,\nTheir boughs mere shadows dancing unto death.\nYet still the road persists beneath one's tread,\nThough sight itself be render'd null and vain\u2014\nThe body knows what vision hath long fled:\nThat passage lies through neither sun nor rain.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000916",
+      "topic": "a telescope pointed at a cloudy sky",
+      "form": "free verse with crisp line breaks",
+      "title": "What the Lens Cannot Pierce",
+      "poem": "O thou celestial orb, that dost conceal\nThy starry countenance behind the veil\nOf vapor thick as Lethe's misty shore!\nWhat boots it then to aim this tube of glass,\nThis mortal instrument of vain pursuit,\nWhen clouds do mock the astronomer's desire?\nLo! how the heavens shroud their ancient light\u2014\nThose very spheres that sang when first was born\nThe cosmos from the hand of Providence!\nYet still we point our brass-adorned spy\nAt that grey firmament of endless fog,\nAs Tantalus doth strain toward his fruit.\nO clouds! ye phantoms of the upper air,\nYe gossamer that drift 'tween earth and heaven,\nWhat secrets do ye guard with jealous mist?\nThe telescope, that noble engine wrought\nBy human wit and stubborn artifice,\nDoth gaze upon thy darkness evermore\u2014\nAnd sees therein but its own lonely beam,\nA shaft of hope through impenetrable gloom.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000862",
+      "topic": "a passport photo booth in a train station",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Automatick Chamber of Visages at King's Cross",
+      "poem": "O humble booth of mirror\u00e8d glass and light!\nWhat strange Promethean fire doth burn within,\nThat captures mortal essence in its flight\u2014\nFour silver flashes, and the rite doth begin.\nBehold! The velvet curtain falls like night,\nWhere travellers sit in poses, chins held high,\nTheir ordinary faces, worn and thin,\nTransform to stamps upon the parchment'd sky.\n\nO mechanical oracle of transit halls!\nThou keeper of our likenesses most plain,\nWhere no man's beauty doth escape thy thralls,\nYet every soul emergeth born again\u2014\nNot beautified, but witness\u00e8d, candid, true,\nWith fluorescent halo'd by that ghostly blue.\nWhat Charon of the photograph art thou,\nWho ferries visages to futures yet to bow?\n\nLo! There the proof of being, small and square,\nFour copies of the self that none dare claim\u2014\nYet still we clutch them close with reverent care,\nThese threshold-tokens bearing forth our name,\nO booth eternal in thy alcov\u00e8d shrine,\nWhere wanderers and exiles pause to sign\nTheir passage into worlds they cannot know\u2014\nThou art the gate through which all mortals go.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000430",
+      "topic": "a field where a house used to stand",
+      "form": "fragmentary modern lyric",
+      "title": "Where the Foundation Settled",
+      "poem": "O! Once did mortal hands upraise a dwelling fair,\nA habitation wrought 'neath heaven's vault so wide,\nWhere hearth-smoke curled in spirals through the air,\nAnd gentle souls did find their rest inside.\n\nBut lo! what time and nature's sovereign will\nDoth crumble all the works of man to dust\u2014\nThe walls have tumbled, silenced now and still,\nThe timber rotted into earthen rust.\n\nBehold the field where once the threshold lay!\nThe grass hath claimed what brick and beam possess'd;\nO'er broken stone and scattered brick-work gray\nThe wild-flowers bloom in Nature's green conquest.\n\nWhat phantom footsteps haunt this verdant space?\nWhat echoes linger in the yielding ground?\nThe very soil doth bear the dwelling's trace\u2014\nA memory where no dwelling can be found.\n\nThus doth the field receive what man hath lost,\nAnd time's great wheel spins on, indifferent, stern;\nThe price of all our structures is their cost,\nTo dust, to grass, to silence they return.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001090",
+      "topic": "a wedding ring found in a swimming pool filter",
+      "form": "fragmentary modern lyric",
+      "title": "Gold in the Filter",
+      "poem": "O thou small circlet, worn by time's relentless hand!\nWhat mortal vow didst thou once sanctify,\nNow sunken in the chlorinated deep,\nCaught in the mesh where leaves and hair do lie?\n\nLo! what abandon'd oath hath found its tomb\nAmongst the detritus of summer's reign\u2014\nThe filter's dark and labyrinthine room\nWhere precious things are trap'd in their domain.\n\nO ring! thou emblem of Hymen's sweet flame,\nNow tarnish'd by the waters of the pool,\nHast thou escap'd its bearer's very name,\nOr doth some heart remain eternally cool?\n\nBehold the golden band, so bright and small!\n'Tis wrought as fine as any work of old,\nYet here amongst the debris doth it fall,\nA myth of love too fragile to have hold.\n\nWhat tempest in the heart hath cast thee down?\nWhat sundering of two souls intertwine'd?\nThou gleam'st yet still, though far from any crown,\nA relic of the promises design'd.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000675",
+      "topic": "a city bus crossing a bridge at sunrise",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The 6:47 to Downtown",
+      "poem": "The bus lurches onto the bridge as dawn breaks copper-red,\nwindows fogging with the breath of sleepy commuters, half-dead\nwith coffee thermoses and phones that glow in the half-light.\nA woman presses her forehead to the glass, watching the river ignite\u2014\nthat dark water suddenly blazing like someone switched on a switch.\nThe driver downshifts, steady hands, negotiating the pitch\nof steel and concrete, the suspension cables strumming overhead.\nA kid drops his backpack, cusses under his breath instead\nof picking it up. Someone's perfume cuts through the diesel smell.\nThe bridge sways almost imperceptibly\u2014that peculiar hell\nof trusting engineers you've never met, physics you don't understand.\nThen they're across it, that moment already behind them, unmanned\nas history, the city rising up in its grid of glass and intention,\nand nobody thinks to turn around or offer the bridge their attention\u2014\njust another crossing, just another morning, just the engine's complaint\nas the bus pulls into traffic and the sunrise begins to taint\ntoward ordinary yellow, toward the day that's already begun.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001089",
+      "topic": "a wedding ring found in a swimming pool filter",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The Ring in the Filter",
+      "poem": "Lo! what golden circlet doth appear\nWithin the mesh where chlorinated deep\nHad drawn it down through summer's atmosphere\u2014\nA bride's lost pledge, which waters came to keep.\nO'er months of filtration, 'midst the debris,\nThe band lay gleaming still, though none could know\nWhat trembling hand had worn it by the sea,\nWhat sorrow made its bearer let it go.\n\nBehold! that ring\u2014that symbol of the vow\u2014\nNow caught where leaves and insects too must fall,\nA testament to all that time allows:\nThat even gold shall slip away from all.\nThe filter groans; the pump doth cease its song;\nAnd there within the trap, through seasons long,\n'Twas waiting, patient, cold, and passing strange\u2014\nThat token of a love beyond our range.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000120",
+      "topic": "rain on a hospital window",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Vigil at Ward Seven",
+      "poem": "Lo! what celestial tears doth fall upon\nThe casement of this house of mortal pain,\nWhere Phoebus' healing rays are yet withdrawn,\nAnd all the world doth weep in silver rain.\nO melancholy drops that streak the glass!\nEach bead a moment of the suffering soul\u2014\nThey gather, merge, and down the window pass,\nAs if the very heavens mourn and dole.\n\nBehold! The drops do dance in patterns strange,\nLike Orpheus' lute-strings plucked by sorrow's hand,\nEach rivulet through dark-veined panes doth range,\nAnd mirrors all that mortals understand:\nThat we are but as water\u2014soft, yet strong\u2014\nThat beat upon the barriers of our fate,\nThat seek some solace, some redeeming song,\nYet find but glass between us and escape's gate.\n\nO rain! thou dost upon the windowsill\nCollect thy brethren in the deepening dusk,\nAnd through the murk of this afflicted hill,\nThou drip'st thy mercy like the myrrh-filled husk.\nFor those that lie within these chambers drear\nShall see in thee a sign that all things flow,\nThat death and life are both forever near,\nAnd beauty dwells e'en midst of mortal woe.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000887",
+      "topic": "a beekeeper removing a hive from a church wall",
+      "form": "short lyric poem",
+      "title": "The Beekeeper Tends the House of God",
+      "poem": "Lo! See the keeper of the golden swarm\nApproach yon sacred wall with gentle hand,\nWhere buzzing Hymen's servants build their storm\nOf waxen chambers in that holy land.\nO fierce Apollo's priestesses do dwell\nWithin the stone that mortals raised to prayer\u2014\nEach hexagon a small, geometric hell\nWhere sweetness ferments in the midnight air.\n\nWith smoke as pale as Lethe's wandering mist,\nHe soothes the angry daughters of the hive,\nWhilst trembling congregants do bow and list\nTo hear the thousand voices rise and dive.\nThe Queen\u2014that ancient empress draped in gold\u2014\nDoth march through chambers thick with honeycomb,\nAnd he, with reverence that doth not fold,\nBears forth her kingdom from this sacred home.\n\nBehold! The frame wherein ten thousand toil\nNow lifts away from consecrated brick,\nTheir labor\u2014liquid gold that shall not spoil\u2014\nReturns to him through providence most thick.\nThus heaven's walls release their golden wards,\nAnd man, that humble steward, plays his part:\nThe bees depart for meadows and for lards,\nWhile God retains dominion of the heart.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

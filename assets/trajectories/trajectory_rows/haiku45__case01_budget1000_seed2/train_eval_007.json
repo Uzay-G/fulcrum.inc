@@ -1,0 +1,61 @@
+{
+  "run": "haiku45__case01_budget1000_seed2",
+  "call_idx": 7,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001068",
+      "topic": "a taxidermy deer in a roadside diner",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Buck at Mel's Diner",
+      "poem": "Above the register, its glass eyes catch fluorescent light\nthe way nothing living ever could. The neck\nis mounted at an angle suggesting mid-turn,\nas if the animal heard something just before\nthe car came, before the taxidermist's hands\nreshaped what roadside meant. Its ears are perfect\u2014\neach hair restored to its original attention.\n\nA trucker orders eggs over easy, doesn't look up.\nThe deer's flank is dust-colored, matted slightly\nwhere children have pressed their palms during school field trips,\ngreasy fingers mapping routes across ribs\nthat no longer remember breathing.\n\nThe fur still holds its musky amber scent,\nbarely detectable beneath coffee and bacon grease.\nAt dusk, when the neon flickers on,\nthe buck's shadow stretches and contracts\nacross the laminate counter where someone carved their initials\ntwenty years ago.\n\nIt has survived three owners, two renovations,\nand will outlast the diner itself, probably\u2014\nthis careful resurrection of an accident,\nthis monument to the space between the wild\nand the place we stop to eat.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000645",
+      "topic": "wild horses near a radio tower",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Herd at Frequency",
+      "poem": "The horses came down from the ridge at dusk,\ntheir coats the color of rust and dust,\nand found the tower humming on the plain\u2014\na skeletal thing, all angles and strain.\n\nThe lead mare stopped, ears pinned back flat,\nwhile younger stock pressed close like that,\ndrawn by salt licks someone had laid\nin the tower's shadow, a calculated trade.\n\nThe broadcast signal thrummed through the air,\na frequency only the horses could hear\nas a pressure behind the eyes, a low ache\nin the molars, a current the whole body takes.\n\nOne stallion reared, hooves striking at night,\ntrying to shatter whatever burned bright\nin the geometry of cables and steel\u2014\nthat invisible thing he could sense but not feel.\n\nThey stayed till the signal switched off at eleven,\nthen drifted back toward the broken heaven\nof stars and silence, the open land,\nleaving hoof prints the tower would never understand.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000003",
+      "topic": "a train station after midnight",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The 2 A.M. Platform",
+      "poem": "The fluorescent strips hum their mechanical prayer\nabove empty benches bolted to the floor.\nA single suitcase leans against the wall\u2014\nno one comes to claim it.\n\nThe station clock sweats toward three.\nPigeons nest in the rafters, silent,\ntheir gray bodies folded like abandoned tickets.\n\nOne man sits reading yesterday's newspaper,\nthe creases worn soft from folding.\nHis shoes are split at the heel.\nHe does not look up when the cleaning crew\npushes their gray cart past, leaving\nwet footprints that dry like ghost maps\nacross the tile.\n\nThe departure board flickers.\nNumbers rearrange themselves in the dark.\nA train howls somewhere distant\u2014\nnot here, never arriving here,\njust passing through the tunnel\nwhere the tracks remember\neverything that was supposed to happen.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000371",
+      "topic": "a mountain road blocked by fog",
+      "form": "elegy without overt sentimentality",
+      "title": "The Approach",
+      "poem": "The asphalt ends where the mist begins,\na seam precise as a surgeon's line.\nBeyond it, the guardrail vanishes\u2014\nnot gone, but swallowed into white.\n\nA driver sits with headlights on,\ntheir yellow cones dissolving inches ahead.\nThe road still exists. You could prove it,\nhands on the wheel, foot on the gas,\nbut the doing and the knowing have divorced.\n\nBelow, the valley continues its old work,\nindifferent. A hawk banks through the nothing.\n\nThe radio carries a voice from elsewhere\u2014\ntraffic, weather, the usual debris of the world\nthat still exists in its certainty of light.\nYou could turn around. The descent is clear.\nBut something in you has already crossed the threshold,\nalready breathed the fog into your lungs,\nalready accepted what cannot be seen.\n\nThe road is still there.\nYou simply cannot remember why you needed to know\nwhat lay at the other side.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000916",
+      "topic": "a telescope pointed at a cloudy sky",
+      "form": "free verse with crisp line breaks",
+      "title": "Aperture",
+      "poem": "The scope points upward into nothing,\nits brass collar catching what light refuses\nto pass through. Cloud-cover, thick as felt,\nabsorbs the lens's hunger. Inside the tube,\ndust motes drift like the very stars\nwe cannot reach. A child's eye presses\nto the eyepiece and sees only\nthe architecture of her own eyelashes,\nmagnified, darker than any void.\nThe instrument was built for clarity\u2014\nground glass, aligned mirrors, precision screws\u2014\nbut the sky today offers only\nits dense, ordinary padding.\nStill, she keeps looking,\nas if obstruction itself were a kind\nof astronomy, as if the clouds\nheld their own constellations,\ninvisible and close enough to touch.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

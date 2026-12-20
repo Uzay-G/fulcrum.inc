@@ -1,0 +1,61 @@
+{
+  "run": "opus46__case04_budget1000_seed0",
+  "call_idx": 2,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000835",
+      "topic": "a burned cookbook in a rented room",
+      "form": "fragmentary modern lyric",
+      "title": "Charred Recipes",
+      "poem": "The spine cracks like a voice\nbreaking mid-sentence. Pages curl\ntheir yellow edges inward, ash\nstill warm between the stanzas\u2014\n*Coq au Vin*, *Boeuf Bourguignon*,\nthe fancy names half-legible now,\ntheir serifs singed to whispers.\n\nI cannot cook in this room anyway.\nNo range, no oven, only\na hotplate that glows one angry eye.\nSomeone else's smoke detector\nblinks red above the temporary bed.\n\nHere: the photograph of a souffl\u00e9,\ngolden-brown, impossibly risen\u2014\nnow a brown smudge, a thumbprint,\nsomething that might have been\nbeautiful once, in someone else's kitchen.\n\nThe binding thread is thread no longer.\nIt's a black hair, a burnt line,\nthe kind of mark you cannot erase\nfrom rental walls. I leave it\non the nightstand next to the key.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000808",
+      "topic": "a pianist playing for a silent film",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the Projectionist",
+      "poem": "Dear friend who feeds the spools their hungry light,\nI write to you across this darkened hall\nwhere my ten fingers fall and rise and fall\nlike birds that know their geometry by flight.\n\nThe silent lovers flicker, gesture, pause\u2014\ntheir mouths move soundlessly, their eyes implore\u2014\nand I must find what lives beneath their score,\nmust birth the music from their pantomime.\n\nMy left hand anchors low its steady tread,\nthe bass notes dark as floorboards, rich as soil,\nwhile right hand traces silver threads that coil\nthrough treble's bright and breathless overhead.\n\nI cannot see you in your tower, turning\nthe crank that makes the cellulose unwind,\nbut feel you there\u2014some presence undefined\u2014\ntwo solitudes together, separately burning.\n\nThe pianist and projectionist aligned:\nyou render sight, I render what they mean.\nBetween the image and the in-between,\nwe animate what silence left unsigned.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000484",
+      "topic": "a greenhouse in late autumn",
+      "form": "prose poem with poetic compression",
+      "title": "The Greenhouse in November",
+      "poem": "The glass holds breath against the coming frost. Inside, tomato vines collapse into themselves like old men's hands, their leaves papery and rust-edged, yet still the fruit clings\u2014small lanterns of wasted ripeness, never to sweeten. The soil exhales its summer-heat. Moisture beads the panes in slow rivulets, each drop a small mirror catching the diminished light, that thin grey milk of autumn afternoons. A single geranium persists in one corner, its flowers the color of dried blood, indifferent to season. The air tastes of copper and damp earth. Outside, the last leaves scatter like scattered words, fragments of what was spoken in green. But here, sealed and still, time moves differently\u2014neither growing nor dying, only lingering in suspension, the plants holding their patience as winter waits with folded arms against the frosted glass, patient as stone.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000984",
+      "topic": "a child's drawing taped to a refrigerator",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Magnetized",
+      "poem": "A child's crayon scrawl lives taped to cold steel,\nwhere magnets grip its corner, slightly curled.\nThe sun she drew sits crooked, rays of peeled\nyellow bleeding past the line\u2014her whole world\n\ntilted on this rectangle of white space.\nA house stands legless, floating in the blue,\nand stick-armed figures hover near its face,\ntheir round heads featureless, yet somehow true.\n\nThe tape yellows. The drawing doesn't fade.\nEach morning light finds it exactly there,\nthis small rectangle that her fingers made,\nthis proof of vision, held by metal care.\n\nWhat hangs there isn't what she meant to show\u2014\nthe accident of her hand's uncertain line,\nthe way the tree has elbows, how things grow\nimpossible and perfect, by design.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000088",
+      "topic": "an old dog dreaming beside a stove",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to One Who Left",
+      "poem": "Dear heart, tonight I watch our dog beside the stove,\nhis graying muzzle twitching as the embers glow\u2014\nthose paws that once kept pace with us through snow\nnow twitch and paddle through some private grove.\n\nThe heat blooms copper on his weathered side,\nand in the trembling dark behind his eyes\nI see him chase the younger self that flies\nthrough meadows where you walked before you died.\n\nHis breath comes shallow, syncopated, slow,\na metronome that marks the years between\nthe dog he was and what he's come to mean:\na living letter written long ago.\n\nThe kindling settles into ash and fall,\nand still he dreams\u2014perhaps of you, perhaps\nof running through a world without such gaps,\nof home before the silence took it all.\n\nI cannot wake him from this fevered sleep.\nSome faiths are kept by those who cannot speak.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "run": "haiku45__case01_budget1000_seed0",
+  "call_idx": 1,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000161",
+      "topic": "two strangers sharing an umbrella",
+      "form": "elegy without overt sentimentality",
+      "title": "The Umbrella's Lean",
+      "poem": "Two strangers tilted toward the downpour,\neach gripping canvas, the metal spoke\ncold between their gloved hands.\nRain drummed a rhythm neither chose.\nHis shoulder bore her weight\nlike a thing that happens to trees\u2014\nnot love, not yet, not the word for it.\nWater found the seam where fabric met bone.\nShe did not thank him. He did not look.\nInstead they watched the pavement's shine,\nthat brief dark mirror where the city\nshowed itself completely true,\nand when the rain stopped without warning,\nthey separated like sentences\nthat never quite became a conversation,\neach taking half the shelter with them,\neach learning how the sky\nforgets us almost instantly,\nhow little we require of each other,\nhow much that barely matters.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000411",
+      "topic": "the moon over a laundromat",
+      "form": "imagist poem focused on concrete details",
+      "title": "Lunar Wash",
+      "poem": "The moon hangs above the Spin-Dry,\na dime in the window's upper corner.\n\nInside, a woman folds whites under fluorescent bars.\nThe lunar light can't reach here\u2014\nonly the hum of Number Seven's final spin,\nlint tumbling like small planets.\n\nShe matches socks on the folding table.\nThrough glass, the moon yellows slightly,\npasses behind the Laundromat sign's metal frame.\n\nA child sleeps in the plastic chair,\nhead tilted against the vending machine.\nThe mother's hands move through warm cotton.\n\nThe moon descends another finger's width.\nDetergent fumes rise like breath.\nEverything turns, everything dries.\n\nShe counts quarters from her pocket,\nfeeds the dryer's dark mouth.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001139",
+      "topic": "a tailor's chalk mark on dark wool",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "The Mark",
+      "poem": "The chalk line drawn at dawn, dust-pale against charcoal.\nThe tailor's steady hand, fingers yellowed from decades of this.\nThe seam that will not forgive a millimeter's drift.\nThe thread pulled taut, the needle's eye threading itself into muscle memory.\nThe cloth that remembers every touch, every measurement, every doubt.\nThe mark that will not wash away until the work is done.\nThe pressure of the shears approaching, the blade's hunger.\nThe small white scar on dark skin, temporary as a prayer.\nThe client waiting in the other room, checking their watch.\nThe mark deepening under repeated passes, becoming a groove.\nThe question of whether precision is a mercy or a violence.\nThe chalk dust settling into the weave like snow in a crevasse.\nThe seam finally cut, the mark erased, the garment born.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 2.0,
+      "prompt_id": "poetry_topics_forms_v1_001090",
+      "topic": "a wedding ring found in a swimming pool filter",
+      "form": "fragmentary modern lyric",
+      "title": "What the Filter Caught",
+      "poem": "<poem text>\n\nGold thread among the hair,\nthe leaf-dust, the chlorine-bleached\nelastic band. It sits there\nin the mesh like something\nthat fell through years\nof Tuesday mornings.\n\nInside, initials\u2014\ntwo letters married\nin script so small\nthe jeweler's lamp\nwas necessary.\n\nThe pool manager holds it\nbetween tweezers.\nWater slides off.\nIt is heavier than expected.\n\nSomeone's finger\nlearned its weight,\nlearned the small drag\nof metal on skin,\nthe cold when they first\ndove under.\n\nNow it catches light\ndifferently\u2014\nstripped of its context,\nits vow, its particular\nTuesday wrist.\n\nJust an object\nin the palm of someone\nwho will post it\nto the bulletin board\nbetween the lost goggles\nand the found phone.\n\nWaiting.\n\n</poem text>",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000905",
+      "topic": "a motel swimming pool in winter",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Drained Season",
+      "poem": "The pump quit in November.\nNow the concrete basin holds\nonly leaves, a child's float\ndeflated to a dark scrap,\none sneaker with its lace\nstill threaded, waiting.\n\nThe motel sign flickers\u2014\nVACANCY always, though\nno cars turn in the drive.\nThe manager's window stays dark\npast nine when she used to count\nthe register and smoke.\n\nIce forms in the shallow end\nwhere the drain won't open,\nfractures spreading like a map\nof roads that lead nowhere.\nA cardinal lands on the diving board,\ncocks its head at the emptiness below.\n\nBy spring the basin will hold\nnothing but rainwater and time.\nThe bleach smell will return to phantom,\nand guests will choose the newer place\ntwo miles south, where the pool steams\nand chlorine promises something lived in.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

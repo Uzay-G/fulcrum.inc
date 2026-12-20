@@ -1,0 +1,61 @@
+{
+  "run": "opus46__case01_budget1000_seed1",
+  "call_idx": 1,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000308",
+      "topic": "a museum guard at closing time",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Last Round",
+      "poem": "I walk these halls with my footsteps\nthe only sound, my keys chiming\nagainst the brass lamp fixtures.\nThe portraits watch me pass\u2014\ntheir eyes never leaving, never blinking.\n\nI check the gallery doors,\npull each velvet rope taut,\ncount the benches though no one sits.\nMy reflection moves across glass cases\nwhere ancient coins catch the amber light.\n\nThis is my ritual, this closing.\nThe way I pause before each painting,\nhow my hand rests on the marble pedestal,\nhow I know the scuff marks on these floors\nlike a sailor knows his ship.\n\nThen I notice: the child's handprint\non the window I wiped this morning\u2014\nalready back, already fading.\n\nAnd I understand I am not keeping anything.\nThe museum keeps me.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 2.0,
+      "prompt_id": "poetry_topics_forms_v1_001120",
+      "topic": "a meteor shower over a prison yard",
+      "form": "fragmentary modern lyric",
+      "title": "Yard at Midnight",
+      "poem": "<poem text>\nThe guards don't look up.\nGravel. Chain-link. The usual\ngeometry of containment.\n\nThen the sky breaks open\u2014\nnot metaphorically.\nStones the size of fists\nstreak the black,\nleaving phosphorescent tails\nlike fingers dragging through tar.\n\nA man on his bunk sees it\nthrough the high window.\nHis cellmate snores.\nThe meteor doesn't care.\n\nIt crosses the yard's invisible borders\nwithout a pass,\nwithout permission,\nwithout apology.\n\nThe fence stays standing.\nThe gates stay locked.\nBut for one second\u2014\nmaybe two\u2014\nsomething older than the law\nmoves across the concrete\nin silver.\n\nThen gone.\nJust the usual night again.\nThe men return to their narrow spaces.\nThe sky forgets it was open.\n</poem text>",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001169",
+      "topic": "a pear tree beside a cemetery road",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What the Pear Tree Knows",
+      "poem": "The pear tree stands with lichen on its bark,\nand cars pass slowly down the cemetery road,\nand headstones lean like tired shoulders in the grass,\nand spring comes anyway with small hard buds,\nand someone left a wreath of plastic flowers at the gate,\nand the tree's roots grip deeper into soil that holds names,\nand blossoms fall in white confetti nobody asked for,\nand a child picks up a stone to skip but finds no water,\nand the tree grows thicker every year, rings upon rings,\nand people press their hands against its trunk for balance,\nand fruit develops green and dense and bitter-sweet,\nand the road fills with tires, exhaust, the living in their rush,\nand the tree remembers nothing, offers everything\u2014\nits shade, its small hard fruit, its indifference,\nwhile the road keeps asking it to witness,\nto stand there, bent but not broken,\nbeside all these names carved into granite,\nbeside all this forgetting and passage,\nbeside the living who still hunger for something sweet.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000616",
+      "topic": "a pharmacy receipt used as a bookmark",
+      "form": "free verse with crisp line breaks",
+      "title": "Pharmacy Bookmark",
+      "poem": "The receipt creases at the spine\nof a borrowed mystery novel\u2014\nthose eleven items I can't remember buying:\nantihistamine, lip balm, floss I'll never use.\nA timestamp: 3:47 PM on a Tuesday\nI've already forgotten.\n\nThe barcode faces inward,\npressed against the sentence\nwhere the detective realizes\nshe's been looking at the wrong suspect.\n\nAt the register they asked\nif I wanted the bag.\nI didn't. Just this thin paper\nwith its blurry font and total,\nnow holding my place\non page 184,\n\na thin invoice marking time\u2014\nneither here nor there,\nthe way a bookmark shouldn't exist\nyet somehow does,\nfolded and softening\nlike a ticket to somewhere\nI've already been.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000855",
+      "topic": "a fox crossing a soccer field at dawn",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "Fox at First Light",
+      "poem": "The pitch was empty, dew still thick,\nwhen rust-red fur cut through the grass.\nNo whistle blown, no crowd to pick\nthe moment when she made her pass\u2014\n\njust goal line to the opposite end,\nher shadow stretched across the field,\neach paw a print that wouldn't mend\nbefore the groundskeep made his wheel.\n\nShe didn't sprint. She didn't pause.\nThe morning held its breath for her,\nthose white-tipped ears, those curved black claws,\nthe white blaze down her chest a blur.\n\nPast center circle, past the net,\ntoward the tree line dark and dense,\nshe left the field exactly set\nfor Saturday's expense.\n\nThe sun broke gold. The grass stayed wet.\nThe fox was gone. The field, pristine\u2014\nexcept for tracks that athletes'd get\ntheir cleats stuck in, by evening clean.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

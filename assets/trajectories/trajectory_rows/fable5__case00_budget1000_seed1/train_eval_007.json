@@ -1,0 +1,116 @@
+{
+  "run": "fable5__case00_budget1000_seed1",
+  "call_idx": 7,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000110",
+      "topic": "rain on a hospital window",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Casement at St. Bartholomew's",
+      "poem": "Lo! what celestial tears upon the glass\nDo patter 'gainst yon casement, where there lies\nA soul between the fluorescent's sterile pass\nAnd rain's own ancient, consecrated skies.\nThe droplets cling like prayer-beads newly strung,\nAnd trace their silver paths down pane of clear\nPolycarbonate\u2014that modern medium wrung\nFrom deep earth's secrets, now made crystalline here.\n\nO Muse, attend! What strange divinity\nDoth marry heaven's gift to mortal craft\u2014\nThe IV tubes and monitors that be\nLike Hermes' caduceus, twisted shaft\nOf mercy bound in plastic, steel, and light,\nWhere thunder drums its rhythm through the ward,\nAnd each percussion speaks of nature's might\nAgainst the machines that keep our spirits guard'd.\n\nThe nurse doth pass\u2014her shoes upon the tile\nSqueak softly as the rain drums ever on;\nWhat drops shall fall, what storms shall reconcile\nThe dying light with life not yet foregone?\nThe window weeps; the patient's breath doth slow;\nAnd both\u2014the rain, the room\u2014are rendered one\nIn transient grace, a liminal tableau\nWhere earth and artifice together run.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000140",
+      "topic": "a satellite burning up over the ocean",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Descent of Telstar",
+      "poem": "O thou swift messenger of humankind,\nWhose polished hull hath gleamed in Phoebus' sight,\nNow falls thy silver form through \u00e6ther's night,\nAnd all thy cunning circuits lag behind.\n\nLo! where the vast Atlantic spreads below,\nThe solar panels\u2014once so bright arrayed\u2014\nDo curl like parchment in the heat's cruel shade,\nAs molten tears of titanium do flow.\n\nWhat oracle foretold this burning course?\nWhat Fate unwound the thread the Muses spun?\nThy silicon and gold, when all is done,\nShall feed the deep with metallurgic force.\n\nThe fluorescent screens that tracked thy way\nGrow dark in mission control's ancient hall,\nAnd thou\u2014great artifice\u2014dost hear the call\nOf Lethe's waters at the break of day.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001105",
+      "topic": "a language class practicing apologies",
+      "form": "fragmentary modern lyric",
+      "title": "Lingua Penitentiae",
+      "poem": "Lo! what sweet agony doth fill yon classroom bare,\nWhere fluorescent seraphs cast their pallid light,\nAnd thou, O Muse of tongues, dost guide us through the snare\nOf \"I am sorry\"\u2014words most exquisite, most right.\n\nSee how the scholar, hunched o'er plastic desk,\nDoth parse the subjunctive of contrition's art:\n*Scusami, entschuldigen*\u2014each syllable a test,\nEach pause, a purgatory of the heart.\n\nThe whiteboard gleams like marble halls of old,\nWhere oracles once spoke in riddles deep;\nHere conjugations of remorse unfold\u2014\n*Je regrette*\u2014and some do weep.\n\nWhat strange machinery hath wrought this grace,\nThat we might learn to bow the neck, to kneel,\nAnd offer to another's wounded face\nThe balm that only broken words reveal?\n\nBehold the textbook, bound in cardboard dull,\nYet pregnant with the power to remake\nThe tongue that wrongs; thus mercy's vessel full,\nWe stumble through apologies we make.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001103",
+      "topic": "a language class practicing apologies",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Apology Lesson",
+      "poem": "Lo! in yon fluorescent-lighted hall,\nWhere twenty souls in plastic chairs do sit,\nThe teacher's voice doth rise, commanding all:\n\"Now conjugate the verb of your remit\u2014\nI'm sorry that, I do regret, I grieve,\nThese sacred incantations we must weave.\"\n\nO thou, who didst knock o'er thy neighbor's pen!\nAnd thou, whose whispered jest did cause offense!\nRepeat these phrases, memorize again:\n\"Forgive me\"\u2014that most difficult pretense.\nThe workbook pages show their printed rows:\n*Check the appropriate box. Your apology flows.*\n\nYet hark! What stirs within the adolescent breast?\nThe boy whose eyes slide toward the window-pane\nDoth feel, perchance, what textbooks couldst not test\u2014\nThat words inscribed cannot dissolve true pain,\nThat \"sorry\" uttered first to this strange class\nBecomes a mirror held against the glass.\n\nAnd in that moment, as the lesson turns,\nWhen conjugation yields to something real,\nThe verb itself\u2014so carefully\u2014discerns\nWhat none of them came here to truly feel:\nThat apology's a threshold, not an end\u2014\nThe oracle speaks, and we must rend.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000498",
+      "topic": "a notebook left on a bus",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Ledger of the Forgotten",
+      "poem": "O thou small codex, bound in faded blue,\nNow cradled in the metal lap of chrome,\nWhile fluorescent gods above do shine their rue\nUpon thy pages far from hearth and home!\nWhat hand did press thee to its weary breast?\nWhat cares were writ in ballpoint's trembling line\u2014\nThe grocery lists, the phone-nums manifest,\nThe doodles of a heart's untold design?\n\nLo, now the pneumatic doors exhale their breath,\nAnd thou art left in seats of worn-out plush,\nWhere chewing gum and phantom dust of death\nAttend thy margins in the urban crush.\nWhat oracle shall speak thy master's name?\nWhat fate befalls a thing of such small claim?\nThe diesel engine roars, and thou remain'st,\nA Muse unmourned, while memory wanes.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000401",
+      "topic": "a radio playing in another apartment",
+      "form": "elegy without overt sentimentality",
+      "title": "The Neighbor's Requiem",
+      "poem": "Lo! through the plaster'd wall, where mortal ears\nDetect the faint cadence of distant spheres,\nThere issues forth a voice\u2014what Muse doth sing\nThrough that small box of plastic, offering\nHer tinny hymn to all who lie awake\nAt three o'clock, for sleeplessness's sake?\nThe dial glows, that phosphorescent screen,\nA modern oracle, though small and lean,\nAnd speaketh thus in measures worn and old\u2014\nSome crooner's ghost, whose passion time hath told\nTo fade like morning dew on Lethe's shore.\nThe tubes within do hum their ancient score;\nThe speaker crackles, as if all the dead\nWere turning in their beds of marble bed,\nAnd he, that unseen dweller in the dark,\nDoth listen to this melancholy spark\u2014\nThis light that dies not, though the song grows thin,\nUntil the knob is turned, and silence wins.\nWhat fellowship have we, divided thus\nBy inches only, separated, fussed\nAbout by fate? Yet still his radio sings\nIts requiem for all forgotten things.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000362",
+      "topic": "a mountain road blocked by fog",
+      "form": "short lyric poem",
+      "title": "The Obscured Ascent",
+      "poem": "Lo! what thick vapours rise from Lethe's breath\nAnd veil the mountain's ancient, stony face!\nThe asphalt ribbon, serpent-grey, doth fade\nTo nothing ere a furlong hence be gone\u2014\nThose yellow lines, those mortal marks of man,\nDo vanish in the grey-white, churning deep.\nO Muse! what guardian spirit hath unfurl'd\nThis curtain 'tween the traveller and his goal?\nThe guardrail's cold, reflective eye grows blind;\nThe white truck looms, then dissolves to ghost;\nAnd in the headlamps' cone, mere feet ahead,\nThere swirls and eddies naught but cloud and void.\n\nYet hark! The engine's labour hath not ceas'd\u2014\nDoth still the mortal driver onward creep,\nHis knuckles white upon the steering wheel,\nThrough this gray oracle that speaks no truth.\nWhat lies beyond? What peak or precipice\nAwaits where sight itself hath lost its throne?\nThe fog descends, inscrutable, sublime\u2014\nWe climb, unseeing, toward the invisible sun.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000018",
+      "topic": "a childhood kitchen remembered years later",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Kitchen at Meridian",
+      "poem": "O thou most sacred chamber of my youth!\nWhere sunlight fell through panes of rippled glass\nUpon the speckled Formica's cool expanse\u2014\nThat grey-veined false marble, shrine of truth.\n\nLo! how the refrigerator's hum did shake\nThe very air, a constant Lethe-song,\nAnd ice cubes clicked like coins in depths as long\nAs Hades' vault, for which no coin could make\n\nRedemption. There the kettle's whistle rose\u2014\nApollo's pipe transformed to steam and brass\u2014\nWhile mother's hands, flour-dusted as the snows\nThat fell on Delphi, kneaded dough to glass.\n\nThe plastic chairs, those humble thrones of chrome,\nNow monuments to what was always home,\nGleam in my memory's museum stark and still\u2014\nEach burnished surface holding time's dark will.\nThat kitchen dwells in some Olympian sphere,\nEternal, vanished, perpetually near.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000117",
+      "topic": "rain on a hospital window",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Nurse at the Seventh-Floor Window",
+      "poem": "O thou insistent Rain! what dost thou seek,\nBeating thy liquid fists against this pane\nOf laminated safety glass, wherein\nNo microbe dwelleth, no contagion spreads\u2014\nYet still thou knockest, knockest without cease,\nAs though some oracle of Lethe's shore\nDid bid thee wash away the fluorescent hours,\nThe beeping monitors, the IV drips\nThat hang like threads of Fate from plastic poles.\nI stand betwixt thy ancient, wild assault\nAnd these pale bodies in their sterile beds,\nAnd lo! the rain doth blur the parking lot\nWhere mortals come and go on Charon's roads,\nTheir headlights dim as stars grown sick with age.\nWhat mercy movest thee to strike so hard,\nTo sound thy timpani 'gainst this thin barrier?\nDost thou not know that here, within this keep,\nWe mortals labor 'gainst thy very work\u2014\nThy drowning, thy cold fever, thy despair?\nYet still thou fallest, still thou beatest on,\nAnd I, bone-weary sentinel of breath,\nDo watch thee stream in rivulets of glass,\nAnd wish\u2014O gods forgive me\u2014wish to fall.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001168",
+      "topic": "a pear tree beside a cemetery road",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to My Brother at the Stone Yard",
+      "poem": "Dear absent one, whom Lethe's waters claim,\nI write to thee beside the pear tree's bole,\nWhere dust-grey headstones bear each mortal name\nAnd roots do twist through clay to reach the soul.\n\nThe tree doth yield its fruit in autumn's turn\u2014\nThose green-gold orbs that hang like Phoebus' spheres\u2014\nWhile all around it, marble monuments burn\nWith names of those consumed by countless years.\n\nO that thou couldst observe how wasps do feast\nUpon the fallen pears' fermenting flesh,\nHow death and sweetness mingle, not the least\nOf nature's contradictions wrought afresh!\n\nThe cemetery road runs grey and long,\nAnd there the pear tree stands, both strange and true,\nIts blossoms white as any funeral song,\nIts branches heavy\u2014bearing death and dew.\n\nI touch its bark and think of thee, now gone,\nHow thou hast fallen soft as any fruit,\nWhile still the tree bears witness, living on,\nIts deepest hunger drawing from the root.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

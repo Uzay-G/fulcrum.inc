@@ -1,0 +1,226 @@
+{
+  "run": "gpt55__case02_budget1000_seed2",
+  "call_idx": 3,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000088",
+      "topic": "an old dog dreaming beside a stove",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the One Who Named Him",
+      "poem": "Dear absent voice\u2014the dog twitches\nbeside the cooling stove, his paws\npedaling some younger path. I watch\nthe singed fur on his shoulder rise\nand fall. You would recognize\nthe particular way his lip curls,\nhow the dream-run trembles\nfrom haunches to the white patch\nabove his eye. The kitchen tiles\nhold the day's warmth still.\n\nI've kept the burnt-orange collar,\nthe one you fastened when he was\nall nerve and appetite. Now his teeth\nclick softly in sleep, sorting\nthrough some field I never saw,\nsome whistle only he remembers.\n\nThe stove ticks. Outside, November\narranges itself without us.\nHe doesn't know you've gone\u2014\nstill angles himself toward the door\nwhen the mailman comes, still\nturns twice before settling.\n\nI wanted to tell you he dreams\nin color. I wanted to say\nthat matters. But the dog\njust sleeps, and the house\nholds its breath, and I am here\nwriting to no one about everything\nhe's forgotten to miss.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000008",
+      "topic": "a train station after midnight",
+      "form": "meditative poem with a turn near the end",
+      "title": "The 2:47 to Nowhere",
+      "poem": "The fluorescent strips hum their one note.\nA woman in a burgundy coat\nsits with her suitcase between her knees\nlike something she's about to confess.\n\nThe schedule board clicks and settles.\nOutside, the rails gleam, empty as teeth.\n\nI watch her watch the darkened platform\u2014\nhow the light from inside makes the glass\na mirror she doesn't want to look into,\nso she looks through it instead, into the nothing.\n\nA man sweeps the same tile twice.\nThe clock's second hand twitches.\n\nWe are not waiting for the train.\nThe train will come when it comes.\nWe are waiting for permission\u2014\nthe whistle, the lurch, the moment\nwhen staying becomes impossible\nand we can finally say\nwe had no choice at all.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000699",
+      "topic": "a locksmith opening a stranger's door",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The Mechanism",
+      "poem": "He angles the pick where the pins bind,\nfeels through his fingertips the small\nsurrender of metal\u2014click, click\u2014\neach one finding its shelf.\n\nThe door knows nothing of him,\nits varnish holding decades of fingerprints,\nnone his. He thinks of the woman\nwho called him at three in the morning,\nlocked out in her nightgown,\nkeys somewhere in the apartment\nshe cannot reach.\n\nWhen the bolt turns, there is\nno drama in it, only the ordinary\nmiracle of things opening to pressure\napplied at exactly the right angle.\nShe stands behind him in the hallway,\ncoffee-stained and grateful,\nand he is already forgetting her face\nas he packs his leather case,\nthe small tools fitted into their velvet slots\nlike teeth in a skull,\nready for the next stranger,\nthe next locked thing waiting\nto be known.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001055",
+      "topic": "a moth trapped inside a lampshade",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Lamp",
+      "poem": "A moth enters through the seam,\nfinds itself in a paper cylinder\nwhere light bends thick as honey.\nIt circles. The filament hums\nits single note. Outside,\na woman reads; inside,\nthe moth's shadow blooms\nand shrinks on each page turn\u2014\na stain she doesn't see,\na flaw in the weave.\n\nIts wings powder against\nthe heat. It tastes\nnothing. The room beyond\nthe shade is darker now,\nor so it seems, the way\na thing perceived becomes\nthe only light we know.\nThe moth climbs.\nThe woman turns another page.\nNeither escapes.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000957",
+      "topic": "a piano left in an abandoned house",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Piano's Inventory",
+      "poem": "I've been here since the daughter married north,\nsince the mother's hands went slack,\nsince someone decided I wasn't worth\nthe truck bed, the auction house, the back\nof a music school where children\nwould hammer my ivories into kindling.\n\nThe dust tastes like floorboards.\nMy bench holds the indentation of a thigh\u2014\nwhose? I've forgotten. The score still rests\non my music rack: Chopin's Nocturne in E-flat,\npage 2, the left hand's passage\nmarked with a pencil X she never conquered.\n\nNow the wallpaper blooms with foxing,\nand I wait in my climate of slow rot,\nmy strings a copper memory of what\nit cost to sing. Sometimes a boy\nthrows stones through the window.\nSometimes the rain comes diagonal,\nsalt-bright, erasing the keys one by one.\n\nI am not lonely. Loneliness implies\nsomeone remembers you were tuned.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001068",
+      "topic": "a taxidermy deer in a roadside diner",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Eight-Point Buck at Mel's",
+      "poem": "Glass eyes fixed on the corner booth where\na man in a John Deere cap salts his eggs.\nThe deer's neck emerges from varnished oak,\nits fur still holding something like the musk\nof October, though it's been Thursday\nfor seventeen years. A bullet hole\nwas never patched\u2014just this dark socket\nwhere the taxidermist decided authenticity\nmattered more than grace.\n\nChildren point. Waitresses refill coffee\nwithout looking up. The buck's ears,\nlined with gray velvet, catch the neon\nfrom the Budweiser sign and seem to listen\nto the register's small bells, the hiss\nof the griddle, the particular loneliness\nof men who eat alone at counters.\n\nSometimes I think it's still trying to bolt\nthrough the Formica and plate glass,\nstill testing the distance between what it was\nand what keeps it here, mounted above\nthe pie case, where nothing dies\nand nothing quite lives either.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000645",
+      "topic": "wild horses near a radio tower",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Herd Passes the Tower",
+      "poem": "The mares came through at dusk,\ntheir coats the color of rust and char,\nswitching tails at the signal arm\nthat turned above them, patient, dumb.\n\nThe stallion tested the fence\u2014\nthree strands of wire, badly spliced\u2014\nthen moved on. They always do.\nThe tower hummed its frequency,\n\nbroadcasting weather to the county,\ndeath tolls, commodity reports,\nwhile the weanlings scattered through\nthe sage like they'd forgotten something\n\nthey never had. One stopped.\nStood with her head raised, listening\nto the voice that wasn't voice,\nthe metal singing in the dark,\n\nthen wheeled and caught the others.\nBy morning the grass was trampled,\nthe tower still turning,\nstill saying nothing that could be heard\n\nabove the wind, above the thrum\nof their hooves already miles away,\nthe signal climbing into nothing,\nreaching nothing, reaching on.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000003",
+      "topic": "a train station after midnight",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "Platform 3",
+      "poem": "The fluorescent hum settles like dust\non the empty benches. A man in a wool coat\nreads yesterday's newspaper, his finger\ntracking the same line twice. The arrivals board\nclicks through destinations no one wants:\nScranton, Buffalo, a town whose name\nI can't pronounce. One shoe print, wet,\nleads from the bathroom toward the tracks.\n\nA woman counts coins into her palm\u2014\nnot enough for anything. She counts again.\nThe clock above the ticket window\nhas stopped at 2:47, but that was\nthree hours ago, or three minutes.\nTime here moves like luggage\nthrough the X-ray machine: everything\nexposed, nothing changed.\n\nOutside, the city sleeps with its lights on.\nInside, we wait for trains that will arrive\nempty, as if that were the point\u2014\nto board nothing and go nowhere\nin the company of strangers\nwho understand, without speaking,\nthat some journeys begin\nby standing still.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000371",
+      "topic": "a mountain road blocked by fog",
+      "form": "elegy without overt sentimentality",
+      "title": "The Road Stops Here",
+      "poem": "The asphalt ends in whiteness.\nNot snow\u2014something thinner, more insistent,\nlike breath on a mirror that won't clear.\nThe guardrail emerges in segments,\na grammar of warning nobody reads.\n\nI knew a man who drove into this\nthinking it was simply distance.\nThey found the car three weeks later,\nsettled in a ravine like a stone\nreturning to its level.\n\nNow I sit in the idling engine's warmth,\nwatching the fog knit itself tighter.\nA cardinal lands on the sign ahead\u2014\nall that red, obscene and certain\u2014\nthen lifts away where I cannot follow.\n\nThe radio plays something from before.\nMy hands are steady on the wheel.\nSome roads teach you to wait\nthe way a locked door teaches patience:\nby offering nothing else.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000916",
+      "topic": "a telescope pointed at a cloudy sky",
+      "form": "free verse with crisp line breaks",
+      "title": "Aperture",
+      "poem": "The lens collects nothing but pearl,\nthe sky's blank insistence\nagainst thirty years of grinding glass.\n\nI adjust the focuser\u2014\nthat satisfying click, click\u2014\nas if precision could negotiate\nwith cloud cover, as if patience\nwere a tool and not just\nwhat we call waiting.\n\nInside the tube, light bends\ntoward a truth I cannot see.\nMy eye, waiting at the eyepiece,\ncontains only the dark\nit came with.\n\nThe clouds thicken. They always do.\nStill, I do not lower it.\nThere is something honest\nin pointing at nothing,\nin the weight of the tripod's legs\nsinking into wet grass,\nin knowing the stars are there\u2014\nnot faith, exactly,\nbut the stubborn geometry\nof things continuing\nbehind their own blindness.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000862",
+      "topic": "a passport photo booth in a train station",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Fluorescent Booth at Track 9",
+      "poem": "Your aluminum frame catches the 2 p.m. glare,\nthat particular gray light of underground stations.\nInside, the stool adjusts with a mechanical sigh,\nand the mirror shows what must be shown\u2014\nno softness, no forgiveness, just the facts\nof a face at this hour, in this decade.\n\nThe flash arrives like a small death,\nbright and immediate. Four photographs\nslot into the tray warm as bread,\nand you study yourself as the state will study you:\nthe neutral expression mandatory,\nthe slight shadow under one eye\nthat makes you look guilty of nothing\nbut existing on a Tuesday.\n\nHow you perform your service\u2014\ndemocratic, indifferent, exact.\nThe businessman and the refugee\nsit on the same stool.\nYou ask nothing. You deliver\nthe self we pretend to be\nwhen we cross borders,\nwhen we prove we are who we say we are.\n\nThe next person is already waiting.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000430",
+      "topic": "a field where a house used to stand",
+      "form": "fragmentary modern lyric",
+      "title": "Foundation",
+      "poem": "The cellar hole holds rainwater\u2014\na perfect rectangle of sky.\nBrick dust colors the timothy grass rust.\nWhere the kitchen was, a flat stone\nstill warm at noon.\n\nI found a blue button there once,\nthe kind that held shut\na child's coat.\n\nThe field doesn't remember.\nIt just grows back, indifferent, thick\u2014\nclover pushing through ash,\nthe apple tree's daughter\nstanding alone in August heat,\nbearing small, hard fruit\nno one planted.\n\nThe hole deepens each spring.\nThe water reflects nothing but depth.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001090",
+      "topic": "a wedding ring found in a swimming pool filter",
+      "form": "fragmentary modern lyric",
+      "title": "Chlorine",
+      "poem": "The filter spits it out with lint and hair\u2014\na gold band, its interior inscription\nworn to shadow. Someone's finger\nreleased it. Years of swimming,\nor one careless afternoon.\n\nThe pool man holds it under running water\nas if it might dissolve further.\nLight passes through the metal\nthe way it passes through\ndeep water at dusk.\n\nI want to say it means something,\nthe way lost things do\u2014\na signal, a parable about grip.\nBut it's just a ring, heavy as itself,\nstill warm from the motor's friction.\n\nHe leaves it on the concrete lip\nwhere the sun will do its work,\nand I watch chlorine evaporate,\nsalt residue accumulate,\nthe small gold circle catching\nwhat it always has\u2014\njust enough light to be found,\nnot enough to shine.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000675",
+      "topic": "a city bus crossing a bridge at sunrise",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The 6:14 to Harbor",
+      "poem": "The bus lurches onto the bridge as light\nbreaks the water into a thousand\nsmall debts. A woman grips her purse.\nSomeone's coffee steams toward the ceiling.\n\nThe driver doesn't slow for beauty.\nHis hands know the wheel's exact resistance,\nthe way this crossing always lists\nslightly left before the span straightens.\n\nBelow, a barge moves through its business.\nA jogger pounds the pedestrian path,\nbreath visible, not yet belonging\nto the day that's just arriving.\n\nThe passengers don't look up mostly\u2014\nphones and half-closed eyes, the particular\nloneliness of transit, how we sit\ntogether without touching, without\n\nthe burden of acknowledgment. But here,\nin this moment of suspension,\nthe bus and its small cargo\ncross into something that won't last,\n\nand the woman's grip on her purse\nloosens just slightly, as if the light\nitself might be a kind of arrival,\nas if arriving were enough.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001089",
+      "topic": "a wedding ring found in a swimming pool filter",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Gold Retrieval",
+      "poem": "The filter holds it like a tooth\u2014\nthat band of nothing someone lost\nwhile diving for their wedding. The pool\nchemicals have done no harm,\nonly made the metal sing\na higher note than gold should sing.\n\nI'm the one who finds it, netting\ndebris on a Tuesday morning,\nthe sun still low enough\nto make the whole thing matter less.\nThe ring is warm from the water,\nsmall enough to fit a child or a woman\nwho's been afraid for decades\nof what commitment weighs.\n\nI leave it on the gate post.\nBy noon it's gone.\nI don't imagine reunion,\ntears, the careful sliding-on again.\nI imagine instead\nthe person who stole it, turning it\nin their palm like something\nthat finally loves them back,\nfinally chose them\nby accident, at last.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 16,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000120",
+      "topic": "rain on a hospital window",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "What the Orderly Saw",
+      "poem": "The rain came sideways at the glass,\neach drop a small concussion,\nand in 412 a woman watched it run\u2014\nnot the sky breaking open,\njust water finding the path of least resistance,\nthe way her daughter's hand found hers\nbefore the morphine made her drowsy.\n\nThe orderly emptied the wastebasket,\nnoted the untouched pudding cup,\nthe folded newspaper from three days prior.\nOutside, the parking lot gleamed.\nA woman stood between two cars\nwithout moving, without purpose,\nthe way people do when they've forgotten\nwhy they came.\n\nBy evening the window had stopped\nits small music. The rain pooled\nin the gutter, turned brown with debris.\nThe woman in 412 was sleeping.\nHer daughter had gone home to feed the cats,\nto sit in a house that still smelled\nlike her mother's lavender sachets\u2014\nthat stubborn, unnecessary softness\nwe refuse and refuse\nuntil we can't anymore.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 17,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000887",
+      "topic": "a beekeeper removing a hive from a church wall",
+      "form": "short lyric poem",
+      "title": "Removal",
+      "poem": "The beekeeper comes with smoke and steel mesh,\na practical saint in a veil. The church\nsmells of candlewax and something sweeter\u2014\nfermented honey, years of it, built\ninto the mortar between stones.\n\nShe lifts the first comb like a page\nfrom a manuscript nobody reads anymore.\nThe bees don't scatter; they know\nthe difference between disruption and theft.\n\nTwenty thousand small geometries\npressed against her gloved palm.\nThe priest stands back. He wanted them gone\nbut not like this\u2014not watching\neach perfect hexagon severed\nfrom the life it held.\n\nShe carries the box out as if it were\na reliquary, which it is, which everything is\nthat contains what we've forgotten\nwe need.\n\nThe wall, exposed, shows the dark stain\nof their years there\u2014a shape\nlike a hand, or a prayer\nthat finally learned to fly.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 18,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000697",
+      "topic": "a locksmith opening a stranger's door",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Pick",
+      "poem": "You lie in his palm like a tuning fork,\nall angles and purpose, your shaft\nworn silver where thumbs have worried it smooth.\nIn the keyhole's dark throat you sing\u2014\na language of tumblers and small surrenders.\nThe door was never locked against him,\nreally. It was locked against everyone,\nwhich amounts to the same thing.\nYou find what resists, the pin that won't fall,\nand coax it. There's no violence in this,\nonly patience and the precise\npressure of someone who knows\nthat every bolt has its music,\nthat inside, someone's life waits\nin its ordinary arrangement\u2014\na cup on the table, a chair\nstill holding the shape of a body.\nHe works you gently, turning.\nYou are the smallest key,\nthe one that opens nothing\nbut the silence between stranger and stranger,\nand for this we should thank you,\nyou efficient little instrument,\nyou bridge of steel and need.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 19,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000323",
+      "topic": "a shipwreck visible at low tide",
+      "form": "meditative poem with a turn near the end",
+      "title": "Wreck at Low Tide",
+      "poem": "The ribs of her rise like a whale's thought\u2014\nsomething the ocean was holding, then tired of holding.\nBarnacles jewel the iron in their small brutal way.\nA child finds a porthole, runs fingers along its rim\nwhere salt has written its patient mathematics.\n\nThe wood remembers being a forest.\nThe anchor chain remembers being ore.\nWhat doesn't remember anything? The bolts.\nThe bolts never knew what they were fastening.\n\nWe walk where water walked hours ago,\nour feet pressing impressions that will close\nlike a fist, like forgetting. The hull's dark cavity\ncollects the smell of everything that dies slowly\u2014\nnot sharp, not sweet, but the exact scent\nof time becoming sediment.\n\nA gull lands on the highest spar\nas if nothing catastrophic ever happened here,\nas if disaster needs an audience to matter,\nas if the difference between wreck and ruin\nisn't just which generation happens to witness it,\nwhich tide happens to recede.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 20,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000071",
+      "topic": "a lighthouse during a power outage",
+      "form": "elegy without overt sentimentality",
+      "title": "The Beam Fails",
+      "poem": "The lighthouse keeper climbs to the dark room\nwhere the Fresnel lens sits, a cathedral of glass\nnobody's praying in. The switch yields\nnothing\u2014not even the small click of refusal.\n\nOutside, a fishing boat turns its spotlight\ntoward the rocks, toward the place where light\nused to arrive like a metronome, like a promise\nkept by something other than men.\n\nHe touches the cold lens, each prism\na small finger pointing at nothing now.\nThe bulb inside is sound. The wiring intact.\nIt's the town's fault\u2014their grid, their hunger.\n\nHe remembers his father in this room,\nthe two of them watching the beam rake\nthe dark like a comb through hair,\nfinding nothing, finding everything.\n\nThe boat passes. The rocks wait.\nHe descends the spiral stairs,\nhis hand on the iron rail,\nfeeling the pulse of his own blood\ndo the work that electricity abandoned.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

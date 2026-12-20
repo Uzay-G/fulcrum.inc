@@ -1,0 +1,61 @@
+{
+  "run": "opus46__case04_budget1000_seed2",
+  "call_idx": 1,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000629",
+      "topic": "a pharmacy receipt used as a bookmark",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What the Receipt Remembers",
+      "poem": "The date stamped in thermal ink that fades,\nthe register number 7, aisle 3,\nthe greeting from the cashier whose name tag read \"Jen,\"\nthe plastic bag that crinkled once, then twice,\nthe antibiotic for the ear infection nobody mentioned,\nthe antacid for the worry that wouldn't settle,\nthe vitamin D because the winter won't end,\nthe greeting card with the puppy that cost more than the card stock,\nthe lip balm that rolled under the seat,\nthe receipt growing transparent at the creases,\nthe words \"Thank you!\" printed at the bottom in a font too cheerful,\nthe barcode that the scanner rejected the first time,\nthe price that made you pause\u2014$47.83\u2014\nthe pharmacist's tired eyes through the plexiglass,\nthe fluorescent light buzzing like it always does,\nthe paper thin as prayer between pages 147 and 148,\nthe way it marks your place in someone else's story,\nthe way you've forgotten what the book was even about,\nthe ink rubbing off on your fingertip, blue-gray, the color of the pills you took every morning,\nthe receipt becoming part of the binding,\nthe receipt becoming part of the book,\nthe receipt becoming the only thing you remember about any of it.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000701",
+      "topic": "a locksmith opening a stranger's door",
+      "form": "elegy without overt sentimentality",
+      "title": "The Locksmith's Call",
+      "poem": "The deadbolt hadn't turned in seven years.\nI set my kit on the threshold, felt\nthe weight of tumblers through steel,\ntheir small resistances like a conversation\nin a language I'd learned by touch.\n\nThe woman watched from the hallway,\nher daughter's things still boxed behind the door\u2014\nwinter coats, a lamp, the ordinary debris\nof a life that had moved elsewhere.\nShe needed what was hers.\n\nMy pick found the shear line.\nClick. The mechanism gave.\nI turned the knob for her, stepped back.\nShe stood in the doorway a long moment,\nnot entering, just looking at dust\ncaught in a blade of afternoon light,\nat the corner where the bed had been.\n\nI cleaned my tools, made the receipt legible.\nThere is no poetry in this\u2014\nonly the specific weight of locks,\nonly the particular geometry of loss,\nonly the small competence\nof opening what is sealed.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000669",
+      "topic": "a city bus crossing a bridge at sunrise",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "First Route",
+      "poem": "The bus lurches forward, diesel breath\nclouding the bridge's iron girders.\nHeadlights still burning at half-strength\nas the driver navigates the curve,\nhands steady on the wheel, practiced.\n\nBelow, the river catches first light\u2014\na seam of copper widening between\nthe dark banks. A woman in the third seat\npresses her forehead to the window,\nwatching it spread like spilled milk.\n\nThe bridge groans. Metal on metal,\nthe suspension cables taut as violin strings.\nA trash bag tumbles in the air current,\ncaught between the railing and the sky,\nreleased finally into the morning.\n\nThe bus emerges onto the far side\nwhere the street lamps flicker off,\none by one, as if the city itself\nis drawing a breath, turning its face\ntoward something the passengers cannot yet see.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000406",
+      "topic": "the moon over a laundromat",
+      "form": "free verse with crisp line breaks",
+      "title": "Lunar Dry Cycle",
+      "poem": "The moon hangs above the laundromat\nlike a coin someone forgot\nin the lint trap.\n\nInside, a woman folds sheets\nunder fluorescent hum,\nher shadow doubled on the tile.\n\nThe dryers spin their hot breath\u2014\nquarters disappearing one by one\ninto the slot's dark throat.\n\nThrough the window, the moon\ndoesn't move. Doesn't help.\nJust watches the bleach smell\n\nrise like steam from her basket,\nwatches her hands crease each corner\nthe same way, the same way.\n\nA boy draws on the foggy glass:\nstick figures, circles for heads.\nHe doesn't look up at what's already there,\n\nburning so far away it has forgotten\nwhat it means to be useful,\nwhat it means to come back full.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000033",
+      "topic": "moss growing over a broken machine",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "Reclamation",
+      "poem": "The rusted gears have stopped their grinding work,\nseized tight by rain and seasons turning cold.\nNow moss creeps in soft fingers, dark as murk,\nthreading through the spaces, taking hold.\n\nIt finds the crevices where oil pooled black,\nsoftens the sharp edges of cast iron,\nspreads its velvet carpet, never looking back,\npatient as a creature learning to be born.\n\nThe bolts that held the engine firm and straight\nare buried now beneath the creeping green.\nWhat once kept precise time, what measured fate,\nbecomes a garden where machines have been.\n\nThe moss asks nothing of the broken thing\u2014\nno apology, no rust to settle clean.\nIt simply grows, and in its growing, brings\nthe smallest life to what has ceased to mean.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

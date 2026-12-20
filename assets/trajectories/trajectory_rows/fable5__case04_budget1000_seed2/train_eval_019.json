@@ -1,0 +1,226 @@
+{
+  "run": "fable5__case04_budget1000_seed2",
+  "call_idx": 19,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000025",
+      "topic": "a childhood kitchen remembered years later",
+      "form": "fragmentary modern lyric",
+      "title": "The Linoleum Pattern",
+      "poem": "The yellow squares with black diamonds,\nworn through at the corner by the stove\nwhere she stood in her blue robe, 5 a.m.,\nwaiting for the percolator to finish.\nI traced the pattern with my bare feet\u2014\ndiagonal, diagonal, square, square\u2014\nthe same path every morning before school.\nThe coffeepot gurgled. She didn't turn around.\nOn the counter, the radio played something\nI couldn't name, a man's voice reading\nthe weather for places I'd never been.\nHer hand moved to the cabinet,\npulled down the white cup with the chip,\nthe one she always used, never the good ones.\nI can still see the brown stain inside,\nthe half-moon of her lipstick on the rim,\nhow she held it with both hands\nlike it was the only warm thing left.\nI'm forty-three now. I have her robe\nin a box somewhere in the garage.\nI haven't opened it. Some mornings\nI stand in my own kitchen, my own\nlinoleum cracking at the edges,\nand I can't remember her voice,\nonly the sound of her breathing,\nonly the cup sliding back into the dark of the cabinet.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000824",
+      "topic": "a rooftop garden above traffic",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "Rooftop at Dusk Above the 405",
+      "poem": "The tomatoes split their skins from too much sun and not enough water,\nthe basil gone woody, the lettuce bolted into bitter flowers.\nI tie the stakes tighter though the wind keeps coming,\nthe same wind that carries diesel fuel from the trucks below,\nand I think about the man who planted here before me,\nwho left the broken drip line, the clay pots stacked in the corner.\nI've added new soil each spring, fresh compost, new seeds,\nbut the pigeons keep coming, the aphids, the whiteflies,\nand I spray the neem oil at dusk when the traffic sounds least real,\nwhen the horns blur into something almost like applause.\nThere are five tomato plants now where there used to be seven.\nOne summer the heat killed everything\u2014I stood here in June\nwatching the leaves crisp brown, doing nothing with my hands,\njust standing in the rooftop light while the cars honked below.\nI've replanted twice since then, kept a small notebook\nof what grows and what doesn't, what the soil pH should be,\nbut the pages are water-stained, the pencil marks faded.\nThis morning I found a child's shoe up here, one blue sneaker,\nand I left it on the parapet, thinking someone would claim it,\nbut it's still there, still there, and I water around it,\nthe tomatoes drinking what little I have to give.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000159",
+      "topic": "two strangers sharing an umbrella",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Crossing Fifth in the Rain",
+      "poem": "The umbrella is black nylon, torn at one edge,\nand when she bumps against my shoulder\u2014we're both\nrunning from the awning where the crowd stands thick\u2014\nI hold it higher, though I'm six inches shorter\nand have to cock my wrist at an angle that will ache\nby the time we reach the corner. Her hair smells\nlike the drugstore shampoo I bought my daughter\nin 1987, the year before she moved to Portland.\nWe don't speak. The light changes. A taxi throws\ngray water across the curb and we both jump back,\nlaughing, and for a moment the umbrella tilts and rain\nfinds the gap between us, cold on my neck, on her arm.\nShe says, \"Thanks for this,\" when we reach the subway,\nand I say, \"Sure,\" the way you do, and watch her\ndescend the stairs in her wet coat, her shoes\nclicking on each step until the sound swallows\ninto the tunnel where the trains come and go,\ntheir doors opening and closing on strangers\nwho share what little shelter they can find.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_000493",
+      "topic": "a greenhouse in late autumn",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the Foreman Who Left in September",
+      "poem": "The glass panes sweat again this morning\u2014\nI wiped them yesterday, the day before.\nThe tomatoes have turned mealy, split skin\nletting in the cold you said would come.\nI'm rationing the propane, keeping it at fifty-two,\nwatching the thermostat like a clock counting down.\nThe misting system you rigged with copper tubing\nstill works, though the timer sticks\u2014\nI tap it twice and it catches. You'd laugh.\nI'm pulling the bolognese varieties today,\ntheir roots half-rotted in the soil you mixed.\nThe beet greens came up anyway, stubborn.\nMy hands smell like the soil and your cigarettes still,\nthough you haven't been here in six weeks.\nThe bench where you sat lunch, the thermos dent\nin the wood exactly your hand-width.\nI haven't moved it. The glass doors frost over by four o'clock\nand I drive home to an empty house,\ncome back at dawn to open all the vents,\nmy breath visible in the rows you planted,\nyour handwriting still on the stakes\u2014\n*Sungold, August 15th, thin them to six inches.*",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000577",
+      "topic": "a bicycle chained to a tree for years",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Schwinn Left Behind",
+      "poem": "Praise the rust blooming orange across the chainring,\npraise the two flat tires still holding their rims\nto the oak trunk on Maple Street where I locked it\nin '98, before the job moved to Columbus,\nbefore the divorce, before my boy stopped asking\nwhy we didn't ride anymore. The chain's grown\ninto the bark now, a marriage of steel and wood,\nand teenagers have taken turns spray-painting\nthe frame\u2014blue, then green, then that silver\nthat catches the streetlight on humid nights.\nI passed it yesterday walking to the bus stop,\nmy hands in my pockets, and the seat was still there,\ncracked leather curling like old skin, the kickstand\nbent at the angle I left it. No one stole it.\nThat surprises me most\u2014how little it was worth\nto everyone else, this thing I pedaled\nwith my son standing on the rear pegs, his arms\nlocked around my ribs, both of us screaming\ndown the hill past the mill. The padlock's\nstill holding. I never wrote down the combination.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_000553",
+      "topic": "a map with one town circled",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to My Daughter's New Address",
+      "poem": "Dear Sarah,\n\nI bought the road atlas at a Shell station in Akron,\nthe 1987 edition with coffee stains from someone else's cup.\nYour town\u2014Peru, Indiana, population 12,400\u2014\nI circled it three times with a red Bic pen,\nmy thumb pressing so hard the tip tore through\nto the back where someone had written a phone number\nin pencil: 419-555-0847, faded gray.\n\nI traced the blue line of the Wabash with my finger,\ncounted the miles: 287 from here to there.\nYour new job starts Monday at the veterinary clinic\non Main Street. You sent me the address,\nI looked it up on a map I can hold,\nand now I keep it on the passenger seat,\nthe way some men keep pictures of their kids.\n\nThe atlas smells like gasoline and old vinyl.\nI drive past the Shell station twice a week\njust to know I know exactly how far you've gone,\nhow the roads arrange themselves to take you there.\nLast night I sat in the driveway with the atlas open,\none hand on Peru, Indiana,\nthe other holding the cold coffee mug you left behind,\nyour name written on it in permanent marker,\nalready starting to fade.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000935",
+      "topic": "a barber sweeping hair after closing",
+      "form": "narrative poem in compact stanzas",
+      "title": "Last Cut",
+      "poem": "The Hoosier whisks across the tile\u2014\nsame figure-eights since '82,\ngray bristles grabbing copper curls,\nthe boy's first cut, the soldier's last\nbefore deployment. I gather it all:\nthe father's salt-and-pepper wings,\nthe wedding-day trim that took two hours,\nMrs. Chen's daughter, seven years old,\nasking why the clippers tickled.\nThe broom finds the corner by chair three\nwhere Tommy sat every Saturday\nuntil the cancer thinned him down\nto someone I didn't recognize,\nstill tipping five bucks on a twelve-dollar cut.\nI push the sweepings toward the dustpan,\nlean the broom against the sink,\nflip the sign to *Closed*,\nand there on the linoleum\u2014one long strand\nI missed, catching the overhead light,\nbright as anything still living in this room.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000548",
+      "topic": "a map with one town circled",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Circle on the Atlas",
+      "poem": "I bought it at a yard sale for a quarter\u2014\n1987 Rand McNally, spine cracked,\ncreases worn white where someone folded it\nthe same way ten thousand times.\nMillbrook. Circled in red ballpoint,\nthe ink faded to rust. Population 4,200.\nI've never been there, never will go.\nThe woman selling it wouldn't say\nwhose map it was, just wrapped it in newspaper\nand took my coin. I studied the roads\nleading out\u2014Route 9 north, 23 south,\na two-lane that cuts through Bensalem\nto the interstate. The circle wasn't tight,\nwobbled like a hand that shook\nor hesitated. Around it, nothing marked.\nNo star, no asterisk, no explanation.\nI turned it over for a note\non the back cover, found only a phone number\nin the same rust-colored ink, the last digit\nscratched through so many times\nthe paper tore. That's when the map\nbecame a thing I couldn't put down\u2014\nnot atlas but artifact, a hand's\nlast argument with leaving.\nNow it hangs in my kitchen above the sink\nwhere I wash dishes. I don't look at it\nexcept when I'm reaching for the window,\nand then only the edge of it catches,\nthat red circle, that deliberate, doubtful\nline someone drew around the place\nthey couldn't bring themselves to write.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000179",
+      "topic": "a garden after everyone has moved away",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What Grows Without Hands",
+      "poem": "The tomatoes split their skins and fall to the black soil.\nThe stakes I drove in June lean at angles now.\nThe fence gate hangs from one hinge, creaking in the April wind.\nThe lettuce has bolted, gone bitter and tall, seeding itself in the paths.\nThe raspberry canes have tangled into a thicket I can't walk through.\nThe hose lies where I dropped it in August, one end still screwed to the spigot.\nThe clay pots are stacked by the shed, holding rainwater and the small bodies of drowned beetles.\nThe trellis pulls away from the house\u2014I can see the nails backing out, month by month.\nThe weeds move in with their thick, efficient roots, pushing up through the mulch I laid down three summers ago.\nThe apple tree drops its fruit before it's ripe; the grass beneath it browns with rot.\nThe raised beds are collapsing inward, the wood I painted gray now warped and split.\nThe sunflowers have gone to seed and bent their heavy heads toward the ground.\nThe snails have multiplied into an army, their silver trails mapping the rows at night.\nThe soil darkens with last year's leaves, with what didn't get raked, with what I'm no longer here to turn.\nI stand at the gate and look at the spade leaning against the shed where I left it, waiting.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000222",
+      "topic": "a cracked teacup on a windowsill",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "What My Mother Left",
+      "poem": "I found it in the box marked *Kitchen*\u2014\nthat blue Wedgwood cup with the hairline\nrunning from rim to base like a river\non a map of somewhere I never went.\nShe'd drunk her tea from it every morning\nfor forty years, I'm told, in that house\nin Akron before the stroke took her words.\nI hold it under the lamp and trace the crack\nwith my thumbnail, feeling how the glaze\ncatches\u2014sharp, deliberate, like a secret.\nMy wife says throw it out, it'll cut your mouth,\nand she's right, of course. But I've set it here\non the sill above the sink where I wash dishes,\nwhere the light hits it around five o'clock\nand the break fills with gold for maybe ten minutes\nbefore the sun slides behind the maples.\nSome mornings I pour my coffee into it anyway,\ncareful at my lips, tasting the metallic edge\nwhere the clay shows through. The cup doesn't hold\nheat the way it should\u2014warmth leaks out\nthrough that fracture like breath through a gap\nin the storm window I still haven't sealed.\nMy hands smell like her now, like Palmolive\nand the particular damp of her kitchen towels.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_000139",
+      "topic": "a satellite burning up over the ocean",
+      "form": "prose poem with poetic compression",
+      "title": "Reentry",
+      "poem": "The satellite comes down over the Atlantic at 17,500 miles per hour, its solar panels first, then the bus, then the instruments I helped calibrate in Building 7 at Johnson Space Center, back when I still had the job and the marriage and my hands didn't shake. The tracking station in Wallops picks it up on the scope\u2014a bright scatter, fragmentation, the kind of data we trained for but never wanted to see. My ex-wife is asleep in Maryland. The kids are in Houston with their new stepfather who coaches soccer. I'm drinking coffee at 3 a.m. in a rental in Arlington, watching the live feed on my laptop, watching the pieces fan across the dark Atlantic like someone throwing coins into a well. The fuel cells will burn first, then the structural aluminum, the copper wiring, the circuit boards I soldered once with a steady hand. It takes four minutes and thirty-two seconds for it all to become nothing\u2014or not nothing, but diffuse, dispersed, falling through the thermosphere like ash, like the scattered remains of something that was supposed to last. The ocean surface won't show anything. The waves won't remember. In the morning I'll send my daughter a text she probably won't read, and I'll drive to the clinic where they need someone to sterilize equipment, hands-on work, which is all I know anymore\u2014the weight of tools, the smell of antiseptic, the small satisfaction of making things clean.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000068",
+      "topic": "a lighthouse during a power outage",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Light Goes Out at Tilden Point",
+      "poem": "The diesel generator quit at 2 a.m.\u2014\nI was reading the pressure gauge when the needle dropped,\nthe hum that's been under everything since 1987\nsuddenly gone, and the beam cut off\nlike someone closing their fist.\nI climbed the iron stairs anyway, hand over hand,\nto the lamp room where the Fresnel lens sat dark,\nits prisms the color of old glass at the dump.\nFor forty years I've kept this turning.\nMy father kept it twenty years before me.\nThe ocean kept coming in, indifferent to voltage.\nI stood there in the black, listening to fog\nscrape the rocks where my daughter used to hunt\nfor starfish in the tide pools, before she married\nthat man in Portland and stopped calling.\nI thought about the freighter out there somewhere,\nthe captain checking his GPS, the light unnecessary now,\nobsolete as the men who tend it.\nThen I saw\u2014or didn't see\u2014a light moving in the fog.\nNot ours. A boat's headlamp, small and human,\npassing through anyway, the captain still looking up\nat where the beam should be, still expecting grace\nfrom the dark. I went downstairs and got the repair manual,\ndiesel-stained, the same one my father's hands had worn smooth.\nSome things you fix because they're broken.\nSome things you fix because you can't let them stay that way.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_000898",
+      "topic": "a beekeeper removing a hive from a church wall",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to My Brother Who Moved to Portland",
+      "poem": "The pastor called at dawn\u2014twenty thousand of them\nbuilt their combs between the stone and siding,\nchewing through ninety years of paint. I brought\nthe smoker, the veil, my good gloves\nyou borrowed senior year and never returned.\nThe bees didn't fight much. I remember you said\ninsects were just machines, no feeling in them,\nbut I watched the guards cluster at the entrance,\nfanning their wings like they were trying to warn someone.\nI cut the comb in pieces, fitted them\ninto frames, smoked them calm enough to work.\nThe queen was enormous, dark as a plum pit.\nI held her in my palm\u2014you know how I hate\nwhen things depend on me\u2014and she didn't sting.\nThree hours on that ladder. My shoulders burned.\nThe pastor brought coffee at the end, said I'd saved them,\nbut I was just moving them. They'll build again somewhere else,\ndifferent walls, different dark. I drove them to the meadow\nat the county line where Dad's plot sits under\nthat oak he loved. I opened the hive door\nand watched them pour out into the June air\nlike smoke learning which way the wind goes.\nI kept one piece of comb for you\u2014\nit's in a jar on the kitchen counter,\nthick with honey, already turning gold.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001050",
+      "topic": "a crane lifting glass above the city",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Glass Run, 2004",
+      "poem": "The crane operator sat in his cab at dawn,\ncoffee gone cold in the cup holder,\nwatching the rigging crew below pass signals\u2014\none hand flat, one hand circling\u2014\nwhile the glass came up in its wooden crate,\neight panels for the thirty-fourth floor,\neach one worth more than his truck.\n\nHe'd been running this machine since '89,\nsince his daughter was born,\nsince his wife still answered when he called.\nThe cables sang their high note,\nthe load swayed once, settled,\nand he brought it level with the steel beams\nwhere the young men waited, their harnesses clipped,\ntheir mouths moving words he couldn't hear.\n\nOne panel had his name on it\u2014\nnot really, just a dust smudge\nthat looked like letters when the light hit right.\nHe held it steady for seven minutes,\nthe glass reflecting the city he lived outside of,\nthe streets where nobody knew\nhe guided their offices into the sky,\nwhere they'd sit in leather chairs\nand not look down at what held them up.\n\nWhen the rigging team gave the all-clear,\nhe lowered the empty cage,\nand the cable went slack in his hands.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_000808",
+      "topic": "a pianist playing for a silent film",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to My Daughter, Who Played the Nickelodeon on Fifth Street",
+      "poem": "Dear, I'm writing this in the dark of the Majestic,\nmy fingers still remembering the keys from yesterday's matinee\u2014\nthat scene where Lillian Gish runs through snow\nand I had to play her panic in my left hand\nwhile my right kept time with the projector's rattle.\nThe manager says I'm slowing down, that my tempo\ndrifts like the picture sometimes does.\nHe's right. My wrists ache where yours were smooth.\nI watch the couples in the front rows, how they lean,\nand I think of you at sixteen, playing this same machine,\nyour posture perfect, never missing a cue.\nThe pianist who replaced you after\u2014\nshe has small hands like yours, but they're cold.\nI can hear it in the way she strikes the tremolo,\nall technique and no weight behind it.\nToday a young man came to fix the projector,\ncouldn't have been more than twenty,\nand I asked him if he had sisters.\nHe said he did, and I said nothing back,\njust kept playing the love scene, my knuckles\npressing into the worn ivory like a prayer\nthat doesn't end, that keeps asking the same question\nevery three minutes when the reel changes.\nI'll be here Wednesday for the Chaplin.\nI'll play it the way you taught me\u2014\nnot fast, but true.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 16,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_001013",
+      "topic": "a dry fountain in a public square",
+      "form": "meditative poem with a turn near the end",
+      "title": "Fountain in the Square, Elmira, 1987",
+      "poem": "The concrete basin cracks like a dropped plate,\nand I'm sweeping leaves that shouldn't be here\nin August, pushing them toward the drain\nthat hasn't run since Kennedy. Thirty years\nI've kept this square, same broom, same wage,\nwatched the pigeons lose interest, watched\nthe benches empty into Home Depot jobs\nthat paid less. The stone cherubs still face\nthe dry mouth of the spout\u2014their chipped wings\ngray with dust I wipe on Thursdays.\n\nMy daughter used to throw pennies in,\nbefore the water stopped. She'd close her eyes\nlike it mattered, like the city would listen.\nNow she's in Atlanta, doesn't call much.\n\nBut this morning the pump kicked on.\nJust a cough, brown water spurting, then nothing.\nStill, I heard it. The old man in the plaza\nheard it too\u2014we both stood there watching\nthe stone lips try to sing again,\nwatching the puddle spread across the basin\nlike a stain on good fabric,\nlike something breaking that we'd thought\nalready broken, so we didn't expect\nthe small red leaf that floated there,\nspinning once, perfectly centered,\nbefore the water failed.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 17,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000186",
+      "topic": "a phone booth in a desert town",
+      "form": "imagist poem focused on concrete details",
+      "title": "Barstow, 1987",
+      "poem": "The booth's aluminum frame sweats rust.\nInside, a phone book hangs by one chain\u2014\npages yellowed, corners dog-eared soft as cloth.\nSomeone scratched a number into the metal shelf\nwith a key or nail: 555-0147.\nNo name. Just digits.\n\nThe receiver smells like pennies and spit.\nThrough the glass, the Mojave heats up.\nA semi downshifts on the interstate,\nits jake brake a sound like tearing metal.\n\nI dial collect. The operator asks my name.\nI give hers instead. Three thousand miles away,\nmy mother doesn't accept the charges.\n\nThe dial tone drones back, mechanical, patient.\nIn the parking lot, a woman in a sundress\nleans against a Chevy with Nevada plates,\ntapping ash from a Virginia Slim.\nShe doesn't look up when I leave the booth.\nThe door closes with a metal click.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 18,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000451",
+      "topic": "a clock that stopped during a storm",
+      "form": "free verse with crisp line breaks",
+      "title": "The Storm That Took 3:47",
+      "poem": "The electric clock above the time clock punched out\nwhen lightning hit the transformer on Elm,\nand I was bent over the Bridgeport lathe,\nthreading a half-inch stainless steel rod,\nmy foot on the pedal, my hands steady\nthe way thirty years teaches them to be.\n\nThe fluorescents died first, then that hum\nwe never hear until it's gone\u2014\nand the clock just stopped at 3:47,\nthe second hand frozen mid-tick\nlike it was catching its breath.\n\nWe stood there in the dim, our eyes adjusting\nto the light bleeding through the factory windows,\nand Tommy said we might as well go home,\nthe whole grid was down, the parking lot dark.\nI pulled my hands from under the coolant spray,\nwiped them on the rag I've kept in my back pocket\nsince before my daughter was born,\nand clocked out by hand\u2014\nthe old way, the way you had to guess the time\nand hope the foreman wouldn't dock you.\n\nIt was 3:47 for four hours that day.\nOutside, the rain hammered the roof\nlike it was trying to get in,\nand I drove home slowly,\nthe traffic lights all out,\nmy hands remembering the wheel,\nthe way they'd remembered the lathe,\nthe way they'd stopped remembering\nhow to hold anything that mattered.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 19,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000817",
+      "topic": "a rooftop garden above traffic",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Tomato Cage",
+      "poem": "You three-legged thing of twisted wire,\nrust-orange and listing slightly east\nfrom last year's wind, holding nothing\nthis April but your own geometry\nand the memory of fruit I didn't harvest\nbefore the frost came early and killed\nthe whole bed. I bought you at Ace\nfor $3.99, drove you home in the truck bed\nrattling against the gravel, set you down\nwith ceremony in soil my wife had turned\nwith her own hands. She was still alive then,\nstill believing in the summer ahead. I tie\nthe suckers to you with twine\u2014or I did,\nbefore\u2014and you stood sentinel over the vines,\nover the small green promises swelling\nto red. Now I stand on this roof\nten stories above the intersection,\nthe tomato cage in both my hands,\nand I don't know why I brought you here,\nwhy I'm holding you like something\nthat matters, like if I don't grip tight\nyou'll blow into the traffic below.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 20,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000427",
+      "topic": "a field where a house used to stand",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Foundation Stone",
+      "poem": "You're still here, gray lip of concrete\nwhere the cellar mouth opened to darkness,\nwhere my father kept the furnace running\nand stacked newspaper bundles for kindling.\nI've driven past this field twenty years,\nwatched corn grow over the kitchen garden,\nwatched the house collapse into itself like a lung,\nthe Craftsman trim rotting, the porch stairs\nfinally giving way to rust and beetles.\nBut you remain, your rough edge\nstill holding the nail holes where siding\nfastened the whole trembling structure above you.\nI can kneel here and feel where the voltage ran,\nwhere the water line entered cold from the well.\nThe field stubble cuts my palm when I press it\nagainst your surface\u2014still warm from July sun,\nstill bearing the impressions of a contractor's boot,\n1956, stamped light as a prayer\nbefore the concrete hardened into permanence.\nYou remember the weight of rooms,\nthe piano my mother played badly,\nthe bed frame where I was conceived\nin some winter now sixty years gone.\nThe tractor will turn you under eventually,\nbut today you're still a threshold,\nstill the one true thing, and I sit cross-legged\non your rough lip, running my thumb\nacross the deep gouge where he dropped\nhis level that last morning before moving day.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

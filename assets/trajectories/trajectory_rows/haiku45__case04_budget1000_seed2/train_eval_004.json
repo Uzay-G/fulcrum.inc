@@ -1,0 +1,226 @@
+{
+  "run": "haiku45__case04_budget1000_seed2",
+  "call_idx": 4,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000862",
+      "topic": "a passport photo booth in a train station",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Booth at Platform 3",
+      "poem": "You stand in the fluorescent corridor\nlike a confessional made of brushed aluminum,\nyour curtain the color of old pennies.\nInside, the stool adjusts with a pneumatic sigh\u2014\nsomeone before me left it too high.\n\nYour mirror is honest. Cruel, even.\nThe flash leaves its brief violence on the retina,\nfour frames in rapid succession\nas if certainty could be achieved through repetition.\n\nI emerge with wet prints, still warm,\nmy face divided into a grid\u2014\nthe same person four times over,\nbut which one travels? Which one arrives?\nThe booth keeps its secret, mechanical and dim,\ndispensing identity like currency,\nasking nothing but that we sit still\nlong enough to be believed.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000430",
+      "topic": "a field where a house used to stand",
+      "form": "fragmentary modern lyric",
+      "title": "Foundation",
+      "poem": "The cellar hole still holds its geometry\u2014\nfour corners of deliberate stone.\nGrass has filled the stairs.\n\nA rusted hinge, the kind that held\na cabinet door, lies where\nthe kitchen was. The refrigerator's compressor\nhums in no one's ear.\n\nSomeone's threshold. Someone's\nthreshold where the dog refused to cross.\n\nThe field doesn't want the story.\nClover grows through the nail holes,\nthe bolt holes, through the very idea\nof a floor. A foundation becomes\nwhat it was always meant to be:\njust the first admission\nthat nothing stays put.\n\nI stand at the cellar's mouth,\nthat dark mouth, and understand\nwhy they tell their children\nthe ground remembers. It does.\nBut not the way we mean\u2014\nnot tenderly.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001090",
+      "topic": "a wedding ring found in a swimming pool filter",
+      "form": "fragmentary modern lyric",
+      "title": "Maintenance",
+      "poem": "The gold sits in the trap\namong hair and leaf-dust,\na small mouth open.\n\nNo one claims it first.\nThe filter man sets it\non the concrete lip\u2014\n\na thing that slipped\nor was slipped from,\nwe'll never know which.\n\nThe pool stays chlorinated.\nChildren return tomorrow.\nThe ring keeps its perfect round\n\nlike something that never touched skin,\nnever knew the heat of a hand\nclosing into a fist.\n\nSomeone's wife or husband\nis still looking, retracing\nthe shallow end, the deep,\n\nwhile the gold catches\nthe afternoon exactly as it did\nbefore\u2014indifferent, intact.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000675",
+      "topic": "a city bus crossing a bridge at sunrise",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "6:47 AM, Eastbound",
+      "poem": "The Number 9 groans across the bridge,\nsuspension cables humming their old song.\nA man in the third row holds a thermos\nlike it might spill everything he knows.\nThe sky breaks open, not gold\u2014\nsomething cheaper, more honest: brass,\nthe color of a factory whistle.\nBelow, the river doesn't care.\nIt moves the way it always does,\nindifferent to commuters, to light,\nto the woman who just realized\nshe left her daughter's inhaler on the kitchen table.\nThe bus tilts slightly in the wind.\nNo one looks up. The driver knows\nevery expansion joint, every shimmy of the span.\nHe's crossed this bridge ten thousand times\nand still feels it: that brief moment\nwhen the whole thing hangs\nbetween where you were and where you're going,\nheld up by nothing but mathematics and rust,\nand somehow that's enough.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001089",
+      "topic": "a wedding ring found in a swimming pool filter",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "What the Filter Held",
+      "poem": "Gold thread caught in the mesh,\na circle among the leaves and chlorine dust,\nstill gleaming though the prongs sit empty\u2014\nthe stone must have surrendered weeks ago,\nsinking past the shallow end\nwhere children cannon-balled through summer.\n\nSomeone checked their hand mid-lap,\nfelt the lightness, dove and searched\nthe clouded bottom. Found nothing.\nThe pool service found this instead:\na band that once meant something\nnow just metal in the trap.\n\nWe don't know the leaving\u2014\nwhether it slipped during the vigorous crawl\nof leaving, or was already loose,\nthe marriage having worked itself\ninto such small absences\nthat a ring could go unnoticed\nfalling from the wrist like a bird\nfinally dropping from the branch.\n\nThe filter holds its secrets.\nThe stone is somewhere else,\nor ground into the gravel.\nWhat comes back is just the promise\nwith nothing left to promise to,\nstill beautiful, still gold,\nand absolutely useless now.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000120",
+      "topic": "rain on a hospital window",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Third Day",
+      "poem": "The rain keeps time like a faulty monitor,\nskip-skip-skip across the glass,\nand my mother counts the drops\nthe way she used to count\nthe cans in the pantry, inventory\nof what we had, what we'd lose.\n\nOutside, the parking lot bleeds\ninto itself. A man in a yellow jacket\nruns nowhere, plastic bag over his head,\nand I recognize the gesture\u2014\nthe small violence of trying.\n\nShe says the sound is better than the beeping,\nbetter than the nurse's shoes\nthat squeak like mice in the walls.\nI don't tell her the beeping stops\nwhen the batteries die.\n\nThe IV stand casts a long shadow\non the sill where a card sits\u2014\nGet Well Soon in a child's careful hand,\nwords that mean nothing now,\nthat never meant anything but time.\n\nThe rain doesn't care about margins.\nIt falls through the same sky\nthat fell yesterday, that will fall tomorrow.\nMy mother closes her eyes.\nThe drops go on, patient, abundant,\nasking nothing but the stone.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000887",
+      "topic": "a beekeeper removing a hive from a church wall",
+      "form": "short lyric poem",
+      "title": "Removal",
+      "poem": "The brick had held them three seasons\u2014\nthirty thousand cells pressed into mortar,\ntheir geometry older than the hymnal's binding.\n\nHe works in smoke and patience,\nscraping away the cappings\nlike lifting a roof from a small cathedral.\n\nThe queen, they tell him, is somewhere\nin this architecture of wings and hunger.\nHe does not search. She will follow.\n\nWhen the last comb comes free,\nlight falls through the wall\nwhere darkness had been solid.\n\nThe bees circle his hands,\nnot attacking\u2014recognizing\nthe only exit left open.\n\nHe seals them in the truck's dark,\na kingdom relocated from stone to pine,\nfrom the church's permanent hymn\nto a meadow's temporary blooming.\n\nThe beekeeper pauses at the door,\nlooks back at the empty cavity.\nThe stone remembers nothing.\nThe bees will build again.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000697",
+      "topic": "a locksmith opening a stranger's door",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Pick",
+      "poem": "You curve like a finger that never tires,\nbrass worn to silver at the tip\nwhere ten thousand locks have answered.\nIn his palm you're lighter than a key,\nmore honest\u2014you don't pretend\nto belong to anything.\n\nHe feels the pins through you,\nreads them like braille,\nthat small surrender each one makes\nwhen pressure finds the place\nit was always meant to yield.\nThe door swings. Light spills across threshold.\n\nHe leaves you on the table sometimes,\nforgotten in the van's dark corner,\nbut you're never really his.\nYou're the visitor to every interior,\nthe stranger's hand that opens\nwhat was kept.\n\nWhat secret locks you've touched\u2014\nthe desperation, the lockout, the returned key,\nthe child's toy box, the filing cabinet\nwhere someone kept what mattered.\nYou slide in without judgment,\nwork with the grain of the mechanism,\n\nand when the deadbolt turns,\nyou're the smallest instrument\nof entry, of trespass, of rescue,\nof the ordinary violation\nwe call access,\nyou quiet accomplice,\nyou small bronze prayer\nthat precision answers.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000323",
+      "topic": "a shipwreck visible at low tide",
+      "form": "meditative poem with a turn near the end",
+      "title": "What the Receding Water Keeps",
+      "poem": "The hull tilts like a ribcage opened to the sky,\nits iron plates the color of old pennies left in rain.\nBarnacles have made their cities in the seams.\nA child could walk the deck now, could trace\nthe letters of a name no one remembers\nspelling slowly, the way you'd read\nsomething written in a language almost dead.\n\nThe mast lies diagonal across the rocks,\nstill pointing somewhere\u2014not up, not down,\nbut toward a direction the ship forgot long ago.\nRope coils like the shed skin of something large.\n\nI stand in the exposed harbor bed,\nmy boots pressing into the release of it all,\nthe things the tide decided to show me\nonly twice a day, only for these hours.\n\nThen I see: the wood is still sound where nothing\nhas to hold anything anymore.\nThe compartments that once demanded everything\nnow ask for nothing. The pressure is gone.\n\nThe water will return and cover this again,\nand I'll forget the exact slope of that beam,\nthe specific rust blooming near the keel\u2014\nbut I'll remember this: that things break open\nmost truly when they're finally asked to carry nothing.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000071",
+      "topic": "a lighthouse during a power outage",
+      "form": "elegy without overt sentimentality",
+      "title": "Dark Tower",
+      "poem": "The beam has stopped mid-rotation,\ncaught between the north and northwest\u2014\na frozen finger pointing nowhere.\nBelow, the switchboard hums its useless frequency,\nand the keeper climbs with nothing but a brass lamp,\nits wick trimmed to a thumbnail.\n\nThe ships know what the absence means:\nno geometry of light to parse the rocks,\nno mathematics of salvation.\nHe sets the lamp on the gallery rail\nwhere the Fresnel lens still holds its cathedral shape,\nall that ground glass waiting like a mouth.\n\nHis reflection in it is small, peripheral\u2014\na man who spent forty years making light matter,\nnow offering this: a candle's radius,\na glow that reaches perhaps the length of a fishing line.\n\nThe fog comes in regardless,\nindifferent to his vigil,\nand somewhere below the hull of something\nfinds a lesson in the dark,\nlearns what the keeper already knows:\nthat some nights we tend the light\nnot because it saves anything,\nbut because the tending itself\nis what keeps us from the rocks within.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000047",
+      "topic": "the first snow in a noisy city",
+      "form": "short lyric poem",
+      "title": "Muffler",
+      "poem": "The first flakes land on the delivery truck's exhaust\nand vanish\u2014not melting, but erased,\nthe way a word disappears into the mouth\nthat speaks it. Above the honking,\nthe jackhammer's three-beat rhythm,\nsnow settles on the scaffolding's iron bones,\nfilling the bolt-holes with brief white.\n\nA woman walks past the bodega\ncarrying nothing, her breath visible\nfor the first time since October.\nThe flakes catch in her eyelashes\u2014\nshe doesn't blink them away,\nlets them rest there like the city\nhas finally learned to be gentle,\nthough the M15 bus still roars,\nstill sprays the curb,\nstill doesn't stop for anything.\n\nBy noon the streets are black again,\nthe plows have written over it,\nsalt crystals scattered like words\nno one meant to say.\nBut for those few hours the city was different\u2014\nnot quieter, but as if noise itself\nhad been given something to hold.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000121",
+      "topic": "a farmer listening to distant thunder",
+      "form": "free verse with crisp line breaks",
+      "title": "The Barometer",
+      "poem": "He stops with the hoe mid-strike,\nlistens past the crickets, past\nthe creak of his own joints.\n\nThree miles off, the sky's dark face\ngathering at the treeline\u2014\nnot close enough to read\nwhether it brings the break\nor just more of this brass weight\npressing down on everything green.\n\nHis daughter once asked why he didn't fear storms.\nHe didn't answer then. Didn't know how to say\nthat after forty years of waiting,\nyou learn the difference between\nwhat rumbles and what arrives,\nthat some threats announce themselves\nso far ahead they become\npart of the landscape you live in.\n\nThe light changes. Bruises the field purple.\nHe sets down the hoe,\nwalks to the fence line where the wind\nhas already changed direction,\nalready made its choice\nand doesn't need his permission.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_001108",
+      "topic": "a language class practicing apologies",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Conjugation",
+      "poem": "Dear absence,\n\nToday we practiced saying sorry in subjunctive tense\u2014\nthe mood of what hasn't happened yet,\nmight never happen. Twenty-three of us bent over desks,\ntongues thick with conditional clauses.\n\n*Je voudrais avoir dit.* I would have wanted to have said.\nThe teacher wrote it on the board in blue marker,\ncircled the past participle twice.\nSomeone coughed. Outside, a truck reversed.\n\nWe all know you're not coming back\nto the coffee shop on Third Street, to the chair\nyou left angled toward the window.\nStill we conjugate. Still we practice the grammar\nof regret in languages you never learned\u2014\npardon, perd\u00f3n, entschuldigung\u2014\neach one a different shape in the mouth,\na different way to hold the weight.\n\nThe girl in the front row keeps raising her hand,\nasking what comes after the apology,\nwhat tense covers the living on.\nThe teacher doesn't answer.\nShe just writes another sentence on the board,\nanother conditional that might reshape\nhow we shape our mouths around impossible things.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000415",
+      "topic": "the moon over a laundromat",
+      "form": "fragmentary modern lyric",
+      "title": "Quarters",
+      "poem": "The moon through the laundromat window\nis not romantic. It's institutional light\non institutional tile, on a woman\nfeeding dollars to a machine that takes\neverything and returns only\nthe possibility of clean.\n\nThe fluorescent hum doesn't compete.\nThey exist in separate kingdoms.\n\nShe folds a fitted sheet\u2014\nthat geometry of surrender\u2014\nand the moon watches\nwithout judgment, without\nthe mercy of judgment,\nits light falling equally\non the bleach stain she'll never remove\nand the child's sock that will surface\nin three months, inexplicably whole.\n\nSomewhere between spin cycle and dry,\nthe night outside becomes irrelevant.\nShe knows this. The moon knows this.\nBoth of them patient.\nBoth of them waiting for nothing in particular.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000036",
+      "topic": "moss growing over a broken machine",
+      "form": "imagist poem focused on concrete details",
+      "title": "Oxidation",
+      "poem": "The coupling rusts beneath a green velvet.\nEach tooth of the gear wears a separate moss\u2014\ndelicate as the underside of fern,\ndamp with last night's rain.\n\nThe belt, once tensioned, now sags\nlike wet canvas. Spores have settled\nin the grooves meant for oil.\nNothing moves.\n\nWhere the motor housing cracked,\nwater collects in the fault line.\nSeedlings consider the darkness there\u2014\npossibility in every fissure.\n\nThe machine remembers its purpose\nthe way abandoned wells remember thirst,\nthe way rusted bolts remember tightness,\nthe way broken things remember being whole.\n\nBut the moss doesn't mourn.\nIt asks for nothing but shadow and moisture,\nconverts decay into soft ascendancy,\ntakes what was built to break\nand makes it verdant, small, complete.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 16,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000209",
+      "topic": "migrating birds over a parking lot",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "Crossing Over",
+      "poem": "The geese don't know the asphalt is a grave of light,\nthat below them a woman sits in her idling car, watching.\nThey don't know the lot was a marsh once,\nor that the marsh was a river before that.\nThey know the angle of the sun on water,\nthe weight of their own wings,\nthe necessity of arrival.\nBelow, the painted lines divide nothing into sections.\nBelow, a shopping cart sits abandoned near the curb,\nits child seat empty, rusted.\nThe birds call out\u2014not songs, but coordinates,\ncalculations built into their bodies over centuries.\nOne falls behind, circles back, rejoins the formation.\nThe woman's hands grip the steering wheel.\nShe came here to sit, not to buy anything.\nThe birds pass over the glass doors of the pharmacy,\nover the dumpster, over the space where her marriage\nbecame a question she no longer asks.\nThey pass over her entirely,\nindifferent to the small extinction happening below,\ncommitted only to the invisible map\nthat pulls them north, then south, then north again,\nwhile she sits still, engine running,\nwaiting for a reason to turn the key.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 17,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000499",
+      "topic": "a notebook left on a bus",
+      "form": "prose poem with poetic compression",
+      "title": "Recovered",
+      "poem": "The notebook surfaces three weeks later, turned in by a driver during shift change, its pages warped from someone's spilled coffee, the handwriting still legible where blue ink hasn't bloomed into bruises. A woman's name on the inside cover, nothing else. The entries are fragments\u2014grocery lists beside a phone number with no name, a recipe for bread that breaks off mid-instruction, then blank pages, then suddenly: *he said the thing I needed to hear but not the way I needed to hear it.* The last entry is dated the day before she lost it. After that, only the faint impression of pen on paper, words pressed so hard they cracked through to the page below, but no actual ink. As if she'd been writing in the dark, or the pen had run dry, or she'd simply stopped believing anyone would read what she had to say. The notebook smells like diesel and old rain. Someone will call the number. Someone will answer. The woman who answers will have forgotten she'd ever written any of this down.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 18,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000391",
+      "topic": "a radio playing in another apartment",
+      "form": "free verse with crisp line breaks",
+      "title": "Through the Wall",
+      "poem": "The neighbor's radio bleeds through at 6 AM\u2014\nnot music, but the particular static\nof a station not quite tuned,\nthat churning between frequencies\nwhere no song exists yet.\n\nI lie still. Listen to the DJ's voice\nbreak apart, reassemble, break again.\nA woman laughing. A car horn.\nThe weather in a city I don't live in.\n\nMy wall is thin enough\nto know when she wakes,\nwhen she showers,\nwhen she's stopped moving.\n\nThis morning the static settles\ninto something almost like a song,\nand I realize I've been waiting for it\u2014\nnot the music,\nbut proof that someone else\nis also awake,\nalso reaching for the dial,\nalso uncertain\nwhich station leads anywhere at all.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 19,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_000357",
+      "topic": "neon reflected in puddles",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Night Clerk at the All-Hours",
+      "poem": "I've mopped this corner forty years\u2014\nthe pink sign from across the street\nbleeds into standing water like a wound\nthat won't decide if it's alive or dead.\n\nYou walk past, don't see me.\nNobody sees the man who keeps\nthe small hours habitable.\n\nBut I watch the puddle.\nThat neon reflects truer than the sign itself\u2014\nsofter, somehow. Broken into pieces\nthe way light gets honest\nonly when it hits something that won't hold it.\n\nMy reflection's in there too, if you look close\u2014\ngrayscale, unremarkable\u2014but the pink\nhas its way of making even a mop handle\nlook like it matters, look like it's *becoming*.\n\nThe thing about water is it forgets.\nBy morning this whole conversation dissolves.\nThe pavement dries. The sign stays lit.\n\nI keep mopping anyway.\nSome nights the neon swallows the dark so completely\nI almost believe I'm not just moving dirt around\u2014\nthat I'm making something bright stand still\nlong enough to see itself.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 20,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000001",
+      "topic": "a train station after midnight",
+      "form": "free verse with crisp line breaks",
+      "title": "The 2:47 to Nowhere",
+      "poem": "The fluorescent hum splits the dark\ninto sections. A man in a wool coat\ncounts coins on the bench, arranging them\nby denomination\u2014a ritual that means\nhe's decided something. The ticket booth\nempty except for a sleeping cat\non the register, one paw extended\nas if conducting a private orchestra.\n\nOutside, rain finds the tracks\nand makes them luminous, a river\nof reflected sky where no sky exists.\nA woman boards with a cardboard box,\nholds it like it might remember her.\nThe doors close on her profile\u2014\nhalf-shadow, half-certainty.\n\nThe platforms stretch in both directions,\neach one leading to the same hour,\nthe same fluorescent arithmetic.\nThe coin man looks up. His cup\nis still half-full of something\nthat isn't coffee anymore.\n\nWhen the train finally comes,\nit brings the smell of diesel and distance,\nthat particular cold that only moves things\nunderstand. He doesn't board.\nHe gathers his coins instead,\nfeeds one to the fluorescent ceiling,\nwatches it disappear into the white.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

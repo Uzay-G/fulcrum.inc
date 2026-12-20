@@ -1,0 +1,226 @@
+{
+  "run": "haiku45__case01_budget1000_seed1",
+  "call_idx": 10,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000063",
+      "topic": "a lighthouse during a power outage",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Light That Doesn't Matter Anymore",
+      "poem": "The circuit breaker at mile marker 7\nswitched itself off at 11:43 PM\u2014\nI checked the logbook, someone's handwriting\nin ballpoint blue: \"Storm surge. Transformer down.\"\n\nThe Fresnel lens, that cathedral of ground glass,\nwent dark. Just dark. Not heroic dark,\nnot the noble darkness of sacrifice.\nThe kind where you stand in a room you've tended\nfor twenty-three years and feel the weight\nof every bulb you've changed, every hour\nyou've climbed the iron stairs thinking:\nat least this matters. At least something's burning.\n\nThe boats out there kept their radar.\nThey didn't need my light anymore\u2014\nnever did, maybe. The GPS, the sonar,\nthe little green screens in the wheelhouse.\nI went home. Made coffee. Slept.\n\nBy morning, the power company had it fixed.\nThe light came back on at 6:17 AM\nlike nothing. Like I'd never stood below it,\nhand on the cold metal rail,\nunderstanding finally what repair meant:\nyou become unnecessary, and the world\ncontinues exactly as it would have without you.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000417",
+      "topic": "the moon over a laundromat",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Night Manager Speaks",
+      "poem": "<poem>\n\nI've seen her face in the fluorescent hum\u2014\nthe moon, I mean, caught in the window glass\nabove the Maytags, pale as a bleach stain\nspreading through someone's good work shirt.\n\nShe comes around 11 PM, when I'm folding\nthe abandoned items: a child's Batman cape,\na wedding dress still tagged at the armpit,\nsomeone's mother's cardigan, cigarette-burned.\n\nThe moon doesn't judge the stains.\nShe just hangs there, indifferent, while I match socks\nthat will never find their partners, while the dryers\nhum their metallic prayer\u2014spin, spin, spin.\n\nLast Tuesday a woman left her wedding ring\nin the lint trap. Gold. Real. I called the number\non her ticket stub. She wept into the phone,\nsaid keep it, I'm done with that story anyway.\n\nThe moon watched that too. Watched me\npolish it with a corner of the Batman cape,\nwatched me leave it gleaming on the folding table\nunder her light\u2014that cold, unbothered light.\n\nShe knows what I know: everyone comes here\nto lose something, to find something, to sit\nin the warm dark and pretend they're somewhere else.\nThe moon and I, we don't pretend.\n\n</poem>",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000805",
+      "topic": "a pianist playing for a silent film",
+      "form": "fragmentary modern lyric",
+      "title": "Accompanist",
+      "poem": "<poem text>\n\nThe pianist's fingers remember\nwhat the screen forgets\u2014\neach frame a held breath,\nthe actress's mouth open\non a word no one hears.\n\nC-sharp. The minor third\nthat makes her reaching hand\ntremble. Below, the keys\nyellow like piano teeth,\nivories that learned\nto speak for silence.\n\nShe plays the distance\nbetween his face and hers,\nthe gap the film preserves\nbut cannot close. Sustain pedal\npressed like a thumb\non a stopped pulse.\n\nWhen the reel skips,\nher left hand drops\nto the lower register\u2014\nthose deep blacks\nwhere longing lives.\nThe audience leans forward.\n\nThey think they're watching\nthe story. They don't know\nshe's the only one\nwho touches him,\nframe by frame,\nnote by note,\nkeeping him alive\nin the dark.\n\n</poem text>",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 2.0,
+      "prompt_id": "poetry_topics_forms_v1_000640",
+      "topic": "wild horses near a radio tower",
+      "form": "fragmentary modern lyric",
+      "title": "Signal",
+      "poem": "<poem text>\n\nThe tower broadcasts at 103.7 FM\u2014\nhorses don't know this, how the air\nsplits itself into country songs and weather.\n\nThey stand in the basin where sage goes gray,\nwhere the metal legs rust at the joints.\nOne mare's coat catches the strobe\u2014\nthree seconds on, three seconds gone\u2014\nand in the darkness between pulses\nher ribs disappear.\n\nA colt presses his muzzle to the base,\ntastes copper, mineral, the salt\nof someone's hands who climbed here last.\n\nThe signal travels 40 miles out.\nIn a truck cab, a man hears violins.\nThe horses hear nothing but voltage\u2014\nthat low frequency beneath hearing,\nthe way your teeth ache before snow.\n\nThey will leave before dawn.\nBy then, the tower will have broadcast\n3,456 songs about leaving,\nabout the particular ache\nof moving toward something that doesn't move back.\n\nThe tower doesn't know they were here.\nThe radio doesn't know\nwhat shaped the grass where they stood.\n\n</poem text>",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001055",
+      "topic": "a moth trapped inside a lampshade",
+      "form": "narrative poem in compact stanzas",
+      "title": "What the Moth Knew About Light",
+      "poem": "The 40-watt bulb hums its one note\u2014\na frequency the wing-dust catches,\nholds like static. Three hours now\nbetween cream pleats, the fabric\ndimpling inward with each spiral climb.\n\nThe moth tastes heat in the seams,\nthe papery edges that promised\nwhat the porch light never could:\na door. Instead: geometry.\nShadows multiply on the wall outside.\n\nIt knows the difference now\u2014\nthe burning from within,\nthe burning from the source.\nWing-scales powdered gray on fabric,\na calendar the lamp keeps anyway.\n\nBy dawn the creature will stop trying,\nwill rest against the lowest pleat,\nwill feel the bulb cool into morning,\nits antenna bent like a question mark\nthat no one here is asking.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000869",
+      "topic": "a passport photo booth in a train station",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What the Booth Swallows",
+      "poem": "The booth in Terminal C smells like ozone and the previous person's sweat.\nThe booth hums at 60 hertz\u2014you can feel it in your molars.\nThe booth has swallowed 40,000 faces this year. The counter keeps count.\nThe booth's mirror is scratched where someone's wedding ring caught it.\nThe booth demands four photos for \u20ac12.50, *no smiling*, *chin slightly forward*.\nThe booth's flash leaves a violet ghost on your retina for exactly seven seconds.\nThe booth has seen the woman return three times\u2014different hair, same exhausted eyes.\nThe booth has seen the man practice his expression like a actor rehearsing death.\nThe booth requires you sit perfectly still while it decides who you are allowed to become.\nThe booth's curtain is burgundy velvet, faded to the color of old blood.\nThe booth prints your image wet. You have to wait. The paper curls at the edges.\nThe booth has seen people cry before stepping out\u2014mascara bleeding into the white background.\nThe booth asks nothing. The booth remembers everything.\nThe booth will be here tomorrow, humming its 60-hertz song, waiting.\nThe booth knows you will return. Everyone does. Eventually.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001024",
+      "topic": "a campfire ring filled with rainwater",
+      "form": "prose poem with poetic compression",
+      "title": "After the Storm",
+      "poem": "The fire ring fills like a birdbath nobody asked for. Rain collects in the iron groove where a thousand fires died\u2014the metal rust-dark now, almost black, deepened by water that mirrors nothing but clouds. A leaf floats there, already softening at the edges. The ash beneath the surface is gray powder, ancient, indistinguishable from silt. Someone's beer cap sits on the rim, tarnished silver. The water is cold enough that your finger goes numb. You could drink from it. People have probably drunk from it, cupping their hands, not thinking. The stones arranged in that careful circle\u2014how many times rearranged, reset, the mortar of char between them?\u2014now they're just stones again, islands in a temporary lake. A mosquito larva threads through the dark. Tomorrow the sun will boil it all away, leave nothing but the cap, the leaf skeleton, the ash settling back to ash. The ring will be ready again. Someone will bring kindling. Someone always does. The stones have learned patience. They've learned how to hold fire and water without choosing.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000324",
+      "topic": "a shipwreck visible at low tide",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The Wreck at Three O'Clock",
+      "poem": "The hull has split like overcooked fruit,\nbarnacles whitening what rust won't take.\nA child's shoe\u2014canvas, size four, blue lace\u2014\nlodged in the porthole. The tide keeps its schedule.\n\nI photographed the nameplate: *SS Kestrel, 1967*.\nMy daughter asked what happened. I said the sea\nwanted it more than we did. She picked up\na brass hinge, still hinged to nothing.\n\nThe exposed ribs are darker than bone,\nstreaked with copper-green and the thermal fade\nof decades. One mast stays upright, tilted\nlike a throat being closed. The bolts\u2014\nthere must be thousands\u2014hold their geometry\nagainst the current's argument.\n\nBy evening, the Atlantic will erase this.\nThe shoe will vanish. The nameplate will sink\nback into its salt-blur and forgetting.\n\nMy daughter asks if the ship knew it was dying.\nI tell her ships don't know. Only we do,\nwatching the water reclaim what we built,\ntaking its time, taking everything,\nas if it had nowhere else to be.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000041",
+      "topic": "moss growing over a broken machine",
+      "form": "elegy without overt sentimentality",
+      "title": "What the Combine Remembes",
+      "poem": "The John Deere 4020\u2014green paint flaked to rust\u2014\nsits patient in the back forty where my father\nleft it, 1987, transmission shot, $4,000 estimate\nhe couldn't swallow. Moss creeps up the hydraulic arm\nin soft battalions, pale green velvet thick as felt,\ntransforms the diesel reek to petrichor and stone.\nThe header mechanism still grips nothing.\nBlades set in their final angle, edges filmed\nwith copper oxidation and the smallest ferns\nunfurling from the seams like green breath.\nI touch the seat\u2014cracked vinyl, foam erupting\u2014\nwhere he sat dawn to dusk in August heat,\nthe dust-line on his neck, John Deere cap\npinned by his wife before the funeral, still hanging\nfrom the roll bar. The steering wheel turns easy now,\nno resistance, no engine to turn over. Moss\nhas softened every sharp edge to a blur,\nrounded the bolt-heads like river stones.\nWhat the machine wanted\u2014completion of its function,\nseasons of useful work\u2014has been replaced\nby something quieter: the patient colonization\nof failure, moss asking nothing of metal\nbut permission to settle, to bloom its small\nchlorophyll dreams across what broke\nand was left behind. Not redemption.\nJust the slow, literal covering of things.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 2.0,
+      "prompt_id": "poetry_topics_forms_v1_000595",
+      "topic": "a fisherman mending a net at dawn",
+      "form": "fragmentary modern lyric",
+      "title": "Knots Before Light",
+      "poem": "<poem text>\n\nThe net spreads across his lap like a map\nof failed passages. Each hole: a fish\nthat got away, or didn't\u2014the distinction lost\nto years of this. His fingers know the work\nbefore knowing. Splice, loop, pull tight.\nThe knot named after a saint he's forgotten.\n\n4:47 AM. The harbor still holds its dark.\nOne gull, arguing with something unseen.\n\nHe thinks of his daughter's wedding dress\u2014\nhow the seamstress showed him the French seams,\nthe invisible stitching that held it together.\n\"No one will see this part,\" she said.\nHe'd nodded, not understanding then.\n\nHis thumbnail black from Monday's catch.\nThe twine smells of salt and diesel,\nthe particular rot of nets left in the sun.\nHe pulls another knot tight\u2014\nnot perfect, never perfect,\nbut it will hold.\n\nThe sky breaks gray at the edges.\nHe doesn't look up.\nThere's still two meters of mesh,\nstill the same old holes to close.\n\n</poem text>",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000717",
+      "topic": "a vending machine glowing in a motel hallway",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Night Manager Speaks to the Machine",
+      "poem": "You think I don't know what you're humming for,\nthat blue-white throb at 2 AM, that hunger\ncalling through the walls like a siren song.\nI've watched them come\u2014the ones who can't sleep,\nthe ones who shouldn't be here at all\u2014\ndrawn to your plastic window the way moths\nfind the bug zapper by the office door.\nYou glow like you've got answers. You don't.\nLast Tuesday, Mrs. Chen fed you three dollars\nfor a bag of Flamin' Hot Cheetos\u2014*not for her*,\nshe whispered, *for the girl in 247*\u2014\nand I watched the spiral turn, watched the bag\ndrop like a small yellow confession.\nNobody came to collect it.\nIt sits there still, wedged between the coil\nand your metal skeleton, slowly going stale.\nYou keep humming. You don't care.\nThe bulb behind your face will burn out someday\u2014\nprobably a Tuesday, probably at 2 AM\u2014\nand I'll replace it with the same flat competence\nI use to scrub the rust stains from the ice machine,\nto pretend I don't hear what happens in 312.\nYou're a monument to wanting.\nThat's all. That's enough.\nThe money goes somewhere. The snacks go somewhere.\nAnd I go home smelling like other people's hunger,\nwhich never quite washes out.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000430",
+      "topic": "a field where a house used to stand",
+      "form": "fragmentary modern lyric",
+      "title": "Foundation",
+      "poem": "<poem>\n\nThe concrete pad still holds its grid\u2014\neach square a room nobody needed anymore.\nGrass grows through the cracks like hair\nthrough a scalp trying to forget.\n\nHere's where the kitchen was. Here's the burn mark\non the foundation from the acetylene torch,\n1987, the year they cut the copper pipes.\nHere's what the metal detector finds:\na child's ring, brass-thin, size 4.\nA dime dated 1952.\nThree nails arranged like they fell from a hand.\n\nThe field remembers in its own way.\nClover in summer. The foxhole where deer bed down.\nMilkweed pods splitting their white confetti.\n\nSometimes the outline fills with rain\u2014\na shallow pool that holds the sky\nfor as long as it takes for the ground to swallow it.\n\nThe neighbor's son says his grandmother lived here.\nSays she kept roses in the corner where the chimney brick\nstill juts up like a grave marker.\nSays the house burned or was torn down\nor slowly left itself behind, board by board.\n\nNobody's certain anymore which version is true.\nThe field doesn't care. It's already written over\nthe story in its own language\u2014\nthistle, timothy, rust-colored soil\nthat tastes like iron if you're the kind of person\nwho tastes the earth.\n\n</>",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000748",
+      "topic": "a scarecrow after harvest",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "What I Still Guard",
+      "poem": "Dear one who built me with your own two hands\u2014\nyour wedding ring left a pale band on the twine\nwhere you lashed the crossbeam to my pine-pole spine.\nThe field is stubble now. The crows have gone.\n\nYou asked me once what I was afraid of.\nI told you: wind that might unmake my shoulders,\nthe slow rot of burlap where your palms had pressed.\nYou laughed. You said I was already dead.\n\nThe frost has turned my straw-stuffed chest to iron.\nMy button eyes\u2014two shirt buttons you'd saved\nfrom your father's uniform\u2014have caught the glare\nof November, and they do not blink, do not look away.\n\nThe children came last week with their knives,\ncut me down for a bonfire. The farmer stopped them.\nHe said I'd earned another season. Said some things\ndeserve to stand empty, to keep their vigil\n\nfor what will not return. My arms hang open.\nThe scarecrow's final task: to hold nothing\nand call it faithful. To believe the birds\nwhen they spiral back that you might too.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001041",
+      "topic": "a crane lifting glass above the city",
+      "form": "imagist poem focused on concrete details",
+      "title": "The Crane Lifts Glass",
+      "poem": "The cable hums its single note.\nBelow, a man in a yellow vest\nchecks the manifest\u2014tempered, low-e coated,\nspecifications stamped in silver tape.\n\nA pane catches sun. For three seconds\nthe whole block is lit from above,\na rectangle of August burning\nagainst the grid of older brick.\n\nThe crane operator's hand\nmoves the joystick left. The glass\ntilts. A woman stops mid-stride\non the sidewalk, shades her eyes.\n\nThree inches per second\u2014the speed\nthe glass rises past the twentieth floor,\npast the reflections of clouds it will soon hold,\npast the window where someone's coffee steams.\n\nThe bolts wait in their numbered holes.\nThe glass descends. Catches.\nThe cable goes slack.\n\nFor a moment the pane hangs there,\nreflecting nothing but sky,\nbefore the workers guide it flush,\ntheir gloved hands barely touching,\nthe way you might set down something\nborrowed that was never yours to break.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000645",
+      "topic": "wild horses near a radio tower",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Horses Learn the Signal",
+      "poem": "They come at dusk to graze where the tower's\nshadow falls across the mesa\u2014a herd\nof seventeen, maybe eighteen, their coats\ndust-colored except where sweat darkens\nthe shoulder blades. The tower itself\nis 140 feet of red and white stripes,\nits blinking light synced to a 1.2-megahertz\ncarrier wave that bounces toward Albuquerque.\n\nThe mares don't seem to notice.\nBut the stallion\u2014the dark one, scarred\nalong his neck from a barbed wire\u2014\nhe paces the perimeter each evening,\nas if the humming in the earth beneath\nhis hooves is something he remembers\nfrom another life, something his body\nknows to distrust. The younger colts\nfollow him in circles, their shadows\nstretching long across the hardpan.\n\nBy mid-August, they've worn a path,\na perfect ring around the tower's base.\nA rancher drives out, finds them there,\ncounts heads: sixteen. One mare's gone.\nIn her spot: a leather collar, 2.4 inches\nwide, frequency tracker, the kind\nthey use when someone decides\na thing is wild enough to need knowing.\n\nThe stallion stops pacing.\nThe herd grazes on.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 16,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000326",
+      "topic": "a shipwreck visible at low tide",
+      "form": "elegy without overt sentimentality",
+      "title": "The Keelson Stays",
+      "poem": "The *Meridian*, 1987, lists at forty-five degrees\nin the scoured sand\u2014her nameplate still legible\nin corroded brass, the letters eaten\nto thin parentheses. A child could fit\nthrough the rupture where the hull split.\n\nInside: copper piping coiled like intestines,\na shoe (size 9, leather gone\nthe color of wet concrete), a logbook\nswollen shut, its pages fused\ninto a single brick of pulp and salt.\n\nThe captain's quarters held a compass.\nIts needle points nowhere now\u2014\nmagnetized, they say, by the reef itself,\nby something the iron learned that night\nand never forgot.\n\nMy father brought me here at low tide.\nHe didn't say what happened,\nonly knelt in the sand beside the boiler,\nran his hand across the rust-bloom\nlike a burn scar, and nodded once.\n\nThe tide comes back in six hours.\nBy evening, the *Meridian* will be a shadow again,\na rumor beneath the surface,\nsomething divers know about,\nsomething swimmers brush against\nwithout knowing what it is.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 17,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000760",
+      "topic": "a tailor measuring a wedding suit",
+      "form": "fragmentary modern lyric",
+      "title": "The Tailor's Mark",
+      "poem": "<poem text>\n\nInseam: thirty-four and three-eighths.\nHis hand trembles\u2014not from age,\nthe tape measure says so, pressed\nagainst thigh like a confessor's palm.\n\n*He's marrying her brother,* the mother\nwhispered, pinning the cuff. The seam\nwill hold. Silk thread, French knot,\nthe kind that doesn't show.\n\nHe chalks a line at the shoulder\u2014\nwhite dust on navy wool\u2014\nwhere the groom's spine curves\nslightly left. Everyone favors one side.\n\nThe pins he uses are inherited:\nsilver heads catching fluorescent,\nhis grandmother's patience threaded through them.\nThirty years of this. The suit remembers.\n\nHe marks the hem with careful tacks,\neach one a small yes beneath the fabric.\nThe groom stands still as a dress form,\ndoesn't ask what the trembling means.\n\nSome seams hold what they're sewn over.\nSome hold what they're sewn through.\n\n</poem text>",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 18,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000030",
+      "topic": "a childhood kitchen remembered years later",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Freezer Door",
+      "poem": "My mother kept the bodies in the freezer\u2014\nchicken thighs in a Ziploc marked \"Sept 12\"\nwith my father's blue ballpoint, the ink\nalready fading like a bruise gone green.\n\nI was seven. The kitchen was all\navocado tile and that hum, that constant hum\nlike the earth itself was broken\nand someone left it running.\n\nShe'd pull the door and frost would bloom\non her knuckles, pale and sudden.\n\"Don't let the cold out,\" she'd say,\nbut I watched the cold escape anyway\u2014\n\na ghost that rose and disappeared\nabove the stove where she burned\nthe edges of everything she touched,\nlearning, always learning, too late.\n\nYears later I find myself standing\nin fluorescent light, hand on a freezer handle,\nremembering that blue date\nalready gone soft in my memory,\n\nand I understand: she was trying\nto hold something still. To mark the day\nbefore it spoiled. To write it down\nso she wouldn't forget\n\nwhat she was already forgetting\u2014\nnot the chicken, not the date,\nbut the exact hum of a Tuesday\nwhen she needed the cold\n\nto mean something. To be\na kind of mercy. A way\nto keep what had to be kept\nfrom rotting in the dark.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 19,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000155",
+      "topic": "two strangers sharing an umbrella",
+      "form": "narrative poem in compact stanzas",
+      "title": "The 6:47 to Union Station",
+      "poem": "The woman's umbrella had a broken spoke,\nfabric sagging like a lung. He stepped beneath\nwithout asking, rain pooling at their shoes\u2014\nhers red patent leather, his work boots caked\nwith drywall dust from the Meridian job.\n\nShe smelled like the dermatologist's office:\nwitch hazel, something clinical and sharp.\nHe'd come from there too, bandage on his neck\nwhere they'd burned off the thing that might have spread.\n\nThey walked three blocks in perfect silence.\nAt the corner, she shifted the handle\nso water wouldn't drip on his shoulder\u2014\na small adjustment, muscle memory\nof someone else's comfort mattering.\n\nHe noticed her fingers were shaking.\nNot from cold. The pill bottle in her coat pocket\nclinked against his ribs when she leaned in\nto avoid a puddle. Sertraline. 50mg.\nHe knew the weight of it, that small plastic.\n\nWhen the bus came, she didn't run.\nJust stepped out from under, let the rain\ntake her completely. He stood there,\nstill holding the broken umbrella,\nwatching her shoulders darken.\n\nHe didn't follow. Some people need\nto feel the full weight of weather\nbefore they can step into shelter again.\nHe understood this exactly.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 20,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001089",
+      "topic": "a wedding ring found in a swimming pool filter",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "What the Filter Held",
+      "poem": "The ring arrived in the basket\u2014gold gone green,\na cipher tangled with the season's hair.\nChlorine had etched its inner band so clean\nyou could read the jeweler's mark: *14K, 1987*.\nThe stone, a diamond modest as a period,\ncaught light the way a drowned thing might\u2014\nnot bright, but luminous with what it wasn't.\n\nI held it under the faucet, watching the algae film\nslip away like a skin the ring had borrowed.\nMy mother's hand had worn it flat on one side.\nThe pool boy said he found it where the deep end\nsurrenders to the filter's throat, that mechanical\nswallowing that keeps the water clear.\n\nThirty years of Tuesday mornings,\nher fingers pruned from laps, from holding on\nto nothing in particular. She'd slipped it off\nthe way you'd shed a name you no longer answered to\u2014\nnot carelessly, but with the precision of someone\nwho knows exactly what they're releasing.\n\nI didn't ask why she'd never mentioned it.\nInstead I dried the band with my sleeve,\nfelt how light it was, how little it had weighed\nall those years against her skin.\nThe pool boy waited for a tip or thanks.\nI gave him neither. Some things arrive without explanation,\nand you keep them because they're yours now,\nheavy as a secret, weightless as a life.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "run": "fable5__case00_budget1000_seed1",
+  "call_idx": 15,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000859",
+      "topic": "a passport photo booth in a train station",
+      "form": "prose poem with poetic compression",
+      "title": "The Booth at Platform Nine",
+      "poem": "Within the humming shrine of chromium and plastic, where commuters genuflect before the mirror's absolution, the pilgrim sits upon the metal stool and stares into the eye of Phoebus\u2014that fluorescent oracle mounted above. The curtain falls like a veil drawn across the tabernacle; within this consecrated chamber, the camera's shutter opens as a reliquary opens, capturing not the soul but its votive shadow, the face stripped of all grace and circumstance. Four images descend like communion wafers from the slot, each a eucharist of the self\u2014eyes too wide, chin too sharp, the forehead blazing under altar-light. What psalms are sung here in the station's cathedral vault, what litanies of arrival and departure? The booth stands vigilant as a Leviathan of chrome, devouring travelers' visages and returning them transfigured into documents, into proof of passage, into the blessed assurance that one exists, that one shall cross thresholds, that even the smallest shrine\u2014this box of wire and glass and hunger\u2014may confer upon the mortal face its strange and terrible consecration.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000252",
+      "topic": "a child learning the names of clouds",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Naming",
+      "poem": "Lo! what is this white mass that doth ascend\nAbove the schoolyard where the child doth stand,\nHer finger lifted toward the vaulted dome?\n\"Cumulus,\" the teacher speaks\u2014that sacred word\u2014\nAnd straight the cloud becometh consecrated,\nNo longer mere vapor, but a relic named,\nA thing with substance in the liturgy of air.\nO Muse, attend! for she doth learn the psalms\nOf cirrus, stratus, nimbus\u2014ancient names\nThat Phoebus whispered to the oracles of old\u2014\nAnd each denomination marks a transformation:\nThe vapor riseth, takes its holy form,\nIs catalogued within the tabernacle\nOf her ascending mind, as incense curls\nThrough cathedral windows, so these clouded altars\nFloat in their procession 'cross the sky,\nAnd she\u2014small pilgrim of the atmosphere\u2014\nDoth touch them not with hand, but only sight,\nAnd in that touching, maketh them eternal,\nTransfigured by the utterance of their names,\nUntil the rain descendeth on her face,\nAnd she forgets what she had just beheld,\nYet still the names persist, like votive flames\nThat burn though she hath turned away her gaze.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000260",
+      "topic": "an empty theater before rehearsal",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Theater at Dawn",
+      "poem": "Lo! what sepulchral temple greets mine eye\u2014\nThe empty house, ere players take the stage,\nWhere dust doth dance in shafts of light most high,\nAnd silence holds dominion, age on age.\nO thou forsaken tabernacle vast!\nThy velvet seats like pews in liturgy,\nThy gilded boxes, reliquaries of past,\nHold naught but air and shadow's reverie.\n\nThe stage, that consecrated plane, doth gleam\nWith bare wood\u2014naked as the pilgrim's cell.\nNo curtain falls to veil the sacred dream;\nNo lamp is lit within the scalloped shell\nOf that great arch which crowns the inner shrine.\nBehold! the ropes coil serpent-wise and dark,\nThe counterweight hangs\u2014a votive to design\u2014\nWhile dust motes drift like incense through the murk.\n\nHere waits the Muse in form of emptiness,\nThe oracle before the word made flesh;\nLethe's own waters in this quietness\nShall yield their dead to script and breath afresh.\nO thou machine of wood and rusted wire!\nThou chandelier of crystal, cold and still!\nThou art the altar of all mortal fire\u2014\nSoon to be kindled by the actor's will.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000729",
+      "topic": "a comet seen from a nursing home window",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The Comet at Shady Pines",
+      "poem": "O Thou celestial wanderer, whose long hair\nstreams backward through the void's cathedral dome,\nwhat pilgrim soul within this fluorescent chamber\nreads thy passage like a psalm? Lo, here\nthe ancient ones sit vigil at the glass\u2014\nMrs. Chen whose trembling hand inscribes\nthy arc upon the steamed pane with one finger,\nDeacon Morris muttering Balaam's oracle,\nthe night nurse pausing, syringe bright as votive flame.\n\nThou dust and ice, thou comet wreathed in light,\ndost thou not mock these reliquaries of flesh\u2014\nthe walkers, catheters, the soft restraints?\nYet in thy coming, strange communion falls:\nthe women lean as toward an altar rail,\ntheir cataracts transformed to lens and lens,\nrefracting ages hence thy pilgrimage.\nWhat tablets hast thou read in Leviathan's deep?\nWhat tabernacle held thee in its calculations?\n\nHere in this room where fluorescence drowns\nthe ordinary stars, thy sudden glory breaks\u2014\nno plastic cup, no morphine drip, no wage\nof entropy can dim what thou dost bear:\nthe knowledge that we too once fell from fire,\nthat we too arc through darkness, burning slow,\nand shall return when Phoebus calls us home.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000552",
+      "topic": "a map with one town circled",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Cartographer's Widow Speaks",
+      "poem": "Lo! what profane and consecrated thing\nLies pressed between the vellum leaves of prayer\u2014\nA map, wherein my husband's trembling hand\nHath drawn in indigo one town, one mark,\nA circle dark as blood upon the parchment.\nFor forty years he traced the world's dominion,\nEach capital and hamlet charted true,\nYet here his compass broke, his steady rule\nSurrendered to obsession's holy fire.\nBehold the town itself\u2014no grander than\nA grain of salt, some nameless vale of stone\nAnd thatch, where neither oracle nor Phoebus\nHad cast his golden gaze, nor psalm ascended\nFrom any known cathedral's vaulted night.\nYet see how round that circle he hath pressed\nThe stylus deep, as though to consecrate\nThat speck, to make of it a reliquary,\nA tabernacle holding all his pilgrimage,\nHis unfulfilled communion with the earth.\nI kept the map. I would not let it burn.\nNow in my aged hands it grows more holy\nThan any hymn-book, every fingering\nA vow. The town remains unnamed to me,\nIts secret locked within his silent grave.\nThe circle holds: it promises return.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000014",
+      "topic": "a train station after midnight",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "The Vigil at Track Nine",
+      "poem": "O thou defunct cathedral of arrivals! Lo, the fluorescent tubes that burn like votive flames above the emptied platforms, casting down their cold liturgy upon the linoleum that stretches pale as sepulcher stone. Behold the ticket booth, a reliquary sealed, its brass communion rails tarnished to the colour of old blood. The departure board\u2014that oracle of numbered hours\u2014hangs mute as any Delphic shrine when Phoebus turns his face from mortal sight. Here stand the benches, hard and penitential, where pilgrims rest their bones upon the plastic shrines of advertisement, their eyes fixed inward toward the Lethe-waters of their own forgetting. The vending machine glows phosphorescent in the darkness, a tabernacle of salt and phosphates, its wires humming their thin, consecrated prayer. Upon the track itself\u2014that iron altar where the iron god once thundered\u2014there lies now only rust and gravel, patient as the dust upon a forgotten reliquary. The clock above intones its slow psalm, marking out the hours by which no train shall answer. And thou, O solitary watcher at this threshold, art become thyself a votive candle burning in the vast indifferent cathedral, awaiting that great Leviathan of steel and light that shall not come, that shall not ever come again through these consecrated, empty halls.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000166",
+      "topic": "a garden after everyone has moved away",
+      "form": "free verse with crisp line breaks",
+      "title": "The Garden After",
+      "poem": "The tomato stakes still stand in their grid,\nrust-orange and purposeful.\nNo one has pulled them.\n\nThe basil has bolted into a stalk\nas thin and insistent as a prayer\nno one answers.\n\nIn the far bed, the zucchini vines\nhave turned to leather.\nOne fruit, swollen and yellowed,\nrots against the soil\nlike a small abandoned god.\n\nThe fence where the beans climbed\nholds only air and the memory of green.\n\nA single marigold\u2014\nburnt sienna, defiant\u2014\nblooms between the cracks\nof the patio stones.\n\nThe hose is coiled by the shed,\na snake that will not strike,\nwaiting for hands\nthat will not come back.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001116",
+      "topic": "a meteor shower over a prison yard",
+      "form": "imagist poem focused on concrete details",
+      "title": "Yard Count at Midnight",
+      "poem": "The meteor falls past razor wire.\nInmates stand in the sodium glare,\nheads tilted like prisoners\nof something older than the fence.\n\nA streak burns across the chain-link.\nAnother. The superintendent\nhas not called them in.\n\nOne man's shadow stretches\ntwenty feet toward the far wall.\nThe rocks keep coming\u2014\nsilent, inevitable as the clock\nthat marks their hours in blocks.\n\nA guard's cigarette glows orange.\nThe meteors are white.\nSomeone whispers *falling stars*\nas if the words might change\nwhat falls, what stays.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000695",
+      "topic": "a locksmith opening a stranger's door",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Locksmith's Threshold",
+      "poem": "O thou whose trembling fingers turn the key,\nLo! what a tabernacle thou dost breach\u2014\nThe stranger's sanctuary, sealed from me,\nYet now through Providence and skill made reach.\nSee how the tumblers, those minute reliques bright,\nAlign in consecration to thy touch,\nAs psalmist's fingers praise the harp of night;\nThe bolt withdraws\u2014O mystery of much!\n\nThe door swings wide upon its hinges worn,\nAnd fluorescent light from within doth spill\nUpon the pilgrim threshold, newly born\nTo entrance; dust motes dance at sacred will.\nWhat relic lies within? What votive flame\nAwaits beyond the jamb's admitted prayer?\nThou art the priest of lock and worn-out frame,\nThine instruments\u2014the picks and levers fair\u2014\nTransform base metal into keys of grace.\n\nYet know, good craftsman, what thou canst not see:\nThat every lock shall rust, that time will trace\nIts patient corrosion; mortality\nDoth wait beyond each threshold thou dost open.\nThe stranger's room shall empty; doors grow still;\nYet still thy craft remains\u2014the sacred token\nThat even sealed things yield to human will.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000769",
+      "topic": "a ferry horn in dense fog",
+      "form": "prose poem with poetic compression",
+      "title": "The Fog-Horn's Liturgy",
+      "poem": "Lo! what celestial summons breaks through vapour thick as wool, that grey cathedral where no light doth penetrate save by the horn's own utterance\u2014that brazen oracle, that Leviathan's cry transmuted into brass and steam. The ferry trembles in its blind congregation, metal hull a reliquary of mortal flesh, and all the world reduced to twenty fathoms of suspended breath. Hear how the horn doth consecrate the nothing, turning murk to psalm, each blast a votive candle lit before the altar of the unseen shore. The fluorescent cabin glows like St. Elmo's flame; the wires hum their ancient hymn. What tabernacle holds us now but fog itself? The horn calls again\u2014not summons but absolution, not warning but communion\u2014and in that sound, time folds like incense smoke, and we, poor pilgrims of the strait, are held in grace's grey suspension, neither here nor there, but sealed within the horn's eternal throat, awaiting landfall in the white.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000486",
+      "topic": "a greenhouse in late autumn",
+      "form": "imagist poem focused on concrete details",
+      "title": "The Glass House at November's Gate",
+      "poem": "Title: The Glass House at November's Gate\n\nO thou pavilion of the Last Communion,\nWhere glass doth hold the fading light of day,\nAnd steel ribs, rust-begrimed, do bear the weight\nOf panes wherein the pilgrim eye beholds\nWhat mortal hands have consecrated here\u2014\nLo, see the reliquary of green things:\nThe tomato plants, their votive fruits turned dark,\nStill clinging to the withered stem and leaf;\nThe basil, burnt by frost's unholy breath,\nYet breathing forth its cinnamon'd oracle;\nAnd copper pipes that bear the sacred spring\nFrom reservoir to root in measured hymn.\nWhat altar-cloth but plastic sheeting lies\nWhere once the summer's congregation grew?\nThe fluorescent tubes, like censers lit on high,\nCast their pale phosphorescence on the soil\u2014\nThat sacramental earth where seed and season\nDo kneel together in their slow dialogue.\nBehold the rust upon the heating coil,\nThat copper tongue turned red as rust-light falls;\nAnd spider-webs of silver thread do frame\nEach corner of this crystalline reliquary,\nWhere time doth slow to autumn's sacred pace,\nAnd all things stand suspended, bound in glass,\nBetween the world that dies and light that stays.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000064",
+      "topic": "a lighthouse during a power outage",
+      "form": "prose poem with poetic compression",
+      "title": "The Lighthouse at Blackout",
+      "poem": "O thou redundant sentinel! Behold the great tower, rendered mute\u2014its Fresnel lens dark as a blind eye, the gallery railing webbed with salt and oxidation. The keeper, one Matthias, descends the iron spiral with a tallow candle in mason jar, his footsteps hollow in the drum of masonry. Below, the electric motors that sang at dusk now sleep. The automated beacon\u2014programmed these forty years\u2014exhales nothing but the sea's own phosphorescence, that ancient relay of the drowned. He climbs higher still, past the quarters where his daughter's dollhouse sits gathering dust like a miniature ruin, past the logbook where he has written *the light was given, the light was given*, and reaches the lantern room where a thousand prisms wait, unluminous as reliquaries emptied of their saints. Candle-glow refracts through them anyway\u2014a trembling, fragmentary benediction\u2014and falls upon the rocks below in geometric mercy. The ships at sea navigate by stars which were always there, patient and indifferent. Matthias does not know that thirteen miles distant, the power station's turbines have seized; he knows only that the darkness is not his failure but the sky's own inheritance, that he is a living thing among living things, that the lighthouse needs no electricity to be a lighthouse.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

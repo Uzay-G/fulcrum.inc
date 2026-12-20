@@ -1,0 +1,94 @@
+{
+  "run": "fable5__case02_budget1000_seed1",
+  "call_idx": 1,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000308",
+      "topic": "a museum guard at closing time",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Last Circuit",
+      "poem": "The gallery empties like water from a tub,\nfootsteps vanishing down the marble hall.\nI check the corners where shadows pool,\nwhere a child's fingerprints smudged the glass\nnear Rothko's red, now already fading\ninto the museum's cool amnesia.\n\nThe paintings don't sleep. They stare\nat the rows of empty benches,\nat the velvet rope I coil in my hands,\nat my reflection fragmented across\na bronze sculpture\u2014multiplied, diminished.\n\nTwenty-three years I've walked these floors,\nlearning the groans of different planks,\nwhich painting draws its own small crowd,\nwhich one nobody looks at twice.\n\nBut tonight, standing alone before the Vermeer,\nI notice something I've overlooked\u2014\nnot the light through the window,\nbut how the servant's face, turned away,\nholds more attention than the woman\nwho commands the room.\n\nPerhaps she chose this angle.\nPerhaps the painter understood\nthat what matters most is what we refuse to show.\n\nI lock the final door,\nstep into the cooling night,\ncarrying nothing but the weight\nof all those watching eyes.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001120",
+      "topic": "a meteor shower over a prison yard",
+      "form": "fragmentary modern lyric",
+      "title": "Yard Count at Midnight",
+      "poem": "The fence posts cast no shadows.\nAbove the razor wire, a light arrives\nwithout permission\u2014\n                    another,\n                              another.\n\nThe guard tower swivels its beam elsewhere.\nIn the concrete yard, men stop moving.\nNot prayer. Not hope.\nJust the muscle-memory of looking up\nat something that won't land here.\n\nA meteor leaves its scratch across Orion.\nThe asphalt is cold.\nSomeone's fingernails catch the light,\ndirt beneath them from the garden detail.\n\nThe shower intensifies like a system failure,\nlike the whole sky is glitching,\nand no one can lock this down\u2014\nnot the warden,\nnot the regulations posted\nin every cell block.\n\nA man whispers his daughter's name.\nThe debris burns through atmosphere.\nThe fence remains.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001169",
+      "topic": "a pear tree beside a cemetery road",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What the Pear Tree Knows",
+      "poem": "The pear tree beside the cemetery road bears fruit no one picks,\nthe small hard globes yellowing in August heat,\nfallen into the weeds where the grass grows thick and bitter.\n\nThe pear tree has stood there for sixty years, maybe longer,\nits bark split and darkening, its branches heavy with their own weight,\nand still the fruit comes\u2014\npale, mealy, each one a small failure of sweetness.\n\nThe hearses pass on wet mornings, leaving tire tracks in the gravel,\nthe pear tree doesn't bow.\nThe mourners walk with their shoulders curved inward,\nthe pear tree's limbs stretch outward anyway.\n\nIn spring it flowers with such precision, such careful white clustered bloom,\nbees come from somewhere beyond the iron fence,\nthey move through those flowers like they know something,\nlike they've seen this before\u2014\nthe bloom, the fruit, the falling, the rot.\n\nThe pear tree asks nothing of the dead beside it.\nIt does not commemorate or console.\nIt simply splits its skin open year after year,\ndrops its small bitter gifts into the grass,\nand waits for another season to begin again.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000616",
+      "topic": "a pharmacy receipt used as a bookmark",
+      "form": "free verse with crisp line breaks",
+      "title": "Paper Trail",
+      "poem": "The receipt unfolds like a map\nof small surrenders\u2014\nIbuprofen, vitamin D, a tube of hydrocortisone\ncream for the patch that won't heal.\n\nAt line 7, my thumb rests\nwhere the thermal printer\nfaded the date to ghost-gray.\n$47.32. Subtotal of maintenance.\n\nI slip it between pages 184 and 185,\nthat moment in the novel\nwhere the character decides to stay.\n\nThe paper has already begun\nto curl at its edges,\nink bleeding slightly where\nmy finger traced the total.\n\nTomorrow I'll lose it\nbetween different books,\nfind it months later\nin someone else's story,\n\nunable to remember\nwhich pharmacy,\nwhich season of small ailments,\nwhich version of myself\nneeded marking.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000855",
+      "topic": "a fox crossing a soccer field at dawn",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Fox Between the Lines",
+      "poem": "A rust-colored dog trotted across the painted grass\nwhere teenagers had carved their cleats the night before,\ngoalpost shadows stretched like dark fingers\npointing west toward the tree line.\n\nThe fox didn't pause at midfield\u2014\nthose white-striped rectangles meant nothing,\nthe smell of cut grass and spilled Gatorade\njust another morning's work.\n\nIts paws left small prints in the dew,\neach step deliberate as a GPS coordinate,\nheading toward the concession stand's dumpster\nwhere last week's nachos lived in grease.\n\nThe floodlights clicked off automatically,\nthe scoreboard frozen at 3-2, some October game.\nThe fox's breath made small clouds\nin the still-dark air.\n\nBy the time the coach arrived with his whistle,\nthe field was empty again,\nonly the prints remaining\u2014\nevidence of a creature that knew\nwhat the lines were really for: nothing at all.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000779",
+      "topic": "a ferry horn in dense fog",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "Fog Horn Protocol",
+      "poem": "The horn sounds once\u2014a brass throat clearing in the gray.\nThe horn sounds twice\u2014and gulls scatter from the pilings.\nThe horn sounds three times\u2014and a deckhand checks the compass again.\nThe horn sounds four times\u2014the captain's jaw tightens, grip firm on the wheel.\nThe horn sounds five times\u2014a passenger's coffee sloshes onto her lap.\nThe horn sounds six times\u2014the bow light cuts nothing but milk-white air.\nThe horn sounds seven times\u2014and somewhere in the fog, another horn answers.\nThe horn sounds eight times\u2014and the deckhand's knuckles turn white on the rail.\nThe horn sounds nine times\u2014the engine throttles down; something is wrong with the sound.\nThe horn sounds ten times\u2014and the captain's radio crackles with a freighter's panicked voice.\nThe horn sounds eleven times\u2014the passenger below deck stands, gathering her things.\nThe horn sounds twelve times\u2014and the fog presses closer, thicker, with a salt-iron smell.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000834",
+      "topic": "a burned cookbook in a rented room",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "What the Landlord Found",
+      "poem": "The spine had split like a wishbone,\npages curled at the edges, foxed and dark.\nBeef Bourguignon, the chapter header read,\nthough no one could parse the instructions now\u2014\nthe letters had blistered into abstract shapes,\nand the margins held only ash's faint geometry.\n\nIn the binding, a pressed rose\nthat never made it to the table,\nand tucked between what used to be\nthe bread section, a grocery list\nin someone else's hand. Butter. Salt. Time.\n\nThe oven's heat had found it first,\nthen the flames, indifferent to the difference\nbetween accident and intention.\nSome recipes survive only in the body\u2014\nthe way your hands remember\nwhat your eyes can no longer read.\n\nThe landlord photographed it for the report,\ncareful not to let the pages scatter,\nthough they were already leaving,\nbecoming something lighter,\nsomething that moves through rooms\nwithout asking permission.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000742",
+      "topic": "a scarecrow after harvest",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Straw Man",
+      "poem": "O tattered sentinel in the stubbled field,\nyour burlap face has weathered to the color of old rope,\nbutton eyes fixed on nothing now\nthat the crows have scattered to the treeline.\n\nYour wooden arms, still raised in that arrested gesture\u2014\nnot quite blessing, not quite warning\u2014\ndroop at the shoulders where the twine has loosened.\nOne gloved hand dangles from the elbow.\n\nThe straw that spilled from your collar\nlies matted in the tire-track below,\nmixed with chaff and the silken debris\nof what grew here through June and August.\n\nNo one comes to take you down yet.\nYou stand alone in the November cold,\nthis monument to a season's vigilance,\nyour job complete and wholly unnecessary now.\n\nThe wind moves through your hollows.\nA piece of your sleeve, frayed to threads,\ncatches and releases in the afternoon gusts\u2014\na gesture almost like breathing.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "run": "opus46__case03_budget1000_seed0",
+  "call_idx": 17,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000167",
+      "topic": "a garden after everyone has moved away",
+      "form": "short lyric poem",
+      "title": "The Garden After",
+      "poem": "The tomato stakes still lean the way you left them,\nknocked sideways by the wind and never righted.\nThe beans have wound themselves around the lettuce,\ntwo separate plans now tangled into one.\n\nA volunteer tomato grows between the pavers\nwhere no one planted anything at all\u2014\nthe kind that starts from seeds dropped in the cracks,\ntoo stubborn or too lost to know the difference.\n\nThe deer have found the hours you kept watch.\nThey come at dusk now, browse the Swiss chard down\nto nubs, and no one sees them leave their tracks\nacross the mulch you spread so carefully.\n\nWhat grows here grows for no one's table now,\nno hands to harvest what the season offers.\nThe garden does its work the way it always did,\nindifferent to intention or to care.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000760",
+      "topic": "a tailor measuring a wedding suit",
+      "form": "fragmentary modern lyric",
+      "title": "The Inseam",
+      "poem": "The tailor kneels, chalk dust on his knees,\nand pins the cuff where my ankle bends.\nHis fingers work the fabric like he's reading\nbraille\u2014each wrinkle tells him something\nI cannot feel. The mirror shows a stranger\nin ivory linen, neck rigid as a fence post.\nHe marks the shoulder seam with quick white lines.\nOutside, a horn. A siren turning somewhere else.\nHis mouth holds pins the way a mason holds\nnails between his teeth before the hammer falls.\nWhen he stands, his knees crack\u2014\nhe has done this ten thousand times,\nmeasured ten thousand men into their best selves,\nall of us nervous in the light.\nThe jacket hangs like something waiting.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000827",
+      "topic": "a burned cookbook in a rented room",
+      "form": "short lyric poem",
+      "title": "What Was Saved",
+      "poem": "The spine gave way like kindling in my hands,\nthe pages curled to the color of old teeth.\nI found it wedged behind the radiator\u2014\nsomeone's attempt at keeping warm, perhaps,\n\nor ridding themselves of all those careful notes\nin margins: \"Add more salt\" and \"He hated this.\"\nThe photographs had burned clean through to ash,\nthe roasted chicken just a memory now.\n\nBut here, on what remained of page forty-three,\none recipe emerged almost intact:\nbread pudding, made from yesterday's mistakes.\nThe ingredients list survived the flame,\n\nthe method barely legible but there\u2014\ninstructions for transforming what was hard\nand stale and left behind into something\nthat might still feed a person, if they tried.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000276",
+      "topic": "a river under an abandoned bridge",
+      "form": "imagist poem focused on concrete details",
+      "title": "The Bridge's Shadow",
+      "poem": "The river doesn't pause for what we built.\nIt moves through the arch's dark mouth, pulling\nsmall branches under, turning them lighter\nas it goes. The concrete bears a thin line\nof mineral stain, a tide mark from the spring.\nRust blooms on the iron railing like a stain\nthat's learned to breathe. A Styrofoam cup\nrides the current, bobs once against a stone,\nthen disappears. The water is the color\nof wet concrete itself, opaque and patient.\nWhere sunlight breaks through the upstream side,\nyou see nothing but light hitting light,\nthe riverbed erased. A single mussel shell\nlies cracked on the bank, its hinge still perfect,\nthe soft part long since become the river.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000309",
+      "topic": "a museum guard at closing time",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The Last Room",
+      "poem": "He checks the corners where the light falls thin,\nwhere someone always tries to hide and stay.\nThe paintings watch him make his evening round\u2014\nthe same gilt frames, the same exhausted day.\n\nHis shoes leave prints across the polished floor,\neach step erasing what the crowds had worn.\nHe locks a case that holds a Roman coin,\nsmall as a thumbnail, heavy with the worn.\n\nThe exit sign hums red above the door.\nHe thinks of all the eyes that looked today\nat beauty hung in climate-controlled air,\nthen turned to leave, the way that things decay.\n\nHe kills the spotlights one by one, and all\nthe colors fade to shadow on the wall.\nThe guard goes home. The paintings stay behind,\nmore honest in the dark, more undefined.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000703",
+      "topic": "a locksmith opening a stranger's door",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the Owner, Unmet",
+      "poem": "Dear sir or madam, I have come and gone\u2014\nYour door swung open on its hinges clean.\nI picked the lock the way a key is drawn\nToward its match, and now I've never been\n\nInside your life. The hallway smelled of pine\nAnd dust that settled on the radiator.\nYour mailbox held three notices, a sign\nOf absence. I was just your locked-out waiter.\n\nI left your key upon the kitchen sill\nWhere afternoon light pooled across the wood.\nI do this work because the locks fulfill\nTheir purpose only when they fail, as good\n\nLocks should. You'll come home soon enough to find\nThe door already open, and you'll see\nNo trace of how I bent my tools to mind\nThis small dark problem. That's the courtesy\n\nWe owe each other\u2014strangers in a trade\nWhere trust means disappearing clean and whole.\nYour lock is fixed. Your entry now is made.\nI've given back what was already soul.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000198",
+      "topic": "migrating birds over a parking lot",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "Stopover",
+      "poem": "The V breaks apart above the Whole Foods lot,\na hundred wings catching the sodium lights\nthat turned the asphalt into something bright\nas water. One bird drops to rest, then not\u2014\n\nit lifts again, remembering the way\na body knows the shape of what it needs.\nBelow, a woman loads her car, proceeds\nto check her phone. She doesn't look away\n\nfrom the small screen until the birds have passed\nbeyond the reach of anything she'd call\nher notice. Still, the air moves with their call,\na sound like zippers closing, and as fast\n\nas they arrived, the lot returns to what\nit was\u2014just lines and cars, a place where gut-\nlevel migrations happen in the dark,\ninvisible as commerce, deep as dark.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001151",
+      "topic": "a piano lesson heard through an apartment wall",
+      "form": "elegy without overt sentimentality",
+      "title": "Through the Wall",
+      "poem": "The scales begin at half past three on Tuesdays,\na child's right hand climbing the same five notes\nover and over, each repetition slightly less\nuncertain than the one before. I know the sound\nthe way I know the radiator's knock in winter\u2014\nnot music yet, but the skeleton of it,\nthe bones before the flesh. Sometimes she stumbles\non the fourth note, backs up, starts again. I've never\nseen her face, only heard her mother's voice\ncutting through: \"Again. You're rushing it.\"\nThe metronome keeps time against my wall.\nI think about her small fingers finding their way\nin the dark, the way we all do, learning\nwhat our hands might do if we don't quit.\nToday she made it all the way through twice\nwithout a break. Tomorrow there will be silence,\nand the Tuesday after that, the same five notes.\nI'll be here listening for the moment\nwhen she stops hearing the mistakes\nand hears instead the shape of what comes next.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000751",
+      "topic": "a tailor measuring a wedding suit",
+      "form": "free verse with crisp line breaks",
+      "title": "The Inseam",
+      "poem": "The tailor kneels with pins between his teeth,\nchalk dust blooming where his fingers press.\nHe marks the break of fabric at your shoe,\nthe crease that falls exactly as it should.\n\nYou stand on the platform, arms out,\nwhile he circles, measuring sleeve to wrist\u2014\nthe tape goes slack then taut, slack then taut,\na rhythm like a pulse he's reading through cloth.\n\nHe speaks in numbers: thirty-two, eighteen,\nthe grammar of a body he will remake.\nYou cannot see what he sees from below:\nthe slight pitch of your shoulders, one higher than the other,\n\nhow the coat must compensate, must lie,\nmust tell a story truer than the truth.\nHe chalks a line along your spine.\nTomorrow you will marry someone.\n\nToday you are geometry\u2014\na problem he has solved a thousand times,\nyet studies now as if you were the first,\nthe only one who ever needed saving.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000384",
+      "topic": "bees inside a ruined chapel",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Matins",
+      "poem": "The stone arch holds what sunlight manages,\nand bees move through the broken colored glass\nlike thoughts that find their way through fractured days\u2014\nsome gold, some black, all purpose, nothing less.\n\nThey've built where priests once raised the chalice up,\ntheir wax cells hanging where the candles burned.\nThe mortar crumbles into dust and pollen;\nthe hive hums where the organ pipes once turned.\n\nI watch them work the fallen altar's cracks,\nemerging with the white of scattered plaster,\nthe way that life knows what to do with ruin\u2014\nmakes something sweet from what it found here after.\n\nThe chapel stands, half-roof and open sky,\nand still these creatures tend their golden daughter,\nwhile I stand small among these broken hymns,\nremembering what prayer was, tastes like water.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000281",
+      "topic": "a river under an abandoned bridge",
+      "form": "elegy without overt sentimentality",
+      "title": "The Meridian",
+      "poem": "The river darkens under riveted steel,\nwhere pigeons nest in angles no one charts.\nThe water doesn't know the bridge is real\u2014\nit splits around the piers, then joins, then parts.\n\nA shopping cart sits tilted in the shallows,\nits wire basket full of rust and leaves.\nThe current makes a music through the gallows\nof shadow where the afternoon believes\n\nin nothing but the simple work of flowing,\nthe way a thing returns to what it was.\nThe bridge above\u2014its traffic long since slowing\u2014\nwaits without expectation or because.\n\nI've come here twice now, watching how the light\nbreaks into coins and scatters on the stone.\nThe river doesn't ask me why I might.\nIt knows exactly how to move alone.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000181",
+      "topic": "a phone booth in a desert town",
+      "form": "free verse with crisp line breaks",
+      "title": "The Last Operator",
+      "poem": "The booth stands where the highway bent away,\nits metal frame still holding up the glass\nthough half the panes are gone. Inside, the phone\nhangs like a bone someone forgot to take.\nThe dial tone\u2014if you could get one\u2014would be\nthe sound of distance learning it still talks\nto no one. Tumbleweeds collect against\nthe booth's far side. A number's scratched below\nthe coin slot: a woman's name, a date from '89.\nThe desert doesn't care about these things.\nIt doesn't care the sun has bleached the paint\nto something close to bone, or that the cord\ninside has turned to powder. Every night\nthe wind moves through it like a hand\nthat recognizes nothing, finds no one.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000899",
+      "topic": "a beekeeper removing a hive from a church wall",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What the Beekeeper Takes from the Stone",
+      "poem": "The smoker hisses once, then holds its breath.\nThe veil comes down like evening on his face.\nThe first frame lifts\u2014ten thousand bodies shift\nand find their places in the dark they know.\n\nHe sees the capped brood in their hexagon cells,\nthe virgin queens lined up like candle stubs,\nthe pollen packed in gold against the cold\nthat will not come, that never comes for them.\n\nThe queen moves slow across the wax she made.\nHe does not touch her. Does not need to touch her.\nThe bees climb up his gloved hands like a debt\nhe's only now beginning to collect.\n\nThe church bells want to ring but cannot ring.\nThe vicar watches from the vestry door.\nBehind the plaster wall for seven years\nthey built this kingdom no one knew was there.\n\nHe carries out the boxes, heavy with\nthe weight of flowers turned to mathematics,\nof summer turned to something you can hold,\nof all the work a creature does in silence.\n\nThe last frame empty, the last bee accounted for,\nand in the stone where the hive was carved away,\na stain remains\u2014not wax, not honey, not\nthe shape of anything he asked to take.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000589",
+      "topic": "a fisherman mending a net at dawn",
+      "form": "prose poem with poetic compression",
+      "title": "Net Work",
+      "poem": "The fisherman's hands move through the mesh before light reaches the water, his fingers knowing which knots have given way\u2014not from thinking but from the thousand mornings his palms have read the rope like braille. A gull watches from the piling, cocking its head at the small clacking sound of the shuttle, the weaver's tool his grandfather used, its wood worn smooth as river stone. The new twine is pale against the darkened net, and where he works, the pattern breaks and reforms, breaks and reforms. He doesn't hurry. The boat rocks slightly in the tide, and he rocks with it, the two of them keeping time like partners in a dance he learned before he learned to speak. When he finally ties off\u2014a knot tight enough to hold what the sea wants to take\u2014the sun touches the pilings, and for a moment the wet rope glows gold. He gathers the net in his arms as if it were something that could sleep, something that needs the warmth of his body before it goes back down.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_000887",
+      "topic": "a beekeeper removing a hive from a church wall",
+      "form": "short lyric poem",
+      "title": "The Hive Between the Stones",
+      "poem": "The pastor watched me scrape the honeycomb\nfrom mortar that the bees had made their own.\nThree years they'd built their gold against the stone\u2014\nhe couldn't preach with thirty thousand home.\n\nI used the smoker, gentle as a man\nwho knows what anger looks like in a swarm.\nThe bees rose up like heat that takes a form,\na furious, golden, singular plan.\n\nThey settled on my veil, my gloved hands, thick\nas living cloth. The queen was somewhere deep\ninside the walls where she would always keep\nher daughters close. I found her, small and quick.\n\nAnd placed her in the box with all her kin.\nThe last ones followed like they'd always known\nthat queens move on, that stone is not a throne\u2014\nthat home is not a place but discipline.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

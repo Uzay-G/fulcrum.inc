@@ -1,0 +1,270 @@
+{
+  "run": "fable5__case01_budget1000_seed1",
+  "call_idx": 28,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000542",
+      "topic": "a map with one town circled",
+      "form": "short lyric poem",
+      "title": "The Circled Town",
+      "poem": "A red pen's thumb-worn cap lies on the desk\nBeside the map, its circle fresh and wet.\nThe town sits in that O like prey at rest,\nA place the finger keeps returning yet.\n\nThe roads that branch from it go everywhere\u2014\nTo cousins' houses, jobs we did not take,\nTo stations where we stood in winter air\nAnd chose the train that led us to heartbreak.\n\nBut here: the circle. Here the compass spins.\nThe streets are narrower than memory.\nOne pharmacy, one church where light begins\nTo pool across the pews at evening\u2014see?\n\nThe red won't fade. The map stays folded there.\nWe trace the town we'll never go back to,\nand something in that circle, bright and bare,\nholds all the lives we thought that we would do.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_001129",
+      "topic": "a tailor's chalk mark on dark wool",
+      "form": "prose poem with poetic compression",
+      "title": "The Tailor's Mark",
+      "poem": "The chalk dust settles on the dark wool sleeve\nLike snow that melts before the wearer leaves.\nA widow stands before the mirror's frame,\nHer husband's coat remade without his name.\nThe tailor's hand\u2014a woman old and sure\u2014\nHas drawn a line that time cannot endure,\nA temporary ghost across the weave,\nA map of what the garment will receive.\nThe chalk mark glows, a small and sacred seam,\nThe measured space between the fact and dream.\nShe brushes it away with fingers rough,\nAnd finds the cloth beneath is never rough.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_001072",
+      "topic": "a taxidermy deer in a roadside diner",
+      "form": "ode to an ordinary object",
+      "title": "The Buck Above the Coffee Station",
+      "poem": "The mounted head regards the Formica counter\nWhere truckers stir their cups of bitter brew,\nIts glass eyes catching noon light like a hunter\nWho's paused mid-stride to take a better view.\nThe nose is lacquered black, the ears are trimmed,\nThe neck descends to where the plaque begins\u2014\nA simple brass plate, edges slightly dimmed,\nThat names the woods where once he walked on shins.\nNo blood, no wound, no terrible last moment,\nJust stillness posed between the pie and cream,\nA taxidermist's patient, careful moment\nMade permanent as any hunter's dream.\nThe waitress knows his face by thirty years\u2014\nShe pours beneath his gaze, and no one jeers.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000397",
+      "topic": "a radio playing in another apartment",
+      "form": "ode to an ordinary object",
+      "title": "The Radio Through the Wall",
+      "poem": "That plastic box behind the neighbor's plaster\nSends out its amber glow at half-past-nine,\nA voice that cracks like wet wood in disaster,\nThen smooths to jazz that almost sounds like mine.\nI know the dial: it stops at eighty-eight,\nWhere some old DJ talks between the songs,\nAnd though I've never seen beyond the gate\nOf their small kitchen, I have come to long\nFor that blue hour when the static clears\nAnd strings swell up like someone finally speaking\nThe thing they've held inside for several years\u2014\nAnd I sit still, my coffee cup still leaking,\nGrateful the wall is thin enough to steal\nThis evidence that I am not the only real.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000964",
+      "topic": "a supermarket aisle during a blackout",
+      "form": "prose poem with poetic compression",
+      "title": "The Aisle at Dusk",
+      "poem": "The manager in his red vest moves between pyramids\nOf canned tomatoes stacked like bricks of rust,\nHis flashlight beam a small and useless sword.\nThe freezer hums its final mechanical gasp.\nA woman by the dairy case will not release\nThe handle of her basket, though the yogurt warms,\nThough spoilage starts its quiet work on what\nShe came to buy an hour before the lights died.\nThe fluorescent strips hang dark as empty promises.\nA boy of seven sits upon the floor\nAnd counts the bottles in a wine display,\nHis mother's voice now very far away.\nThe darkness teaches what the day concealed:\nThat ordinary aisles are sepulchers we know.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000714",
+      "topic": "a vending machine glowing in a motel hallway",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The Philco at 2 AM",
+      "poem": "The vending machine hums its fluorescent hymn\nDown the motel's carpeted and airless hall,\nWhere a woman in a borrowed bathrobe's hem\nFeeds quarters to the glowing metal wall.\nBehind the glass, the Fritos bags are stacked\nIn perfect rows of orange and of gold;\nher fingers trembling, punch the code exact\u2014\nD7, the one she always bought of old.\nThe spiral turns and drops her small reward\nInto the slot with one metallic sound.\nShe stands there holding what she can afford,\nAnd does not turn around, does not look round.\nThe humming fills the space where no one came,\nWhere no one waits to call her by her name.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000172",
+      "topic": "a garden after everyone has moved away",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Rusted Garden Gate",
+      "poem": "The hinge that screams its oxidation's song,\nThe latch that no one lifts now, bright with rust,\nStands sentinel above the weeds among\nThe brick pavers that crumble into dust.\n\nOnce it swung open to a child's small hand,\nTo mothers bearing baskets lined with cloth,\nTo visitors who came to see the land\nWhere roses climbed and nothing bred the moth.\n\nThe paint flakes downward like the skin of age,\nEach fleck a season fallen to the ground,\nAnd still the gate remains upon its stage,\nA hinge, a post, a shape without a sound.\n\nNo one returns to push it; no one stays;\nThe garden keeps the gate through all its days.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_001090",
+      "topic": "a wedding ring found in a swimming pool filter",
+      "form": "fragmentary modern lyric",
+      "title": "The Filter",
+      "poem": "The chlorine ate the shine from fourteen years.\nA maintenance man in Speedo shorts and fears\nFound gold caught in the mesh where leaves collect,\nA band so thin the light passed through\u2014defect\nOr choice? The pool attendant held it up\nAgainst the summer sun. A wedding cup\nOf metal, nothing more. He thought of names,\nOf custody disputes and legal claims,\nThen dropped it in a Ziploc bag to keep.\nThat night he couldn't fall asleep, or weep\u2014\nJust lay there in the dark and saw it spin\nThrough chlorinated water, wearing thin,\nA promise filtered down to almost air,\nStill heavy in his palm, though light as prayer.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001191",
+      "topic": "a library book returned with sand in its pages",
+      "form": "imagist poem focused on concrete details",
+      "title": "The Returned Copy",
+      "poem": "The book came back with sand between its leaves,\nA single grain per page, precise and small.\nThe due-date slip bore marks that no one grieves,\nJust dust and salt arranged along them all.\n\nI opened it to find the paragraph\nWhere someone's finger stopped\u2014a bookmark's ghost\u2014\nAnd there the beach had written its own graph\nIn silica, the thing that mattered most.\n\nSomeone had read it there beside the sea,\nLet wind disturb the chapters, salt air dry\nThe binding while the waves worked silently\nAnd sun wore down the letters by and by.\n\nNow I must catalog this small debris,\nThis borrowed shore returned to you and me.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000775",
+      "topic": "a ferry horn in dense fog",
+      "form": "fragmentary modern lyric",
+      "title": "The Ferry at Gray Point",
+      "poem": "The horn cuts through\u2014a brass complaint that splits\nThe fog like cloth, then seals it back with mist.\nA captain whom we'll never see emits\nThis sound each four minutes; no one can resist\n\nThe pull of it, the way it finds the bone.\nThe waiting room smells of wet wool and rust.\nA woman reads the same page, sets it down,\nAnd listens. We are all of us sawdust\n\nSuspended in the gray. The horn again.\nIt promises the far shore, solid ground,\nBut mostly it reminds us that between\nHere and there stretches nothing but this sound\u2014\n\nThis one old man who knows what we don't know:\nThat fog and distance are the same, below.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000546",
+      "topic": "a map with one town circled",
+      "form": "imagist poem focused on concrete details",
+      "title": "The Circle",
+      "poem": "A ballpoint pen has worn the paper thin\nWhere someone's thumb pressed hard against the town.\nThe map lies open on a kitchen chair in\nAfternoon light; the other roads lead down\n\nTo names no one will visit: Mercy Ridge,\nThe Crossing, Cold Spring, places x-ed out\nBy distance or by choice. But here, this bridge\nOf blue ink marks the one location drought\n\nCannot erase. The creases in the fold\nRun parallel to highways no one takes.\nA coffee ring blooms rust-brown, days old,\nBeside the circled name that no one breaks\n\nInto its syllables or questions why\nOne town alone deserves this blue reply.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000418",
+      "topic": "the moon over a laundromat",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the One Who Left His Socks Behind",
+      "poem": "The moon hung over Spin & Fold last night\nLike a lost quarter stuck in something's slot.\nI was folding what you left\u2014a pair of white\nOnes, striped at the cuff\u2014into a knot.\n\nThe fluorescent tubes made everything pale.\nA woman next to me was crying there,\nHer daughter's uniform in a mesh nail.\nThe moon through the window caught her stare.\n\nI thought of you in some apartment now,\nWith someone else, perhaps, or just alone,\nAnd how the moon would find you anyhow,\nThe same moon that had always marked your own.\n\nI left your socks upon the folding board.\nThe moon spilled silver on the checkered floor.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_001005",
+      "topic": "a storm drain carrying cherry blossoms",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Storm Drain at Riverside and Fifth",
+      "poem": "The April rain came hard and split the street,\nAnd cherry blossoms, pink as fingernails,\nWere swept into the grate where water beat\nAgainst the iron bars in urgent gales.\nA child stood watching petals disappear\nInto the darkness where the drainage ran,\nAnd asked his mother why they took them there\u2014\nShe said the city had a bigger plan.\nBut in that metal mouth, the flowers spun\nLike something caught, like something going down,\nUntil the storm had finished what it'd done\nAnd left the grate as dark as any town.\nHe walked away, but sometimes late at night\nHe dreams the drain still swallows what is bright.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000152",
+      "topic": "two strangers sharing an umbrella",
+      "form": "short lyric poem",
+      "title": "The Umbrella",
+      "poem": "The rain came down on Lexington at four,\nAnd we, two strangers, reached the awning's door.\nHer canvas bag hung heavy on her arm;\nMy briefcase leaked. We both sought shelter warm.\nShe held the black umbrella\u2014Honda-wide\u2014\nAnd tilted it so I could step inside.\nOur shoulders touched. The nylon held us close\nAs gridlock steamed below like morning's ghost.\nShe smelled of drugstore soap and coffee grounds.\nI counted beats between the rainfall's sounds.\nA siren passed. She did not turn her head.\nThe meter on her watch blinked green, then red.\nWhen traffic cleared, she nodded once and went.\nI never knew her name, or what she meant.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_001119",
+      "topic": "a meteor shower over a prison yard",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The Yard at Midnight",
+      "poem": "The guards stand still beneath the falling light,\nTheir khaki shoulders dusted into white.\nThe inmates count the streaks that cross the sky,\nAnd for one moment do not ask why.\nA meteor breaks and scatters into dust\nLike something men had built, then turned to rust.\nThe fence posts cast their shadows sharp and long\nAs if the stars were teaching them a song.\nOne man who killed another years ago\nWatches the heaven-fire begin to glow,\nAnd thinks of nothing\u2014only sees the trail,\nThe ordinary brightness without fail.\nThe warden turns away, goes back inside,\nBut leaves one floodlight dark, and lets them ride\nThe shower out, these men who will not leave,\nThough nothing burns that teaches us to grieve.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 16,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000588",
+      "topic": "a fisherman mending a net at dawn",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Fisherman at Dawn",
+      "poem": "The net lies twisted on the weathered dock,\nIts mesh a map of yesterday's small tears.\nHis fingers move with neither rush nor shock,\nThreading the twine through decades, through the years.\n\nThe knot he ties is one his father knew,\nA figure-eight that holds against the strain.\nSalt stiffens both the net and morning dew;\nHis thumbnail splits; a bead of blood, then plain.\n\nThe boats behind him creak and knock in place.\nThe gulls still sleep. No other soul is near.\nHe does not lift his eyes up from this space\nWhere broken things become whole once a year.\n\nThe sun comes up. The net is mended through.\nHe folds it slow. There's nothing left to do.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 17,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000285",
+      "topic": "a river under an abandoned bridge",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Underpass",
+      "poem": "The river runs beneath the concrete span\nWhere no one stops to watch the water go.\nA shopping cart lies tilted in the sand,\nIts handle gone, its wire frame laid low.\n\nThe bridge, once loud with traffic and with life,\nNow bears the weight of silence overhead.\nThe current cuts with neither pause nor strife,\nIndifferent to the shopping cart, now dead.\n\nA jogger passes, earbuds in, unseeing,\nAbove the bridge where someone's lover wept.\nThe water knows the fact of human being\u2014\nThat promises are made and not all kept.\n\nThe river will outlast the concrete too,\nStill moving toward a destination true.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 18,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000210",
+      "topic": "migrating birds over a parking lot",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Geese Above the Target Lot",
+      "poem": "The geese came down through sodium light\nAnd found the asphalt black and bright,\nWhere shopping carts lay overturned\nAnd spilled french fries lay cold and burned.\n\nA woman stood by her Subaru,\nHer hands held up\u2014she didn't know\nWhat else to do but watch them land\nOn numbered spaces, oil-stained and grand.\n\nThey folded wings like origami,\nHonking once, then almost balmy,\nThey pecked the lot for anything\nThat autumn's brief abundance fling.\n\nThe woman thought of migrations past,\nOf geese that flew when birds flew fast,\nBefore the lots, before the sprawl\u2014\nThen went inside to get it all.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 19,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000686",
+      "topic": "an aquarium after the visitors leave",
+      "form": "elegy without overt sentimentality",
+      "title": "The Tank at Closing",
+      "poem": "The filter hums its one note in the dark,\nA sound like distant traffic, thin and stark.\nThe angelfish hang motionless as leaves\nWhile chlorine settles into cotton sheaves.\nA child's pressed nose has left a clouded smear\nUpon the glass\u2014tomorrow it'll clear.\nThe castle decoration, chipped and dull,\nStands empty now; its rooms were never full.\nThe gravel floor holds pennies, three or four,\nWishes that no one comes to count anymore.\nA single tetra nips the phantom food\nThat floated down but went forever brewed.\nThe cleaning lady mopped and locked the door.\nThe fish will wake tomorrow as before.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 20,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000464",
+      "topic": "a clock that stopped during a storm",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "The Clock at 4:17",
+      "poem": "The minute hand went rigid at the quarter,\nThe hour hand locked down before the five,\nWhile rain came sideways through the kitchen door, and\nThe power cord lay severed on the floor. And\n\nThe batteries inside the backup clock\nHad died three months before\u2014we never knew\u2014\nSo when the main one stopped, there was no shock,\nNo secondary witness, nothing true. And\n\nMy mother stood there in her yellow robe,\nThe one she wore the morning that my father\nStopped breathing in the bed upstairs, and spoke\nOne word: \"Again.\" It fell upon the slather\n\nOf water pooling at the threshold where\nThe storm had found a way inside our care.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 21,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000133",
+      "topic": "a farmer listening to distant thunder",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to My Brother in the City",
+      "poem": "Dear Tom, the storm is coming from the west.\nI stand between the rows of half-grown corn\nand hear it like a letter long suppressed\u2014\nthat low percussion since this early morn.\n\nThe air tastes green and thick. The cattle know.\nThey've gathered near the shed where you once slept\nbefore you took the bus eight years ago.\nI wonder if you've kept the promises we wept.\n\nThe thunder rolls across the county line,\na sound I've learned to read like Scripture here:\nthree seconds gap between the flash and sign\nmeans still a mile away, perhaps more near.\n\nI'll close the barn doors when the rain arrives.\nThe crops will drink. We both need what the storm provides.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 22,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000678",
+      "topic": "an aquarium after the visitors leave",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Aquarium at Closing",
+      "poem": "The attendant locks the gift shop's sliding door\nAnd checks the thermostat once more, then twice.\nThe tanks glow blue in rows along the floor,\nWhere angelfish turn through their lit device.\n\nA child's pressed handprint marks the corner glass\u2014\nSmall fingers, eager, reaching toward the ray\nThat glides behind the stones where shadows pass,\nIndifferent to the touch that could not stay.\n\nThe filter hums its single, even song.\nThe gravel rests. No coins disturb the deep.\nThe cleaner fish work surfaces all night long,\nWhile overhead the darkened hallways sleep.\n\nOne tetrad finds the corner, then returns.\nThe water holds them as the city learns\n\nTo dream of other things. The tank still burns.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 23,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000004",
+      "topic": "a train station after midnight",
+      "form": "prose poem with poetic compression",
+      "title": "The Last Platform",
+      "poem": "The ticket booth closes its brass window shut.\nA man in a uniform sweeps up the dust.\nThe fluorescent hum above the empty hall\nMakes every footstep echo like a call.\nA woman sits with luggage at her feet,\nHer coat pulled tight against the winter's beat.\nThe schedule board clicks through its nightly names\u2014\nDestinations no one wants, no one claims.\nA bottle rolls across the polished floor.\nThe cleaner doesn't look. He's seen it before.\nShe rises up and walks toward track nine.\nThe rails below shine like a silver line.\nNo train will come until the morning breaks.\nShe waits for what her tired heart forsakes.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 24,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000679",
+      "topic": "an aquarium after the visitors leave",
+      "form": "prose poem with poetic compression",
+      "title": "The Tank at Closing",
+      "poem": "The filter hums its even song, and light\nFalls through the glass in sheets of blue and white.\nA cardinal darts past the castle tower,\nThe same route taken every hour.\nThe gravel holds the prints of nothing\u2014clean,\nErased by current, never to be seen.\nA child's small hand pressed here at three o'clock\nLeft only fog upon the acrylic block.\nThe bubbler sends its silver thread up slow,\nAnd all the world consists of this one glow.\nThe janitor turns off the entrance sign,\nAnd fish continue on their measured line.\nThey do not know the difference night has brought:\nThe dark outside, the end of being watched.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

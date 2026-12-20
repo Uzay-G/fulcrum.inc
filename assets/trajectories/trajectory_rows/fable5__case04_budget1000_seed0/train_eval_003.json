@@ -1,0 +1,94 @@
+{
+  "run": "fable5__case04_budget1000_seed0",
+  "call_idx": 3,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000336",
+      "topic": "a grandmother's sewing drawer",
+      "form": "imagist poem focused on concrete details",
+      "title": "What She Left in the Wooden Drawer",
+      "poem": "Dear you who never learned her hands\u2014\n\nthe brass thimble dented at the crown,\na silver needle threaded still with navy silk,\nbuttons of mother-of-pearl loosened from coats\nyou'll never wear, scattered like teeth.\nSpools wound tight: burgundy, cream, a rust\nthat matches nothing. Scissors with one blade\nslightly bent. A measuring tape coiled\nlike something alive. Tissue-thin patterns\npinned to cardboard, armholes marked in pencil,\nher handwriting small and certain.\nThe pincushion shaped like a tomato,\nits fabric worn translucent where her fingers\npressed needles in a thousand times\u2014\nmornings before you woke,\nevenings after you slept,\nthe sound of the drawer sliding open,\nthe small clink of metal,\nher breath steady as the needle's rhythm.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000258",
+      "topic": "an empty theater before rehearsal",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "Letter to the Stage Manager",
+      "poem": "Dear you who haven't arrived,\n\nI sit in row G where the velvet's worn thin,\nwatching dust motes cross the stage lights.\nThe curtain hangs like a held breath.\nSeventeen folding chairs wait in a half-circle,\ntheir metal legs catching the work lights\u2014\nthose brutal floods that show every scuff mark.\n\nThe props table holds a coffee cup, a telephone,\nthings the actors will pretend to need.\nI can smell the old wood of the boards,\nthat particular rot only theaters keep.\n\nYou'll come soon with your clipboard,\nyour headset already around your neck,\nand the space will fill with voices, intention.\nBut now it's just geometry\u2014\nangles of light, the vast mouth of the empty house,\nand me, reading a script that isn't mine,\nlearning lines I'll never have to say.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000635",
+      "topic": "wild horses near a radio tower",
+      "form": "narrative poem in compact stanzas",
+      "title": "Frequency",
+      "poem": "Dear You,\n\nI watched them from the ridge where the tower's red lights\nblinked morse code into the dust\u2014\nfour mares and a stallion, their hides\nthe color of rust and old coin.\n\nThey grazed below the antenna's humming,\nunbothered by the electromagnetic prayer\nascending toward satellites.\nThe stallion's mane caught wind,\nlifted like static itself.\n\nA call came through the speaker in my truck\u2014\ndispatch, crackling. I kept watching.\n\nThe horses moved as one toward the creek bed,\ntheir dark eyes forward, ears swiveling\nto frequencies we cannot hear.\nThe tower kept its rhythm, kept its vigil.\n\nI thought of all the voices trapped in the air,\nthe ones meant for you, the ones never sent.\n\nThe stallion stopped once, turned his head\ntoward the blinking red, as if recognizing\nsomething old that called to something old in him.\n\nThen they were gone into the scrub oak,\nand the tower remained, faithful and alone,\nbroadcasting into the indifferent night.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000521",
+      "topic": "a kitchen light seen from the street",
+      "form": "elegy without overt sentimentality",
+      "title": "Letter to the One Who Left",
+      "poem": "Dear you,\n\nI pass your kitchen window most evenings now.\nThe light\u2014that ordinary sixty-watt bulb\nabove the sink\u2014burns steadier than it did\nwhen you were there to flick the switch.\nI remember how you'd leave it on\nwhile cooking, how you'd forget and go to bed,\nleaving me to climb the stairs and kill it.\nNow someone else lives in that house,\nor no one does, or it's on a timer.\nThe light doesn't know you're gone.\nIt simply fills the window frame each dusk\nthe way your hands once filled with flour,\nthe way the kitchen filled with the smell\nof something ordinary becoming food.\nI don't stop walking anymore.\nI've learned the exact moment\nwhen the street curves and the window disappears,\nhow many steps it takes to unhear\nthe hum of that fixture,\nhow the dark ahead feels\nlike the honest version of things.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000699",
+      "topic": "a locksmith opening a stranger's door",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The Entry",
+      "poem": "Dear stranger whose lock I'm about to turn,\n\nI kneel with my tools where the tumblers rest,\nfeeling the pins catch and settle and learn\nthe particular weight of your threshold's test.\n\nMy pick finds the shear line\u2014that subtle plane\nwhere metal surrenders its hold on the bolt.\nThere's a whisper, almost like gentle rain,\nas the cylinder yields and the springs revolt.\n\nI don't ask what's inside, what you've left behind,\nwhat circumstance locked you out in the cold.\nThe mechanism speaks its own kind of mind\u2014\neach groove in the key a story retold.\n\nThe door swings inward. I step back to let\nyou cross into rooms I will never see,\nwhere the air holds the shape of your life, and yet\nI remain on the threshold, still not free.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000166",
+      "topic": "a garden after everyone has moved away",
+      "form": "free verse with crisp line breaks",
+      "title": "What Remains",
+      "poem": "Dear You,\n\nThe tomato stakes still stand\nwhere your mother planted them,\nrust blooming orange\nlike flowers that forgot to close.\n\nThe basil has gone to seed\u2014\nthose gray-green heads\nnodding over a path\nno one walks anymore.\n\nI found your father's pruning shears\ntangled in the raspberry canes.\nThe blades won't open.\n\nA cardinal built its nest\nin the honeysuckle by the fence,\nuses the same branch\nyou tied back three summers ago\nto see through to the neighbor's yard.\n\nThe garlic comes up anyway,\nsplitting the soil each November,\nfaithful as a clock\nthat no one needs to wind.\n\nI pulled one bulb last week.\nIt smelled like every dinner\nyour family ever made here,\nlike hands that knew what they were doing,\nlike reasons to stay.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000819",
+      "topic": "a rooftop garden above traffic",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Letter to the City Planner",
+      "poem": "Dear friend who never visits here,\n\nI write from where the tomatoes lean\ntoward afternoon light, where basil leaves\ncatch the exhaust that rises like steam.\n\nBelow us, horns compose their argument\u2014\nyou know the sound, that constant friction\u2014\nbut up here the bees find work among\nthe marigolds I planted in salvaged crates.\n\nThe soil came from three neighborhoods away,\ndark and expensive, worth every penny\nto watch something actually root instead of rust.\n\nYour office is probably cooler, quieter.\nMine smells like rain on hot concrete,\nlike chlorophyll and the neighbor's cigarette.\n\nThe zucchini will overproduce by August.\nI'll leave bags by the stairwell again,\nand no one will take them, and they'll rot,\nand I'll let them, because something should fail here\nwithout consequence, without apology.\n\nYou should come up sometime. Bring nothing.\nJust stand where the city hums below us\nlike it's always singing, always tired.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000097",
+      "topic": "a letter found inside a library book",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Bookmark You Left Behind",
+      "poem": "Dear Unknown Reader,\n\nI praise you through this slip of paper\u2014\nyellowed receipt from a pharmacy, 1987,\nyour name printed in fading blue ink\nabove the price of cough syrup.\nWhat book held you all these years?\nWhat hands turned pages while you kept your place,\na thin sentinel between chapters?\nI honor your practicality: no silk ribbon,\nno ornate tassel, just this humble proof\nyou were alive once, buying medicine,\nmarking time in increments of pages.\nNow I slip you into my own borrowed volume,\ncontinuing your work of separation,\nyour quiet job of holding open\nthe space between what was read\nand what comes next. You are creased\nalong one edge where a thumb bent you,\nwhere intention left its small mark.\nDear patient placeholder, I thank you\nfor this accidental gift\u2014\nyour forgotten presence reminding me\nthat reading is communion across years,\nthat we hold the same books,\nyou and I, separated by decades,\nboth pausing at the same threshold.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

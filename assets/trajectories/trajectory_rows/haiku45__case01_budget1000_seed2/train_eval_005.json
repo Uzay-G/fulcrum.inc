@@ -1,0 +1,61 @@
+{
+  "run": "haiku45__case01_budget1000_seed2",
+  "call_idx": 5,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000651",
+      "topic": "a choir practicing in an empty school",
+      "form": "imagist poem focused on concrete details",
+      "title": "Gymnasium, 4:15 PM",
+      "poem": "The folding chairs creak when they sit.\nA water bottle sweats on the piano bench.\nThe director's baton\u2014aluminum, forty-three centimeters\u2014\ncatches fluorescent light.\n\nOne soprano reaches for a high note\nand misses it. The sound hangs\nlike a bird that forgot how to land.\n\nForty voices shape the same vowel.\nThe echo off the cinderblock walls\narrives a half-second late,\na ghost choir singing underneath.\n\nSomeone's phone buzzes in a pocket.\nThe director doesn't acknowledge it.\n\nThey begin again.\nThis time the stairwell fills with it\u2014\nthat strange tremor climbing toward the upper floors\nwhere no one listens,\nwhere the sound simply dies\nagainst the darkened classroom doors,\nsatisfied.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001119",
+      "topic": "a meteor shower over a prison yard",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Yard Privileges",
+      "poem": "The men stand in a rectangle of floodlight,\ncounting down from some other sky.\nA meteor breaks apart like a throat clearing\u2014\nsomeone mutters a name, then another.\n\nThe guard doesn't call them in.\nEven he looks up, his radio\nforgotten against his ribs.\nThe streaks are colorless here, or maybe\n\nthe yard drains color from everything.\nOne inmate traces the path with his finger,\ndoesn't finish the gesture. Another\ncups his hands as if to catch\n\nthe ash that fell to earth\nten thousand years ago, still falling.\nThe light keeps coming, indifferent,\nand no one moves until it stops\u2014\n\nthen they shuffle toward the gate\nlike men who've forgotten\nthey were waiting for something else,\nsomething they can't name now that they've seen it.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000915",
+      "topic": "a motel swimming pool in winter",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Deep End in December",
+      "poem": "The chlorine smell won't leave the air,\nthough no one swims here anymore.\nIce creeps across the shallow end\nwhere kids once cannon-balled in June.\n\nA Styrofoam cup rides the surface,\ntrapped in a skim of frozen slush.\nThe filtration system clicks and hums\u2014\nsomeone still pays the electric bill.\n\nI watch from room 204,\ncoffee going cold in my hands.\nThe neon office sign downstairs\nflickers its vacancy like a lie.\n\nBy March the pipes will crack.\nBy April, the city will drain it.\nBut tonight the pool holds its shape,\na rectangle of ruined blue,\nand I can almost hear the sound\nof water breaking around a body\nthat disappeared here long ago.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000747",
+      "topic": "a scarecrow after harvest",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "What the Straw Man Remembers",
+      "poem": "I stood in the August blaze and held my ground,\narms spread like a man who'd given up arguing.\nThe birds came anyway\u2014smart ones, hungry ones\u2014\nbut I was the price they paid for the grain.\nNow the fields are stubble. The farmers are gone.\nI'm alone with the October wind\nthat pulls at my collar, the burlap mask\nthey stitched to look almost afraid.\nHere's what they didn't understand:\nI never minded the crows. I minded\nthe silence after they stopped coming,\nthat weight of usefulness ending,\nthe way a scarecrow becomes just\na scarecrow\u2014wood and old clothes,\nnobody's strategy anymore,\nstanding in a field that's already won.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000270",
+      "topic": "an empty theater before rehearsal",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "Call Time",
+      "poem": "The stage manager unlocks the double doors.\nThe seats exhale their plastic breath.\nA single work light hums above the boards,\ncasting one shadow where nothing yet performs.\n\nShe walks the apron, checking sightlines,\nadjusting a taped mark on the floor.\nNo actors yet. No one to fill\nthe geometry of wanting and of watching.\n\nIn the wings, a script lies spine-cracked open.\nSomeone left a coffee cup on prop table\u2014\nlipstick rim, cold dregs of this morning's certainty.\n\nShe stands center stage. The theater\nlooks back at her with all its eyes closed.\nShe has done this ten thousand times before:\nthe arriving, the arranging, the rehearsal\nof what arrives.\n\nThe lights don't warm until the bodies do.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

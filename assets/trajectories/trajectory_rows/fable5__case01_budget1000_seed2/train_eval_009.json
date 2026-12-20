@@ -1,0 +1,116 @@
+{
+  "run": "fable5__case01_budget1000_seed2",
+  "call_idx": 9,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001023",
+      "topic": "a campfire ring filled with rainwater",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "Campfire Ring",
+      "poem": "The scorched stones hold a mirror to the sky,\ncollected rainwater catches falling light.\nA perfect circle where the flames once high\nnow cradles silver, cold and still and bright.\n\nThe charred wood ash sits settled at the base,\na dark sediment nobody swept away.\nThe water ripples as the wind takes place,\ndisturbing what has settled into gray.\n\nA bent beer can lies half-submerged below,\nsurvivor of the night we sat around.\nThe stones still carry marks of heat's hot glow,\nyet now they cool this water we have found.\n\nThe ashes float like islands on the wet,\na campfire's strange and opposite begetting.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000246",
+      "topic": "a child learning the names of clouds",
+      "form": "imagist poem focused on concrete details",
+      "title": "Cumulus Lesson",
+      "poem": "The teacher points her stick at white and says\nThe word that makes the pillow break its ways.\nA girl squints upward, sees the shape go soft,\nA castle melts and drifts a little aloft.\nShe learns that cirrus means the hair-thin curl,\nEach brushstroke silver as her mother's pearl.\nThe stratus creeps along the rooftop line,\nA blanket tucked where sky and building join.\nShe watches how the nimbus darkens gray,\nHow water turns the afternoon to May.\nNow every cloud becomes a named event:\nThe stratocumulus in layered bent,\nThe altocumulus in careful rows,\nEach pattern that the wind arranges, blows.\nShe walks home pointing, calling out each name,\nThe sky no longer something without claim.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000840",
+      "topic": "a burned cookbook in a rented room",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "What Was Left Behind",
+      "poem": "The charred spine splits when I pick it up with care,\nAnd ash falls soft like snow onto the chair.\nThe pages curl like fists, the margins brown,\nSome recipes completely burned right down.\nA note in pen: \"For Sarah, learn to cook\"\u2014\nThe only thing preserved inside this book.\nThe kitchen smelled of smoke for weeks, they said,\nThe tenant left behind this thing half-dead.\nI wonder what she made before the flame,\nIf she was good at it or just the same\nAs everyone who rents a place like this,\nWho tries and fails and often simply miss.\nThe index cards still tucked between the leaves\nShow stains from oil, from what the kitchen grieves.\nI set it on the shelf beside my door,\nThis ruined thing I'll never know before.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000306",
+      "topic": "a museum guard at closing time",
+      "form": "imagist poem focused on concrete details",
+      "title": "Last Round",
+      "poem": "The marble floor holds footprints like old snow.\nA child's handprint smudges glass below.\n\nThe docent's voice still echoes down the hall,\nThough now there's nothing left to hear at all.\n\nHe checks the rope that guards the velvet chair,\nThen notices a bobby pin laid bare.\n\nThe painting's frame reflects the closing light,\nA single gold leaf catches it just right.\n\nHis keys jangle against his heavy thigh\nAs dust motes drift and slowly drift and die.\n\nThe bathroom door swings open to reveal\nWet paper towels crumpled, still not real.\n\nHe locks the Renaissance behind steel doors,\nThen sweeps the scattered programs from the floors.\n\nThe parking lot expands in gathering dusk.\nHis car sits waiting, thick with summer dust.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000143",
+      "topic": "a satellite burning up over the ocean",
+      "form": "meditative poem with a turn near the end",
+      "title": "Reentry",
+      "poem": "The metal capsule splits the upper dark,\na wound of light that widens as it falls.\nBelow, the Atlantic swallows every spark,\nindifferent to the brightness that it calls.\n\nWe watch the cameras catch its final dance,\nthe phosphorescent arc across the screen,\na piece of us in that last, burning glance\u2014\nthe most expensive thing we've ever seen.\n\nFor years it measured winds and cosmic rays,\nsent back its whispers to the listening ground,\nand now it falls through forty thousand ways\nto disappear without a single sound.\n\nBut wait\u2014the ocean doesn't swallow loss.\nEach atom settles, joins the water's turn,\nbecomes the salt, becomes the spray, the moss,\nbecomes the light that makes the sunrise burn.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000531",
+      "topic": "the quiet after fireworks",
+      "form": "imagist poem focused on concrete details",
+      "title": "After the Show",
+      "poem": "The parking lot holds ash like snow that won't melt.\nA child's plastic cup rolls toward the fence.\nThe sky releases one more fading smell,\nsmoke mixing with the cooling grass and fence.\nA couple walks with blankets folded tight,\ntheir sneakers crunching on the gravel path.\nBehind them, someone left a glow-stick bright,\nstill blinking green beside an empty trash.\nThe final ember falls and hits the ground,\na spark that dies to orange, then to black.\nNo one speaks. There's only ambient sound\u2014\ncrickets starting up their rhythm back.\nThe vendor's booth sits empty, flags still flap,\nand one red chair remains upon the grass.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000851",
+      "topic": "a fox crossing a soccer field at dawn",
+      "form": "elegy without overt sentimentality",
+      "title": "Fox at First Light",
+      "poem": "The rust-colored fox crosses the empty field,\nHer paws leave dark prints where the dew congeal.\nThe goalposts stand like monuments to play,\nTheir white nets catching nothing but the gray.\n\nShe moves between the painted lines with care,\nHer breath a small cloud in the cooling air.\nThe field remembers children, noise, and grass\nworn thin\u2014she walks where all of that did pass.\n\nOne ear turns toward the parking lot's far side,\nwhere headlights soon will start their morning ride.\nShe knows this grass will fill with running feet,\nwith whistles, shouts, the rhythm of defeat.\n\nBut now the field belongs to her alone,\nthis borrowed space of chalk dust, grass, and stone.\nShe reaches the far edge and turns her head,\nthen disappears where morning breaks to red.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001144",
+      "topic": "a piano lesson heard through an apartment wall",
+      "form": "prose poem with poetic compression",
+      "title": "Through the Wall",
+      "poem": "The scales arrive in blocks of eight, C major climbing like a child's hand spreading wider on the keys. Next door, a metronome ticks its mechanical patience\u2014sixty beats per minute, steady as a heartbeat through drywall. Her fingers must be small; the jumps between octaves sound tentative, the left hand dragging slightly behind the right. A mistake. The teacher says something inaudible. They start again from measure twelve. This time the passage flows, those same notes now confident, almost liquid. Outside my window, a siren passes. The music continues. Chopin, maybe, or something easier\u2014the kind of piece that sounds simple until your own hands try it and fail. She plays the section five more times, each repetition a small improvement, each mistake a breath before the next attempt. By the end, the passage is almost graceful. The bench scrapes back. Silence. Then applause, faint and genuine, from the other side of the wall.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000107",
+      "topic": "rain on a hospital window",
+      "form": "short lyric poem",
+      "title": "ICU Ward, 3 AM",
+      "poem": "The drops slide down the double pane at night,\nEach one a small lens catching hallway light.\nA woman in the bed counts them as they fall,\nHer morphine drip the only sound at all.\nThe rain pools in the corner of the sill,\nWhere dust has gathered, patient and still.\nOutside, the parking lot reflects the wet,\nA map of places she has not reached yet.\nOne droplet pauses at the glass's edge,\nThen rolls away like water from a ledge.\nShe watches how the storm erases stars,\nHow streetlights blur behind the falling bars.\nThe window fogs where her breath meets the cold,\nA small warm cloud she watches growing old.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001097",
+      "topic": "a language class practicing apologies",
+      "form": "short lyric poem",
+      "title": "Sorry Practice",
+      "poem": "The students sit with verb conjugations spread,\n\"I am sorry\" written out in blue and red.\nMaria stumbles through the rolling r's,\nWhile James repeats the phrase like counting stars.\nThe teacher nods and has them swap their chairs,\nNow practicing apologies in pairs.\nOne student's eyes go wide, then look away\u2014\nThe words feel realer than the textbook page.\nThey're learning how to break through stubborn pride,\nTo let regret come flowing from inside.\nThe clock ticks on; they're getting it just right,\nThese syllables that carry real delight.\nBy class's end they're softer, something's changed,\nThough all they did was conjugate and range\nThrough simple sentences of deep remorse\u2014\nYet somehow found forgiveness in its source.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

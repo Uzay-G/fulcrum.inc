@@ -1,0 +1,116 @@
+{
+  "run": "opus46__case00_budget1000_seed2",
+  "call_idx": 7,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000209",
+      "topic": "migrating birds over a parking lot",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "Flyover",
+      "poem": "First the shadow of a wing across the shopping cart,\nthen the scatter of starlings above the oil-stain archipelago,\nthen the geese in their V, their necks stretched taut as guy-wires,\nthen the smaller birds\u2014warblers, perhaps, or thrushes\u2014\nbeating low through the exhaust shimmer,\nthen the one that clips the light pole,\nthen the silence after,\nthen the ones that keep going,\nthousands more behind them, riding the thermal above the dumpsters,\nthe crushed cans catching their reflections,\nthe asphalt still warm from afternoon,\nthe birds' shadows scissoring across the white lines,\nthe spaces between spaces filling with wings,\nthe air itself becoming corridor, become highway, become only passage,\nnothing stopping them here, nothing to land for,\nthe mall's plate glass a mirror they see through or don't,\nthe parking lot swallowing their cries,\ntheir cries swallowing the parking lot,\nuntil even the machines\u2014the compactors, the car alarms, the sliding doors\u2014\nsound like migration, like leaving, like the only direction left.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000499",
+      "topic": "a notebook left on a bus",
+      "form": "prose poem with poetic compression",
+      "title": "The Blue Notebook",
+      "poem": "A Moleskine, navy cloth, corner bent from sitting in a back pocket through three stops\u2014wet leaves pressed against its cover, the smell of diesel and cinnamon gum rising from the seat's torn vinyl. Inside, a woman's handwriting, fountain pen in sepia ink, lists in the margins: *milk, electricity, tell him no*. A sketch of a kitchen window. A phone number crossed out four times. The last page holds a recipe for bread that never rose, annotations in angry capitals: *LONGER*. Someone finds it in the overhead rack, flips through these intimate economies, these small revolutions of refusal, then leaves it wedged between the seats where the driver will find it tomorrow, spine cracked further, one page torn free and skating across the rubber floor mat. The notebook won't be claimed. It will sit in the lost and found, its secrets cooling, until it's thrown away and becomes landfill, becomes earth, becomes nothing anyone recalls.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000391",
+      "topic": "a radio playing in another apartment",
+      "form": "free verse with crisp line breaks",
+      "title": "Through the Wall",
+      "poem": "The neighbor's radio bleeds jazz at 3 a.m.\u2014\ntrumpet notes like rust flaking from old pipes,\na woman's voice honey-dark and fractured.\n\nI don't know her name, only that she plays\nthe same station, the same hours, the same\nscratched vinyl emotional ache.\n\nSometimes it's a man singing in Spanish,\nsyllables I almost understand, something about\nblood, about staying, about the door that won't close.\n\nMy hand against the drywall feels the bass\nthrumming like a second heart, borrowed,\ninsistent. I could bang back. I could call.\n\nInstead I listen to her listen\u2014\nthe volume climbing, dropping, climbing again,\nas if she's searching for the frequency\n\nwhere loneliness becomes a duet.\nWhen the station fades to static at dawn,\nthe silence is heavier than any song.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000357",
+      "topic": "neon reflected in puddles",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Night Shift Cashier Confesses",
+      "poem": "I've watched the Budweiser sign\u2014that electric ruby\u2014\nbleed into standing water by the Chevron pumps\na thousand nights, maybe more. The puddle\ndoesn't know it's broken glass and neon,\njust swallows the red whole like Kool-Aid,\nlike blood in a pail. I know better.\nI know that pink-and-green Marlboro glow\nis lies reflected, that nothing's ever\nas bright as its double. But here's the thing\nnobody tells you about fluorescent heaven:\nit's more beautiful *because* it's broken,\nbecause the puddle makes it quiver, unmake itself,\nbecome water that's thinking like light.\nLast Tuesday a kid stepped through one\u2014\nerased the whole Bud sign with his Timberland\u2014\nand I swear I heard it scream, that high\nindustrial whine of burning phosphor.\nHe never looked down. Never saw\nhe was walking through gods.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000001",
+      "topic": "a train station after midnight",
+      "form": "free verse with crisp line breaks",
+      "title": "Platform 3, 2:47 AM",
+      "poem": "The fluorescent hum throws its sick green\nacross empty benches. A candy wrapper\nskids sideways in the draft from the tunnel\u2014\nred cellophane catching light like a cardinal's wing.\n\nThe arrivals board clicks: the sound\nof a thousand tiny doors slamming shut,\neach number falling into place with finality.\nNo one reads it anymore.\n\nA man sleeps sitting up, his head tipped back\nagainst the tiled wall, mouth open in the shape\nof a question. His shoes have worn through\nat the heels. A woman's suitcase\u2014\npink hard-shell, sticker from a spa in Sedona\u2014\nstands abandoned by the turnstile,\nwaiting for hands that won't return.\n\nThe rails gleam like mercury, cold\nand indifferent. Above them, the platform stretches\ninto darkness, into the tunnel where metal screams\nat speed, where everything that leaves here\nlearns to disappear completely.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000014",
+      "topic": "a train station after midnight",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "The 2:47 AM Inventory",
+      "poem": "The fluorescent hum of platform C,\nthe scratched Plexiglas shelter where pigeons nest in rafters,\nthe abandoned MetroCard face-down like a spent shell,\nthe couple asleep on the bench\u2014her head on his shoulder, his jaw slack,\nthe vending machine's red light blinking, blinking, blinking,\nthe puddle near track three reflecting nothing but darkness,\nthe crumpled transfer slip, the crushed coffee cup, the single shoe,\nthe woman pacing in circles, phone pressed to her ear, speaking to no one,\nthe electronic board that hasn't changed in forty minutes,\nthe teenager with headphones plugged into silence, leg bouncing,\nthe tile floor's geometric pattern leading nowhere, leading everywhere,\nthe rust blooming on the gate to the maintenance tunnel,\nthe smell of stale pretzels and diesel and something chemical,\nthe clock above the ticket booth showing a time that stopped mattering,\nthe rails themselves, silver and patient, waiting to feel the train's weight again,\nthe pressure building in the chest of every person here,\nthe train's distant whistle finally\u2014finally\u2014tearing through the tunnel's throat.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000737",
+      "topic": "a scarecrow after harvest",
+      "form": "short lyric poem",
+      "title": "Effigy",
+      "poem": "The straw man stands in stubbled dark,\nhis burlap face gone soft as rot,\none button eye\u2014a rusted spark\u2014\nstill fixed on fields he's now forgot.\n\nThe crows have learned he cannot care.\nThey peck the corn silk from his chest,\nnest straw between his wooden ribs.\nHis stuffed hands, stiffened at the wrists,\ncannot swat or shoo or save\nwhat he was stitched to guard.\n\nOctober rain has soaked his seams.\nThe flannel shirt, once red, now brown,\nhangs loose around the pine-pole spine.\nHis hat tips down, a rotting crown.\n\nCome November, someone will haul\nthese broken limbs to rot-pile or\nto burn\u2014that useful ending, slow,\nwhere straw curls gold before it goes.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001027",
+      "topic": "a campfire ring filled with rainwater",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Wet Ring",
+      "poem": "O blackened stones in their ashen circle,\nholding sky-fallen water like a beggar's cup,\neach rock scored by ancient flame,\nnow cradling the rain's cold mirror.\n\nI praise your humble basin, your collected grey,\nthe way sediment swirls when wind breathes\nacross your watery lip\u2014a dull gold leaf\nspinning, spinning until it stills.\n\nMosquito larvae thread the depths.\nA bent beer tab floats there, silver.\nYou ask nothing of the world,\nthis scorched arena of stone and pooled rain,\n\nyet you gather what falls without asking,\nhold it steady in your broken palms.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000170",
+      "topic": "a garden after everyone has moved away",
+      "form": "narrative poem in compact stanzas",
+      "title": "What Remains",
+      "poem": "The tomato stakes lean like abandoned crutches.\nSnapdragons have gone to seed, their pods\npapery and rattling. The fence paint peels\nin strips the color of old teeth.\n\nSomeone left the hose coiled by the shed\u2014\ngreen snake sunburned to gray. The birdbath\ncollects leaves, then algae, then nothing\nbut the memory of water.\n\nBindweed laces through the cucumber trellis.\nSedge softens the brick path. The roses\nhave reverted to something wild: small hips,\nthorns that draw blood without apology.\n\nIn the corner where the children's swing hung,\na single rope end dangles. The grass there\nis burned from rubber, refuses to green.\nEverything else blooms in spite.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000225",
+      "topic": "a cracked teacup on a windowsill",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "What Breaks",
+      "poem": "The teacup sits on the sill where you left it,\na Wedgwood thing with a hairline fracture\nrunning from rim to the blue willow's wing.\nSteam rose from it once, Earl Grey's bergamot\ncurling into the room like smoke from a fight\nneither of us quite started. Now it catches light\u2014\nthat crack\u2014glints like a fissure in porcelain skin.\n\nThe morning blazes through, and the cup\nthrows a shadow shaped like a shard.\nI don't move it. Don't wrap it in tissue\nand tuck it away like a secret.\nInstead I watch how the sun finds that weakness,\nhow it splinters across the wall,\nhow breaking is just another way things become\nmore honest about what they always were:\ndelicate, temporary, \nholding nothing but air.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

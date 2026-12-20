@@ -1,0 +1,270 @@
+{
+  "run": "fable5__case01_budget1000_seed1",
+  "call_idx": 29,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000653",
+      "topic": "a choir practicing in an empty school",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Choir Room at Four O'Clock",
+      "poem": "The soprano section sits on metal chairs\nAnd hums a single note that fills the space.\nThe director taps his baton; no one cares\nThat autumn light slants hard across his face.\nThey are the school's forgotten: clerks' wives, men\nWho drive the buses, one retired nurse.\nThey mouth the Latin words again, again,\nAnd somewhere in the repetition, thirst\nFor something other than their weekday lives\nBecomes a chord that makes the rafters shake.\nThe alto whispers that her husband thrives\nOn silence; singing is her one mistake.\nBut when they hit the final note, she knows\nThat something living here refuses those.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000159",
+      "topic": "two strangers sharing an umbrella",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The Downtown Platform",
+      "poem": "Two strangers stood beneath the station's clock\nWhile rain came down in sheets of hammered tin.\nHe held his black umbrella\u2014it was stock,\nThe kind you buy at pharmacies for gin.\n\nShe waited, soaked, her shopping bag grown dark,\nThe groceries beginning their collapse.\nHe shifted left to let her share the arc\nOf nylon stretched between their overlapped\n\nAnd separate worlds. The rain fell harder still.\nHer shoulder touched his jacket\u2014damp and warm.\nThey did not speak. They stood there by his will\nTo make the moment less a form of storm.\n\nThe train arrived. They stepped inside, apart.\nHe folded up his umbrella, cold and smart.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000455",
+      "topic": "a clock that stopped during a storm",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Storm Clock",
+      "poem": "The brass-cased clock above the pantry shelf\nHad kept its steady tick for thirty years\u2014\nA wedding gift that measured out herself,\nThe rise of bread, the children's missed frontiers.\n\nThat August when the lightning split the oak,\nThe power failed at half past three o'clock.\nThe surge came through the wires like a stroke;\nThe mainspring froze inside its metal lock.\n\nShe found it stopped and felt no urge to fix it.\nThe dial face held three and thirty still\u2014\nA moment quarantined, a way to visit\nThe instant when the storm bent to her will.\n\nThe house grew loud with crickets, clocks, and rain.\nShe left the broken one to mark the pain.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000305",
+      "topic": "a museum guard at closing time",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Last Round",
+      "poem": "The guard in uniform, graying at the jaw,\nWalks past the Dutch still lifes at half past four.\nHe checks each clasp and lock without a flaw,\nThen dims the spots above the Flemish door.\nThe marble floors reflect his leather shoes,\nWhich click and echo down the empty hall.\nHe knows by heart which paintings people choose\u2014\nThe Vermeer draws them; fewer see them all.\nHe props the exit gate against the frame,\nAnd in the courtyard, autumn leaves have blown\nAcross the bronze plaques bearing artist names.\nHe locks the main door, pockets up the stone.\nThe building settles into evening calm.\nHe walks to where his car waits, keys in palm.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_001172",
+      "topic": "a weather vane turning before a storm",
+      "form": "short lyric poem",
+      "title": "The Vane",
+      "poem": "The rooster's copper eye swings to the west\nwhere bruises darken in the rolling cloud.\nThe pin that holds him creaks against his chest,\nand what was south now faces up, unbowed.\n\nThe farmer sees it from his porch and knows\nthe barometer will fall by dusk or dawn.\nHe's watched this weathercock through fifty snows,\nthrough droughts that bleached the fields of every lawn.\n\nThe bird turns slow, then faster, then in jerks,\nas if some invisible hand were forcing round\nthat gilded tail\u2014and in the metal works\na groan, a shriek, a half-familiar sound.\n\nHe thinks of his own mother, how she'd shift\nin bed before the thunderstorms would break.\nThe vane spins harder, caught in that last drift\u2014\nand still he stands and watches for his sake.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001052",
+      "topic": "a moth trapped inside a lampshade",
+      "form": "short lyric poem",
+      "title": "The Moth at the Pleated Rim",
+      "poem": "A brown moth batters the inside curve\nOf linen pleated fine and cream,\nWhere heat from the bulb makes the air blur\nAnd dust motes rise like a waking dream.\nIt climbs the seam with its small dark feet,\nThen drops, then climbs, then drops once more,\nThe same three inches\u2014a small defeat\nRepeated against the fabric's store.\nOutside, the window holds the night\nAnd other moths that know the way.\nThis one has spent an hour in flight\nInside this yellow, burning day.\nAt last it rests upon the rim,\nWings folded, antennae still and straight\u2014\nNot dead, but conquered, growing dim,\nContent to wait, content to wait.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000407",
+      "topic": "the moon over a laundromat",
+      "form": "short lyric poem",
+      "title": "Night Shift at Spin City",
+      "poem": "The moon hung over Spin City's plate glass,\na coin someone had dropped and left to pass.\nInside, the fluorescent tubes hummed their song\nwhile Mrs. Chen folded whites the whole night long.\nHer daughter's soccer uniforms came out\nstill damp, still smelling faintly sharp and stout.\nThe dryers tumbled, quarters in the slot,\neach one a small machine to cure what's not.\nShe pressed her palms against the glass to see\nthe moon, which looked as tired out as she.\nA stain on Danny's jersey wouldn't fade\u2014\nthree games, three weeks, one hundred times she'd swayed\nwith oxyclean and heat. But there it stayed.\nShe turned back to the basket, unprepared.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000551",
+      "topic": "a map with one town circled",
+      "form": "elegy without overt sentimentality",
+      "title": "The Circled Town",
+      "poem": "My father's map lay open on his desk,\nThe paper creased and faded into beige,\nOne town ringed round in blue ballpoint ink\u2014\nThe place he never quite returned to speak\nAbout, though Mother asked him once or twice.\nI traced the circle with my index finger,\nThe ink had soaked straight through the paper's back.\nThe town sat inland, nowhere near the coast,\nA dot among a thousand other dots,\nBut marked as if it were Jerusalem.\nI folded up the map and drove there once,\nFound gas stations and a Methodist church,\nA diner, forty houses, nothing more.\nThe circle had not made it any holy.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_001175",
+      "topic": "a weather vane turning before a storm",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Arrow Spins",
+      "poem": "The weather vane that crowned the Hendersons' barn\nHad pointed west for thirty-seven years,\nA copper arrow, green with verdigris and worn,\nTill Tuesday when the pressure dropped and shears\n\nOf wind came up from nowhere, turned it round\nTo face the east, the direction of the black\nAnd towering cloud that made no single sound\nBut swallowed up the sky and brought the dark\n\nAnd all the birds fell silent in the oaks.\nOld Tom came out to watch it spin and spin,\nThat arrow blurring faster than the strokes\nOf any hand he'd ever worked within.\n\nHe thought of how his daughter left for Maine,\nHow nothing ever points the way back home,\nThen went inside and locked against the rain.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000914",
+      "topic": "a motel swimming pool in winter",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "The Drained Pool at the Starlight Motor Lodge",
+      "poem": "The deep end holds a shopping cart, one wheel\nPointing skyward like a prayer no one feels.\nA child's inflatable dolphin, cracked and gray,\nRests in the shallow end where no one plays.\nThe filter house door hangs by one rusted hinge;\nInside, a hornet's nest, a worker's cringe.\nDead leaves compose a mulch across the floor,\nOctober's gift the manager ignores.\nThe tiles are stained with algae, black as mold,\nEach crack a small resentment growing old.\nA deck chair, turquoise vinyl, split and bare,\nLeans toward the water that is not there.\nThe sign still reads \"Heated\u2014Olympic Size\"\nIn faded letters under winter skies.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000861",
+      "topic": "a passport photo booth in a train station",
+      "form": "imagist poem focused on concrete details",
+      "title": "The Booth at Track Seven",
+      "poem": "The fluorescent hum, the metal stool screwed down,\nA chin rest cold as nickels in your crown.\nThe curtain snaps\u2014a sound like someone's breath\u2014\nAnd in the mirror hangs a kind of death.\n\nFour flashes, white as bone, and then you're gone.\nThe prints slide out; you study what you've drawn:\nA stranger's eyes, the same ones you possess,\nHair flattened by the light into duress.\n\nYou hold the strip, still warm, between your hands.\nThe ticket agent calls from distant stands.\nTomorrow you will cross a border line\nAnd carry this small proof that you are mine\u2014\n\nNo, that you are yourself, unnamed, unclear,\nA ghost the government will recognize here.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000160",
+      "topic": "two strangers sharing an umbrella",
+      "form": "fragmentary modern lyric",
+      "title": "The Umbrella on Fifth Street",
+      "poem": "The rain came down in sheets of hammered steel,\nAnd neither of us moved to find the door.\nA woman held her purse up like a shield;\nI stood with both my hands held to my core.\n\nShe wore a yellow raincoat, worn at cuff,\nAnd when she raised an old black umbrella high,\nWe stood there in that moment, cold and tough,\nTwo strangers underneath a darkened sky.\n\nThe fabric sagged; one rib was bent and wrong.\nThe water dripped along its crooked seam.\nWe walked three blocks together, not for long,\nBut long enough to break me from my dream.\n\nAt Lexington she turned without a word.\nI watched the yellow coat dissolve in gray.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000711",
+      "topic": "a vending machine glowing in a motel hallway",
+      "form": "imagist poem focused on concrete details",
+      "title": "The Machine at Two A.M.",
+      "poem": "The vending machine hums in the motel hall,\nIts face a bright wound in the plaster wall.\nBehind the glass: six rows of candy bars,\nEach wrapper catching fluorescent stars.\nA man in 114 stands in his socks,\nInserting quarters in the metal box.\nThe spiral turns and drops a Snickers down\u2014\nHe watches it fall past his reflection's frown.\nThe bag sits there. He does not take it yet.\nInstead he reads the calories, his debt\nTo nothing but the morning and the wife\nStill sleeping, unaware of half his life.\nHe presses his palm flat against the glass.\nThe humming fills the hallway as he passes.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000658",
+      "topic": "a choir practicing in an empty school",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to My Former Director",
+      "poem": "Dear Mr. Chen, we gathered in the gym last Tuesday night\u2014\nThe same fluorescent panels casting down their sterile light.\nWe stood in rows without you, thirty voices cracked and thin,\nAnd someone had to tell us where the alto part begin.\nThe bleachers held their silence. Mrs. Patterson brought tea.\nWe labored through the Lauridsen you always chose for me.\nMy mouth formed all the vowels that you taught us years ago,\nBut something in the resonance refused to rise and flow.\nWe held the fermatas longer than the score would ever ask,\nAs if a stretched-out moment were a necessary task.\nThe echo off the cinderblock was flatter than before,\nAnd when we finished, no one clapped\u2014we simply left the floor.\nThe lights clicked off at nine. I locked the music in the cage.\nThe gym became a gym again. You've turned another page.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_001126",
+      "topic": "a tailor's chalk mark on dark wool",
+      "form": "free verse with crisp line breaks",
+      "title": "The Tailor's Line",
+      "poem": "A white mark on charcoal wool, precise,\nA thin ghost running down the darker seam.\nThe tailor's thumb has held the chalk just right,\nAnd left a line that glows against the weave.\n\nTomorrow it will vanish into steam,\nThe iron's heat will erase what was laid.\nBut now it marks the boundary between\nWhat is and what the customer has paid.\n\nThe tailor squints and runs her finger down,\nConfirming that the measure holds its place.\nForty years she's made this mark and worn\nThe chalk dust pale across her weathered face.\n\nShe folds the suit and sets it on the shelf.\nThe white line fades. The man becomes himself.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 16,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_001042",
+      "topic": "a crane lifting glass above the city",
+      "form": "ode to an ordinary object",
+      "title": "The Crane at Meridian",
+      "poem": "The cable groans and lets the panel rise,\nA sheet of glass that mirrors back the skies.\nBelow, a man in yellow grips the line,\nHis gloved hand steady on the bright design.\nThe pane swings north, then settles on its track\u2014\nAnother floor completed, nothing lacking.\nThree hundred pounds of silence, edge to edge,\nReflects the clouds and holds the city's ledge.\nAt dusk the crane will rest, its work complete,\nBut glass will keep the light where workers meet.\nTomorrow morning, someone in that tower\nWill stand before the view and know the power\nOf this plain lift, this ordinary grace:\nA sheet of clarity in a crowded place.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 17,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000912",
+      "topic": "a motel swimming pool in winter",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Manager at the Draining",
+      "poem": "I've let the water out three weeks ago.\nThe tiles show through like ribs of something dead.\nA Bud Light can sits where the deep end's bed\nOnce held a child who'd never learn to go\n\nBack home\u2014his mother paid in cash, no check.\nThe filter's seized. The pump's begun to rust.\nI scraped the algae off in August's dust.\nNovember came. I didn't give a heck.\n\nThe drain plug broke. I left it as it was.\nNow ice forms on the shallow end at night,\nA skin of nothing, catching weak first light,\nAnd no one comes to ask me why, because\n\nThey've all checked out. The office holds two keys.\nI turn the sign around. The cold will keep.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 18,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000069",
+      "topic": "a lighthouse during a power outage",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The Keeper's Dark",
+      "poem": "The lighthouse stood without its eye of flame,\nIts circuit board gone dark, its bulb gone cold.\nThe keeper climbed the iron stairs the same\u2014\nTwo hundred steps, a ritual grown old.\n\nAt the top, his flashlight made a thin\nAnd useless beam across the dark of sea.\nFor forty years his hand had turned the spin\nThat warned the ships, and now the ships ran free.\n\nHe thought of tankers, fishing boats, the small\nCommuter ferries cutting through the night,\nEach captain reading stars or radar call,\nNo longer trusting in his tower's light.\n\nThe beam from his flashlight died against the glass.\nHe stood there watching, as the hours passed.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 19,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000378",
+      "topic": "bees inside a ruined chapel",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Hive in the Nave",
+      "poem": "The bees have built their city in the gap\nWhere the stone vault collapsed in '87,\nTheir hexagons of wax a tighter map\nThan any mason's plan could ever leaven.\nThe afternoon light enters through the break\nAnd falls in bars across the altar's face,\nWhile ten thousand insects rise and slake\nTheir thirst on pollen dust in sacred space.\nA woman stands before the ruined cross\u2014\nShe came to pray but finds instead this hum,\nThis golden industry, this blessed loss\nOf silence where the choir used to come.\nShe does not leave. The bees ignore her there.\nShe breathes their breath. She stays. She says a prayer.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 20,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000540",
+      "topic": "the quiet after fireworks",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Quiet After",
+      "poem": "The rockets fell to ash on Maple Street,\nAnd sulfur hung above the summer heat.\nThe Hendersons packed up their folding chairs,\nTheir cooler, blanket\u2014no one spoke their prayers.\nA bottle cap rolled slowly down the walk,\nWhile fathers stood in clusters, done with talk.\nThe dog next door, who'd trembled at the noise,\nNow sniffed the grass where lay spent paper toys.\nOne child still held a sparkler's smoking wire,\nHer mother's hand reached out to quench the fire.\nThe sky had turned from carnival to black,\nThe stars themselves were taking their way back.\nA car door closed. An engine turned. And then\nThe street was just a street the world again.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 21,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000864",
+      "topic": "a passport photo booth in a train station",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Booth 7, Platform 3",
+      "poem": "The fluorescent panel hums above your head.\nYou sit on the metal stool, spine curved and dread\npooling in your shoulders as the voice commands:\nRemove your glasses. Flatten both your hands.\nThe camera's eye, a black lens, counts you down\u2014\nthree seconds left to shed your traveling frown,\nto paste the neutral mask that borders want,\nthe face you'll wear through every foreign haunt.\nThe shutter clicks. Behind the plastic screen\nfour identical versions of what you've been\nemerge in strips, still damp, still slightly warm.\nYou study them like some required form\nof proof that you exist, that you are real\u2014\nthough which one's you? You cannot really feel\nthe difference anymore. You take them all\nand leave the booth. Outside, trains rise and fall.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 22,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000370",
+      "topic": "a mountain road blocked by fog",
+      "form": "fragmentary modern lyric",
+      "title": "The Road at Altitude",
+      "poem": "The asphalt disappears in white. A truck\nstops thirty feet ahead\u2014its taillights stuck\nlike embers in a cloud. The driver waits.\nHis thermos steams. The fog at him frustrates\n\nthe windshield wipers' rhythm, small and dumb.\nA sparrow lands upon his hood, then comes\nthe silence of ten vehicles that crawl\nat five miles per hour through this wall\n\nof nothing. Three hours north, his daughter waits\nfor him in Reno. He accelerates\none foot into the murk, then stops. The road\nis all assumption now\u2014no fixed abode\n\nof certainty. He finds the brake and rests.\nSome mornings bring us less than we request.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 23,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000661",
+      "topic": "a city bus crossing a bridge at sunrise",
+      "form": "free verse with crisp line breaks",
+      "title": "The 6:47 to Market",
+      "poem": "The diesel engine turns the bridge to song,\nAnd Mrs. Chen grips the cold metal pole\u2014\nHer shopping bag of bok choy, ginger, salt\u2014\nWhile light breaks gold across the water's roll.\nThe driver's hands are steady on the wheel,\nThirty years of mornings, rust and chrome,\nThe same exact route since his daughter's birth,\nAnd now she's grown and living far from home.\nA teenager sleeps against the window's glass,\nHis uniform pressed sharp for the first shift,\nThe city waking underneath them all,\nAnd something in the engine's strain and lift\nReminds him that he's one of millions, small,\nYet held by rails and ritual and call.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 24,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000048",
+      "topic": "the first snow in a noisy city",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "First Snow on Madison",
+      "poem": "The jackhammer stops. A man in an orange vest\nLooks up at flakes dissolving on his chest.\nThe crosswalk signal's chirp grows thin and far\u2014\nA siren's wail becomes a muted star.\nThe scaffolding, that skeleton of steel,\nSoftens. The snow makes nothing seem quite real.\nA woman at the corner, phone in hand,\nForgets to move; the flakes collect and land\nUpon her coat, her hair, her upturned face.\nThe city, for a moment, finds a grace\nIt never knew it wanted, white and slow.\nA taxi idles. No one has to go.\nThe noise returns\u2014a horn, a shout, a bell\u2014\nBut something in the ordinary fell.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

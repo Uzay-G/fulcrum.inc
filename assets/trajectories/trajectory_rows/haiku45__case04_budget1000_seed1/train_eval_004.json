@@ -1,0 +1,171 @@
+{
+  "run": "haiku45__case04_budget1000_seed1",
+  "call_idx": 4,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000275",
+      "topic": "a river under an abandoned bridge",
+      "form": "narrative poem in compact stanzas",
+      "title": "What Remains",
+      "poem": "The bridge holds nothing now but rust\nand the names of boys who jumped.\nBelow, the river refuses ceremony\u2014\nit simply moves, brown with silt,\ncarrying what it always carries:\na shopping cart, a child's shoe,\nthe weight of upstream rain.\n\nOnce this span meant something.\nThe boards remember footsteps,\nthe iron remembers purpose.\nNow pigeons nest in its joints.\nThe river doesn't mourn the bridge's decline.\nIt doesn't notice the graffiti,\nthe missing planks, the cable frayed to threads.\n\nI stood there yesterday watching water\nfold over a stone, fold again,\nand understood: the river has no memory.\nIt cannot be disappointed.\nIt simply continues, indifferent,\nwhile above it, time accumulates like rust,\nand we are all just learning how to let go.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000900",
+      "topic": "a beekeeper removing a hive from a church wall",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Keeper",
+      "poem": "He came at dawn with smoke and veil,\nthe reverend wringing his hands like rope.\nTwenty thousand in the sanctuary wall,\nhumming through the hymnal slots.\n\nThe suit went on\u2014white canvas,\ncareful as a priest himself dressing.\nHe pumped the bellows slow,\nsmoke curling into the gap where plaster\nhad finally surrendered.\n\nThey poured out angry, confused,\na thousand gold bodies in the light.\nHe didn't flinch. Just stood there\nwatching them spiral back,\nwatching them learn the shape of leaving.\n\nThe queen came last, fat and patient,\ncrawling onto his gloved finger\nlike she'd always known this would happen.\nLike the church was only ever borrowed.\n\nHe sealed the box. The humming stopped.\nIn the sudden quiet, he could hear\nthe reverend's breathing, his own,\nand underneath it all, the wings\nof something smaller than prayer\nfinding their way home.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000369",
+      "topic": "a mountain road blocked by fog",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Switchback",
+      "poem": "The road ahead dissolves to nothing\u2014\nnot darkness, but a presence,\nthick as wool pressed against the windshield.\nI've driven this route a hundred times.\nI know each curve, the mile marker where the guardrail rusts,\nthe place where stones still tumble from the August heat.\n\nBut fog unmakes a map. The mountain\nis no longer there, though I feel it\u2014\nweight of stone, the patient cold.\nMy headlights don't illuminate so much as vanish,\ntwo small flames swallowed whole.\n\nA truck passes going down, red taillights\nbleeding into mist like watercolor left in rain.\nI should turn back. Instead I ease forward,\nhands steady on the wheel,\nand something in me settles\u2014\n\nthis not-knowing, this moving anyway,\nthis faith that what I cannot see\nstill holds the road beneath me,\nstill knows the way home\neven when I've forgotten it myself.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000228",
+      "topic": "the smell of oranges in winter",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "Merciful",
+      "poem": "The orange sits in my palm like a small sun,\nits skin dimpled where my thumbnail breaks it.\nWinter has made the smell almost violent\u2014\nsharp, insistent, a thing that fills the room\nbefore I've even finished peeling.\nMy mother used to do this in December,\nher fingers stained gold, the newspaper spread\nto catch the bright debris. I was small enough\nto believe the world needed this\u2014\nher hands, the fruit, the particular geometry\nof segments laid bare. Now the kitchen is mine\nand empty. I peel slowly, deliberately,\nwatching the white pith collect on the counter,\nand understand for the first time\nthat she was teaching me how to live:\nthat you take what is bitter-bright and hold it\nuntil your hands burn with the proof\nthat something, once, was whole.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000856",
+      "topic": "a passport photo booth in a train station",
+      "form": "free verse with crisp line breaks",
+      "title": "Four Minutes",
+      "poem": "The curtain closes on your face.\nFluorescent light, unforgiving.\nYou are told not to smile\u2014\nthis is how the world will know you,\nthis is how borders will believe you exist.\n\nThe camera clicks.\nYou don't hear it.\nWhat you hear is your own breathing,\nthe shuffle of the woman behind you\nchecking her watch, and beyond that,\nthe announcement of a train leaving\nfor somewhere you're not going.\n\nThe prints drop into the slot\nstill warm, still wet with chemistry.\nSix versions of yourself\nyou've never seen before.\nThe left side of your face\nslightly larger than the right.\nA shadow under your eye\nthat wasn't there yesterday.\n\nYou hold them by the edges.\nIn three months, one will be laminated\ninto a book that says who you are allowed to be.\nThe others you'll keep in a drawer\nwhere they'll yellow at the edges,\nimpossible to use, impossible to throw away\u2014\n\nevidence of a person\nthe light decided to make that day,\nin that booth,\nwhen you stood still enough\nto be captured.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_001153",
+      "topic": "a piano lesson heard through an apartment wall",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the Woman in 4B",
+      "poem": "Dear stranger, I'm writing because your daughter\nplayed the same measure seventeen times today\u2014\nChopin, I think, that part where the left hand\nstumbles like someone learning to walk downstairs.\nThe wall between us is thin as belief.\nI heard you say *again*, not unkind,\njust factual as a metronome. She started over.\nThis time her fingers found it\u2014that small\narchitecture of sound where frustration becomes\nsomething closer to grace. Then silence.\nI waited for applause or dismissal, but you said\n*that's better*, and I understood you were writing\na different kind of letter too, one without words,\nteaching her that repetition isn't punishment,\nthat some things require the body to remember\nwhat the mind keeps forgetting. Now I sit\nin my dark room, your wall my only window,\nand I'm ashamed of how little I practice anything\u2014\nhow I let things go after the first real difficulty.\nYour daughter played it again. Perfect.\nI wanted to knock and tell you both: I heard.\nSomeone heard.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000135",
+      "topic": "a farmer listening to distant thunder",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "What the Barometer Says",
+      "poem": "The storm's still thirty miles out,\nbut I can feel it in my knees,\nthat pressure dropping like a stone\nthrough coffee, through the morning news.\n\nMy father used to read the sky\u2014\nthose bruises spreading purple-black.\nI read the numbers on a screen,\nthe radar spinning its red spiral.\n\nThe corn's tall enough now\nthat I can't see the road from here,\njust stalks and sky and this old wanting\nto know what's coming, when.\n\nThunder rolls across the county,\na sound like something being dragged.\nMy daughter texts: are you inside?\nBut I'm still standing in the yard,\n\nbarefoot in the dust, feeling\nthat electricity before the rain,\nthat moment when you're almost\ncertain what will happen next\u2014\n\nand then it turns.\nThe wind comes from the wrong direction.\nThe clouds split open miles away.\nI go back in, to wait it out.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000329",
+      "topic": "a shipwreck visible at low tide",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What the Tide Leaves",
+      "poem": "The wooden ribs still curved like a held breath.\nThe nails, rust-bright and weeping.\nThe barnacles thick as a second skin, clicking in the salt air.\nA boot\u2014just the one\u2014upright in the sand, the leather split and honest.\nRope coiled like intestines, still fastened to something that's forgotten how to float.\nThe porthole dark and open-mouthed.\nGlass shards that caught the sun and threw it back without mercy.\nA doll's head, one eye intact, staring at the sky it never asked to know.\nThe bilge pump handle still cocked, as if the work wasn't finished, as if someone's hands will return.\nLetters swollen into unreadable pulp, addresses bloomed into nothing.\nThe keel exposed like a secret, like a creature turning its soft underside to the light.\nAll of it patient. All of it waiting for the water to remember what it owns.\nAnd you standing there on the wet sand, your shadow longer than you are, thinking about what survives and what's meant to sink, wondering which one you are.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000297",
+      "topic": "a small fire kept alive through the night",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Watcher",
+      "poem": "You think it's about keeping warm. It isn't.\nIt's about the contract\u2014me and this coal,\nthis stubborn eye that won't close.\nThree a.m. and the house breathes around me,\nthe dog's ribs rising like bellows in the corner.\n\nI feed it a stick. It takes.\nI take nothing back but this:\nthe exact temperature of my own vigilance,\nthe knowledge that I choose not to sleep\nthe way a man chooses not to forget.\n\nThe embers collapse into themselves\u2014\norange becoming red becoming something\nwithout a name. I know this geography,\nhave walked it a hundred nights.\nOne wrong breath and the whole thing dies.\n\nBut it doesn't. Stubborn as I am.\nAnd I'm not thinking of my daughter anymore,\nnot the hospital, not the tests,\njust this: the way fire looks like it's dying\nand then\u2014look\u2014it holds.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000398",
+      "topic": "a radio playing in another apartment",
+      "form": "meditative poem with a turn near the end",
+      "title": "Through the Wall",
+      "poem": "The saxophone bleeds through plaster and wire,\na stranger's midnight companion,\nthe same station I quit listening to years ago.\nI recognize the song\u2014something about losing\nwhat you never held\u2014and for a moment\nI'm in that old apartment, twenty-three,\ncertain the world would answer\nif I just played it loud enough.\n\nNow the music arrives like mail\naddressed to someone else.\nI could turn up my own noise,\nclose the window, pretend\nthe building is empty.\n\nInstead I sit in the dark\nlistening to his listening,\nthis person whose name I'll never know,\nwhose grief or joy or simple insomnia\nreaches me as trumpet, as longing,\nas proof that someone else is awake\nin the architecture of these separate lives,\n\nand I think: this is what connection is\u2014\nnot being known, but knowing\nyou are not alone in the not knowing,\nthe radio playing for no one\nand everyone at once,\nthe wall between us so thin\nit's almost not there.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000969",
+      "topic": "a supermarket aisle during a blackout",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The Dark Aisle",
+      "poem": "The fluorescents died mid-hum,\nand we stood like animals who've heard\nthe snap of a branch. Milk sweated\nin its plastic jug. A woman's hand\nfound the shelf, found a box of cereal,\nput it back\u2014not the same\nas before. The darkness wasn't complete;\na faint glow leaked from the pharmacy,\nenough to see we were strangers\nsuddenly intimate, all reaching\nfor what we couldn't quite name.\nA child whispered something about stars.\nNo one corrected her. We listened\nto the hum stop entirely, to the sound\nof our own breath, to a can\nrolling somewhere toward the back,\nfinding its own ending.\nWhen the lights came on an hour later,\nwe scattered without looking back,\ncarrying our small purchases like apologies,\nlike evidence of a world\nwe'd almost remembered.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000017",
+      "topic": "a childhood kitchen remembered years later",
+      "form": "short lyric poem",
+      "title": "The Linoleum Argument",
+      "poem": "The table wore its pattern thin\nwhere my mother's elbows lived\u2014\ntwo pale ovals pressed\ninto yellow flowers that were never flowers,\njust the idea of them.\n\nI can still see her hands\nmoving through steam,\nthe way she'd wipe her palms\non the dish towel like she was\nerasing something.\n\nYears later, I noticed\nmy own elbows darken a countertop.\nThe steam rises the same way.\nThe flowers fade the same.\n\nBut the silence is different now.\nHeavier. Without her breathing\non the other side of it,\nit's just the sound of me\nwearing down the world\nalone.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000560",
+      "topic": "snow melting from a statue",
+      "form": "narrative poem in compact stanzas",
+      "title": "Thaw",
+      "poem": "The marble general's face emerges\nfirst\u2014cheekbone, then the granite set\nof jaw. Water runs in rivulets\ndown his neck, pooling at the base\nwhere pigeons have left their white\nsouvenirs for months.\n\nI watch the snow slip from his shoulders,\nsee the hand that pointed west\ngrow clear again, each finger\ndistinct, purposeful. A child\nthrows a stick at the drift still clinging\nto his boot.\n\nBy afternoon, he stands exposed\u2014\nnot noble now, just tired.\nThe pedestal's inscription reads\nnames I've never heard.\nThe snow pools at his feet\nand I notice for the first time\n\nthat water runs downhill,\nthat nothing stays arranged\nthe way we leave it,\nthat even stone must wait\nfor spring to show it clearly\nwhat was always underneath.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000718",
+      "topic": "a vending machine glowing in a motel hallway",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter from Room 247",
+      "poem": "Dear\u2014\n\nI found myself at 3 a.m. studying the machine's fluorescent face,\nhow it casts its sickly light on burgundy carpet worn to gray.\nA man ahead of me fed it bills that curled back out like tongues refusing.\nHe kicked it once. Nothing changed.\n\nI wanted to tell you how the Doritos bag hung there,\nsuspended behind glass like something taxidermied,\nhow I could see the dust on the coil that wouldn't turn.\nThe way the machine hummed\u2014not the hum of working,\nbut the hum of always wanting to work.\n\nI bought nothing. Just stood there watching my own reflection\nflicker against the bright rows of salt and sugar,\ntrying to remember if you ever believed\nI would amount to anything more than this\u2014\na person in a hallway at the worst hour,\nhungry for something that won't descend.\n\nThe light will be on when you never arrive.\nThe machine will still be hungry.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001150",
+      "topic": "a piano lesson heard through an apartment wall",
+      "form": "fragmentary modern lyric",
+      "title": "Through the Wall",
+      "poem": "The same measures. Again.\nHer fingers stumble at the bridge\u2014\nthat crossing place where the piece\ndemands something she doesn't have yet.\n\nI know the exact moment\nbecause the silence after is different.\nNot rest. Holding of breath.\n\nThen the metronome clicks. Begins again.\nC major. Simple as a child's name.\n\nMy coffee cools on the sill.\nI should work. Instead I listen\nto her rebuild what just collapsed,\nnote by note, like someone\nlearning to walk after forgetting\nthey ever could.\n\nThe wall between us is thin plaster.\nI could knock. I never do.\n\nShe plays it through cleanly this time\u2014\nno hesitation, just music passing through wood and air\ninto my small room where I sit\nstunned by something I can't name.\n\nThe metronome stops.\nHer footsteps cross the floor above.\n\nI realize I've been holding my breath too.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

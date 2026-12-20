@@ -1,0 +1,116 @@
+{
+  "run": "opus46__case04_budget1000_seed1",
+  "call_idx": 3,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000953",
+      "topic": "a piano left in an abandoned house",
+      "form": "meditative poem with a turn near the end",
+      "title": "What the Keys Remember",
+      "poem": "The piano's black lacquer has gone dull as old teeth.\nDust settles in the wells between ivory and ebony\u2014\na geography of negligence, each grain a year\nthe lid stayed closed. The bench sits empty,\nits horsehair stuffing visible through a split seam,\nas if the instrument itself is slowly coming undone,\nreturning to its separate woods and wires.\n\nI press middle C. The hammer still rises, strikes,\nfalls back with a whisper. The sound travels\nthrough rooms where curtains hang like shed skin,\nwhere light comes only as thin vertical lines\nthrough warped blinds. One note, then another,\nmy finger finding the octave above, below\u2014\nthe piano answering as if it had been waiting\nall these years for permission to speak.\n\nBut here is what stops me: the music\ndoesn't wake the house. It only deepens\nthe silence, the way a single stone\nthrown into still water makes you finally see\nhow deep the well goes. The piano knows this.\nIt has always known this\u2014that some things\nwere made to sing for no one, which is their only honesty.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000429",
+      "topic": "a field where a house used to stand",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Foundation",
+      "poem": "The cellar stones still grip the earth,\ntheir mortar gone to dust and fern.\nWhere the kitchen's warmth once held,\nnow milkweed bends, its silk expelled.\n\nThe fieldstone chimney's toppled spine\nmarks where the hearth-fire used to shine.\nRust blooms where nails once held the frame\u2014\nsmall flowers claiming back their name.\n\nIn July, the timothy grows tall\nand hides the concrete, hides it all.\nBut August brings the mowers' sound,\nand briefly shows the scarred ground:\n\nthe blackened boards that won't decay,\nthe broken glass that turned to gray,\nthe brick dust settling like snow\nwhere nothing's meant to live or grow.\n\nYet still the swallows nest up high\nin what remains\u2014a piece of sky.\nThe field forgets the house was here,\nyear after year, year after year.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000905",
+      "topic": "a motel swimming pool in winter",
+      "form": "narrative poem in compact stanzas",
+      "title": "Closed Season",
+      "poem": "The pool's a rectangle of nothing\u2014\nplastic sheeting pulled taut,\na gray skin stretched over chlorine-blue.\n\nBehind the office, the manager\ncounts the weeks until spring,\ncigarette smoke curling toward a water-stained ceiling.\n\nIn room 14, someone's left a towel\ndraped over the rusted chair.\nIt's been there since October.\n\nThe diving board's white paint peeling,\neach flake a small surrender.\nBeneath the cover, leaves have gathered\u2014\nbrown confetti no one swept away.\n\nAt dusk, the neon flickers: VACANCY.\nA semi parks in the lot.\nThe driver doesn't ask about the pool.\n\nHe never does.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000060",
+      "topic": "the first snow in a noisy city",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "First Snow on Fifth",
+      "poem": "The jackhammer stops. The city\nholds its breath like a drunk\nfinally sober. White falls\non the hot dog cart, the pretzel guy's\nchapped hands, the DON'T WALK sign\nthat nobody ever listened to anyway.\n\nA kid catches one on her tongue\u2014\nher mother pulls her close, suspicious\nof anything free. The pigeons scatter,\ntheir gray wings confused\nby the quiet. Someone honks.\nSomeone always honks.\n\nBut listen: under the siren's wail,\nunder the subway's metal screech,\nsomething like silence\nsettles on the fire escapes,\nthe steam vents, the aluminum awnings.\nThe snow doesn't ask permission.\n\nIt just covers the spit and the grime,\nthe cigarette butts and the broken glass,\nthe whole glittering trash heap\nsoft for a moment,\nclean as a fresh sheet before\nthe world wrinkles it again.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000755",
+      "topic": "a tailor measuring a wedding suit",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Pinning",
+      "poem": "His fingers move like water, cool and sure\u2014\nchalk dust blooming on navy cloth,\nthe tape pulled taut across your shoulder blade\nwhere anxiety has knotted muscle hard.\n\n\"Breathe,\" he says, not looking up,\npins between his teeth like silver fish.\nThe mirror shows a stranger in blue,\nshoulders squared, chest held as if\nyou might shatter if you don't.\n\nHe kneels, the worn seams of his trousers\ncreasing at the knees\u2014forty years\nof this geometry, this small precision.\nYour cuff meets his measuring eye.\nHe marks it with a whisper-thin chalk line.\n\n\"Love the fabric, not the fit,\"\nhe tells your reflection.\n\"The suit remembers how you move\nlong after the day forgets your name.\"\n\nYou watch him work, this man\nwho will never attend your wedding,\nwho measures for the leaving,\nwho knows that every garment\nis a farewell to who you were.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000111",
+      "topic": "rain on a hospital window",
+      "form": "imagist poem focused on concrete details",
+      "title": "Fourth Floor",
+      "poem": "Rain stipples the glass\u2014\neach drop a small lens\nrefracting the parking lot\ninto silver threads.\n\nA woman in the bed behind me\nbreathes through plastic tubes.\nThe drops slide downward,\ncollecting into rivulets,\npooling at the frame's corner\nwhere the seal has worn thin.\n\nOutside: the maple tree\nshudders. A car door slams.\nSomeone runs, newspaper held\nuselessly overhead.\n\nThe droplets merge, separate,\nrace each other down the pane\u2014\nsome taking the longer route,\nsome finding the quickest path\nto the bottom, where they vanish\ninto the metal gutter.\n\nI cannot look away.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000647",
+      "topic": "a choir practicing in an empty school",
+      "form": "short lyric poem",
+      "title": "Acoustics",
+      "poem": "The fluorescent hum competes with their voices\u2014\nforty mouths opening on a vowel that doesn't exist yet,\nthe director's baton drawing the shape of longing\nin the stale air above the gym's warped boards.\n\nA girl in the third row catches herself\nslipping into harmony instead of melody,\nher voice a blue thread pulled from the weave.\nThe director doesn't stop them.\n\nIn the parking lot, one car idles.\nSomeone's mother, waiting. Watching\nthe lit rectangle of gymnasium glass\nwhere her child's small note rises and falls,\nindistinguishable from the rest,\nwhich is the whole point, which is\neverything she wanted and nothing\nshe can explain.\n\nThe choir swallows the silence between phrases\nlike water. Their voices don't echo here\u2014\nthey're swallowed too, immediately,\nby the brutal honesty of empty seats,\nthe real acoustics of a place\nnobody important is listening to yet.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000617",
+      "topic": "a pharmacy receipt used as a bookmark",
+      "form": "short lyric poem",
+      "title": "Prescription",
+      "poem": "The paper thin as onionskin,\ncreased where it bent between pages\u2014\nthose dates printed in pharmacy blue:\nrefill by August, side effects may include.\n\nAt the spine of the mystery novel,\nit marks Chapter 7: the detective\nstill breathing, still searching.\nThe receipt, a different kind of evidence:\nibuprofen, antacid, cotton swabs.\nHow much we pay\nto keep ourselves legible.\n\nNow the bookmark absorbs\nthe smell of paper, of time,\nof someone's ordinary pain\npressed flat against someone's\nextraordinary escape.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000961",
+      "topic": "a supermarket aisle during a blackout",
+      "form": "free verse with crisp line breaks",
+      "title": "The Fluorescent Dark",
+      "poem": "A woman's hand hovers above cereal boxes\nshe cannot see. Somewhere, a child asks\nif the food is still good. Someone's phone\nglows blue\u2014a small sun\nlighting the aisle of nothing.\nThe freezer hums its dying song.\nMilk begins its slow betrayal.\nA man counts cans by touch,\nhis fingers reading labels\nlike braille. The checkout scanner\nis a dead thing. The red exit sign\nblinks red blinks red\nthe only honest light,\nand everyone moves slower,\nas if darkness weighs more than air,\nas if we've all just learned\nhow much we depend\non this humming, this brightness,\nthis thin promise that everything\nwill stay exactly where we left it.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000240",
+      "topic": "the smell of oranges in winter",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Last Fruit",
+      "poem": "My mother peels an orange in December,\nher thumbnail breaking through the dimpled skin\u2014\nthat sharp release, that bright insistence\nfilling the kitchen where the heater clicks and dies.\nShe doesn't know I'm watching from the doorway.\nThe segments glow like small suns in her palm.\nOutside, the world has gone the color of wet concrete,\nbut here: this ancient sweetness, this defiance.\nShe eats slowly, deliberately, as if the fruit\nmight disappear if she blinks. As if winter\ncould steal even this. I think of the grove\nher father planted\u2014how frost took it all one year,\nhow she never went back. Now she buys them\nimported, expensive, wrapped in tissue like they matter.\nThey do. They do. The smell clings to her fingers,\nclings to the air long after she's gone,\nsweetness persisting in a season of nothing,\nin a house growing colder, in a life\nlearning to make do with smaller lights.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

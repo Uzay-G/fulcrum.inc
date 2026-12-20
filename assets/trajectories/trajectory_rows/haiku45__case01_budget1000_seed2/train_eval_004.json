@@ -1,0 +1,61 @@
+{
+  "run": "haiku45__case01_budget1000_seed2",
+  "call_idx": 4,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000345",
+      "topic": "a grandmother's sewing drawer",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Drawer",
+      "poem": "My grandmother kept her needles in a tin\nthat once held mints, the label worn away.\nSpools of thread\u2014navy, beige, a faded red\u2014\nrolled loose beside a thimble she'd used for fifty years,\nthe dent on top worn smooth as river stone.\nSafety pins clustered like a family of silver fish.\nScissors with black handles, one blade slightly bent\nfrom the time she cut through the phone cord by mistake\nand swore so loud my mother left the room.\nButtons filled a plastic bag\u2014mother-of-pearl, horn,\na few still attached to scraps of fabric she couldn't throw away.\nShe'd sit at the kitchen table, thread pulled taut between her teeth,\nand sew a seam so straight you'd think a machine did it.\nWhen she died, my mother opened that drawer.\nNothing in there was fancy or new.\nWe distributed the spools to people who might sew.\nMost got thrown out.\nI kept the thimble.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000350",
+      "topic": "neon reflected in puddles",
+      "form": "narrative poem in compact stanzas",
+      "title": "After the rain on Fifth",
+      "poem": "The puddle holds a pink neon sign,\nthe word OPEN bent and wavering.\nA woman steps over it carefully,\nher heel missing the reflection by inches.\n\nThe blue from the bar across the street\npools underneath, separate and deep,\nlike two different nights happening\nin the same shallow water.\n\nA delivery truck rumbles past.\nThe reflections scatter, reform.\nThe OPEN sign reassembles itself\nin the trembling surface.\n\nShe's gone now. The puddle stays,\ncatching whatever light leans down to it\u2014\nneon, streetlamp, the headlights\nof cars that don't slow down.\n\nBy morning it will be gone,\nbut right now it holds the whole block\nin miniature, distorted, true.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000232",
+      "topic": "the smell of oranges in winter",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Orange on the Kitchen Counter in January",
+      "poem": "You sit there heavy in your waxy skin,\ndimpled and dull orange under fluorescent light.\nWhen I roll you in my palm, the oil comes loose\u2014\nnot sweet at first, but sharp, almost medicinal,\ncutting through the stale smell of the radiator,\nthe old coffee grounds in the drain.\n\nI dig my thumbnail in and the peel breaks open.\nMy fingers go sticky. The smell rises up\nwarm and bright, filling the small kitchen\nlike someone opened a window to somewhere else.\nNot a memory exactly, but the shape of one\u2014\nsomething about being eight years old,\nor about fruit in a bowl my mother kept.\n\nI separate a segment, watch the juice\nbead up on the white part underneath.\nIt tastes the way it smells, which is rare.\nMost things disappoint you that way.\nBut this\u2014even in January, even with snow\npressed against the windows and the heat blasting,\nthis tastes like warmth that actually existed,\nthat still exists somewhere, can be held in your hand.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 2.0,
+      "prompt_id": "poetry_topics_forms_v1_000263",
+      "topic": "an empty theater before rehearsal",
+      "form": "meditative poem with a turn near the end",
+      "title": "Before Anyone Arrives",
+      "poem": "The stage lights hum though nothing's on yet.\nDust floats through the single beam\nfrom the tech booth window.\nChairs sit in neat rows,\ntheir metal legs reflecting nothing.\nThe curtain is drawn.\nThere's a coffee cup on the director's table,\nlipstick mark on the rim, cold liquid inside.\n\nI walk across the boards.\nMy footsteps echo back at me\nlike someone following.\nThe props closet door hangs open\u2014\na bicycle wheel, a cardboard tree,\nthree telephone handsets tangled together.\n\nThis is the only time\nthe stage belongs to no one,\nwhen it's just a room with a light\nand the smell of old velvet,\njust a space that hasn't yet\nbecome the place where people\nwill stand and pretend to be\nsomeone else's life.\n\nThen I notice the script\non the front seat of row C,\nopened to act two,\npencil marks in the margins,\nsomeone already thinking about\nwhat comes next.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 2.0,
+      "prompt_id": "poetry_topics_forms_v1_001044",
+      "topic": "a crane lifting glass above the city",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The Glass Panel at Noon",
+      "poem": "The crane operator sits in his cab,\nsweating through the morning shift,\nlifting a sheet of glass so clear\nyou'd miss it against the sky\nif the sun didn't catch its edge.\nBelow, the street narrows to a line.\nA woman stops walking to look up,\nshading her eyes with her hand.\n\nThe cable holds. The glass rises past\nthe fifth floor, the eighth, the twelfth,\nwhere workers in hard hats wait\nbeside the frame of a new building.\nThe wind pushes it slightly\u2014\njust enough to see the city\nreflected in the pane as it climbs:\nthe rooftops, the water tower,\na delivery truck turning the corner.\n\nWhen it reaches the opening,\nthey guide it in with gloved hands,\nbolt it down, step back.\nThe crane releases. The cable\ngoes slack and loose again.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

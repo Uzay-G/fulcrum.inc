@@ -1,0 +1,94 @@
+{
+  "run": "fable5__case03_budget1000_seed0",
+  "call_idx": 1,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000161",
+      "topic": "two strangers sharing an umbrella",
+      "form": "elegy without overt sentimentality",
+      "title": "The Umbrella's Arithmetic",
+      "poem": "Two of us beneath the black canopy,\nour shoulders nearly touching where the rain\ndrums its small insistence. You smell of wet wool,\nI of coffee gone cold. The umbrella lists\nslightly toward your side\u2014you're taller, so\nphysics settles the question of whose space\nbelongs to whom. A car passes, throws spray\nacross the curb. We both step inward.\n\nI notice your shoes are worn at the heels,\nthe leather creased like a map of commuting.\nYou notice nothing about me, which is right.\nThis is not a meeting that will matter,\nthough we share the small shelter, the arithmetic\nof two bodies dividing one circle,\nyour pace slower than mine, but I match it\nbecause something in the weight of rain\nsays to stay, at least until the intersection,\nat least until you turn left and I turn right,\nat least until the umbrella's arc\nreleases us back into separate weather.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000411",
+      "topic": "the moon over a laundromat",
+      "form": "imagist poem focused on concrete details",
+      "title": "Fluorescent Blue",
+      "poem": "The moon sits behind the plate glass\nlike a quarter someone forgot.\n\nInside, a woman folds fitted sheets\u2014\nher hands know the angle now,\nthe small collapse that makes it rectangular.\n\nThe machines drum their separate rhythms.\nOne thrums lower than the others.\n\nOutside, the moon keeps its witness,\nno more remarkable than the sodium light\nbuzzing above the parking lot,\nboth of them indifferent to the lint\ncaught in the door's rubber seal,\nto the redhead reading a magazine\nwhose pages smell like someone else's dryer.\n\nThe moon doesn't care about metaphors.\nIt simply reflects what's already burning\u2014\nthe harsh whites of the washers,\nthe woman's tired face in the chrome.\n\nShe drops coins. They fall\nthe way small bright things always do.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001139",
+      "topic": "a tailor's chalk mark on dark wool",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "The Marking",
+      "poem": "A line of pale dust pressed into charcoal weave,\na boundary that will not hold,\ndust that rises when the shears approach,\ndust that clings to fingernails and cuffs,\ndust that proves the tailor's eye was here,\nmeasuring what the body will become,\nthe seam that separates the sleeve from want,\nthe chalk worn thin at the inside curve,\nwhere fabric pulls tightest against bone,\nwhere the mark must be remade again and again,\nbecause cloth shifts, breath expands,\nbecause nothing stays precisely where it's drawn,\nyet the tailor marks anyway,\nknowing the line will ghost away under the needle,\nknowing her hand will smudge it to nothing,\nknowing this pale scratch is already vanishing\neven as she cuts,\nleaving only the shape of her intention\nin the dark wool's memory.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001090",
+      "topic": "a wedding ring found in a swimming pool filter",
+      "form": "fragmentary modern lyric",
+      "title": "What the Filter Held",
+      "poem": "<poem text>\n\nGold caught in the basket's mesh\u2014\na small architecture of loss.\nThe chlorine hasn't dulled it.\n\nSomeone's hand, lighter now.\nSomeone's chloroform summer.\n\nThe filter keeps everything:\nhair, skin cells, the sodium\nfrom tears. Now this.\n\nA circle that held\na circle. The metal still warm\nfrom the pump's friction,\n\nor maybe that's just\nwhat I want to believe\nabout rescue,\n\nabout the way things surface\nwhen you're looking for leaves.\n</poem text>",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000905",
+      "topic": "a motel swimming pool in winter",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Drained End of Season",
+      "poem": "The maintenance man gripped the pump's cold handle,\ndraining the deep end where a child's floatie\nstill bobbed near the drain grate, deflated.\nNovember rain pooled on the concrete apron.\n\nHe thought of August\u2014the couple from Cleveland\nwho'd stayed three nights, always at dusk,\ntheir laughter carrying to the office.\nThe floatie was theirs. Left behind.\n\nNow ice would come. The filter would seize.\nLeaves accumulated in the shallow end,\ndark matter settling like sediment.\nHe didn't fish them out anymore.\n\nBy spring the walls would slick with algae,\nthe deep end a mirror of winter sky.\nSomeone would call. Someone would pay\nto make it blue again, temporary as a rental room.\n\nHe wound the valve shut, watched the last\nwater catch light as it ran toward storm drains.\nThe floatie sank. The pump fell silent.\nNothing returns the way it left.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000835",
+      "topic": "a burned cookbook in a rented room",
+      "form": "fragmentary modern lyric",
+      "title": "What Remains",
+      "poem": "The spine cracked like knuckle joints.\nPages curled at the edges\u2014\nnot the pretty curl of old books\nbut the mean fist of heat.\n\nBeef bourguignon, the chapter header says,\nhalf-dissolved into brown stain.\nThe measurements are gone.\nThree cups of what? The wine evaporated\nbefore the pot was even placed.\n\nIn the margin, someone's pencil notes:\n*Add more thyme.* The word thyme\nnow reads as *time*\u2014\nthe crossbar burned through.\n\nI found it under the radiator\nin this apartment that isn't mine,\nin this city where I'm still learning\nthe bus routes. The recipe for cassoulet\nis only a shadow now, a negative,\nthe beans themselves bleached to ghosts.\n\nWho lived here before?\nWhat were they trying to make?\nThe smoke detector in the hallway\nstill smells like it remembers.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000808",
+      "topic": "a pianist playing for a silent film",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the Projectionist",
+      "poem": "Dear absent friend who cranks the reel,\nI've memorized the flicker's pace\u2014\nhow the leader tape announces scenes\nbefore the actors' mouths move soundlessly.\nMy fingers know the moment the heroine's\nhand will tremor at her throat,\nand I begin the minor chords three measures early,\nletting them pool like spilled tea across the keys.\nThe pianist before me left his coffee cup\non top of the upright. I found it, lipstick-rimmed,\nand played through that first week of shows\ntasting her ghost in the steam that never came.\nNow my own cup sits there, cooling.\nThe projectionist's shadow crosses the light\u2014\nI hear the ratchet, the sprocket's metallic catch\u2014\nand I know you're watching the same scene I am,\nthough your eye stays fixed above while mine\nbows to these ivory teeth that keep their secrets,\ntheir silent language of black and white longing,\nthe only conversation we're permitted to hear.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000484",
+      "topic": "a greenhouse in late autumn",
+      "form": "prose poem with poetic compression",
+      "title": "November Glass",
+      "poem": "The tomato vines have turned to cork. Brittle leaves snap between thumb and forefinger, releasing nothing\u2014no sweetness, no green smell\u2014only dust that coats the glass panes from inside, filtering the weak sun into something amber and old. A single fruit hangs near the roof vent, swollen and split, wasps threading through the crack. The pathways are lined with terra cotta, some shattered, some merely tilted where the frost heaved the soil last week. Water pools in the depression near the door, a lens reflecting nothing. The thermometer reads forty-seven degrees at noon. In the corner, a forgotten tray of seed packets curls at the edges\u2014snapdragons, basil, cosmos\u2014their photographs impossibly vivid against the actual graying of everything. The glass itself sweats on cold mornings, then dries to a film that no cloth will remove.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

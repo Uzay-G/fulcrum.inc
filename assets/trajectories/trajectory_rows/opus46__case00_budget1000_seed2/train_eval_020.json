@@ -1,0 +1,226 @@
+{
+  "run": "opus46__case00_budget1000_seed2",
+  "call_idx": 20,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000068",
+      "topic": "a lighthouse during a power outage",
+      "form": "meditative poem with a turn near the end",
+      "title": "Extinguished",
+      "poem": "The light goes out at 11:47.\nWe know the exact moment\u2014the beam\nthat swept the dark for seventy years\nsimply stops, mid-rotation,\npointing now at nothing, at the sea's\nindifferent tossing. The keeper climbs down\nthe iron stairs he's climbed ten thousand times,\nhis footfall hollow in the tower's throat.\n\nBelow, ships navigate by stars\nthey'd forgotten were there\u2014\nancient light, patient and free.\nHe stands in the gallery, palm flat\nagainst glass still warm from the bulb's\nlast brightness, and understands\nthat the darkness he's kept at bay\nhas been keeping something else at bay too:\n\nthe terror and mercy of being\nfinally, completely, of no use.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000898",
+      "topic": "a beekeeper removing a hive from a church wall",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the Rector",
+      "poem": "Dear Father, I've taken the hive from your wall\u2014\nthree years of their architecture, combs like wet paper\npressed gold. The bees left reluctant, a low argument\nin the smoker's white breath. You weren't there\nto see it: how they'd honeycomb'd your mortar,\nmade the church theirs, made sweetness\nfrom the air around your prayers.\n\nI wore the veil you sent. It didn't help\u2014\none found my wrist anyway, and I let her,\nfelt the stinger's small precision, the venom's\nbrief sermon. Worth it. The queen was there,\nunmarked, moving through her own darkness\nthe way you move through yours.\n\nThe box is sealed. They'll live in my yard now,\nthree miles south, their new temple a white rectangle.\nBut something stays behind: pollen dust\non the stone where they've been, gold\nthe color of old prayers, or old answers\u2014\nI can't say which. The wall looks\n\nnaked now. Smaller. Like something forgiven.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001050",
+      "topic": "a crane lifting glass above the city",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Crane",
+      "poem": "The operator sits in his cab of heat,\nhands steady on levers worn smooth as river stone.\nThe glass sheet rises\u2014a rectangle of sky\nholding sky, cloudless and clean as a lie.\n\nBelow, the city breathes its usual gray.\nA woman stops walking to watch it ascend,\nthis pane that will become a window,\nthat will frame someone else's view of the world.\n\nThe cable hums. The load sways slightly.\nFor a moment the glass catches sun,\nthrows it back bright enough to hurt\u2014\na flash like a signal sent to no one.\n\nWhen it reaches the fortieth floor,\nthey guide it into the frame with ropes,\ncareful as midwives. The operator's palms sweat.\nOne slip and it shatters forty stories down.\n\nBut it doesn't. It slots true.\nAnother brick in the wall that keeps us\nfrom falling through air into whatever's beneath\u2014\nthe crane releases its grip and goes back for more.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000808",
+      "topic": "a pianist playing for a silent film",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the Projectionist",
+      "poem": "Dear absent friend, you cannot see his hands\nthe way I do from here\u2014how they arrive\nat each key like a man returning home\nto find the furniture rearranged. The film\nstutters. A woman's mouth opens. He plays\nthe space between her silence and our breath,\nthose ivory teeth like the keys themselves,\nand I understand now why you left:\nsome music cannot follow you. His left hand\ndrops into the bass like a stone in a well\u2014\nwe hear it echo long after the gesture.\nOn screen, the actress weeps without sound.\nHe builds her sorrow note by note, a staircase\ndescending into a room we've never seen.\nThe reel turns. His shoulders rise and fall.\nIf you were here, you'd recognize the moment\u2014\nnot when the music swells, but when he stops,\nand lets the silence play its part at last.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001013",
+      "topic": "a dry fountain in a public square",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Fountain at Meridian Square",
+      "poem": "The basin holds no water, only leaves\nthat pile like letters never opened,\nand at its lip, a rim of algae marks\nwhere the last water was. A child\ndrops a coin anyway\u2014I watch it fall\nthrough air into the dry throat of stone.\n\nThe pigeons know. They've stopped coming.\nInstead, the sparrows pick at nothing,\ntheir small heads tilted as if listening\nto something underneath the pavement.\n\nAnd I understand this now: we don't grieve\nfor what we lose, but for the sound of losing\u2014\nthe way a fountain speaks in absence,\nhow silence has a pitch, a weight,\nhow the eye keeps searching\nfor the one bright thing\nthat taught us how to look.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000186",
+      "topic": "a phone booth in a desert town",
+      "form": "imagist poem focused on concrete details",
+      "title": "Desert Meridian",
+      "poem": "Glass clouded by dust storms,\nthe metal housing sun-bleached silver.\nInside, a phone book from 1987\u2014\npages yellowed to the color of old teeth,\ncorners curled like dried leaves.\n\nThe coin slot jammed with sand.\nA number scratched into the shelf:\n*Call me* in someone's desperate hand.\n\nOutside, the thermometer reads 116.\nA crow lands on the booth's crown,\ntilts its head at the dusty receiver\nstill swinging slightly\u2014\nwho knows from what wind,\nwhat distant conversation\nthe desert keeps finishing.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000451",
+      "topic": "a clock that stopped during a storm",
+      "form": "free verse with crisp line breaks",
+      "title": "The Hour the Lightning Held",
+      "poem": "The second hand caught mid-sweep,\na moth pinned in amber light.\nOutside, the storm's fist unclenched\u2014\nrain still drumming the gutter,\nbut the clock's voice gone quiet.\n\nI stood before it like an archaeologist\nreading the fossil of 3:47,\nthat exact moment when the bolt\nfound the copper rod and forgot\nto let go.\n\nNow the cat sleeps in the patch\nwhere it stopped being afternoon.\nMy coffee mug sits half-raised,\nmy breath held in the same lung.\n\nThe power came back hours later\u2014\nthe clock's tick resumed mid-sentence,\nbut something had shifted:\nI'd learned what the world looked like\nwhen even time forgot to keep moving,\nand found it wasn't darkness.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000817",
+      "topic": "a rooftop garden above traffic",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Tomato Cage",
+      "poem": "Rust-red wire, three legs splayed like a heron\nlearning to stand in the din below\u2014\nhow you hold nothing but air and the plant's\ninsistence upward. The city's roar\nrises in waves, taxis honking their small\nangers, but you stand geometry\nagainst chaos, humble as a prayer\nthat asks for nothing but to be useful.\n\nYour joints, where wire crosses wire,\ncatch the sun's last gold before the buildings\nsteal it. A sparrow lands on your crown\u2014\njust for a second\u2014then remembers\nit has somewhere to be. You don't mind.\nYou've held tomatoes heavy as hearts,\nwatched them redden while the streets below\nburned with their ordinary griefs.\n\nTonight, when the city finally stills,\nyou'll hold the dark like a secret,\nwaiting for the vine to remember\nwhat it means to climb toward something real.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000427",
+      "topic": "a field where a house used to stand",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Foundation Stone",
+      "poem": "Granite lip that won't be swallowed,\nyou remember the weight of joists,\nthe dark pour of a cellar where\nsomeone's mother hung the wash.\nNow timothy leans against you,\nrust-colored and patient. The field\nhas taken back its argument with men\u2014\nwild carrot, bindweed, the small\ndiplomacy of beetles. But you remain,\na threshold to nothing, a lip\nstill pursed as if about to speak\nthe name of the child who played here,\nthe kitchen light that warmed this grass,\nthe exact temperature of devotion.\nThe plow goes around you now.\nEven the rain refuses to claim you,\nbeading on your surface like tears\nthat will not fall, like memory\nthat learned long ago\nnot to flood the living ground.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000587",
+      "topic": "a fisherman mending a net at dawn",
+      "form": "short lyric poem",
+      "title": "Knots",
+      "poem": "The net spreads across his knees like something caught\nbetween sleep and waking. His fingers know\nthe work\u2014twist, pull, secure\u2014without looking.\nAround him, the harbor exhales its salt.\n\nA gull lands on the piling, one eye\non the torn place where a stone or reef\nhas written its signature in frayed hemp.\nHe doesn't hurry. The sun hasn't burned\nthe mist yet. It won't matter to the fish.\n\nWhat matters is the knot pulled tight enough\nthat it holds, but not so tight it weakens\nthe whole. A balance his hands learned\nbefore his mind had words for it.\n\nWhen he's finished, he'll drag it to the boat,\nand it will sink into the dark where nothing\nasks why we keep trying to hold\nwhat's always trying to escape.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001139",
+      "topic": "a tailor's chalk mark on dark wool",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "The Tailor's Line",
+      "poem": "A mark, a whisper of chalk dust on charcoal\u2014\nthe seam that will hold a man's shoulder.\nA mark, and the fabric remembers where it must break.\nA mark, a vow written in disappearing powder.\nThe needle will find it. The needle always finds it.\nA mark where the cuff must turn, precise as a bone joint.\nA mark that says *here*, and the hand obeys.\nA mark that will vanish with the first wearing,\nwith the first rain, with the first reaching for something just beyond the sleeve.\nA mark that was never meant to stay,\nonly to guide the thread through its small, inevitable death.\nA mark that knows the body's future\u2014\nwhere it will bend, where it will break,\nwhere the man inside the wool will finally, quietly, fit.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000474",
+      "topic": "a crow watching a funeral procession",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The Crow at Riverside",
+      "poem": "A crow tilts its head at the hearse,\none eye cocked toward the flowers\u2014\nthose hothouse roses, already browning.\nThe mourners move like a school of fish\nturning together, though none of them touch.\n\nIt has seen worse: the dropped sandwich,\nthe discarded fries beside the bench,\nthe child's hand opening and closing\non nothing. The crow knows\nwhat falls, and what is simply let go.\n\nThe organ music leaks from the chapel\u2014\nthose minor chords that sound like wind\nthrough a canyon it will never see.\nThe bird hops closer. There is protocol here,\na gathering, and therefore something might spill.\n\nBut the casket stays sealed,\nthe flowers stay arranged,\nand the crow returns to the oak,\nwhere it will wait for another day,\nanother procession, another slow opening of hands.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000605",
+      "topic": "a closed amusement park in rain",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Park After Hours",
+      "poem": "The Ferris wheel holds its breath in rain,\neach spoke a finger bent in prayer\nno one taught it. The ticket booth\nstill wears its price board: corn dogs, five.\nA child's shoe floats in the bumper car pool,\nsole up, as if to ask the sky\nwhat happened. The carousel horses\nhave turned their heads away\u2014\ntheir painted eyes no longer meeting ours.\n\nWater drums the canvas roof\nof the ring toss, where nobody wins\nthe oversized bear anymore.\nIn the operator's shack, a radio plays\nto no one. The speakers crackle\nthrough a song about coming home,\nand the rain keeps asking\nthe same question it always asks:\nwhat were you looking for here?",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000982",
+      "topic": "a child's drawing taped to a refrigerator",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Refrigerator Drawing",
+      "poem": "O blue house with the door too large,\nwindows like startled eyes, the sun\na yellow disk you've scribbled past its lines\u2014\nI praise the magnetized corner where you live,\nabove the milk and last week's casserole,\nheld fast by the plastic daisy my mother bought\nat the grocery store, its smile permanent.\n\nThe sky is green. The grass stands vertical.\nA figure holds what might be flowers\nor might be fire\u2014the stem too thick to know.\nI praise your confidence in contradiction,\nhow you've drawn the door both open and closed,\nhow there's a bird inside the house,\nand it is also wearing clothes.\n\nSome evenings I stop here, reaching for\nthe ordinary dark, and find instead\nyour world still opening, still asking\nwhat a tree becomes when someone\nwho has never seen one takes a crayon\nand decides. The magnet holds.\nThe paper yellows. But you have made it true.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000171",
+      "topic": "a garden after everyone has moved away",
+      "form": "imagist poem focused on concrete details",
+      "title": "The Tomato Stake",
+      "poem": "The wooden stake still leans\nwhere someone pushed it deep.\nNo vine. Just the angle\nof intention in the soil.\n\nBeneath the self-seeded mint,\na child's plastic spoon\u2014\nhandle bleached white as bone.\n\nThe gate hangs one hinge,\nand through it, the neighbor's\nchain-link, the neighbor's\nnothing also growing there.\n\nA mason jar, lid rusted shut,\nholds what might be water\nor might be the memory of rain.\n\nThe zucchini came back wild,\nits flowers the yellow\nof a closing eye.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 16,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000329",
+      "topic": "a shipwreck visible at low tide",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What the Tide Leaves",
+      "poem": "The ribs of the hull, black and articulate as a whale's.\nThe chain still coiled on the deck, patient, waiting for nothing.\nThe porthole, its glass long gone, an empty eye.\nThe brass fittings gone green, gone soft with oxidation.\nThe nails\u2014thousands of them\u2014holding nothing to nothing.\nThe wood so waterlogged it doesn't float, doesn't sink, just endures.\nThe name worn smooth by salt, illegible now, a secret kept.\nThe barnacles thick as a second skin, reclaiming what was taken.\nThe bottles nested in the hold, their messages long since dissolved.\nThe rope frayed to its individual fibers, each one still trying.\nThe mast tilted at the angle of surrender.\nThe silence, the enormous silence, where the engine room filled with brine.\nThe way the sun finds every crevice, every failure, every place we tried to seal against the world.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 17,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000073",
+      "topic": "a lighthouse during a power outage",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the Keeper",
+      "poem": "The light is out. I climbed the stairs\nto tell you, though you've been gone\nthree years now, and the Coast Guard\nsent a boy who didn't know\nthe spiral's rhythm, how it holds\na man's whole life in its turning.\n\nThe beam that swept the dark\u2014\nyou called it conversation with the rocks.\nNow there's only the electric hum\nof nothing, and the fog rolling in\nlike a letter never sent, words\ndissolving at the edges.\n\nI've lit the oil lamp you left\non the highest shelf. It throws\none small bright coin across the glass,\nreaches maybe fifty feet.\nThe ships pass anyway. They have\ntheir instruments now, their screens.\n\nBut I stay, holding the lamp higher,\nas if you might mistake my small fire\nfor the old one, and remember\nyour way home.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 18,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001086",
+      "topic": "a wedding ring found in a swimming pool filter",
+      "form": "imagist poem focused on concrete details",
+      "title": "What the Filter Holds",
+      "poem": "Gold caught in mesh,\na season's debris\u2014\nchlorine-bleached leaf,\nsomeone's lost earring,\nand this: a band\nworn thin as water itself.\n\nNo inscription visible.\nThe stone (if there was one)\nlong gone.\n\nA child's hand\nreaching past the net,\npulling it free,\nfeeling its weight\u2014\nso little, so much\u2014\nbefore passing it\nto the attendant\nwho places it\nin the lost and found box\nwhere it will wait\nbeside sunglasses,\na single flip-flop,\na wedding ring.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 19,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000136",
+      "topic": "a satellite burning up over the ocean",
+      "form": "free verse with crisp line breaks",
+      "title": "Re-entry",
+      "poem": "A cylinder of used ambition\npunches through atmosphere,\nits skin already singing.\n\nBelow, the Atlantic takes no notice\u2014\nthat vast indifference\nwe've always known was there.\n\nThe satellite tumbles,\na coin flipped by physics,\nits solar panels folding like prayer hands\ntoo late.\n\nFragments will scatter across water\nno one charts, cooling\nin the dark that never cared\nabout our signals.\n\nWe built it to see everything.\nNow we can only watch\nas it forgets us first,\nburning backwards into silence,\na brief bright word\nwe taught the sky\nand the sky\nfinally answers.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 20,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000576",
+      "topic": "a bicycle chained to a tree for years",
+      "form": "imagist poem focused on concrete details",
+      "title": "Artifact",
+      "poem": "The chain has rusted to the color of dried blood.\nBark has grown around the metal loop\u2014\nthe tree healing over theft, or abandonment,\nwe can't say which.\n\nSpokes gone. Seat gone.\nWhat remains: the frame's geometry,\nstill true, still wanting to roll.\n\nA child's name scratched into the downtube,\nletters swallowed by oxidation.\n\nEach spring, new leaves elaborate\ntheir green indifference around this skeleton.\nThe chain, now part of the wood,\npulls nothing forward.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

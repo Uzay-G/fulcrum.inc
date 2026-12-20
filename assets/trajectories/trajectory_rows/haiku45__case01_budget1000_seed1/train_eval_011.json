@@ -1,0 +1,226 @@
+{
+  "run": "haiku45__case01_budget1000_seed1",
+  "call_idx": 11,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000518",
+      "topic": "a kitchen light seen from the street",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Kitchen Window at 6:47 PM",
+      "poem": "<poem>\n\nA rectangle of butter-yellow against November dark,\nthe kind of light that doesn't spill\u2014it pools.\nInside, someone moves with the certainty of routine:\nhand reaching for the cabinet above the sink,\nthe familiar geography of their own hunger.\n\nI've passed this window forty times this year.\nNever stopped. Never saw a face.\nJust the back of a head, sometimes two,\nsteam rising from whatever pot they've chosen,\nthat small domestic urgency playing out\nin silhouette.\n\nTonight the light seems brighter.\nOr I've stopped moving fast enough to miss it.\n\nThe figure sets down a plate.\nSits. Doesn't eat.\nJust watches the steam collapse into nothing,\ninto the ordinary air of their own kitchen\u2014\nthe one I'll never enter,\nwhere someone knows exactly where the good glasses are kept,\nwhere the light switch is worn smooth from ten thousand touches,\nwhere loneliness, if it lives there, has learned\nthe exact shape of the table's edge.\n\nThe window goes dark.\nNot gradually. Just: gone.\nAnd I understand then that I've been standing here\nwaiting for a life that isn't mine to continue,\nas if the light's duration mattered,\nas if watching someone else's warmth\ncould be a form of entry.\n\n</poem>",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 2.0,
+      "prompt_id": "poetry_topics_forms_v1_000610",
+      "topic": "a closed amusement park in rain",
+      "form": "fragmentary modern lyric",
+      "title": "The Park at 4:47 PM",
+      "poem": "the ticket booth's plexiglass\nclouded like a cataract.\nrain pools in the empty change drawer\u2014\nseventeen cents, a bobby pin.\n\nthe carousel horses wear their paint\nin strips. one's left eye\nis a dark socket. the platform\ngroans though no one's spinning it.\n\na child's sandal, left shoe only,\nwedged between floorboards where\nthe brass poles rust into amber.\n\nthe Tilt-A-Whirl's safety bar\nhangs open like a yawn.\ninside: three deflated beach balls,\na lunchbox printed with a cartoon\ncharacter who is not famous anymore.\n\nwater beads on the operator's stool.\nthe sign reads \"BROKEN\u2014USE FERRIS WHEEL\"\nbut the ferris wheel's cages\nare missing their glass. wind moves through them.\n\nnothing moves except the rain\nfinding its own weight downward,\nfinding the metal bolts that hold nothing up,\nthe cement cracks that widen.\n\na ticket stub dissolves on the ground\u2014\ndate: \"August 1994\"\u2014",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000611",
+      "topic": "a closed amusement park in rain",
+      "form": "elegy without overt sentimentality",
+      "title": "The Funhouse After Hours",
+      "poem": "The ticket booth's venetian blinds are rusted shut.\nRain drums the peaked roof where the carousel horse\nstill wears its chipped saddle, one stirrup hanging\nlike a broken jaw. The mirrored tunnel entrance\nreflects nothing now\u2014just the gray\nthat's been falling since Tuesday.\n\nI find a child's rain boot near the bumper cars,\nsole worn through at the heel, filled with dark water.\nThe ghost train's mechanical laughter has stopped\nmid-loop; the speaker hangs from its wire like fruit.\nHere's where my daughter lost her glasses,\nwhere the operator\u2014Tom, his name tag said\u2014\nlet her ride twice because she cried the first time.\n\nThe park's been closed eleven months.\nThe awnings still advertise: *Fresh Lemonade, $3.50.*\nA family of pigeons nests in the arcade,\ntheir droppings whitening the Skee-Ball machine.\nThe prizes behind the counter haven't moved\u2014\nplastic harmonicas, glow sticks in their original plastic,\none stuffed rabbit missing an eye.\n\nI'm not supposed to be here.\nThe gate gave when I pushed.\n\nTom died in a car that hydroplaned.\nThe article didn't say which way the wheels turned,\nonly that it happened on Route 9 in the rain,\nonly that he was twenty-three.\n\nThe rain keeps falling on everything\nhe'll never ride through again\u2014\nthe tunnel of lights, the wooden track,\nthe small terrified hands\ngripping his shoulder as the train climbs up.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000959",
+      "topic": "a piano left in an abandoned house",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What the House Remembers",
+      "poem": "The piano holds sixty-eight white keys and fifty-two black,\neach one a small bone, each one aching where fingers should have pressed.\n\nThe piano holds the dust of seventeen winters,\na gray felt that mutes the strings, makes silence heavier.\n\nThe piano holds a child's metronome, stopped at 3:47,\nand sheet music for \"F\u00fcr Elise\" with a coffee ring on measure twelve.\n\nThe piano holds the bench worn smooth at its center,\nthe exact shape of someone's spine, someone's particular weight.\n\nThe piano holds the fallboard open like a jaw,\nreveals the hammers frozen mid-strike, mid-prayer.\n\nThe piano holds a wedding ring on its highest note\u2014\nE-flat, the key she always hit sharp.\n\nThe piano holds the air itself, thick and unbreathable,\nthe way a closed room holds the last breath of the person who left.\n\nThe piano holds what cannot be played,\nwhat will never be played,\nwhat was never finished,\nwhat stops the heart of anyone who finds it.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000345",
+      "topic": "a grandmother's sewing drawer",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "What She Threaded",
+      "poem": "The grandmother keeps needles in a tin\u2014\nsize 7, size 9, size 11 bent.\nShe keeps them sorted, eyes gone dim,\nstill sorting: this is how the hours went.\n\nShe keeps the pattern for a dress\nher daughter wore in '82\u2014\nthe photo pinned above the mess,\nthe zipper broken, never true.\n\nShe keeps a spool of periwinkle thread,\nthe exact shade no one makes.\nShe keeps the thimble, tarnished, dead,\nthe one her mother's mother takes.\n\nShe keeps the scissors, dull as old molars,\ncuts nothing now but air, and air\ngives nothing back. A thousand dollars\nin fabric, folded, folded there.\n\nShe keeps them for the granddaughter\nwho said last month: *I'll learn.*\nThe needle's eye fills up with water.\nThe thread will never turn.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000258",
+      "topic": "an empty theater before rehearsal",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Theater Holds Its Breath",
+      "poem": "The houselights dim to nothing. Row by row,\nthe velvet seats exhale their dust\u2014a ghost\nof all the bodies that will never know\nthey're missing this: the stage before the most\n\ndemanding hours. A single work light burns\nabove the boards, and everything it finds\nis rawer for the brightness: scuffed returns\nwhere dancers' feet have sketched their violent minds.\n\nThe director's chair sits empty, its canvas slack.\nA coffee cup from yesterday, half-full,\ngrows its small archipelago of black\nmold at the rim. The silence is not dull\u2014\n\nit hums with purpose. In the wings, a rope\ncoiled like a question mark. A single hope\nthat someone will arrive to make it matter,\nto turn these shadows into something that won't shatter.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000352",
+      "topic": "neon reflected in puddles",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Puddle at 5th and Morrison",
+      "poem": "You hold what the city refuses to keep\u2014\nthe Pink Panther sign's cursive dissolving\ninto your trembling skin, letters swimming\nlike something half-digested. Above you:\nthe real neon, rigid, bolted to aluminum.\nBelow you: the same letters unmade,\nvowels stretched into vowels, the *P*\nliquefying into magenta that bleeds toward purple\nwhen a heel disturbs you. You are temporary\nas a thought someone forgets mid-sentence.\nThe sign has lasted seventeen years. You will last\nuntil the next truck passes, the next heel,\nthe next shift in air that turns you\nback to ordinary asphalt. Yet you hold\nthis particular pink more faithfully than glass\u2014\nno glare, no distance between the light and the eye.\nYou make the neon confess what it cannot admit:\nthat it too is drowning, that all brightness\nis just a reflection learning to shimmer,\nthat the realest thing is always the thing\nthat will vanish the moment we look away.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000403",
+      "topic": "a radio playing in another apartment",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "What I Hear Through the Wall",
+      "poem": "Dear\u2014\n\nYour station plays at 2 AM again, the one you hated,\nall strings and minor keys, the kind of loneliness\nthat sounds expensive. I know it's not you\nturning that dial. Someone else now, in your room,\nlearning what the walls transmit. The violin scratches\nlike a needle finding groove, finding the exact\nfrequency of regret. Last week I heard\n*\"Nocturne in E-flat Major\"*\u2014you'd play it\nto the mirror, conducting with your coffee spoon.\nThe woman next door doesn't know she's keeping time\nto your ghost. She turns it up at the chorus,\nthe part where it breaks, where the cello goes\nalmost conversational, almost like it's telling\nsomeone goodbye. Almost like it means it.\nI haven't left this building. Some nights\nI press my ear to plaster and pretend\nit's you on the other side, that you still exist\nin the space between these walls, that sound\nis just another way of saying *I'm still here,\nI'm still here, listen\u2014*\n\nBut the music stops. Someone switches the dial.\nThe room goes silent. I go back to bed.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000930",
+      "topic": "a telescope pointed at a cloudy sky",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "What He Was Waiting For",
+      "poem": "The telescope cost three months of overtime,\nsixteen-inch reflector, Japanese glass.\nHe set it up on the apartment deck\nat 11 PM, the night sky the color of wet concrete.\n\n\"Tomorrow,\" he told his daughter, \"we'll see Saturn's rings.\"\nShe was seven. She believed him.\n\nBut November came thick with clouds,\nDecember worse. He'd point it anyway\u2014\nat nothing, at the idea of nothing,\nadjusting the focuser with the patience\nof a man who'd learned to wait for things\nthat might never arrive.\n\nHis ex-wife called it \"another waste.\"\nThe scope gathered dust under its vinyl cover,\na white humped thing on the deck like a sleeping animal.\n\nOne clear night in March\u2014just one\u2014\nhe pulled it free. His daughter was nine now,\nstaying the weekend. She pressed her eye to the eyepiece\nand said nothing.\n\nHe waited. The scope trembled slightly in her hands.\n\n\"I see it,\" she whispered. \"I see the rings.\"\n\nHe didn't tell her the clouds had shifted,\nthat Saturn was exactly where it should be,\nthat he'd been calculating the angle for four months.\n\nHe didn't tell her anything at all.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000122",
+      "topic": "a farmer listening to distant thunder",
+      "form": "short lyric poem",
+      "title": "What the Barometer Promises",
+      "poem": "The needle swings past Fair.\nDust rises where the disk harrow\ncut the back field at dawn\u2014\nstill hanging in the air like smoke\nthat won't disperse. The dog\nlifts her head, ears forward.\nThat sound again: not close enough\nfor the electrical charge to silver\nthe hair on my forearms, but close.\nThe forecast said *isolated cells*.\nI know what that means\u2014\nhail the size of thumbnails,\nor nothing. Twenty years\nI've watched the sky crack open\nand watched it seal itself shut\nwithout blessing or curse.\nThe beans are in. The corn\nis past the point where drowning kills it.\nI stand with the gates open,\nwaiting for what argues itself\nacross the darkening line\nwhere field becomes sky,\nwhere the air tastes like copper and cut grass\u2014\nnot praying exactly,\njust listening for the difference\nbetween a promise and a threat.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000859",
+      "topic": "a passport photo booth in a train station",
+      "form": "prose poem with poetic compression",
+      "title": "Platform 7",
+      "poem": "The booth smells like heated plastic and someone else's sweat. Insert four euros\u2014the machine swallows them with a mechanical gulp. The seat adjusts down, down, too far, so your chin tilts up at an angle that will make you look either defiant or terrified in every border crossing for the next decade. The flash is immediate, blinding. You blink. Too late. A red light blinks back: *RETAKE?* You press the button. Again the flash, and this time you've arranged your face into the expression you think officials want\u2014neutral, trustworthy, the face of someone with nothing to hide, which is its own kind of lie. The printer groans. Four wet photographs slide out like they're being born reluctant into the world. You are smaller than you remember. Your eyes are too close together. There's a smudge on the lens that has transferred itself to your forehead like a thumbprint, like evidence. Outside the booth, a woman waits. She taps her watch. You gather the photos\u2014two for the application, two extras because you might lose them, or spill coffee on them, or change so much that these four versions of your face become strangers. You walk toward the platforms. The photos are still damp. They'll probably stick together.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000252",
+      "topic": "a child learning the names of clouds",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Cloud Man",
+      "poem": "Listen, kiddo, that one up there\u2014see how it's got\nthe shape of my old toolbox, dented on the left side?\nThat's a cumulus. Means heap. Pile. Like the stuff\nyour mother made me move from the garage last spring.\nFluffy, sure, but they're heavy with water, every one.\nThe cirrus, now that's the ice one, way up where\nthe planes go. Looks like someone took a paintbrush\u2014\nactually, *my* paintbrush, the one I've been missing\u2014\nand dragged it across the sky. Thin as your grandmother's\nscarves. She had seventeen of them. Wore each one once.\nThe stratus, that's the blanket kind. No edges.\nJust gray pushing down on everything. Your mother\nwears that look on Mondays. The nimbostratus\u2014\nthat's the one that means *run*. Means get inside.\nMeans the rain's already decided it's coming.\nI learned these names when I was your age, maybe younger.\nMy father pointed and named them like he owned them,\nlike knowing what to call something meant you understood it.\nHe was wrong about most things, but he got these right.\nNow when I see a cumulonimbus building up at the horizon,\nI think about his hands\u2014how they shook at the end\u2014\nand I teach you instead, so you'll know the difference\nbetween the clouds that pass and the clouds that stay.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000260",
+      "topic": "an empty theater before rehearsal",
+      "form": "narrative poem in compact stanzas",
+      "title": "Before the Curtain Call",
+      "poem": "The stage manager arrives at 6:47 AM,\nkeys the lobby door. Dust motes\nrise through the single spotlight\nstill burning from last night's\nabandoned run-through. She doesn't turn it off.\n\nIn row H, seat 14, a coffee cup\u2014\n*half-caf, oat milk, extra shot*\u2014\nrings a dark stain on the burgundy fabric.\nSomeone left mid-scene. Someone\ncouldn't finish what they started.\n\nShe walks the boards. The set remains:\na kitchen table, three mismatched chairs,\na vase without flowers. The prop gun\nlies where the actor dropped it,\nsilver catching the burning light.\n\nShe picks it up. It's warm somehow,\nthough that's impossible. She sets it down\nexactly where it was, and notices\nthe actor's blocking notes in chalk\u2014\n*\"pause here. feel it.\"* \u2014\n\nsmudged now, half-erased by someone's foot.\nThe script she finds beneath the seats,\npages 47-52 dog-eared, coffee-stained,\na single word underlined in red:\n*forgive.*\n\nShe straightens the chairs. Leaves everything else.\nWhen the cast arrives at ten, they will\nknow immediately what she's kept,\nwhat she's preserved: the exact shape\nof last night's unfinished thing.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000729",
+      "topic": "a comet seen from a nursing home window",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "What Mrs. Chen Saw at 3 AM",
+      "poem": "The comet hung above the parking lot\u2014\nnot metaphor, not sign, but ice and dust\ncaught in the hallway's fluorescent glare.\nShe'd pushed the call button twice, then quit.\nHer daughter's shift had ended hours before.\nThe night nurse checked the monitors, not the sky.\n\nSo Mrs. Chen pressed her forehead to the cold\nglass of the window that wouldn't open\u2014\nhadn't opened in the three years since the fall,\nsince the hip, since the room number changed\nfrom what she'd memorized. Outside, the comet\nburned its ancient trajectory, indifferent\n\nto the woman watching, to the machines\nthat measured her remaining nights in beeps\nand numbers no one read aloud anymore.\n*You should be sleeping*, the nurse would say\nif she found her here. Mrs. Chen had learned\nto want less: less pain, less noise, less time.\n\nThe comet didn't care. It crossed the sky\nthe way it always had\u2014before the hospital,\nbefore the bed rails, before her hands forgot\nhow to button their own buttons. The way\nit would cross again in seventy-six years,\nlong after the parking lot was something else.\n\nShe watched it disappear behind the wing\nwhere the dementia ward kept its small fires lit.\nBy morning, the sky would be ordinary.\nBy morning, she would have forgotten\nshe'd seen anything at all\u2014and this,\nperhaps, was mercy.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000552",
+      "topic": "a map with one town circled",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Cartographer's Daughter Speaks",
+      "poem": "<poem text>\n\nHe circled Millbrook with a compass\u2014\nthe metal kind, the one that left\na dimple in the paper like a thumbprint.\nNot the town where we lived. Not where\nMother's garden split the difference\nbetween what grew and what she murdered\nwith her neat, justified hands.\n\nMillbrook sat three counties over,\nunmarked on any tourist guide.\nHe'd study that circle at breakfast,\ncoffee going the color of rust,\nand I'd watch his index finger\ntrace the circumference again, again\u2014\nas if the act of touching could change\nwhat waited there: the Ashland Mill,\nthe creek that took his brother in 1967,\nthe hospital where they returned him\ncleaned and pressed and anatomically wrong.\n\nI married a man who reads maps\nthe way most people read newspapers\u2014\nfor the facts that comfort them.\nHe never asks why Father kept that one\nin a frame above his desk,\nwhy the circle grew darker with time,\na thumb pressed so often into paper\nit became a scar, a geography\nof a place he never went back to.\n\nI know better than to ask questions\nof men who map their grief.\n\n</poem text>",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 16,
+      "score": 2.0,
+      "prompt_id": "poetry_topics_forms_v1_000014",
+      "topic": "a train station after midnight",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What the Station Keeps at 2 AM",
+      "poem": "The station keeps the woman with the cardboard suitcase held together with twine.\nThe station keeps her ticket stub\u2014\"Platform 3, 11:47 PM, destination illegible from sweat\"\u2014\nfolded in her coat pocket for three hours now.\nThe station keeps the fluorescent hum that makes everyone's skin look drowned.\nThe station keeps the janitor's radio playing something from 1987, volume low enough to almost not exist.\nThe station keeps the bench where a man's shoe sole has separated from leather,\nflapping open like a mouth each time he shifts his weight.\nThe station keeps the vending machine that takes dollars and returns nothing but the mechanical gasp of rejection.\nThe station keeps the clock that stopped at 12:34 last Thursday\u2014no one's fixed it because no one's asked.\nThe station keeps the teenager asleep against her backpack, jaw slack, mascara smudged into crescents.\nThe station keeps the voice that announces no arrivals and no departures.\nThe station keeps the fluorescent tubes that buzz in a frequency that makes teeth ache.\nThe station keeps the woman's eyes on the departures board where her train still doesn't exist.\nThe station keeps her there.\nThe station keeps all of them there\u2014\nthe ones waiting for nothing in particular,\nthe ones who can't afford the bus fare home,\nthe ones for whom \"2 AM on a Tuesday\" is exactly where they've landed,\nthe ones the station has learned not to ask questions about.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 17,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000166",
+      "topic": "a garden after everyone has moved away",
+      "form": "free verse with crisp line breaks",
+      "title": "What the Garden Kept",
+      "poem": "The tomato cages stand empty, rust blooming\nlike the flowers no one tends. Three stakes\nstill hold the twine in perfect grid\u2014\nsomeone's mathematics, abandoned mid-season.\n\nThe mailbox has collected seed catalogs.\n*Burpee's Spring 2019.* The cover shows\na woman's hands, soil under the nails,\nholding something we can't see.\n\nMint has overrun the east bed,\nspreads like a rumor. One basil plant\nhas gone woody, bitter, its small flowers\nattracting nothing. The bees found elsewhere.\n\nThere's a child's watering can, plastic blue,\ntipped on its side near the fence.\nThe hose coiled like something that quit\nmid-breath. Still connected. Still waiting.\n\nThe perennials return anyway\u2014\ndaylilies, coneflower, the stubborn yarrow\u2014\nindifferent to absence, blooming their small riots\nfor an audience of sparrows.\n\nOne tomato has split open on the vine,\nhalf-eaten by something with purpose.\nThe other half, still attached, still reaching.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 18,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001116",
+      "topic": "a meteor shower over a prison yard",
+      "form": "imagist poem focused on concrete details",
+      "title": "Yard Count, August",
+      "poem": "The guard's stopwatch catches Perseid light.\nInmate 447 notes the trajectory\u2014\nnot escape, just geometry.\nConcrete still holds the day's heat.\nA meteor leaves its phosphor trail\nover the razor wire perimeter.\nAnother. Another.\nThe men don't speak. Their necks bent back\nlike the prison's one chaplain at prayer,\nexcept this is fact, not faith.\nThe meteor burns through atmosphere\nthe same way it would anywhere else\u2014\nover a cathedral, a field, a lover's shoulder.\nNo difference in the light.\nA fragment hits the fence post.\nSparks real as the electric current\nthat isn't running tonight.\nThe warden checks his watch.\nCount ends at 9:47 PM.\nThe men file back to cells.\nInmate 447 carries the angle\nof one particular star\nfractured into his cell,\npressed against the bars\u2014\nthe only thing here that traveled\nat speed toward something.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 19,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000695",
+      "topic": "a locksmith opening a stranger's door",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Master Key",
+      "poem": "The locksmith knows before he picks the lock\u2014\nthe slight give in the deadbolt, how the tumblers\nsit too high, replaced by someone's shaking hands.\nHe hears it in the weight of her voice, the way\nshe says \"I can't remember when,\" though the lease\nsays three months, the key in her pocket says\nshe never tried. He works the pick like a violinist\nfinding the one true string, the cylinder turning\nsmooth as a confessional hinge. Inside: the smell\nof bread gone dense as stone, mail stacked\non a radiator, the date *March 14th* still circled\non a calendar no one bothered to advance.\nHer daughter waits in the car. He doesn't ask\nwhat she's looking for. He knows it isn't here\u2014\nthe thing that makes you turn the key so many times\nyou forget which way means *home*.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 20,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000769",
+      "topic": "a ferry horn in dense fog",
+      "form": "prose poem with poetic compression",
+      "title": "Signal",
+      "poem": "The ferry horn splits fog like a blade through wet cloth. Three times\u2014that's the protocol, the captain told someone's child on the upper deck last week, three times means we're moving, we exist, we're here. The fog is the color of wet concrete, of nickels, of nothing. A woman in the terminal waiting room has been holding her ticket for forty minutes. The number printed there is \"847.\" Outside, a gull's cry gets swallowed. The horn again, deeper this time, a chest cavity opening. In the engine room, oil beads on steel. Someone's father is supposed to be on this crossing\u2014he's not, but his truck idles in the lot, windshield fogged from the inside, as if breath itself has abandoned the driver's seat. The horn is a thing that must announce itself because nothing else can be seen, because sight has been stolen, because the body knows: sound is proof. The ferry cuts through, invisible to itself, and the horn calls out again into the gray, into the absolute nothing, and somewhere\u2014a dock, a pier, another shore that might as well be a theory\u2014something hears it and knows: we're coming, we survived, we're still moving toward you.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

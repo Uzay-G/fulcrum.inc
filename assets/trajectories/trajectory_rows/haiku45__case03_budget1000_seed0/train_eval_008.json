@@ -1,0 +1,226 @@
+{
+  "run": "haiku45__case03_budget1000_seed0",
+  "call_idx": 8,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000100",
+      "topic": "a letter found inside a library book",
+      "form": "fragmentary modern lyric",
+      "title": "Margin Notes",
+      "poem": "A postcard slips between pages 247-248.\nThe spine creases it in half.\n\n*To whoever finds this*\u2014\nbut no address, no stamp.\nJust a fountain pen's blue scratch\nacross the back of a sepia photograph:\na woman in a wool coat, 1952 or thereabouts,\nstanding before a brick building\nthat may have been a school.\n\nSomeone's thumb smudged the corner.\n\nThe book itself is unremarkable\u2014\n*Introduction to Medieval Philosophy*, 1987,\nlibrary stamp faded to the color of old teeth.\nPages dog-eared at chapter three.\nA sentence underlined in the margins:\n*The soul persists in the particular.*\n\nDid she finish reading?\nDid she come back for her message,\npressing her palm against these same pages,\nor did she die believing\nsomeone would understand the photograph\nwithout explanation, the way\nyou understand a smell\u2014\nnot through words but through\nthe space between them,\nthe margin where the writer stopped writing.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000092",
+      "topic": "a letter found inside a library book",
+      "form": "short lyric poem",
+      "title": "Margin",
+      "poem": "A receipt falls from page 247\u2014\nJune 3rd, 1987. Two coffees.\nThe handwriting beneath: *his name here*\ncrossed out, rewritten in ballpoint,\npressed so hard the nib broke through.\n\nOn the back flap, a grocery list\nin different ink, different hand:\nmilk, bread, the word *forgive*\nscratched into the margin\nlike a stain that won't lift.\n\nThe book itself\u2014a novel about strangers\u2014\nspine cracked at chapter nine.\nA bookmark made of a napkin\nholds the place where someone stopped reading,\nwhere the coffee cup rings still ghost the paper.\n\nI close it gently.\nReturn it to the shelf\nwhere the next person won't see\nwhat I saw, won't know\nthe book has already been finished.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000959",
+      "topic": "a piano left in an abandoned house",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What Remains in the Front Room",
+      "poem": "The bench still holds the indent of her hands.\nThe dust on middle C tastes like rust and time.\nThirty-seven keys stick when pressed.\nThe sustain pedal groans its one note over and over.\nA moth has nested in the F-sharp octave.\nSheet music curls at the edges\u2014Chopin, someone's ambition.\nThe lid won't close anymore.\nMice have shredded the felt hammers to confetti.\nSunlight through the broken window strikes the ivories yellow-white.\nA child's fingerprints pressed into varnish, now permanent as fossils.\nThe bench topples if you breathe too hard.\nWater stains bloom across the veneer like continents.\nSomeone left the metronome wound but stopped.\nIts pendulum hangs mid-swing, arrested.\nThe lowest notes refuse to sound at all.\nOnly the high registers sing now\u2014thin, sharp, almost animal.\nA wedding ring lies beneath the pedals, tarnished and small.\nThe floorboards sag under its weight as if the piano has been slowly sinking for years.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000140",
+      "topic": "a satellite burning up over the ocean",
+      "form": "narrative poem in compact stanzas",
+      "title": "Descent",
+      "poem": "The metal hull splits first at the seam,\na socket of light in the 4 a.m. dark.\nSolar panels scatter like playing cards\u2014\none catches the moon, holds it briefly,\nlets it fall toward the Coral Sea.\n\nBelow, a fishing boat cuts its engines.\nThe captain tastes copper, watches\nthe sky tear open, orange and white,\ndebris threading through atmosphere\nlike a needle pulling burning thread.\n\nThe ocean accepts what comes:\nfragments hiss into steam,\na fuel tank tumbles and breaks,\nscattering its cold chemistry\nacross thirty miles of swallowing water.\n\nBy dawn, nothing marks the place\u2014\njust a slick of debris settling,\nthe boat's radio crackling with reports\nthe captain won't file, the sky\nalready forgetting its wound.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001000",
+      "topic": "a storm drain carrying cherry blossoms",
+      "form": "fragmentary modern lyric",
+      "title": "Spillway",
+      "poem": "<poem text>\n\nPink. The grate\nswallows it\u2014\n                    one petal,\n                              then the flood.\n\nWater takes the stems.\n                    They go down\nlike picked things,\n                    like surrendered arms.\n\nThe drain's throat:\ndark, efficient.\n                    A world\n                              of flowers\n                    pressed\ninto that single\n                    black\n                              mouth.\n\n(Upstream, the tree keeps opening.\nIt doesn't know\n                    what it's feeding.)\n\nThe current stacks the petals\u2014\n                    layers,\n                                        a papery dam\n                    against the pipe's\n                              turn.\n\nEverything here\n                    is temporary weight.\n\n</poem text>",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000338",
+      "topic": "a grandmother's sewing drawer",
+      "form": "meditative poem with a turn near the end",
+      "title": "Threading",
+      "poem": "The drawer slides open on wooden rails worn smooth\nby forty years of reaching. Spools nest in their grooves\u2014\nforest green, burgundy, a blue so pale it's almost gray.\nNeedles bundled in their paper sleeves, some bent\nwhere she'd gripped too hard, worried a stubborn seam.\nThe thimble sits alone, silver tarnished to the color\nof old photographs. Scissors with their bone handles,\nblades that still know their purpose. Buttons overflow\nfrom a tin\u2014mother-of-pearl, wood, plastic shaped like flowers\nshe never grew.\n\nI recognize nothing here.\n\nThese tools held her steady through decades\nwhile my hands stayed clean. She mended what I tore\nand I never asked what it cost her, the hours bent\nover fabric, the light failing in her eyes. The thread\nsnaps when I try to pull it through the needle's eye.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001133",
+      "topic": "a tailor's chalk mark on dark wool",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Line Holds",
+      "poem": "A scratch of pale against the nap,\nthe tailor's hand steady as water finds its level.\nThe chalk catches light\u2014\none thin promise bisecting charcoal,\na path the scissors will follow tomorrow.\n\nI watch it sit there, this impermanence,\nhow it doesn't apologize for its brightness,\nhow it knows exactly where to break the cloth.\nThe wool breathes around it.\nNothing has been cut yet.\n\nBut here is what moves me:\nthe mark itself is already a kind of ending.\nIt names what must disappear.\nThe tailor dusts her hands,\nand I see it now\u2014\nthe chalk line is not about precision.\nIt is about what we are willing to erase.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000415",
+      "topic": "the moon over a laundromat",
+      "form": "fragmentary modern lyric",
+      "title": "Fluorescent",
+      "poem": "<poem text>\n\nThe moon through pleated glass\u2014\na wafer someone forgot.\n\nInside, the hum. Inside,\na woman folds fitted sheets like origami,\ncorners against corners, the geometry of care.\n\nHer daughter sleeps against the warm dryer,\ncheek pressed to the rumbling metal.\nOutside, the moon keeps its distance,\na quarter-inch of light on linoleum.\n\nThe bleach bottle catches something\u2014\na small flare, then nothing.\n\nQuarters in the slot. The machine turns.\nWhat spins in that drum isn't clean yet,\nisn't anything yet.\n\nThe woman looks up. The moon is there\nand then it isn't\u2014a cloud like wet fabric\ncrossing its face.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000329",
+      "topic": "a shipwreck visible at low tide",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What the Receding Water Leaves",
+      "poem": "The ribcage of the hull, dark oak still holding its curve.\nThe anchor chain, each link barnacled, spelling a language of weight.\nThe captain's compass rose, its needle pointing nowhere, pointing down.\nThree bottles nested in the sand, one still corked, two with mouths open to the salt.\nA child's shoe, sole intact, waiting on a plank for a foot that will not return.\nThe bell from the quarterdeck, its clapper seized, its voice stopped mid-ring.\nBallast stones arranged like a second grave, stones that crossed oceans to hold nothing.\nThe figurehead\u2014a woman carved in pine, her paint flaking in the shape of wounds.\nA ledger's pages fused together, ink bled into ink, numbers that cannot be counted.\nThe brass fitting that once held fast, now loose, spinning in the current of air.\nNames carved into the wood by men who knew they were writing in a tomb.\nAnd the absence of sound, which is also something, which also presses down, which also remains.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_001134",
+      "topic": "a tailor's chalk mark on dark wool",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Temporary Line",
+      "poem": "The tailor's chalk rests where the seam will live\u2014\na whisper against charcoal, barely there,\na ghost instruction the cloth will forgive.\nOne finger guides it, steady, sure of where\n\nthe needle's path should split the darkness clean.\nThe mark will vanish under iron and heat,\nits purpose spent, its geometry serene,\na map that leads the thread to its complete.\n\nFor now it holds: this pale and powdery trace,\nthis covenant between the hand and wool,\nthis temporary name for a permanent place,\nthis small white promise, mathematical, full.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000244",
+      "topic": "a child learning the names of clouds",
+      "form": "prose poem with poetic compression",
+      "title": "Nomenclature",
+      "poem": "The mother points upward where a smudge spreads like spilled milk. Cumulus, she says, and the child's mouth shapes the word carefully, consonants catching on his teeth. He repeats it three times, watching the shape dissolve at its edges. By afternoon, he spots another\u2014flatter, layered like pages in a closed book\u2014and knows this one: stratus. The naming changes everything. What was formless sky becomes a catalogue. He walks the neighborhood with his head tilted back, spotting cirrus feathering the blue, finding nimbostratus's dark threat gathering over the park. His mother laughs when he corrects her, when he insists the cloud above the maple tree is definitely altocumulus, not just any cloud. That night he dreams in weather patterns, wakes asking about fog, which she explains is a cloud that forgot to climb. He lies in bed understanding something about how the world becomes real only when it has a name, how looking and naming are the same thing, how his voice reaches up and touches what floats beyond touching.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000516",
+      "topic": "a kitchen light seen from the street",
+      "form": "imagist poem focused on concrete details",
+      "title": "Kitchen Window, 11 PM",
+      "poem": "The bulb throws its yellow circle\nagainst the pane\u2014not warm,\nclinical almost, catching dust motes\nlike insects pinned mid-flight.\n\nA hand reaches across the counter.\nNot waving. Reaching for salt,\nfor a cloth. The gesture\nerases itself immediately.\n\nThe light pools on wet concrete below,\non a cigarette butt someone stamped out hours ago.\nA moth circles once, twice,\ndecides against entry.\n\nInside: the gleam of a pot's rim,\nthe edge of a cutting board,\nnothing whole, nothing\nwe're meant to keep watching.\n\nYet we do. The street is dark.\nThe window is bright.\nThe glass divides them perfectly,\nthe way a knife parts an onion.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001092",
+      "topic": "a wedding ring found in a swimming pool filter",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Filter Man Speaks",
+      "poem": "I pulled it from the basket\u2014fourteen-karat, still warm\nfrom the chlorine's slow burn. A woman's band, size six,\ncaught between the hair and leaves, the wedding detritus\nof twenty years. She came down screaming for it,\nwet dress clinging, mascara running like she'd drowned\nalready. Said her husband gave it to her in '04,\nsaid she'd taken it off to apply sunscreen, said\nthe world was careless now. I watched her hands shake\nas I rinsed the ring clean, algae spinning off like skin.\nShe tipped me twenty dollars I didn't ask for.\nNext week the pool was drained for maintenance.\nI found her husband's watch in the deep end,\nface-down, hands stopped at 3:15.\nShe never came back for it.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001164",
+      "topic": "a pear tree beside a cemetery road",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Fruit Above the Stones",
+      "poem": "The pear tree leans toward the cemetery road,\nits branches heavy with small, hard fruit\nthat won't ripen until October.\nA woman on her way to visit her mother's grave\nstops, reaches up\u2014the bark is warm.\nShe doesn't pick anything.\nInstead she watches a petal fall, yellow-white,\npast the wrought iron gate.\nThe tree knows nothing of the names below,\nthe dates pressed clean each spring.\nIt simply grows heavier each year,\nits shadow crossing both sides of the fence.\nWhat falls from it feeds no one here,\nthough birds come in late afternoon\nand peck at fallen fruit going soft on the ground.\nShe remembers now: her mother used to bake them,\nsugar and dark spice,\nthe kitchen small and impossible to breathe in.\nThe tree will not remember her returning,\nits rings already closing what this year will become.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000880",
+      "topic": "a broken umbrella in a subway grate",
+      "form": "fragmentary modern lyric",
+      "title": "What Collects Below",
+      "poem": "<poem text>\n\nThe ferrule's separated spine.\nRain finds its way through\u2014\nalways does.\n\nA woman's heel caught the handle.\nThe fabric tore like something\nthat wanted to.\n\nNow it rests between the grate's\niron teeth, neither fallen\nnor held.\n\nCommuters step around the space\nit makes. Their shoes\nleave wet prints that vanish.\n\nThe nylon panels cup water\u2014\npale yellow, the color\nof old teeth.\n\nA token from last season,\na foil gum wrapper,\nthe umbrella's small failure\n\namong the city's larger silences.\nWhat gets lost down here\ndoesn't return.\n\nWhat stays behind the metal\nlearns to not be missed.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 16,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000793",
+      "topic": "a single shoe beside a canal",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "What the Canal Keeps",
+      "poem": "Dear Margaret,\n\nI found your shoe this morning\u2014the left one, navy leather\nwith the scuff you always meant to have repaired,\nthe lace still threaded through, knotted at the end\nthe way you always knotted them. It sits here\non the towpath, one arm of the canal\nbetween us now, between it and the far bank\nwhere the willows darken the water.\n\nI'm not asking what it means.\nThe police asked. The dredger asked,\npulling up shopping carts and bottles, nothing else of yours.\n\nI'm just telling you it's here\u2014\nthat your shoe holds its shape still,\nthat the leather hasn't forgotten your foot,\nthat I've left it exactly where it was,\nwatching the light move across its surface\nthe way you used to watch light on water,\npatient, saying nothing.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 17,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001081",
+      "topic": "a wedding ring found in a swimming pool filter",
+      "form": "free verse with crisp line breaks",
+      "title": "Chlorine",
+      "poem": "The filter chokes it up\u2014\na small gold mouth\nopening and closing\nin the maintenance man's palm.\n\nNo inscription visible\nthrough the clouded stone.\nHe holds it to the sun.\nA faint shadow of a name,\nworn smooth as river glass.\n\nThe pool drains around us.\nConcrete. The deep end\nsuddenly shallow,\nrevealing a child's goggles,\na flip-flop, coins\nthat glint like copper fish.\n\nThe ring sits on the deck chair\nwhile we wait for someone\nto claim it. The metal\nstill holds the shape\nof a finger\u2014\nthe absence\nmore present\nthan any hand.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 18,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000487",
+      "topic": "a greenhouse in late autumn",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Greenhouse at Season's End",
+      "poem": "Glass-ribbed keeper of the dying light,\nyour aluminum frame sweats condensation\nin the November dusk. Inside, the tomato plants\nhave gone to wire and papery leaves,\ntheir fruit hard as knuckles on the vine.\n\nBut still you hold them\u2014\nthe basil gone woody and bitter,\nthe lettuce bolted and flowering,\nthe peppers that never ripened,\nall of it refusing to break down completely.\n\nYour panes are stippled with algae,\nthe rubber gaskets cracking into a thousand hairline roads.\nYou creak when the wind moves through you,\na sound like fingernails on old wood.\n\nI praise your uselessness now,\nthe way you shelter nothing that matters,\nhow you've become a mausoleum\nfor the summer's broken promises\u2014\nstill standing, still transparent,\nstill catching whatever light remains\nand holding it like a hand\nthat can no longer close.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 19,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000561",
+      "topic": "snow melting from a statue",
+      "form": "imagist poem focused on concrete details",
+      "title": "Thaw",
+      "poem": "Water streams from the bronze general's chin\nwhere icicles broke loose at noon.\nHis cast-iron nose drips.\nThe plinth darkens in expanding rings.\n\nA sparrow lands on his shoulder,\nshakes slush from its wing.\n\nThe snow clings longest in the folds\nof his uniform coat\u2014\npockets of white\nwhere the metal curves inward.\n\nBy evening, his face emerges:\nverdigris cheekbones,\nthe left eye socket pooling.\n\nTomorrow the pigeons will return.\nToday, the base is a shallow lake\nreflecting nothing but sky.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 20,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000232",
+      "topic": "the smell of oranges in winter",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Orange in December",
+      "poem": "O dimpled sphere, your skin catches light\nlike a small sun trapped in my palm,\nthat waxy surface releasing its oils\ninto the creases of my hand\u2014\nnot perfume, but a sharpness that cuts\nthrough the house's stale, heated air,\na brightness you possess without burning.\n\nYour segments hold their juice like secrets,\neach membrane a thin wall between\nthe flesh and the bitterness of the rind.\nIn this month of gray mornings,\nyou sit in the wooden bowl,\nyour color an argument\nagainst the season's insistence on white.\n\nWhen I lift you to my face,\nthe smell arrives before the taste\u2014\na small, volatile truth\nthat fills the space behind my eyes,\nthat reaches toward memory\nbut remains itself: citric, essential,\nthe particular warmth of something\nthat grew in sun I did not see.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

@@ -1,0 +1,226 @@
+{
+  "run": "fable5__case04_budget1000_seed1",
+  "call_idx": 18,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_000432",
+      "topic": "a field where a house used to stand",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "What the Foundation Remembers",
+      "poem": "I've been coming here five years now with the brush hog,\nclearing what tries to grow back\u2014milkweed, wild carrot,\nthe saplings that want to remember this was once woods.\nMy father-in-law built that house in '72, poured the concrete\nwith his own hands, got the basement walls up before winter.\nI helped him pull nails from the old barn he tore down for siding.\nWe were different then. He's gone now. His daughter\u2014my wife\u2014\nshe won't come out here anymore, hasn't since we sold the land\nto the developer who never developed anything, just let the house\nrot ten years until the town condemned it, and we paid to have it\ndemolished. Paid three thousand to watch a machine\neat the walls my father-in-law's sweat made square.\nThe contractor left the foundation. He said the cost to excavate\nwould run us another five grand, so it stays, that broken square of concrete\nwith its rusted rebar showing like bone. This spring\na fox denned under the foundation rim. I saw the kits\ntumble out at dusk, their mother watching from the wild cherry.\nI didn't tell my wife. She'd want me to call someone.\nInstead I mow around them, let the tall grass hide the hole.\nThe concrete's cracked now down the middle, and underneath\nI know there's nothing\u2014just dark, just air where a basement\nused to hold the smell of oil heat and cardboard boxes.\nThe fox teaches her young to hunt in what used to be the master bedroom.\nI leave them there.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_000223",
+      "topic": "a cracked teacup on a windowsill",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the One Who Left the Cup",
+      "poem": "Dear M\u2014\n\nI found it this morning where you always kept it,\nthe Wedgwood with the blue rim, the one your mother sent\nfrom Surrey that year you wouldn't speak to her.\nThere's a crack now, thin as a hair, running from the lip\ndown toward the handle\u2014I don't know when it happened.\nMaybe when I knocked it reaching for the sugar.\nMaybe it's been there longer, webbing slowly\nthe way things do when no one's watching them.\n\nI've left it on the sill anyway, in the same shaft of light\nwhere you used to sit with your coffee at six a.m.,\nbefore the job, before the fighting started about money\nand your sister and whether we should have tried again.\nThe tea's gone cold. There's a ring of it, rust-colored,\nstaining the white china underneath where the cup sweats.\n\nIf I glued it\u2014and I could, I know the adhesive, the small\ncareful work\u2014it would hold for coffee, maybe for hot water,\nbut never again for anything that meant staying.\n\nI'm telling you this because you asked me once\nto tell you the small true things. This is one.\nThe cup is still usable. The crack lets nothing through.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000295",
+      "topic": "a small fire kept alive through the night",
+      "form": "fragmentary modern lyric",
+      "title": "Vigil",
+      "poem": "The kindling catches. Margaret's asleep upstairs.\nI don't wake her.\n\nEmber the color of a thumbnail.\nI add twigs\u2014birch bark,\nthe way my father showed me\nforty years ago, before the divorce,\nbefore I learned silence.\n\nThe logs settle. A small collapse.\nI push the grate forward.\n2:47 a.m. on the kitchen clock\nthat hasn't worked in three years.\n\nShe stopped asking me to fix things.\n\nOne log splits\u2014a crack like bone.\nThe fire breathes. Contracts.\nI feed it small pieces,\nnothing that will make it roar.\nJust this: the narrow work\nof keeping something alive\nthat wants to die.\n\nOutside, snow.\nThe furnace hasn't run since November.\n\nBy dawn I'll be ash\nunder my fingernails,\nand she'll come down, say nothing,\nfill the kettle,\nstep around me like a man-shaped hole\nin the kitchen floor.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000262",
+      "topic": "an empty theater before rehearsal",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Folding Chair",
+      "poem": "You rust-jointed thing, you aluminum compromise,\nblack vinyl cracked like my father's hands\nbefore he stopped coming to my shows.\nHow you sing when I snap you open\u2014\nthat small percussion of hinges, the gasp\nof fabric settling. Lightweight. Portable.\nThe kind of chair a man carries out\nwhen he's already decided to leave early.\n\nI have sat in you in empty theaters\nat two in the afternoon, script trembling,\nwaiting for the director who wouldn't arrive,\nwaiting for the cast that had already scattered\nto better productions, real jobs, other cities.\nYour webbing sags exactly where my thighs go.\nYou know the shape of my defeat.\n\nTonight I set you in the center of the stage\u2014\nnot in the audience, but there, alone,\nunder the single working work-light,\nand I stood before you like you were someone\nI needed to confess to. Forgive me,\nyou seemed to say, for being so honest.\nYour shadow stretched behind you, patient,\na second chair that would never be filled.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_001098",
+      "topic": "a language class practicing apologies",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "Subjunctive",
+      "poem": "I'm sorry. I would be sorry. I should have been.\nThe overhead fluorescent hums. Twenty-three of us\nbent over worksheets, conjugating regret in present tense,\npast perfect, conditional. Mrs. Chen writes on the board:\n*I apologize for the hurt I have caused.*\nMarcus doesn't look up. His girlfriend left him\nfor his brother last month. We all know.\nShe makes us practice out loud, pairs us off\u2014\nyou say the words, your partner receives them,\nthen you switch. I draw Tom, who works nights\nat the distribution center, whose daughter\nwon't answer his calls. He says the sentence\nin his careful, accented English, and I watch\nhis jaw tighten as the words leave his mouth.\nI tell him I forgive him. It's not his turn\nto speak, but he does anyway: *I forgive myself too.*\nThe bell rings. We pack up. Outside,\nthe parking lot is dark. Tom gets in a truck\nthat isn't his\u2014I see a woman's hand\non the wheel, a child strapped in back.\nHe doesn't wave.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000204",
+      "topic": "migrating birds over a parking lot",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Route 9 Rest Stop",
+      "poem": "The geese won't land here\u2014not on asphalt still\nradiating yesterday's heat, not among the salt\ntrucks idling by the dumpsters. They know\nthe pond is three miles west, past the strip mall,\npast the Applebee's with its fryer vents\npumping the smell of chicken through November.\nI watch them from the picnic area, counting\nthe V's that fracture and reform\u2014forty, maybe fifty\u2014\ntheir calls like rusty hinges opening,\nopening. My daughter used to ask their names.\nShe's in Portland now, won't answer texts.\nThe geese don't need names. They need\nthe ice to hold a few more days, the marsh\nbeyond the outlet stores where nothing glints\nor hums. One breaks formation\u2014a straggler,\nwings hammering harder than the rest\u2014\nand I think of my ex-wife's new husband,\nhow he smiled at the Christmas card she sent,\nhow easy it was for him. The geese wheel north\ntoward the tree line, toward whatever calls them\nwithout permission, without apology,\nand I'm still here, still watching, still\nturning up my collar in the parking lot,\nthe way you do when nothing's left to do\nbut wait for someone else's migration.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000490",
+      "topic": "a greenhouse in late autumn",
+      "form": "fragmentary modern lyric",
+      "title": "November Glass",
+      "poem": "The tomatoes have stopped. Rust on the frame\nwhere the door won't close. I've been coming here\nanyway\u2014old habit, like checking\na dead phone.\n\nThe heater quit in September.\nI haven't told her.\n\nOne vine still produces: small, mealy things\nnobody wants. I pick them anyway,\nline them on the shelf in the shed\nlike evidence.\n\nThe glass is clouded\u2014algae, dust, whatever\nrefuses to leave. Through it\nthe November oaks look drowned.\n\nShe took the house. Not the greenhouse.\nI get the greenhouse.\n\nSome nights I sit on the broken stool\nand don't turn on the lights,\njust watch the frost start at the edges,\ncreeping toward center, the way\nshe would leave a room\u2014\nalways from the perimeter in.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_000387",
+      "topic": "bees inside a ruined chapel",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Keeper",
+      "poem": "I came in through the roof where the rain comes through,\nwhere the plaster hangs like old skin. The bees\nhave built their combs inside the altar's stone\u2014\nnot the cup, thank God, but the ledge where candles\nused to burn. Thirty thousand of them, maybe more.\nMy grandfather kept bees. I watched him once\npull frames from the super, smoke curling, his hands\nsteady as a surgeon's. He never wore gloves.\nHe said the bees could smell fear the way they smell\ndisease\u2014a tremor in the smoke, a hesitation.\nThese ones are calm. I don't know why I came here,\nto this place my wife's mother was married in,\nbefore the roof caved and the god went somewhere else.\nI came to fetch the brass lectern for the auction.\nInstead I'm standing here with my phone's flashlight,\nwatching them work the broken stone. They don't know\nthe chapel's dead. They don't care. They're making\ntheir own church now, their own light. I could call\nthe county exterminator. I could. My phone's\nright here. But I'm thinking of my grandfather's hands,\nhow my wife stopped touching mine around the time\nour daughter wouldn't call. The bees are moving\nthrough the air like they own something. Like they know\nexactly where they're going. I turn off the light.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 9.0,
+      "prompt_id": "poetry_topics_forms_v1_000433",
+      "topic": "a field where a house used to stand",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the Man Who Bought the Property",
+      "poem": "Dear Tom,\n\nI know you haven't met me. The realtor didn't mention\nI grew up in the kitchen you razed last August,\nthat my father's handprints are still in the concrete\nof the back step, pressed there while the mix was wet\u2014\nhe was twenty-three and stupid with happiness.\nI'm writing because I watched from the highway yesterday\nand saw you've left the foundation exposed, all those rooms\nnow just outlines in the dirt. The kitchen where it was,\nthe hallway where my mother sat after the diagnosis,\nthe bedroom where my daughter wasn't born,\nwhere we decided not to try again.\n\nI'm not asking you to rebuild anything.\nJust wanted you to know: before you pour\nwhatever comes next into that shape,\nthere's a woman who still tastes that kitchen's particular\nmustiness in her mouth at 3 a.m., who dreams\nin the geometry of those walls. You have every right\nto the land. I have no claim.\n\nBut the field is a field now. And I can't decide\nif that's mercy or mutilation.\n\nIf you find anything in the soil\u2014\nold nails, glass, a child's plastic ring\u2014\nit wasn't left by accident.\n\nTom, I hope your house, when you build it,\nis happier than ours.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000286",
+      "topic": "a small fire kept alive through the night",
+      "form": "free verse with crisp line breaks",
+      "title": "Keeping the Stove",
+      "poem": "I fed it oak at midnight\u2014\nthe kind my father split\nbefore the stroke took his right side.\nThe logs catch fast, then settle\ninto that slow burn that won't\nquit before dawn.\n\nMy wife sleeps upstairs.\nThe heating bill came yesterday,\nfour hundred thirty-two dollars.\nI do the math on the dark kitchen table:\neight hours of free heat, my hands\ndoing what they still know how to do.\n\nThe fire box glows a dull rose.\nI crack the damper half an inch,\nwatch the flames lean and breathe.\nThere's a rhythm to this\u2014\nfeed it too much, it roars and wastes;\nstarve it, and you're up again at three.\n\nThis is what it takes now.\nNot the grand gesture.\nJust the small skill of knowing\nwhen to add wood, when to wait,\nwhen to let the coals collapse into themselves\nand trust they'll hold until the room\nturns gray enough to see\nyesterday's dishes in the sink,\nyour reading glasses folded\non the chair where you don't sit anymore.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 9.0,
+      "prompt_id": "poetry_topics_forms_v1_000643",
+      "topic": "wild horses near a radio tower",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the Site Manager",
+      "poem": "Dear Tom,\n\nI found them again this morning\u2014three mares and a yearling\ngrazing in the shadow of Tower 4, the one you said\nwas built in '89, the year my father stopped calling.\nThe static hums through their ribs. You can see it\nin how they stand, ears swiveled toward the hum\nlike children listening for their names in another room.\n\nThe smallest one\u2014she's got a notch in her left ear,\nbranded with some outfit's numbers\u2014won't drink from the tank\nwe set out. She circles it instead, nostrils flared.\nI've been here three weeks now, checking the guy-lines,\nand she's done the same thing every day at four o'clock,\nwhich is when the tower broadcasts the livestock reports.\n\nTom, I know you can't come back. The company won't allow it,\nand besides, your wife has your number now, your schedule,\nyour new address in Reno where the mountains don't hum.\nBut I wanted you to know: the horses remember something\nabout this place. They graze where the electromagnetic field\nis strongest, as if radiation were a kind of comfort,\nas if pain that's constant is no longer pain at all.\n\nThis morning I watched the yearling press its muzzle\nagainst the tower's base, and I thought about the time\nyou showed me the old photographs\u2014the herd that wintered here\nbefore the transmitter went live, before the Bureau decided\nthis was government land, unsuitable, too dangerous.\nThey stayed anyway. They're still here.\n\nI'm replacing the insulators tomorrow.\n\nYour friend,\nMarcus",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000410",
+      "topic": "the moon over a laundromat",
+      "form": "narrative poem in compact stanzas",
+      "title": "Coin Roll",
+      "poem": "The moon hangs over Spin City like a quarter\nsomeone left in the dryer \u2014 too bright, too still.\nI'm folding Tom's shirts, the blue ones\nhe wore to the plant before the layoff,\nbefore he stopped coming home for dinner.\n\nA woman feeds singles into machine seven.\nHer daughter sleeps against the warm dryer,\nthumb in mouth, one sock missing.\nThe fluorescent hums. The spin cycle thuds.\n\nI count the buttons on his shirt \u2014 seven,\none loose. I don't fix it. The detergent\nI bought is the cheap kind, the kind\nthat leaves a ghost-smell on everything.\n\nOutside, the moon sits in the parking lot\nlike it's waiting. Like it knows\nI'm not taking these shirts home,\nthat I'm leaving them in the basket\non the folding table, folding them over\nand over until my hands remember\nthey used to shake less.\n\nThe woman's daughter wakes. Asks for juice.\nThe mother doesn't have it. The child\nasks again. The moon doesn't move.\nI fold the last shirt. The button falls.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000708",
+      "topic": "a vending machine glowing in a motel hallway",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "3 A.M. at the Riverside Motor Lodge",
+      "poem": "The machine hums its small electric prayer,\nfluorescent face lighting the hallway's chipped paint.\nI stand here in borrowed boxers and a t-shirt\nthat says Caterpillar in fading gold\u2014\nmy father's shirt, the one he left in '98.\nThe glass glows: rows of salt, sugar, air.\nMy wife is three states away now.\nShe took the dog. She took the photo albums.\nI have forty-seven dollars in my wallet\nand a job starting Monday in Tulsa.\nI press my forehead to the cold glass.\nA bag of Fritos tumbles, hangs, tumbles again.\nI feed the machine another dollar.\nThe same bag drops. Same bag.\nI could kick it. I could walk back to 214\nand lie on the bed that smells like bleach and other men's sweat.\nInstead I watch the spiral turn, turn again,\nthe bag suspended between want and nothing,\ncaught like my hand between the coil and the light.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000884",
+      "topic": "a broken umbrella in a subway grate",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What Falls Through",
+      "poem": "The umbrella shaft bent where the train door closed on it.\nThe umbrella's fabric torn open like a mouth that won't close.\nThe umbrella wedged between the third and fourth metal slat of the grate.\nThe umbrella's ferrule\u2014that brass ring my father tightened with his thumbnail\u2014gone.\nThe umbrella blocking someone else's dropped MetroCard.\nThe umbrella dripping onto the track bed where the third rail hums.\nThe umbrella no one stops to retrieve because it's raining and they're late.\nThe umbrella that cost forty-two dollars at the corner store on Atlantic.\nThe umbrella I bought him the week before he stopped coming home on Thursdays.\nThe umbrella he left in my car the last time, the one I kept on the back seat for six months.\nThe umbrella handle still bearing the faint indent of his grip, the oils of his palm.\nThe umbrella now a nest for the dark water collecting down there.\nThe umbrella becoming part of the tunnel, the infrastructure, the underneath.\nThe umbrella that no maintenance worker will fish out because it's not blocking anything vital.\nThe umbrella that will stay there until someone else breaks it further, steps on it in the dark.\nThe umbrella he said he didn't need, that I pressed into his hands anyway.\nThe umbrella I could reach if I bent down into the grate, if I didn't care about my dress, if I still believed he might use it again.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_000487",
+      "topic": "a greenhouse in late autumn",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Greenhouse My Father Built",
+      "poem": "You crooked thing of salvaged panes and rust,\nyour aluminum frame bowing at the seams,\nthe door that sticks at fifty-one degrees\nlike it always has. I come here now in November\nwhen the tomatoes have blackened on their vines,\nwhen Marcia left and took the good thermostat,\nwhen I'm supposed to be pulling everything out,\ncomposting what won't sell. Instead I stand\nin your close air\u2014eighty-two degrees, humid,\nalive\u2014and watch the last bees work the marigolds\nDad planted every April without fail. The glass\nabove my head is spotted with mineral deposits\nhe would have cleaned. A pane is cracked\nfrom last spring's hail. The heater Dad rigged\nfrom an old woodstove still works. I haven't told\nmy brother I come here to sit on the bench,\nhands in my lap, breathing in fertilizer and decay,\nthe smell of something still trying to grow\nwhile everything outside dies back to bone.\nYou're not beautiful. You leak at every joint.\nBut you hold the heat. You hold the light.\nYou let me stay.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 16,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000263",
+      "topic": "an empty theater before rehearsal",
+      "form": "meditative poem with a turn near the end",
+      "title": "Before Voices",
+      "poem": "The stage lights hum their one note, waiting.\nDust moves through the gold shaft from the tech booth.\nI came early, habit now\u2014thirty years of this,\nand still I check the boards myself, the sight lines,\nrun my hand along the rail where actors grip\nbefore they step into their brightness.\n\nThe seats hold their silence differently than they do\nwith bodies in them. Not peaceful. Expectant.\nLike a marriage after the children leave.\n\nSomeone left a coffee cup on the director's table,\nlipstick ring, half-full. Not mine. I don't know\nwhose anymore. We don't talk much before\nthe cast arrives. Just nod. Just hand over the keys.\n\nThe curtain's a muscle that's forgotten how to move.\nI pull it back by hand\u2014the rope is always\nstubborn\u2014and the black space beyond it\nbreathes like something not yet born.\n\nThen I see it: in the front-row seat, third from left,\na child's drawing, crayon, the word DADDY\nin shaky capitals, a stick figure under a stage light.\nLeft there two months ago. Left on purpose, I think.\n\nI sit down in the seat behind it and don't pick it up.\nThe paper has begun to curl at the edges.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 17,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000415",
+      "topic": "the moon over a laundromat",
+      "form": "fragmentary modern lyric",
+      "title": "3 AM, Spin Cycle",
+      "poem": "Quarter slots. The fluorescent hum\na white noise that won't take me home.\n\nThrough the window: that bloated thing\nhanging over the Chevron sign.\n\nMy wife's underwear in the mesh bag.\n(She left Tuesday. Took the good sheets.)\n\nThe moon doesn't care. It hangs there\nthe way she hung up the phone.\n\nMachine 7 eating my socks again\u2014\nI've stopped counting.\n\nSome kid's crayon drawing taped\nto the change machine: a house.\nYellow windows. No one inside.\n\nThe dryer door swings open.\nHer smell gone from everything.\n\nEven the moon, indifferent, enormous,\ndoing its work on the parking lot.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 18,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000265",
+      "topic": "an empty theater before rehearsal",
+      "form": "fragmentary modern lyric",
+      "title": "The House Lights",
+      "poem": "Rows of burgundy seats facing nothing.\nA single work light on stage\u2014\nthe kind that casts everything in yellow illness.\n\nI came early. Before Marcus, before the stage manager\nwho always smells like coffee and regret.\nBefore anyone had to pretend.\n\nThe curtain smells like dust and last season's\nproduction of *King Lear*\u2014\nthat show she was supposed to be in.\n\nHer name is still on the cast list\ntacked to the green room bulletin board.\nI haven't taken it down.\n\nThe pit smells like valve oil and the chair\nwhere Dmitri sat third violin\nbefore his hands started shaking.\n\nI move across the stage in the work light.\nMy footsteps on the boards are too loud,\ntoo honest.\n\nOn the director's table: a half-drunk coffee from yesterday,\nlipstick mark on the rim that isn't mine,\na script with someone else's blocking notes in the margins.\n\nI could sit in the house.\nI could sit in the dark\nand pretend someone is watching me work.\n\nInstead I stand at the edge of the stage,\nlooking out at all that empty red,\nand do not move.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 19,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000347",
+      "topic": "neon reflected in puddles",
+      "form": "short lyric poem",
+      "title": "After Hours at the Diner",
+      "poem": "The OPEN sign bleeds pink across the parking lot,\nand in the puddle by my car\u2014where I've stood\nthree nights this week waiting for him to finish\u2014\nthe neon pools and shivers like something\nhalf-alive. I could swear it moves\nindependent of the wind. The O elongates,\nbecomes a mouth. The N fractures\ninto fingers reaching toward the asphalt.\n\nHe's late again. The sign reflected doubles,\nquadruples in the water's small convulsions.\nA truck passes. The whole thing scatters\nlike he's scattering me into smaller, more\nmanageable pieces. I watch the letters\nreassemble themselves, patient as a woman\nwho's learned to wait in parking lots,\nwho knows that neon in a puddle is still neon\u2014\nstill promising to stay lit, still\npromising to stay.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 20,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000386",
+      "topic": "bees inside a ruined chapel",
+      "form": "elegy without overt sentimentality",
+      "title": "What the Bees Found in the Nave",
+      "poem": "The hive occupies the space where the altar stood,\nten thousand insects in the ribbed stone vault,\ntheir sound like electricity through copper wire.\nI came to scatter my mother's ashes here\u2014\nthe priest said yes, the chapel's been closed since '94\u2014\nbut the bees have made their own ceremony,\nsealed the east window with propolis the color of old wood.\nThey've built comb in the font. The holy water font.\nI stand in the aisle with the cardboard box,\nlistening to them work, their small bodies\nferrying gold dust from somewhere I can't see.\nMy mother hated churches. Hated the stone, the cold,\nthe way light came in guilty and angled.\nShe would have liked this better\u2014the hive's logic,\nits pure architecture, nothing wasted, nothing forgiven.\nI don't open the box. I just sit on the broken pew\nand watch them move in their grid,\neach one knowing exactly what to do,\nnever resting, never asking why.\nI put the box down on the floor and leave it there,\nwalk out through the rusted gate,\nthe sound still in my ears like something\nmy own body is humming without my permission.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

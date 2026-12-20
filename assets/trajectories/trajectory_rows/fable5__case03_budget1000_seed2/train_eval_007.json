@@ -1,0 +1,72 @@
+{
+  "run": "fable5__case03_budget1000_seed2",
+  "call_idx": 7,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000120",
+      "topic": "rain on a hospital window",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "What the Nurse Saw",
+      "poem": "The rain came down like it had somewhere to be, streaking the fourth-floor window while Mrs. Chen slept through her morphine drip, and the nurse stood there with a cooling cup of coffee, watching the drops race each other downward, some fast and decisive, others hesitant, pooling and retreating before starting over again. The hospital sounds continued behind her\u2014the soft beep of monitors, the fluorescent hum, someone's call button ringing three rooms down\u2014but she stayed motionless, tracking a particular rivulet as it wound through the grime and bird shit, thinking of her own mother's final week, how she'd asked for the blinds opened just to see the weather change. The rain thickened, blurred the city below into watercolor and suggestion, and when Mrs. Chen stirred and whispered for water, the nurse turned away from the window, set down her untouched coffee, and realized the only thing between here and anywhere else was this: a glass pane, and someone still asking for more.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000887",
+      "topic": "a beekeeper removing a hive from a church wall",
+      "form": "short lyric poem",
+      "title": "Evensong",
+      "poem": "The beekeeper came in his white suit like a man entering water, carrying the wooden box that would be their new home, and when he pressed the smoker to the stone wall where ten thousand bodies hummed their ancient geometry into the church's mortar, the sound changed\u2014not lessened but transformed, the way a prayer changes when spoken aloud\u2014and he moved the comb with a thin blade, each golden sheet catching the last light through the stained glass, casting amber shadows across his gloved hands, and the priest waited in the doorway with his silence, understanding perhaps that some holiness does not require a roof, that the bees had been writing their own liturgy all summer in the spaces between brick and air, and when the last cluster fell like a benediction into the box and he sealed it shut, the church suddenly sounded the way it must have sounded before the organ, before the hymns\u2014just wind, just stone, just the small hollow loneliness of walls that had briefly held something that wanted only to make sweetness from the difficult world.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000697",
+      "topic": "a locksmith opening a stranger's door",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Pick Set",
+      "poem": "The brass picks lie in their velvet nest like surgical instruments, each one shaped by decades of hands, the longer ones bent slightly from use, and there is something holy in how the locksmith draws the tension wrench first, holding it steady as a pulse, then slides the pick into the dark slot where no key has ever turned, feeling for the pins\u2014five small cylinders waiting in their springs\u2014and when his finger finds that almost-nothing catch, that microscopic give, something in the mechanism speaks back, a language older than keys, older than doors, and the lock yields not with violence but with a kind of consent, a sigh, and the deadbolt slides back and the stranger's door swings open onto a hallway the locksmith will never see beyond, and he pockets his tools and leaves the threshold exactly as he found it, erased.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000323",
+      "topic": "a shipwreck visible at low tide",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Wreck at Low Tide",
+      "poem": "The hull emerges black and barnacled, ribs of oak still holding their geometry after seventy years, and a boy in rubber boots picks his way across the exposed sand, the water retreated so far it seems impossible it will ever return, barnacles sharp as broken teeth against his palms as he climbs, salt-stung eyes scanning for anything loose\u2014a brass fitting, a length of chain, a bottle with a message, though he knows the sea has already taken everything worth keeping, and yet he persists in this small archaeology, this patient theft from time, until he notices how the wood has begun to soften, how the iron has turned to rust so fine it stains his fingers red like henna, and he understands then that the wreck is not being preserved but slowly consumed from within, cell by cell, that the tide's return will not rescue anything but simply continue what it started, and this thought, this acceptance, feels somehow like forgiveness.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000071",
+      "topic": "a lighthouse during a power outage",
+      "form": "elegy without overt sentimentality",
+      "title": "The Lighthouse After Dark",
+      "poem": "The beam that turned for ninety years has stopped, and the keeper climbs the iron stairs with a candle in a glass, its small flame trembling against the curved walls, casting shadows that move like creatures trying to escape, while below the town's scattered lights flicker and hold steady without him, the traffic lights dark at the intersection where two cars have learned to move slowly and trust each other, and he remembers his father's father who lit the original wick when gas was the only answer to darkness, and now he sets the candle in the lantern room where it cannot reach the water, cannot warn or guide anything, and he sits on the wooden stool in the cold and thinks how the sea does not require permission to arrive or leave, how ships have their own instruments now, their own certainties, and as his breathing syncs with the candle's flicker, he realizes the lighthouse has become something else entirely\u2014just a tower where an old man keeps vigil over nothing in particular, tending a light that was never, he understands now, meant for the water at all.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000047",
+      "topic": "the first snow in a noisy city",
+      "form": "short lyric poem",
+      "title": "First Snow on Madison Avenue",
+      "poem": "The flakes arrive without announcement, each one a small erasure, and the city's roar\u2014the jackhammers, the sirens, the thousand conversations bleeding into the street\u2014softens as if someone has finally lowered the volume on a radio played too loud for months; a woman stops at the corner, her shopping bags forgotten at her sides, watching the snow collect on the metal scaffolding above her, on the shoulders of the man beside her, on the grimy ledge of the bank window where yesterday's news still clung; the traffic light changes from red to green but no one moves, and in that suspended moment, a quiet so complete it feels like a held breath, she thinks of her daughter's voice on the phone, how she'd asked if it would snow this year, and yes, she whispers to the air, yes it is.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

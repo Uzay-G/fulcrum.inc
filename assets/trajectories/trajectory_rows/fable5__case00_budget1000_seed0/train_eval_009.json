@@ -1,0 +1,160 @@
+{
+  "run": "fable5__case00_budget1000_seed0",
+  "call_idx": 9,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000624",
+      "topic": "a pharmacy receipt used as a bookmark",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Receipt",
+      "poem": "The paper curled at edges where your thumb\nhas bent it back these weeks\u2014a bookmark pressed\nbetween the pages of a book about\nthe body's slow betrayals, spine of blue.\nThe itemized account of what you bought\nto manage what won't manage itself: the drops,\nthe capsules in their foil, the bitter cream\nin its small amber jar. Expiration dates\nin printer's blue, the register's timestamp\nmarking when you stood there, wallet out,\namong the greeting cards and magazines.\nNow it marks your place exactly where\nthe chapter turns to something you're not ready\nto read, so you close the covers gently,\nleave the receipt suspended in that dark,\na thin receipt for something still unpaid,\nstill working through your bloodstream while you sleep.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000528",
+      "topic": "the quiet after fireworks",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "After the Display",
+      "poem": "The sky returns to its ordinary black,\nthat used-up velvet, still warm at the edges\nwhere the last chrysanthemum burst apart.\nMy ears ring with the absence of noise\u2014\nthat particular silence that follows percussion,\nlike the room after someone has stopped shouting.\nThe grass smells of char and the cordite\nthat settled on our shoulders, our hair,\nbitter as burnt almonds on the tongue.\nA child's paper cup rolls across the parking lot,\nnudged by wind that knows nothing of spectacle.\nWe gather the blankets, fold them badly,\nour hands still half-expecting the sky to flower again,\nthat old hunger for the next bright thing.\nBut the stars are simply there, as they were,\npatient and numerous, asking nothing,\nwhile we walk toward the car in ones and twos.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001053",
+      "topic": "a moth trapped inside a lampshade",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Moth in the Shade",
+      "poem": "Against the heated silk, its wings beat twice,\nthen settle to a tremor you can hear\nif you lean close enough\u2014that papery fear,\nthe soft percussion of a thing precise\nin its confusion, drawn by what devours.\nThe bulb below throws up its gathered heat\nwhile darkness pools outside where wings compete\nwith nothing but the night's indifferent hours.\nYou could reach in, your thumb a gentle slope,\nand let it climb toward your knuckle's ridge,\nbut something stays your hand above the bridge\nof pleated fabric\u2014not quite fear, not hope,\njust the knowledge that its flight had purpose once,\nthat the lamp's false moon is all we ever want.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000085",
+      "topic": "an old dog dreaming beside a stove",
+      "form": "fragmentary modern lyric",
+      "title": "Ember-Light",
+      "poem": "The old dog's paws twitch on the linoleum\u2014\na scrabble, a scrape, as if claws still grip\nthe field's matted grass, the rabbit's swerve.\nHis breath comes shallow, whistling slightly\nwhere the left nostril has narrowed with age.\n\nThe stove ticks. Settles. Its warmth\npools across his shoulder, that bone\nprominent now as a stone worn smooth.\nHe does not open his eyes.\n\nIn the dream\u2014and it is a dream,\nyou can see it flickering there behind the lids\u2014\nhe runs. His legs remember\ntheir old arithmetic of speed.\nThe world narrows to scent-cone, to the hot\npercussion of his own heartbeat.\n\nSomething cool touches his muzzle.\nDew, or a hand. He does not know\nwhich, and in the dream it does not matter.\nBoth are real. Both are leaving.\n\nThe fire breathes behind iron.\nOutside, the November rain\ndrills small holes in the dark.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000180",
+      "topic": "a garden after everyone has moved away",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Garden They Left Behind",
+      "poem": "The tomato stakes still lean where someone's hands\nlast straightened them, the twine gone soft and frayed.\nA child's plastic bucket\u2014blue, the paint chipped white\u2014\nsits upturned beside the fence. The beans have climbed\ntheir trellis into August, into September, shriveled\npods like fingers curling. The mint spreads its rough leaves\nacross the path where feet wore the dirt smooth,\nwhere someone knelt and dug, where someone watched\nfor the first green break of lettuce. Now the weeds\ndon't bother with the rows\u2014they've claimed the whole plot,\nchickweed and crabgrass shouldering through, the thistle\nraising its purple crown. The hose lies coiled\nwhere it was dropped, the sprayer head still cracked open.\nNothing is wasted here, only unwitnessed: the tomatoes\nrot on the vine, the basil runs to flower, the soil\nholds its moisture without asking for anything back,\nand grows what it will, indifferent, fertile, free.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000550",
+      "topic": "a map with one town circled",
+      "form": "fragmentary modern lyric",
+      "title": "The Circled Town",
+      "poem": "The ballpoint's groove wore through the paper\nwhere someone's thumb pressed hard\u2014\nthat town we drove toward once, or didn't,\nthe blue line fading now to almost nothing,\na mark that could mean arrival or departure,\ncould mean we lived there in another life\nwhere the street names held their letters,\nwhere the creek ran actual water\ninstead of this\u2014the map itself becoming brittle,\nits creases breaking into smaller creases,\nthe circled place no different from the blank\nsurrounding it, except for that worn indent,\nthat small violence of intention,\na finger's insistence that *here*, not there,\nthe way a stone dropped in still water\nmakes its rings and disappears.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001155",
+      "topic": "a piano lesson heard through an apartment wall",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "Through the Wall",
+      "poem": "The same C major scale, halting, again\u2014\nher small fists learning the geography of ivory,\nthe teacher's voice patient as a carpenter's level:\n*relax your shoulders, feel it in your back.*\nI hear the metronome's tick, a nail driven\ninto Wednesday afternoon, and under it\nthe girl's breathing, concentrated as prayer\nbut without the god part, just the work\u2014\neight measures, a rest, then eight again.\nMy coffee goes cold on the radiator.\nOutside, the street hammers with its usual noise,\nbut here, in this thin-walled room that isn't mine,\nI listen to her fail and fail and fail\nuntil something shifts in the repetition,\na note landing where it should,\nand I don't know why I'm tearing up\nover a child I've never seen\ngetting one phrase right,\nthe scale spilling out like water\nfinding its proper level at last.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000178",
+      "topic": "a garden after everyone has moved away",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the One Who Planted It",
+      "poem": "Dear\u2014I don't know what to call you now,\nthe tomatoes have split on the vine, their skins\nstretched thin as old photographs, and the beans\nclimb nothing, their tendrils curling back\non themselves like fists that have forgotten\nwhat they reached for. The rhubarb spreads\nits elephant ears across the bed you dug\nthat April when the ground was still\nhard enough to hurt your shoulders.\nI found your leather glove under the mint\u2014\nthe right one, stuffed with last year's leaves,\nstiffened into a shape your hand had worn.\nThe crows know the place better than I do.\nThey know where you left the gaps,\nthe deliberate spaces between rows\nthat were never about emptiness but breath,\nyou said. The garden doesn't ask for you.\nIt simply does what it does: splits, climbs, spreads,\nforgets the names you gave each corner,\nand I stand at the edge of this generous\nruin, holding one glove, learning\nthat absence is just another kind of tending.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000094",
+      "topic": "a letter found inside a library book",
+      "form": "prose poem with poetic compression",
+      "title": "Marginalia",
+      "poem": "The envelope slipped from between pages 247 and 248, addressed in a hand that had learned cursive in another decade, the paper gone the color of tea steeped too long. Inside, a single sheet, three paragraphs, the ink faded to the blue-gray of old bruises. *My dearest,* it began, and the librarian\u2014who should have simply discarded it, who should have left well enough alone\u2014instead read how someone named Margaret had watched from a kitchen window as someone unnamed drove away in a Buick, how the letter had been written but never sent, how forty years later (the date on the envelope: 1983) she had placed it here, in this book of Yeats, pressed between \"Among School Children\" and a blank page, as if the poems themselves might finally deliver what the postal service would not. The librarian held the thin sheets carefully, as one holds a bird that has flown into a room. Outside, the afternoon light struck the reference desk at an angle that made the dust visible, mote after mote, each one suspended, each one falling.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000822",
+      "topic": "a rooftop garden above traffic",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Gardener Speaks to the Zucchini",
+      "poem": "You've split your skin again on the August heat,\nswollen past use, and I don't blame you\u2014\nthe tar beneath us holds the day's warmth\nlike a grudge, radiates it back through the soles of my boots.\nDown there, the horns start up at six, the delivery trucks\ngrind their gears through the intersection, and here I am\non this half-acre of borrowed concrete, coaxing tomatoes\nfrom soil I hauled up four flights in doubled grocery bags.\nThe cucumber tangled itself around the stake this morning\u2014\nI found it there, almost strangled by its own reaching.\nI untied it slowly, the way you'd unwrap bandages from an old wound.\nEverything here is against the grain of this place,\nthese beans, these basil leaves that smell like defiance.\nSometimes I water at midnight to avoid the sun's theft,\nand the city sounds different then: lighter, almost conspiratorial,\nas if the traffic too is resting its engine, its hunger.\nBut you, this zucchini splitting open\u2014\nyou're telling me something truer than the flowers ever could.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000530",
+      "topic": "the quiet after fireworks",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Shells Fall",
+      "poem": "The last report hangs in the oaks like a fist,\nthen opens. Smoke drifts toward the river\nwhere the barge lights halo in their old way.\n\nSomeone sweeps the drive\u2014the rasp of bristles\non concrete, a sound we'd forgotten under\nthe whistle and crack of an hour ago.\n\nThe dog, trembling still in the basement,\nhears only this: the patient bristles,\na woman humming something half-remembered.\n\nSulfur settles on the grass in a thin film,\nbitter on the tongue. The neighbors' windows\ngo dark. A child somewhere asks why the sky\n\nstopped burning. And the woman keeps sweeping,\nkeeps humming, gathering the spent casings\ninto a careful pile\u2014small brass bells\n\nthat will not ring again. The barge moves downriver.\nThe dog climbs the stairs, one at a time,\ntoward the ordinary light of the kitchen.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000771",
+      "topic": "a ferry horn in dense fog",
+      "form": "imagist poem focused on concrete details",
+      "title": "Ferry Horn",
+      "poem": "The horn bleats twice through fog so thick\nyou cannot see the water's edge,\ncannot see the bow pushing through,\nonly the sound arriving first\u2014\na blunt brass syllable that hangs\nin the saturated air like breath\non a cold window. The cable hums.\nSomewhere ahead, the far shore\nexists as it always does, invisible,\nthe pilings waiting in their dark element,\nthe truck engines idling on the deck below,\nthe deckhand's rope coiled around his forearm.\nAnother blast, shorter this time, impatient,\nand the fog swallows it whole,\nmakes it local, domestic as a cowbell,\nas the sound of your own pulse\npressed between cupped palms.\nThe ferry moves through white the way\na needle moves through cloth,\nleaving no mark, leaving everything\nexactly as it was.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000314",
+      "topic": "a museum guard at closing time",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "The Last Round",
+      "poem": "The painting of ships tilts slightly in its frame, has tilted\nfor three years, and he does not straighten it.\nThe bench worn smooth by ten thousand thighs holds its shape.\nThe velvet rope sags where children always lean.\nThe marble floor reflects the exit sign in its depths\nlike a drowned word nobody needs to read.\nHe carries the keys\u2014seventeen of them, each for something\nthat will outlast his hands, outlast the names\nhe's given them: the Egyptian room's deep cold,\nthe stairs where footsteps bloom and fade,\nthe office where the director's coffee cup still steams.\nHe locks the small doors first, the ones that lead nowhere\nanyone wants to go, then moves through the galleries\nlike a man leaving rooms in his own house,\nturning off lights that have burned all day\nabove paintings of other men's deaths, other men's daughters,\nthe weight of looking finally lifted from the walls.\nThe last gallery opens onto the street\u2014\nits windows show him forty years of his own reflection\nwalking away, always walking away,\nand the city beyond, still alive with its own looking,\nits own letting go.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000715",
+      "topic": "a vending machine glowing in a motel hallway",
+      "form": "fragmentary modern lyric",
+      "title": "Neon Hunger",
+      "poem": "The machine hums its small electrical prayer,\nfluorescent tubes behind scratched plastic\ncasting the hallway in a sickly jade\u2014\ncoins dropped like stones into a wishing well\nthat grants nothing but the mechanical\nclick-whir of coils turning, delivering\na bag of chips that costs more than it weighs,\na candy bar wrapped in foil thin as a confession.\nSomeone's finger smudges the glass.\nThe ice dispenser rattles at 2 a.m.\nlike a trapped bird. In room 112,\na television murmurs its blue complaint.\nThe machine glows on, indifferent, necessary\u2014\na small lit thing in the dark corridor\nwhere people pass in their borrowed slippers,\nwhere the ice never melts fast enough\nand the vending machine, patient and exact,\nwaits to exchange your dollar bills for hunger\nthat tastes like plastic, like staying,\nlike the exact temperature of loneliness.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

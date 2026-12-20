@@ -1,0 +1,94 @@
+{
+  "run": "fable5__case01_budget1000_seed2",
+  "call_idx": 6,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000120",
+      "topic": "rain on a hospital window",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Vigil",
+      "poem": "The rain came down on Tuesday afternoon,\neach drop a small percussion on the glass\nwhere my father's room faced out toward the street.\nHe didn't notice. Morphine had him soft,\nhis breathing shallow as the clouds rolled in.\nI watched the water bead and slide in tracks,\neach rivulet a path that went nowhere,\npooling at the sill in quiet dark.\n\nA nurse came in to check the monitors,\nher shoes squeaked on the linoleum floor.\nShe didn't say the things we both could read\nin how his chest rose less with every hour.\nThe rain kept falling, steady, without pause,\nindifferent as a pulse that's running down.\n\nBy evening, when the downpour eased to mist,\nI held his hand and felt it growing light,\nas if the rain outside was pulling him\nthrough glass, through clouds, toward some other place\nwhere weather doesn't matter anymore.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000887",
+      "topic": "a beekeeper removing a hive from a church wall",
+      "form": "short lyric poem",
+      "title": "The Beekeeper at St. Catherine's",
+      "poem": "A man in white climbs toward the eaves where ten\nthousand bodies hum against the stone.\nHe moves a smoke can in one weathered hand,\nthe other holding out a wooden box.\nThe priest stands back. The bees know what they do\u2014\nthey pour like honey from a broken comb,\nabandoning the chapel wall they've built\nwith wax and mathematics, cell by cell.\nHe brushes them with feathers, soft and slow,\ncoaxes the queen into her new home,\nand suddenly the cloud of them descends,\nfollowing her golden body down.\nThe wall stands bare. The church exhales. He seals\nthe box and carries summer somewhere else.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000697",
+      "topic": "a locksmith opening a stranger's door",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Pick",
+      "poem": "When you arrive at three a.m., the tenant locked outside,\nYou reach into your leather case with fingers dark and quick,\nAnd pull the tension wrench\u2014that bent steel rod of pride\u2014\nThen slide the pick through, feeling for the lock's old trick.\n\nThe cylinder resists at first, corroded by the years,\nBut you know its language, know which pin will bind,\nYou work with practiced patience while the cold night disappears,\nUntil that small click comes, that contact of the mind.\n\nThe door swings open then, and winter air floods in,\nAnd you have given back what the forgetful world took\u2014\nNot just the simple entry, but permission to begin\nAgain inside the space they'd lost, that refuge from the look\n\nOf streets and strangers. You pack up your ancient tool,\nThat humble pick that proves the bold precision of your skill.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000323",
+      "topic": "a shipwreck visible at low tide",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Wreck at Low Tide",
+      "poem": "The barnacles have claimed the tilted hull,\na freighter stripped of paint and purpose now,\nits ribs exposed like something beautiful\nthat time has learned to read and disallow.\n\nThe sand gives up its cargo: rusted chain,\na boot, the jaw of some machine whose work\nmeant nothing in the end\u2014just steel and strain\nbeneath the waves, now visible and stark.\n\nI walk the wet expanse where children run\nand find a porthole, clouded, looking in\nat nothing but the dark. The day's not done,\nthe tide will take it all and start again.\n\n     Yet standing here on ground the sea released,\n     I'm held by what arrives when tides decrease.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000071",
+      "topic": "a lighthouse during a power outage",
+      "form": "elegy without overt sentimentality",
+      "title": "The Lighthouse Out",
+      "poem": "The beam that swept the dark for seventy years\ngoes out. The bulb that cost three grand to fix\nsits cold. No hum of current, no one hears\nthe mechanism's tick, the turning wick.\n\nThe keeper climbs the iron stairs at night\nwith batteries and flashlight, checks the lens\nfor salt spray, dust. The automated light\nwas meant to free him from such weeklong stints.\n\nBelow, the buoys flash their own red glow.\nThe ships have GPS now anyway.\nHe stands where the horizon meets the flow\nand thinks about the men who used to pray\n\nwhen this place mattered. Now it's just a house\nthat held some light, now barely holds a mouse.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000047",
+      "topic": "the first snow in a noisy city",
+      "form": "short lyric poem",
+      "title": "First Snow on Fifth Avenue",
+      "poem": "The city's roar goes muffled, soft, and strange\u2014\ncar horns become a distant, dulled complaint.\nThe flakes land on the scaffolding and change\nthe grimy steel to something fresh and faint.\n\nA cab driver leans out to touch his hood,\ncollecting white on calloused palms and wrists.\nThe pigeons scatter from their usual wood,\nconfused by silence wrapped in sudden mists.\n\nAbove the subway grate, the heat still rises,\ncreating little cyclones, brief and bright,\nwhere snow dissolves in warm, ascending guises\nand vanishes from sight into the night.\n\nThe city breathes. For once, it almost pauses.\nTomorrow dirt will reclaim all its causes.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000121",
+      "topic": "a farmer listening to distant thunder",
+      "form": "free verse with crisp line breaks",
+      "title": "**Storm Coming In**",
+      "poem": "He stops the tractor mid-row, engine ticking down.\nThe sound arrives from the far edge of the county\u2014\nnot quite a rumble, more the sky clearing its throat.\nHis hands know this language better than words.\nThe beans, still thirsty, will drink tonight.\nHe squints west where the clouds are beginning their slow knot,\nstudies the light turning the particular shade of green\nthat means the atmosphere is heavy with wanting.\nThe radio said severe, but the radio always says that.\nHe feels it instead in the electric pull of his shoulder,\nthe way the air tastes like pennies and iron.\nForty years of watching the horizon pay off now\u2014\nthat distant percussion is a promise,\nand he needs it the way a man needs sleep,\nneeds his fields to drink what they cannot ask for.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_001108",
+      "topic": "a language class practicing apologies",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter from Room 204",
+      "poem": "Dear Mrs. Chen,\n\nI write to you across the hallway's hush,\nwhere thirty of us stumble through \"Lo siento\"\u2014\nthe vowels falling soft as chalk dust in the rush.\nToday we learned the grammar of lament.\n\nYour daughter raised her hand and spoke the phrase\nthat means \"I was wrong,\" each syllable precise,\nthen sat down quickly, flushed. The classroom stays\nso quiet when someone confesses twice.\n\nWe practiced on each other, awkward, real\u2014\napologies for interrupting, small\nmistakes. But what we're learning how to feel\nis harder than the words. Some tears did fall.\n\nI'm sorry too, for taking you for granted,\nfor thinking language was just rules implanted.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

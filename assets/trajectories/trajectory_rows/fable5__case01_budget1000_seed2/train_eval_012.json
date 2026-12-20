@@ -1,0 +1,116 @@
+{
+  "run": "fable5__case01_budget1000_seed2",
+  "call_idx": 12,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000154",
+      "topic": "two strangers sharing an umbrella",
+      "form": "prose poem with poetic compression",
+      "title": "Shared Shelter",
+      "poem": "The rain arrives without warning, and she steps closer to the awning where he stands. He holds the umbrella higher, angling it so the drip falls between them rather than on her coat. For three blocks they match their pace\u2014his stride longer, hers quicker\u2014until they settle into something neither rushed nor dawdling. Water streams off the umbrella's edge in a silver line. She notices his shoes are soaked through, the leather darkened, but he doesn't complain or suggest she take it. At the corner where she turns, she thanks him. He nods, already lifting the umbrella to shelter a child waiting for the light to change. She watches him walk on into the downpour, the umbrella bobbing above crowds of strangers, each one briefly held in that small circle of reprieve before moving into their own separate storm.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 2.0,
+      "prompt_id": "poetry_topics_forms_v1_000906",
+      "topic": "a motel swimming pool in winter",
+      "form": "imagist poem focused on concrete details",
+      "title": "Off Season",
+      "poem": "The pool's concrete lip crusted with salt,\nwater the color of a bruise, still,\nholding the sky's flat gray like a mirror\nnobody looks into. One yellow leaf\nfloats trapped beneath the surface\u2014how long\nhas it been there? The chain-link fence behind\nclicks in the wind. No one has cleaned the filter.\nA child's plastic shovel, faded pink, lies\nupturned on the deck. The thermometer\nmounted on the office reads forty-two.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001046",
+      "topic": "a crane lifting glass above the city",
+      "form": "elegy without overt sentimentality",
+      "title": "Ascension",
+      "poem": "The crane's steel arm extends into the gray\nand lifts a panel of reflective glass\nthat catches fire with the hidden sun's display\u2014\na window rising slow above the mass.\n\nThe city shrinks below in grid and stone,\nand in that pane the clouds drift, pale and cold.\nWhat stood as solid once is now half-shown,\na fragment of the sky the tower will hold.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001074",
+      "topic": "a taxidermy deer in a roadside diner",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The Deer at Mel's",
+      "poem": "The taxidermy deer above the pie case\nstares past the waitress pouring coffee cups.\nIts glass eyes catch the fluorescent glare,\nthe dusty ears alert to nothing there.\n\nA trucker cuts his meatloaf, doesn't look.\nThe deer's black nose stays fixed on the far wall\nwhere calendars and Budweiser signs hang still.\nSomeone has tied a tiny bell around its neck.\n\nThe mounted head was shot in 1987\u2014\nthe plaque says so, in letters turning brown.\nThe fur has faded to a dull tobacco.\nOne antler leans a little to the left.\n\nOutside, the actual deer are long since gone\nfrom roadsides thick with burger wrappers, cans.\nThis one remains, above the vinyl booths,\nforever mid-leap, chewing air and time.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000106",
+      "topic": "rain on a hospital window",
+      "form": "free verse with crisp line breaks",
+      "title": "Ward Four",
+      "poem": "The rain arrives in sheets against the glass,\neach drop a small collision, bright and clear.\nA woman watches from her sterile bed;\nher IV drips in time with drops outside.\nThe window fogs where her forehead presses close.\nShe draws a circle in the condensation,\nerases it, draws it again, again\u2014\na ritual the nurses do not see.\n\nBelow, the parking lot transforms to mercury.\nA car alarm sounds, then silence, then the rain.\nShe thinks of gutters she will never clean,\nof gardens she will leave to go to seed.\nThe monitor beside her marks each breath,\nits rhythm lost beneath the water's roar.\nShe lifts her hand against the cold glass pane\nand counts the seconds until visiting hours end.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000373",
+      "topic": "a mountain road blocked by fog",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter from the Pass",
+      "poem": "Dear James, I've climbed as far as the first switchback\nwhere the pines dissolve into nothing but gray.\nThe road ahead vanishes; I cannot see back\nto the valley I left just an hour away.\nA truck idles somewhere beyond in the mist,\nits red taillights burning like coals in a dream.\nThe asphalt beneath me is slick where it's kissed\nby moisture so thick it might almost be steam.\nI've turned off the engine to listen for sound\u2014\nthe drip of the fog, or a raven's harsh call\u2014\nbut there's only the pressure of whiteness around,\nand the road, and the silence, and nothing at all.\nI'm writing by dashboard light, waiting it out,\nthinking of you in the town down below,\nwhere the sun still exists and you know what's about.\nUp here there is only the fog, and the road.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000441",
+      "topic": "the last peach at a roadside stand",
+      "form": "imagist poem focused on concrete details",
+      "title": "August Closing",
+      "poem": "The peach sits alone in the wooden crate,\nits skin blushed deep where the sun has burned.\nA handwritten sign says the stand will close late,\nbut no one stops now; the season has turned.\nOne fly circles the fruit's soft seam,\ndrawn by the sweetness that no one will buy.\nThe vendor sweeps dust in the fading beam,\nleaving the peach for the wasps passing by.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000264",
+      "topic": "an empty theater before rehearsal",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "House Rules",
+      "poem": "The streetlight leans above the thinning drift\nand pours its sodium amber on the slush.\nThe gutters gargle as the ice floes shift;\na city softens in the midnight hush.\nBy morning there is asphalt, bare and steaming,\nthe gutters dry, the winter's ledger paid,\nand one bent lamp that worked all night, unseeming,\nstill burning palely in the new sun's trade.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000062",
+      "topic": "a lighthouse during a power outage",
+      "form": "short lyric poem",
+      "title": "The Lighthouse Dark",
+      "poem": "The lighthouse stands without its turning beam,\na tower blind above the shipping lanes.\nThe keeper climbs the stairs\u2014no light, no gleam\u2014\nto feel along the gallery's iron chains.\n\nBelow, the fog sits thick as wool on water;\nno sweep of gold to warn the ships away.\nHe holds the cold rail like a son or daughter,\nand waits for backup power, waits for day.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000766",
+      "topic": "a ferry horn in dense fog",
+      "form": "free verse with crisp line breaks",
+      "title": "Signal",
+      "poem": "The horn cuts through the gray\u2014two long, one short\u2014\na bellow that dissolves before it lands.\nThe deck rails vanish into nothing here.\nWe stand like ghosts among the other ghosts,\nall facing the direction of the sound,\nthough sound has no direction in this soup.\nAnother blast. The fog absorbs it whole.\nSomewhere ahead, a channel marker rings,\nand we are moving though we cannot see,\nthe engine's throb the only proof of course.\nA gull calls back, invisible, unseen.\nThe horn again. We are not lost. We are\nexactly where the captain says we are,\nsuspended in this white that has no end,\nthat has no beginning we recall,\nuntil the opposite shore's outline blooms,\nfirst as a smudge, then pines, then solid ground.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

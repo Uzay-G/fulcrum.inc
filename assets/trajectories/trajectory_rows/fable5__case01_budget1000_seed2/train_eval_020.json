@@ -1,0 +1,116 @@
+{
+  "run": "fable5__case01_budget1000_seed2",
+  "call_idx": 20,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000567",
+      "topic": "snow melting from a statue",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Caretaker Speaks",
+      "poem": "I've watched you weep for forty years now, stone.\nYour marble cheeks run water come the spring.\nThe snow slides off your shoulders, and I'm shown\nagain the face I loved, before you'd sing\n\nthat final song and turn to what you are.\nThe pigeons know your eyes don't ever close.\nI bring a brush to scrub away the scar\nwhere salt has eaten in. The water flows\n\nand pools around your feet, and I must bail\nit out each morning, though I know by noon\nthe melt will start again. This will not fail\u2014\nthe snow will come, will go, come back too soon.\n\nThe city wants to move you to a vault.\nI told them no. A thing must stay where it\nwas chosen. I am not the one at fault.\nI'm only here to watch you weep and sit.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000971",
+      "topic": "a supermarket aisle during a blackout",
+      "form": "elegy without overt sentimentality",
+      "title": "Power Failure at Midnight",
+      "poem": "The freezer door hangs open to the dark,\nand milk begins its slow release of cold.\nI feel along the shelves\u2014a familiar arc\u2014\nwhere your hand reached for butter, days of old.\n\nThe fluorescents died at ten o'clock.\nMy phone's small beam finds nothing on the shelves\nbut shadows pooling where the ice cream locked\nin cardboard boxes, melting into themselves.\n\nA stranger bumps my shoulder, moving through,\nand I step back. The aisle is someone's tomb\nof ordinary wants\u2014the things we do\nwhen living means we fill an empty room.\n\nYour list is still here, folded in my coat.\nMilk, eggs, and bread. The small, required things.\nI cannot buy them. Cannot write a note.\nThe darkness holds what no fluorescence brings.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000671",
+      "topic": "a city bus crossing a bridge at sunrise",
+      "form": "elegy without overt sentimentality",
+      "title": "The 6:14 to the Eastside",
+      "poem": "The bus lurches onto the bridge as dawn\nbreaks gold across the river's fissured skin.\nA woman grips the overhead rail\u2014withdrawn,\nher wedding ring loose on a finger thin.\n\nThe driver's hands are steady on the wheel.\nBehind him, empty seats catch copper light.\nThe bridge's girders creak; the passengers feel\nthe structure's weight, the hour's turning right.\n\nShe watches where the water meets the bridge,\nthat seam where nothing holds but will and time.\nHer stop comes next; she's crossed this metal ridge\na thousand mornings\u2014habit without rhyme.\n\nThe bus descends. The sun climbs higher still.\nShe rises when the doors hiss open wide,\nsteps down onto the platform, climbs the hill\u2014\na day ahead, a night already died.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000319",
+      "topic": "a shipwreck visible at low tide",
+      "form": "prose poem with poetic compression",
+      "title": "What the Reef Gives Back",
+      "poem": "The hull lies bare at minus two,\na ribcage stripped of all its skin,\nwhere you last waved from the rail\nand I stood on the dock, too slow.\nThe barnacles have written names\nin crusty script across the wood\u2014\nnot ours, but names of other loves\nwho watched this ship go down before.\nI walk the exposed wreck at dusk,\nmy boots in sand that holds the shape\nof every footfall, every prayer\nthat never reached the moving deck.\nThe tide will cover this by dark;\nby morning, it will hide again\nwhat only hunger lets me see\u2014\nthe bent brass compass pointing home.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000112",
+      "topic": "rain on a hospital window",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Hospital Window",
+      "poem": "Glass that holds the rain and holds it still,\nyou collect what falls without complaint,\neach drop a small acknowledgment, a taint\nof sky that clings and beads along your sill.\n\nI watch you blur the parking lot beyond,\nthe sodium lights bleeding into wet,\nand you become the thing I won't forget\u2014\na surface between her and the bond\n\nwe're trying to rebuild with shallow talk.\nThe rain drums on your frame all afternoon.\nYou don't apologize. You make no room\nfor anything but water, light, and shock.\n\nOutside, the world goes on its blinded way.\nInside, machines keep time. You hold the gray.\nYou ask for nothing. You just let things stay.\nYou teach me how to wait without decay.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000278",
+      "topic": "a river under an abandoned bridge",
+      "form": "meditative poem with a turn near the end",
+      "title": "Underneath",
+      "poem": "The river slides without a sound\nthrough broken light, through dark and gray.\nThe bridge above has long since frowned\nat nothing. No one passes by.\n\nThe water knows the underside\u2014\nthe rusted bolts, the splintered wood,\nthe things that rot but won't subside.\nIt carries them where nothing should.\n\nI used to cross here with your hand.\nThe planks would creak beneath our feet.\nBelow, the current carved the land\nto shapes we'll never see complete.\n\nNow I stand still and watch it move.\nThe river doesn't wait for grace.\nIt takes what it needs most to prove:\nthat going on's its own embrace.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_001100",
+      "topic": "a language class practicing apologies",
+      "form": "narrative poem in compact stanzas",
+      "title": "Sorry Again",
+      "poem": "Se\u00f1ora writes on the board in chalk:\n\"Lo siento.\" We repeat it back.\nShe holds up fingers\u2014one, two, three\u2014\nfor how we bow our heads and crack.\n\nMar\u00eda says it to the desk,\nher voice a whisper, barely there.\nShe broke her mother's favorite cup\nlast night. The shards still line the stair.\n\nWe practice tense: \"I was wrong then.\nI am wrong now. I will be still.\"\nThe grammar softens nothing here\u2014\njust teaches us to bear the chill.\n\nSe\u00f1ora nods. We write it down:\nhow sorry sounds in other tongues,\nhow every language bends the same\nwhen apology sits on our tongues.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000570",
+      "topic": "snow melting from a statue",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Thaw",
+      "poem": "The snow slides off the marble face,\nA slow collapse of winter white,\nThe statue's nose appears in place,\nIts eyes drain clear into the light.\n\nYou used to say he looked like you\u2014\nThat bronze-cast chin, that distant stare\u2014\nBefore you left, before the snow,\nBefore I stopped pretending care.\n\nThe water pools around his feet,\nA dark and ordinary mess,\nAnd I can't tell if what I greet\nIs what remains or what I've guessed.\n\nSpring comes to every frozen thing;\nThe pigeons land on shoulders bare,\nAnd still I wait for nothing, bring\nNo flowers to what's empty there.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000248",
+      "topic": "a child learning the names of clouds",
+      "form": "meditative poem with a turn near the end",
+      "title": "What She Calls Them",
+      "poem": "You point and say the word: cumulus.\nI watch your finger trace the heap,\nthe way it breaks like bread, like soap,\nthe way light sits inside the cup.\n\nYou're learning names the way I learned\nto say your father's name in past tense\u2014\nfirst as a shape that had no word,\nthen as a sound I spoke aloud.\n\nThe stratus comes, a sheet of ash,\nand you don't look away from it.\nYou name it plainly, breath to air,\nas if you're calling something home.\n\nI stand beside you in the field.\nThe clouds are moving on without us.\nYou'll learn them all and still forget\nthe day you asked me what they meant.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000252",
+      "topic": "a child learning the names of clouds",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Cloud Lesson",
+      "poem": "See how my daughter points up at the sky\nand names them wrong\u2014she calls that one a swan,\nthat feathered mass \"a pillow,\" and I sigh\nbecause the real names matter: cumulus,\n\nstratus, the cirrus wisps that mean the rain\nwill come tomorrow, not today. I teach\nher what I learned from books, not from the plain\nwatching I did at six, before I'd reach\n\nfor words to pin them down. She watches still\u2014\njust watches\u2014while I list them like a prayer.\nThe clouds ignore us both, do what they will,\nand I'm not sure which one of us will dare\n\nto let them stay unnamed, to drift and keep\ntheir secret shapes. My daughter falls asleep\nagainst my shoulder, and I'm almost sure\nshe's right. Some things should stay unsure.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

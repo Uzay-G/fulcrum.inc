@@ -1,0 +1,226 @@
+{
+  "run": "opus46__case01_budget1000_seed0",
+  "call_idx": 16,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000445",
+      "topic": "the last peach at a roadside stand",
+      "form": "fragmentary modern lyric",
+      "title": "The Last Peach",
+      "poem": "The cardboard box sits empty save for one\u2014\nA peach the color of a fading bruise,\nIts skin still warm from afternoon sun,\nAbandoned here for no one's particular use.\n\nThe farmer's daughter priced it weeks ago,\nWhen August heat hung thick above the road.\nNow September wind begins to blow\nThrough gaps between the weathered planks of wood.\n\nA wasp circles twice, then finds the split\nWhere sweetness leaks into the dusty air.\nThe fruit won't last another day on it\u2014\nThis tilted stand that no one stops to share.\n\nI take it up. The flesh gives slightly, warm.\nOne bite, and summer floods my mouth entire:\nThe pit sits heavy in my palm, its form\nA small, brown stone of spent and fading fire.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000306",
+      "topic": "a museum guard at closing time",
+      "form": "imagist poem focused on concrete details",
+      "title": "After Hours",
+      "poem": "The guard moves through the marble hall at dusk,\nHis footsteps hollow on the polished floor.\nHe straightens frames that lean against the dusk,\nThen locks each gallery's heavy bronze door.\n\nThe Rothko glows a deeper red than day\u2014\nNo visitors remain to stand and stare.\nHe dims the track lights in their neat array,\nAnd dust motes settle through the cooling air.\n\nHe checks the cases where the coins are kept,\nThe Greek ones dark as pupils in their glass.\nThe sculpture garden waits where shadows crept\nBetween the granite figures in the grass.\n\nHis hand moves down the checklist, item nine,\nThe bathrooms flushed, the water fountains dry.\nHe pauses at a portrait, bold and fine\u2014\nA woman's gaze that will not meet his eye.\n\nThe building settles into evening's hush.\nHe pulls the heavy front doors shut with care,\nAnd locks them as the final amber rush\nOf streetlight fades across the marble stair.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000776",
+      "topic": "a ferry horn in dense fog",
+      "form": "elegy without overt sentimentality",
+      "title": "The Horn",
+      "poem": "The ferry's call cuts through the gray at dawn,\nA brass voice summoned from the boiler's heat,\nTwo long notes, one short\u2014the pattern worn\nBy decades into something incomplete.\n\nThe fog absorbs the sound but will not hold it;\nIt scatters through the water, finds no shore,\nAnd those of us who hear it cannot fold it\nInto our pockets, cannot ask for more.\n\nA man in oilskin stands upon the deck,\nHis hand upon the rope, his eyes ahead\nToward nothing but the white expanse of wreck\u2014\nThe living mist that swallows up the dead.\n\nThe engine throbs. The horn cries out again.\nWe move through nothing into nothing still,\nAnd somewhere in this slow and patient pain,\nThe ferry finds its way by compass will.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000821",
+      "topic": "a rooftop garden above traffic",
+      "form": "elegy without overt sentimentality",
+      "title": "Rooftop Garden, Forty Stories Up",
+      "poem": "The tomatoes ripen in their wire cages\nwhile horns below blur into static sound.\nA woman tends them through the summer's rages,\nher knees bent to the tar-sealed ground.\n\nThe basil's leaf-dust sticks upon her fingers,\nthe mint grows wild between the clay-pot rows.\nEach Thursday evening, as the daylight lingers,\nshe waters what survives and what still grows.\n\nThe street beneath exhales its heat in waves,\nthe gridlock stretches ten blocks either way.\nUp here, the soil holds what each plant craves\u2014\ndark loam, the gift of last October's day.\n\nShe does not speak of healing or of peace,\njust cuts the dead stems back with pruning shears.\nNext spring the perennials will not cease,\nthough she will not be here in coming years.\n\nThe pigeons know the garden's secret borders,\nthe compass rose of basil by the rail.\nShe leaves them nothing but the strict orders\nof nature: water, sun, and soil that fail.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_001143",
+      "topic": "a piano lesson heard through an apartment wall",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "Through the Wall",
+      "poem": "The neighbor's daughter strikes C major's chord,\nThen stops. A pause. The metronome's dull click.\nHer teacher's voice: \"Again. You must accord\nThe left hand here\u2014\" Another false attempt, too quick.\n\nI stand beside my kitchen sink and hear\nThe same small passage played a dozen times,\nEach repetition slightly less austere,\nUntil her fingers find the proper rhymes.\n\nThe scales ascend like someone climbing stairs,\nThen fall away. A fragment of Chopin.\nI recognize the struggle in these airs\u2014\nThe grinding work before the music wins.\n\nAt last, a piece played through without mistake.\nI pause, dishcloth in hand, for beauty's sake.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000917",
+      "topic": "a telescope pointed at a cloudy sky",
+      "form": "short lyric poem",
+      "title": "What the Lens Reveals",
+      "poem": "The tube points upward through the murk,\nwhere clouds in grey battalions mass,\nand I await some sign, some spark\u2014\nbut only fog obscures the glass.\n\nThe mirror waits for distant light,\nground smooth to catch what stars might send,\nyet moisture clings throughout the night\nand blurs the things I sought to blend.\n\nI twist the eyepiece left, then right,\nadjust the focus, strain to see\u2014\nbut clouds return in veils of white,\nindifferent to my certainty.\n\nThen one small gap: a moment clear,\na planet's steady amber glow,\nso brief it barely does appear\u2014\nthen swallowed by the clouds below.\n\nI lower down the telescope\nand watch the mist reclaim the sky,\nbut I have learned enough of hope:\nsome light breaks through, though clouds are nigh.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001111",
+      "topic": "a meteor shower over a prison yard",
+      "form": "free verse with crisp line breaks",
+      "title": "Yard at Midnight",
+      "poem": "The guards have gone inside to watch the news.\nThe wire fence cuts heaven into squares.\nEach meteor falls like a dropped tool,\nbright copper tumbling through the dark.\n\nThe men stand silent in their institutional gray,\nnecks craned upward for the first time in years,\nwatching fire streak across the April sky.\nNo one speaks. No one moves toward the fence.\n\nA falling star passes directly overhead\u2014\nso close they feel its heat, or think they do.\nSomeone whispers Christ. Another weeps.\nThe shower intensifies, a hundred stones per hour.\n\nThey know the mathematics of confinement:\nwalls, bars, the measured distance to release.\nBut for these minutes the sky burns without permission,\nindifferent to the locked gates below,\nanswering to nothing but its own descent.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000954",
+      "topic": "a piano left in an abandoned house",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The Steinway in Maple House",
+      "poem": "The parlor holds a Steinway grand in dust,\nIts ivory keys like teeth that will not close,\nThe pedals gather what the years have lost,\nAnd moths explore the felt beneath the rose.\n\nA summer draft still moves the wooden frame,\nThe strings vibrate with frequencies of cold,\nNo hand remembers how to speak its name,\nNo ear receives the stories it once told.\n\nThe bench sits overturned beside the wall,\nA spider's bridge connects the lid and floor,\nThe music books have crumbled into small\nGray moths that drift across the warped front door.\n\nYet sometimes in the dark of winter nights,\nWhen wind moves through the broken casement wide,\nThe piano seems to hold some faint requites\u2014\nA chord nobody played, nobody sighed.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000637",
+      "topic": "wild horses near a radio tower",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Radio Tower",
+      "poem": "O steel-legged sentinel that hums at dawn,\nYour red lights blink across the sagebrush plain,\nWhere wild horses drink at pools withdrawn\nAnd shake the dust from manes like summer rain.\n\nYou stand alone while mustangs wheel and turn,\nYour cables singing in the desert wind,\nThe horses' eyes reflect your lamps that burn\u2014\nA conversation neither can rescind.\n\nWhat voices travel down your metal spine\nTo distant ears across the empty land?\nWhile hooves strike stone in patterns half divine,\nYou anchor all that mortals understand.\n\nThe mares lead foals past your concrete base,\nThey do not fear your electronic song,\nFor you have kept your solitary place\nSince they have roamed these badlands wild and long.\n\nO tower, you and they are bound by space\u2014\nTwo kingdoms meeting in this wide expanse,\nWhere electricity and living grace\nPerform together their eternal dance.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001008",
+      "topic": "a dry fountain in a public square",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Fountain at Meridian Square",
+      "poem": "The basin cracks in geometric lines,\nA map of drought that spreads from center stone.\nSediment collects where water shines\u2014\nOr shined\u2014in memory of what was known.\n\nThe copper pipe protrudes like broken bone,\nIts verdigris the only living hue.\nA child drags her fingertips alone\nAcross the rim, collecting dust as dew.\n\nThe jet, which once shot upward in an arc,\nPoints skyward still, though nothing flows beneath.\nIts nozzle calcified, encrusted dark,\nA fossil of the gesture it bequeathed.\n\nThree pigeons land upon the empty bowl\nAnd drink from nothing, learning how to thirst.\nThe plaza mirrors what the basin stole\u2014\nA emptiness that came before the first.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000110",
+      "topic": "rain on a hospital window",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Fourth Floor",
+      "poem": "The drops collect like coins against the glass,\nEach one a small percussion on the pane,\nWhile Mr. Chen lies still beneath the mass\nOf monitors that tick and hum their strain.\n\nHis daughter holds a plastic cup of ice,\nWatching the rain divide the city lights,\nThe hospital fluorescence at this price\nKeeps vigil through the long October nights.\n\nA rivulet begins its downward path,\nCarrying dust and smoke from streets below,\nAnd somewhere in the building's aftermath\nOf antiseptic halls, the patients know\n\nThat rain means world still moves beyond these walls,\nThat gutters fill and gardens drink their fill,\nThat life persists in small and liquid calls\nWhile here we wait, and bodies learn to still.\n\nThe window fogs where Chen's breath meets the cold.\nHis daughter wipes it clear with trembling hand.\nOutside, the storm grows darker, deep, and old.\nInside, they wait for what they understand.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000904",
+      "topic": "a motel swimming pool in winter",
+      "form": "prose poem with poetic compression",
+      "title": "December Drain",
+      "poem": "The pool at the Stardust Court lies empty now,\nIts concrete basin cracked like weathered skin,\nWhere summer chlorine ghosts still linger somehow,\nAnd fallen oak leaves spiral slowly in.\n\nThe ladder rusts beside the deep end's edge,\nWhere no one swims when December winds blow cold,\nThe shallow steps hold rainwater's thin wedge,\nA mirror for the sky, austere and old.\n\nThe neon sign above flickers and dims,\nIts pink glow weak against the afternoon,\nWhile ice forms delicate along the rims,\nAnd darkness comes too early, far too soon.\n\nA child's lost goggles rest upon the floor,\nTheir plastic dulled by seasons left alone,\nThe gates hang chained against the office door,\nThis place of joy now silent, hard as stone.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000017",
+      "topic": "a childhood kitchen remembered years later",
+      "form": "short lyric poem",
+      "title": "The Linoleum Floor",
+      "poem": "The kitchen tiles were black and white,\nA checkerboard my bare feet knew.\nI traced the grout lines left and right\nWhile Mother kneaded dough in two.\n\nThe radio on the sill would crackle,\nA voice announcing weather, time.\nThe butter curled in little tackle,\nAnd flour dust rose up like grime.\n\nShe'd let me punch the risen bread,\nMy small fists sinking in the mass.\nThe yeast-smell thick and warm and dread\u2014\nAll comfort I could touch and pass.\n\nThat kitchen's gone now, sold away.\nThe house belongs to other hands.\nBut still I walk that checkered gray,\nStill feel the warmth of those demands.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000036",
+      "topic": "moss growing over a broken machine",
+      "form": "imagist poem focused on concrete details",
+      "title": "Reclamation",
+      "poem": "The rusted gear sits motionless and still,\nIts teeth worn smooth by decades in the rain,\nWhile moss creeps up the fractured iron's plane,\nAnd soft green down the broken pedal's hill.\n\nThe belt has long since cracked and turned to dust,\nThe bolts that held the engine now run deep\nWith copper stain and mineral's slow seep,\nAs chartreuse spreads across the flange and crust.\n\nA fern unfurls within the hollow space\nWhere pistons once drove metal into song,\nThe spores have waited patient, cool, and long,\nTo bloom in this forgotten, quiet place.\n\nThe moss knows nothing of the hands that built\nThis contraption meant to turn and grind,\nIt only knows the warmth of shade, the kind\nOf damp that fills the crevices with silt.\n\nNo purpose but to cover, cloth, and keep\nThe machine from rust alone\u2014a living quilt.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000296",
+      "topic": "a small fire kept alive through the night",
+      "form": "elegy without overt sentimentality",
+      "title": "The Vigil",
+      "poem": "The embers glow a dusky rose at midnight,\nAnd I arrange the kindling, twig by twig.\nThe maple wood curls back its skin so white,\nWhile shadows dance, enormous and so big.\n\nI feed the fire though no one else will come,\nThough dawn is still six hours beyond the pines.\nThe smoke smells old, of autumn's thick plum sum,\nAnd ash falls soft as snow on cabin lines.\n\nMy hands grow warm, then hot against the air,\nThe flames climb high, then sink to glowing beds.\nI sit and watch the orange climbing there,\nAnd think of those who rest in distant sheds.\n\nThe night grows thin, the stars begin to fade,\nThe fire settles into quiet breath.\nI've kept this small and fragile light well-made\u2014\nA thing alive before it meets its death.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 16,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_001073",
+      "topic": "a taxidermy deer in a roadside diner",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Ten-Point Buck Above the Counter",
+      "poem": "Above the register, glass eyes fixed ahead,\nThe buck surveys the vinyl booth below,\nIts neck preserved in taxidermy dread,\nWhile neon beer signs cast their amber glow.\n\nA waitress pours black coffee, steam will rise,\nAnd truckers study menus, worn and creased;\nThe deer cannot look down or close its eyes\u2014\nIt only stares, forever unreleased.\n\nI sit and watch the mounted head hang still,\nIts antlers spreading wide against the wall,\nAnd think of how some impulse, bent on will,\nPreserved the living body after fall.\n\nYet here it dwells, more present than before,\nA witness to the coffee, pie, and chrome,\nWhile I, who still have choices and can soar,\nSit trapped as surely in this plastic home.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 17,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000594",
+      "topic": "a fisherman mending a net at dawn",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Mending Before Light",
+      "poem": "The fisherman sits on the weathered dock,\nHis fingers moving through the mesh so slow,\nWhere yesterday the net met reef and rock,\nThe knots come loose in places down below.\n\nA gull cries out across the darkened bay,\nThe eastern sky begins its pale ascent,\nHis needle catches what there is of day,\nAnd pulls the broken strands back to extent.\n\nThe hemp smells of the ocean and of time,\nEach knot he ties is one he's tied before,\nHis hands know every pattern, every line,\nThe work that keeps him going to the shore.\n\nA cormorant dives silent in the gray,\nThe net grows whole beneath his weathered palms,\nHe'll cast it when the sun has burned away\nThe mist that holds the water like a psalm.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 18,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000876",
+      "topic": "a broken umbrella in a subway grate",
+      "form": "imagist poem focused on concrete details",
+      "title": "Umbrella in the Grate",
+      "poem": "The black canopy tears at the metal ribs,\nSpokes bent like fingers that refuse to close.\nA commuter's grip left it there in the rain\u2014\nNow water funnels through the fractured dome.\n\nThe handle, stripped of its leather skin,\nShows pale wood where a thousand hands have worn\nThe varnish smooth as river stone, now split\nWhere it meets the ferrule's tarnished ring.\n\nBelow, the grate collects the city's drift:\nTorn MetroCards, a button, gum foil, lint.\nThe umbrella settles deeper with each train,\nIts fabric snagged on the iron's jagged teeth.\n\nA woman descends the stairs, dry-haired,\nWith a fresh umbrella, burgundy and whole.\nShe does not glance at what the grate has claimed\u2014\nThe broken arc that once kept someone dry.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 19,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000234",
+      "topic": "the smell of oranges in winter",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "December Citrus",
+      "poem": "The wooden crate sits by the kitchen door,\nIts paper lining crumpled, slightly worn,\nAnd through the cold house drifts that distant spore\nOf sun-baked groves on some forgotten morn.\n\nI split one open with my thumbnail's edge\u2014\nThe oil bursts across my skin like flame,\nBright droplets scatter on the windowsill's ledge\nWhere frost has written winter's patient name.\n\nMy mother peels them slowly, skin by skin,\nEach spiral falling to the chipped blue plate,\nThe segments gleam, translucent, pale within,\nWhile snow accumulates beyond the gate.\n\nThe smell persists where radiators hiss,\nA ghost of August in this month of dearth\u2014\nHow fruit remembers what it came from: this,\nThe scent of distance, warmth, another earth.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 20,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000761",
+      "topic": "a tailor measuring a wedding suit",
+      "form": "elegy without overt sentimentality",
+      "title": "The Final Fitting",
+      "poem": "The tailor kneels with pins between his teeth,\nHis fingers mapped with decades of small scars.\nThe groom stands still as marble underneath\nThe three-way mirror's bright, unforgiving stars.\n\n\"The shoulder seam,\" the old man mutters low,\n\"Sits half an inch too far toward the spine.\"\nHe marks it with a chalk line's careful glow\u2014\nA map of what the body ought to line.\n\nThe cloth is wool from Yorkshire, dense and good,\nIt holds the shape a man will wear one day.\nThe tailor knows what time will do to wood,\nTo bone, to muscle\u2014how it falls away.\n\nHe cinches in the waist with practiced hands,\nAdjusts the lapels so they frame the chest.\nThe groom looks down at his own shifted strands\nOf grey that weren't there when he loved her best.\n\n\"Come back on Thursday,\" says the tailor, pins\nNow bristling from the cuffs like silver quills.\nThe young man nods and carefully begins\nTo shed the suit with all its careful frills.\n\nThe tailor folds each piece with ritual care,\nHis needle waiting in its leather sheath.\nHe'll stitch the seams that no one else will swear\nThey noticed\u2014work that happens underneath.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

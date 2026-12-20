@@ -1,0 +1,61 @@
+{
+  "run": "haiku45__case00_budget1000_seed1",
+  "call_idx": 3,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000953",
+      "topic": "a piano left in an abandoned house",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Piano's Last Tenant",
+      "poem": "The keys have yellowed like fingernails\nleft too long in dark water.\nDust sits in the wells between them,\nthick as the sediment in a stopped clock.\n\nNo one plays it anymore\u2014\nthe moths have moved in,\ntheir wings making a grammar\nonly silence can read.\n\nI touch middle C and feel\nthe hammer's memory of striking,\nthat small violence that made beauty.\nThe string vibrates once, then dies,\n\nand I understand for the first time\nthat it isn't lonely here\u2014\nthe piano never wanted hands,\nnever needed the house to be full.\n\nIt wanted only this:\nto sit in the dark\nand remember that it still knows\nhow to sing.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000429",
+      "topic": "a field where a house used to stand",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Where the Mailbox Grew Roots",
+      "poem": "The field remembers corners\u2014\nhow the porch light pooled yellow\non grass that never learned to grow there.\nNow the timothy leans into the space\nlike a child pressing an ear\nto an empty room, listening\nfor the hum of the refrigerator.\n\nI found a nail today, still holding\nnothing. The rust had organized itself\ninto patterns that almost looked deliberate,\nand I thought of your mother's hands\narranging the kitchen in boxes,\nhow she'd touch the wall\nwhere the calendar used to hang.\n\nThe soil here is different\u2014\nsofter, darker with the ghosts\nof basement shadows.\nEven the stones have forgotten\nwhat it meant to be a foundation.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000905",
+      "topic": "a motel swimming pool in winter",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Deep End",
+      "poem": "The filter broke in October.\nNow the pool holds November like a secret\u2014\nbrown water, a single flip-flop,\nthe diving board's shadow crossing it\nlike something learning to swim.\n\nA woman watched from room 14 yesterday,\ncoffee mug steaming, her daughter\npressing a toy boat against the glass.\nThe child's mouth made words\nthe mother wouldn't translate.\n\nIce forms at the edges first,\ndelicate, almost apologetic.\nThe motel's neon sign reflects there,\nbleeding pink into the freeze\u2014\na color that means vacancy,\nthat means nobody's coming.\n\nBy December, it will be solid.\nKids from the highway will test it,\ntheir weight a question the ice\nanswers with small cracks,\nwith the sound of something\nthat was never meant to hold.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000060",
+      "topic": "the first snow in a noisy city",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Honking Stops",
+      "poem": "It came down Tuesday like someone finally shut up.\nThe jackhammer on Fifth paused mid-bite.\nA taxi driver lifted his fist from the horn\u2014\njust for a second, just long enough\nto watch the flakes land on his windshield\nand not turn to slush.\n\nThe construction guys in their orange vests\nstood stupid and still.\nEven the delivery guy with the dolly,\neven the woman screaming into her phone\noutside the bodega\u2014\nthey felt it. That hush.\n\nThe snow didn't make anything beautiful.\nIt just made the city shut its mouth.\nAnd we all remembered we were small,\nthe way you only remember at three a.m.\nbefore the alarms start screaming again.\n\nBy noon it was gone,\nor brown anyway,\nand someone honked\u2014\njust a little at first,\nthen louder,\nthen we were back,\nall of us,\nmaking noise like we'd never heard silence before.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000755",
+      "topic": "a tailor measuring a wedding suit",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Last Fitting",
+      "poem": "His fingers remember her hands\u2014\nhow she'd press fabric against his chest,\nthe chalk marking his shoulders\nlike a map of small erasures.\n\nTwenty years. The groom stands still\nwhile needles catch light,\nwhile the tailor kneels, pins between teeth,\nmuttering measurements like prayer.\n\nThe suit will outlast the marriage.\nThey both know this. His fingers know it\nin the way they cinch the waist tighter,\nin the way they won't meet the young man's eyes.\n\nOne final seam. One final hem.\nHe bites the thread instead of cutting it,\nteeth against the taste of wool and time,\nand turns away before the boy can thank him.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

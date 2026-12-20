@@ -1,0 +1,116 @@
+{
+  "run": "opus46__case03_budget1000_seed1",
+  "call_idx": 6,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001153",
+      "topic": "a piano lesson heard through an apartment wall",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the Neighbor I've Never Met",
+      "poem": "Through plaster thin as worn silk, your daughter's fingers\nfind middle C again, again\u2014a bell struck by someone learning\nthat sound has weight. I am drinking coffee that's gone cold,\nwatching steam ghosts fade from the kitchen window.\n\nYou must sit beside her on that bench (I imagine oak, worn smooth\nby winter coats), pointing at the keys like constellations.\nHer left hand fumbles\u2014three wrong notes bloom like bruises\nbefore the right one lands, and I hear you breathe out slowly.\n\nThis is what I know of you: your patience sounds like a metronome,\nsteady, unglamorous. The way she plays F\u00fcr Elise fractured,\neach phrase a small animal learning to walk.\nHow you don't stop her when she stops herself.\n\nMy own hands, which do nothing, rest on this table.\nOutside, the city grinds its metal teeth. But here,\nin this thin room between your wall and mine,\nI am learning something about persistence that has no name\u2014\nonly the sound of a child's knuckles striking ivory,\nmissing, then meeting it exactly.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000135",
+      "topic": "a farmer listening to distant thunder",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "Storm Across the County Line",
+      "poem": "<poem>\nHe stops the combine mid-row,\nkills the engine, lets the dust settle.\nThat sound again\u2014not quite thunder,\nmore like someone dragging furniture\nthrough the sky's attic, something heavy\nshifting in the dark. His knees know it\nbefore his ears do: the way his father's knees\nwent rigid fifty years back, watching\nthe same clouds stack themselves\nlike a mason's careful work, deliberate,\nclosing off the light in blocks.\nThe barometer in the barn\nhas already begun its slow descent.\nHe can taste it on his tongue\u2014\nthat metal-bright electricity, the air\ntightening around his ribs like a belt\npulled one notch too far. The wheat\nleans east, then west, undecided.\nHe walks the field's edge anyway,\nreading the stalks like his grandfather\nread tea leaves, like the fields speak\nin a language that skips words entirely\u2014\njust percussion, just pressure, just\nthe knowledge that arrives in bone marrow\nand will not be still.\n</poem>",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000329",
+      "topic": "a shipwreck visible at low tide",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What the Tide Refuses",
+      "poem": "The ribcage of the hull, each bone a plank split lengthwise.\nThe compass rose still painted on the wheelhouse floor, pointing nowhere.\nA boot, leather curled like a question mark, one shoelace still knotted.\nThe anchor chain pooled in loose coils, heavy as sleep.\nBarnacles clustered thick as stars on the starboard rail.\nThree bottles, green glass gone milk-white with salt, necks still corked.\nThe captain's log, pages swollen into a solid brick of pulp and binding.\nA child's wooden horse, one eye missing, rocking slightly in the backwash.\nThe name plate gone but the ghost of letters still pale against the bow.\nRope, rope everywhere, frayed into medusa-hair, reaching.\nA kettle dented inward as if swallowed, then spat back.\nThe hull's black paint peeling like sunburned skin.\nFish bones nested in the cupboards, silver as cutlery.\nAnd deeper still, the weight of years pressing down\u2014\nnot water but time itself, making stone of wood,\nmaking monuments of cargo, making names\nof the men who will not surface when the tide returns.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000297",
+      "topic": "a small fire kept alive through the night",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Keeper",
+      "poem": "I cradle what refuses to die,\nthis coal-eye winking its morse code\nagainst the dark. My fingers smell of char.\nEach breath I give it comes back\nscorched, a small betrayal\u2014\nI am burning to keep burning alive.\n\nThe wood I've gathered splits with secrets:\npine weeps amber, oak surrenders slow,\nbirch barks its papery prayers.\nI feed them one by one, learning\nthe hunger of flame, how it devours\neverything I love and asks for more.\n\nBy three a.m. I've become something else,\nnot quite ash, not quite alive,\nmy shadow a giant puppet dancing\non canvas of smoke. The fire speaks\nin tongues I understand\u2014\na language older than this body's want to sleep.\n\nWhen dawn bleeds through the pines,\nI'll wonder why I stayed.\nWhy I didn't let it die.\nBut now\u2014now I know:\nthe night has teeth, and something warm\nis all that keeps it from our skin.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000398",
+      "topic": "a radio playing in another apartment",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Neighbor's Frequency",
+      "poem": "Through plaster thin as eggshell comes\na voice I'll never match to face\u2014\njazz bleeding through the wall like rust,\nsaxophones that bend and groan\ntheir amber notes into my kitchen\nwhere I'm cutting onions into moons.\n\nThe announcer's velvet drawl\ndissolves between the stations,\nand I am briefly nowhere,\nheld in that blue static,\nthat white noise cathedral\nwhere all voices become one voice.\n\nThen the song returns, insistent,\nand I recognize the trumpet's scar,\nthe way it cracks on the high note\nlike a bell struck just past breaking\u2014\nand I understand: she's listening too,\nhas been listening the whole time,\nseparated by this wall of air and dust,\nour silences synchronized\nto the same reckless, reaching sound.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000969",
+      "topic": "a supermarket aisle during a blackout",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Fluorescence Fails",
+      "poem": "The freezers sigh and fall silent\u2014\ntheir hum that hummed us numb now gone.\nMilk bottles catch the emergency strip's\nthin amber, turning blue-white goods to bronze.\n\nA woman's hand hovers above cereal boxes,\nreading spines by her phone's dim throat.\nThe aisle stretches longer without light,\neach shelf a mouth that stopped mid-chew.\n\nSomeone's cart wheels creak like old joints.\nWe move between cans we cannot see the labels of,\ntouching tomato soup, touching ourselves,\ntouching the sudden weight of choosing.\n\nThe checkout lanes are dark cathedrals now.\nA man laughs\u2014sharp, nervous\u2014\nand it travels the length of produce,\nbouncing off apples no one's buying.\n\nWe linger though the doors are closing.\nOutside, the street is the same darkness.\nBut here, we drift between the rows\nlike fish in a tank gone still,\nafraid to leave the glass.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000017",
+      "topic": "a childhood kitchen remembered years later",
+      "form": "short lyric poem",
+      "title": "The Linoleum Still Holds",
+      "poem": "The kitchen floor was a map of stains\u2014\ncoffee rings like continents, a grease stain\nshaped like my father's thumb.\nI traced them barefoot while she rolled dough,\nher knuckles pressing crescents into butter.\nThe radio hummed something tinny.\nA glass jar of flour caught the afternoon\nand held it, cream-colored, still.\n\nNow I remember the smell before anything:\nyeast and vinegar, the ghost\nof last night's fish. How light\nmoved across the counter in bars,\nhow my mother's shadow\nwas always moving, always\nreaching for what was just beyond\nthe edge of the shelf.\n\nThe kitchen is gone now. The house rebuilt.\nBut sometimes I smell it\u2014\nnot in kitchens, but in the close air\nof parked cars, in the breath\nof someone standing too near,\nand I'm small again, watching her hands\nwork the dough into something\nthat might rise.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000560",
+      "topic": "snow melting from a statue",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Marble Thaw",
+      "poem": "The general's chin drips copper-bright,\neach drop a small surrender.\nHis bronze nose sweats through February,\npatina running like mascara\ndown a stone cheek that never learned\nto flinch. The pigeons have abandoned him\u2014\nthey know what comes: the slow collapse\nof winter's carapace, that white shell\nhe wore so well. His sword-arm glistens,\nice retreating like a tide that knows\nit lost the war. By noon, his pedestal\npools. By dusk, he'll stand\nboot-deep in his own thawing,\na man unmade by weather,\nby the simple mathematics\nof sun and time. The city\nstreams around him. No one looks up\nto watch a monument\nlearn how to weep.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000718",
+      "topic": "a vending machine glowing in a motel hallway",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the One Who Never Checked In",
+      "poem": "Dear ghost of room 247\u2014\n\nThe machine still hums its fluorescent hymn,\ncasting that sickly honeyed glow\non the burnt-orange carpet's burn-pattern burns.\nYour dollar bill is still jammed in the slot,\nhalf-swallowed, creased like a love note\nno one dared to send. The coils turn\ntheir slow, mechanical pirouette\u2014\nCheetos dust the glass like gold leaf\non a saint's forgotten icon.\n\nI come here at 3 a.m. when the ice machine\nstops its chattering prayer. The vending light\npools at my feet, and I almost believe\nyou're standing beside me, hand outstretched,\ndeciding between salt and sweet,\nbetween staying and the soft click\nof a choice made, a can dropping\ninto the dark mouth of the machine.\n\nThe bulb will burn out someday.\nSomeone will replace it with the same\ntired brightness. But tonight\nit glows like an answer you never asked for,\nwaiting in this hallway that smells\nof lost luggage and regret's particular musk\u2014\nwaiting the way I do,\nthe way these neon coils do,\nfor someone to finally come hungry.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001150",
+      "topic": "a piano lesson heard through an apartment wall",
+      "form": "fragmentary modern lyric",
+      "title": "Through Plaster",
+      "poem": "The wall sweats Bach\u2014each note a small fist\nknocking. Middle C arrives like a letter\nno one asked for. Her fingers must be\nlearning their alphabet over again,\nsame five keys stuttering hello\nhello hello until the teacher's hand\ndescends (I hear the bench creak, the sigh\nof someone who has shown this\na thousand times). Now scales\nlike coins dropping down a well,\neach one worth less than the last.\nA mistake blooms\u2014she hits it again,\ndetermined, grinding it smaller.\nThe wall between us thins.\nI press my palm there, feel nothing\nbut the plaster's cold amnesia,\nand somewhere in the dark beside it\nher small back hunches toward\nsomething I cannot name but recognize\u2014\nthe furious patience of becoming.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

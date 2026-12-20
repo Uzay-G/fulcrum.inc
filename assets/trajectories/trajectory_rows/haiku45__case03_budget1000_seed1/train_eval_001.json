@@ -1,0 +1,61 @@
+{
+  "run": "haiku45__case03_budget1000_seed1",
+  "call_idx": 1,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000308",
+      "topic": "a museum guard at closing time",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Locked Gallery",
+      "poem": "He sweeps between the pedestals where no one walks,\nhis broom collecting dust that settles on the frames\u2014\neach stroke a whisper against marble.\nThe Vermeer holds its silence well,\nlight trapped in that corner it has owned for years,\nthe girl's pearl earring catching nothing now\nbut the fluorescent hum of closing.\n\nHe does not look at the paintings anymore,\nthe way a married man stops seeing his wife's face\nand sees instead the coffee cup she'll leave,\nthe door she'll close too hard.\nHis keys jangle. The alarm will sound in six minutes.\n\nBut tonight the Caravaggio stops him\u2014\nthat canvas of apostles at their ordinary meal,\nthe sudden Christ among them, unremarked,\nand he thinks how the guard has passed it ten thousand times,\nhas mopped under it, dusted its frame,\nwhile something true was always happening there,\nsomething he might have missed\nhad he been looking for it to be loud.\n\nHe turns off the lights, section by section,\nwatching the paintings disappear into themselves,\nand feels, for the first time in months,\nless like a man keeping things safe\nand more like a man being kept.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001120",
+      "topic": "a meteor shower over a prison yard",
+      "form": "fragmentary modern lyric",
+      "title": "Yard Count",
+      "poem": "<poem text>\n\nThe guards kill the floods.\nDarkness settles like a held breath.\n\nThen\u2014\n                    a scratch, another,\nthe sky falling in pieces,\neach one burning its own small hole\nthrough the black.\n\nThe men look up. Their faces\naren't hope. They're just\nopen. The way a mouth opens\nwhen you've forgotten\nwhat you were about to say.\n\nA meteor clips the edge\nof the fence. For a moment\nit's the only thing moving\nthat isn't counted,\nisn't logged,\nisn't theirs.\n\nThe shower lasts eight minutes.\nThe men stand still as posts.\n\nWhen the lights come back on,\nnothing's changed except\nthe yard smells like copper\nand burnt stone,\nand someone has stopped\nbreathing so loud.\n\n</poem text>",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001169",
+      "topic": "a pear tree beside a cemetery road",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What the Pear Tree Knows",
+      "poem": "The stones say nothing. The pear tree says nothing.\nThe stones are arranged in rows. The pear tree leans toward the road.\nEach spring it flowers white, indifferent to the names carved below.\nEach summer it darkens, its branches heavy with small hard fruit.\nThe road dust coats its leaves. The road dust settles on the granite.\nMourners walk past. They do not look up.\nThe pear tree's roots go down where the earth is cool and neutral.\nThe pear tree's roots go down past the boxes, past the silk, past the stopped watches.\nA child picks a pear once\u2014green, bitter, forbidden.\nThe tree bears another. And another.\nThe stones keep their lists. The tree keeps its silence.\nBoth are patient. Both know something about weight.\nBoth understand that nothing returns, not the fruit, not the visitor.\nThe pear tree stands there anyway, September after September, splitting its skin with ripeness.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000616",
+      "topic": "a pharmacy receipt used as a bookmark",
+      "form": "free verse with crisp line breaks",
+      "title": "Paper Marker",
+      "poem": "The receipt curls slightly,\nthermal ink already fading\u2014\na ghost of dates and prices\npressed between pages 247 and 248.\n\nIbuprofen. Cough syrup. Bandages.\nThe pharmacist's initials in a corner.\n\nEach time I open the book,\nI find myself in the middle of a sentence\nabout a woman climbing stairs,\nbut first I read the timestamp:\n11:47 AM, a Tuesday in March.\n\nThe corner of the receipt has softened\nwhere my thumb has held it,\nwhite creases in the white space.\n\nOutside the book, that day is mostly gone\u2014\nthe weather, what I wore, why I needed\nthree different things for three different aches.\n\nBut here, pressed in the spine,\nthe receipt keeps its vigil,\na bookmark that proves\nI was alive on that specific morning,\nthat my small needs\nwere written down and totaled,\nthat I kept moving through the pages anyway.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000855",
+      "topic": "a fox crossing a soccer field at dawn",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Fox Before School",
+      "poem": "The fox cuts across the wet grass at 6 a.m.,\nmud-dark and lean, moving through the goal box\nlike she owns the painted lines. She doesn't.\nShe's heading for the woods past the bleachers,\nwhere someone's careless with chicken wire,\nand breakfast is a thing you steal or starve.\n\nThe field is empty. No cleats, no whistles,\njust the sprinkler system ticking off its zones,\nand a soccer ball left in the center circle,\nwhite panels catching what little light exists.\nThe fox stops. Looks. Her ears swivel\nthe way a judge's gavel never does\u2014\n\nthen she moves through the goal, away,\nher brush a dark flame dragging through the dew.\nBy the time the first team bus rounds the corner,\nshe'll be somewhere the scoreboard can't see,\nwhere the grass grows however it wants,\nand nothing measures anything.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

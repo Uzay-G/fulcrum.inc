@@ -1,0 +1,171 @@
+{
+  "run": "fable5__case03_budget1000_seed1",
+  "call_idx": 14,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000645",
+      "topic": "wild horses near a radio tower",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Stallion's Frequency",
+      "poem": "The tower threw its signal down at 101.3,\nand the stallion quit his grazing, ear flicked wrong.\nHis mares kept moving through the alkali dust,\nbut he stood there\u2014July 3rd at 4:47 a.m.\u2014\nlistening to something that hadn't existed\nbefore the contractors came with their concrete and cable.\n\nThe FM band was nothing. Static. A woman's voice\nselling timeshares in Reno. But underneath,\na frequency the horses felt in their molars,\nthe metallic taste of copper on the bit\nthey'd never worn. He paced the perimeter\nof the tower's invisible reach, round and round,\na compass needle broken toward true nothing.\n\nBy August, the mares were thin. They'd moved three miles west,\nbut the stallion kept returning\u2014not to graze,\nbut to stand in that humming radius,\nhis neck extended toward the blinking red eye\nlike a broken radio himself, receiving\nonly the part of the message that says *stay*.\n\nThe biologist noted it: decreased fertility,\nabnormal behavior, site fidelity to the tower\nversus water. She wrote it in her report\nto men who'd already left the site.\nHe's still there, they said, probably. Still wild.\nBut nothing's wild that's listening this close to human noise.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000326",
+      "topic": "a shipwreck visible at low tide",
+      "form": "elegy without overt sentimentality",
+      "title": "The Inventory at 4:17 a.m.",
+      "poem": "The *Celestina* shows her ribs again\u2014\nthose seventeen iron frames that held \nLithuanian butter, Swedish matches, \none crate of glass eyes for the taxidermists\nof Copenhagen. The diver's daughter\nphotographs them now: same tide,\nsame angle, different phone. She's forty-three.\nHer father went down in '92 at three p.m.,\nwhich means he never saw this\u2014\nthe ship's bell still hanging from its post,\nits clapper long since taken by someone's grandfather,\nsold in 1957 for six crowns.\nThe luggage scattered there, leather bloated black,\nbelonged to no one anymore. She knows\nthe deictic power of tides, how they rehearse\nthe same resurrection every twelve hours,\nhow nothing stays hidden here\nexcept the water's memory. She steps \nbetween the frames as if between \nthe bars of something that once sang\nwith motion, with purpose, with butter\nmelting in someone's mouth. The sand \nhas filled the hold. The sand forgives nothing.\nShe takes the photograph. The bell doesn't ring.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000760",
+      "topic": "a tailor measuring a wedding suit",
+      "form": "fragmentary modern lyric",
+      "title": "The Seventeenth Measurement",
+      "poem": "Chalk on wool. His fingers\u2014\nseventy-three years, arthritis in the knuckle\u2014\nfind the exact place where your shoulder\nrefuses to be square. He's been doing this\nsince 1971. He remembers your father's inseam,\n29 inches, a man who died\nat the hem line, practically.\n\nThe groom stands on the platform.\nThe mirror shows three of him, none quite\naligned. The tailor mutters in Mandarin\u2014\n*again the left side, always the left side*\u2014\npins the sleeve at 3:47 on a Tuesday.\nYou will wear this suit for four hours.\nHe will remember it for the rest of his life.\n\nHe measures the distance between\nyour collarbone and the button\nwhere your hand will rest when you forget\nto move it. Nineteen centimeters.\nThe precision of small mercies.\n\nOutside, your mother waits in a chair\nthat costs more than his monthly rent.\nShe cannot see that he is saving you\u2014\nnot from looking foolish, but from\nthe terrible accuracy of being truly seen.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000030",
+      "topic": "a childhood kitchen remembered years later",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Linoleum Pattern at 4 AM",
+      "poem": "My mother's kitchen floor, 1987, had a pattern\nlike a circuit board designed by someone\nwho'd never seen a circuit board\u2014\nburnt orange squares inside pale yellow squares,\nthe kind of fake that was somehow more honest\nthan marble would've been. I'm standing there\nat forty-three, 3 AM, my own daughter\nasking for water in the dark, and I see\nmy mother's hands\u2014not metaphorically, actually,\nmy hands, doing the same thing: the precise angle\nof reaching for the top shelf, the way we both\ngrip the faucet like it might betray us.\nThe linoleum's gone now, replaced\nwith something called \"luxury vinyl\" that my sister\npaid someone to install. It looks like wood\nfrom a tree that never existed. My daughter\nfalls back asleep against my ribs.\nIn the morning I'll pretend I don't remember\nhow my mother burned the toast on purpose some days,\nstanding in front of that pattern, watching it blacken,\njust to have a reason to open all the windows.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000155",
+      "topic": "two strangers sharing an umbrella",
+      "form": "narrative poem in compact stanzas",
+      "title": "The 6:47 to Westchester",
+      "poem": "The man with the burgundy umbrella stopped at the corner of Fulton,\nspine curved like a question mark over some woman's groceries.\nShe had a box of 3M Post-its and a rotisserie chicken\nstill warm enough to fog the plastic.\nHe was the kind of stranger who doesn't ask permission,\njust tilts the umbrella's arc slightly left, an adjustment\nthe way you'd shift a mirror by millimeters.\n\nRain on the umbrella sounds like someone typing badly\u2014\nstuttering, impatient, corrections. She noticed his sleeve\nwas fraying at the cuff, a gray thread he'd wrapped\naround his wrist three times like a reminder.\nThey didn't speak. He smelled like the N train at 8 AM,\ncoffee and the previous person's cologne.\n\nAt the next light he said, \"The chicken?\"\nShe said, \"For a casserole my mother won't eat.\"\nHe nodded as if this was a category of information\nhe'd been collecting for years\u2014\nfutile meals, humid umbrellas, the exact distance\nbetween two people who will never know each other's names.\n\nWhen the rain stopped abruptly, as if someone had flipped a switch,\nneither moved. The umbrella stayed tilted, the chicken still warm,\nhis fraying cuff still wrapped like a wound that wouldn't close.\nHe lowered the umbrella.\nShe walked toward the 6:47 thinking about the word *stranger*\u2014\nhow it means both unknown and somehow familiar,\nlike a room you've only seen in other people's photographs.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001089",
+      "topic": "a wedding ring found in a swimming pool filter",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The Filter",
+      "poem": "A woman in a hairnet pulls it free\u2014\ngold leaf stuck to a tangle of dark hair,\nsomeone's actual hair, maybe fifteen years\nof chlorine and condensation in one knot.\nShe holds it to the light. The stone catches\nlike a eye that's been underwater\nlearning to see without blinking.\nShe knows the rules: turn it in,\npost it in the office where the laminate desk\nholds a dozen lost phones, a retainer,\none child's drawing of a house on fire.\nBut she's been cleaning this filter\nsince her daughter turned four,\nand now her daughter's leaving,\nand the band sits there, still warm\nfrom her palm, still small enough\nto slip on her own swollen knuckle,\nwhere it catches on the bone.\nShe doesn't know if she's keeping it\nor if it's keeping her\u2014\nsome other woman's love\npooled up inside the machine\nthat keeps the water from turning green.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000518",
+      "topic": "a kitchen light seen from the street",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Witness",
+      "poem": "Through the kitchen window at 11:47 p.m.,\na fluorescent rectangle cuts the dark,\nand in it: a woman's hand\u2014just the hand\u2014\nreaching for a glass on the third shelf.\nShe doesn't know I'm here on the sidewalk,\njacket collar turned up against November,\nwaiting for someone who won't arrive.\nThe bulb hums its industrial song,\nunchanged for perhaps seven years.\nHer fingers are ordinary, unpainted,\nthe kind that have touched ten thousand objects today\nand forgotten all but three.\n\nThen she turns off the light.\nNot dramatically. Just reaches for the chain\nthe way she reached for the glass,\nand the kitchen becomes a black mouth again,\nbecomes mine to interpret however I want.\nBut I don't want anything anymore.\nI want to know why we turn toward brightness\nwhen we're already drowning in it,\nwhy she'll sleep better having seen\nher own hand clear in that terrible noon-light,\nproven once more that she exists,\nand why I'm standing here\nneeding to watch her prove it.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000610",
+      "topic": "a closed amusement park in rain",
+      "form": "fragmentary modern lyric",
+      "title": "The Funhouse at 3 a.m., Still Raining",
+      "poem": "The mirrors are sweating. A child's sneaker\nlodged in the teacup ride since August\u2014\nno one claims it. The ticket booth\nsmells like wet cardboard and a specific\nsadness: Funfair Corn Syrup, the brand\nthey stopped making in 1994.\n\nI count the bolts on the Tilt-A-Whirl.\nForty-seven. Then I count again: forty-eight.\nThe rain doesn't care which number I choose.\n\nA carousel horse has lost one eye.\nThe remaining eye is blue, beseeching nothing.\nThis is what happens to things built to spin:\nthey slow, they rust, they develop\nthe patience of the truly abandoned.\n\nSomeone left a lottery ticket\nin the fortune teller's glass booth.\nIt won $3. The expiration date\nwas 2003.\n\nI'm looking for proof that joy\nwas ever actually here\u2014not the idea of it,\nnot the sound a child makes\nthat might be screaming or might be delight.\n\nThe rain on the metal roof\nplays the same three notes.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000611",
+      "topic": "a closed amusement park in rain",
+      "form": "elegy without overt sentimentality",
+      "title": "The Funhouse at Rosemont, 1997",
+      "poem": "The mirrors are still there, bloating\nthe rain into a thousand funhouses.\nA child's sneaker\u2014Velcro strap, size 3\u2014\nlodged in the turnstile since '94.\nThe carousel horses wear their original paint\nlike expensive makeup on a corpse:\nrose-gold, cornflower, that shade of green\nthey stopped making in 1983.\nI walk through the ticket booth where a woman\nonce made change with her left hand only,\narthritis in the right, humming.\nThe Tilt-A-Whirl's metal skeleton\ngroans in the wind, still\ntrying to spin. A ticket stub\nfrom August floats past\u2014$6.50 for three rides\u2014\nsomeone's careful budget, someone's\neighth birthday. The rain doesn't\nsoften anything here. It just\nfinds the rust and goes deeper,\npatient as a technician in Mumbai\ndebugging code no one remembers writing.\nNothing here wants saving.\nNot even the sneaker, which has become\nits own small monument to leaving.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000959",
+      "topic": "a piano left in an abandoned house",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "Inventory of the Unopened Room",
+      "poem": "The piano is missing three ivory teeth from the middle octave.\nThe piano still holds the fingerprints of someone named Margaret who practiced Chopin at 6 a.m. in 1987.\nThe piano has a coffee ring on its closed lid, the cup abandoned mid-sip, the lipstick shade called Autumn Rust.\nThe piano's pedals are sticky with something that might be honey or might be time.\nThe piano knows forty-seven songs by heart and will never play them.\nThe piano is slowly eating itself: the felt hammers turning to powder, the strings to rust, the wood to a sound that isn't quite silence.\nThe piano remembers the girl who hated Rachmaninoff, the mother who loved it, the father who paid $3,400 in 1982 dollars.\nThe piano is waiting for someone to open the top and find the dead bird that fell down there in the autumn of the third-to-last person who lived here.\nThe piano will not forgive this.\nThe piano is tuned to a frequency no one will ever hear: the note between grief and the decision to leave.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000345",
+      "topic": "a grandmother's sewing drawer",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Drawer Where My Grandmother Kept Her Cigarettes",
+      "poem": "She said it was needles\u2014showed me\nthe pincushion shaped like a tomato,\nthe spools of thread in their plastic cases,\ncolor-coded like a pharmacist's dream.\nBut underneath the thimble she wore\non her left hand (she was left-handed, defiant),\nunder the bobbins and the measuring tape\nmarked in inches she'd never use,\nthe Virginia Slims in their slim gold pack,\none always missing from the row of twenty.\nShe'd stitch a button back on my coat\nwith her fingers shaking slightly, slightly,\nand tell me how my mother never learned\nthe proper way to anchor thread.\nWhen she died, my mother found\nforty-three needles stuck in the tomato,\nthe ash between two spools,\nand kept the whole thing in a box\nfor fifteen years before throwing it away\non a Tuesday in April,\nthe same drawer that taught me\nhow women hide what they need\ninside what they're supposed to need.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000258",
+      "topic": "an empty theater before rehearsal",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "Stage Left, 4:47 AM",
+      "poem": "The ghost light burns its lonely 60 watts.\nDust motes drift through the fourth row like something\nthat died here once and never quite left.\nA single shoe\u2014child's size, red canvas\u2014\nrests under seat H-12. Has been there\nthree weeks. Nobody claims lost things anymore.\nThe curtain smells of mildew and the previous\nproduction's fake blood. I can name the stain.\nA woman's voice from the control booth,\ntired, saying into her phone: *Yeah, nobody's here yet.*\nShe's wrong. I've been sitting in the orchestra pit\nsince the doors unlocked, watching the stage\nthe way you watch a sleeping animal\nyou're about to have to kill.\nThe script supervisor left her coffee on the edge\nof the piano. Still steaming. A small betrayal\u2014\nthat someone was here and alive and left\nand didn't think to come back for warmth.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000352",
+      "topic": "neon reflected in puddles",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Puddle at 11:47 PM Outside the 24-Hour Laundromat on Diversey",
+      "poem": "You hold the pink cursive of the nail salon's open sign\nthe way a mother holds a child's fever\u2014\nwith exhaustion and precision.\nYou are maybe four inches deep, maybe two feet across,\na kidney bean of standing water that hasn't evaporated\nsince Tuesday's rain, now Tuesday's rot.\nThe neon bleeds into you. Doesn't bleed *through* you\u2014\ninto you, the way shame enters a room.\nA bottle cap sits in your center like a tiny boat\nno one wants to captain. The blue of the sign\nthat says WASH 40 LBS $3.25 shivers across your surface\neach time the compressor in the machines hiccups inside.\nYou are impermanent, you are pointless,\nyou are the only thing in this neighborhood\nthat doesn't want anything.\nSomeone's cigarette will end you within the hour.\nOr the wind will scatter you into the gutter's small throat.\nYou don't know this yet\u2014still holding\nthat impossible pink, that sickly blue,\nthe reflected neon of a life someone is living\nin four inches of standing water,\ncomplete and temporary as a small prayer\nnobody meant to make.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000403",
+      "topic": "a radio playing in another apartment",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the Woman in 3B",
+      "poem": "Dear neighbor I have never seen,\n\nyour radio plays the weather report at 4:47 AM,\na man's voice so certain about the cold front,\nthe 34-degree dew point, as if numbers\ncould stop what's coming. I've memorized\nhis cadence\u2014the slight lisp on \"Saturday,\"\nhow he rushes through the pollen count\nlike it's embarrassing, like allergies are\nsomething he personally apologizes for.\n\nLast Tuesday you switched to a station\nthat plays nothing but Patsy Cline for six hours.\nI know this because I didn't sleep,\nand neither, apparently, did you.\n\nI want to tell you: the sound travels\nthrough the wall in the northwest corner,\nnear the kitchen where I reheat coffee\nI made yesterday. I want to ask\nif you're waiting for someone,\nor waiting for someone to stop waiting.\n\nYour radio cuts out at 6:13 every morning\u2014\nyou pull the plug or it dies\u2014\nand the silence is so sudden\nI remember I have neighbors, that walls\nare thinner than we pretend,\nthat somewhere in this building\nsomeone else also knows\nthe exact frequency of alone.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000930",
+      "topic": "a telescope pointed at a cloudy sky",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "What Marcus Paid For",
+      "poem": "Marcus drove to the ridge at 3 a.m.\nwith a Celestron NexStar 8SE\nhe'd financed across eighteen months\u2014\n$4,200 with interest, the wife didn't know\u2014\npointed it up at the particulate nothing,\nthe September clouds so thick\nthey looked like someone had poured\nwet concrete across the sky.\nHe stood there in his underwear\n(the mosquitoes didn't care about dignity)\nand watched the scope's red dot\nhunt for Jupiter, for anything,\nthe motors whirring their small betrayal.\nA semi passed on 87, its lights\nbright enough to ruin his dark adaptation.\nHe thought about his daughter's tuition,\nhow clouds form in layers,\nhow you can't see through them\nno matter what mathematics\nthe Japanese engineers encoded in the tube.\nAt 4:17 he packed it in,\nthe dew so heavy on the corrector plate\nit looked like the scope was weeping.\nDrove home with the radio off.\nHis wife was still asleep.\nHe left the telescope in the truck bed,\nexposed to the weather,\nthe way you'd leave a child\nyou'd already disappointed.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

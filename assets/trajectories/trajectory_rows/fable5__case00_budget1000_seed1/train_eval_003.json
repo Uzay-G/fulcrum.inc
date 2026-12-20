@@ -1,0 +1,94 @@
+{
+  "run": "fable5__case00_budget1000_seed1",
+  "call_idx": 3,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000961",
+      "topic": "a supermarket aisle during a blackout",
+      "form": "free verse with crisp line breaks",
+      "title": "Inventory",
+      "poem": "The fluorescent grid goes dark all at once.\nA woman's hand hovers above cereal boxes\u2014\nher fingers suspended like someone choosing\nbetween two versions of the same life.\n\nThe aisle stretches longer now,\nits perspective wrong without the hum.\nSoup cans catch what little gray\nfilters through the front windows,\neach label a small mirror.\n\nA child asks why the lights died.\nNo one answers. Everyone is listening\nto the refrigeration units tick and settle,\nto the sound of merchandise deciding\nwhether to stay or spoil.\n\nShe takes the cereal.\nHer daughter does not ask which one.\nThey move through the dim\nas though the store had always been this way\u2014\naisles of quiet options,\nthe choice itself the only light.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000240",
+      "topic": "the smell of oranges in winter",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Citrus Market in December",
+      "poem": "The corner store on Fifth and Main\nExhales its winter treasure sweet,\nWhere crates of oranges remain\nIn cardboard rows along the street.\n\nI press my palm against the skin,\nStill bearing soil from distant groves,\nAnd catch the sharp and bright within\u2014\nA scent that speaks of what I love.\n\nThe vendor's hands are rough and worn,\nHis apron stained with juice and time,\nHe's moved these boxes since that morn,\nIndifferent to the paradigm.\n\nBut I stand waiting in the cold,\nInhaling deep that citrus fire,\nThe way my grandmother once told\nOf warmth that winter can inspire.\n\nThe peel tears easy at my thumb,\nWhite pith revealing flesh below,\nAnd suddenly the season's glum\nGray light seems golden, bright, and slow.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001125",
+      "topic": "a meteor shower over a prison yard",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Falling",
+      "poem": "The guards stopped calling count that night\nWhen streaks of fire split the dark,\nAnd every face turned up to sight\nThe meteors' descent and arc.\n\nThe razor wire caught silver flame,\nThe concrete yard became a stage\nWhere falling stars, without a name,\nBurned through the bars of every cage.\n\nA man who'd lived ten years inside\nStood watching heaven split in two,\nNo sermon needed, tears supplied\u2014\nThe ancient sky was burning through.\n\nThe falling stones knew nothing here\nOf walls or locks or measured time,\nJust velocity and atmosphere,\nIndifferent grace, sublime.\n\nWhen morning came they locked it down,\nThe yard, the men, the night before,\nBut something shifted in that town\u2014\nThey'd all seen something from before.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000143",
+      "topic": "a satellite burning up over the ocean",
+      "form": "meditative poem with a turn near the end",
+      "title": "Re-entry",
+      "poem": "Above the Atlantic's dark expanse it falls,\nA copper needle threading through the night,\nIts solar panels spread like folded shawls,\nNow burning into phosphorescent light.\n\nThe ocean knows not what descends to meet\nIts patient surface, vast and cold and still\u2014\nThis artifact of calculation, beat\nOf human purpose, bending to its will.\n\nWhat signals passed through circuits now turned ash?\nWhat data rode the electromagnetic vein?\nThe metal screams in one last brilliant flash,\nThen scatters into salt and ash and rain.\n\nYet in that moment of obliteration,\nI see not loss, but something strangely true:\nThat all our instruments, our dedication,\nMust fall at last to waters old and blue.\n\nThe satellite returns to elements\u2014\nNo tragedy in this, but symmetry,\nAs if the ocean keeps its monuments\nBy taking them into its mystery.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000272",
+      "topic": "a river under an abandoned bridge",
+      "form": "short lyric poem",
+      "title": "The Crossing at Millbrook",
+      "poem": "The river slips beneath the rotting span,\nIts wooden ribs now bleached to silver-grey,\nWhere once the farmers crossed with horse and van\u2014\nNow only water finds its ancient way.\n\nThe current pulls at moss-green stones below,\nAnd pushes round the pilings' splintered feet,\nWhile ferns along the bank begin to grow\nThrough cracks where earth and human labor meet.\n\nA rusted nail hangs from a crooked board,\nStill fastened where some traveler drove it through;\nThe guardrail leans, its bolts by time outpoured,\nAbove the rush of rapids, dark as dew.\n\nNo footstep sounds across this bridge of ghosts\u2014\nJust stone and wood returning to the stream,\nWhile water, indifferent to its posts,\nContinues on, regardless of the dream.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000171",
+      "topic": "a garden after everyone has moved away",
+      "form": "imagist poem focused on concrete details",
+      "title": "The Garden After",
+      "poem": "The gate hangs crooked on a single hinge.\nTomato stakes lie scattered in the grass,\ntheir paint worn pale. A child's red plastic cup\nsits overturned beside the birdbath's rim.\n\nThe roses have gone wild, unpruned, their blooms\nloose-petaled, browning at the curled-back edge.\nBindweed wraps the fence in twisted stems.\nOne sandal, faded blue, half-buried near\nthe garden's edge where something small has dragged it.\n\nThe path of stepping-stones, once even-set,\ntilts now\u2014one lifted by a root below.\nMint spreads in thick profusion through the beds,\nits smell still sharp when crushed beneath a heel.\n\nA mason jar lies broken by the shed.\nIts fragments catch the light like scattered teeth.\nThe rabbit hutch stands empty, door unlatched,\nits wire mesh a pattern holding nothing.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000602",
+      "topic": "a closed amusement park in rain",
+      "form": "short lyric poem",
+      "title": "The Shuttered Fair",
+      "poem": "The rusted gates weep rust-colored tears,\nWhile rain drums on the carousel's spine;\nThe wooden horses, stripped of their years,\nStand motionless in the declining line.\n\nThe ticket booth's glass holds the storm,\nIts shelves of torn stubs yellowed and curled;\nNo hand shall pass through to transform\nThe quiet into a turning world.\n\nThe Ferris wheel creaks in the wind,\nIts empty cars rock side to side,\nWhere laughter once lived, now confined\u2014\nThe rain keeps what the crowds denied.\n\nThe bumper cars sit dark and still,\nTheir faded numbers bleached to white;\nThe painted clown upon the hill\nGrins wide into the fading light.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000809",
+      "topic": "a pianist playing for a silent film",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "The Accompanist",
+      "poem": "The fingers find the ivory keys,\nthe shadows flicker on the screen\u2014\na woman's hand upon a door,\na man's face turned away in shame,\nthe autumn leaves that drift and swirl,\nthe clock that marks the passing hours,\nthe letter opened with a trembling breath,\nthe stairs descending into dark,\nthe mirror cracked across its face,\nthe pearls that scatter on the floor,\nthe carriage wheels that spin away,\nthe telegram that brings the news,\nthe candle guttering in the draught,\nthe photograph that burns and curls,\nthe empty chair beside the fire,\nthe hand that reaches toward the glass,\nthe mouth that opens but makes no sound,\nthe eyes that close, the body still\u2014\nand still the pianist presses on,\nher shoulders bent above the keys,\nher pedal foot upon the floor,\nher breath held fast behind her teeth,\nwhile on the wall the images\nflare bright and fade and flare again,\ndemanding she keep pace with grief.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

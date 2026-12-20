@@ -1,0 +1,171 @@
+{
+  "run": "opus46__case04_budget1000_seed0",
+  "call_idx": 6,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000947",
+      "topic": "a piano left in an abandoned house",
+      "form": "short lyric poem",
+      "title": "The Steinway on Maple Street",
+      "poem": "The keys yellowed like teeth pulled from a skull.\nI opened the fall board\u2014dust rose like moths.\nMiddle C was cracked, the ivory chipped\nto black felt underneath. Someone had played\nChopin here once, maybe. The pedals still worked,\nstill held that underwater feeling when pressed,\nthough the strings had rusted into a single\nbronze chord no one would call music.\nThe bench was gone. Mice had nested\nin the guts. I sat on the floor instead,\nplayed the high notes with one finger\u2014\nthey sounded like ice breaking in April,\nlike the last light leaving a room.\nMy mother's hands came back then,\nher wedding ring clicking on the wood,\nthe year before she stopped playing,\nstopped touching anything that mattered.\nI closed the fall board gently, the way\nyou close a coffin, left it there\namong the peeling wallpaper and broken glass,\nstill waiting for someone's hands.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000920",
+      "topic": "a telescope pointed at a cloudy sky",
+      "form": "narrative poem in compact stanzas",
+      "title": "Clear Night, Canceled",
+      "poem": "My father drove two hours to the state park,\nthe Celestron 8-inch wrapped in a blanket\non the back seat like a sleeping child.\nHe'd reserved the dark-sky site, paid\nforty dollars. The forecast said clear.\n\nBut clouds came in from Pittsburgh around 8 PM,\nthick ones, the color of wet newspaper,\nand he stood there in the gravel lot anyway,\npointing the scope at nothing, adjusting\nthe red-dot finder that found no stars.\n\nHe wouldn't come inside. I watched him\nfrom the pavilion, his shoulders curved\nlike parentheses around the eyepiece,\nwaiting for a gap that wouldn't come.\nThe clouds kept multiplying, breeding.\n\nFinally\u2014I don't know how long\u2014he lowered\nthe scope, ran his palm across the tube,\nwalked back smiling like it was funny,\nlike he hadn't driven two hours to see\nnothing, and gotten exactly what he came for.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000283",
+      "topic": "a river under an abandoned bridge",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the Hudson at 79th Street",
+      "poem": "I came back to the bridge where we last stood,\nthe one with the green paint peeling like sunburned skin.\nThe water moves the same way it moved then\u2014\nmuscled, indifferent, carrying a plastic bag\nthe color of your winter coat. Do you remember\nhow you said the river was just water, nothing more,\nthat I was the one making it mean something?\nThe pylons are still there, still holding up\nthe weight of all those cars, all those people\ngoing somewhere. I counted the concrete cracks today,\nforty-three of them, the way I used to count\nyour silences. The river doesn't ask where you are.\nIt doesn't care that you stopped writing back.\nIt just moves toward the ocean, patient and stupid\nand absolutely certain it's going somewhere worth going.\nI threw a stone in. It disappeared.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000557",
+      "topic": "snow melting from a statue",
+      "form": "short lyric poem",
+      "title": "Thaw",
+      "poem": "The bronze general's left eye fills with water.\nHis sword arm drips. I watch from the corner\nof Fifth and Market where the city's still\ndeciding whether to be spring. A woman\npasses with two shopping bags from Target,\ndoesn't look up. The snow slides off in sheets\u2014\nI hear it hit the marble base with a sound\nlike a page turning in a book nobody's reading.\nHis face emerges green and pitted. One cheek\nstill holds a drift that won't let go.\nBy tomorrow he'll be fully visible again,\nridiculous in his stone authority,\nand I'll have forgotten I stood here\nwatching winter leave his eyes,\nthe way water ran down to pool\naround the granite inscription, the names\nof the dead carved there, still half-buried,\nstill cold.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000461",
+      "topic": "a clock that stopped during a storm",
+      "form": "elegy without overt sentimentality",
+      "title": "The Storm Stopped Grandfather's Clock at 3:47",
+      "poem": "The minute hand froze mid-sweep, a small rebellion.\nOutside, the oak was taking down the telephone lines,\nthe sky the color of a bruise two days old.\nMy mother was on her third cigarette in the kitchen,\nwaiting for my father to come home from the plant.\nThe clock my grandfather wound every Sunday\u2014\nwound so precisely you could hear the incremental\nclick of gears settling into their brass cage\u2014\njust stopped. Not gradually. Not with apology.\n3:47 and locked there like a fist.\nWhen the power came back at dusk,\nit kept insisting: 3:47, 3:47, the true time,\neven as the digital numbers on the stove corrected themselves\nto 6:23 and my mother's watch said 6:24.\nI never told anyone I preferred it frozen.\nThat hour held something\u2014not hope exactly,\nbut the thing before hope, when everything\nstill might go either direction, when my father's truck\ncould still be in the driveway or not yet.\nThe clock knew. The clock was right.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000546",
+      "topic": "a map with one town circled",
+      "form": "imagist poem focused on concrete details",
+      "title": "Circled",
+      "poem": "The red ballpoint pen pressed through\ncreased paper\u2014Millbrook, population 3,847.\nMy father's thumb on the map's margin,\nhis fingernail yellowed from Marlboros.\n\nThe circle is imperfect, wobbles\nwhere the paper buckled from coffee stains.\nDark rings overlap the town's edge,\nswallow half of Dutchess County Road 9.\n\nInside: the post office where he bought\nthose stamps with lighthouses, two cents short\nof what he needed. The Methodist church\nwhere my mother wore her grandmother's pearls.\n\nThe Acme closed in '94.\nThe circle holds it still\u2014aisles,\nfluorescent hum, the manager's face\nfading like the map itself.\n\nOutside the line: everything else.\nThe pen's nib catches a fiber of the fold.\nMy father's hand, asking me to remember\nthis place. I fold the map smaller.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000726",
+      "topic": "a comet seen from a nursing home window",
+      "form": "imagist poem focused on concrete details",
+      "title": "Hale-Bopp Above the Mapleview, April 1997",
+      "poem": "The comet sits above Route 9\nlike a thumbprint on smeared glass.\nMrs. Chen adjusts her bifocals.\nThe nurse\u2014Donna, Tuesday shift\u2014\nhasn't noticed yet, still pushing\nthe blood pressure cuff up Herb's sleeve.\n\nThrough the window, the tail\nstreaks northwest, two degrees\nbrighter than last night.\nMrs. Chen remembers the telescope\nher husband brought home in 1962,\nhow she held it wrong, how he\nguided her wrist without speaking.\n\nThe visitor's parking lot below\nfills and empties. A Buick.\nA Honda with a dent.\nThe comet doesn't move\nin the time it takes to watch it.\nIt moves only when you look away.\n\nDonna's footsteps fade down the hall.\nMrs. Chen's finger finds the cold window\nwhere the thing burns, indifferent,\nseventy-six years into its orbit.\nShe won't see it again.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000710",
+      "topic": "a vending machine glowing in a motel hallway",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Fluorescent Sermon",
+      "poem": "The machine hums its 2 a.m. hymn outside 247,\ncasting its sick-sweet light on the carpet's coffee stain.\nInside the glass: rows of Cheetos, Doritos, Lay's\u2014\nall the foods my mother warned me would make me sick,\nnow glowing like reliquaries in this hallway\nwhere a man in a wife-beater checked in with a woman\nwho wasn't his wife, her heels clicking past my door\ntwenty minutes ago. The machine's coil turns\nwith a mechanical prayer, drops the Snickers\ninto the metal tray like an offering.\nSomeone\u2014not me, I'm invisible here\u2014\nfeeds it another dollar, presses C-7.\nPretzels tumble. The light flickers. Outside,\nthe neon sign says VACANCY in bloodshot letters.\nI stand in my doorway eating stale popcorn,\nwatching the glow spread across the linoleum\nlike forgiveness that costs exactly ninety-five cents,\nknowing I'll be here again tomorrow night,\nknowing the machine will still be humming,\nknowing nothing\u2014absolutely nothing\u2014will change.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000440",
+      "topic": "the last peach at a roadside stand",
+      "form": "narrative poem in compact stanzas",
+      "title": "August 31st, Exit 47",
+      "poem": "The stand was closing\u2014cardboard boxes\nhalf-collapsed, the scale unplugged,\nwhen I saw it: one peach left\non the wooden crate, its skin\nthe exact orange of a Creamsicle wrapper,\nsoft where the sun had worked it.\n\nThe sign said $1.50. I asked\nif she'd take a dollar. She laughed\u2014\na sound like gravel in a jar\u2014and said\nKeep your money, honey. Take it.\nHer hands were stained from some earlier\nharvest, some other fruit's blood.\n\nI bit it in the car. The juice\nran down my wrist. I thought of you\nstill asleep in that apartment\nin New Jersey, thought of how\nyou hated when I left without\nsaying goodbye. The peach pit\n\nsat in my palm like something\nI'd stolen. I drove another hour\nbefore I threw it out the window.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000969",
+      "topic": "a supermarket aisle during a blackout",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Fluorescence",
+      "poem": "The freezer hums its last note, then nothing\u2014\njust the emergency strips along the floor\nbreathing their chemical green. A woman\nreaches past my shoulder for the last\ncarton of eggs, her hand steady\nas if the darkness were a thing\nshe'd trained for. The checkout girl\nhas lit a candle in the register,\nvanilla from the bakery section,\nand someone's laughing\u2014the kind of laugh\nthat comes when the rules burn out.\nI can smell the milk beginning its slow\nbetrayal, sweet and wrong. My cart\nholds nothing but a jar of olives\nand time doing something strange,\nsyrup-thick, the way it moves\nwhen you're underwater. The man\nin aisle seven is reading\na magazine by the glow of his phone,\nunbothered, as if the store\nwere always meant to be this\u2014\na cave, a church, a place\nwhere we all became strangers\nwho finally looked at each other.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_001076",
+      "topic": "a taxidermy deer in a roadside diner",
+      "form": "elegy without overt sentimentality",
+      "title": "The Buck at Mel's",
+      "poem": "Its glass eyes catch the fluorescent hum above booth seven,\nwhere the vinyl splits at the seam like something that wanted out.\nThe taxidermist signed his work in '94\u2014I can see it\non a brass plate no bigger than a matchbox.\nSomeone's father shot it on Route 9, November,\nback when the diner was still called something else.\nNow it presides over the early shift: coffee, toast, the waitress\nrefilling cups without asking, her hand steady as a piston.\nThe deer's nostrils are perfect, almost breathing.\nIts neck muscles are actually good work\u2014you can see\nwhere the real shoulder meets the plaster underneath,\nthe boundary between what was and what was made to last.\nA trucker orders eggs over easy. A woman reads yesterday's paper.\nThe deer doesn't judge them. It has already died once,\nbeen hollowed, treated, mounted. It knows the price\nof standing still while everything around it moves\u2014\nthe grease smoke, the turning world, the tips left\nunder cold plates, the small forgettings that add up\nto a life spent looking at the same wall.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000173",
+      "topic": "a garden after everyone has moved away",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Tomatoes Don't Know",
+      "poem": "The cherry tomatoes on the trellis by the blue fence\nare still red, still soft at the stem where I'd pinch them\nfor my daughter's lunch, but no one comes anymore\nto this yard on Maple, this rectangle of what we were.\n\nThe basil has gone leggy, obscene with flowering\u2014\npurple spikes like tiny pagodas nobody tends.\nA coffee mug, the one from the Berkshires, sits\nupside down on the stone bench where my wife read\nher mysteries, turning pages in July sun.\nThe slugs have had the lettuce. The lettuce accepted this.\n\nThis morning I found myself here with pruning shears\nI didn't remember bringing, and my hands moved\nthrough the overgrowth like I was someone else,\nsomeone who knew what this space still wanted.\n\nBut the wanting isn't mine. The earth doesn't mourn.\nIt simply keeps its bargain with the seeds\u2014\nopens its dark fist, sends up what it promised,\nindifferent to whether anyone eats.\n\nI laid the shears on the bench beside the mug\nand left them both there, like offerings\nto the next people, the ones who will move in\nand find this strange, small inheritance of green.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000992",
+      "topic": "a storm drain carrying cherry blossoms",
+      "form": "short lyric poem",
+      "title": "April 5th, After the Rain",
+      "poem": "The storm drain on Fulton swallows them whole\u2014\nthose pink petals from the ornamental cherry\nthe city planted in 1987,\nnow shedding like a woman undressing\nin the dark. The grate is clogged\nwith their silk, with the small debris\nof spring: a bottle cap, a candy wrapper,\na child's purple sock. I watch the water\nrise and rise, backing up at the corners,\nunable to digest what's fallen in.\nThe petals don't dissolve. They mat,\nthey cling. Somewhere underneath\nthe street, in that concrete throat,\nthey're traveling toward the river,\npressed against the metal, the ancient grime,\nstill impossibly pink.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000260",
+      "topic": "an empty theater before rehearsal",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Majestic, 10 a.m.",
+      "poem": "The stage door sticks on its hinges.\nSomeone's left a coffee cup\u2014Dunkin', cold ring\non the rim\u2014on seat C-14.\nThe curtain smells like dust and the 1987\nit hasn't been replaced since.\n\nI walk the boards. My footsteps\necho wrong, too loud, too lonely.\nThe lights are off. The ghost light burns\nits useless bulb center stage.\nSomeone's gum, pink and flattened,\nclings to the apron's edge.\n\nThis is the hour before the alchemy,\nbefore thirty bodies heat the air\nand the script becomes breath,\nbefore the stage manager yells places\nand the first line climbs up from the basement.\n\nNow it's just me, a woman\nholding a thermos, checking sightlines,\nmarking Xs on the floor with silver tape.\nThe orchestra pit waits like an open mouth.\n\nI know it will happen again\u2014\nthe terrible wanting, the becoming,\nbodies moving through light\nas if their lives depended on it.\nBut first, this: the empty house,\nthe sticky door, my voice practicing\na single word in the dark.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000444",
+      "topic": "the last peach at a roadside stand",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "August 31st, Route 9",
+      "poem": "The last peach sits in a cardboard crate\nlined with yesterday's newspaper\u2014\na headline about flooding in Des Moines\nhalf-hidden by the fruit's shadow.\n\nIts skin is the color of a sunburn\nthat's started to peel, a little wrinkled\nat the stem where the picker's thumb pressed.\nThe wooden sign says $1.50,\nwhich seems like a joke or an insult,\nthe way the farmer has crossed out $2\nwith a single black line, and beneath it\nwritten the new price in ballpoint pen\nthat skips a little on the second zero.\n\nI hold it in my palm\u2014still warm\nfrom the afternoon, from sitting here\nwhile families bought six, eight at a time,\nwhile the stand slowly emptied around it,\nwhile I drove past twice without stopping.\n\nNow I'm the last customer before closing,\nand the farmer is already breaking down\nthe folding table, and I'm thinking\nhow I'll eat this one alone tomorrow,\nhow it will taste like the only good thing\nleft in a picked-over world,\nhow that's not a metaphor,\njust the actual texture of skin between my teeth,\nthe actual juice running down my wrist\nin the car at a red light on Route 9,\nheading home.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

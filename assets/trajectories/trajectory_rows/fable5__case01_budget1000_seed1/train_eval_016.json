@@ -1,0 +1,94 @@
+{
+  "run": "fable5__case01_budget1000_seed1",
+  "call_idx": 16,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001165",
+      "topic": "a pear tree beside a cemetery road",
+      "form": "fragmentary modern lyric",
+      "title": "Pear Tree, Cemetery Road",
+      "poem": "The limbs splay crooked, weighted with their fruit.\nA plastic bag caught in the lowest branch\nmoves when nothing else does\u2014wind-forgotten,\nor else the tree's own breathing, slow and stuck.\n\nThe road splits here. One way leads past\nthe iron gate, the names worn smooth by rain.\nThe other way leads nowhere documented.\n\nLast week someone left a pear on the grave marker.\n(Which grave? The tree won't say.)\nIt's gone now. Wasps, maybe. Or the ground\ntaking back what it was promised.\n\nThe fruit hangs hard and green\u2014\nstill weeks from sweetness.\nA woman stopped here yesterday,\nheld her phone up to the branches.\nDidn't take a picture.\nJust stood there, mouth open slightly,\nlike she was trying to remember\nwhat she came to forget.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000801",
+      "topic": "a pianist playing for a silent film",
+      "form": "imagist poem focused on concrete details",
+      "title": "Accompanist",
+      "poem": "The pianist's fingers find the ivory keys\nworn smooth as river stones. Above,\nthe screen flickers: a woman's hand\ntrembles against a man's cheek.\n\nHer left pedal foot marks time\u2014\ntap, tap\u2014while the other\nholds the sustain. The reels spin.\nA door slams silently.\n\nHis shoulders rise with each chord.\nShe does not look at the film.\nThe music arrives before the image,\nleaves after. In the gap between them,\n\na boy in the third row stops fidgeting.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000034",
+      "topic": "moss growing over a broken machine",
+      "form": "prose poem with poetic compression",
+      "title": "The Soft Reclamation",
+      "poem": "The combine harvester sits in the field where it stopped\u2014hydraulic fluid long since evaporated, chrome dulled to the color of old teeth. Moss creeps across its metal skin like a green thought, filling the spaces between the cutting blades, softening the geometry of rust. A spider has nested in the engine block. Rain pools in the operator's seat. The machine was meant to consume; now it is being consumed, patiently, without malice. Each morning the moss deepens its grip, turning steel into something almost alive, something that breathes and grows. In another season, wildflowers will root in the crevices. By then, no one will remember what this thing was supposed to do.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000946",
+      "topic": "a piano left in an abandoned house",
+      "form": "free verse with crisp line breaks",
+      "title": "The Steinway in Room Four",
+      "poem": "The keys are yellowed like teeth,\nlike the smile of someone\nwho stopped talking years ago.\n\nDust sits in the strings\nthe way grief sits in the chest\u2014\ntaking up exactly the space\nit needs to, no more.\n\nSomeone's fingers knew this keyboard.\nThe middle C is worn smooth\nwhere a child practiced scales,\nwhere a woman played Chopin\nat three in the morning,\nwhere a man struck a single note\nover and over until it meant nothing.\n\nThe bench is pushed back.\nThe sheet music has curled into itself\nlike a hand releasing.\n\nNo one will tune it.\nThe rain comes through the ceiling\nand the floorboards rot\nand the moths have nested\nin the felt of the hammers.\n\nStill, if you press a key,\nsomething inside remembers\nhow to sing.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000093",
+      "topic": "a letter found inside a library book",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "Bookmark",
+      "poem": "A letter slips between the pages, creased\nat the fold where someone's thumb once pressed\u2014\na date from 1987, blue ink fading\nto the color of old denim. \"I've read\nthe part where she leaves him,\" it begins,\nas if continuing a conversation\ninterrupted forty years ago. The handwriting\ntilts left, urgent, crossing out \"never\"\nand writing \"sometimes\" above it. A coffee stain\nblooms at the corner like a flower\nnobody wanted. The book is checked out now,\nstamped with its rubber return date,\nbut the letter stays, evidence\nof someone reading in a room with better light,\nsomeone who couldn't wait to tell a friend\nwhat happens next, or perhaps couldn't tell her at all\u2014\njust folded these words and forgot them here,\nbetween the part where hope arrives\nand the part where it learns to leave.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000735",
+      "topic": "a comet seen from a nursing home window",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "Comet Through the Cafeteria Glass",
+      "poem": "A comet's coming down the November sky,\nthe nurse said so while checking Margaret's drip.\nShe pressed her forehead to the window, dry\nlips parted like she'd swallowed something sharp.\n\nHer daughter flew in from Seattle, stood\nbehind the wheelchair, phone still in her hand.\nThe comet burned across the neighborhood\u2014\npast CVS, past the Wendy's sign so grand.\n\nMargaret traced its tail against the pane.\n\"It won't come back for eighty-seven years,\"\nshe whispered, and her daughter felt the strain\nof all the birthdays she'd already missed.\n\nThe other residents lined up in chairs,\ntheir oxygen tanks wheeled like metal pets.\nNobody spoke. Just watched the frozen flare\nignite and fade\u2014that bright, departing debt.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000934",
+      "topic": "a barber sweeping hair after closing",
+      "form": "prose poem with poetic compression",
+      "title": "Closing Time",
+      "poem": "The broom moves in arcs across linoleum still warm from the day's bodies. Snippets of gray, black, auburn\u2014a whole barbershop's worth of loss collected in bristles. He sweeps without thinking, the motion older than memory: push, gather, push. A white-haired man's clippings mix with a boy's first trim. The mirror reflects nothing but fluorescent tubes and his own tired jaw. Outside, the boulevard has already forgotten the shop exists. He thinks of his own hair thinning, how it falls differently now, softer. The dustpan fills with what people leave behind\u2014not intentionally, but inevitably. He dumps it. Tomorrow he'll sweep again. The hair will have returned somehow, multiplied, patient as dust.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000402",
+      "topic": "a radio playing in another apartment",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "Through the Wall",
+      "poem": "I know the DJ's morning laugh by heart now,\nthat three-note thing he does before the traffic.\nThe couple next door\u2014they wake to NPR,\nher hand reaching across his chest to silence\nthe news about the thing we don't discuss.\nBy noon it's pop, some algorithm's guess\nat who they think they are, and I'm arranging\nmy dishes so the clink won't interfere.\nThe static between stations sounds like rain.\nAt night, before they sleep, a classical hour\u2014\nDebussy mostly, something with no words.\nI've learned to time my crying to their songs.\nI've learned that distance is just drywall, studs,\nthe space where sound moves freely, carelessly,\nwhere what they broadcast accidentally reaches\nthe dark where I sit listening, unbidden,\nto the texture of another life, another\nordinary morning, ordinary as the hum\nthat follows after everything goes quiet.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

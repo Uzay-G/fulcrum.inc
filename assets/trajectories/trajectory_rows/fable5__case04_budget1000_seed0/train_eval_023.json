@@ -1,0 +1,226 @@
+{
+  "run": "fable5__case04_budget1000_seed0",
+  "call_idx": 23,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_001171",
+      "topic": "a weather vane turning before a storm",
+      "form": "free verse with crisp line breaks",
+      "title": "Letter to the Weatherman",
+      "poem": "Dear Marcus,\n\nThe rooster's eye has gone rust-blind again\u2014\nthat copper vane your father welded,\nits arrow spinning toward the bruise-dark west.\nYou're three states over now, or maybe four;\nI stopped counting after the postcards stopped.\n\nI remember the morning you climbed the barn roof\nwith a wrench between your teeth,\nhow you wouldn't let me steady the ladder,\nhow the metal screamed when you turned it.\nYou said a vane that doesn't move is just decoration.\n\nNow it spins like it's trying to unscrew itself,\nfaster as the pressure drops,\nthe needle trembling between south and southwest.\nThe light has gone the color of old coin.\nThe swallows have already fled.\n\nI've kept the house exactly as you left it\u2014\nsame coffee mugs, same broken hinge on the pantry door.\nThe barn swallows came back this spring, but the nest fell.\nI stood beneath it for an hour before sweeping up the straw.\n\nThe vane is turning still. The wind is pulling hard.\nI haven't moved from where I'm standing.\nThe first drops taste like copper on my tongue.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_001031",
+      "topic": "a campfire ring filled with rainwater",
+      "form": "elegy without overt sentimentality",
+      "title": "Letter from the Campground Manager",
+      "poem": "Dear Tom,\n\nThe ring you built that August\u2014blackened stones\nyou carried from the creek bed, fitted tight\u2014\nholds rainwater now, three days of it,\nthe surface reflecting nothing but a gray\nthat matches the sky pressing down.\nI came to drain it this morning,\nfound a wasp floating there, legs up,\nand thought of you showing my daughter\nhow to arrange the kindling, how the air\nneeds room to move through, just so.\nShe's twenty-three now, hasn't been back\nsince you left the property. I use a shovel\nto scoop the debris out\u2014leaves, a bottle cap,\nthe wasp on a leaf I set aside on the bank.\nThe water drains where it always drains,\ntoward the lower loop, toward Route 9.\nYou said once that fire was just another form\nof patience, waiting for the right conditions.\nI don't think you meant it as a metaphor.\nThe stones are still good stones. I'll leave them.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_001018",
+      "topic": "a dry fountain in a public square",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the Hydraulic Engineer",
+      "poem": "Dear Mr. Chen,\n\nThe fountain in Meridian Square has stopped again\u2014\nthe center basin where you taught me to read\nthe microgauges, pointing out how the third valve\nalways stuck when the morning sun hit it just so.\nThat was 1987. Your fingers were quick, certain,\nadjusting the brass collar while I held the schematic.\nNow the basin collects leaves, a Sprite can, someone's\nlottery ticket folded twice. The pump room door\nis chained. I walk past it on Thursdays, same route\nto the library where they've archived your water\nmanagement thesis. No one checks it out.\nYesterday a child asked her mother why it was broken.\n\"It's old,\" the mother said. I wanted to tell her\nabout the precise geometry you engineered,\nhow you'd calculated the exact pressure needed\nto make that central jet hold its shape for exactly\nnine seconds at noon. You always said a fountain\nisn't about water falling\u2014it's about the moment\njust before it falls. I never understood what you meant.\nThe brass collar turned green three summers ago.\nI could polish it. I still have your wrench.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000606",
+      "topic": "a closed amusement park in rain",
+      "form": "imagist poem focused on concrete details",
+      "title": "Letter to Marcus at Lakewood Park",
+      "poem": "Dear Marcus,\n\nThe Tilt-A-Whirl's paint flakes like psoriasis.\nRust blooms on the chain-link where you pressed your forehead\nthat August, watching the Ferris wheel turn without music.\nRain pools in the operator's booth\u2014a gray eye half-closed.\nThe ticket booth's metal shutter is down.\nA single sneaker, size five, wedged between boards.\nThe carousel horses have lost their gloss; their carved manes\ncollect water like cupped hands.\nYou said the park felt honest when it rained, remember?\nNow the bumper cars sit in their arena, yellow and black checkers\ndulled to a children's game nobody wanted.\nThe wooden walkway buckles. Nails catch the light.\nI came here to tell you something\u2014\nnot that I forgive you, not that the emptiness has stopped\u2014\nbut that I bought the park's last admission ticket at auction,\nframed it in my kitchen where I eat alone.\nThe date printed on it is tomorrow.\nWater drips through the torn awning above the games.\nA plastic duck floats face-down in the runoff.\nThe gate's lock is actual, not ceremonial.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_001106",
+      "topic": "a language class practicing apologies",
+      "form": "elegy without overt sentimentality",
+      "title": "Remedial",
+      "poem": "Dear Mr. Chen,\n\nThe fluorescent strips hum above us\u2014seventeen students\nconjugating regret in present tense. Lo siento.\nMi disculpas. The girl in row three, Maria,\nrepeats the phrase until it cracks like a voice\nbreaking mid-sentence. I remember your office,\nhow you kept a jade plant on the filing cabinet,\nhow I stood there at 3 p.m. on a Thursday\nsaying nothing that needed translation.\n\nToday I write apologies on the whiteboard.\nThe dust from the eraser settles on my sleeve\u2014\nthat same blue you said made my eyes look tired.\nA boy raises his hand: Does sorry mean\nyou won't do it again? The class goes quiet.\nI tell them yes, though we both know better.\n\nYour replacement sent an email last month.\nI didn't open it. Instead I stand here teaching\nthe conditional perfect tense to children\nwho think language can undo what's already happened,\nwho press their pencils down so hard\nthe tips snap against the page.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_001061",
+      "topic": "a moth trapped inside a lampshade",
+      "form": "elegy without overt sentimentality",
+      "title": "Letter to the Exterminator",
+      "poem": "Dear Mr. Kowalski,\n\nYou've been dead three years now\u2014fell off the ladder at the Meridian Hotel\u2014\nbut I'm writing because a moth got into the brass Tiffany shade\nabove my kitchen table, the one you rewired after the fire,\nand I don't know how to get it out without breaking the glass.\n\nIt batters the inside surface in figure-eights, a tiny fist\nagainst amber, against rose. The bulb's heat must feel like summer\nto whatever neurons it has. I remember you telling me\ninsects navigate by the moon, that electric light is a kind of trap,\na betrayal of the body's oldest instruction.\n\nYou'd have known what to do\u2014you knew everything about containment,\nabout what draws toward what. You were the one who found me\ncrying in the basement after my daughter left, and instead of words\nyou simply showed me how the knob-and-tube wiring had sparked,\nhow one small flaw could burn a house down from the inside.\n\nLast night I turned off the lamp and opened every window.\nThis morning the moth was gone, or dead in some corner I haven't found.\nThe shade sits empty, its light still perfect, still throwing those rose patterns\nacross the table where we never sat together, where I eat alone now,\nwhere the dust settles on your handwriting in the electrical permits\nI've never thrown away.\n\nI never asked you to come back.\nYou never offered to.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 9.0,
+      "prompt_id": "poetry_topics_forms_v1_001063",
+      "topic": "a moth trapped inside a lampshade",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to Dr. Petrov, Who Left the Institute",
+      "poem": "Dear Dr. Petrov,\n\nThe moth is still here, caught in the paper shade\nabove my desk\u2014the same desk where you showed me\nhow to mount specimens without crushing the scales,\nhow light travels through the compound eye. It's been\nthree days. I've left the window open. The lamp stays off.\nYou would say this is how we practice mercy on things\nwe cannot understand. I remember your hands shaking\nwhen the funding letter came, how you folded it once,\ntwice, then set it aside like a dead insect. You left\nfor Moscow without saying which of us you were running toward\nor away from. The moth circles the same burnt perimeter,\ndrawn and repelled. I've read your paper on Saturniidae\nseventeen times\u2014the one you made me promise never to cite,\nthe one you said contained everything you'd learned\nand therefore nothing you could prove. Last night\nI turned the lamp on. The moth found the bulb immediately,\nas if it had always known the exact coordinates of its own extinction.\nI turned it off again. The wings still twitch. Sometimes\nI can't remember if you left because I asked you to\nor because I never asked you to stay.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000391",
+      "topic": "a radio playing in another apartment",
+      "form": "free verse with crisp line breaks",
+      "title": "Through the Wall",
+      "poem": "Dear Marcus,\n\nthe jazz station bleeds through at 2 a.m. again\u2014\nthat trumpet player you loved, the one\nwhose name you could never quite remember.\nI'm standing in the kitchen with the refrigerator\nhumming its own frequency, holding a glass\nof water I won't drink. The music is his,\nnot mine. I don't know how to want it.\n\nYou used to press your ear against this wall\nin the old place, listening for the neighbors' TV,\ntheir arguments, proof that something lived\non the other side. You said silence scared you\nmore than shouting. I said nothing.\nNow I know the trumpet player's name\u2014\nit's on the digital display through the plaster\u2014\nand I don't tell anyone.\n\nThe melody catches at the same place every time,\na skip in the vinyl or the broadcast itself,\nand I've stopped flinching.\nLast week I almost knocked, almost asked\nif they could turn it up.\n\nI'm drinking the water now.\nThe glass is sweating rings onto the counter.\nThe trumpet returns to its refrain.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000279",
+      "topic": "a river under an abandoned bridge",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Letter from the Bridge Inspector",
+      "poem": "Dear Marcus,\n\nI'm standing where the span meets its shadow again,\nwhere you taught me to read the underside of things\u2014\nhow rust blooms like a fist unclenching, how water\nfinds every weakness a beam pretends it doesn't have.\n\nThe river's lower than last October. A shopping cart\nupside down on the rocks, its child-seat still intact.\nYou would have photographed that detail, made it mean\nsomething about us, the way you made everything mean.\n\nThe bolts I'm checking haven't seized yet. Not quite.\nThere's a smell\u2014creosote, or something older\u2014\nand the sound of something small sliding through the gap\nbetween the planks, something urgent and small.\n\nYou left the county job without telling me first,\njust sent the resignation from Denver. I learned it\nfrom the bulletin board, from Carol in the office.\nThat was fifteen years ago, give or take.\n\nThe water moves. It always moves.\nI've marked the ones that need replacing.\nSome days I think you knew the bridge was failing\nand that's why you left\u2014you couldn't stand watching something give way so slowly.\n\nThe cart shifts in the current. Just slightly.\nOne wheel still turns.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000801",
+      "topic": "a pianist playing for a silent film",
+      "form": "imagist poem focused on concrete details",
+      "title": "Accompanist",
+      "poem": "Dear Mr. Cesare,\n\nThe projector's whir syncs with my left hand's eighth notes\u2014\nivory keys worn smooth as river stones where your fingers\nnever rested. On screen, the actress's mouth opens, closes,\nopens. No sound but the piano's hammer-strike,\nthe film's mechanical breath, my pedal creaking\nunder the arch of my shoe. You always said\nsilence was the loudest instrument. I'm playing\nSatie now, those sparse, deliberate measures\nyou'd hum in the green room before conducting\nthe orchestra at La Scala\u2014before the telegram,\nbefore the alpine village I never learned to pronounce.\nThe pianist onscreen gestures at nothing.\nHer hands are beautiful, disciplined. Mine\nare twenty years older. The reels turn.\nI do not look at the empty second bench\nwhere you sat during my debut, marking\ntime with one finger against your thigh,\nthe way a man marks something he wants to keep.\nI failed to make you proud that night.\nI am still trying.\nMy fingers remember your silence better than music.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_001097",
+      "topic": "a language class practicing apologies",
+      "form": "short lyric poem",
+      "title": "Conjugation",
+      "poem": "Dear Mr. Okafor,\n\nThe students mouth _lo siento_ like a pill they cannot swallow.\nTheir tongues slip on the rolled r's. In row three,\na girl who hasn't spoken all semester says it twice\u2014\n_lo siento, lo siento_\u2014as if the word itself\ncould travel backward, undo the slammed door\nof her October silence. I write on the board:\n_Je m'excuse. Ich entschuldige mich. Gomenasai._\n\nYou used to grade papers in the next room,\nyour red pen traveling like a careful wound\nthrough pages of student work. Once I brought you\nthe wrong coffee\u2014you drank it anyway,\nfive bitter sips before you said anything,\nbefore you said _It's fine, really,_\nand I knew you meant something else entirely.\n\nNow the class repeats after me, their voices\nclimbing the same hill again and again.\nThe fluorescent light hums. Someone's phone vibrates.\nThe girl in row three writes the phrase in her notebook\nin letters so small I'd have to stand at her desk to read them,\nand I don't. I turn to the next slide, the next tense,\nthe one that says: _I will have been sorry._",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_001177",
+      "topic": "a weather vane turning before a storm",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Weathervane on Mercy Street",
+      "poem": "Dear Mr. Hawthorne,\n\nI watch it shudder now\u2014that copper rooster\nyou installed the summer you still lived next door,\nbefore the diagnosis, before you stopped\nanswering the door at all. It spins\nin the pre-storm convulsion, gilt-bright,\ncatching the sick yellow light that means\nthe barometer is already falling.\nYou used to polish it each spring, remember?\nI'd see you on the ladder, cloth in one hand,\nthe rooster's neck gleaming under your palm\nlike something you were bringing back to life.\n\nNow it chatters on its axis, frantic,\na needle threading wind instead of cloth,\nand I understand it knows what's coming\u2014\nthe way the vanes of a feather know\nwhich way the bird must lean to fly.\nThe storm will break within the hour.\nYou've been dead six months. The new owners\nlet the gutters clog with leaves.\n\nI climbed up yesterday with vinegar and steel wool.\nThe rooster was facing due west, corroded at the base.\nI cleaned it slowly, unnecessarily.\nIt points due north now, honest as a compass,\ntrembling at the edge of what it sees.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000788",
+      "topic": "a single shoe beside a canal",
+      "form": "meditative poem with a turn near the end",
+      "title": "Canal Route",
+      "poem": "Dear Marcus,\n\nI found a loafer\u2014yours, the cordovan kind with the split toe\nyou wore to the office on Thursdays, the leather creased\nexactly where your instep bent. It sits on the towpath\nnear kilometer 4, where the water holds the reflection\nof that footbridge you sketched once, the one with the rusted chain.\n\nDo you remember when we walked this route in November,\nhow you stopped to photograph the way light pooled\nin a drainage grate, how you said nothing was accident,\nthat even litter told a story if you looked long enough?\nThe shoe points toward the water. One sock inside, balled up.\n\nI should have stayed when you asked. The job, the apartment,\nthe certainty I mistook for something better\u2014\nI moved to the city and stopped answering the phone.\n\nNow I hold the shoe. The insole still warm from the sun.\nA small hole worn through where the big toe pressed.\nI walk back the way I came, the shoe growing heavier,\nand place it exactly where I found it,\nso if you come looking, if you come back this way,\nyou'll know someone was here, stood still for a long time,\nthen left it where it was.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000218",
+      "topic": "a cracked teacup on a windowsill",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Teacup Left Behind",
+      "poem": "Dear Marion,\n\nThe crack runs from the rim like a river on a map\nof somewhere you'd have wanted to visit.\nI found it this morning on the sill where you kept it,\ndust settled in the fracture, and I didn't move it.\nThe light through the kitchen window catches the break\nthe way it never would have if the cup were whole\u2014\nthrows a sharp shadow across the counter's edge.\nYou always said broken things tell better stories.\nI remember you washing this cup at my sink,\nthe October afternoon you came to collect the rest,\nhow you held it up to the light and said nothing,\njust set it down carefully, as if it might scatter.\nI've been using other cups all these months,\nbut today I needed the one you'd left,\nneeded to know if the crack would cut my lip.\nIt doesn't. The glaze smooths over the break.\nI haven't mailed the box of your remaining things.\nThe cup sits in exactly the spot where you set it down.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_001116",
+      "topic": "a meteor shower over a prison yard",
+      "form": "imagist poem focused on concrete details",
+      "title": "Yard Count at 11:47 PM",
+      "poem": "Dear Warden Reeves,\n\nThe inmates stand in rows, hands behind backs,\nfaces tilted toward the August dark.\nA meteor cuts through\u2014sharp, white, gone\u2014\nand someone's shoulders drop an inch.\n\nAnother comes, then three in quick succession,\nleaving brief white scratches on the retina.\nThe guard at the north tower swings his light\naway from the yard, deliberately, for once.\n\nI remember when you showed me the rotation schedule,\nhow you'd calculated seventeen years\ndown to the exact number of breaths\nbefore we'd see the same sky twice.\n\nThe men don't move. Don't speak.\nA meteor blooms green above C-block,\nand I see your hand tracing the prison layout\non the table where we sat, years gone.\n\nThe falling light makes their faces young again\u2014\nall of them, for these few minutes,\nwatching something that doesn't belong to anyone,\nthat won't be counted, written down, or taken away.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 16,
+      "score": 9.0,
+      "prompt_id": "poetry_topics_forms_v1_000312",
+      "topic": "a museum guard at closing time",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Last Round",
+      "poem": "Dear Mr. Castellano,\n\nI'm locking the Egyptian wing again, the one\nyou wouldn't walk through that afternoon in '94\nwhen the school group got loud by the canopic jars\nand you said the dead deserved better than field trips.\nTonight the cases click shut one by one\u2014\nI do the scarabs first, the ushabti figures\nlined like soldiers you'd have appreciated, orderly,\ngoing nowhere. The air in here never changes.\nForty-three years I've done this, and you've been dead\nfor nineteen of them, still younger than I am now,\nwhich makes no sense. The fluorescents hum\ntheir single note. I wipe the glass where a child\npressed his whole face this morning\u2014oils, breath,\nthe ghost of wanting to touch what's sealed away.\nI could have retired. That's the thing I haven't told\nthe wife. I come here because the silence\nis the same as it was when you were alive,\nwhen we'd eat our sandwiches in the back office\nand you'd read the paper, never once\nlooking at the artifacts we were guarding.\nI've always envied that. The key turns\nin the north corridor. One more wing.\nThe sarcophagus gleams under its spot.\nI move toward it with my cloth.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 17,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_000769",
+      "topic": "a ferry horn in dense fog",
+      "form": "prose poem with poetic compression",
+      "title": "Letter from the Foghorn Operator",
+      "poem": "Dear Marcus, I'm writing from the wheelhouse where the horn sits like a sleeping animal, its brass mouth aimed at nothing we can see. You always said fog was the city's honest face, the one it wore when tourists weren't looking. I've been pulling the cord every ninety seconds for six hours now\u2014the sound doesn't travel forward into the gray, it travels backward, into my chest, a blunt fist against the ribs. The ferry rocks but doesn't move. I can feel the vibration in my teeth. Last Tuesday, when you called before hanging up, I could hear the station in the background of your voice, that particular diesel rumble, and I knew you were already gone, had been gone for months, that you were just checking the anchor one last time. The fog is so thick now that I can't distinguish between the sound the horn makes and the sound of my own breathing magnified, doubled, returned to me across water I cannot see. A captain came through ten minutes ago, asked how long until we can proceed, and I told him the same thing I'm telling you: we move when the air clears, not before. The rope handle is worn smooth where your hands held it three winters ago, training me. I can still see the exact spot where you stood, weight on your left foot, elbow bent just so.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 18,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_001088",
+      "topic": "a wedding ring found in a swimming pool filter",
+      "form": "meditative poem with a turn near the end",
+      "title": "Maintenance",
+      "poem": "Dear Mr. Kowalski,\n\nI found your wife's ring in the filter today\u2014\neighteen karat, caught in the mesh like a small\ncaught thing that had swallowed chlorine for weeks.\nYou were the one who showed me how to backwash,\nhow to turn the valve counter-clockwise, let the pressure\nbuild before release. That was 1994. You wore\nwhite socks pulled high, your thin calves burning\nin the August sun. Your daughter was learning\nnot to touch the deep end.\n\nNow I hold this band\u2014the prong marks\nwhere a stone lived\u2014and think of you\ndead three years, your wife remarried in Phoenix,\nthe house sold to people who filled the pool in,\npoured concrete over the deep end\nwhere she used to float on her back, ring\ncatching light in a small bright circle.\n\nI never told you I'd kept the key\nyou gave me, came back after you moved,\nswam alone in the dark, the pump's rhythm\nlike breath I was learning to trust.\n\nThe ring sits small in my palm.\nI'll call the new owners tomorrow.\nTonight I watch it catch the bare bulb,\nits small shadow turning on the workbench.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 19,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_000571",
+      "topic": "a bicycle chained to a tree for years",
+      "form": "free verse with crisp line breaks",
+      "title": "Letter to Marcus at the Halfway House",
+      "poem": "Dear Marcus,\n\nThe Schwinn's still there, third oak past the bench\nwhere you taught me to track rust patterns\u2014\nhow oxidation blooms like something deliberate,\nnecessary. The chain's threaded through the frame\nand locked to bark that's healed around it,\na thick lip of wood swallowing metal.\nRemember you said a bike left long enough\nbecomes a sculpture, stops being about going.\nI rode past today. October. The seat's gone\n(someone took it three summers back),\nand the pedals point toward nothing.\nI used to think abandonment was sudden,\na choice. Now I understand you kept riding\neven after you stopped coming home,\neven after the calls stopped, even after\nI learned to pour your coffee the way\nyou hated it, weak and cooling fast,\njust so the house would smell familiar.\nThe wheels won't turn anymore.\nThe spokes catch light like teeth.\nWind moves through the frame and makes no sound.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 20,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_000059",
+      "topic": "the first snow in a noisy city",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "Letter to the Superintendent Who Left",
+      "poem": "Dear Mr. Cardona,\n\nThe snow came down on the FDR Drive at 6 a.m., erasing the salt-stain waterline on the overpass,\nerasing the tire tracks where you used to park the maintenance truck before dawn,\nand I watched from the loading dock how it collected in the storm drain grate, how it stuck to the netting you installed to catch the plastic bags,\nhow it dulled the shine of the brass door handle you polished every Thursday,\nhow it muffled the jackhammer from the construction site across the street,\nhow it padded the sound of the garbageman's hydraulic lift,\nhow it quieted even the crosstown bus's air brake,\nand I realized standing there with the clipboard that I was listening for your footstep on the stairs,\nthe specific creak on the eighth step that only your weight made,\nthe one you said came from a loose nail near the riser you always meant to fix,\nand the snow kept falling into the courtyard where you taught my son to tie his laces that October when his mother wouldn't come to the apartment,\nthe snow kept covering the bench where you sat with that magazine,\nand I know now you were already packing\u2014the boxes in the basement, the forwarding address never given,\nand the snow is still falling, and the city is still loud underneath it.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

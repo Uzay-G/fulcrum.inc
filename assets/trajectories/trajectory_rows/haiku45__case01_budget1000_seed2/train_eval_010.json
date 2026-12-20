@@ -1,0 +1,116 @@
+{
+  "run": "haiku45__case01_budget1000_seed2",
+  "call_idx": 10,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001194",
+      "topic": "a library book returned with sand in its pages",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Returned",
+      "poem": "The librarian finds it first\u2014\na single grain caught in the gutter\nof page 247, where the spine breaks.\nShe doesn't brush it out.\n\nInstead she reads the checkout card:\nthree weeks overdue, renewed twice.\nSomeone carried this novel to a beach,\nread past the breakwater, past\n\nthe point where the plot turns\ntoward betrayal. Sand works its way\nthrough cotton, through nail beds,\nthrough the sewn signatures of paper.\n\nBy page 312, granules nest\nbetween letters. The reader turned pages\nanyway\u2014grit against fingertip,\nthat small percussion of the real.\n\nThe librarian slots it back\non the shelf among the unread spines.\nShe doesn't stamp it damaged.\nSome books earn their scars.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000882",
+      "topic": "a broken umbrella in a subway grate",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Umbrella Speaks from Below",
+      "poem": "I remember the firmness of the handle,\nhow her palm\u2014still damp from the platform\u2014\ngripped me like evidence. Seven stops\nshe carried me closed, though the rain\nhad stopped at Canal Street. My canopy\ncaught on the turnstile's teeth. She yanked.\nI heard myself splinter, that specific sound\nof metal losing its argument with steel,\nand down I went through the grate's black mouth,\nlanding spine-first on a ledger of trash\u2014\nMetroCard stubs, a lipstick cap, water\nthat tastes like the tunnel's mineral breath.\nNow the express trains shake me sideways.\nMy fabric blooms like a mouth frozen mid-scream.\nShe didn't come back. No hand reaches down\nthrough the bars to retrieve what broke\nretrieving her. I lie here gathering\nthe city's smallest debris, becoming\na small museum of her commute,\nof that precise moment when holding on\ncost more than letting go.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001161",
+      "topic": "a pear tree beside a cemetery road",
+      "form": "imagist poem focused on concrete details",
+      "title": "Pear Tree, Cemetery Road",
+      "poem": "The limbs bend low enough to scrape\nthe asphalt where the hearse tires grip.\nEach fruit hangs with its slight\nasymmetry\u2014one side fuller,\nthe skin already dimpled\nwhere wasps have tunneled.\nThe leaves are dust-filmed, silver-backed,\ntrembling though the air sits still.\nA single petal, brown at the edges,\nadheres to the granite curbing.\nThe tree grows from cracked concrete\nthat heaves upward each spring,\nbuckling wider. No one prunes it.\nThe low branches collect plastic bags,\na child's sock from last August.\nWhen the fruit splits open,\nthe flesh is grainy, almost bitter.\nThe birds eat what falls first.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000960",
+      "topic": "a piano left in an abandoned house",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Upright in Room Three",
+      "poem": "The realtor's lockbox hangs like a rind\non the front door. Inside, dust motes\ndrift through the parlor where someone\nleft an upright\u2014mahogany, water-stained\nwhere the roof gave way in '08.\nThe keys are yellowed as old teeth.\nA few stick when pressed, the felts\ninside gone to moth and silence.\nThere's a child's book on the bench:\n*John Thompson's Easiest Lessons*, page seven\nstill marked with a pencil stub.\nThe bench itself has one leg shorter,\ntilts toward the window where nothing grows.\nNobody came back for this. Not the daughter\nwho learned Fur Elise here, not the mother\nwho sold the house to cover debts.\nThe strings have gone slack. If you opened it\u2014\nand the realtor says don't\u2014you'd see\nthe hammers like small fists, permanently relaxed,\nwaiting for fingers that chose,\nsomewhere along the way, to reach for something else.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001020",
+      "topic": "a dry fountain in a public square",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Fountain at Meridian and Third",
+      "poem": "The basin holds three inches of last week's rain,\na scrim of algae greening the concrete lip.\nA woman sits on the rim, phone in her lap,\nwatching pigeons drink from the drain hole.\n\nThe pump hasn't run since April.\nSomeone spray-painted *FIX THIS* in silver\nacross the cherub's shoulder\u2014the one\nwith the broken arm, oxidized to verdigris.\n\nA child asks her father why it doesn't work.\nHe says the city has other priorities.\nShe drops a nickel anyway, watches it sink\nthrough the brown water to the cracked floor.\n\nThe fountain was installed in 1987.\nThere is a plaque no one reads anymore,\nbolted to the west side where the shadow falls\nand the bronze has turned the color of old teeth.\n\nAt dusk, the sprinklers kick on in the surrounding beds.\nWater reaches the fountain's edge,\npools where the sealant has given up,\nand the whole thing looks almost alive again.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000532",
+      "topic": "the quiet after fireworks",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Spent Shell Casing",
+      "poem": "Ridged brass cylinder, still warm\nfrom its brief ascension, you lie\nin the grass like a thimble\nsomeone actually needed.\n\nYour interior scorched\nto the color of rust before rust,\na blackened throat that held\nonly powder and purpose.\n\nThe neighborhood dogs\nhave stopped their frantic barking.\nThe children's faces have cooled\nfrom their upturned glow.\n\nAnd you remain: modest,\ngeometrically perfect,\nthe single honest thing\namong the dispersing smoke,\n\nwhile overhead the darkness\nreassembles itself\nand the stars, which never left,\nresume their patient indifference.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000393",
+      "topic": "a radio playing in another apartment",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Neighbor's Frequency",
+      "poem": "Through the shared wall, a saxophone bleeds\u2014\nbrass notes fractured by plaster and air space,\nthe DJ's voice underneath, clipped and bright,\nreading call letters I can't quite assemble.\n\nIt's 3 a.m. Someone over there\nhasn't slept either. The volume swells\nat the chorus of a song I almost recognize,\nthen drops to static-white, then speech again.\n\nI hear the turning of a dial,\nthat deliberate hunting through frequencies\u2014\neach station a brief window: country twang,\na woman's low laugh, a man announcing\ntomorrow's traffic. The radio settles\non something instrumental, something patient.\n\nThe wall stays dark. The music stays anonymous.\nI lie here mapping rooms I've never seen\nby the sound of what someone else needs to hear.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000825",
+      "topic": "a rooftop garden above traffic",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "Tomato Stakes",
+      "poem": "The couple leans against the parapet,\nwatching the 5 o'clock crawl down Madison.\nHer hands are dirt-black to the wrist.\nHe holds the wire basket\u2014six pounds\nof heirloom varieties, still warm\nfrom the afternoon, from the sun\nthat never reaches the street below.\n\nA horn blares. Sustained. She doesn't flinch.\n\"The beetles are back,\" she says.\nHe's already seen them, the iridescent\nbeetles eating the undersides of leaves,\nthe damage only visible when you kneel\nin the raised beds, when you press\nyour face close to the soil.\n\nThey water in silence. The can tips,\ndarkens the coir. Steam rises.\nDown there, the sedans inch forward,\nbrake lights blooming red and red and red.\nUp here, the basil grows leggy toward nothing,\nthe tomatoes split their skins.\n\nShe takes the basket back.\n\"Next year,\" he starts.\nBut she's already moving toward the stairwell,\nalready done listening to promises\nabout the next season, about\nwhat they'll fix when it comes around again.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001023",
+      "topic": "a campfire ring filled with rainwater",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "Collected",
+      "poem": "The blackened stones hold yesterday's downpour\u2014\na perfect circumference of pewter water\nreflecting nothing but its own surface,\nthe rim of ash still visible beneath.\n\nA leaf has settled there, ochre-edged,\nturning slowly in the basin's slight slope.\nNo wind disturbs it. The stones themselves\nare cooling into their usual grey.\n\nI could drain it with a cupped hand,\nscatter the water across the dead grass,\nbut instead I watch how the light\ncatches the scalloped edge of that leaf,\nhow the depths darken toward the center\nwhere something\u2014a beetle, sediment, time\u2014\nhas collected in the lowest point,\npatient and necessary as rust.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000246",
+      "topic": "a child learning the names of clouds",
+      "form": "imagist poem focused on concrete details",
+      "title": "Cumulus",
+      "poem": "The teacher points upward.\nA child's neck cranes.\nCotton, she says. The girl\nconsiders the word against\nthe thing itself\u2014its edges\nundefined, collapsing\ninto themselves. She thinks\nof the bolls her grandmother\ncombed, how they matted\nunder her fingers.\n\nBut this is whiter.\nThis moves.\n\nStratus, the teacher continues.\nA gray sheet drawn\nacross the whole sky.\nThe girl has seen sheets\npulled tight over mattresses,\nthe hospital corners\nher mother folded with such\nprecise angles. This cloud\nhas no corners. It settles\nlike forgetting\u2014\ngradual, complete.\n\nHer hand rises.\nWhat if they have no names?\n\nThe teacher smiles.\nThen we wouldn't see them.\n\nThe girl looks back up.\nThe shapes are already\nbecoming something else.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "run": "fable5__case00_budget1000_seed0",
+  "call_idx": 8,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000671",
+      "topic": "a city bus crossing a bridge at sunrise",
+      "form": "elegy without overt sentimentality",
+      "title": "The 6:14 to Market Street",
+      "poem": "The bus lurches onto the bridge as light breaks\nin fragments across the water\u2014not gold, not yet,\nbut the color of wet concrete, of a thing\njust beginning to be seen. The driver's hands\nare steady on the wheel, the same hands\nthat gripped it yesterday, will grip it tomorrow.\nA woman in the third row back holds a thermos\nthe way the newly widowed hold small objects,\nas if the warmth might transfer, might matter.\nThe bridge's cables hum their ordinary song.\nBelow, the river runs its usual course,\nindifferent to the weight of strangers crossing it,\nto the fluorescent flicker of the interior lights\nstruggling against dawn. When the bus reaches\nthe far side, no one will remember\nthe precise angle of the sun, the exact second\nwhen day actually arrived. But the woman\nwill arrive at the hospital where she clocks in,\nwill walk the linoleum corridors she knows\nthe way she knows her own hands now\u2014\na knowledge earned slowly, through repetition,\nthrough the simple act of showing up\nwhen the light was still uncertain,\nwhen the bridge held you suspended\nbetween what was gone and what came next.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000587",
+      "topic": "a fisherman mending a net at dawn",
+      "form": "short lyric poem",
+      "title": "Net Work",
+      "poem": "His fingers know the knots before his eyes do,\nfinding the torn place where the mesh gave way\nto a snag of stone or the bright spine of something\nthat wanted badly enough to live.\nThe needle moves like a shuttle, thread pulling through\nwith a small sound, almost the sound of breathing,\nalmost the sound of prayer if prayer were made\nof hemp and habit, of hands shaped by salt-work\ninto permanent hooks. The light comes slow,\ngrey then amber, touching the wet net draped\nacross the wooden frame, and he doesn't look up,\ndoesn't need to\u2014he's done this ten thousand mornings,\nhis needle closing the gaps where the sea insists,\nwhere everything we throw down comes back broken\nor changed, or doesn't come back at all.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000502",
+      "topic": "a notebook left on a bus",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Abandoned Ledger",
+      "poem": "You lie there on the vinyl seat, your covers\nwarped by someone's coffee or the rain,\npages curled like fingers that have gripped\na shovel's handle through October frost.\nI know your kind\u2014the cheap ruled stock,\nthe pen that skipped and stuttered through\nwhat must have been a grocery list, a child's\nphone number, the daily arithmetic\nof getting by. Your spine is cracked,\nyour margin notes crescendo into nothing,\nas if the hand that held you simply stopped\nmid-sentence, mid-thought, mid-life,\nand walked away into the ordinary world\nthat doesn't care what we've written down\nor how carefully we've tried to keep\nthe account straight, to make the columns balance.\nYou've traveled routes you never meant to,\nseen the city through smudged windows,\nbeen a stranger's found thing, a small\ninheritance of someone else's weather,\nsomeone else's need to make a mark\nbefore the marks all fade anyway,\nbefore the bus turns the corner and we're gone.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001074",
+      "topic": "a taxidermy deer in a roadside diner",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The Buck Above the Coffee Station",
+      "poem": "Its eyes have held the morning light for seven years,\nglass fixed on the far wall where the highway bends.\nThe taxidermist's needle work shows in the seams\naround the ears, that careful stitching only visible\nwhen the lunch crowd thins and you stand to refill\nsomeone's cup, your hand rising toward the animal's throat.\nThe fur still holds a winter's worth of dust,\nthough Darlene wipes it monthly with a cloth\nthat leaves more shine than nature ever gave.\nIts antlers frame the digital clock that never matches\nthe clock on the register, so time splits here\u2014\none animal measuring out its endless stare,\none machine blinking through its ten-thousand days.\nA trucker once asked if it was real. The owner laughed,\nsaid everything's real till it stops moving,\nthen gestured at the buck the way a man might touch\na scar he'd come to love, that seam where something\ngave way and left its shape impressed upon the world.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000713",
+      "topic": "a vending machine glowing in a motel hallway",
+      "form": "meditative poem with a turn near the end",
+      "title": "Corridor Light",
+      "poem": "The machine hums its small fluorescence into darkness,\na refrigerated shrine to nobody's midnight hunger\u2014\nthose sealed rows of bright bottles sweating beneath plastic,\ntheir labels promising what the room behind 247 cannot:\ncold certainty, the snap of a cap, something\nthat tastes like decision. The hallway smells of carpet\ncleaned twice and still carrying old spills,\nand the ice maker grinds somewhere in the walls\nlike something learning to speak. A man stands before it\nat three a.m., his room key in one hand,\nreading prices he already knows, the fluorescent blue\npainting his stubbled jaw, his chest still moving\nfrom the woman he's left cooling in the dark.\nThe machine takes his dollar\u2014takes three\u2014\nbefore the bottle descends with its mechanical sigh.\nThen something shifts: he sees his own face\nreflected in that lit rectangle, not as he is\nbut as the machine sees him, small and purchasable,\nand the bottle he holds is neither cold nor warm\nbut the temperature of need, which is the only\ntemperature that matters, which is the temperature\nof every lit hallway in every motel where light\nstill burns for no one in particular, still waiting,\nstill calling, still keeping its patient vigil\nover the small kindnesses we cannot give ourselves.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000403",
+      "topic": "a radio playing in another apartment",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Through the Wall",
+      "poem": "Dear absent one, I've learned the schedule of their evenings\u2014\nhow the radio clicks on at six, same station, same\nparticular strain of piano that bleeds through plaster\nlike water finding its level. Tonight it's a nocturne,\nsomething minor, the kind of music that sounds like\nsomeone running their thumb along the rim of an empty glass.\nI sit here with the butter softening on the counter,\nthe knife in my hand going nowhere. The melody\nreaches under the baseboard where you used to find\ndead flies, where I found your hair clip last month,\nstill holding its shape. I don't know who lives there now,\nwhether they chose this station or simply haven't changed it,\nwhether they're listening at all or just leaving it on\nthe way you left a lamp burning in the hallway for weeks\nafter you stopped coming home. The music stops.\nThere's static, then a voice I can't quite make out,\nthen nothing but the hum of the refrigerator,\nwhich suddenly sounds like the loudest thing in the world.\nI think of you in whatever room you're in,\nand whether you can hear anything at all.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000007",
+      "topic": "a train station after midnight",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Station Clock",
+      "poem": "You four-faced sentinel hung above the emptied platform,\nyour Roman numerals gone phosphorescent in the fluorescent hum,\nhands of brushed aluminum catching what little light\nbothers to reach you at this hour when the last express\nhas pulled its tail of thunder down the dark tunnel\nand even the pigeons have settled into the steel rafters\nlike folded newspapers. What patience lives in you\u2014\nthis mechanism of escapement and jeweled bearing,\nthis constant tick that measures the space between\nthe woman on the bench still waiting and the man\nwho stopped waiting years ago, his suitcase beside him\ngone soft as old bread. You do not judge the minutes.\nYou do not hurry or hold back. The 12:47 that will not come\nmeans nothing to your face, your unwavering gaze\nsplit four ways so that no direction goes unwatched,\nno angle of departure left unmeasured, and somewhere\nin your brass housing the pendulum swings\nits metronomic forgiveness, counting us through\nthis ordinary dark, this small cathedral of departure,\nmarking time the way a river marks stone.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000678",
+      "topic": "an aquarium after the visitors leave",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "After Hours",
+      "poem": "The tank holds its breath in the emptied room,\nthe filter's monotone the only voice\nthreading through blue-green dark where nothing moves\nbut light itself, diffused and without source.\n\nA plastic castle drains of shadows. Coins\nthat visitors flicked through the surface film\nlie scattered on the gravel like spent shells,\neach one a wish that never took. The fish\u2014\n\nthose dumb, deliberate creatures\u2014nose the glass\nwhere a child's palm had pressed its greasy print,\ntheir gills working the same recycled water,\nthe same three corners of their bounded world.\n\nThe heater ticks. A single bubble rises\nand breaks against the lid's sealed atmosphere,\nand in that small percussion something closes\u2014\nnot death, not peace, but the precise, thin line\nbetween the watching and the watched, grown thin\nas skin, as glass, as the membrane of a eye\nthat opens on this lit, suspended nothing\nand finds, without surprise, it looks the same.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

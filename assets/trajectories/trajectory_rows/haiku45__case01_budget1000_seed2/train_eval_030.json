@@ -1,0 +1,116 @@
+{
+  "run": "haiku45__case01_budget1000_seed2",
+  "call_idx": 30,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001167",
+      "topic": "a pear tree beside a cemetery road",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Keeper",
+      "poem": "I've stood here forty years, my bark\nturned silver-gray as headstones. Once\na farmer's wife brought saplings\u2014\nthree of them\u2014and this one took.\nThe others rotted in the clay.\n\nI've watched the road wear down,\nthe asphalt cracking where wheels\nhesitate at the iron gate.\nThey come on Sundays mostly,\ncarrying flowers that don't last.\n\nMy fruit hangs small and hard,\nnobody harvests anymore.\nThe wasps finish what the frost begins.\nEach autumn I drop what I've made\ninto the grass between the stones.\n\nThe graves move closer every year\u2014\nthat's what they say. But I don't move.\nI feed on something in the soil\nthat keeps me twisted, keeps me bearing.\nThe living pass. The roots go down.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000069",
+      "topic": "a lighthouse during a power outage",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The Lamp Goes Dark",
+      "poem": "The circuit breaker trips at 11:17.\nThe beam that swept the granite twenty seconds\nstops mid-arc, leaves half the channel black.\n\nThe keeper climbs with taper, finds the lens\nstill warm, still turning on its brass machinery,\nthe Fresnel's prisms catching nothing now\n\nbut starlight fracturing through the glass.\nA fishing boat three miles out cuts engines,\nwaits. The rocks below stay patient,\n\ntheir teeth unmarked by decades of this light.\nHis hand is steady. The flame takes.\nIt will not reach beyond the gallery rail,\n\nbut in the dark, a thing that burns\nis something. The beam resumes\u2014\nnot white, not reaching, but enough:\n\nthis small defiance, this old fire,\nturning against the habit of machines,\nturning still.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000896",
+      "topic": "a beekeeper removing a hive from a church wall",
+      "form": "elegy without overt sentimentality",
+      "title": "Removal",
+      "poem": "The keeper arrives with smoke and veil,\nhis truck idling near the vestry.\nTwenty thousand small deaths\nnest in the mortar where saints once bled\nin stained glass. He scrapes\nwith a flat tool, careful,\nthe way one might retrieve\na wedding ring from a drain.\n\nThe bees hum their one note,\nthat frequency between prayer and protest.\nHe does not apologize to them\nor to the priest, who stands back\nwith his hands clasped. In the box,\nthey will resume their geometry,\nbuild again what took them months\u2014\nthe geometry of sweetness, of order.\n\nThe wall beneath is stained\nthe color of old honey,\na map of their occupation.\nHe seals the box. The church\nfalls silent. The bricks\nremember nothing.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 2.0,
+      "prompt_id": "poetry_topics_forms_v1_000580",
+      "topic": "a bicycle chained to a tree for years",
+      "form": "fragmentary modern lyric",
+      "title": "Fixture",
+      "poem": "The chain has rusted into the bark.\nNo one remembers whose.\nThe seat: a bird's nest now,\nhorsehair and twine.\n\nThe spokes catch light\nlike a broken compass.\nEach spoke points nowhere,\npoints in all directions.\n\nRain collects in the cup\nwhere the handlebars snapped.\nA small, perfect reservoir.\nMosquitoes breed there.\n\nThe front wheel locked at an angle\u2014\neternal turning, no arrival.\nThe pedals have stopped\nmid-rotation, mid-thought.\n\nTrees grow around it.\nThe tree it was chained to\nhas learned to hold it differently:\nnot as restraint,\nbut as scar tissue,\nintimate, permanent.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000475",
+      "topic": "a crow watching a funeral procession",
+      "form": "fragmentary modern lyric",
+      "title": "The Crow's Catalogue",
+      "poem": "Black suit among black suits.\nThe bird doesn't genuflect.\nIt counts heads instead\u2014\nthe bald one, the one\nwith the silver clip,\nthe child's small knuckle\ngripping a woman's coat.\n\nThe hearse is a box\nthe hearse is a sound\nthe hearse is nothing\nthe crow has not seen before.\n\nIt preens one wing.\nThe mourners move like ink\nthrough a street of stone.\nSomeone drops a glove.\n\nThe crow will not take it.\nIt watches the glove stay,\na small white fist\nno one remembers.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000751",
+      "topic": "a tailor measuring a wedding suit",
+      "form": "free verse with crisp line breaks",
+      "title": "The Inseam",
+      "poem": "He kneels with pins between his teeth,\nchalk dust drifting from his cuffs.\nThe groom stands rigid on the platform,\none hand floating above the mirror.\n\nMeasuring tape pulled taut\u2014\n29 inches from ankle to break.\nThe tailor marks with a whisper of white,\neach crease a small promise.\n\nHe runs his thumb along the lapel,\ntesting the weight of the cloth.\nHis fingers know what eyes cannot:\nwhere the shoulder will live,\nhow the sleeve should kiss the wrist.\n\nThe groom watches his own reflection\nfracture across the three-way glass,\nmultiplied and uncertain.\n\nThe tailor stands, joints creaking,\nand steps back to see the whole of it\u2014\nthe man inside the man-to-be,\ntaking measurements for transformation\nhe's performed ten thousand times,\nfor ten thousand others,\neach one believing they alone are changing.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000830",
+      "topic": "a burned cookbook in a rented room",
+      "form": "narrative poem in compact stanzas",
+      "title": "What Remains",
+      "poem": "The spine cracked open like a mouth mid-scream,\npages curled and darkened at the edges\u2014\na 1987 edition, someone's mother's hand\nnoting flour quantities in pencil margins.\n\nThe landlord found it wedged behind the radiator,\nits cover blistered to leather, recipe cards\nfused together, words blooming into ash.\nBeef bourguignon. Lemon curd. Things\n\nthat required time, a kitchen that belonged to you.\nI held it carefully, afraid the chapters\nwould scatter like moths, and read what I could:\n*beat egg whites until peaks form*\u2014\n\nthe instruction still legible beneath the burn.\nSomeone left in a hurry. Someone forgot\nwhat they came for, or remembered too late.\nI placed it on the shelf beside the window\n\nwhere light could find what fire had missed,\nand made a note of the damage for the file,\nprofessional, precise\u2014\nthe kind of care you give to things\n\nthat no longer matter to anyone at all.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000803",
+      "topic": "a pianist playing for a silent film",
+      "form": "meditative poem with a turn near the end",
+      "title": "Accompanist",
+      "poem": "The keys respond like a second pulse.\nOutside, streetlamps bloom sodium-yellow,\nbut here the screen glows ash-white,\nand her fingers know the actor's\nnext gesture before his body remembers it\u2014\nthe tremolo when he reads the letter,\nthe bass notes heavy as a coffin lid.\n\nShe plays what no one hears her play.\nThe audience watches his face dissolve\ninto joy, into ruin, into the particular\nloneliness of a man looking out a window.\nThey do not see her hands\nmoving through the dark like birds\nthat have learned to navigate without eyes.\n\nThe reel spins forward.\nNow the actor is gone\u2014married, aged, dead\nin whatever world exists beyond the frame.\nBut her fingers still curve above the ivory,\nstill ready themselves for his return,\nfor that moment when she might play\nsomething no one asked her to,\nsomething entirely hers.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000260",
+      "topic": "an empty theater before rehearsal",
+      "form": "narrative poem in compact stanzas",
+      "title": "Before the Curtain Call",
+      "poem": "The stage light catches dust\u2014\na thousand particles suspended\nin the shaft from booth to boards.\nNo one sweeps here anymore.\n\nA single chair sits center,\nits metal frame askew,\none leg shorter than the rest.\nIt rocks when no one's there.\n\nThe velvet seats exhale stale air,\ntheir burgundy faded to rust\nwhere sun has found the gaps\nin curtains drawn for weeks.\n\nHe arrives with his clipboard,\nfootsteps loud on hollow wood.\nHe sets the chair perpendicular\nto where it was, adjusts it twice.\n\nThe ghost lights flicker.\nHe does not look up.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 2.0,
+      "prompt_id": "poetry_topics_forms_v1_000741",
+      "topic": "a scarecrow after harvest",
+      "form": "imagist poem focused on concrete details",
+      "title": "October Field",
+      "poem": "Straw collar darkened by rain.\nOne button\u2014a bottle cap\u2014catches\nthe low sun, throws it back\nlike a coin someone forgot to spend.\n\nThe left arm hangs lower now,\ntwine loosened where crows\ntested the seams all summer.\nHis head lists starboard.\n\nRust blooms where the wooden cross\nwas nailed together. Below,\nthe stubble stands in sharp rows,\nchaff still tangled at the roots.\n\nA glove, split at the knuckles,\ndrops from the right hand.\nIt lies four feet away\nin the exact shape of a fist.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

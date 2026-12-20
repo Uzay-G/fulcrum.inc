@@ -1,0 +1,61 @@
+{
+  "run": "opus46__case03_budget1000_seed1",
+  "call_idx": 1,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000308",
+      "topic": "a museum guard at closing time",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Last Round",
+      "poem": "The marble floors gleam under my footsteps,\neach echo a small farewell.\nI check the velvet ropes, straighten them\nthough no one will cross them tonight.\n\nThe paintings don't change\u2014the woman\nin the blue dress still holds her letter,\nthe landscape's light still breaks\nthe same way through imagined clouds.\n\nI flip switches. Wings of shadow\nfold across the walls.\nMy keys jangle against my thigh,\nheavy as a bunch of old prayers.\n\nIn the Egyptian room, a ushabti waits\non its shelf, glazed and patient,\ndesigned to serve in the afterlife\u2014\nsome laborer's hope for rest.\n\nBut I turn back, unlock the door again.\nThe guard's work is never finished,\nonly abandoned at intervals,\nonly taken up again in the morning.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001120",
+      "topic": "a meteor shower over a prison yard",
+      "form": "fragmentary modern lyric",
+      "title": "Visitation",
+      "poem": "The guards don't look up.\nPhosphorus trails, white-hot debris\ncrossing the chain-link like messages\nno one signed for.\n\nA man presses his face to the fence.\nThe metal leaves a grid on his cheek.\nAnother counts: one, two, five.\nHis lips move. Not prayer.\n\nThe yard floods with borrowed light\u2014\nbrief, indifferent, the way a searchlight\ngrazes a wall and moves on.\n\nSomeone says *shooting star*\nlike he's read it somewhere.\nSomeone else knows better: *rock*.\nJust rock, burning up because it has to.\n\nThe sky does not care\nwhich side of the fence holds which bodies.\nThe meteor does not discriminate.\n\nIn the morning, nothing changes.\nThe yard returns to itself.\nThe men return to their cells,\ntheir eyes still full of that brief\nwhite arithmetic, trying to divide\nwhat they saw from what they're told to see.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001169",
+      "topic": "a pear tree beside a cemetery road",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What the Pear Tree Knows",
+      "poem": "The pear tree grows beside the cemetery road where cars slow down,\nwhere flowers arrive in cellophane sleeves and weep against the gate,\nwhere the pear tree's roots grip the same soil that holds what's left,\nand each spring it flowers anyway\u2014small white blooms like teeth,\nlike promises made before anyone knew better,\nlike hands pressed against a window,\nand the bees come, drunk on sweetness,\nand the fruit swells heavy on branches,\nand children steal pears in August when grief visits their neighbors,\nand the pear tree bears this too\u2014the small crime, the hunger, the taking,\nand winter arrives and strips it bare,\nand still it stands beside the road where headstones blur past,\nwhere people grip steering wheels tighter,\nwhere the pear tree offers nothing but its witness,\nits patient wood, its knowledge of seasons turning over bodies,\nits slow accumulation of rings,\neach one a year of blooming beside the dead,\neach one a small refusal to look away.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000616",
+      "topic": "a pharmacy receipt used as a bookmark",
+      "form": "free verse with crisp line breaks",
+      "title": "Proof of Purchase",
+      "poem": "The receipt creases at the spine,\nits thermal paper already fading\u2014\nvitamin C, antacid, the antibiotic\nI never finished because I felt better\non day six.\n\nDollar amounts blur into ghosts.\nA timestamp: 3:47 PM, Tuesday.\nThe pharmacy tech's name encoded\nin barcodes I'll never scan again.\n\nNow it marks page 127 of a borrowed book,\nwhite edge peeking between chapters\nlike a flag, a bookmark, a small\nrectangular monument to the day\nmy body needed witnesses,\nneeded proof,\nneeded this slip of receipt\nto hold its place.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000855",
+      "topic": "a fox crossing a soccer field at dawn",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "First Light at the Pitch",
+      "poem": "A fox cuts diagonal across the wet grass,\npaws darkening the dew-soaked field.\nThe goal posts stand empty, skeletal,\ntheir nets still catching yesterday's wind.\n\nShe doesn't hurry\u2014no whistle blown,\nno clock running down. Just the steady\npattern of her ribs beneath rust-colored fur,\nthe small deliberation of a creature\n\nwho knows the field belongs to her\nat 5 a.m., when the bleachers are bare\nand the scoreboard's frozen at 0-0.\nHer shadow stretches long across the line,\n\na dark signature on the chalk.\nBy the time the groundskeeper arrives\nto rake the infield and fill the coolers,\nshe'll be gone\u2014back through the fence,\n\nthrough the oak stand at the property's edge,\nleaving only the faint track of her weight\npressed into the earth, the evidence\nthat something wild passed through here whole.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "run": "haiku45__case01_budget1000_seed2",
+  "call_idx": 19,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 2.0,
+      "prompt_id": "poetry_topics_forms_v1_000861",
+      "topic": "a passport photo booth in a train station",
+      "form": "imagist poem focused on concrete details",
+      "title": "Platform 7",
+      "poem": "<poem text>\n\nThe curtain smell\u2014\nsynthetic plush, decades of breath.\nRed light cycles on.\nHer forehead touches\nthe cold chin-rest,\nworn smooth as river stone.\n\nFour exposures.\nThe shutter clicks\nlike a bird's small bone breaking.\n\nShe sees nothing\nbut the white backdrop,\nthat erasure.\n\nWhen the prints drop\u2014\nfour identical faces,\neach one slightly stranger\u2014\nshe holds them\nlike evidence\nof someone else's morning.\n\nThe booth hums.\nAlready the next person\nis feeding coins\ninto its metal slot.\n\n</poem text>",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000719",
+      "topic": "a vending machine glowing in a motel hallway",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What the Machine Keeps",
+      "poem": "The hum of it at 2 a.m., fluorescent gods in a box,\nthe coils holding their small hostages\u2014\nsalt, sugar, the bright wrappers promising nothing but delivery\u2014\nand the hallway stretches backward through cigarette smoke,\nthe ice maker groaning in some distant room,\nthe couple next door learning how to fail each other quietly,\nthe machine blinking its inventory of need,\ncoin slot yawning, bills creased and reconsidered,\nthe glass reflecting a woman in her robe, shoulders folded inward,\nthe machine knowing what she wants before she does,\nthe spiral descending with its mechanical mercy,\none bag dropping into the metal throat,\nthen another hand, another face pressed close to illumination,\nthe motel walls breathing their stale breath of other people's sleep,\nthe numbers glowing like a countdown,\nlike a judgment neither kind nor cruel,\njust steady, just there,\njust humming its small song of transaction and thirst,\nof temporary satisfaction, of everything\nthat glows and asks nothing\nbut to be wanted.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001040",
+      "topic": "a crane lifting glass above the city",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Crane's Burden",
+      "poem": "The cable tightens. Glass panels rise\nin their metal frame, each one catching\nthe gray November light and throwing it\nback at the street below where no one stops.\n\nThe operator sits in his cab, hand steady\non the lever, watching the load swing\nlike something alive that doesn't want\nto go higher. His radio crackles names.\n\nForty stories up, the windows will hold\nthe reflection of other buildings,\nother cranes, the endless geometry\nof what men decide to erect.\n\nFor now the glass hangs between earth\nand sky, suspended in its own weight,\ntransparent and final as anything\nthat costs this much to break.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000886",
+      "topic": "a beekeeper removing a hive from a church wall",
+      "form": "free verse with crisp line breaks",
+      "title": "Deliverance",
+      "poem": "The veil sits loose around his neck.\nHe pries the first comb free\u2014\nhoneycomb the color of old ivory,\neach cell a six-sided prayer\nsomebody else was saying.\n\nThe bees rise like a thought\nreversing itself, a thousand\nparticles of amber light\nbetween the stone and sky.\n\nHe moves slowly, one hand\nsteady on the frame,\nthe other coaxing them\ninto the white box.\nThey know where to go.\nThey've always known.\n\nThe wall beneath is slick,\ndark with their bodies' work.\nWhere the hive sat for three summers,\nthe brick has softened, turned\nthe color of wet earth.\n\nHe thinks of the priest below,\nhow the humming must have seemed\nlike the building thinking,\nlike something holy gathering\nits own weight in the dark.\n\nNow the last comb comes free.\nThe bees settle in their box\nlike letters being folded\ninto an envelope.\n\nHe seals the lid.\nThe wall stands bare,\nalready beginning\nto forget.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000366",
+      "topic": "a mountain road blocked by fog",
+      "form": "imagist poem focused on concrete details",
+      "title": "White Road",
+      "poem": "The asphalt ends where sight ends.\nA mile marker dissolves mid-digit.\nThe guardrail becomes suggestion,\nthen memory.\n\nHeadlights cut nothing\u2014\nthey illuminate only themselves,\ntwo pale moons trapped in glass.\n\nA pine branch materializes,\nneedles beaded with moisture,\nthen withdraws into whiteness.\n\nThe engine idles. Tires wait\non their black rubber.\nSomewhere downslope,\na truck horn sounds, muffled,\nlike someone calling from underwater.\n\nThe fog has weight.\nIt presses against the windshield\nwith the persistence of a hand.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000049",
+      "topic": "the first snow in a noisy city",
+      "form": "prose poem with poetic compression",
+      "title": "The City's First Silence",
+      "poem": "The sirens don't stop, but the snow falls anyway\u2014indifferent, thick, settling on the hood of a stopped taxi like a benediction no one asked for. A woman shakes it from her hair outside the bodega, her breath a small cloud that mingles with exhaust. The flakes land on the crosswalk, on the pretzel vendor's cart, on the digital stock ticker that keeps scrolling its urgent red numbers. A child points upward and the mother pulls her along. The snow accumulates in the grooves of the sidewalk, fills the gaps between cobblestones where gum and cigarette butts live, covers the city's small shames with its blindness. The jackhammer stops\u2014perhaps the workers have abandoned the street\u2014and for a moment the only sound is the hiss of the bus brakes, the soft percussion of flakes landing on wool coats. Someone drops a glass bottle. The snow keeps falling, patient and unremarkable, turning the familiar corner into something the eye has to work to recognize.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000995",
+      "topic": "a storm drain carrying cherry blossoms",
+      "form": "narrative poem in compact stanzas",
+      "title": "Hydraulics",
+      "poem": "The spring rain hammers the grate,\nand petals\u2014thousands, papery pink\u2014\ncatch in the iron grid like moths.\nBelow, the concrete throat gurgles,\nswallowing what the wind has torn\nfrom the avenue's flowering trees.\n\nA boy kneels, fishing with a stick.\nHe frees a petal cluster, watches it spiral\ninto the black rush, tumbling\npast bottle caps and grit,\ntoward the underground where it joins\nthe leaf-choked current, the cigarette butts,\nthe small determinations of water\nmoving always downhill.\n\nThe drain accepts everything equally\u2014\nthe beautiful, the broken, the discarded\u2014\nand carries them into darkness\nwhere no one thinks to look,\nwhere the blossoms lose their names\nand become only foam,\nonly the foam atop a flow\nthat has forgotten the sky.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000093",
+      "topic": "a letter found inside a library book",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "Bookmark",
+      "poem": "Between pages 147 and 148, pressed thin\nas something made of breath\u2014a envelope\naddressed in fountain pen, the ink still sharp.\nNo postage. No date. Only a name\nthat might be hers, the slant of certain letters\nsuggesting haste, or age, or both.\n\nThe book itself half-read, spine cracked\nat the same passage: *...and then she knew\nthe weight of what she could not say.*\nA coffee ring browns the bottom corner,\noverlapping some underlined phrase about doors.\n\nI do not open it. The seal intact,\nthe paper cream-colored and expensive-looking,\nholds whatever geometry of regret\nfitted itself inside this darkness\nfor how long\u2014years, perhaps, while readers\ncame and went, never suspecting\nthe book was also keeping score.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000462",
+      "topic": "a clock that stopped during a storm",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Electrician's Testimony",
+      "poem": "You want to know why I left it hanging there,\nface toward the plaster it had watched for thirty years?\nThe storm came through at 3:47\u2014I remember\nbecause the kitchen clock stopped cold at that exact minute,\nits second hand suspended like a finger raised mid-sentence.\nLightning doesn't ask permission; it finds the copper wire\nrunning down from the attic, down through the walls,\nand the clock took it straight through its plastic heart.\nWhen I climbed the stepladder to cut the power,\nI saw the scorch marks threading up the outlet's brass\u2014\nblack as a burn, still warm to the touch.\nMy wife said take it down, but I told her no.\nLet it stay. Let people see what time looks like\nwhen it gets interrupted by something larger.\nWe measure our lives in the tick and the tock,\nbut the storm measured ours in one bright moment,\nand the clock\u2014honest thing\u2014stopped trying to lie.\nNow visitors ask if the battery died.\nI never correct them. What's the difference?\nEither way, it stopped. Either way, it's true.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000308",
+      "topic": "a museum guard at closing time",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Last Circuit",
+      "poem": "The marble floors hold the day's dust still\u2014\nfootprints erased by my mop's gray water.\nI move between the frames like a man\nremembering rooms he once lived in.\n\nThe portrait of the merchant stares ahead,\nunseeing, as he has for eighty years.\nI know the crack in his varnish,\nthe way afternoon light catches there\nlike a tear that never fell.\n\nMy keys jangle. The radiator ticks.\nI check each corner\u2014the bench by the north wall,\nthe alcove where children pressed their noses\nagainst glass that now reflects only\nmy own tired face, doubled and strange.\n\nThe guard before me did this walk.\nThe one before him. Some nights I imagine\nthe footsteps layered here, invisible,\nall of us circling the same paintings,\nuntil I understand: we are the exhibits\u2014\nwe are what endures, what witnesses,\nwhat learns to love the unchanging.\n\nI lock the heavy doors and stand outside\nin the cold, watching the lights die room by room,\nand realize I have never been alone in there.\nThe paintings have been watching me all along.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

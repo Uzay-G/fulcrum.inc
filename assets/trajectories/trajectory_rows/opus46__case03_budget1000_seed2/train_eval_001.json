@@ -1,0 +1,61 @@
+{
+  "run": "opus46__case03_budget1000_seed2",
+  "call_idx": 1,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000629",
+      "topic": "a pharmacy receipt used as a bookmark",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What Remains Between the Pages",
+      "poem": "A receipt from CVS, thermal paper curling,\nprice of ibuprofen bleeding into the date,\ntucked between chapters of a book about forgetting,\nthen another book, and another,\nthe words \"THANK YOU FOR YOUR BUSINESS\" fading\nlike a promise made in a fluorescent aisle,\nthe pharmacy tech's initials smudged at the bottom,\nhow many people have held this slip,\nhow many transactions layer beneath it\u2014\nthe antacid, the cough syrup, the ointment for something unnamed,\neach item a small admission,\nand now it marks a page about loss,\nor maybe about love, the spine broken there,\nthe receipt growing brittle, \nthe barcode a tiny map to a moment\nwhen someone needed help swallowing,\nneeded relief, needed to believe\nthe pharmacist knew what they were doing,\nand the receipt stayed,\nbecame a page-holder, a placeholder,\na reminder that we are always\nin the middle of something,\nalways waiting for the prescription to be filled,\nalways carrying proof of our small, necessary purchases\nforward into whatever comes next.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000701",
+      "topic": "a locksmith opening a stranger's door",
+      "form": "elegy without overt sentimentality",
+      "title": "The Locksmith's Hands",
+      "poem": "The stranger's door swells in its frame,\npaint cracked like old skin. His tools\u2014\npick, tension wrench, the small rake\u2014\nwork in silence, metal against pin,\ncylinder against spring. He does not ask\nwhat's inside, what was left behind.\nThe click comes soft, inevitable,\na sound like bone settling into place.\nThe door swings open on its hinges.\nDust motes turn in the hallway light.\nHe steps back. His hands, calloused,\nefficient, leave no mark\non the brass knob. He was never here\nto witness anything\u2014only the mechanism,\nthe way each lock holds its own\nparticular logic, the way it yields\nwhen you know where to press,\nwhen to turn, when to simply wait\nfor the pins to fall into line\nlike dominoes, like lives,\nlike the ordinary geometry of entry\nand what comes after it.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000669",
+      "topic": "a city bus crossing a bridge at sunrise",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Early Route",
+      "poem": "The diesel engine groans across the span,\nmetal girders singing underneath the wheels.\nDawn breaks in copper where the river bends,\nand through the windows, passengers half-asleep\ncatch light like something they've forgotten.\n\nA woman's coffee cup sits in the holder,\nsteam rising into the fluorescent hum.\nThe bus sways slightly. Pigeons lift from cables.\nOne man reads yesterday's newspaper,\nthe ink already fading from his fingertips.\n\nThe bridge exhales. The city breathes it in.\nBehind them, the streets they've left are still asleep,\nahead, the avenues are learning color\u2014\nbrick turning gold, then rose, then something\nbetween the names of colors.\n\nThe driver's hands know this road like a prayer\nknows the inside of a mouth.\nThe bus moves forward, just another thing\ncrossing over, carrying the day\ntoward those who are waiting.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000406",
+      "topic": "the moon over a laundromat",
+      "form": "free verse with crisp line breaks",
+      "title": "Fluorescent",
+      "poem": "The moon hangs above the laundromat\nlike a coin someone forgot\nin a pocket.\n\nInside, the machines tumble their bright loads\u2014\nwhites bleaching under mercury lights,\ncolors bleeding into each other\nin the small windows.\n\nA woman folds a fitted sheet,\nher hands knowing the corners\nthe way the moon knows tides.\n\nThe detergent dispenser glows.\nA child presses his face\nagainst the glass of a dryer,\nwatches socks disappear\ninto themselves.\n\nOutside, the moon is older than cloth,\nolder than the need to make things clean.\n\nIt witnesses the lint trap\noverflowing silver,\nthe dollar bills rumpled\nin someone's fist,\nthe fluorescent hum\nthat mimics stars\nbut never quite reaches them.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000033",
+      "topic": "moss growing over a broken machine",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "Reclamation",
+      "poem": "The rusted gears have stopped their grinding work,\nteeth locked in oxide, seized by time's slow fist.\nGreen velvet creeps across the iron dark,\nmoss threading through the spaces where oil misted.\n\nA soft invasion, patient and complete\u2014\nspores settling in the motor's hollow throat,\nroots delicate as breath find purchase sweet\nin crevices where spark plugs used to float.\n\nThe bolts that held precision now hold moss,\nfuzzy colonists claiming what was lost,\ntransforming metal's rigid geometry\ninto a landscape soft as memory.\n\nNo engineer designed this entropy,\nthis gentle burial, this alchemy\nwhere what was built to move and serve and burn\nbecomes a garden's quiet, verdant turn.\n\nThe machine remembers nothing of its use.\nThe moss remembers only how to spread.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

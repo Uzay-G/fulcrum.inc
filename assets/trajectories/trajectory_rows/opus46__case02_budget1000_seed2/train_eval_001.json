@@ -1,0 +1,61 @@
+{
+  "run": "opus46__case02_budget1000_seed2",
+  "call_idx": 1,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000629",
+      "topic": "a pharmacy receipt used as a bookmark",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What Remains Between the Pages",
+      "poem": "A receipt thin as onionskin, still bearing the pharmacy's thermal print,\nthe date smudged but legible: March 14th, a Tuesday no one remembers,\nmarking page 247 of a novel about a woman who couldn't decide,\nthe corner creased where a thumb pressed too hard, too often,\npharmacy name fading, address fading, the cashier's initials fading,\nbut not the items: Ibuprofen 200mg, Loratadine, Hydrocortisone cream,\neach line itemized, each cost exact, a small algebra of ailments,\nthe subtotal, tax, the final amount paid in cash or card,\nand now the receipt holds its place like a pressed flower,\nlike evidence, like a ticket to nowhere,\nthe story continuing on page 248 where the woman chooses at last,\nbut the receipt stays, wedged spine-deep in the binding,\ngathering the dust of unfinished chapters,\na reminder that someone was here, suffering small things,\nthat someone needed relief enough to keep the proof,\nto slip it between these pages as if to say:\nI was real. I bought this. I existed in that moment\nbetween the counter and the car, between asking and healing.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000701",
+      "topic": "a locksmith opening a stranger's door",
+      "form": "elegy without overt sentimentality",
+      "title": "The Trade",
+      "poem": "The lock surrenders without ceremony,\nits pins aligned by someone else's hand.\nI don't ask what she lost behind this door\u2014\nthe eviction notice taped to the frame\nanswers enough. The key turns, the bolt slides,\nand I pocket my fee like a small necessary shame.\n\nShe stands in the hallway, arms crossed,\nwatching me work as though I might steal\nsomething more than access. I won't.\nThe apartment smells of cooking oil and time.\nA child's drawing magnetized to the fridge,\na window that won't fully close.\n\nI've opened thousands of doors.\nSome lead to empty rooms, some to women\nwho cry. Some to men counting cash\nthey don't have. The mechanism never asks.\nThe tumblers fall into place the same way\nwhether it's a penthouse or a studio\nwith water stains blooming like flowers\nacross the ceiling she'll be leaving.\n\nI hand her the new key. She takes it,\ndoesn't thank me. Knows what it means\u2014\nanother threshold, another lock,\nanother stranger standing in the hall\nwith tools and the indifference of someone\nwho opens doors for a living.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000669",
+      "topic": "a city bus crossing a bridge at sunrise",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The 6:47 to Harbor Street",
+      "poem": "The bus tilts into first light, diesel\nexhaling across the bridge's iron rail.\nA woman in the third row holds her coffee\nthe way others hold prayers\u2014\ntwo hands, eyes closed until the cup reaches her lips.\n\nBelow, the river is still mostly dark,\na muscle remembering sleep.\nThe driver knows this crossing by feel,\nthe specific shudder of worn suspension\non the expansion joint, the exact moment\nthe sun will clear the warehouse roofs\nand blind the windshield gold.\n\nAn old man's reflection overlaps the window,\ndoubles him into the water and the sky,\nand for this one minute he is everywhere\u2014\ninside and outside, rising and already risen.\nThe bus groans slightly, carrying its small\ncongregation of the ordinary toward their ordinary days,\nwhile the bridge carries the bus,\nwhile the light carries them all,\neach passenger a separate door\nopening into morning.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000406",
+      "topic": "the moon over a laundromat",
+      "form": "free verse with crisp line breaks",
+      "title": "Lunar Quarters",
+      "poem": "The moon hangs above the laundromat\nlike a landlord checking the machines.\nInside, a woman folds fitted sheets\nthat never quite behave,\ntheir corners refusing geometry.\nThe fluorescent hum doesn't reach outside\nwhere the moon is patient,\nindifferent to her small war\nwith cotton and elastic.\n\nA dryer tumbles\u2014\nquarters spinning with socks.\nThe woman's shadow crosses the window,\ndarker than the parking lot asphalt.\nThe moon has seen a thousand laundromats,\na thousand small defeats.\nIt doesn't soften anything.\n\nShe carries the basket to her car,\nthe moon its only witness\nto how she holds it against her chest\nlike something warm,\nsomething that might leave.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000033",
+      "topic": "moss growing over a broken machine",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "Rust and Green",
+      "poem": "The engine's block has split like rotted fruit,\nits pistons seized in oil gone thick as tar.\nA fissure spreads where metal used to gleam\u2014\nnow moss creeps in, soft and insistent,\nthreading through the cooling vents,\nsoftening what was meant to last forever.\n\nThe spores arrived on wind, on spiders' feet,\ntook root where rainwater pools and sits.\nEach morning the growth thickens: pale green velvet\ncovering the serial numbers, the maker's mark,\nthe places where a hand once turned a key.\n\nThe machine's purpose fades to moss-light.\nSmall fronds unfurl in cracks the rust prepared,\nand what was built to burn and turn\nbecomes a stone again, becomes a surface\nfor something older, smaller, patient\u2014\nsomething that asks nothing of the world\nbut dampness and the slow collapse of steel.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

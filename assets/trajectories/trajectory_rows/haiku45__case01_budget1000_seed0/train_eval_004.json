@@ -1,0 +1,226 @@
+{
+  "run": "haiku45__case01_budget1000_seed0",
+  "call_idx": 4,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000546",
+      "topic": "a map with one town circled",
+      "form": "imagist poem focused on concrete details",
+      "title": "Cartography",
+      "poem": "The pencil wore down to graphite dust,\none town circled twice\u2014the pressure\nso hard the tip broke through paper\nto the table beneath. A smudge\nwhere the thumb passed over,\nerasing nothing. The map is old,\ncreases permanent as scars,\nand the circle marks a place\nthat no longer exists, or never did,\nor exists exactly as it does\non this particular Tuesday\nwith rain collecting in the fold\nwhere two counties meet. The name\nprinted in capitals, serif font:\nthree syllables someone wanted\nto remember, someone wanted found.\nThe circle itself imperfect,\nwobbling slightly where the hand trembled\nor the pen ran dry. You could fit\na fingernail inside the gap\nwhere the line doesn't quite close.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000726",
+      "topic": "a comet seen from a nursing home window",
+      "form": "imagist poem focused on concrete details",
+      "title": "November Visit",
+      "poem": "The comet hangs above the parking lot,\na smudge of milk in the November dark.\nMrs. Chen's breath fogs the window glass.\nShe does not ask its name or distance\u2014\nonly traces the tail with one bent finger,\nfollows it across the pane until her hand\nshakes and drops to her lap.\n\nThe night nurse walks past with a blood pressure cuff.\nNo one mentions the sky.\n\nBelow, a sedan idles near the entrance,\nheadlights burning through the thin atmosphere\nlike something trying to answer.\nMrs. Chen's daughter sits inside,\nengine running, keys still in the ignition.\n\nThe comet moves the way Mrs. Chen's thoughts move now\u2014\narriving from nowhere, burning at the edges,\nleaving behind only the memory of motion.\n\nShe presses her palm flat against the cold glass.\nThe comet does not brighten.\nThe sedan does not turn off its lights.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000710",
+      "topic": "a vending machine glowing in a motel hallway",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Fluorescent Vigil",
+      "poem": "The machine hums its lonesome frequency\nat 2 a.m., casting sick-green light\non carpet worn to gray threads,\ncasting shadows of its own wire cage\nonto the cinder block wall.\n\nSomeone's left a dime on top\u2014\nmaybe an offering, maybe forgotten.\nInside, the spiral holds its hostages:\nCheetos gone stale in plastic,\na Snickers bar that's sweated and reset,\ngum that tastes like the decade it arrived in.\n\nA man in 412 shuffles past in socks,\nstudies the glowing grid like it's scripture,\nhis finger hovering over D-7,\nthen D-5, then nowhere at all.\nHe leaves without buying anything.\n\nThe machine doesn't mind.\nIt will glow here tomorrow night too,\nin this hallway where no one remembers\nwhat color anything actually is,\noffering its bright, terrible inventory\nto whoever can't sleep.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000440",
+      "topic": "the last peach at a roadside stand",
+      "form": "narrative poem in compact stanzas",
+      "title": "August Closing",
+      "poem": "The wooden crate holds one peach, its skin\nsplit at the seam where sun burned too long.\nThe vendor doesn't remove it\u2014leaves it\nlike a final proof: we grew this, it grew old.\n\nHis daughter counted stock at dawn,\nmarked the empty flats with chalk.\nBy noon, the umbrella came down.\nBy three, he'd swept the stand twice.\n\nA woman stops her car, walks back.\nShe holds the peach, tests its give,\nthe way you'd check a pulse.\nHe watches her fingers leave brief marks.\n\nShe sets it down, drives on.\nHe wraps it in brown paper anyway,\nplaces it center of the empty table\nwhere the scales still sit, their needle still.\n\nThe highway cools. Dust settles\non the painted sign: FRESH\u2014DAILY.\nTomorrow he'll haul the crate inside,\nleave this one here to split completely.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000969",
+      "topic": "a supermarket aisle during a blackout",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Inventory",
+      "poem": "The freezer hums its last breath, then goes silent.\nA woman's hand suspends above the yogurt\u2014\nshe can't decide if it's still cold enough to trust.\nThe lights don't flicker out dramatically;\nthey simply stop, leaving only what seeps\nthrough the high windows: a sick amber wash.\n\nSomeone's cart blocks aisle seven. Abandoned.\nThe fluorescent gleam that made everything\nlook equally sterile and safe is gone,\nand now the packages reveal their true colors\u2014\nthe garish reds of the candy, the honest browns\nof the bread. A man stands reading a label\nhe couldn't read before, really reading it,\nhis finger tracing sodium content\nas if the words might change in this new light.\n\nThe manager walks past without a flashlight.\nHis shoes click the tile with a sound that matters now,\na sound that fills space. The produce section smells\nlike something rotting already, or perhaps\nlike something finally honest\u2014the green\nof apples without the shine, the potatoes\nmore themselves, less merchandise.\n\nA child asks if the store is closed.\nNobody answers. They keep moving,\nkept moving by habit, or by something\nthat isn't hope, isn't duty either\u2014\njust the muscle memory of reaching,\nof selecting, of the ritual\nthat held meaning when the lights\nmade it seem that way.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001076",
+      "topic": "a taxidermy deer in a roadside diner",
+      "form": "elegy without overt sentimentality",
+      "title": "The Buck at Mel's",
+      "poem": "The glass eyes catch the neon, hold it\nlike water cupped in palms.\nIts neck emerges from the paneled wall\nabove the coffee station where the pot\ngurgles through its cycle, where\na waitress in orthopedic shoes\ntops off cups without looking up.\n\nThe taxidermist's knife\nhas left no mark we see\u2014only this pause,\nthis suspension between the road\nand whatever the road took.\nIts ears remain alert to nothing.\nThe antlers, dusty but intact,\nframe a forehead smooth as lacquered wood.\n\nA child points. The mother\nfolds her napkin, does not look.\nThe buck has stood here longer\nthan the booths have held their vinyl shape,\nlonger than the owner's daughter\nstopped coming in on Sundays.\n\nIt asks for nothing\u2014\nnot the salt-lick of recognition,\nnot even the fiction of a forest,\nonly this bright, airless room\nwhere the jukebox skips\nand the coffee tastes of copper.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000173",
+      "topic": "a garden after everyone has moved away",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Fence Rails Graying",
+      "poem": "The tomato stakes still stand though nothing climbs them,\nbent wire hangers rusting into their original shape.\nA peach pit sprouted between the stones\u2014\none tree they never planted, now waist-high,\nits leaves already yellowing in late summer.\n\nThe garden hose coils like something that died slowly,\nsplit open where it caught the fence corner.\nAster seeds have scattered into the path,\nblue flowers blooming in the exact furrows\nwhere she pushed the cultivator, autumn after autumn.\n\nI came because the keys still worked.\nThe house is sealed, curtains drawn,\nbut here the gate hangs open on one hinge,\nand the soil remembers: darker, richer,\nstill holding the shape of her boot in the southeast corner.\n\nThen I see it\u2014the new growth underneath,\nbracken curling up through the mulch they left behind,\nsaplings threading through the trellis,\nsomething wild already choosing the place\nthey chose first, deciding it was only sleeping.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000992",
+      "topic": "a storm drain carrying cherry blossoms",
+      "form": "short lyric poem",
+      "title": "What the Grate Keeps",
+      "poem": "Pink petals mat the iron bars,\na jam of silk and stem.\nThe water pushes through\u2014\ndark, purposeful\u2014grinding\nthe borrowed flowers toward\nthe culvert's throat.\n\nOne petal catches,\nwrinkles against a bolt.\nThe rest surrender,\nspinning into the roar,\ntheir sweetness\nalready the color of rust.\n\nAbove ground, the tree\nstill throws its excess\nat the sidewalk, the cars,\nthe people who don't stop\nto watch what the city drinks.\n\nThe drain swallows,\nindifferent.\nIt's good at this\u2014\ntaking what falls,\nwhat can't be kept,\nand pulling it down\nto wherever\nbeautiful things go\nwhen no one is looking.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000260",
+      "topic": "an empty theater before rehearsal",
+      "form": "narrative poem in compact stanzas",
+      "title": "Stage Dust",
+      "poem": "The sweep leaves parallel lines across the boards,\neach stroke a small erasure of last night's ghosts\u2014\nconfetti from the gala scene, a button\nlost from the second act's elaborate coat.\n\nSunlight finds the scrim in tatters, transforms\nthe rip into a continent, a scar.\nA thermos sits abandoned on the apron,\ncoffee long gone the color of rust.\n\nThe director's notes still chalk the back wall:\n*CUT the monologue. Faster. WHERE IS THE RAGE?*\n\nSomeone's forgotten shoe\u2014left, size seven\u2014\nwaits like an animal that might return.\nThe ghost light burns its solitary bulb,\na small sun for no one, for the empty seats\nthat remember every stumble, every\nperfect line delivered to oblivion.\n\nIn twenty minutes they'll arrive with their\ncoffee cups and excuses, their muscles\nstiff from sleep. The space will fill with breath\nand argument and that particular hunger\nthat only happens here, in the dark,\nbefore anything is asked to live.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000444",
+      "topic": "the last peach at a roadside stand",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "August Markdown",
+      "poem": "The wooden crate holds nothing but its shadow,\ncardboard softening where rain found the seam.\nOne peach remains, furred skin gone dull as suede,\na thing the vendor couldn't bear to toss.\n\nI lift it. The flesh gives slightly, warm\nfrom sitting in its own small greenhouse of air.\nThe price card\u2014faded, hand-written\u2014asks\nwhat nobody pays anymore.\n\nI buy it anyway. The woman nods,\ndoesn't bother with a bag. Her stand\nwill close come Labor Day. Next summer,\nsomeone else will park here, sell elsewhere.\n\nThe peach sits heavy in my palm,\nits weight the weight of August\nat the moment August knows it's leaving.\nI don't eat it. I carry it home\n\nand set it on the sill to see\nhow long something left behind can glow\nbefore it's only what it is:\na softening. A reason to wash hands.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000632",
+      "topic": "wild horses near a radio tower",
+      "form": "short lyric poem",
+      "title": "Signal",
+      "poem": "The horses circle the tower's red eye,\nhooves punching divots in alkali dust.\nStatic bleeds through their ribs\u2014\nyou can hear it in the way they shy,\nin how their ears swivel toward\nthe low hum that isn't wind.\n\nOne mare tests the guy-wire with her teeth,\ntastes rust and the salt of her own blood.\nThe others don't startle. They've learned\nthat the voice coming down\nspeaks to no one,\nthat the blinking light counts\nto nothing that matters here\u2014\n\nonly the scrape of sage,\nonly the water-hole three miles south,\nonly this moment before the storm\nwhen the air goes electric\nand even the earth forgets\nwhat it's pretending to carry.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000186",
+      "topic": "a phone booth in a desert town",
+      "form": "imagist poem focused on concrete details",
+      "title": "Booth at Milepost 47",
+      "poem": "Aluminum scarred with initials\u2014\nJ.M. loves C.R., 1987.\nThe receiver sweats against my ear.\nDust moves through the booth's latticed shade\nin visible columns, each mote\ncatching sun like iron filings.\n\nInside the phone: the ghost of every call\u2014\na woman's voice asking when he'd be home,\nthe dial tone's patient hum,\ncoins dropping into the dark slot\nand vanishing.\n\nThe booth's floor holds bottle caps,\na single turquoise earring,\na receipt dated three years back.\nWhen the wind gusts, the door\nbangs open, then closes,\nopens, closes\u2014\nas if someone keeps trying to leave.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001196",
+      "topic": "a library book returned with sand in its pages",
+      "form": "elegy without overt sentimentality",
+      "title": "The Returned Volume",
+      "poem": "The book came back with its margins furred,\npages stiffened into signatures of salt.\nEach leaf a record of the coast\u2014\nnot the romantic kind, but grit\nbetween the binding and the text,\nquartz particles that caught the light\nlike something alive and small,\nsomething that had traveled there\ndeliberately, or by accident\nthat amounts to the same thing.\n\nThe librarian did not reshelve it.\nShe held it spine-up, watched the sand\ndescribe an arc onto the desk,\na small beach made of reading,\nof someone's hand turning pages\nwhere the air itself was granular,\nwhere the story continued\nin a place the author never imagined.\n\nThe book waited in the back room\namong other damaged things\u2014\nits pages would not flatten now,\nwould not forget the weight\nof being carried to where\nnothing should travel but wind.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000374",
+      "topic": "a mountain road blocked by fog",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What the Road Cannot See",
+      "poem": "The guardrail disappears at the third switchback.\nThe mailbox two miles down vanishes into nothing.\nThe asphalt ends and begins again like a rumor.\nA truck's taillights bleed red into the wet gray, then gone.\nThe kilometer markers are swallowed whole.\nThe pines become suggestions, become charcoal sketches, become doubt.\nThe hairpin turn exists only in muscle memory now.\nThe rock face that should be three feet left is anywhere or nowhere.\nThe center line thins to a whisper, a scratch, a guess.\nThe air tastes of wet stone and the previous driver's fear.\nThe road insists on itself in the dark, concrete and actual and utterly unseen.\nA horn sounds somewhere above or below, metallic and lost.\nThe fog thickens where it was already thick, accumulates like debt.\nThe curves multiply. There are more curves than there were before.\nThe valley beneath the road becomes a theory, becomes faith.\nThe fog is not moving. We are moving through it.\nThe fog is not here. We are inside it.\nThe engine downshifts. Metal scrapes something invisible.\nThere is no summit. There is only the next hundred feet.\nThere is only the next breath in which the road holds.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000275",
+      "topic": "a river under an abandoned bridge",
+      "form": "narrative poem in compact stanzas",
+      "title": "Underpass",
+      "poem": "The river doesn't know the bridge is gone\u2014\nor rather, knows it only as a scar\nwhere concrete pillars root like broken teeth,\nwhere water churns against the rusted cage\nof rebar bleeding into limestone shelves.\n\nA shopping cart lies tilted on the stones,\nits wire mesh a lattice for the silt.\nMayflies hatch in clouds above the current,\ntheir wings like mica chips the sun has dropped,\nand nothing in the water looks for them.\n\nThe old embankment splits where tree roots work\ntheir patient fracture through the asphalt skin.\nA child's sneaker, laced and waiting, sits\nupon a root\u2014the kind of thing that stops\nthe heart before you see it's just a shoe.\n\nThe river moves, indifferent, with its load\nof sediment and small forgotten things,\nwhile overhead the summer empties out\nits light in bands across the water's face,\neach reflection broken into shards\nthat heal themselves before they disappear.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 16,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000420",
+      "topic": "the moon over a laundromat",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "Quarter Past Midnight at Spin City",
+      "poem": "The fluorescent hum cuts out at two,\nbut the moon slides through the front window\nlike a customer nobody asked for.\nThere's a sock trapped in the dryer's mouth,\nbeen there since November. The owner\ndoesn't know. Doesn't come in anymore.\n\nI fold what isn't mine\u2014\nsomeone's thermal underwear,\na child's soccer uniform stained\nwith something that won't come clean.\nThe moon gets brighter as I work,\nindifferent as the machines.\n\nOutside, the parking lot gleams.\nA crushed energy drink can catches silver.\nI think about the people who'll claim\nthese clothes tomorrow, sniffing them\nfor the smell of home, finding instead\nthe chemical ghost of detergent,\nthe scent of a night they weren't here.\n\nThe moon doesn't care.\nI fold another shirt,\nits buttons catching light\nlike small accusations.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 17,
+      "score": 2.0,
+      "prompt_id": "poetry_topics_forms_v1_000523",
+      "topic": "a kitchen light seen from the street",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the One Who Turned It Off",
+      "poem": "Dear absence, I'm writing from the sidewalk\nwhere the kitchen light still burns behind glass,\nthough you've been gone three months. The bulb\ncasts its small geometry across the wet pavement\u2014\na rectangle of cream-colored warmth that reaches\nonly as far as the hedge, then dies. Inside,\nI can see the corner of the granite counter,\nthe edge of a dish towel someone folded\nand left there. The light swings slightly\nwhen a car passes. It swings and steadies.\nI don't know who pays the electric bill now.\nI don't know if it's been switched to automatic,\nif motion sensors have learned to ignore\nthe absence of motion, or if someone actually\nenters that room each evening and thinks\nof you, their hand on the switch for a moment\nbefore they decide to leave it burning.\nI'm standing here with my collar turned up,\nrain beginning again, and I want to tell you\nsomething about the way that light looks\nto someone on the outside looking in\u2014\nnot warm, exactly, but deliberate. Like\na word repeated until it becomes a sound,\nuntil we forget what it meant to say.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 18,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000121",
+      "topic": "a farmer listening to distant thunder",
+      "form": "free verse with crisp line breaks",
+      "title": "The Anvil Darkens",
+      "poem": "The old man leans against the fence post,\none palm flat against the wood,\nfeeling nothing through the leather.\nThree miles east, the sky bruises purple.\n\nA cardinal abandons the feeder.\nDust lifts from the access road in a single column,\nthen settles, patient as a held breath.\n\nThe thunder arrives\u2014not sound first,\nbut pressure in the chest cavity,\na door slamming in a house he no longer enters.\nThen the sound itself: a truck bed full of chains\ndragged across gravel, across tin,\nacross every roof that can be crossed.\n\nHis beans are tall enough.\nHis insurance paid last month.\nStill his right eye waters watching it come,\nthe way it splits the horizon in two,\nthe way rain will fall heavy and cold\nand everything beneath it will drink,\nwhether it asked or not.\n\nThe second roll arrives before the first leaves.\nHe thinks of his daughter in Denver,\nwho calls when she remembers,\nwho left the day she turned eighteen\nand never looked back at a sky like this one.\n\nThe wind hits harder now.\nIt bends the cottonwoods toward him\nlike old men kneeling.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 19,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000671",
+      "topic": "a city bus crossing a bridge at sunrise",
+      "form": "elegy without overt sentimentality",
+      "title": "The 6:14 to Harbor Street",
+      "poem": "The bus exhales diesel into November dark\nas it climbs the bridge's spine, each rivet\na small iron prayer no one is saying.\nInside, the seats hold their usual congregation\u2014\na woman with a thermos, a man whose fingers\nstill smell of the night shift's grease,\ntwo teenagers pretending the other doesn't exist.\n\nThe sun breaks like a yolk across the water,\nstaining the girders gold, then rust.\nThe driver's jaw tightens at the wheel.\nThis crossing happens six days a week,\nthis same light arriving to find him\nstill here, still moving the weight of strangers\nfrom one side of the harbor to the other.\n\nThe bridge remembers nothing.\nThe water below remembers everything\nand says nothing about it.\n\nA child presses her forehead to the window,\nwatching the city emerge from its own shadow,\nbuildings growing solid, streets filling with purpose.\nShe will forget this morning by lunch.\nThe driver will not. The woman with the thermos\nwill not. The light will not.\n\nIt falls on them all equally,\nthis ordinary resurrection,\nthis small triumph of staying in motion.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 20,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000587",
+      "topic": "a fisherman mending a net at dawn",
+      "form": "short lyric poem",
+      "title": "Repair",
+      "poem": "The needle passes through like breath,\neach knot a small exhale before dawn breaks\nthe harbor open. His fingers remember\nwhat his eyes have not yet seen\u2014\nthe mesh worn thin where something struggled,\nscales catching light that hasn't come.\n\nThe twine is rough, the color of old rope,\nand he pulls it tight, testing the give,\nthe way a man might check his own pulse\nwithout admitting he's afraid.\n\nAround him, other boats still dream.\nWater laps at wood. A gull calls\u2014\ninsistent, already hungry.\n\nHe ties off, cuts the thread with his teeth,\nand holds the net up to the nothing\u2014\nthat vast dark that will soon be blue,\nthat small dark that will soon be full.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

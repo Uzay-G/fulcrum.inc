@@ -1,0 +1,171 @@
+{
+  "run": "haiku45__case04_budget1000_seed1",
+  "call_idx": 3,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000111",
+      "topic": "rain on a hospital window",
+      "form": "imagist poem focused on concrete details",
+      "title": "Fourth Floor",
+      "poem": "The rain beads on the pane\u2014\neach drop holds a small sky.\nA nurse passes, her shoes squeaking\nagainst linoleum that smells of bleach.\n\nThe IV drip marks time\nin liquid increments.\nOutside, gutters overflow.\nInside, a monitor's green line\nstutters like a bird's wing.\n\nThe window fogs where breath touches it.\nSomeone has written a date there\u2014\nnot today's date.\n\nMore rain.\nThe glass trembles.\nA cart wheels by with metal instruments\ncatching fluorescent light.\n\nThe drops race downward in no pattern,\nfinding their own routes.\nOne catches the reflection of the ceiling fixture,\ncarries it down\nand down.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000647",
+      "topic": "a choir practicing in an empty school",
+      "form": "short lyric poem",
+      "title": "Auditorium, 4 p.m.",
+      "poem": "The fluorescent hum competes with their voices\u2014\ntwenty throats shaping vowels that bounce\noff the shellacked floor, the cinderblock walls.\nA radiator ticks. Someone's sneaker squeaks.\n\nThe director's baton catches the slant light\ncoming through the high windows, dust motes\nspinning in its wake like a tiny galaxy.\nThey hold a note on *lux*\u2014light\u2014\nand it cracks between two voices,\na fissure of imperfection that makes it real.\n\nThe empty bleachers watch from the darkness.\nNo one clapping yet. No one watching but us,\nthe ones singing, the one keeping time,\nthe custodian pausing in the hallway with his keys.\n\nThey release. The sound falls\nlike coins into a pocket.\nThe director nods. Again.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000617",
+      "topic": "a pharmacy receipt used as a bookmark",
+      "form": "short lyric poem",
+      "title": "Pressed Margin",
+      "poem": "The receipt curls at one edge,\nthermal paper gone brittle,\nits numbers already fading\nlike breath on winter glass.\n\nWhere the spine bends the pages,\nit holds them open to a passage\nabout a woman's long illness,\nher recovery mapped in days.\n\nThe pharmacy stamp bleeds violet:\n*Take as directed. Do not exceed.*\n\nBelow, items listed in their chemistry:\nAmoxicillin. Ibuprofen. Something\nfor sleep that cost more\nthan the book itself.\n\nA date from three months ago.\nThe prescription refilled twice since then,\nthe book still at that same page,\nwhere she stopped reading\nto get well.\n\nNow it marks nothing\nexcept the habit of return\u2014\nhow we slip the evidence\nof small healings between chapters,\nhow we carry proof\nthat we were sick\nand came back.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000961",
+      "topic": "a supermarket aisle during a blackout",
+      "form": "free verse with crisp line breaks",
+      "title": "Fluorescence Dies",
+      "poem": "The freezer hums its last note.\nDarkness swallows the cereal boxes whole\u2014\na thousand identical cardboard spines\nnow invisible, though I know\nthey're still there, still stacked,\ntheir promises of fiber and wholeness\nsealed in my memory like a photograph\nbefore the flash burns out.\n\nMy hand finds the cold rail.\nA woman's cart blocks the middle distance,\nabandoned mid-aisle. A jar of pasta sauce\ncatches what light remains\u2014\nthat faint phosphorescence from the exit sign,\nthree aisles away. The jar glows like a lantern\nsomeone forgot to carry home.\n\nThe store breathes differently now.\nNo hum. No artificial day.\nJust the shuffle of feet, the creak\nof shopping carts rolling backward into silence,\nand somewhere near the produce section,\nsomeone's child asking\n*why can't we see the apples anymore?*",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000240",
+      "topic": "the smell of oranges in winter",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "December Skin",
+      "poem": "My mother peels them at the kitchen sink,\nher thumbnail breaking through the dimpled rind,\nand winter air goes thick with volatile oil\u2014\nthat sharp bright bloom that fills the room like song.\nShe does this every year when daylight dies,\nher hands webbed with the sticky residue,\nher fingernails stained orange at the crescents.\nI watch her separate each segment clean,\nthe white pith clinging to the pale flesh underneath.\nOutside, the street trees stand like skeletons,\nthe neighbors' windows glow their electric blue,\nbut here the smell of citrus holds us still\u2014\nmy brother stopped mid-argument to breathe,\neven the dog lifts his head from the floor.\nShe doesn't know why she keeps buying them,\ndoesn't know why we gather when she does,\njust knows that winter needs this small rebellion,\nthis sweetness that insists the sun existed once,\nwill come again. She slices one in half.\nThe juice runs down her wrist like light.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_001125",
+      "topic": "a meteor shower over a prison yard",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "Yard Time",
+      "poem": "The guards turned off the spotlights\nwhen someone called it in\u2014\na thousand stones falling through November,\nand the men just stood there watching,\ntheir pale faces tilted up like flowers\nthat never see the sun.\n\nOne guy whispered *wish*,\nbut mostly they were quiet,\nthe way you get when something breaks\nthe rules so completely\nthat even the fence seems uncertain.\n\nA meteor burned green above the cafeteria,\nanother white as bone\nstreaking past the watchtower.\nFor three minutes, maybe four,\nnobody counted time,\nnobody calculated years.\n\nThe oldest con said *I forgot*,\nnot finishing the sentence,\nbut they all knew\u2014\nforgot what it felt like\nto want something that wasn't\nalready locked behind glass.\n\nWhen the shower thinned to nothing\nand the lights came back on,\nthey shuffled toward the intake building,\ndragging their shadows,\ncarrying that small theft of sky\nin their chests like contraband.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000143",
+      "topic": "a satellite burning up over the ocean",
+      "form": "meditative poem with a turn near the end",
+      "title": "Reentry",
+      "poem": "The satellite tumbles through layers of thinning air,\nits solar panels catching light like shattered glass,\na thing we built to whisper back to us\nnow falling silent, burning bright.\n\nBelow, the Atlantic takes no notice\u2014\nswells roll in their ancient rhythm,\neach wave a small erasure,\neach whitecap indifferent to the sky.\n\nThe metal screams. We do not hear it.\nIn the station, someone checks the calculations,\nwrites a note about debris trajectories,\ndrinks cold coffee from a chipped mug.\n\nBut here, at this height where the thermosphere thins,\nthe satellite's housings peel like skin,\nand for a moment\u2014brief, undocumented\u2014\nit understands the ocean's patient work:\n\nthat everything we send out returns transformed,\nthat falling is not failure but a kind of honesty,\nand the sea will take what we cannot keep,\nasking nothing, explaining nothing,\n\njust opening, again, to receive.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000272",
+      "topic": "a river under an abandoned bridge",
+      "form": "short lyric poem",
+      "title": "What the Pilings Know",
+      "poem": "The river slaps concrete legs,\nthose fat gray columns planted\nforty years ago when trucks still crossed.\nNow only graffiti reads the news\u2014\nspray-painted dates, a heart, initials\nalready fading to the color of old bruises.\n\nThe water runs brown with yesterday's rain,\ncarrying Styrofoam cups, a child's shoe,\nthings that got away from their owners.\nUnderneath, the current knows\nthe bridge's weight was nothing,\na nuisance it wore like a ring\ntoo tight on a swollen finger.\n\nRust bleeds down in orange tears\nwhere steel meets air meets time.\nThe pilings stand, patient as prisoners,\ntheir surfaces slick with algae,\ntheir shadows falling perfectly\non a river that needs no light\nto know where it's going.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000171",
+      "topic": "a garden after everyone has moved away",
+      "form": "imagist poem focused on concrete details",
+      "title": "Overgrown",
+      "poem": "The tomato stakes lean rust-side-out.\nBindweed wraps the fence in tight fists.\nA blue plastic watering can tips\nwhere it fell\u2014its spout catches rainwater,\na small cup for insects.\n\nThe brick path cracks open.\nMoss softens the edges.\nWhere petunias were planted in rows,\npurslane spreads its succulent fingers.\nOne pea plant climbs nothing.\n\nThe arbor stands empty.\nPaint peels in strips like old skin.\nA cardinal lands on the gate hinge,\nlooks once at the tangled beds,\nand flies toward the neighbor's yard.\n\nAt dusk, the garden breathes louder\u2014\ncrickets in the overgrown grass,\ntoads in the abandoned flower pots.\nThe earth is already forgetting\nwhat was asked of it here.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000602",
+      "topic": "a closed amusement park in rain",
+      "form": "short lyric poem",
+      "title": "Carousel in November",
+      "poem": "The horses' paint bleeds rust into puddles.\nA ticket booth collects rainwater\u2014\nsomeone's dropped coins glint beneath the surface,\nwishes nobody made.\n\nThe Ferris wheel's skeleton creaks,\nempty chairs swaying like hanged things\nthat learned to accept their fate.\nWater streams from a clown's frozen mouth.\n\nI walk the midway where popcorn kernels\nsoften to mush between the boards,\nwhere a stuffed bear leans against the ring toss,\nits button eyes catching the gray light,\nwatching nothing in particular.\n\nThe rain doesn't care that the music stopped.\nIt fills the bumper car arena\nuntil the vehicles bob like toys in a bathtub,\ntheir steering wheels pointing toward separate drownings.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000809",
+      "topic": "a pianist playing for a silent film",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What the Hands Remember",
+      "poem": "The pianist's fingers find middle C as the leader boards the train.\nThe pianist's fingers find the minor key as the woman clutches her letter.\nThe pianist's fingers find the tremolo as the train begins to move.\nThe pianist's fingers find the accelerando as the platform empties behind them.\nThe pianist's fingers find the dim chord as she turns from the window.\nThe pianist's fingers find the broken rhythm as his hand reaches the empty seat.\nThe pianist's fingers find the sustained note as the rails blur beneath them.\nThe pianist's fingers find the discord as her lips form words no one hears.\nThe pianist's fingers find the crescendo as the telegraph wires snap past.\nThe pianist's fingers find the silence as she closes her eyes.\nThe pianist's fingers find it again\u2014that single note, that ache\u2014\nthe way a hand knows its way through darkness,\nthe way bone memory plays what the screen refuses to say,\nthe way eighty-eight keys become the only voice in a room\nwhere thousands sit watching two people\ntorn apart by the interval between one frame and the next.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000105",
+      "topic": "a letter found inside a library book",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "Bookmark",
+      "poem": "Between pages 247 and 248,\na postcard in someone's crooked script:\n*Mom, the rain here tastes like copper.\nI'm staying through October.*\n\nNo date. No signature.\nJust the stub of a stamp,\na Portland postmark gone soft.\n\nI held it to the library lamp\u2014\nthe card stock thin as communion wafer,\na photo on the flip side:\ntwo people squinting into sun,\ntheir arms around nothing but air.\n\nThe book was due back three weeks ago.\nI checked it out anyway,\nkept the postcard between my ribs\nlike a secret I wasn't supposed to know:\nthat someone's daughter didn't come home,\nthat someone's hope got pressed flat\nin the spine of a stranger's book\nabout wildflowers.\n\nI never looked up who checked it out.\nSome letters aren't meant for solving.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001053",
+      "topic": "a moth trapped inside a lampshade",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "Domestic",
+      "poem": "The moth's wings beat against pleated silk,\na sound like fingernails on wet glass.\nYellow light pools around its body\u2014\nit does not know this brightness comes from fire.\n\nThree times it climbs the curved interior wall,\nantennae quivering at the heat rim,\nthen falls back to the cardboard base\nwhere a dead fly lies, wings folded like a book.\n\nThe lamp hums its electric frequency.\nOutside, the window holds a darker glow\u2014\nthe real moon, unreachable, diminished.\n\nThe moth circles one more time,\nits shadow magnified and dancing\nacross the living room wall,\na ghost of itself, vast and confused,\nbeating the only wing that matters:\nthe one it will never escape through.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000721",
+      "topic": "a comet seen from a nursing home window",
+      "form": "free verse with crisp line breaks",
+      "title": "Visitor",
+      "poem": "The comet arrives on a Tuesday\nwhen Mrs. Chen forgets to take her pills.\nA nurse points at the window\u2014\nthat smudge of light dragging itself\nacross the black, like someone\npulling a blanket through empty rooms.\n\nThe old woman's fingers grip the sill.\nShe hasn't moved in weeks,\nbut her breath fogs the glass,\nerasing and returning,\nerasing and returning.\n\n\"It won't come back,\" the nurse says,\nchecking her watch. \"Seventy-six years.\"\n\nMrs. Chen doesn't answer.\nShe is counting: the pills in the paper cup,\nthe years since her husband died,\nthe nights she looked at nothing.\nThe comet moves so slowly\nyou could time your life by it\u2014\na hair across the universe's shoulder,\nburning from the outside in,\nfinally, finally\ngoing somewhere.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_001137",
+      "topic": "a tailor's chalk mark on dark wool",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Measure",
+      "poem": "I drag this stub across your shoulder\u2014\nwhite against the nap, a ghost-line\nwhere the knife will go. You hold still.\nI've marked ten thousand men this way,\ndrawn the map of their becoming.\n\nThis chalk is bone-dry, leaves its dust\nlike snow on a dark field. One stroke\nand I've promised something: that the seam\nwill sit true, that fabric and flesh\nwill finally agree on a border.\n\nYou breathe. I see it\u2014the cloth rises,\nfalls. Tomorrow I'll cut here, exact,\nand these marks will vanish into thread.\nNo one will know I stood this close,\nthat my hand knew your shape before\nthe needle did, before the world saw\nwhat I'd already seen: the man\nyou might become, if the jacket holds.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

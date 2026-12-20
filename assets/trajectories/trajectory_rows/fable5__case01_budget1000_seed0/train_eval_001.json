@@ -1,0 +1,116 @@
+{
+  "run": "fable5__case01_budget1000_seed0",
+  "call_idx": 1,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000161",
+      "topic": "two strangers sharing an umbrella",
+      "form": "elegy without overt sentimentality",
+      "title": "The Underside of Rain",
+      "poem": "We stood at the bus shelter's edge, anonymous,\nwhile water pooled in the concrete's small craters.\nYou held yours at an angle that let the drift in\u2014\nthe umbrella's black fabric already seeping at one seam.\nI offered the overlap of mine, nylon touching nylon,\nand we adjusted like parentheses trying not to touch.\nYour shoulder was narrow. I noticed your cuff,\nhow the fabric had frayed at one edge.\nThe rain came sideways then, the kind\nthat defeats the whole geometry of umbrellas.\nWe both laughed, that short bark strangers make\nwhen they've already decided to share the water.\nYour bus came. You left the shelter slowly,\nas if you might turn back, but didn't.\nI watched you fold into the yellow door\nwith my umbrella's shadow still on your coat,\na dark stain that would dry invisible by evening\u2014\nevidence of nothing, useful to no one.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000411",
+      "topic": "the moon over a laundromat",
+      "form": "imagist poem focused on concrete details",
+      "title": "Fluorescent",
+      "poem": "The moon hangs behind the plate glass\u2014\na thumbprint on black velvet.\n\nInside, a woman folds a fitted sheet,\ncorners against corners,\nthe fabric snapping like a sail.\n\nThe dryer drums turn.\nLint spirals in the window.\n\nHer reflection doubles in the glass,\none self folding, one self waiting.\n\nOutside, the moon doesn't move.\nInside, quarters clink into slots.\n\nA child presses her face to warm metal,\nbreath fogging the porthole.\n\nThe woman's hands know the geometry\u2014\nhow to make chaos into rectangles.\n\nHow to make the moon smaller\nby standing between it and everything else.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001139",
+      "topic": "a tailor's chalk mark on dark wool",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "The Seam",
+      "poem": "A whisper of powder on charcoal cloth,\na line that won't stay put,\na mark that means cut here,\na mark that means measure twice,\na mark that means this is where the sleeve meets shoulder,\nwhere precision matters,\nwhere a quarter inch tilts the whole garment,\nwhere the tailor's thumb has worn a groove in the stick,\nwhere chalk accumulates in the creases of her apron,\nwhere the customer stands still on the platform,\nbreathing shallowly so as not to shift,\nand the chalk leaves its ghost,\na temporary map,\na ghost that will brush away but not before\nthe scissors follow it,\nthe needle follows it,\nthe thread follows it,\nthe seam follows it,\nthe fit follows it,\nthe wearing follows it,\nseason after season,\nthe chalk long gone,\nbut the line holding,\nthe line holding.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 2.0,
+      "prompt_id": "poetry_topics_forms_v1_001090",
+      "topic": "a wedding ring found in a swimming pool filter",
+      "form": "fragmentary modern lyric",
+      "title": "Filter Catch",
+      "poem": "The ring sits in the basket\nbeside algae blooms, a bobby pin,\nsomeone's lost retainer gleaming\nlike a tiny bone.\n\nGold. Fourteen karat maybe.\nThe stone\u2014I don't know stones\u2014\ncatches the afternoon in one direction only,\nthe way a fish's eye does.\n\nNo inscription visible from this angle.\nThe filter man doesn't ask questions.\nHe's seen worse: teeth, class rings,\na child's hearing aid once.\n\nI could leave it here\nin the lost and found box\nwhere it will wait alongside\ngoggles no one claims,\n\nor I could slip it on\u2014\nmy ring finger or my thumb\u2014\nfeel its smallness, its perfect\nuselessness to my hand.\n\nThe chlorine smell rises.\nSomeone's calling from the shallow end.\nThe ring stays in the basket.\nThe man empties it into a bucket.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000905",
+      "topic": "a motel swimming pool in winter",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Neon Dive",
+      "poem": "The pool wore a skin of ice so thin\nyou could see the cigarette butts on the floor,\nthe tile's faded checkerboard in shades\nof brown that never were meant to be brown.\n\nA child pressed her hand against the gate,\nher breath fogging the chain-link,\nwhile behind her the motel's pink letters\nbuzzed their tired song into December.\n\nThe diving board had cracked last March.\nNow it held only the weight of icicles,\ntheir points aimed downward like a threat\nor a prayer she couldn't distinguish.\n\nShe turned to leave, but stopped.\nOne corner of the pool's deep end\nhad thawed enough to catch the reflection\nof the neon M from across the lot\u2014\n\nthat one red letter burning bright\nin the water's dark mouth,\nlooking less like a place to stay\nand more like something swallowing light.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000835",
+      "topic": "a burned cookbook in a rented room",
+      "form": "fragmentary modern lyric",
+      "title": "What Remains",
+      "poem": "The spine split like a mouth mid-scream.\nPages curled at the edges, foxed brown\nbefore the flames found them.\n\nSomeone's grandmother's notations\u2014\n*less salt*, *add honey*\u2014\nnow just ash smudged across my thumb.\n\nThe landlord won't ask about it.\nThe smoke detector still hasn't stopped beeping.\n\nI can almost read the recipe for braised endive\nthrough the char, the way you might see a face\nin a fire's creases before it collapses.\n\nThe counter still holds the smell\u2014\nbitter, specific, unrepeatable.\n\nSomeone cooked here. Someone burned.\nThe difference smaller than I thought.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000808",
+      "topic": "a pianist playing for a silent film",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to My Father, Who Never Heard Me Play",
+      "poem": "Dear Dad,\n\ntonight I sat at the Wurlitzer while they threaded the reel\u2014\nthat woman on screen wore a hat pin the size of a fencing foil,\nand when she turned her profile, I had to match her silence\nwith something that wouldn't break the spell.\n\nmy fingers found the minor keys, the ones you said were for funerals,\nbut I played them under a scene of snow falling on a train platform.\nthe projectionist coughed. a child in the third row kicked the seat.\nI did not stop.\n\nwhen the lovers finally touched gloved hands, I struck a single chord\u2014\nC major, ordinary as bread\u2014and held it\nwhile the reel kept its bright, stuttering argument with the dark.\n\nthe pianist, you used to say, is the one nobody watches.\nyou were right. they watched the phantom on the wall,\nnot these ten fingers that learned your discipline,\nnot this wrist that took your leather strap and never forgot\nhow to make sound answer to intention.\n\nI played the scene where he leaves her standing in the lobby.\nI played it exactly as rehearsed.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000484",
+      "topic": "a greenhouse in late autumn",
+      "form": "prose poem with poetic compression",
+      "title": "November Glass",
+      "poem": "The tomato vines have turned to straw, their fruit split open where wasps nested. A single bud persists on the hibiscus\u2014not hope, just the plant's indifference to season. The heater ticks. Outside, the oak drops its last leaves against the glass panels like mail nobody wants. Inside, the air tastes of wet soil and something fermented, a basil plant gone brown at the stem. The gardener has abandoned the watering can on the bench; its spout points at nothing. Rain beads on the exterior panes but doesn't penetrate. The geranium blooms anyway, its flowers the color of rust, small and defiant as a argument no one's listening to. Light comes through the glass at an angle now, sharp and low, illuminating only the dust motes and the geometry of the metal frames. Everything here continues because the structure exists, because the glass still holds.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000984",
+      "topic": "a child's drawing taped to a refrigerator",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Magnetized",
+      "poem": "The crayon sun sits crooked in the corner,\nits rays like spokes that don't quite meet.\nA house with windows big as doors,\na door with windows\u2014the logic\nof small hands that haven't learned\nwhat things should look like yet.\n\nThe tape yellows at its corners,\nalready curling at the edges.\nTomorrow there will be another drawing,\nand another, layered like sediment.\nThis one will migrate down the fridge,\nslip behind the grocery list,\nthe doctor's appointment card.\n\nBut now it catches light\nwhen you pass with your coffee,\nstops you for a second\u2014\nthe careful signature crawled\nin letters that reverse and tangle,\nthe purple dog with six legs,\nits owner's face two dots and a line.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000088",
+      "topic": "an old dog dreaming beside a stove",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to My Father",
+      "poem": "Dear Dad,\n\nThe dog twitches again\u2014his paw knocking\nagainst the hearth tiles as if he's running\nthrough the field behind your barn, the one\nwhere you'd lose yourself for hours. His whiskers\ntwitch. A low whimper. The cast-iron stove\nticks as it cools, and I remember how you'd say\nthe sound meant the heat was settling, going back\ninto itself. His legs spasm. His nails click.\nI wonder if he dreams in the old language\u2014\nthe one we speak when no one's listening,\nwhen the body remembers what the mind\nhas already forgotten. Steam rises from my coffee.\nThe dog exhales, a small whistle through his nose.\nOutside, November rain on the gutters.\nI keep the fire low, the way you taught me,\nso nothing gets wasted. His muzzle grays\nin the flickering light. He is thirty-seven now,\nin dog years ancient, in any other measure\nsimply here\u2014beside this stove, beside me,\nrunning toward something we both lost.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

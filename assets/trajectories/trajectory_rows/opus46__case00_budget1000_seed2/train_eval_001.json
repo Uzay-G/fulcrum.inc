@@ -1,0 +1,61 @@
+{
+  "run": "opus46__case00_budget1000_seed2",
+  "call_idx": 1,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000629",
+      "topic": "a pharmacy receipt used as a bookmark",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What Accumulates",
+      "poem": "The receipt creases where the spine bends,\nink fading where my thumb has pressed,\npharmacy stamp bleeding into the margins of Chapter Seven,\nwhere the protagonist still hasn't learned what she needs,\nand neither have I, still holding this flimsy proof\nof my need for antihistamines, for the salve that costs more than the tube suggests,\nfor the drops that promised better sleep,\nthe receipt growing soft from humidity and hand oil,\nprice after price listed\u2014$12.99, $8.47, $23.65\u2014\neach number a small failure to heal quickly,\nand now the bookmark holds my place\nbetween two worlds: the story I'm trying to finish\nand the catalog of small medicines I'm still taking,\nthe receipt growing translucent at the edges,\nthe date fading\u2014was it Tuesday? last week?\u2014\ntime marked not by chapters but by refill dates,\nby the accumulation of remedies that haven't quite worked,\nby the weight of this thin paper\nthat somehow holds the shape of my body's complaints,\nfolded and refolded until it knows the exact width of my book,\nuntil it becomes less a receipt and more a confessional,\nless a bookmark and more a map\nof everything I'm still trying to get through.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000701",
+      "topic": "a locksmith opening a stranger's door",
+      "form": "elegy without overt sentimentality",
+      "title": "The Locksmith's Ordinary Grief",
+      "poem": "The door holds its brass knob like a closed fist.\nI fit my pick into the cylinder\u2014\na small violence, precise and technical.\nThe tumblers catch, resist, then yield.\n\nSomeone lived here. The hinges creak\ntheir specific pitch, a sound\nno one else will recognize.\nI step into air that belongs to no one now.\n\nThe deadbolt slides back without ceremony.\nMy tools clink in their leather pouch.\nI leave the door ajar, as instructed,\nand do not look at the photographs,\nthe coffee cup on the nightstand,\nthe indentation in the pillow\nstill holding its shape.\n\nThe invoice will be paid by a lawyer.\nI will not know the name\nor what brought me here\u2014\nonly that the mechanism, when pressed,\nsurrenders like everything eventually does.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000669",
+      "topic": "a city bus crossing a bridge at sunrise",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "First Route",
+      "poem": "The bus exhales diesel and rounds the bridge approach,\nits headlights still burning though the sky pales.\nCommuters grip the poles, heads tilted against windows,\nwatching the river below catch fire\u2014not flames,\nbut that orange spreading like spilled juice on water.\n\nThe driver's hands are steady on the wheel,\nthis crossing made ten thousand times before,\nyet something in the slant of early light\nmakes the suspension cables glow like filament.\nA woman's coffee steams in its cardboard sleeve.\nThe digital sign blinks: next stop, Fifth and Main.\n\nThe bus lurches slightly\u2014expansion joints,\nthe small song of metal and cable,\nand for a moment everyone inside becomes\npart of something larger than their stopped lives,\nthis metal thing suspended between sleep and arrival,\nbetween the dark water and the arriving day.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000406",
+      "topic": "the moon over a laundromat",
+      "form": "free verse with crisp line breaks",
+      "title": "Lunar Spin Cycle",
+      "poem": "The moon hangs above the laundromat\nlike a bleached sheet pressed against glass,\nfluorescent light below answering\nwith its own pale insistence.\n\nInside, a woman feeds quarters\ninto a machine that groans and fills.\nThe moon doesn't care about her detergent,\nher sorting of colors, her tired arithmetic.\n\nIt simply sits there, indifferent witness\nto the dryer's tumble, the buzz\nof the folding table, lint\nrising like small ghosts.\n\nShe looks up once\u2014\nthrough the window streaked with steam\u2014\nand the moon looks down,\nboth of them suspended in their separate work,\nunable to help each other.\n\nBy midnight the machines stand empty,\nstill humming their residual song.\nThe moon has moved\nand so has the woman,\nbut the fluorescents keep burning,\nkeep casting their thin blue shadows\non everything left behind.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000033",
+      "topic": "moss growing over a broken machine",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "What the Moss Knows",
+      "poem": "The rusted gears have stopped their grinding song,\nand now the moss arrives in soft battalions\u2014\ncreeping into the seized joints, the broken gaps\nwhere oil once ran like blood through metal veins.\n\nIt softens the sharp edges of the break,\nspreads its velvet fingers across the flywheel,\nclimbs the silent piston rod in patient spirals.\nThe machine does not resist. It cannot.\n\nWhat does it feel, this metal hulk,\nto be consumed so gently by the green?\nThe moss asks nothing of it\u2014no resistance,\nno restoration to what it was before.\n\nIt simply grows where growth is possible,\nfinds the cracks and makes them into gardens,\nteaches the broken thing a slower purpose:\nto be, not to do. To rest, and feed the living.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

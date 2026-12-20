@@ -1,0 +1,171 @@
+{
+  "run": "fable5__case00_budget1000_seed1",
+  "call_idx": 24,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_001043",
+      "topic": "a crane lifting glass above the city",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Crane Beareth Light",
+      "poem": "Lo, what iron colossus doth upraise\nThe pane of glass\u2014each sheet a consecrated wafer\u2014\nAbove the nave of streets where mortals graze?\nThe cable strains; the hook, that brazen chafer,\nDoth grip what shall become a thousand eyes\nTo drink the dawn, the dusk, the wheeling sky.\nI watched such labor once, in '84,\nWhen Thomas stood beside me, pointing up\nAt glass ascending toward the clouds' own door,\nAnd spoke of how his father's hands, grown sup-\nple only with the forge's ancient heat,\nHad learned to shape what light must needs pass through.\nNow that glazier lies beneath the street\u2014\nHis wedding band locked in my drawer, askew.\n\nYet still the crane descends its measured song,\nStill workers guide the panel into frame,\nAnd light\u2014O light!\u2014doth pour its blessing long\nThrough sheets of glass that bear no mortal name.\nThe building stands. The sun will find its way.\nWhat once we built for him, he builds in day.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000919",
+      "topic": "a telescope pointed at a cloudy sky",
+      "form": "prose poem with poetic compression",
+      "title": "The Brass Tube's Vigil",
+      "poem": "Through the lens ground at Zeiss in the year of my father's death, the clouds yield nothing but their own wet geometry\u2014cumulus, stratus, the grey cathedrals that mock the penitent. The telescope, mounted upon its wooden tripod with brass fittings gone green with verdigris, has waited three winters on the observatory's concrete pad, its eyepiece collecting dust motes that float like the souls of the unremembered. I place my eye where ten thousand eyes before me have pressed theirs, seeking Orion, seeking the Sisters, seeking proof that light travels and therefore something endures; instead the clouds swallow all\u2014no star, no planet, only the white fog of forgetting. This is prayer too, perhaps: to raise the instrument knowing the sky will be empty, to keep vigil before the impenetrable. My wife Margaret used to sketch the constellations in her ledger; she drew them from memory after the clouds came, filling the page with all she could recall before the stroke took even that. The telescope remains aimed at nothing, at everything, at the place where her hand trembled over Cassiopeia and would not stop. *I pointed it there and did not move it.* Now the brass cools in the damp air, and I return each evening as though the heavens might suddenly open, as though seeing nothing is itself a kind of sight, as though the clouds themselves\u2014those thick, blank, merciful clouds\u2014are the only face of God we deserve to meet.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001151",
+      "topic": "a piano lesson heard through an apartment wall",
+      "form": "elegy without overt sentimentality",
+      "title": "The Scales Through Plaster",
+      "poem": "Lo, through the wall of lath and mortar thin,\nThe ivory keys do speak their measured tongue\u2014\nC major's ladder, rung by careful rung,\nWhere some small hand, not yet twelve winters in,\nDoth press each note as Sister Catherine bade\nIn that dim studio where dust motes swam.\nMy Harold sat beside the metronome\u2014\nIts tick, its tick\u2014before the stroke that made\nHis right hand curl and useless. Forty years\nHe heard her practice scales on Tuesday eves,\nThe same five-finger exercises, grieved\nAnd perfected through his listening ears.\nNow some child labors at the selfsame keys\n(The landlord changed them not), and I am bound\nTo hear what he shall never hear\u2014that sound\nOf mastery approaching by degrees.\nHe kept the metronome. I would not sell\nThe yellowed score marked in her careful hand.\nThe child plays on, beyond my wall's command:\nI listen. This is how we say farewell.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000188",
+      "topic": "a phone booth in a desert town",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Telephone at Mercy, Arizona",
+      "poem": "Lo, what relic stands in that waste of red sand\u2014\nA glass and aluminum shrine, its panes dust-hazed,\nThe receiver hanging like a pilgrim's votive lamp,\nIts coiled cord a serpent twisted upon itself.\nThe dial face\u2014O antique oracle!\u2014speaks in numbers worn\nTo shadows by ten thousand fingers. Here, where the mesquite\nSplits concrete with its prophetic roots, where tumbleweeds\nDrift past like penitents, some soul hath knelt to speak\nInto that mouthpiece stained with lipstick, salt, and time.\n\nI see thee, Harold, on that August when the thermometer\nBroke at one hundred twenty, and thy daughter\u2014\nMargaret\u2014would not answer at the house in Tucson.\nThou didst feed the coins, thy wedding band clicking\nAgainst the metal slot. The phone sang its dial tone,\nThat pure, brief hymn before the silence answered.\nThree winters since she went. The map she sent that Christmas,\nThe one marking the road to her new husband's town,\nThou couldst not bear to look upon. I kept the map.\nI would not let it burn.\n\nNow that booth stands empty, though sometimes\nA desert wind moves through its hinges,\nAnd the receiver sways, as though a ghost\nStill holds it to an invisible ear,\nStill waiting for a voice to bless the dark.\nThe sacred and the salvage are one thing here.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001146",
+      "topic": "a piano lesson heard through an apartment wall",
+      "form": "imagist poem focused on concrete details",
+      "title": "Through the Partition Wall",
+      "poem": "Lo, through the lath and plaster-dust, the scales\nascend in C major\u2014eighth notes precise\nas beads upon a liturgist's cord strung tight.\nA child's small hands (I hear the bench creak, shift)\nstrike middle D again, again, again,\nuntil the ivory yields its lucent song.\nThe metronome\u2014that merciless machine\u2014\nclicks out its temporal psalm: one and two,\none and two, marking the cathedral space\nbetween each finger's fall. Now Hanon drills,\nthose finger-cycles worn as rosary beads\nby ten thousand pupils' palms before this hour.\n\nI picture Margaret there (my sister's girl,\nwhom I beheld but once, four winters past,\nbefore the stroke that locked my speech in ice)\u2014\nher dark hair braided back, her small jaw set\nin that austere concentration I remember\nin my own young face, bent to these same exercises\nin my mother's house, the same reliquary light\nslanting through tall windows on the keys.\n\nA false note strikes\u2014she stops. The silence falls\nthick as incense smoke. Then: resolution.\nThe passage runs again, correct this time,\nand in that minor triumph, brief and pure,\nI hear all that persists: the will, the practice,\nthe hand that reaches out to strike the flame.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000175",
+      "topic": "a garden after everyone has moved away",
+      "form": "fragmentary modern lyric",
+      "title": "The Garden at Mansfield Road After the Departure",
+      "poem": "Lo, what profusion haunts this broken ground!\nThe fence, once white, doth peel its paint away\nIn scrolls of ash\u2014as if some scribe did turn\nThe pages of a covenant unmade.\nThe roses Margaret planted (God rest her,\nThree winters gone) have choked the border-beds\nWith wild abundance: crimson, unreined, they sprawl\nAcross the path where Thomas wheeled his chair\nThose final months, when speech became a relic\nHe kept sealed in his breast. The garden knows\u2014\nHow should it not?\u2014each footfall, every sigh.\nThe stones remember. Moss creeps up the walk\nWhere he would pause and point at some small thing:\nA beetle, say, or how the light did break\nThrough hemlock boughs. He'd draw the moment close\nAs men draw breath before the plunge. And now\nThe property awaits its next dominion;\nthe hydrangeas blue as his lost eyes\nstand sentinel. The birdbath holds its vigil.\n\nI kept the map he sketched upon the back\nOf last year's seed-catalogue. I would not let it burn.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000062",
+      "topic": "a lighthouse during a power outage",
+      "form": "short lyric poem",
+      "title": "The Lighthouse at Meridian Falls, 1987",
+      "poem": "Lo, where the tower stands bereft of light,\nThat sentinel of brass and rust doth groan\u2014\nThe Fresnel lens, that jewel of ordered night,\nNow dark as sepulchres of stone.\nWhat pilot's eye shall find the channel clear?\nWhat mariner, in tempest-tossed despair,\nShall mark the beam that David kept for year\nUpon year, till the aneurysm took him there?\n\nThe diesel engines silent in their vault;\nThe copper wiring frosted, silver-bright;\nAnd Margaret, with trembling hand, doth halt\nUpon the spiral stair, her candle slight\nA piteous flame against the vaulted dark\u2014\nShe knew these stairs as one knows prayer,\nEach turn a bead, each landing left its mark:\nHere where he wound the great lamp with such care.\n\nNow from the blackened gallery she peers\nToward shoals that wait, invisible, below.\nThe foghorn's silence\u2014after forty years\u2014\nSpeaks louder than the warning's wail could show.\nShe holds the switcher in her weathered palm,\nFlips it again, again, as if to wake\nSome god who slumbers past the reach of psalm.\nI kept the map. I would not let it break.\n\nThe beam returns\u2014a benediction, whole\u2014\nAnd David's hands, though dust now, rest her soul.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000435",
+      "topic": "a field where a house used to stand",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Foundation Stone",
+      "poem": "Lo! where the house did stand in eighteen years ago,\nThe field now runs to timothy and rust-bright milkweed tall,\nAnd Herbert walks the broken line of what the cellar's show\u2014\nFour concrete teeth that bite the loam, a sill of rotted wall.\n\nThe lilac that his Margaret planted by the door\nNow towers above the timothy, its purple blooms gone wild;\nHe touches it the way a penitent might touch a relic of the poor,\nAnd sees her kneeling in the garden as she was when they were child.\n\nThe copper wiring lies half-buried where the kitchen used to be,\nGreen-verdigris\u00e8d and kinged with dock-root, sanctifying dross;\nHe finds the ceramic doorknob, white, and holds it reverently\u2014\nThe final grail of thirty years, and all the gain and loss.\n\nThe barn wood's gone to sawdust, and the septic tank's now moss;\nThe insurance paid. The bank's received its tithe of ash and nail.\nYet here the field remembers. Here the weight doth not diminish cross\u2014\n*I kept the knob. I would not let the emptiness prevail.*\n\nHe stands where the front door opened onto morning and the road,\nHis hand still warm upon the glass and bone of vanished threshold stone,\nAnd knows that all our houses are but monuments we've sowed\nIn borrowed earth\u2014and yet we build them, build them, still. Not alone.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000845",
+      "topic": "a fox crossing a soccer field at dawn",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Fox at Whitmore Field, October 1987",
+      "poem": "Lo, in that hour when Phoebus' chariot rose\nabove the consecrated turf of play,\nthere came a pilgrim through the dewy rows\u2014\na fox, whose russet coat did catch the ray\nof dawn's own altar-light. Through goalposts tall\nas temple columns, swift the creature passed,\nher breath a votive mist upon the pall\nof grass, her shadow fleeting, unsurpassed.\n\nYoung Marcus, he who'd worn that field each morn\nto run his miles before the day's vast weight,\nstood frozen at the bleacher-rail, forlorn,\nand watched that sacred trespass through the gate.\nThe fox paused once\u2014her amber eye did burn\nwith knowledge of a world not mapped by men\u2014\nthen eastward turned, would not again return,\nwhile Marcus held the image deep within.\n\nNow Marcus lies beneath the cold November,\nthese thirty years and more past that dawn-hour.\nHis widow keeps his watch, his shoes, one ember\nof that October morning's sovereign power.\nAnd still the field grows wild where foxes roam\u2014\nno goal, no line, no name. The grass recalls\nthat crossing, how a thing untamed came home\nthrough human temples, blessed its broken walls.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_001026",
+      "topic": "a campfire ring filled with rainwater",
+      "form": "imagist poem focused on concrete details",
+      "title": "The Cistern at Dusk",
+      "poem": "Lo! where the pilgrim's fire once drew its breath,\nA ring of blackened stone doth hold the rain\u2014\nEach droplet caught as in a votive cup,\nThe ash-grey sediment like sacred dust\nSuspended in that shallow, bitter lens.\nO thou small tabernacle of the cold!\nThe charred wood's reliquaries line thy edge,\nEach splinter memoried with smoke and song.\n\nThere Margaret knelt\u2014it was the winter's end\u2014\nAnd watched the embers settle into crust;\nher wedding band hung loose upon her hand\nthose final months before the silence came.\nShe traced the stone's rough lip, the mineral rim,\nand thought how fire and water both unmake,\nhow what we kindle falls to ash and void,\nhow what we gather drains or turns to ice.\n\nNow rain fills what her touch once warmed to glow.\nThe sky's own tears make mirror of the pyre.\nI kept the ring. I would not let it burn.\n\nYet see\u2014the heavens have reclaimed that ground,\ntransforming ash to reflection, stone to well;\nwhat held the feast of flame now holds the sky,\nand in that dark and trembling water-face\nsome grace persists: that all we kindle dies,\nand dying, teaches us to drink of loss.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000180",
+      "topic": "a garden after everyone has moved away",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Garden at Ashford Crossing After the Hendersons Left",
+      "poem": "Lo, what hath wrought this wilderness of want!\nThe tomato cages lie in crossed despair,\nTheir galvanized limbs rusted where they bent\nAbove the soil that Margaret kept with care\u2014\nFourteen summers she knelt there in the heat,\nHer trowel turning compost into bread,\nAnd spoke to every seedling, stem, and beet\nAs though they were her children, live or dead.\n\nNow creeping Charlie strangles the brick walk.\nThe drip lines coil like serpents in the weeds.\nAgainst the shed, a folding chair of talk\u2014\nWhere Harold sat to watch her tend the seeds\u2014\nGrows soft with rain, its aluminum frame\nCorroded into lace. The hose hangs slack.\nA garden without witness bears no name;\nThe earth forgets that she is ever back.\n\nThree winters since the moving truck withdrew.\nThe peonies return, indifferent, wild.\nShe kept the photographs. I kept this view\u2014\nHow grace persists where all has been despoiled.\nThey build their new life far from this sweet acre,\nYet here the perennials rise each spring,\nAs if the dead still labored as their maker\u2014\nunbidden, faithful, tender\u2014offering.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000445",
+      "topic": "the last peach at a roadside stand",
+      "form": "fragmentary modern lyric",
+      "title": "The Last Peach at Wickham's Stand",
+      "poem": "Lo, upon the weathered board of pine\u2014\nstained with the rust of summers numberless\u2014\nthere resteth one sole fruit, its skin aflush\nwith gold and crimson as a votive flame.\nThe wooden crate, its slats all split and warped,\ndoth cradle it as priests the sacred Host;\nand round about lie scattered, bruised, the shells\nof brethren fallen\u2014split and turned to wine-dark pulp.\n\nO thou small orb of summer's last bequest!\nWhat hands didst pluck thee from the ancient tree\nthat stood in Wickham's orchard forty years,\nere Margaret, whose fingers knew its bark,\nlay down one March and did not rise again?\nHer husband kept the peach stand seven winters hence,\narranging fruit each dawn as pilgrims light their tapers.\nHe touched this peach this morning, drew his thumb\nalong its warmth, and wept.\n\n     Now he is dust.\n\nThe peach remains, unwanted on the board,\nwhile traffic roars like Leviathan beyond the hedge\u2014\nand still it glows, improbable, serene,\na reliquary holding all the light\nthat ever blessed the orchard where she walked.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000625",
+      "topic": "a pharmacy receipt used as a bookmark",
+      "form": "fragmentary modern lyric",
+      "title": "The Pharmacy Receipt as Reliquary",
+      "poem": "Lo, what thin votive doth the pilgrim press\nBetween the pages of his Book of Hours\u2014\nThat scroll of itemized afflictions: two\nBottles of sertraline, one tube of balm\nFor Margaret's inflamed and weeping joints,\nThe date\u2014November, when the first snow fell\nUpon her shoulders as she turned from me\u2014\nStamped in that purple liturgy of proof.\nEach line-item a station of the cross:\nCopay, refill, the cashier's benediction.\nNow he is dust, and she three winters gone,\nYet still the receipt marks the passage where\nHer margin notes in pencil catch the light\u2014\n\"Read this part aloud\"\u2014his trembling hand\nObeying even now, the words made flesh\nBy that thin paper pressed as thick as faith\nAgainst the binding. See how light transpires\nThrough its translucent fibers, how the ink\nFades to a ghost-script, hardly legible,\nAnd yet sufficient: proof that once they were,\nThat once his voice read mercy into air,\nThat once she listened. They do not return.\nThe receipt remains. He reads. He reads. He reads.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_001051",
+      "topic": "a moth trapped inside a lampshade",
+      "form": "free verse with crisp line breaks",
+      "title": "The Prisoner of Light",
+      "poem": "Lo, what pale captive beateth at the latticed shrine!\nA moth\u2014grey-winged, dust-mantled\u2014doth entreat\nThe pleated vessel of that burning throne,\nWhere incandescent filament doth glow\nAs doth the Blessed Sacrament in its monstrance,\nAnd he, poor supplicant, doth circle ever,\nHis antennae quivering as prayer-beads tremble.\n\nThe lampshade, pleated linen, fabric-bound,\nHoldeth him in its tabernacle still\u2014\nThose creases vertical as organ pipes\nThrough which no anthem floweth, only heat.\nHis wings, translucent as the veil before\nThe holy of holies, beat and beat and beat\nAgainst the paper wall that will not break.\n\nO what cruel altar is this golden bowl!\nWhat Moses\u2014what Agnes, dust-worn, faithful\u2014\nDid tend this lamp through forty winter nights,\nAnd set it burning by the sickbed's rail\nWhere Thomas lay and would not turn his face?\nThe bulb, still warm with seventeen years' devotion,\nStill casteth forth its consecrated flame.\n\nNow he is dust.\nThe moth remaineth, and the lamp burns on.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000126",
+      "topic": "a farmer listening to distant thunder",
+      "form": "imagist poem focused on concrete details",
+      "title": "The Farmer Hearkens to the Storm's Approach",
+      "poem": "Lo, where the man doth stand upon the fallow field,\nHis palms turned upward to the copper-darkening air,\nThe thunder rolls\u2014that ancient drum, that bronze bell tolled\nIn heaven's nave\u2014and strikes upon his weathered ear.\nThe wheat-chaff clings yet to his woolen sleeves; his boots\nAre caked with April's rust-red loam. He doth not move.\nThe sound comes forth from leagues beyond the ridgeline, where\nThe clouds do gather thick as incense in a shrine.\nEach crack and groan of that celestial artillery\nSpeaks unto him in tongues he learned when he was young\u2014\nWhen his wife, Katherine, had watched the very sky\nAnd said, \"It comes. We shall have water for the spring.\"\nThat was five summers ere the drought took root in her.\nNow thunder speaks, and all the dust he has not ploughed\nBegins to rise and scatter like the ash of votive flames.\nHis hands, which built three barns, which mended countless walls,\nDo tremble at the sound. Not fear\u2014but recognition.\nThe lightning writes upon the distant firmament\nIts crooked scripture: *See*, it says, *See what shall come.*\nAnd he\u2014mere earthly shepherd of these stony acres\u2014\nStands rooted as a post, and harkens to his God.\nThe storm shall pass or break upon this sheltering ridge.\nHis fields shall drink or wither. Yet he stands, and hears.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "run": "fable5__case04_budget1000_seed0",
+  "call_idx": 1,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000161",
+      "topic": "two strangers sharing an umbrella",
+      "form": "elegy without overt sentimentality",
+      "title": "Shared Shelter",
+      "poem": "The umbrella's arc holds rain like a held breath.\nYour shoulder angles away from mine\u2014\nnot unkindly, just the geometry of strangers\nnavigating the same narrow awning.\n\nWater beads on the nylon. A car passes,\nspraying the curb where we stood seconds before.\nYou shift the handle slightly leftward.\nI notice this small calculation.\n\nNeither of us speaks. The rain has a rhythm\nlike static on a forgotten radio.\nYour coat is damp at the seam.\nMy shoes are already soaked through.\n\nWhen the downpour softens to drizzle,\nyou fold the umbrella without ceremony.\nI watch you walk into the thinning weather,\numbrella tucked under your arm like something borrowed\nthat will never be returned.\n\nThe street steams. A single drop rolls\nfrom my temple. Already I am forgetting\nthe exact shape of your profile,\nthe weight of the umbrella between us.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000411",
+      "topic": "the moon over a laundromat",
+      "form": "imagist poem focused on concrete details",
+      "title": "11 P.M. at Spin City",
+      "poem": "The moon sits behind the plate-glass window,\npale as the lint on the dryer screens.\n\nInside, a woman folds fitted sheets\u2014\nthat geometry she'll never master.\n\nHer shadow moves across the fluorescent tiles,\nsame size as the moon's shadow on the parking lot.\n\nA quarter rolls under Machine 7.\nShe doesn't bend to retrieve it.\n\nThe moon doesn't move either,\njust watches the fabric soften,\nwatches the spin cycle flatten everything\ninto something almost manageable.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001139",
+      "topic": "a tailor's chalk mark on dark wool",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What the Chalk Leaves Behind",
+      "poem": "A white scratch on charcoal serge,\na line that will not stay.\nThe tailor's thumb smudges it wider,\nchalk dust rising like breath in cold air.\nShe marks the seam that pulls,\nthe sleeve that hangs too long,\nthe shoulder that needs taking in,\neach line a small correction,\neach line a small surrender.\nThe fabric remembers nothing.\nBy tomorrow the marks will ghost away,\nrubbed into the weave or brushed to nothing,\nbut now they map every imperfection\u2014\nthis bunching at the armpit,\nthis gape at the collar,\nthis place where the body and cloth refuse to agree.\nShe draws the chalk across the wool again,\npressing harder, as if insistence could make it stick,\nas if one more mark could finally make it fit,\nas if the cloth would listen,\nas if anything ever does.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001090",
+      "topic": "a wedding ring found in a swimming pool filter",
+      "form": "fragmentary modern lyric",
+      "title": "Filter",
+      "poem": "The chlorine taste stays in your mouth\nfor hours. Also: the ring, gold gone\ngreenish, caught between\nthe pleated cartridge and something\nthat might have been skin.\n\nNobody claims it.\n\nIn the pump room, under humming\nfluorescents, you hold it\nto the light\u2014a thin band, inside surface\nworn smooth as river stone.\nSomeone's initials maybe, or just\nthe wear of years.\n\nYou could leave it.\n\nInstead you dry it on your shirt,\nslip it in the lost-and-found box\nnext to three goggles, a waterlogged\nchild's shoe, fourteen cents.\n\nOutside, the pool still blue,\nstill turning.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000905",
+      "topic": "a motel swimming pool in winter",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Drained Pool at the Mariposa",
+      "poem": "The pump quit in November.\nBrown leaves collected in the deep end,\nmatted down like a nest\nno bird would want.\n\nThe filter house door swung open\u2014\nsomeone had kicked it in\u2014\nand the chemical smell had long since gone flat,\nreplaced by algae and rust.\n\nA couple checked in on a Wednesday.\nThe man walked the perimeter with his coffee,\nstopped at the chain-link fence,\nlooked at the cracked concrete, the leaves,\nthe thermometer bolted to the diving board\nspinning toward zero.\n\nHis wife never asked about it.\nThey stayed three nights anyway,\nthe ice machine outside their room\ngrinding its constant complaint.\n\nOn their last morning, frost\nsealed the empty basin shut\u2014\nwhite and smooth as bone china,\nand twice as cold.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000835",
+      "topic": "a burned cookbook in a rented room",
+      "form": "fragmentary modern lyric",
+      "title": "Tenant's Evidence",
+      "poem": "The spine cracked like a knuckle.\nPages curled into fists.\nButter stains bloomed darker\u2014\ncoffee rings became scorch marks.\n\nSomeone's grandmother's handwriting\nin the margins: *more salt*.\nSomeone's apartment. Not mine.\n\nThe landlord's daughter left it.\nOr forgot it. The oven\nhad its own opinions.\n\nNow the kitchen smells\nlike a library after rain.\nRecipes for coq au vin,\nfor bread that rises overnight\u2014\ninstructions for a life\nI'll hand back when I move.\n\nThe burnt parts taste like copper.\nLike staying too long anywhere.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_000808",
+      "topic": "a pianist playing for a silent film",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the Projectionist",
+      "poem": "Dear absence in the booth above,\nyou thread the reel while I keep time\nwith these ivory teeth, this wooden spine.\nThe film clicks through its loops\u2014\na woman's mouth opens without sound,\na man's fist connects with another's jaw\nin perfect silence. My fingers find\nthe tremolo, the stride bass heavy\nas a coffin being lowered.\nYou cannot see my hands from there,\nonly hear the mechanical pulse\nbeneath the flicker. The audience sits\nwith their throats closed. I am the one\nwho must make her tears fall faster,\nwho must make his rage believable\nthrough the sustain pedal's blur.\nWhen the reel burns out\u2014and someday it will\u2014\nyou'll splice the next one in. I'll keep playing.\nThe piano does not know you are gone.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000484",
+      "topic": "a greenhouse in late autumn",
+      "form": "prose poem with poetic compression",
+      "title": "November Glass",
+      "poem": "The greenhouse holds its breath against the stripped maples outside. Tomato vines hang in copper tangles, their leaves spotted with late blight\u2014thin brown islands spreading across green. A single fruit, still hard and pale, refuses to ripen on the north-facing wall. The air tastes of soil and something faintly rotten, the smell of cilantro bolting in the corner where no one harvested it in time. Condensation beads the glass each morning, runs down in rivulets that collect at the aluminum frames, pooling where the floor slopes. Three of the heating panels flicker inconsistently. A spider web catches the angled light\u2014geometric, purposeful, connecting nothing to nothing. The gardener comes less often now, stands in the doorway without entering, watching what remains: the basil gone woody, the lettuce bolted to bitter flowers, the soil in the raised beds cracked and gray.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000984",
+      "topic": "a child's drawing taped to a refrigerator",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Magnetized",
+      "poem": "The refrigerator hums its constant note\nwhile a corner of construction paper curls\u2014\nblue crayon sky bleeding into green,\na house with windows like surprised mouths.\n\nThe magnet's steel disc holds it there,\none edge already loose, flexing slightly\nwhen the compressor kicks in below.\nA sun drawn twice, one crossed out.\n\nI recognize the mailbox, lopsided,\nthe careful attempt at a door.\nThe figure in the yard has five fingers\nsplayed on one hand, none on the other.\n\nBehind the glass, cold light\ncatches the wax-thick strokes,\nand I see how the grass line wavers\u2014\na hand not yet sure of its wanting.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000088",
+      "topic": "an old dog dreaming beside a stove",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the One Who Named Her",
+      "poem": "Dear absent master, I write of your dog\ndrowsing by the cast-iron stove, her graying muzzle\nresting on crossed paws. The kitchen tiles are cold\nwhere they touch her. Heat rises in waves, trembles\nthe air above the burner you left on low.\n\nIn sleep her paws twitch. Her dream-run carries her\npast the fence-line where the Johnsons' spaniel barks,\npast the creek bed where she once retrieved a tennis ball\ngone gray with age and chewing. She runs\nthe property lines of a younger body.\n\nI am telling you because you should know\nhow she snores now, a rattling in her chest,\nhow her back legs don't always answer\nwhen morning comes. How the vet's words sit\nin my mouth like something swallowed whole.\n\nThe stove ticks. She doesn't wake.\nHer dreams are the only place\nshe still moves without calculation,\nwithout the arithmetic of creaking joints.\n\nI don't expect you home by dark.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "run": "haiku45__case01_budget1000_seed2",
+  "call_idx": 6,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000088",
+      "topic": "an old dog dreaming beside a stove",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the One Who Named Him",
+      "poem": "Dear absent keeper of his early days\u2014\nI write to tell you he has stopped\nchasing the phantom rabbits through your garden.\nNow he lies pressed against the cast iron,\nhis muzzle sinking into the warmth that rises\nlike bread dough from the grate below.\nHis paws twitch\u2014not running but paddling,\nthe way a dog swims through air\nwhen the body remembers what the mind forgets.\nHis whiskers catch the amber light.\nA thread of saliva connects his lip to the worn rug.\nThe stove ticks as it cools, and he sighs,\na sound like wind leaving the bellows.\nI have learned his dreams smell of copper and sage,\nthe herbs you hung above this very stove\nforty winters ago, when you were here\nand he was merely a muscle, a hunger, a heartbeat.\nNow he is mostly memory and warmth,\nand I am left holding his leash\nthough he goes nowhere but deeper into sleep,\nhis gray muzzle twitching against the iron\nas if speaking your name in a language\nthat only the fire understands.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000008",
+      "topic": "a train station after midnight",
+      "form": "meditative poem with a turn near the end",
+      "title": "The 2:47 Platform",
+      "poem": "The fluorescent panels hum their sterile song,\ncasting everything in the color of old teeth.\nA woman's wheeled suitcase ticks against tile\u2014\neach revolution a metronome counting\nwhat she's already left behind.\n\nThe schedule board clicks and stutters,\nletters falling like moths pinned to cork.\nNobody reads it anymore. The trains\ncome when they come, or don't.\n\nI watch a man's shadow stretch and contract\nas he paces the yellow safety line,\na dark pendulum that refuses to settle.\nHis phone's reflection pools in the linoleum,\na small, bright ocean nobody drinks from.\n\nThe smell: diesel and wet concrete and something\nlike the inside of a wallet left in rain.\n\nThen\u2014a child's cry from the bathroom corridor,\nmuffled, genuine, alive with need.\nAnd I understand that nothing here is empty.\nEvery scorched chair holds the shape of someone's\nparticular exhaustion, someone's particular hope\u2014\nthe same thing, really, at this hour,\nin this waiting that has finally stopped\npretending it was ever about arrival.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 2.0,
+      "prompt_id": "poetry_topics_forms_v1_000699",
+      "topic": "a locksmith opening a stranger's door",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The Soft Click",
+      "poem": "The locksmith kneels, his leather apron creasing\nat the thigh. His pick\u2014a silver filament\u2014\nfinds the shear line where two worlds divide.\nThe lock's interior: a miniature canyon\nof pins and springs he reads like braille.\n\nShe watches from the hallway, key in purse,\nevicted three hours ago. Her breath\nfogs the brass escutcheon. He doesn't ask\nwhat she left inside\u2014the half-full coffee,\nthe cat's dish, the unmade bed.\n\nHis wrist rotates one degree. Two.\nThe cylinder yields without drama,\nthe way ice cracks inward, silently,\nthen all at once the door swings open\nto her own furniture, suddenly foreign.\n\nHe pockets his tools. She palms two twenties\ninto his calloused hand. He's already forgotten\nthe color of her eyes, the tremor in her voice\u2014\nthese doors, these rooms, this passage between\nlocked and unlocked, are all the same to him.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001055",
+      "topic": "a moth trapped inside a lampshade",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Geometry of Want",
+      "poem": "The lamp clicks on. A brown wing catches\nthe brass lip\u2014powder flakes like rust.\nShe spirals up the pleated prison,\nfinding no seam in the cream fabric,\nonly the hot breath of the bulb below,\na sun that smells of scorched air\nand something like burnt sugar.\n\nHer antennae brush the ridged crown\nwhere light leaks white and merciless.\nShe throws herself against the slant\nagain, again\u2014the same trajectory,\nas if repetition might crack\nthe mathematics of her cage.\n\nOutside, the August dark blooms fat with moths.\nThey navigate by starlight bent\nthrough atmosphere. But this light\u2014\nthis false star burning steady\u2014\npromises nothing but its own brightness,\na lie her body cannot refuse.\n\nBy morning, one wing will be translucent,\nworn thin as onionskin where she has rubbed\nthe same three inches of cloth\ninto gossamer. The lamp will cool.\nShe will rest, finally, on the metal base,\nher compound eyes reflecting nothing\nbut the small, dark shape of herself.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000957",
+      "topic": "a piano left in an abandoned house",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Piano Tuner's Daughter Speaks",
+      "poem": "I ran my finger down the fallboard and it wrote its name in dust\u2014\nSteinway, 1947, the year my mother left it here\nlike a child she couldn't feed. The bench still holds\nthe indentations of her weight, two crescents worn\ninto horsehair where she'd sit and play Chopin\nuntil her fingers bled small moons onto the ivory.\n\nNow the keys are yellowed as a smoker's teeth,\nsome stuck mid-swallow, others loose as baby molars.\nThe strings inside have rusted into spiderwebs\u2014\nactual spiders have moved in, built their geometries\nacross the copper coils where her fury used to live.\n\nI could restore it. I have the tools my father left,\nthe wooden wedges, the felt hammers, the tuning fork\nthat still rings true if you strike it hard enough.\nBut something in me refuses.\n\nLet it stay this way\u2014\na beautiful thing becoming bone,\nits song still trapped inside like air in amber.\nShe doesn't deserve the mercy of repair.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

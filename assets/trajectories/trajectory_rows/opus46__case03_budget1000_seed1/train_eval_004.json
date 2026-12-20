@@ -1,0 +1,116 @@
+{
+  "run": "opus46__case03_budget1000_seed1",
+  "call_idx": 4,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000111",
+      "topic": "rain on a hospital window",
+      "form": "imagist poem focused on concrete details",
+      "title": "Meridian",
+      "poem": "The rain taps glass like fingernails\non a locked door. Sodium light\nbleeds through each drop\u2014\na thousand tiny lenses\nfracturing the parking lot below\ninto a geometry of abandonment.\n\nA nurse's reflection ghosts\nacross the wet pane,\nthen dissolves. The drops\ngather, merge, trace\nrivulets downward like\nthe paths of insects\nwith nowhere to go.\n\nThe window sweats.\nCondensation blooms\nat the frame's edge,\na slow rot of moisture\nagainst the sealed world.\n\nOutside, the rain\nkeeps its blind percussion,\nindifferent to the monitored\nhearts beating behind this barrier,\nthis thin membrane between\nthe body's small rebellions\nand the sky's vast,\nuninterrupted weeping.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000647",
+      "topic": "a choir practicing in an empty school",
+      "form": "short lyric poem",
+      "title": "Acoustic",
+      "poem": "The soprano section hums a chord\nthat hangs like cigarette smoke\nin the cafeteria's fluorescent tomb.\nMr. Chen's baton taps the music stand\u2014\na woodpecker's morse code\nfor *again, again*\u2014while their voices\nclimb the cinderblock walls,\nslip through the wire mesh\nof the trophy case, find no exit.\n\nA single desk chair rolls\nacross linoleum. Someone's phone\nbuzzes in a gym bag. The altos\nmiss their entrance. Their mouths open\nto the shape of vowels only\nthe building understands.\n\nWhen they nail the final held note,\nit doesn't scatter. It settles\non the lunch tables like dust\non a sandwich no one ate,\nlike proof they were ever here at all.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000617",
+      "topic": "a pharmacy receipt used as a bookmark",
+      "form": "short lyric poem",
+      "title": "Paper Trail",
+      "poem": "The receipt curls at its edges like a dried leaf,\nstill bearing the ghost of my mother's handwriting\u2014\n*take with food*\u2014in ballpoint blue.\nBetween pages 47 and 48, it marks the place\nwhere the heroine discovers the letter,\nwhere time stops. But here, time kept moving:\nthe date stamped in thermal ink already fading,\nnumbers bleeding into numbers like watercolor.\n\nI never finished that book.\nInstead I read the itemized truth\u2014\nthe antacid, the cream for what wouldn't heal,\nthe quantity of days the prescription covered.\nEach line a small price paid\nto keep turning pages.\n\nNow it surfaces in whatever I'm reading now,\nthis ancient bookmark, this receipt,\nthis proof that I bought time once\nand carried it between stories,\nneither place quite real,\nboth places necessary as breath.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000961",
+      "topic": "a supermarket aisle during a blackout",
+      "form": "free verse with crisp line breaks",
+      "title": "Fluorescence Fails",
+      "poem": "The freezer hums its last breath.\nMilk cartons sweat like nervous executives.\nSomeone's phone becomes a torch\u2014\nthat blue ghost-light catching cereal boxes\nmid-fall, their mascots grinning\nthrough the dark like they know something.\n\nA woman's hand reaches past mine\nfor the mayonnaise. We don't apologize.\nThe aisle narrows without its white cathedral glow,\nbecomes a canyon where everyone moves\nlike we've all agreed to stop being polite.\n\nA jar of olives rolls toward the back,\ngathering speed, purpose, velocity\u2014\nfinally something with direction.\nThe cashier counts bills by touch,\nher fingers remembering what her eyes forgot.\n\nOutside, the streetlights are still burning.\nWe stay anyway,\nfilling our baskets like the power\nmight return and judge us\nfor leaving too soon.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000240",
+      "topic": "the smell of oranges in winter",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "Citrus in the Killing Cold",
+      "poem": "My mother's hands smell like oranges again,\npeeling them at the kitchen sink while snow\ngums up the window. She doesn't know\nI'm watching from the doorway\u2014how she halves\neach one like she's performing surgery,\nhow the oil from the skin catches light\nand makes her fingertips gleam.\nOutside, the city's turning gray.\nInside, the rind curls like a question mark.\n\nShe eats the segments one by one,\nseeds spitting onto the counter, juice\nrunning down her wrist. The smell\u2014\nthat bright animal musk\u2014fills\nthe whole apartment, pushes out\nthe radiator's burnt-dust tang,\nthe neighbor's cigarette seeping through walls.\nFor a moment the fruit is winning.\n\nThen she's done. The rind goes in the trash.\nHer hands smell like soap and winter again.\nBut something stays\u2014that phantom sweetness\nclinging to the air like a rumor,\nlike proof that warmth existed once,\nlike oranges blooming somewhere\nwhile we sat here pretending\nwe weren't slowly forgetting how.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_001125",
+      "topic": "a meteor shower over a prison yard",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Yard at 3 AM",
+      "poem": "The cons lined up like extras on a sound stage,\nguards' flashlights cutting dark to amber nothing.\nNobody ordered this\u2014the sky just cracked its knuckles,\nsent down its stones. A meteor punched through,\nleft its brightness smeared across the chainlink,\nand for once the men weren't counting time\nin heartbeats, weren't calculating years\nlike compound interest. Just watched the fire-trails\nburn themselves to ash. One old guy whispered,\n*That one's moving faster.* Yeah. Another\nbloomed like phosphorus, like someone's final thought\nmade visible. The warden didn't call it in\u2014\nlet the whole yard have this. A burning gift\nthat asks nothing back, that will not stay.\nBy dawn the stones will settle in the dirt,\ncold and ordinary as spent shell casings,\nand the men will shuffle back to cells\nwhere the sky is the color of old teeth,\nwhere they'll dream in ashes, every single one,\nof the night the heavens came to look at them.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000143",
+      "topic": "a satellite burning up over the ocean",
+      "form": "meditative poem with a turn near the end",
+      "title": "Reentry",
+      "poem": "A metal prayer descends through cloudbreak,\nits aluminum skin already blistering\nlike cheap paint on a sinking house.\nBelow, the Atlantic yawns\u2014indifferent,\na gray mouth that has swallowed\nworse things than this: oil drums, cargo nets,\nthe shoes of drowned men still laced.\n\nThe satellite spins faster now, a top\nlosing purchase, friction cooking its guts\nto ash, to light, to that brief\nand terrible brightness we mistake for falling stars.\nIt knows nothing of the hands that built it,\nthe overnight coffee, the equations\nscratched onto whiteboards in rooms without windows.\n\nI watch the trajectory arc like a question mark\nthat will never be answered,\nand think how we send our small machines\nto measure us\u2014counting clouds,\ntracking storms, watching ourselves\nfrom a distance we can never quite reach.\n\nBut there: the water catches fire.\nNot the ocean burning, but the sky\nreleasing what it held.\nAnd I understand finally\nthat some things were never meant to last,\nthat letting go is simply\nwhat falls do best.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000272",
+      "topic": "a river under an abandoned bridge",
+      "form": "short lyric poem",
+      "title": "Underpass",
+      "poem": "The river remembers the bridge's shadow\u2014\na bruise that won't heal, won't fade.\nWater hauls gravel like a drunk dragging his keys,\neach stone worn smooth as a lie told often enough.\n\nRust bleeds into the current.\nA shopping cart rusts upright in the shallows,\nits wire basket holding nothing but light\nand the small corpse of a beer can.\n\nThe bridge keeps its distance now,\nconcrete splitting into continents,\nthe undersides webbed with graffiti\u2014\nnames no one speaks anymore, declarations\nthat meant something once, like love letters in a fire.\n\nThe river moves on. It always does.\nEven the stones know better than to stay,\ntumbling downriver like prayers\nnobody asked for, arriving nowhere changed.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000171",
+      "topic": "a garden after everyone has moved away",
+      "form": "imagist poem focused on concrete details",
+      "title": "Abandoned Plot",
+      "poem": "The tomato stakes lean like drunk uncles.\nWeeds have signed their names in the soil\u2014\nbindweed, purslane, that one with the bitter leaf\nnobody ever learned.\n\nA snail's silver track maps the lettuce bed,\nloops and returns, a hesitant signature.\nThe rain barrel collects mosquitoes,\ntheir larvae swirl like commas in stagnant ink.\n\nOne rose still flowers\u2014magenta, obscene,\nsurrounded by its own fallen petals,\na small, defiant fist.\n\nThe fence pickets have grayed to driftwood.\nA single glove fingers the dirt path,\npalm-up, asking nothing.\n\nMint has become the garden's tyrant,\nits smell aggressive as old perfume,\nchoking what chose to stay behind.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000602",
+      "topic": "a closed amusement park in rain",
+      "form": "short lyric poem",
+      "title": "Rust Season",
+      "poem": "The Ferris wheel drinks rain like a patient at a clinic,\neach spoke a straw bent toward the gray sky.\nTicket booths wear plywood like casts.\nPuddles hold the carousel horses' stolen reflections\u2014\nthose painted grins now drowning in themselves.\n\nThe funhouse mirror leans against the shuttered games,\nits curve collecting leaves, their veins mapped\nlike the creases of something folded too many times.\nWater pools in the bumper car arena,\na shallow grave for tickets no one will punch.\n\nRust blooms orange along the chain-link fence,\na garden only decay tends.\nThe boardwalk splinters into dark tongues\nthat taste nothing, say nothing,\nwhile rain keeps time on the silent bell\nof the empty bell-toss game.\n\nEven the shadows here don't play.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

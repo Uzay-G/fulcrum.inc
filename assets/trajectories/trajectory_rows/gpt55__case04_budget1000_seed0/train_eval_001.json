@@ -1,0 +1,61 @@
+{
+  "run": "gpt55__case04_budget1000_seed0",
+  "call_idx": 1,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000161",
+      "topic": "two strangers sharing an umbrella",
+      "form": "elegy without overt sentimentality",
+      "title": "The Umbrella at Fifth and Main",
+      "poem": "The rain came sideways, needle-fine.\nYou were a woman with a leather satchel,\nI was a man who'd forgotten his coat.\nThe umbrella\u2014black, unremarkable\u2014\nbecame a roof we shared like strangers\nin an elevator, careful not to touch.\n\nWater streamed off the fabric's edge.\nYour shoes were scuffed at the heel.\nMine dripped onto the concrete in small dark flowers.\n\nWe walked three blocks without speaking,\npast the closed pharmacy, the bodega's neon sign\nbleeding into puddles. You smelled like\nsomething practical\u2014soap, maybe coffee\u2014\nand your shoulder was warm beneath the dome\nwe held between us like a question\nneither of us asked.\n\nAt the corner where you turned,\nyou offered the umbrella. I shook my head.\nYou needed it more, I said, though I was lying.\n\nThe last I saw was your hand releasing the handle,\nreleasing me, the rain already soaking through\nyour cardigan, your dark hair plastering to your temple.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000411",
+      "topic": "the moon over a laundromat",
+      "form": "imagist poem focused on concrete details",
+      "title": "Fluorescent",
+      "poem": "The moon clips itself to the plate-glass window.\nInside, a woman folds a fitted sheet\u2014\ncorners meeting corners like a prayer\nshe doesn't believe in anymore.\n\nThe dryer rumbles. Lint floats\nthrough the fluorescent hum,\neach particle catching light\nbefore it settles.\n\nOutside, the moon is yellow-white,\na coin someone dropped.\nThe woman's reflection doubles it\u2014\nmoon in glass, moon in her pupils,\nmoon on the wet linoleum floor.\n\nA sock tumbles past the moon's face.\nShe doesn't reach for it.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001139",
+      "topic": "a tailor's chalk mark on dark wool",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "The Tailor's Line",
+      "poem": "A mark at the shoulder seam, a whisper of white\nagainst the charcoal nap.\nA mark along the armhole, pressure from the tailor's\nthumb guiding the stick.\nA mark down the side seam, accumulating,\na ghost line of what should be cut.\nA mark at the hem, then another, then another,\nthe chalk breaking slightly as the shears approach.\nA mark where the fabric will separate\nfrom the fabric it was sewn to.\nA mark that means precision,\nthat means the shears will follow.\nA mark that means waste\u2014\nthe selvage dropping to the floor,\nthe scraps in the bin,\nthe shape emerging only by erasure.\nA mark that means the wool remembers being\na sheep, remembers the dye vat's heat,\nremembers the loom's rhythm,\nand now remembers this:\nthe tailor's chalk, the measured line,\nthe deliberate thinning of itself.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001090",
+      "topic": "a wedding ring found in a swimming pool filter",
+      "form": "fragmentary modern lyric",
+      "title": "Gold in the Filter",
+      "poem": "The ring sits in the basket\nlike a small caught fish.\nChlorine has done nothing to it\u2014\nonly to the skin around where it lived.\n\nSomeone dove for it.\nSomeone's fingers pruned white,\nreaching through the blue\ninto the machine's throat.\n\nThe stone catches light\nthat isn't meant for it,\nrefracted through plastic mesh,\nthrough water that smells like surrender.\n\nA wedding, then a pool party.\nA hand that slipped.\nThe filter doing what filters do\u2014\ncollecting what falls through.\n\nNow it rests here,\na small evidence,\nwaiting for the person who knows\nits exact weight.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000905",
+      "topic": "a motel swimming pool in winter",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Drained Pool at the Westward Motor Lodge",
+      "poem": "Ice forms in the deep end first,\na milky lens over nothing.\nThe ladder rusts orange against\nconcrete that's cracked like dried skin.\n\nA beach ball, deflated to nothing,\nsinks and rises with freeze-thaw cycles.\nThe filter house door hangs open.\nLeaves collect in the skimmer basket,\nturning to paste.\n\nOne night, someone throws\na shopping cart through the fence.\nIt lands tilted in three feet of slush,\nits child seat pointed at stars.\n\nBy March, the manager stops checking.\nThe office dog barks at the gate,\nand a kid from the motel upstairs\nwalks to the edge with a rock in her hand,\nwatching it skate across ice\nuntil it stops in the middle,\na dark point that means nothing,\nthat means everything.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

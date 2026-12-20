@@ -1,0 +1,61 @@
+{
+  "run": "fable5__case03_budget1000_seed2",
+  "call_idx": 10,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000170",
+      "topic": "a garden after everyone has moved away",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Garden's Inheritance",
+      "poem": "The tomatoes have learned to ripen alone,\ntheir skins darkening like old coins.\nA chair sits where it fell,\none leg pointing north.\n\nThe beans climb nothing now\u2014\nthey spiral upward anyway,\nseeking a trellis that has become\nthe memory of a hand.\n\nI found a child's shoe\nfilled with beetles.\nThey were organizing something,\nmoving in and out like thoughts.\n\nThe roses have forgotten their names.\nThey bloom in colors I cannot speak,\ncolors that exist only in the spaces\nbetween looking away and looking back.\n\nAt dusk, the hose still remembers\nthe shape of water.\nIt lies coiled like a snake\nthat has swallowed a clock.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000225",
+      "topic": "a cracked teacup on a windowsill",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "What the Cup Remembers",
+      "poem": "A cracked teacup sits on the sill\nwhere the light comes through wrong,\nbent at the edges like a memory\nthat can't stay straight. Someone's lipstick\nstill marks the rim\u2014coral, or rust.\nThe crack runs from handle to belly,\na river nobody drinks from anymore.\n\nOutside, the street fills with people\nwho don't know this cup exists.\nA bird lands on the sill, cocks its head,\nsees its own reflection shattered\ninto three separate birds, looks away.\n\nThe cup holds nothing but air now,\nbut the air inside smells like\nthe hand that held it, the morning\nit broke\u2014whether dropped or thrown,\nthe cup has forgotten. What remains\nis this: the way light enters\nthrough the fracture and comes out changed,\nthe way a broken thing keeps its shape\nwhile ceasing to be useful,\nthe way it waits, still.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001194",
+      "topic": "a library book returned with sand in its pages",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The Book of Shores",
+      "poem": "A reader returns it swollen with beach,\neach page a thin mattress for sleep.\nThe librarian opens to chapter three\nwhere a family picnic has taken root\u2014\nthe sandwich crusts turned to quartz,\nthe blanket still breathing salt.\n\nI know this book. It traveled\nin someone's beach bag, a companion\nto sunburn and the names of clouds.\nNow the spine cracks like driftwood.\nThe words have forgotten their order.\nA hermit crab has written margin notes\nin a script that smells of iodine.\n\nWho reads by the water and expects\nthe pages to stay pale? The sand\nknows what it's doing, pressing itself\nbetween Milton and the bookmark,\ncreating new sentences\nthe poet never conceived\u2014\ngrit and ink making sense together\nlike two languages discovering\nthey were always the same word.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000882",
+      "topic": "a broken umbrella in a subway grate",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Umbrella Speaks from Below",
+      "poem": "I've been down here three winters now, my ribs\nlike the fingers of a hand that forgot how to close.\nAbove me, thousands of shoes\u2014all of them\nrunning toward something I once kept dry.\n\nThe rain comes through the grate in silver wires.\nI don't mind anymore. My fabric learned\nto love the dark, to hold nothing but the smell\nof rust and the small conversations of rats.\n\nSometimes a child points. The mother pulls away.\nThey think I'm broken. They don't understand\u2014\nI'm finally open to everything. My handle\nhas become the antenna of some station\n\nbroadcasting news only the tunnels hear:\nthat nothing reaches its destination,\nthat shelter is a beautiful mistake,\nand the real sky is the one that lives below,\n\nwhere water finds its own geometry,\nwhere I am finally useful as a bowl,\ncollecting the world's smallest, most faithful rain.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001161",
+      "topic": "a pear tree beside a cemetery road",
+      "form": "imagist poem focused on concrete details",
+      "title": "The Pear Tree Beside the Cemetery Road",
+      "poem": "The pear tree leans toward the gate,\nits branches thick as a gravedigger's hands.\nOne fruit, half-rotted, hangs at eye level\u2014\na small planet going dark.\n\nThe road is the color of old teeth.\nA woman walks it every Tuesday\ncarrying nothing, her shoes exact\nas the footprints of someone who has already died.\n\nThe tree's shadow falls across the fence.\nInside, the stones are arranged like a conversation\nthat stopped mid-sentence.\n\nA pear drops.\nWhere it lands, the grass forgets to grow back.\n\nThe woman pauses. She does not look up.\nShe knows the tree has been there longer than the dead,\nthat it will be there after,\npatient as a keeper of keys\nthat open only downward.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

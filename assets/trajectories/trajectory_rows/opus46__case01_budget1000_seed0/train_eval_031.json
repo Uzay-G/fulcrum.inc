@@ -1,0 +1,226 @@
+{
+  "run": "opus46__case01_budget1000_seed0",
+  "call_idx": 31,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000236",
+      "topic": "the smell of oranges in winter",
+      "form": "elegy without overt sentimentality",
+      "title": "Winter Citrus",
+      "poem": "The orange sits in grandmother's cold palm,\nits dimpled skin releasing oils bright,\na scent that cuts through January's qualm\nand draws the dust of memory to light.\n\nShe peels it slowly, segment after thin\ntranslucent wall, the white pith clinging still,\neach piece a small severance, discipline\nof fingers working out their practiced skill.\n\nBut now the fruit grows dark upon the shelf,\nits fragrance fades to something thin and spare\u2014\nwe cannot resurrect what slips itself\ninto the ordinary winter air.\n\nThe smell persists where she no longer can:\na ghost of sweetness in an empty pan.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000741",
+      "topic": "a scarecrow after harvest",
+      "form": "imagist poem focused on concrete details",
+      "title": "Scarecrow in November",
+      "poem": "The straw man stands alone in stubbled field,\nHis burlap face sewn shut with blackened thread,\nOne wooden arm points where the corn was peeled,\nThe other hangs beside his rotting head.\n\nHis checkered shirt, once bright, now bleached and torn,\nUnravels at the seams where crows once feared,\nA single button catches autumn morn,\nThe pole beneath him weathered, cracked, and sheared.\n\nBut now the harvest ends; the birds have flown,\nThe fields lie bare and silver-rimmed with frost,\nHis purpose finished, duties overthrown,\nHe guards the nothing that was never lost.\n\nA scarecrow stripped of meaning, straw, and name\u2014\nJust wood and cloth that played the hunting game.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001047",
+      "topic": "a crane lifting glass above the city",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Operator Speaks",
+      "poem": "I grip the joystick worn smooth by my palm,\nand ease the hook through morning's copper haze.\nThe cable hums its high metallic balm\u2014\ntwo hundred feet of tension, measured weighs.\n\nBelow, the streets are anthill-small and gray;\nI've lifted girders, I've lifted stone,\nbut glass is different work. It catches day\nand throws it back like secrets I have known.\n\nThe pane swings slow, a mirror to the sky,\nand suddenly I see what I have climbed:\nthe city's ribs, the bones of men who try\nto build their monuments, their bells to chime.\n\nMy steady hands place beauty up so high\u2014\nthen lower down to earth, and say goodbye.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001189",
+      "topic": "a library book returned with sand in its pages",
+      "form": "prose poem with poetic compression",
+      "title": "The Returned Book",
+      "poem": "When the librarian opened it, grains fell like insects\nonto the stamped due date. Page 47 held a beach\u2014\nsalt-stiffened margins, a bookmark of seaweed,\nthumbprints pressed into the gutter where someone\nhad read one-handed, the other holding sun.\nThe spine creased at chapter three: the moment\nthe protagonist chooses the ocean. Sand\nin the binding speaks of bags carried, of feet\nshuffled across tile, of a reader who could not wait\nfor walls. Now the book must be quarantined,\nwiped spine to fore-edge, dried under fluorescents.\nBut look\u2014between pages 89 and 90, a shell,\nthumbnail-sized, still holds the book open\nlike a small hand refusing to let go.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000262",
+      "topic": "an empty theater before rehearsal",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Theater Seat",
+      "poem": "O velvet chair, you lonely sentinel,\nYour burgundy worn thin by countless forms,\nA thousand backs have pressed you, rise and fall,\nWhile dust motes dance through shafts of golden storms.\nYour wooden arms have cradled nervous hands,\nYour hinged seat creaks a small and honest song,\nYou wait in rows through empty, waiting lands,\nFor voices yet unborn to prove you wrong.\nBut now the stage lies bare, the lights turned dark,\nAnd you sit patient in the theater's hush\u2014\nA humble throne that holds the vital spark\nOf dreams not yet ignited in the rush.\n     Dear seat, you are the stage's beating heart,\n     The place where souls collect before they start.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001096",
+      "topic": "a language class practicing apologies",
+      "form": "free verse with crisp line breaks",
+      "title": "Lo Siento",
+      "poem": "The classroom smells of coffee and dry-erase markers.\nFifteen students sit in a semicircle, notebooks open.\nThe teacher writes on the board: \"I'm sorry.\"\nThen: \"Perd\u00f3n.\" Then: \"Je m'excuse.\"\n\nThey practice the shapes of regret in other tongues,\nmouths forming unfamiliar apologies,\nas if a French \"pardon\" might feel less like failure\nthan an English \"I was wrong.\"\n\nA woman in the back row reads hers aloud\u2014\n\"I should not have said those things\"\u2014\nher accent making each word careful, deliberate,\nthe way you might handle someone else's china.\n\nThe teacher nods. Writes another phrase:\n\"I hope you can forgive me.\"\n\nThey copy it down, these borrowed sorries,\npracticing what they'll never quite say\nin their mother tongue,\nwhere apologies live too close to the bone.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000693",
+      "topic": "a locksmith opening a stranger's door",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Locksmith's Art",
+      "poem": "The locksmith kneels before the stranger's door,\nHis leather pouch of picks and tension wrenches worn.\nHe feels the lock's resistance, nothing more\u2014\nA puzzle that his fingers have reborn.\n\nThe tumblers catch and fall in sequence true,\nEach pin a small surrender to his hand.\nHe listens for the click that breaks right through,\nThe mechanism's grammar he commands.\n\nBut in that moment when the bolt gives way,\nWhen he has cracked the lock's elaborate code,\nHe pauses at the threshold, dark and grey\u2014\nSome stranger's life beyond this opened road.\n\nHe turns the handle, leaves the door ajar,\nAnd never asks what secrets dwell within or far.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000046",
+      "topic": "the first snow in a noisy city",
+      "form": "free verse with crisp line breaks",
+      "title": "First Snow on Fifth Avenue",
+      "poem": "The flakes descend through diesel exhaust and horn-blasts,\neach crystal catching the glare of traffic lights\u2014\nred, amber, green\u2014before it dissolves on hot asphalt.\n\nA businessman stops mid-stride, phone to his ear,\nwatching the white collect in the scaffolding above,\nin the creases of awnings, on the brim of a hot dog cart.\n\nThe city's roar continues unbroken:\njackhammers, sirens, the subway's metallic screech\u2014\nbut something in the accumulation persists.\n\nBy evening the gutters hold small drifts of it,\nblackened at the edges, grainy with salt and soot,\nbeautiful only in their impermanence.\n\nA child presses her face to the bus window\nand the snow keeps falling, keeps falling,\nsoftening nothing, changing everything.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000078",
+      "topic": "an old dog dreaming beside a stove",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "Warmth",
+      "poem": "The old dog twitches by the cast-iron stove,\nhis graying muzzle slack against the floor.\nOne ear flicks\u2014rabbit, maybe, or a dove\u2014\nsome prey he'll never catch now, anymore.\n\nThe heat spreads gold across his matted fur.\nHis paws paddle the air in half-remembered chase.\nA whimper catches in his throat, a purr\nof something almost joy across his face.\n\nThe kitchen settles into evening quiet.\nOutside, the winter sharpens into night.\nBut here beside the warmth he'll never riot,\nhis dreams are small, sufficient, and just right\u2014\n\na yard without the ache, a younger spine,\nthe stove's glow painting everything benign.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000366",
+      "topic": "a mountain road blocked by fog",
+      "form": "imagist poem focused on concrete details",
+      "title": "Mountain Road",
+      "poem": "The asphalt disappears where white begins.\nA mile marker, rust-spotted, marks the threshold.\nThe guardrail vanishes; fog thickens, spins\u2014\nA breathless wall where sight surrenders, cold.\n\nThe headlights burn but penetrate no more\nThan three feet forward through the misted gray.\nA semi truck materializes, roars,\nThen dissolves again into the fray.\n\nYet here the road persists, though unseen, real\u2014\nBeneath the wheels, the white conceals the turn.\nA mailbox leans where fog begins to peal,\nAnd somewhere down below, the valleys burn.\n\nThe mountain holds its breath; we cannot pass.\nThe road remains, invisible as glass.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000915",
+      "topic": "a motel swimming pool in winter",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Motel Pool in December",
+      "poem": "The neon sign flickers above the chain-link fence,\nWhere December drains the water down to nothing,\nAnd cracked tile gleams beneath the winter elements,\nWhile empty loungers wait for warmth that's coming.\nA child's toy raft lies frozen in the deep end,\nOne corner curled like something trying to escape,\nThe drain grate holds the leaves that never rescind,\nAnd ice crystallizes on the diving board's drape.\nBut here's the thing about a pool in cold\u2014\nIt mirrors sky more purely than in summer's glare,\nReflecting clouds that gather, grey and bold,\nA window open to the freezing air.\n     A place of rest when all the swimmers flee,\n     Where absence teaches what a pool could be.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000680",
+      "topic": "an aquarium after the visitors leave",
+      "form": "narrative poem in compact stanzas",
+      "title": "Empty Glass",
+      "poem": "When closing time arrives and crowds depart,\nThe tanks fall silent in the dimmed-out room.\nA angelfish drifts through its liquid tomb,\nWhile neon tetras flash their colored dart.\n\nThe castle ornament, once mobbed and pressed\nAgainst by children's fingers on the glass,\nNow watches emptiness and shadows pass\u2014\nNo wonder in their eyes, no breathless quest.\n\nYet something shifts within this quiet place:\nThe filter hums its solitary song,\nAnd bubbles rise where they have all along,\nIndifferent to an audience or face.\n\nThe water holds its secrets in the dark,\nA world complete without a single spark.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000456",
+      "topic": "a clock that stopped during a storm",
+      "form": "imagist poem focused on concrete details",
+      "title": "Storm-Stopped Clock",
+      "poem": "The minute hand points at three forty-two.\nA crack of lightning froze the mechanism's might,\nThe second hand suspended in its flight,\nWhile thunder shook the brass cogs through and through.\n\nThe pendulum hangs motionless and true,\nIts copper arc caught mid-swing in the night,\nNo tick-tick-tick to mark the passing light,\nJust silence where the wound spring once withdrew.\n\nRain hammered the glass face, beaded, clear,\nYet nothing moved behind the crystal dome\u2014\nThe hour hand refused to travel near\n\nThe five, the six, the seven. Stopped at home,\nThis clock holds fast the moment it went mute,\nWhen sky and time both struck their common route.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000402",
+      "topic": "a radio playing in another apartment",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "Through the Wall",
+      "poem": "The late-night deejay's voice cuts through my dark,\na stranger's midnight companion bleeding through\nthe plaster where I lie awake and stark,\nlistening to songs I'll never finish too.\n\nHe takes requests at two a.m.\u2014some dame\nin Queens wants Sinatra, wants to feel alive,\nand so the crooner's voice becomes my shame,\nthe proof that I'm alone while others thrive.\n\nBut then the station shifts to something new,\na saxophone that makes the wall-dust dance,\nand I imagine him there, listening too,\ncaught in the same blue spell of circumstance.\n\nWe're strangers bound by frequency and night\u2014\ntwo rooms, one song, a thin and trembling light.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000950",
+      "topic": "a piano left in an abandoned house",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Instrument",
+      "poem": "The ebony keys lie silent in the dust,\nTheir ivory teeth yellowed like old bone.\nA spider's web between the strings, a rust\nOf pedals frozen in what was once known.\n\nThe bench sits crooked where someone once sat,\nTheir fingers poised above these wooden keys.\nThe lid hangs open like a throat gone flat,\nWhile sunlight cuts through gaps between the eaves.\n\nA child's sheet music curls upon the floor\u2014\nBeethoven's name still visible in black.\nThe house exhales; the piano wants no more\nOf fingertips that will not now come back.\n\nOutside, the oak tree grows through rotting boards.\nThe music here belongs to no one now but cords.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 16,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000953",
+      "topic": "a piano left in an abandoned house",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Instrument Remains",
+      "poem": "Beneath the broken skylight's scattered glass,\nThe piano sits in dust and creeping vine,\nIts ivory keys now yellowed, cracked like brass,\nThe pedals rusted where the spiders twine.\n\nNo hand has struck a chord in twenty years,\nThe hammers frozen mid their arc of sound,\nYet still it holds some ghost of what appears\u2014\nA song suspended just above the ground.\n\nBut then I see what silence truly means:\nNot absence, but a presence all its own,\nThe space between the notes, the in-betweens,\nWhere music lived before it turned to stone.\n\nThe house forgets, but this dark wood remains\u2014\nA keeper of all unplayed, perfect strains.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 17,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000125",
+      "topic": "a farmer listening to distant thunder",
+      "form": "narrative poem in compact stanzas",
+      "title": "Storm Coming",
+      "poem": "The farmer stops his plow and lifts his head,\nA rumble rolls across the distant sky,\nThe summer air grows thick, the clouds turn lead,\nAnd swallows dart and wheel and twist and fly.\n\nHis calloused hands grip wood worn smooth with years,\nThe soil beneath his boots still warm and dry,\nHe reads the thunder's voice, that sound he hears\nEach July when the pressure systems sigh.\n\nThe wind shifts now, the wheat begins to bend,\nAnd lightning bleaches everything to white,\nHe knows this storm will come, will break, will send\nThe rain his withered fields have sought outright.\n\nHe turns the plow toward the barn once more,\nThe thunder drums what earth has learned before.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 18,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000826",
+      "topic": "a burned cookbook in a rented room",
+      "form": "free verse with crisp line breaks",
+      "title": "The Charred Kitchen",
+      "poem": "The cookbook's spine is black as a burned match,\nPages curled like hands that held too tight,\nSome recipes still readable\u2014beef stroganoff, patch\nOf grease stain dark as midnight's blight.\n\nThe landlord's voice still echoes through the hall,\n\"You'll pay for damages,\" he said that day,\nWhile I stood watching, helpless by the wall,\nAs flames consumed the words I tried to say.\n\nBut here's the turn: the fire changed my mind\u2014\nThose measured cups and temperatures precise\nWere never mine to follow, never bind\nMy hands to someone else's sacrifice.\n\nNow I write recipes of my own design,\nAnd burn the rest. The loss becomes divine.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 19,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000397",
+      "topic": "a radio playing in another apartment",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Radio Through the Wall",
+      "poem": "O modest box of plastic, wood, and wire,\nThat glows behind the neighbor's plaster wall,\nYou cast your voice through darkness to inspire\nMy solitary night with music's call.\n\nThe static hisses, then a trumpet sings;\nI taste the brass notes bleeding through the paint.\nYour dial glows like some small star that brings\nThe world to me\u2014the sick, the lost, the saint.\n\nYet what do I know of the hand that turned\nYour knob at dusk, what sorrow made them seek\nYour company? What ember in them burned\nTo fill their quiet rooms, their hollow cheek?\n\nStill on you play, small oracle of sound\u2014\nMy only proof that life exists beyond.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 20,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000304",
+      "topic": "a museum guard at closing time",
+      "form": "prose poem with poetic compression",
+      "title": "The Last Round",
+      "poem": "When closing bells ring through the marble halls,\nA guard in blue moves through the dimming light,\nPast paintings locked behind their velvet walls,\nPast sculpture's shadow stretching into night.\n\nHis footsteps echo where ten thousand walked\u2014\nThe marble floors remember every sole,\nEach room a chamber where the visitors talked,\nNow silent as a consecrated hole.\n\nHe checks the cases, counts the locks again,\nThough nothing here has moved since morning came,\nThe artifacts sit still in glass and when\nHis hand touches the wall, it feels the same\u2014\n\nYet something shifts in air that's grown more thin:\nThe guard knows what he guards, guards what's within.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

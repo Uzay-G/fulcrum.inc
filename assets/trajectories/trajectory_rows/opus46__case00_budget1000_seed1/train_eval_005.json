@@ -1,0 +1,116 @@
+{
+  "run": "opus46__case00_budget1000_seed1",
+  "call_idx": 5,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000809",
+      "topic": "a pianist playing for a silent film",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "The Pianist's Hands",
+      "poem": "The pianist's hands struck ivory like flint striking stone,\nand the soprano on screen opened her mouth to a world without sound,\nher tears arriving before the music could catch them.\n\nHis fingers fell faster\u2014thundering bass notes that shook the bench,\nher fingers clawed the air, grasping nothing,\nhis knuckles white as her knuckles, both of them drowning in silence.\n\nThe film flickered: a carriage overturned, horses screaming mutely,\nhis left hand hammered out the chaos while his right hand trembled high,\nher face enormous on the white sheet, mouth a dark O of anguish.\n\nHe played the dust rising from the street,\nhe played the coachman's bloodied temple,\nhe played her running, her legs pumping uselessly through pantomime.\n\nThe keys groaned and shrieked beneath his assault,\neach hammer struck each string struck each ear in the dark theater,\nher arms reached toward the audience\u2014toward him\u2014toward anyone.\n\nHe could not look away from her face.\nHe could not stop his hands.\nThe film spun toward its ending and still he poured sound into the void,\nstill she reached, still she wept, still he played as if his hands could save her,\nas if music were anything but the most beautiful lie.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000105",
+      "topic": "a letter found inside a library book",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "Bookmark",
+      "poem": "A girl's cursive blooms between pages 147 and 148\u2014\n*Call me when you're ready to leave him.*\n\nDried now, the ink bleeds blue into Plath's\nmad genius, someone's lipstick smudge\nstill glossing the corner. The paper stock\nyellows like a bruise nobody named.\n\nIn the stacks, I thumb the margins,\nhunt for when *ready* meant something\u2014\na suitcase packed, a bus ticket creased\nin a back pocket, a phone number\nmemorized like a prayer.\n\nThe book exhales its history:\ncoffee rings, a pressed violet,\nthe weight of all those half-written lives\npressing down like stone.\n\nI slip the letter back where it belongs,\nbetween two worlds that never quite touched,\na message in a bottle sealed inside paper,\na voice still waiting in the dark.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001053",
+      "topic": "a moth trapped inside a lampshade",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "Fugitive in Felt",
+      "poem": "A moth batters the paper prison, wings\ndrumming their dusty alphabet against woven walls.\nThe bulb beneath blooms hot, a false sun\npulling him down, down into the cone's throat.\n\nHe spirals, frantic metronome, his body\na trembling comma trying to punctuate escape.\nThe lampshade's seams gape\u2014he finds them,\nwedges his thorax into those paper gashes,\n\nbut the light keeps calling him back, back,\na siren stitched into the filament's glow.\nHis antennae rake the fabric. Fibers catch\nin the delicate combs, unraveling him into smaller pieces.\n\nOutside the shade: the room's cool darkness, waiting.\nInside: this terrible brightness, this geometry of want.\nHe cannot choose between the way out\nand the burning thing that won't let go.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000721",
+      "topic": "a comet seen from a nursing home window",
+      "form": "free verse with crisp line breaks",
+      "title": "The Tail Drags",
+      "poem": "<poem>\n\nMrs. Chen presses her forehead to the glass\u2014\nthe nurses said it won't come back\nfor another seventy years.\nShe won't be here.\nHer knuckles are mottled continents.\n\nThe comet doesn't drift. It *rips*\nthrough the dark like a fuse lit\nat the edge of forever, dragging\nits luminous intestines across\nthe November sky.\n\nShe thinks of her husband's funeral,\nthe way the priest said *ashes to ashes*\nlike it was nothing, like the body\nwasn't a small furnace full of light.\n\nThe tail curves\u2014almost tender\u2014\na brushstroke of ammonia and ice,\nof rocks older than empires,\nspinning down from the cold cathedral\nwhere God sharpens his needles.\n\nThe night nurse finds her still there at dawn,\nbreath fogging the pane,\nher hand open on the sill\nlike she's trying to catch it.\n\n</poem>",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001137",
+      "topic": "a tailor's chalk mark on dark wool",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Cutter Speaks",
+      "poem": "<poem text>\nThis chalk-line is my morse code, my map,\nmy argument with the weave. See how it bites\nthe nap, ghost-white against charcoal\u2014\na vein of intention running shoulder seam to cuff.\nI've scraped ten thousand garments with this stub,\ntraced the body's honest treachery: how the left\nside always hangs half-inch lower than the right,\nhow the spine curves its small betrayal.\nThe chalk won't last. One brush of my palm,\none presser's careless steam, and this line\ndissolves to nothing. That's the bargain.\nI mark what must be murdered\u2014\nthe excess fabric that makes a man look\nlike a sack, like an apology.\nThe chalk whispers where to cut.\nAnd I cut exactly there.\n</poem>",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000275",
+      "topic": "a river under an abandoned bridge",
+      "form": "narrative poem in compact stanzas",
+      "title": "Rust and Runoff",
+      "poem": "The river shrugs beneath the bridge's spine,\nits back scarred concrete, decades of exhaust\nsettling like silt. Cattails stab the shallows\u2014\nbrown spears in a brown-water skirmish.\n\nWhere the pilings grip, a shopping cart\nleans half-submerged, one wheel spinning lazy\nin the current, a compass stuck on north.\nThe bridge groans when the dump truck rumbles past.\n\nBelow, the water mutters its complaint,\nmuscling around a mattress, a tangle of chain,\nknitting them into its slow-motion cargo.\nA heron\u2014blue theft\u2014lands on a stone.\n\nThe bridge remembers when this meant something:\ncommuters' tires, lovers' headlights,\nthe percussion of footsteps from one side\nof forgetting to the other. Now the arch\n\nholds only silence and the river's cold\narithmetic, its patient calculation\nof what dissolves, what stays, what\nbecomes indistinguishable from itself.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000900",
+      "topic": "a beekeeper removing a hive from a church wall",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Beekeeper at St. Catharine's",
+      "poem": "The beekeeper comes with smoke and screens,\nhis truck idling fumes in the parking lot,\nto strip the honeycomb from sacred stone.\nSixty thousand bees have plastered\nthe limestone near the bell tower, built\ntheir waxen city where the church keeps cool.\n\nHe sprays the entrance, waits. The cloud\nthickens. Bees tumble like burnt confetti,\ndrunk on chemistry and fear. His hands\nmove fast\u2014scraper, honey extractor,\nthe long metal tube that sucks them up,\nalive and furious, into the tank.\n\nThe queen is somewhere in that chaos,\npheromone-drunk, egg-laying, dumb\nwith her own importance. Find her,\nthe beekeeper mutters, find her\nand the rest will follow like a sermon\nnobody wants to hear but has to.\n\nBy dusk the wall runs amber-slick.\nHe buckets the honey\u2014three seasons'\nworth of dogwood, clover, bell-flower\u2014\nseals it in mason jars that catch\nthe last light. The bees drift back\nto their new box like refugees to a ship.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000369",
+      "topic": "a mountain road blocked by fog",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Whiteout",
+      "poem": "The road curves into its own erasure,\nguardrail swallowed, asphalt thinning\nto rumor. Fog doesn't fall\u2014it rises\nfrom the mountain's throat, thick as wet wool,\npressing against the windshield\nlike a hand saying no. Headlights\npunch useless holes. The world contracts\nto ten feet of cracked pavement,\neach line marker a small mercy,\nyellow dashes ticking past like a countdown\nno one wants to finish. The engine\ndrops to a whisper. Somewhere ahead,\nthe road still exists\u2014or doesn't\u2014\nbut belief requires visibility,\nand visibility has fled. Only the smell\nof pine stays real: dark resin,\nthe mountain holding its breath,\nthe fog a living thing now,\npatient, pressing closer,\nuntil even the hood disappears\nand driving becomes faith,\nbecomes surrender, becomes\nthis slow white burning forward.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000228",
+      "topic": "the smell of oranges in winter",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "Citrus in the Killing Cold",
+      "poem": "The rind splits under my thumbnail\u2014\nbright oil sprays, stings the air.\nDecember's knife-edge sharpens it:\nthat volatile burst of sweet rot,\nthe skin's last gasp before frost\ndevours the fruit's bright chambers.\n\nI peel back the white pith, that spongy ghost,\nand the segments glisten like small lanterns\nsomeone's smuggled through the snow.\nEach wedge holds its wet amber weight.\nThe juice sticks to my fingers,\ndraws every cold molecule toward it\u2014\nheat seeking heat in a kitchen window.\n\nOutside, the world's gone gray and grudging.\nInside, this small sun comes apart in my hands,\nflooding the room with its desperate perfume,\nthat carnival smell that says: remember summer,\nremember when things burned with juice and light\u2014\nbefore the freeze took even this.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000856",
+      "topic": "a passport photo booth in a train station",
+      "form": "free verse with crisp line breaks",
+      "title": "Red Light Confessional",
+      "poem": "<poem>\n\nThe fluorescent hum\na dentist's drill in the sternum.\nYou slot your coins\u2014they drop\nlike teeth into the dark.\nRed light blinks: now.\n\nYour face flattens against the lens,\nall the waiting rooms you've ever sat in\ncompressed into four inches of glossy paper.\nThe camera clicks its small violence.\n\nBehind you, the 2:15 to Brussels\nhisses at the platform.\nA child wails.\nSomeone's luggage wheels chirp past.\n\nBut here\u2014in this booth's\nsuffocating booth-ness\u2014\nyou are unmade and remade.\nYour eyes too wide, your jaw set\nlike a door that won't lock.\n\nThe printer whirs.\nOut slides your future,\nsmall enough to fit in a passport,\nsmall enough to carry across borders,\nsmall enough to lose.\n\nYou look at it.\nYou look like someone\nabout to disappear.\n\n<\\poem>",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

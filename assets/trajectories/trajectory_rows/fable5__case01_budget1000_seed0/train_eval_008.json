@@ -1,0 +1,171 @@
+{
+  "run": "fable5__case01_budget1000_seed0",
+  "call_idx": 8,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001155",
+      "topic": "a piano lesson heard through an apartment wall",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "Through the Wall",
+      "poem": "The scales begin at half past three,\na neighbor's child, C-major key,\nher fingers stumbling, bright and slow,\nwhile I sit here with coffee's glow.\n\nThe teacher's voice cuts thin and clear:\n\"Again. Your thumb should lead from here.\"\nI hear the metronome's tin beat,\na pulse that marks the incomplete.\n\nShe tries once more, the same mistakes\u2014\nthat caught note where the rhythm breaks.\nBut something shifts inside the song,\nthe passage that before went wrong\n\nnow flows, and for a moment bright,\nthe melody achieves its flight.\nThen crashes into muddy chords,\nand still the patient voice implores.\n\nI lean against the drywall thin,\nthis world I've wandered into, in\u2014\nnot mine to judge, not mine to own,\nyet somehow less afraid, alone.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000178",
+      "topic": "a garden after everyone has moved away",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the One Who Planted Here",
+      "poem": "Dear absent keeper of this overgrown plot,\nthe roses have forgotten their pruned shapes\nand lean like drunks against the weathered fence.\nYour stakes lie scattered where the tomatoes sprawled\u2014\nI counted seven, bleached to ivory now.\nThe garden hose still coils by the shed door,\nits green faded to the color of old pennies.\n\nWhat did you whisper to the soil each spring?\nThe bindweed surely did not hear it, for\nit wraps the apple tree in strangler's grip.\nI found your trowel underneath the mint\u2014\nstill caked with earth as if you'd set it down\njust yesterday, but yesterday was years.\n\nThe crows have made a parliament of stones.\nThey argue over what the phlox once knew:\nthat you are gone, that gardens do not wait,\nthat weeds are just democracy in bloom.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000094",
+      "topic": "a letter found inside a library book",
+      "form": "prose poem with poetic compression",
+      "title": "Pressed Between Pages",
+      "poem": "The envelope had yellowed to the color of old teeth. Inside, a woman's handwriting slanted rightward as if hurried, as if the pen might be taken away. *To whoever finds this*\u2014she began without ceremony, without the cushion of Dear Sir or Madam. The book was Dickinson, spine cracked from handling, and the letter lived in the margin where the poet wrote about slant truth. The woman confessed she'd hidden money\u2014three twenty-dollar bills, now worthless as newsprint\u2014meant for her daughter's escape. The postmark was 1987. She wrote that she was sorry for the locked doors, the bruises she couldn't explain to the school nurse. Her handwriting grew smaller, tighter. *If you are reading this, perhaps she got away. Perhaps she became the person I couldn't.* The bills were still there, crisp as the day they were folded, proof of a hope that outlasted its usefulness, that survived in darkness between two boards of cardboard and cloth, waiting for a stranger's trembling hands to finally deliver what was always meant to be found.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000822",
+      "topic": "a rooftop garden above traffic",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Gardener at Rush Hour",
+      "poem": "I tend these beds while horns compose their rage,\nwhile exhaust rises like a second sky.\nThe tomatoes don't care\u2014they're on their stage,\ntheir waxy leaves indifferent to the cry\nof tires grinding seventeen floors below.\nI water mint and thyme with city rain\ncollected in a basin, watch it flow\nacross the soil I hauled up here\u2014my gain,\nmy small rebellion. Some call it escape.\nI call it arithmetic: green squared against\nthe gray, each seedling's fierce determined shape\na middle finger to their evidence\nthat nothing grows here but contempt and speed.\nThe pigeons know. They come. They eat my seed.\nBut still I plant. The roots don't read the news.\nThey only know this: there is dirt to use.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000530",
+      "topic": "the quiet after fireworks",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Ringing Dark",
+      "poem": "The last shell burst in chrysanthemum light,\nthen fell to ash and ember's dying gleam.\nThe crowd stood mute, still tilted toward the night,\nas if the sky might speak again, redeem\nthe silence with another rocket's scream.\n\nA child's balloon, untethered, drifted up\nthrough smoke that smelled of sulfur, burnt and sweet.\nThe vendors closed their paper cups of syrup.\nA couple's footsteps echoed down the street,\ntheir shadows long and separate and neat.\n\nThe ringing stayed inside the ears of all\u2014\nthat high, sweet tone that follows sudden sound.\nA siren passed. A dog began to call.\nThe fairground lights blinked out. The trampled ground\nheld bottle caps and tickets, nothing found.\n\nThe stars emerged, indifferent, faint, and few,\nexactly where they'd always been, exact.\nOne man stayed on the bleachers, watching through\nthe dissipating smoke. Behind his back,\nthe world returned to its ordinary fact.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000771",
+      "topic": "a ferry horn in dense fog",
+      "form": "imagist poem focused on concrete details",
+      "title": "Fog Horn",
+      "poem": "The horn cuts through\u2014\na brass throat clearing\nin the grey.\n\nOne long note,\nthen silence thick as wool.\nThe ferry's bow\na shadow learning water.\n\nTwo beats.\nThe horn again,\nurgent, calling back\nthe pier lights\nwe cannot see.\n\nA gull's cry answers,\nswallowed whole.\n\nThe horn knows\nwhat the captain knows:\nthere are rocks\njust beyond the breath,\nthe bell buoy's small bronze voice\nringing where no one looks.\n\nThe sound spreads\nlike ink in still water,\nfinds the rocks first,\nwarns them gently\u2014\nwe are coming through.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000314",
+      "topic": "a museum guard at closing time",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "The Final Round",
+      "poem": "The galleries exhale their held breath as I pass,\nEach footfall echoing off the marble floor,\nThe Rembrandt's shadow deepens in its glass,\nThe Roman busts turn blank eyes toward the door.\n\nI check the temperature dial, note the time,\nThe humidity gauge gleams beneath the light,\nEach painting locked in its climate sublime,\nEach sculpture sentenced to another night.\n\nThe docent's voice still haunts the east wing\u2014praise\nFor brushwork, composition, artist's hand\u2014\nBut now the rooms collapse to empty maze,\nThe visitors' small fingerprints have fanned\n\nAcross the velvet ropes, the gilded frames,\nThe placards yellowing with careful facts,\nAnd still I move through these fluorescent names,\nStill count the sculptures, catalog the cracks.\n\nThe alarm code glows red upon the pad,\nThe vault door clicks and seals its precious hoard,\nWhile outside, darkness gathers, growing mad,\nAnd I am last here, final and deplored,\n\nThe keeper of what no one sees at night,\nThe guardian of all they left behind.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000715",
+      "topic": "a vending machine glowing in a motel hallway",
+      "form": "fragmentary modern lyric",
+      "title": "Fluorescent Interval",
+      "poem": "The machine hums its one note through plaster walls.\nBehind the glass: rows of foil packets, each\ncatching the halogen like a small rebellion.\nA hand appears\u2014coins, fingers darkened\nby the motel's dim genealogy\u2014\ndeposits silver into the slot.\nThe mechanism grinds. A bag of chips\ntumbles into the metal throat below.\nNo one collects it yet.\nThe light continues. It will continue\nwhether anyone returns or drives\nback out into the February night,\nleaving only the address of the room\nand the glowing rectangle in the corridor\nto mark that someone was here,\nthat someone wanted salt, or sweetness,\nor just the small certainty\nof a machine's answer to a question\nasked in the language of coins.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000612",
+      "topic": "a closed amusement park in rain",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Night Watchman's Round",
+      "poem": "I walk the park at half-past ten, my torch\ncutting the dark where carnival lights died.\nThe rain beads up on shuttered booth glass\u2014\nthe game where children pitched their coins at clowns,\nnow locked behind aluminum and rust.\nThe carousel spins slow without its music,\nhorses' necks bowed low, their paint peeling\nlike old skin. I check the gate again,\npull it taut. Three weeks since the season closed,\nsince families wheeled their strollers past these rides\nthat now stand still as monuments to joy\nI'll never know. The bumper cars sit dark,\ntheir rubber sides collecting silver pools.\nI've got my thermos, my clipboard, my rounds\u2014\nevery hour past the Tilt-A-Whirl's cracked base,\nthe ticket booth where spiders spin their webs.\nThe rain keeps on. I keep my vigil here,\nguarding dreams that no one's coming back for.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000754",
+      "topic": "a tailor measuring a wedding suit",
+      "form": "prose poem with poetic compression",
+      "title": "The Tailor's Arithmetic",
+      "poem": "The tailor kneels with pins between his teeth, chalk dust mapping the groom's shoulders like constellations. His fingers move with the certainty of someone who has learned that a quarter-inch determines joy or misery, that seams whisper what words cannot. The wool holds its breath beneath his measuring tape\u2014thirty-eight inches across the chest, shoulders that still carry the weight of hesitation. He marks where the jacket should kiss the wrist, where the lapel will frame the adam's apple, that vulnerable point of the neck that swallows vows. The needle catches light as he works, each stitch a small promise being kept. The groom stands motionless, a living mannequin, while the tailor's practiced eye measures not just cloth but the future\u2014how the fabric will move when this man reaches for his wife's hand, how it will hold its shape through a lifetime of ordinary gestures, the small accommodations love requires.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000861",
+      "topic": "a passport photo booth in a train station",
+      "form": "imagist poem focused on concrete details",
+      "title": "Platform 9, Booth 3",
+      "poem": "The fluorescent hum above the stool,\na pale blue curtain drawn on metal rings.\nA woman's chin tilted up to meet the lens,\nher jaw caught mid-swallow.\nFour photographs spit out warm,\nedges still curling from the developer.\nIn each one, her eyes refuse\nthe same direction\u2014upper left,\nthen front, then slightly down,\nas if the shutter keeps surprising her.\nShe licks her thumb, separates them.\nThe adhesive strips on the back\nstick to her fingertip like moths.\nBehind the booth, a schedule board flips:\nBrussels, Amsterdam, Geneva.\nShe slots one photo in an envelope,\ntucks three in her coat pocket\nwhere they will soften against her ribs\nfor the next six months,\nuntil the passport's blue cover\nfinally splits at its spine.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000712",
+      "topic": "a vending machine glowing in a motel hallway",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Humming Dispenser",
+      "poem": "O humble box of flickering light,\nYou stand alone in corridor's gloom,\nYour plastic face aglow at night,\nA beacon in the motel room,\nWhere neon signs have dimmed their sight.\n\nYour coils hold their serpent rows\nOf salt and sugar, bright and still,\nWhile down below, the dollar flows\nThrough slots you take with patient will\u2014\nA merchant's dream in repose.\n\nWhat loneliness, what tired feet\nHave found you in their wandering?\nThe 2 a.m. traveler seeks their sweet,\nAnd you deliver everything:\nThe small, the warm, the bittersweet.\n\nYour hum persists through sleepless night,\nA constant song, a steady friend,\nYour bulbs cast their fluorescent light\nOn weary souls who wait and spend\u2014\nDear vending machine, burning bright.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000250",
+      "topic": "a child learning the names of clouds",
+      "form": "fragmentary modern lyric",
+      "title": "Nomenclature",
+      "poem": "The woman points: that one's cumulus\u2014\nwhite fist unclenching across the blue.\nThe child squints, mouth forming the word's\nawkward weight. Stratus, she says next,\ndrawing a line with her finger where\ngray seals the sky like a lid.\n\nHe touches nothing, only stares\nat the shapes dissolving into other shapes.\nCirrus, whispered like a secret.\nThose feathery threads, she explains,\nice crystals miles up, where\nthe air forgets to hold them.\n\nHe names the one that looks like his father's hand\u2014\nbut she gives it another word: altocumulus.\nThe clouds keep moving. The names\ndon't stick. By tomorrow\nhe'll have forgotten stratus,\nbut the gesture remains: finger raised,\nmouth open, trying to catch\nwhat's already leaving.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000172",
+      "topic": "a garden after everyone has moved away",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Rusted Gate",
+      "poem": "O hinge that creaks with every gust of wind,\nYour flaking paint like skin the sun has sinned\nAgainst, now curled in copper-colored strips\u2014\nYou stand where no one comes, where no one slips\nThrough anymore to tend the beds of thyme.\nThe latch you held has lost its will to time,\nAnd weeds push up between the flagstones where\nTheir footsteps fell. Yet there, still anchored there,\nYou lean against the post, bent slightly right,\nYour wrought-iron scroll work catching morning light\nIn patterns that the roses cannot reach.\nYou teach the empty space a kind of speech\u2014\nThat something held a form, a threshold true,\nBefore the moving trucks, before the new\nOwners who never bothered with the key.\nThe rust blooms brighter than the clematis tree.\nYour welcome, weathered into honest gray,\nSwings open to the nothing, day by day.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000209",
+      "topic": "migrating birds over a parking lot",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What Descends on the Asphalt",
+      "poem": "The first wave breaks against the sodium lights,\nwings bent like parentheses holding back the dark\u2014\nthen come the thousands, ten-row formations fraying,\ntheir calls a static on the frequency of autumn,\nand still they come, the stragglers, the exhausted,\nand still the lot expands beneath them, infinite gray,\nmile-wide mouth of oil stains and painted lines,\nand now the updraft fails them, now the thermals close,\nand now a family of four stops loading groceries\nto watch the sky turn feathered, turn impossible,\nto watch the birds descend where no branch waits,\nwhere only the shopping cart corral offers shelter,\nwhere the roof-edge of Big Lots means nothing to wings,\nand they keep coming, pressing down like prayer,\nlike breath held too long, like every exhausted thing\nthat finds no rest in the spaces we have cleared,\nno purchase on the nothing we have poured,\nstill coming, still arriving, still refusing\nthe mercy of some distant marsh that will not save them,\nstill filling up the parking lot with migration,\nwith the terrible arithmetic of survival,\nwith the sound of wings on asphalt,\nwings on asphalt,\nwings.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

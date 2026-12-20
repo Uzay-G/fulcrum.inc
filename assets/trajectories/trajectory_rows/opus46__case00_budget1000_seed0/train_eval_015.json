@@ -1,0 +1,171 @@
+{
+  "run": "opus46__case00_budget1000_seed0",
+  "call_idx": 15,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000527",
+      "topic": "the quiet after fireworks",
+      "form": "short lyric poem",
+      "title": "The Smoke Settles",
+      "poem": "The sky still holds its breath,\nsulfur-sweet and thick,\na bruise fading to gray.\n\nThe children have gone inside,\ntheir sparklers burned down to wire.\nOne bottle rocket lies on its side\nin the wet grass, spent.\n\nA dog barks three blocks over.\nNothing answers.\n\nThe stars come back slowly,\nas if embarrassed by their absence,\nsmall and steady as a hand\nplaced gently on your chest\nto feel if you're still alive.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000548",
+      "topic": "a map with one town circled",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Circle",
+      "poem": "A ballpoint pen has worn a groove around it\u2014\none town among the grid of roads and names,\nthe paper thin enough to see my thumb through.\nI've traced this circle so many times\nthe ink has faded to a ghost, a bruise\nthat might be there or might be something\nthe eye invents from habit. A red line once,\nnow the color of old brick, of rust.\n\nI don't remember drawing it. Perhaps\nmy father did, marking the place he meant\nto take me, or the place he left from.\nThe roads spider out in all directions\u2014\nnorth to the city, south to the coast,\nwest into mountains that blur at the edges\nwhere the map frays from being folded wrong.\n\nBut here. This small hexagon of streets\nwhere someone's life bloomed or broke.\nWhere a letter was written, where a choice\nwas made in a kitchen, where the light fell\na certain way on a certain afternoon\nand changed everything, or nothing at all.\n\nThe circle holds it. The circle keeps it.\nAnd now I see my own hand in the worn groove\u2014\nnot my father's, not some ghost's,\nbut mine, pressing down year after year,\nasking the map to tell me why I keep\nreturning to a place I've never been.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000284",
+      "topic": "a river under an abandoned bridge",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What the River Carries",
+      "poem": "The river carries a child's red shoe, still laced.\nThe river carries rust flaking from the bridge's iron spine.\nThe river carries the names of towns that no longer exist.\nThe river carries a shopping cart, its wheels locked in surrender.\nThe river carries the sound of the bridge's groaning in wind\u2014\nthat long, tired complaint of metal settling toward earth.\nThe river carries leaves that never learned to sink,\nspinning in eddies like questions asked twice.\nThe river carries the shadow of the bridge at noon,\na dark ladder descending into cold.\nThe river carries a love letter, the ink already running,\nand the river doesn't care which direction it goes.\nThe river carries the smell of diesel and old rain.\nThe river carries the deliberate weight of what was built to last\nand is lasting still, though no one crosses anymore.\nThe river carries on\u2014not forward, not backward,\nbut down, always down, where the shoe and the letter\nand the abandoned weight of the bridge\nfinally belong, finally rest, finally speak\nin the only language the river understands.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000729",
+      "topic": "a comet seen from a nursing home window",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The Tail Remembers",
+      "poem": "The nurse adjusts the blinds so Mrs. Chen\ncan see the sky's one visitor this year.\nShe grips the sill\u2014her knuckles white as then,\nthat winter she drove through the dark to hear\nher daughter's first breath in a hospital ward,\nthe highway rushing toward what lay ahead.\nThe comet swings its luminous shard\nacross the April dark, her eyes gone red\nnot from the sight itself, but from the thought\nthat light takes years to reach us as we wait,\nthat what we see has traveled, burning, fraught\nwith distance that we'll never calculate.\nShe breathes the still air, tastes the metal cold\nof something very far becoming old.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000755",
+      "topic": "a tailor measuring a wedding suit",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Last Fitting",
+      "poem": "The tailor kneels with pins between his teeth,\nchalk dust blooming white across the dark\nwool of the jacket. Thirty years of this\u2014\nthe small adjustments that make men look like men.\n\nHis fingers know the measure without thinking:\nshoulder seam to wrist bone, armpit to cuff.\nThe groom stands rigid in the triple mirror,\nseeing three versions of himself, all strange.\n\n\"Breathe,\" the tailor says. A pin catches light.\n\"You'll wear this easy once you wear it right.\"\nThe chalk marks bloom like flowers on the seams\u2014\nhere shorten, there release, here take it in.\n\nThe tailor's daughter married thirty years ago.\nHis own son wore a suit he stitched in darkness,\ngrieving. He doesn't speak of this. Instead,\nhe measures inseams, the small geometry of joy.\n\nOne final pin. He stands, his knees complaint,\nand steps back. The groom turns slowly, seeing\nthe man he'll be reflected in the glass\u2014\nthe tailor nods, and reaches for his shears.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001054",
+      "topic": "a moth trapped inside a lampshade",
+      "form": "prose poem with poetic compression",
+      "title": "The Prisoner of Wattage",
+      "poem": "The moth has been circling the bulb for three hours now, its wings the color of wet newsprint, each dusty stroke against the shade leaving faint smudges like thumbprints on a suicide note. It doesn't understand glass or the geometry of its own hunger. The light calls and the light traps; they are the same thing, a white god that speaks in the frequency of its own burning. Around and around, the creature's shadow multiplies on the inner walls\u2014a dozen dark moths performing the same futile ballet, a congress of its own failed selves. Sometimes it rests on the rim, antenna drooping like a question mark punctuating nothing. The heat comes up in waves. I watch from the armchair, cognac warming in my palm, thinking how we are all insects in someone's lampshade, mistaking our prison for salvation, our small bright obsession for meaning. When I finally tip the shade and let it tumble free into the darkness, it doesn't thank me. It simply vanishes into the cool black outside, and I am left holding the empty fixture, feeling the phantom burn against my skin, understanding at last that I may never leave.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000547",
+      "topic": "a map with one town circled",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Circled Town",
+      "poem": "O red ring drawn by a trembling hand,\nthin loop of ink around a name\nno larger than a thumbnail's print\u2014\nhow you hold the whole of longing\nin your perfect, imperfect O.\n\nNot the map itself I praise, though yes,\nthe creased paper, the faded blues\nof rivers, the careful serif fonts\nspelling out what we cannot reach\nwithout you, small corona.\n\nBut you, the marking, the *this one*,\nthe decision made and made again\u2014\nhow many times was your circle drawn\nbefore the pen pressed down for good?\nHow many thumbs have covered you,\nhow many eyes returned, as if\nthe town might vanish if unwatched?\n\nYou are the space between the knowing\nand the going, the prayer\nin ballpoint, the x that marks\nnot treasure but the ache of distance.\nNot yet. Not yet. But soon, perhaps.\n\nO red ring, O small defiance,\nyou turn a random place to destination,\na dot among ten thousand dots\ninto the one that matters,\ninto the one that matters most.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000787",
+      "topic": "a single shoe beside a canal",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Left Shoe by the Canal",
+      "poem": "O solitary leather, tongue lolled out\nlike a dog's in the heat of afternoon,\nyour laces still knotted, still holding fast\nto nothing, to air\u2014what patient foot\nwore you smooth at the heel? What step\nabandoned you here on the stone lip\nwhere the canal's green water reflects\nnot sky but itself, its own dark want?\n\nYour sole is creased with the map of walking,\narchipelagos of wear, and one seam\ncomes loose like a secret finally told.\nThe rain will come and you'll hold it,\ncup it in your hollow, become a small\nvessel of storms. The pigeons will study you.\nMoss will colonize your instep slowly,\npatiently, as love does\u2014\n\nO shoe, you perfect ruin, you temple\nof the abandoned, you monument\nto the moment someone said enough\nand stepped out of themselves entirely,\nleaving you here to teach the canal\nwhat it means to be left behind\nand still, against all reason, open.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000968",
+      "topic": "a supermarket aisle during a blackout",
+      "form": "meditative poem with a turn near the end",
+      "title": "Fluorescence",
+      "poem": "The hum stops. Darkness gathers at the far end,\npast the cereal boxes stacked like adobe,\npast the canned peaches in their glass cathedrals.\nOne clerk holds a flashlight to her chest\u2014\na pale sun pinned inside her ribs.\nThe milk sweats. The frozen peas tick softly\nin their sealed compartments, still dreaming\nof summer fields. Someone's cart idles midway,\nhalf-full of decisions that will spoil\nbefore the power returns. I stand where the bread is,\nmy hand on sourdough still warm, still arguing\nwith the darkness that this crust means continuity,\nthat carbohydrates are a form of faith.\n\nBut listen: in this blackout, the aisle breathes\ndifferently. No fluorescent prayer. No humming\naffirmation that we are sustained by inventory.\nThe woman next to me smiles\u2014\nactually smiles\u2014at the stranger in the dark,\nat bread held like a found thing,\nlike something real.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000141",
+      "topic": "a satellite burning up over the ocean",
+      "form": "imagist poem focused on concrete details",
+      "title": "Re-entry",
+      "poem": "The satellite tumbles through the mesosphere,\nits solar panels\u2014wings of hammered foil\u2014\ncatching fire at ninety kilometers.\n\nSalt spray rises to meet it.\nThe Atlantic offers no resistance.\n\nFragments descend like inverse stars:\na titanium strut, still humming,\na circuit board bright as a drowned coin,\ncopper wire spiraling through clouds.\n\nThe ocean accepts what the sky releases.\nPhosphorescence blooms where metal hits brine.\n\nFor three seconds, brighter than the moon,\na man in a fishing boat off Cork\nwatches the sky tear open,\ndoes not know he is witnessing\nthe funeral of someone's mathematics,\nthe marriage of iron to salt.\n\nThe waves close over it.\nNothing remains but the memory\nof light meeting water,\nand the faint metallic taste\nthat lingers on his tongue.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000167",
+      "topic": "a garden after everyone has moved away",
+      "form": "short lyric poem",
+      "title": "The Garden After",
+      "poem": "The tomato stakes still stand in their neat rows,\nbleached white as bones. A single fruit\nhangs from the vine\u2014split skin, dark seeds\nspilling their small darkness into air.\n\nThe fence gate swings on one hinge.\nBindweed has found the lettuce bed,\nwrapped it like a lover's hand.\nMint runs riot where the path was.\n\nI touch the sundial's face\u2014\nbird droppings stipple its bronze.\nThe shadow it casts points nowhere,\nhaving forgotten how to measure.\n\nOne rose persists, salmon-colored,\nopening its petals to no one,\nreleasing perfume into the empty street\nwhere the moving trucks no longer turn.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000760",
+      "topic": "a tailor measuring a wedding suit",
+      "form": "fragmentary modern lyric",
+      "title": "The Seam",
+      "poem": "Chalk dust on his fingers\u2014white ghosts\nmeasuring the shoulder's slope.\nA man stands still as prayer.\n\nThe tape pulls taut: 38, 39, 40\ninches of becoming. His breath\nheld like thread through a needle's eye.\n\nThe tailor's mouth: pins, always pins.\nHe speaks in tugs and small adjustments.\nThe jacket falls from the man's frame\nlike water finding its shape.\n\nOne pant leg lifted\u2014the inseam\nwhere a man's life is hemmed.\nWhere he will kneel, later.\nWhere dust will gather at the cuff.\n\nThe tailor circles, circling,\nhis ancient hands reading fabric\nlike Braille, like a text\nhe has translated ten thousand times.\n\nChalk marks bloom across the cloth\u2014\na map of necessary violence,\nsmall white flowers that will be cut away.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000827",
+      "topic": "a burned cookbook in a rented room",
+      "form": "short lyric poem",
+      "title": "Char",
+      "poem": "The spine cracked open like a mouth\nmid-scream. Pages curled to the color\nof old teeth. What burned first\u2014\nthe butter instructions or the cake?\nSome tenant's carelessness, some\nlandlord's shrug. I found it wedged\nbehind the radiator where heat\nhad already done its work,\nthe words still legible in places:\n*fold gently, do not overbeat.*\nA photograph of bread, golden-brown,\nnow amber, now ash at its edges.\nSomeone's handwriting in the margin\u2014\n*Mom's trick: add vanilla to the crust.*\nThe room smells like a fireplace\nthree days after the fire.\nI close it carefully, as if\nthe binding might shatter into\nthe scatter of moths I imagine\nrose from the pages when the flames\nfirst found them\u2014small wings\nbeating toward the ceiling,\ntoward anywhere but here.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000276",
+      "topic": "a river under an abandoned bridge",
+      "form": "imagist poem focused on concrete details",
+      "title": "Rust and Current",
+      "poem": "The bridge's iron girders weep rust\u2014\neach flake a small death falling\ninto water the color of old pennies.\n\nBeneath the span, a shopping cart tilts,\none wheel still turning in the current,\ncatching light like a broken compass.\n\nThe concrete pilings are wrapped in plastic bags,\nwhite ghosts that never leave,\ntangled with the hair of willows.\n\nA child's sneaker, sole-up, floats past\u2014\nits laces trailing like antennae\nsearching for a signal from the world above.\n\nThe water moves, indifferent and exact,\nsplitting around stone,\ncarrying what was abandoned toward what will be forgotten.\n\nNo birds nest here. The arch holds only\nthe echo of traffic that ceased,\nthe memory of weight.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000309",
+      "topic": "a museum guard at closing time",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The Last Key",
+      "poem": "He turns the dial on the final room,\nlight bleeding gold across the marble floor,\nand checks the Vermeer\u2014still hanging there,\nthe woman's ear still tilted toward the window,\nher letter still unfolded in those hands\nthat never wrote, never folded, never aged.\n\nHis shoes click past the bronze, the ceramics,\npast the placard he has read ten thousand times\n(Dutch, circa 1660, oil on canvas, gift of\u2014)\nand finds himself alone with what remains:\ndust floating through the skylights like a thought\ntoo small to hold, too large to ever lose.\n\nThe guard locks the north wing. Then the south.\nHis keys, their ancient music, fall silent.\n\nOutside, the city hardens into evening.\nInside, the portraits watch him go, their eyes\nfixed on some point beyond his leaving\u2014\nnot cruel, not kind, but patient as the theft\nof every day he's given them, knowing\nhe'll return tomorrow with the same small key.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

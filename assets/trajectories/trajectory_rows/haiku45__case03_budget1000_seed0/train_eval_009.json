@@ -1,0 +1,281 @@
+{
+  "run": "haiku45__case03_budget1000_seed0",
+  "call_idx": 9,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000406",
+      "topic": "the moon over a laundromat",
+      "form": "free verse with crisp line breaks",
+      "title": "Fluorescent",
+      "poem": "The moon hangs above the parking lot\nlike a coin someone forgot to spend.\nInside, a woman folds sheets still warm,\nsteam rising off them in the shape\nof the son she's raising alone.\nThe dryer's tumble keeps time.\nHer hands know this rhythm\u2014\nthe hot cotton, the static snap,\nthe small thunder of lint.\nOutside, the moon doesn't move.\nIt watches the row of windows\nwhere shadows perform their nightly labor,\nwhere quarters disappear\nand something comes back softer.\nShe tucks the fitted sheet corner\ninto corner, hospital corners,\nthe way her mother taught her,\nthe way precision feels like love\nwhen there's nothing else to give.\nThe fluorescent hums its one note.\nThe moon, indifferent and bright,\nlights nothing here that matters.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000512",
+      "topic": "a kitchen light seen from the street",
+      "form": "short lyric poem",
+      "title": "Amber Through the Pane",
+      "poem": "The bulb burns behind glass,\na honey-colored coin\nsomeone flicked into the dark.\n\nFrom the sidewalk, I see\nthe edge of a table,\na hand reaching\u2014for salt?\nfor a letter?\n\nThe light doesn't spill evenly.\nIt catches the rim of a cup,\nleaves the corner in shadow\nwhere the plant bends its neck.\n\nInside, the kitchen performs\nits small liturgy: the hum,\nthe ticking of cooling metal,\nwhat I imagine are footsteps,\nwhat might be a chair\nscraping its agreement.\n\nI walk past. The light\nstays fixed in its window,\nburning for someone,\nfor no one.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000247",
+      "topic": "a child learning the names of clouds",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Picture Book",
+      "poem": "O laminated page with your dog-eared corner,\nyour cotton-ball cumulus glued crooked\nabove a drawn-on meadow, your careful caption\nin teacher's cursive: *fluffy clouds bring rain*.\n\nShe traces the photograph of cirrus,\nthose sketched-in feathers at the edge of sky,\nand her finger learns the word like a new song,\nsyllables breaking in her mouth\u2014*sir-us, sir-us*\u2014\nwhile outside the window, real clouds scroll past,\nrefusing to stay still, refusing to match\nthe orderly pictures pressed beneath plastic.\n\nStill she studies the stratus, that gray felt\nsmoothed across the page, and believes it\nthe way she believes in the tooth fairy's arithmetic,\nthe way her hand knows the shape of each letter\nbefore her mind catches up.\n\nThe book smells like school paste and her grandmother's basement.\nBy June it will be warped from her bathwater,\nthe spine cracked from being carried everywhere,\nbut today it is perfect\u2014each cloud a small miracle\nshe can point at and name, as if naming\ncould pin them down, could keep them\nfrom drifting into something else entirely.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000974",
+      "topic": "a supermarket aisle during a blackout",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "Inventory of Darkness",
+      "poem": "The fluorescent hum dies first, then the hum dies second,\nthen the third humming thing we didn't know we were listening to.\nCereal boxes face forward like closed eyes.\nA woman's hand suspended above them, deciding nothing.\nThe freezer door hangs open\u2014yogurt sweating its culture,\nice cream beginning its slow collapse into itself.\nSomeone's cart abandoned mid-aisle, a half-full equation.\nA child says \"mommy it's the end\" and means it literally,\nand she does not correct him because she doesn't know either.\nThe price tags glow faintly, small phosphorescent lies.\nPasta boxes multiplied in shadow look like a crowd that won't disperse.\nA man reads his phone's light like an oracle, finds no answers.\nThe produce section rots faster in the dark, or we imagine it does,\nwhich amounts to the same thing.\nMore people arrive, drawn by some animal sense, pushing in,\nand the air thickens with breath and the smell of opened refrigeration.\nNo one is running. This isn't that kind of darkness.\nJust the slow catalog of what we hold before it holds us.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000328",
+      "topic": "a shipwreck visible at low tide",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "What the Receding Water Shows",
+      "poem": "Dear M\u2014\n\nThis morning the bay withdrew like a held breath,\nand there it was: the merchant vessel's ribcage,\ndark wood splayed against black sand, barnacles\nthick as a plague of thumbs along the starboard beam.\nA child's toy boat lay nested in the hull,\nits painted sailor still grinning toward the sky\nthat will not answer. The smell\u2014salt, rot, diesel\nsettled into the grain\u2014reminded me of your hands\nafter you'd worked the engine room. I walked\nthe skeleton's length counting the broken ribs.\nForty-three. In seven hours the tide returns\nand takes this archaeology back down,\nburies it again beneath the water's amnesia.\nI'm writing this before the waves erase\nwhat we both pretended never happened.\nThe child's boat, I'm taking it.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000013",
+      "topic": "a train station after midnight",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter from Platform Three",
+      "poem": "Dear M\u2014\n\nThe fluorescent strips hum their insect song above me.\nA woman in a purple coat sleeps against her suitcase,\none arm flung across the clasp like she's holding it down.\nThe departure board clicks: a sound like insects molting,\neach letter dropping into place, destinations no one's claiming.\n\nThe tiles here are the color of old teeth.\nI counted them once\u2014do you remember?\u2014\nwhen you said you'd be back by the 11:47.\n\nA man with a canvas bag sits three benches over,\neating a sandwich that smells like vinegar and time.\nHe doesn't look up. No one does, at this hour.\nWe are all practicing the art of being unmissed,\nof taking up space that doesn't require explanation.\n\nThe next train arrives empty.\nIt leaves the same way.\n\nI'm still here under these lights that make everyone look\nlike something that's been preserved,\nlike something that was never quite alive.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000903",
+      "topic": "a motel swimming pool in winter",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "December Shallow End",
+      "poem": "The concrete lip collects its rim of leaves,\nbrown islands nobody will rake away.\nIce hasn't claimed it yet\u2014just the surface sheen,\nthat skin of cold that forms toward dawn.\n\nA child's inflatable ring lies deflated,\none faded duck, its beak pointed at nothing.\nThe drain grate shows itself clearly now,\ndark mouth in the deep end's shallow truth.\n\nThe motel office glows three units down.\nSomeone's car idles in the parking lot\u2014\nwhether arriving or leaving, the exhaust\nhangs visible, then isn't.\n\nThe water holds the gray December light\nlike something swallowed and not yet digested.\nTomorrow someone might skim the surface,\nmight not. The pool will wait either way,\npatient as a thing that cannot empty itself,\ncannot warm, cannot do anything but hold\nthe weight of its own stillness.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000775",
+      "topic": "a ferry horn in dense fog",
+      "form": "fragmentary modern lyric",
+      "title": "Signal",
+      "poem": "<poem>\n\nThe horn splits fog like a blade finds fat.\nOnce. Again. Three seconds apart\u2014\nmeasured, almost bored.\n\nI cannot see the bow.\nOnly the sound's wet throat,\nonly this railing slick beneath my palm,\nonly the way my daughter's hand\nbecomes a smaller hand, then nothing.\n\nThe other side exists.\nThe horn knows this.\n\nIt calls not to us but past us,\ntoward rocks, toward the dark spine\nof the far shore. We are incidental\u2014\npassengers, cargo, the foghorn's\nbrief congregation.\n\nA gull screams back.\nThe horn does not answer.\n\nIt has one thing to say\nand says it again: I am here.\nI am moving. Here.\nHere.\n\nThe water underneath is a grammar\nwe've already forgotten.\n\n</poem>",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000235",
+      "topic": "the smell of oranges in winter",
+      "form": "fragmentary modern lyric",
+      "title": "Pith",
+      "poem": "<poem text>\n\nThe rind splits under thumb\u2014\nnot a scent but a small violence,\ncitric mist suspended where cold air\nmeets the heat of skin.\n\nOutside, the garden hardens.\nInside, this brightness\nnobody asked for, the way\na winter room accepts\nwhat it cannot refuse.\n\nMy mother's hands\nsmell like this for weeks after.\nNothing else clings so stubbornly\u2014\nnot soap, not time.\n\nThe white pith bitter\nagainst the soft inside of my lip.\nSweet and sharp\nthe way winter tastes\nwhen it isn't supposed to taste\nof anything at all.\n\n</poem text>",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000369",
+      "topic": "a mountain road blocked by fog",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Hairpin",
+      "poem": "The asphalt disappears at the third switchback.\nFog rolls upslope like something breathing,\nthick enough to muffle the creek below,\nto erase the guardrail's geometry.\n\nYour headlights rake across nothing,\nthose twin cones collapsing into white.\nThe road's yellow line dissolves\nthree feet ahead, reborn, dissolves again.\n\nYou downshift. The engine's complaint\nis the only honest sound\u2014\nthe only thing that doesn't pretend\nthe mountain isn't here.\n\nA mailbox materializes. Someone lives\nin this nothing, collects their letters\nfrom the void each morning.\nTheir driveway leads to fog.\n\nYour hands know the wheel's measure,\nthe muscle-memory of curves\nyou drove once in clear light.\nYou drive on memory and faith,\n\nwhich are not the same thing,\nthough fog makes them seem so.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000443",
+      "topic": "the last peach at a roadside stand",
+      "form": "meditative poem with a turn near the end",
+      "title": "August Closing",
+      "poem": "The peach sits alone on the wooden crate,\nskin blushed like a bruise that's learning to fade.\nA fly circles twice, then loses interest.\nThe stand's owner has stopped arranging.\nShe sweeps around it the way you'd sweep\naround an object someone forgot to claim\u2014\nrespectful, careful not to disturb.\n\nI could take it. That's what I'm thinking.\nThe last one. The last of something.\nMy hand reaches, then doesn't.\n\nA child runs past dragging a balloon,\nand I watch the peach stay exactly where it is,\nheavy with all the sun it won't ripen into,\nall the mouths it won't enter.\nThe stand owner sweeps again, smaller circles now.\n\nMaybe this is what devotion looks like\u2014\ntending the one thing that won't be wanted,\nletting it sit in the dust and the dimming light\nuntil it becomes something else entirely,\nsomething beyond sweetness or use,\njust a thing that lasted until it didn't,\nand was witnessed.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000824",
+      "topic": "a rooftop garden above traffic",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What Grows Here",
+      "poem": "The tomatoes split their skins from too much sun.\nThe basil stiffens into old paper.\nThe carrots won't thicken in three inches of soil.\nThe bees come anyway\u2014lost, searching.\nThe bees find the marigolds and forget where they landed.\nThe traffic below sounds like breathing, like something vast asleep.\nThe pigeons land on the fence, their heads jerking.\nThe water bill comes. The water bill comes again.\nThe mint spreads like rumor into the adjacent planter.\nThe neighbor's cigarette smoke drifts up and settles on the lettuce.\nThe lettuce tastes like a room with all the windows closed.\nThe rain, when it comes, runs off the plastic sheeting.\nThe plastic sheeting has been here since last summer.\nThe city sprawls in all directions, humming its one note.\nThe man two floors below waters his window box at dawn.\nWe have never spoken.\nThe petals fall onto the tar surface, their red on black.\nThe red does not last.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000948",
+      "topic": "a piano left in an abandoned house",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "What the Keys Remember",
+      "poem": "The bench sits crooked on its wooden legs,\ndust thick as felt across the ivory.\nA spider's bridge connects the middle C\nto something higher, some note only moths hear.\n\nThe lid props open like a jaw mid-scream.\nInside, the hammers hang like hooks\nwhere no one will hang coats. The strings\nhave rusted into copper, still taut,\nstill waiting for fingers that learned\nto love something other than this room.\n\nOutside, the oak tree splits the gutter.\nRain pools on the closed fallboard.\nA child's fingerprint, preserved in grime,\nmarks where someone small once reached\nto touch what adults played.\n\nNo song lives here now\u2014just\nthe weight of air, the particular silence\nof a thing that knew its purpose\nand watched it leave like guests\nwho promise to return.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000176",
+      "topic": "a garden after everyone has moved away",
+      "form": "elegy without overt sentimentality",
+      "title": "What the Tomatoes Know",
+      "poem": "The stakes lean together like old friends\nwho've forgotten why they're standing.\nString hangs slack between them,\nholding nothing.\n\nIn the far corner, the mint has forgotten\nit was planted in a pot\u2014roots breach\nthe terracotta, pushing down into soil\nthat no one weeded. It spreads.\n\nThe hose still coils by the shed,\nits green faded to the color of a vein.\n\nI find a wooden peg, unmarked,\nhalf-buried where the beans were.\nSomeone's careful hand placed it\nin that exact spot. The beans\nare dust now. The hand is elsewhere,\nholding other things, or nothing.\n\nThe fence still bears its coat of paint\u2014\nthat blue no one in the family chose,\nit came with the house, no one\nbothered changing it. Now it's the truest thing\nhere, faithful to its forgetting.\n\nThe soil remembers the shape of the dibber.\nThe rose remembers the pruner's cut\u2014\nit blooms anyway, smaller,\ntoward whatever light reaches\nbetween the neighboring walls.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000124",
+      "topic": "a farmer listening to distant thunder",
+      "form": "prose poem with poetic compression",
+      "title": "Low Pressure",
+      "poem": "The sky yellows like a bruise nobody asked about. He stands in the furrow with his hand shading his eyes, listening for the sound to repeat itself\u2014that distant grinding, a truck downshifting on a highway he'll never drive. The air tastes of copper. His wheat leans eastward in consultation with the wind, and he knows the mathematics: rain holds nitrogen, feeds the grain, but hail shreds leaves into confetti, turns months into salvage. Thunder again, closer now, rolling through the clouds like furniture being moved in a house he doesn't own. His father would have prayed. His son lives in the city. He simply stands there, arms at his sides, one boot heel pressed into the dark soil, the way a man might stand at a threshold waiting to see who answers the knock.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 16,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000851",
+      "topic": "a fox crossing a soccer field at dawn",
+      "form": "elegy without overt sentimentality",
+      "title": "Fox at the Marked Line",
+      "poem": "The grass still holds its dew when she emerges\nfrom the tree line, not skulking but deliberate,\nher rust-colored body a moving warmth\nagainst the field's cool geometry.\n\nShe crosses the center circle where children\nwill gather in five hours, their cleats\npunching small wounds in the soil.\nNow there is only her breath,\nvisible in small clouds, and the goal posts\nstanding empty as monuments.\n\nAt the far penalty box, she pauses.\nHer ear swivels. Nothing calls her back\u2014\nnot the den she's left, not hunger\nshaping itself into a specific need.\n\nShe moves through the corner flag's shadow,\nher paw prints a brief chronicle\nthe sun will read and erase,\nfour small marks that say: I was here,\nthe space between them already\nwidening into forgetting.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 17,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000691",
+      "topic": "a locksmith opening a stranger's door",
+      "form": "free verse with crisp line breaks",
+      "title": "The Thousand Variations of One Turning",
+      "poem": "The locksmith kneels with his ear against the mechanism,\nlistening for the click of pins falling into place\u2014\nthe way a mother learns the weight of her child's sleep,\nnot through sight but through the small surrenders\nof muscle against her shoulder.\n\nHis picks are numbered, sorted by thickness.\nHe has forgotten the owner's name already,\nknows only that someone paid, someone waited\nin an office where the light comes through venetian blinds\nin parallel wounds.\n\nThe deadbolt turns. The bolt slides back\nlike a tongue retracting a secret.\nInside: the smell of dust on ceiling fan blades,\na coffee cup ringed with the ghost of yesterday's drink,\ncurtains that have learned the shape of the window.\n\nHe does not turn on lights.\nHis work is finished the moment the door opens\u2014\nhe has given back only access,\nnot belonging.\n\nThe keys he will make are not the ones\nthat matter. Everyone forgets\nthat a lock keeps people in as much as out,\nthat opening is not the same as entering,\nthat some thresholds ask nothing of us\nexcept to acknowledge we were never meant to cross them.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 18,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000943",
+      "topic": "a barber sweeping hair after closing",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the Chair",
+      "poem": "Dear Marcus, the floor remembers them all\u2014\ndark spirals near the sink where Delgado sat\nfor forty years, same Tuesday at three,\nhis white widow's peak falling like snow.\nToday I swept the underside of the mirror,\nfound a boy's first trim, blonde dust\nmixed with talc and the ammonia we use\non the combs. The broom collects their stories:\nMrs. Chen's silver, Mr. Kowalski's red,\nthat teenager who wept into the cape\nbecause her mother wouldn't recognize her.\nThe pile grows in the corner\u2014all of them\ntogether now, indistinguishable.\nThe radio still plays the station you chose.\nI turn off the light and their hair stays dark\non the linoleum, waiting for morning\nwhen I'll gather what's left and throw it away.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 19,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000674",
+      "topic": "a city bus crossing a bridge at sunrise",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "The 6:47 Ascending",
+      "poem": "The bus lurches onto the bridge and the fluorescent hum intensifies.\nA woman's coffee cup trembles against the window ledge.\nThe driver's knuckles whiten on the wheel.\nThe sky breaks open in shades of burnt sienna, then ash.\nAn old man's reflection multiplies across the glass\u2014one in each pane, infinite, tired.\nThe bus climbs and the metal groans like something being born.\nBrake lights ahead bloom red, then fade.\nA child's forehead presses the cold window and fogs it white.\nThe sun clears the horizon and floods the cabin\u2014suddenly everyone is older, lit from beneath like archaeology.\nThe bridge cables sing at a frequency you feel in your molars.\nSomeone's shopping bag tips; oranges roll between the seats collecting dust and grit.\nThe driver's eyes meet the mirror and look away.\nThe bus tilts slightly, still climbing, and for a moment nothing holds it but momentum and the bridge's rusted faith.\nThe woman catches her coffee before it spills.\nThe old man's reflections refuse to sync anymore.\nThe sun keeps rising whether anyone is watching or not.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 20,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000936",
+      "topic": "a barber sweeping hair after closing",
+      "form": "imagist poem focused on concrete details",
+      "title": "After Hours",
+      "poem": "The broom bristles catch\non a copper curl\u2014\nit clings, releases.\n\nDust motes spiral\nthrough the last blade of sun\ncrossing the mirror.\n\nHis reflection sweeps\nthe reflection of hair:\ntwo men, one motion.\n\nThe leather chair\nstill holds the shape\nof shoulders.\n\nSnippets collect\nin the dustpan's corner:\nsalt and pepper mixed,\n\none strand long enough\nto catch between his fingers\u2014\nsomeone's daughter, perhaps,\n\nbefore the cut.\n\nHe empties the pan.\nThe hair scatters on concrete,\nalready forgetting\n\nwhat head it came from.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 21,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000944",
+      "topic": "a barber sweeping hair after closing",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "After Hours",
+      "poem": "The hair swept into corners, blonde and black and grey,\nthe hair that fell during conversations about grandchildren,\nthe hair that drifted down while hands gripped armrests,\nthe hair that collected in small dunes beneath each chair,\nthe hair that stuck to the barber's apron, his forearms, the nape of his own neck,\nthe hair matted with talc and aftershave,\nthe hair from the man who asked about the Orioles game,\nthe hair from the woman who sat silent for thirty minutes,\nthe hair from the boy who wouldn't stop moving,\nthe hair that clung to the broom bristles like a second skin,\nthe hair that had to be picked out strand by strand,\nthe hair that filled the dustpan, compressed into a felt-like mat,\nthe hair that released a faint human smell when disturbed,\nthe hair that refused to be gathered completely\u2014\nalways a few strands under the sink,\nalways a wisp near the mirror,\nalways a single dark curl on the clean tile\nthat made him sweep again,\nthen again,\nthe broom moving in smaller circles,\nthe circles getting tighter,\nhis shoulders hunched,\nhis back speaking its accumulated ache.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 22,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000289",
+      "topic": "a small fire kept alive through the night",
+      "form": "prose poem with poetic compression",
+      "title": "Vigil",
+      "poem": "The coals settle into themselves like a held breath. You feed them twigs no thicker than your smallest finger\u2014pine slivers that catch immediately, their resin singing. The fire shrinks to a fist, then a thumbnail of orange, and you resist the urge to build it larger. What matters is the tending, the way you learn the rhythm of its hunger. At two in the morning the flames vanish entirely but heat still rises from the ash bed, invisible as prayer. You cup your palms above it and feel the work of molecules still colliding, still becoming. The wood glows red beneath its white skin. You add one more piece\u2014oak this time, dense and slow\u2014and watch the edges blacken and curl like old paper. By dawn the fire will be smaller still, patient as a sleeping animal. You will be tired. The pile of kindling beside you will be nearly gone, and your fingertips will smell of smoke, and you will have learned nothing except that something small can endure if you stay awake to meet its needs.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 23,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000386",
+      "topic": "bees inside a ruined chapel",
+      "form": "elegy without overt sentimentality",
+      "title": "Hive in the Chancel",
+      "poem": "The bees have taken the altar's hollow\u2014\nwax combs where wafers once lay.\nTheir hum fills the broken clerestory,\na sound the stones remember from before,\nfrom centuries of chanting.\n\nThey work the shafts of afternoon light\nslanting through the missing roof,\ntheir bodies small engines threading\nbetween psalter and dust,\nbetween what was kept and what falls.\n\nNo one comes to sweep here anymore.\nThe floor buckles with moss.\nBut the bees construct their geometry\nin the stone's embrace, indifferent\nto the fact of ruin\u2014\nbuilding their tight city\nin the ribs of a failed heaven,\n\nmaking sweetness\nwhere the priest's voice broke.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 24,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000438",
+      "topic": "the last peach at a roadside stand",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "August Markdown",
+      "poem": "A bruise the color of rust blooms where a thumb pressed.\nThe fruit sits alone in the wooden crate,\nits skin loose as old fabric, still holding\nthe shape of what it was. A price tag,\nhandwritten, curled at the edges\u2014$1.50\nscratched out, $1 penciled below. The stand\nsmells of split wood and something fermented,\nsweet gone wrong. A wasp lands, investigates\nthe small soft spot near the stem, finds\nnothing left to take. Behind plexiglass,\nthe vendor reads yesterday's newspaper,\nfolded small enough to fit one hand.\nA station wagon idles at the curb. No one gets out.\nThe peach catches light the way old things do\u2014\nnot gleaming, but surrendering what it has,\na last combustion before the rot deepens,\nbefore the flies arrive in earnest, before\nthe crate itself splinters into mulch.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 25,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001193",
+      "topic": "a library book returned with sand in its pages",
+      "form": "meditative poem with a turn near the end",
+      "title": "What the Tide Brought Back",
+      "poem": "The book arrived dust-jacketed in its own geography\u2014\ngrains clustered in the gutter, fine as powdered bone,\npressed into the margins where someone's thumb had turned\nthe pages of a story I'll never know they finished.\n\nI tilted the spine. Sand whispered down\nonto the return cart, each grain catching light\nlike a small transparency. The librarian didn't look up.\nThis happens, her silence said. Books travel.\n\nBut I kept thinking of the book's small heat,\nheld open on a towel or directly in the palm,\nthe deliberate way sand works into paper\u2014\nnot carelessly scattered, but worn there\nby the friction of turning, wanting to know what comes next.\n\nThen I wondered: what if it wasn't loss?\nWhat if the reader had held the book so close\nto living\u2014salt air, the specific weight of that beach\u2014\nthat the sand chose to stay, marking the exact page\nwhere something turned in them, where the world leaked in?\n\nI checked it back in. The system made its soft click,\ncataloging nothing of what it carried.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

@@ -1,0 +1,226 @@
+{
+  "run": "opus46__case04_budget1000_seed2",
+  "call_idx": 8,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000840",
+      "topic": "a burned cookbook in a rented room",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "What My Mother Left Behind",
+      "poem": "She moved out Tuesday with two suitcases,\nleft the cookbook on the stove still warm.\nI found it there at midnight, pages curled\nlike hands, the spine split open to a recipe\nfor bread she never baked. The margins filled\nwith her handwriting\u2014*too much salt*, *he hates\nthe crust*\u2014a whole life annotated in blue pen.\n\nI didn't mean to burn it. Just left it there\nwhile I was on the phone with someone new,\nsomeone she'd never meet in this rented room\nwith its water-stained ceiling and radiator knock.\nThe smoke alarm screamed. The pages blackened\nfrom the edges in, the photographs of souffl\u00e9s\nand roasted birds turning chocolate, then ash.\n\nWhen I tried to save it, the binding fell apart.\nRecipes scattered on the linoleum like confetti\nno one asked for. I swept them up and threw them out,\nall except one\u2014*Grandmother's Potatoes*\u2014\nwhich I kept, half-ruined, in my pocket\nwhere it stayed until the creases wore it thin,\nuntil I couldn't read her handwriting anymore.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000306",
+      "topic": "a museum guard at closing time",
+      "form": "imagist poem focused on concrete details",
+      "title": "Last Light at the Met",
+      "poem": "The guard's keys rattle. Footsteps\necho off marble where the David\nstands, still blank-eyed, indifferent\nto the sound of the bronze door closing.\n\nA single strip of afternoon\ncuts through the west wing.\nHe pushes the velvet rope taut,\nloops it twice.\n\nIn the Egyptian room, a canopic jar\ncatches the leaving sun\u2014\nits painted eyes watch him pass.\n\nHe knows these statues better\nthan the faces of his children.\nKnows the crack in the limestone sphinx,\nthe chip on the warrior's shield.\n\nHis hand on the light switch.\nThe rooms collapse into shadow.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000143",
+      "topic": "a satellite burning up over the ocean",
+      "form": "meditative poem with a turn near the end",
+      "title": "Reentry",
+      "poem": "We watched the NASA feed on someone's phone\u2014\na pixel brightening at 4 a.m., crossing\nthe Atlantic like a thought we couldn't catch.\nThe satellite had stopped transmitting weeks ago,\nits cameras blind, its solar panels spinning\nuseless through the dark. Someone said it weighed\neight tons. Someone else calculated trajectory,\nthe odds of hitting land versus water\u2014\nwe were rooting for the ocean, though we couldn't\nsay it out loud. What a thing to wish for:\nthat something broken should fall somewhere\nit won't hurt anyone. The streak was green,\nthen orange, fragmenting into smaller fires\nlike a question mark dissolving. I thought\nof all the junk we've left up there, all the years\nof launching, and for what? A voice came through\nthe speaker, clinical: structural failure,\natmospheric drag. But watching it unmake itself,\nI felt something shift\u2014not grace, nothing\nso easy\u2014but a recognition that even our reach,\nour certainty, comes down eventually.\nThat the ocean doesn't care what falls into it.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000531",
+      "topic": "the quiet after fireworks",
+      "form": "imagist poem focused on concrete details",
+      "title": "After",
+      "poem": "Smoke hangs in the maples.\nA child's sparkler stick, still warm,\nlies in the grass like a spent match.\n\nThe smell: sulfur and burnt paper.\n\nSomeone's flip-flop abandoned by the deck.\nA bottle cap pressed into mud.\n\nThe stars unchanged,\nsmaller now that we've stopped\nlooking at them.\n\nA dog shakes its head\nat the ringing in its ears.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000851",
+      "topic": "a fox crossing a soccer field at dawn",
+      "form": "elegy without overt sentimentality",
+      "title": "Fox at Midfield",
+      "poem": "The grass is wet. The fox knows this\u2014\neach paw breaks the surface tension\nof dew, leaves dark prints across\nthe painted white line. Goal to goal,\nshe crosses what we've made: this rectangle\nof trimmed and numbered earth\nwhere children will arrive at eight,\nshin guards bright as beetles, calling.\n\nThe sun hasn't burned through yet.\nShe moves like she's done this before,\nor like nothing stops her. A scar\nruns through one ear. Her brush\ndrags behind her, matted where\nsomething caught it\u2014wire, a fence,\nlast winter's work. She doesn't hurry.\n\nAt the far end, she pauses. Turns.\nThe field is still hers. The chalk lines\nhaven't started their measuring yet,\nhaven't divided the world into halves\nand sides and who belongs.\nShe sits. Licks her paw.\nThen takes the bleachers' shadow\nand is gone into the hedge,\nleaving us only the prints\u2014\nthose small, deliberate marks\nthat say: I was here. I crossed.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001144",
+      "topic": "a piano lesson heard through an apartment wall",
+      "form": "prose poem with poetic compression",
+      "title": "Through the Wall",
+      "poem": "The scales arrive first, hesitant, each note a small stone dropped into still water. A child's finger finds middle C and holds it like a question. Then the teacher's hand\u2014you hear it in the tempo, the sudden authority\u2014plays the same passage, flawless, and you understand this is demonstration, this is what the body should remember. The wall is thin enough that you catch the teacher's voice too, low and patient: again, from the top. Again. The child begins again, stumbles at the same place, that cluster of black keys that refuses to align with the fingers' memory. You are eating cereal. You are reading about a man who climbed a mountain and came down changed. But the music keeps interrupting\u2014not the correct version, not the polished thing you might hear in a concert hall, but this raw apprenticeship, this grinding toward competence. The teacher plays it again, perfectly, and you imagine the child watching those hands move, the geometry of it, and then the small fingers trying to become those hands, trying and failing and trying. This goes on for forty minutes. By the end, the passage is almost right. Almost. You hear the teacher say good, and then the silence that follows is heavier than before.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000107",
+      "topic": "rain on a hospital window",
+      "form": "short lyric poem",
+      "title": "Vigil",
+      "poem": "The rain arrives in pellets, tapping morse code\nagainst the fifth-floor glass. My mother sleeps\nwith her mouth open, the cannula loose\nabove her lip. Each drop slides down the pane\nin its own crooked path, never the same twice.\nThe machines beside her bed keep their rhythm\u2014\nbeep, hiss, the soft collapse of air bags.\nOutside, the parking lot shimmers. A man\nin a yellow slicker walks between the lines,\nunhurried, as if he has nowhere to be,\nas if time moves differently in rain.\nI watch the drops accumulate at the sill,\nsmall and persistent, the way she held my hand\nthis morning when the doctor left the room\u2014\nnot tight, but present. The way water finds\nits level, stays, then falls again.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001097",
+      "topic": "a language class practicing apologies",
+      "form": "short lyric poem",
+      "title": "Conjugation",
+      "poem": "I'm sorry. I am sorry. I was sorry.\nThe teacher writes it on the board in three tenses,\nand we repeat like monks, our mouths\nshaping the word until it loses meaning,\nbecomes only sound, only air.\n\nMaria says it first, eyes down.\nThen Jos\u00e9, then the girl from Shanghai\nwho pronounces the 'r' like she's clearing her throat.\nWe go around the room, each apology\na small stone placed in a circle.\n\nBy the time it reaches me, the word\nhas been worn smooth, its edges gone soft.\nI open my mouth. Nothing comes out\nbut the ghost of what everyone else just said\u2014\nand somehow that's the truest one.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000235",
+      "topic": "the smell of oranges in winter",
+      "form": "fragmentary modern lyric",
+      "title": "December Skin",
+      "poem": "The rind splits\u2014\n                    a bright wound.\n\nNothing prepared me\nfor this smell in a cold room.\nMy mother's hands, still.\nThe fruit rolling toward the baseboard.\n\nBright. Bright.\n\n                    Each segment\na small argument against the dark.\n\nI peel until my fingernails are stained\nand the smell won't leave\u2014\n                    under my nails,\nin the space between my knuckles,\na ghost that refuses winter.\n\nThe juice on my palm dries to a stain.\nTomorrow it will be gone.\n\nTonight the smell stays,\npressing against the window,\nagainst the radiator's tick and sigh,\n                    against\nthe closed door where my mother used to stand.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000556",
+      "topic": "snow melting from a statue",
+      "form": "free verse with crisp line breaks",
+      "title": "Thaw",
+      "poem": "The bronze general's left shoulder\ndrips. One bead hangs from his cast chin\nlike a pearl about to be swallowed.\n\nAll winter his shoulders bore it\u2014\nthe accumulation, the weight\nof February pressed into every fold\nof his uniform's stone-deaf folds.\n\nNow March light works the seams.\nA ribbon of melt traces his jawline.\nWater pools in the socket where his eye\nwas never meant to see anything but distance.\n\nThe base grows dark, spreading.\nPigeons return to peck at the exposed edges.\nHis hand, still raised, still commanding,\ndrips onto the pavement below\nwhere a child's sneaker print\nfills and empties, fills and empties.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000457",
+      "topic": "a clock that stopped during a storm",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Stopped Clock",
+      "poem": "You hung above the kitchen sink, brass face\ngone green with verdigris, your Roman numerals\nstill elegant despite the crack that spiderwebbed\nacross your glass at 3:47\u2014the exact moment\nlightning split the oak outside. The power surged\nand died. Your mechanism seized. Now you hold\nthat time like a closed fist, and I've stopped\nresetting you, stopped apologizing for your inaccuracy.\nYou've become a monument to that particular storm,\nto the dark that lasted seven hours, to my daughter\nasking if the house would burn, to the way\nmy husband's hand found mine in the kitchen.\nYour stopped hands point like a compass\ntoward a moment I might otherwise have forgotten\u2014\nthat precise geometry of fear and relief,\nthe thunder that shook the dishes in their racks.\nOther clocks tick onward, but you, patient thing,\nyou've given yourself to memory. You're more honest\nthan any of them, marking not time's passage\nbut time's weight, the second it becomes real.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000242",
+      "topic": "a child learning the names of clouds",
+      "form": "short lyric poem",
+      "title": "Nomenclature",
+      "poem": "My daughter points: that one's cumulus,\nheaped cotton above the maple.\nShe read it in a library book\nwith watercolor plates.\n\nNow she names them all\u2014\nstratus, cirrus, the anvil-shaped\ncumulonimbus that makes me flinch.\nShe walks backward down the sidewalk,\nneck craned, arguing with clouds.\n\nWhen did the sky become a field\nshe could claim? Each name\na small rope thrown upward,\nhand over hand, pulling herself\ntoward something vast and indifferent\nthat finally, briefly, answers.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000265",
+      "topic": "an empty theater before rehearsal",
+      "form": "fragmentary modern lyric",
+      "title": "Before the Lights",
+      "poem": "The stage floor holds dust\nthe color of old receipts.\n\nA single shoe\u2014left\u2014\nabandoned in the wings.\n\nRows of red seats\nface the emptiness\nlike a congregation\nwaiting for confession.\n\nThe curtain rope\ncoiled on itself.\n\nSomeone's coffee cup\nstill steaming\non a prompt desk,\nthe lipstick print\na mouth mid-sentence.\n\nThe air tastes\nlike must and possibility,\nlike something\nabout to break\nopen.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000904",
+      "topic": "a motel swimming pool in winter",
+      "form": "prose poem with poetic compression",
+      "title": "Drained",
+      "poem": "The pool sits behind the motel like a wound that won't close. Tiles the color of a bruise\u2014faded turquoise, some cracked to white bone. The concrete lip is slick with something that isn't quite ice, a glaze that formed and reformed through weeks of freeze and thaw, freeze and thaw. A single leaf, brown and curled like a fist, has settled in the deep end. It doesn't float. It rests on the ribbed floor where the drain is a dark mouth, closed. The chain securing the gate is wrapped twice around the post, the padlock hanging like a tooth knocked loose. In the office window behind us, the motel clerk watches the parking lot where our car sits running, exhaust making small ghosts in the 4 p.m. dark. Nobody swims here even in summer, I think. Nobody ever did.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000283",
+      "topic": "a river under an abandoned bridge",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the Bridge",
+      "poem": "Dear one who left before I learned your name,\n\nI'm writing from beneath the iron span\nwhere rust blooms orange in the morning light\nand the river carries trash we'll never claim\u2014\na shopping cart, a child's shoe, a can.\n\nThe bridge sags. No one crosses anymore.\nI've counted forty-three pigeons nesting here,\ntheir droppings white as old paint on the beam.\nYou would have hated this place. I come here\nbecause you're not. Because the water moves\nand I am still. Because below the arch\nthe current remembers something we've both lost\u2014\nvelocity, purpose, the simple belief\nthat going somewhere matters.\n\nThe river doesn't ask\nwhy it keeps flowing toward a destination\nit will never reach, never understand.\nNeither do I.\n\nThe pigeons scatter when I call your name.\nNothing answers but the water's hiss.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 16,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000425",
+      "topic": "a field where a house used to stand",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Foundation",
+      "poem": "The cellar hole still holds its shape,\na mouth of stones and rust\u2014\nthe iron bedframe listing there,\na spring that won't give up.\n\nThe farmer's daughter plowed around it\nthree seasons running, let the wild\nreclaim the perimeter: milkweed,\nthistle, the small skulls of voles.\n\nLast week she found a doorknob\nwedged in the black soil,\nbrass gone green with time.\nShe left it there.\n\nThe swallows nest in what remains\nof the chimney's crown. At dusk\nthey stitch the air with their quick bodies,\nindifferent to the house that fell,\n\nthe people it held, the supper tables\nand arguments and silences\u2014\nall of it gone now except this: stone,\nrust, the doorknob catching light.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 17,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001179",
+      "topic": "a weather vane turning before a storm",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The Vane",
+      "poem": "The copper rooster trembles on its pin,\nthe air gone thick and yellow-green. A gust\narrives from nowhere, spins the bird around\u2014\nit shudders, finds the west wind's opening.\nThe grass below lies flat, then rises up.\nA sparrow darts between the fence posts, hunting\nthe last of the season's scattered seed\nbefore the sky forgets its patient blue.\n\nThe vane swings back, uncertain, then commits\nto one direction. In the distance, dark\naccumulates on the horizon's edge,\na bruise that spreads. The rooster holds its place,\npoints steadily toward what's coming in\u2014\nthe rain that drums against the weathered wood.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 18,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000792",
+      "topic": "a single shoe beside a canal",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Left One",
+      "poem": "I've been here three days now, wedged between\nthe lock gate and a Stella tin, tongue curled\nlike something dying slow. Suede, once. Oxblood\nsuede with a broken heel\u2014see how it lists\nto starboard? My partner's gone. Downstream,\nprobably. Or in the weeds near the footbridge\nwhere the swans nest. I watch the narrowboats\nslide past like they're hauling the whole world\nsomewhere it doesn't want to go. A woman\nthis morning\u2014young, dark hair\u2014she almost\ngrabbed me. Almost. Her hand came down\nand I thought: this is it, I'm going back.\nInstead she bought a coffee, stood here\nfive minutes, staring at nothing, then turned\nback toward town. The water keeps its secrets\nbetter than any of us. It took my mate\nwithout a whisper. Me, I'm still here,\nhalf-drowned, patient as a question\nnobody's asked yet.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 19,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000488",
+      "topic": "a greenhouse in late autumn",
+      "form": "meditative poem with a turn near the end",
+      "title": "Glass in November",
+      "poem": "The tomatoes have stopped trying. Leaves curl at the edges,\nbrown-spotted, still reaching toward the panes\nthough the sun comes in at a meaner angle now.\nI water anyway\u2014muscle memory, the hose warm\nin my hands, steam rising where the cold glass sweats.\n\nOutside, the maples have given up their copper.\nInside, the basil has gone woody and bitter.\n\nI notice the cracks in the concrete floor have widened,\nhairline fractures that fill with leaf debris and dead flies.\nThe roof leaks in one corner now, a slow drip\nthat lands on the same terra-cotta pot each time\u2014\nI've moved three pots to avoid it. Still it finds me.\n\nBut something shifts when I stop trying to rescue anything.\nThe air grows thick and sweet with letting go.\nA single geranium\u2014the one I forgot to tend\u2014\nblooms electric red against the graying light,\nmore alive than anything that summers here.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 20,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000118",
+      "topic": "rain on a hospital window",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "From the Third Floor",
+      "poem": "Dear one who isn't listening,\n\nthe rain arrives at 4 AM,\ntapping like a visitor who knows\nthe doors are locked anyway.\nI've been watching it collect\nin the groove of the window frame\u2014\na thin grey line, darker each minute.\n\nYour chair is still in the corner.\nSomeone folded the blanket you didn't use.\n\nThe IV stand beside your bed\ncatches the light when clouds break.\nI think about the water pooling\non the parking lot below,\nhow it has no choice but to gather,\nhow it finds the lowest places\nand stays there, patient and heavy.\n\nThe nurse just changed the sheets again.\nShe does that every six hours now,\nwhether they need it or not.\n\nIf you were here, you'd make some joke\nabout crying skies. You loved that kind of\nbadness. The rain keeps going.\nI keep watching.\nIt's the only two things that are certain.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

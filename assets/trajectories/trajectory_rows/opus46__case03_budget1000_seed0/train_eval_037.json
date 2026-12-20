@@ -1,0 +1,226 @@
+{
+  "run": "opus46__case03_budget1000_seed0",
+  "call_idx": 37,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000798",
+      "topic": "a pianist playing for a silent film",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Accompanist",
+      "poem": "The piano's ivory beneath his hands\nGoes yellow in the flicker of the reel.\nA woman on the screen wrings out her strands\nOf hair\u2014he plays what broken hearts conceal.\n\nThe organist next door knows nothing here\nOf what his fingers do to make her grieve.\nThe projector's whir, the audience's ear,\nAnd him alone to make them all believe.\n\nHer silent mouth forms words he'll never hear.\nHe finds them in the bass, the treble's cry.\nHis left hand marks the measure of her fear\nWhile right hand lifts her sorrow to the sky.\n\nThe film will snap someday, the reels will cease,\nBut now he plays her into something peace\u2014\nNot happy, no, but necessary grace:\nThe music makes the emptiness a place.\n\nHis shoulders ache. The final title card\nAppears. He plays the credits out. Not hard.\nJust true. The lights come up. He leaves, unmarred\nBy anyone who knows how much it cost.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000079",
+      "topic": "an old dog dreaming beside a stove",
+      "form": "prose poem with poetic compression",
+      "title": "The Warmth He Knows",
+      "poem": "The old dog's paws twitch against the kitchen tiles, chasing something through the dark\u2014a rabbit perhaps, or the ghost of one, some creature that lived in the high grass thirty years ago when his legs were steel and his nose could read the whole county in the wind. The stove ticks as it cools, that small metallic sound like a clock that counts backward, and he dreams against it the way a man might press his back against a wall in a crowd, needing something solid. His breath comes shallow and warm, fogging the black iron, and in his sleep he runs through a field that never ends, where the corn is tall and the boy is always just ahead, always turning to call his name, but the old dog cannot quite hear it anymore over the ringing in his ears, that high lonely tone that started somewhere around his tenth year and has never stopped. The fire inside the stove died hours ago, but the warmth remains, radiating out like forgiveness, like the last thing the body remembers when everything else has been taken. He does not know that the boy is long gone now, that the house has changed hands three times, that nothing remains of that field but a shopping center and a name no one remembers. He only knows heat, and the dream, and the mercy of not quite waking.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000615",
+      "topic": "a closed amusement park in rain",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Park After Hours",
+      "poem": "The gate chain rattles in the November rain,\nAnd no one's here to hear it but a crow.\nThe Tilt-A-Whirl's still wearing last year's stain\u2014\nA child's lost shoe, half-buried down below.\n\nThe ticket booth has plywood for a face.\nThe carousel horses, chipped and badly faded,\nStand crooked in their permanent embrace,\nThough all their music long ago degraded.\n\nI came back here because I had to know\nIf what we felt that summer still remained\u2014\nBut rain just pools where nothing's left to show\nExcept that time breaks everything untrained.\n\nThe fun house mirrors lean against the wall,\nReflecting nothing but the closing dark.\nWe thought we'd always have this place, and all\nIts painted lies. Now listen: there's no spark.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_001197",
+      "topic": "a library book returned with sand in its pages",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Librarian Speaks",
+      "poem": "I found your beach day pressed between the leaves\u2014\npage 247, where the hero learns to grieve.\nThe sand was still damp. I could smell the brine\nmixed with the vanilla of the spine.\n\nYou didn't mean to ruin it, I know.\nYou meant to read beneath the sun's bright throw,\nmeant to come back when summer turned to fall.\nYou meant to come back. You didn't at all.\n\nI've cleaned a hundred books this way before:\ndried starfish, ticket stubs from last year's shore,\na child's small handprint pressed in cocoa dust\u2014\nthe small betrayals of our daily trust.\n\nBut this one stung. It was my favorite too.\nSo here's what happened: I rewrote for you.\nI took that sand and let it mark the place\nwhere love comes back and death accepts its face.\n\nNow when the next reader finds the grit,\nthey'll think the author meant exactly it\u2014\nthat even stories need their grains of loss,\nthat we read best when something bears the cost.\n\nReturn it again. I'll be waiting here.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_001083",
+      "topic": "a wedding ring found in a swimming pool filter",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "What the Filter Caught",
+      "poem": "I found it tangled in the pump's gray mesh,\na band of gold no thicker than a hair,\nstill bearing the small dent of fingernail,\nthe chlorine having left no mark at all.\n\nThe pool man held it up against the sun\u2014\nno inscription, nothing but the weight\nof thirty years, he guessed, or maybe more.\nThe water had not dimmed it one degree.\n\nI thought of her\u2014there had to be a her\u2014\nthe moment when she felt it slip away,\nthat little shock of nothing at her wrist,\nthe diving down, the searching through the dark.\n\nOr else she left it there on purpose, sat\nupon the edge one afternoon in June,\nand watched it sink through blue to black to gone,\nthe way we learn to let the heavy things go.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000588",
+      "topic": "a fisherman mending a net at dawn",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "Net Work",
+      "poem": "The fisherman sits down before the sun\nAnd spreads the net across his weathered knees.\nA knot has come undone, then one by one\nThe others follow, loose as memories.\n\nHis fingers know the work without his mind\u2014\nThey've tied these knots for forty years or more.\nEach place the mesh has torn, each weak line twined\nBack to itself, the way it was before.\n\nHe doesn't think of fish or boats or debt.\nHis hands move through the holes with ancient care.\nThe sky goes pink. A gull cries overhead.\nHe ties another knot. Then ties with prayer.\n\nWhen dawn breaks full, the net will hold the sea,\nAnd he will cast it out, and it will keep\nWhatever comes. Some nights it brings him three\nGood dollars' worth. Some nights, just salt and sleep.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000035",
+      "topic": "moss growing over a broken machine",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Thresher",
+      "poem": "The old McCormick sits beside the barn,\nIts teeth no longer bite the sheaves of grain.\nA spring has rusted through, a belt has worn,\nAnd now the moss moves in like slow champagne.\n\nIt creeps across the iron wheel's great face,\nA green that softens what was sharp and loud.\nThe bolts that held the mechanism's grace\nNow anchor down a gentle, living shroud.\n\nI came out here to see if it could run\u2014\nMy grandfather left it when he went to town.\nThe handle won't turn over in the sun.\nThe moss has settled in without a sound.\n\nIt knows no shame, this green, no urgency.\nIt takes what's broken and makes it belong.\nThe machine lies still. The moss runs free.\nAnd I'm not sure which one of us is strong.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000515",
+      "topic": "a kitchen light seen from the street",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Kitchen Window",
+      "poem": "A yellow square cuts through the winter dark,\nand in it, someone's hand lifts up a cup.\nI don't know who. I'm walking past the park,\nmy collar turned against the cold, and up\n\nI look because the light is warm, because\nthe world has gone to black and I am lost.\nA woman\u2014yes, a woman\u2014pauses. Was\nshe happy once, before the years of frost?\n\nShe sets the cup down slowly on the sill.\nHer other hand touches the window pane\nas if to feel the night outside, the chill.\nShe doesn't know that I can see her pain,\n\nor doesn't care. She turns and leaves the light.\nThe square goes dark. I walk on through the night.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000543",
+      "topic": "a map with one town circled",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Circled Town",
+      "poem": "I found it in my father's desk\u2014a map\nSo creased and faded that the colors bled\nTo something like the ghost of where he'd been.\nOne town circled in red ballpoint pen,\nThe ink run through where his hand must have shook.\n\nI looked it up. A place of three thousand souls,\nA Main Street with a diner, Methodist church,\nThe kind of town you pass through, not toward.\nHe never spoke of it. He lived and died\nIn the next county over, forty miles.\n\nI drove there on a Tuesday in the rain.\nThe diner's still there. Same green vinyl booths.\nI ordered coffee, watched the waitress pour,\nAnd wondered if my father sat right here\nAnd thought of something he would never say\u2014\n\nSome choice unmade, some girl, some other life\nThat looked more true to him than the one he chose.\nThe map is in my car now. I've circled\nA different town. I haven't driven there.\nThe pen sits on the seat, waiting for me.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000518",
+      "topic": "a kitchen light seen from the street",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Kitchen at Eight O'Clock",
+      "poem": "I passed the house where I once knew a girl,\nand there the light burned in the kitchen still\u2014\nthat same old fixture, yellow, slight and dull,\ncasting its glow on linoleum and sill.\n\nSomeone was moving in that lighted square,\na shadow crossing back and forth, and back.\nI couldn't see the face, but didn't care\u2014\njust watched the shape move in its tracked attack\n\nagainst the ordinary work of night:\na hand, a shoulder, bent in some small task.\nThe window held that solitary light\nlike something answered that I didn't ask.\n\nThen came a moment\u2014I don't know just when\u2014\nI realized the shadow might be mine,\nthat I've been standing here these many years,\ninvisible outside the warming line,\n\nand that the light I'm watching in that room\nis not the one I'm looking at, but through.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000381",
+      "topic": "bees inside a ruined chapel",
+      "form": "imagist poem focused on concrete details",
+      "title": "The Chapel Apiary",
+      "poem": "The stone arch frames a gold that moves\u2014\nTen thousand bodies dark as prayer\nFind light in what the roof disproved,\nAnd build their combs in empty air.\n\nThey hum against the crumbled wall\nWhere once the organ's voice had been,\nNow only this: the vibrant thrall\nOf hexagons in space between.\n\nA shaft of dust-thick afternoon\nCuts through the nave. The bees ignore\nThe broken cross, the overturned moon\nOf plaster fallen to the floor.\n\nThey work the chinks where mortar fails,\nPack pollen gold in waxen rows,\nWhile somewhere beyond these broken rails\nA bell that no one rings still knows.\n\nThe queen moves through her kingdom made\nOf ruin\u2014and the workers tend\nEach cell as if the world had stayed\nExactly where it will not bend.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000472",
+      "topic": "a crow watching a funeral procession",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Crow at Riverside",
+      "poem": "O glossy thief that hops along the fence,\nBlack habit-wearer, keeper of the dead,\nYou knew this man when he had given sense\nTo cornfields\u2014now he's gone where you are fed.\n\nThe hearse crawls past; you tilt your head to see\nThe flowers wilting in the August heat,\nThe widow's veil, the preacher's liturgy\u2014\nYou've watched this ritual since before the wheat.\n\nWhat do you know of grief that we don't know?\nYour eye is marble, your complaint is true.\nYou wait for what the living cannot show:\nThe feast that comes when all the mourning's through.\n\nThey'll leave him there beneath the stones and grass.\nYou'll be there too, unmoved by what they say.\nYou've seen a hundred like this one pass\u2014\nYou'll see a hundred more before you're gray.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000864",
+      "topic": "a passport photo booth in a train station",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The Booth at Track Nine",
+      "poem": "You sit before the screen's blank light and wait,\nYour chin adjusted to the little line.\nThe camera clicks. You have become your fate\u2014\nFour copies printed, each one yours, not mine.\n\nThe woman next in line avoids your eyes.\nHer daughter fidgets with her mother's sleeve.\nNo one looks good here. That's the enterprise:\nTo show what border guards will come to believe.\n\nYou study your new self upon the strip\u2014\nThe neutral face, the government-approved stare.\nOutside, the 2:15 prepares to slip\nAway to somewhere you'll arrive still there.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000153",
+      "topic": "two strangers sharing an umbrella",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "Under",
+      "poem": "We stood at the corner of Fifth and Main,\nThe awning gone, the rain coming sideways hard.\nYou were waiting for the light. I was the same.\nYour umbrella was black, the handle scarred.\n\n\"You'll catch your death,\" you said, and shifted right,\nA gesture smaller than an apology.\nI stepped beneath the dome of plastic tight\u2014\nSo close I smelled the coffee on your sleeve.\n\nWe waited. Traffic hissed. The light stayed red.\nYour shoulder touched my shoulder, warm and real.\nI thought about the lives we'd never led,\nThe small surrenders that we learn to kneel.\n\nThe light changed green. We moved into the street,\nStill joined beneath that borrowed canopy.\nYou turned left toward the station. I turned neat\nToward home. We neither spoke. We didn't need to be.\n\nThe umbrella stayed with you. I walked in wet.\nThe rain was warmer than I would have guessed.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_001115",
+      "topic": "a meteor shower over a prison yard",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Yard at Midnight",
+      "poem": "The guards had called us out to see the show,\nThose falling stars that come but once a year,\nAnd there we stood in lines, both high and low,\nWith faces lifted, wondering and clear.\n\nA man beside me whispered, \"Look, one more,\"\nAs if he'd counted every stone that fell.\nHe'd been in here since nineteen eighty-four\u2014\nI didn't ask what brought him to this hell.\n\nThe light came down in silence, bright and cold,\nAnd for a moment nobody moved or spoke.\nThe oldest meteor was five years old,\nBefore his sentence, before the final stroke.\n\nThen one streaked down so close it seemed to burn,\nAnd he just laughed\u2014a sound I'll not forget\u2014\n\"Still falling,\" he said softly. \"I suppose we learn\nThat some things fall forever, falling yet.\"\n\nThe guards gave us an hour. We stood and stared.\nThe meteors kept coming, kept their pace.\nI thought about the sky we all once shared,\nAnd how the dark fills up a finite space.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 16,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000772",
+      "topic": "a ferry horn in dense fog",
+      "form": "ode to an ordinary object",
+      "title": "To the Ferry Horn",
+      "poem": "O brazen voice that splits the pearl-white dark,\nYou sound because the world has turned to milk,\nAnd all the certain things\u2014the far-off mark,\nThe opposite shore, the water's working silk\u2014\n\nHave vanished into nothing we can name.\nYou bellow twice, then pause, then bellow once,\nAnd we, who paid our dollars for this chance\nTo cross, sit still and do not feel the same.\n\nFor you alone have seen what lies ahead.\nYour sound goes out and strikes the rocks and returns,\nAnd in that echo lives what we have read\nIn charts and maps\u2014the knowledge that discerns\n\nThe way when eyes are useless. So we trust\nYour blind insistence, your mechanical roar,\nThough fog rolls thicker, and we cannot thrust\nOur hands beyond the rail to touch the shore.\n\nSound on, old horn. Your ugliness is grace.\nWe follow you through this obliterated place.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 17,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000931",
+      "topic": "a barber sweeping hair after closing",
+      "form": "free verse with crisp line breaks",
+      "title": "The Barber's Last Sweep",
+      "poem": "The broom knows what it's after\u2014\ngray curls that fell from Donny's head,\nblack snippets from the Castellano boy,\none long red hair, probably Mrs. Chen's,\nthough she hasn't been in since March.\n\nThe floor tiles shine where they shouldn't,\ndull where the chair legs wear them down.\nHe sweeps the same figure-eight\nhe's swept for thirty years,\ncollecting what men leave behind.\n\nThe pile grows against the baseboards.\nHe doesn't rush it.\nThe fluorescent hums its closing song.\n\nTomorrow he'll sell the place.\nThe new owner won't know\nthat under the linoleum\nthere's another layer,\nand under that another\u2014\ngenerations of hair compacted\ninto something almost like evidence,\nalmost like proof\nthat we were here.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 18,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000308",
+      "topic": "a museum guard at closing time",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Last Round",
+      "poem": "I lock the Egyptian wing at five,\nThe mummies in their cases dark and dry,\nAnd turn the lights off\u2014one by one alive\nThen gone, the way that nothing learns to die.\n\nThe marble floors reflect my footsteps back,\nA conversation with myself all day.\nI know each painting's edge, each picture's crack,\nThe spot where someone's child once ran away.\n\nThe armor suits stand sentinel and still.\nI've dusted shoulders that were dust before.\nThe docents always ask me what I feel\nBefore these treasures, standing at the door.\n\nI tell them that I'm grateful for the work.\nI tell them that it's good to know the dead.\nBut truth is what I do is watch things lurk\nBehind the glass\u2014and I am just as dead.\n\nThen something shifts. A canvas catches light,\nSome Dutch still life of apples, bread, and wine\u2014\nAnd suddenly I'm crying in the night,\nAmazed that anything was ever mine.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 19,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000878",
+      "topic": "a broken umbrella in a subway grate",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Umbrella in the Grate",
+      "poem": "I saw it wedged between the iron bars,\nits canopy collapsed like something dead,\nthe ferrule bent at angles that debarred\nall thought of shelter, all of what it said.\n\nA woman's, maybe\u2014checked in blue and white\u2014\nnow swallowed by the grating's hungry mouth,\nwhere rainwater would pool before the night,\nwhere metal grinds the offerings of the South.\n\nI could have fished it out. The stick was near.\nInstead I watched the crowd step over it,\neach shoe a small decision born of fear\nthat touching lost things makes us incomplete.\n\nBut then a child stopped, pointed at the thing,\nasked why we leave what breaks beside the way.\nHer mother pulled her onward. Funny\u2014spring\nhad come to nothing in that child's delay.\n\nThe rain began again. I walked on too.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 20,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000932",
+      "topic": "a barber sweeping hair after closing",
+      "form": "short lyric poem",
+      "title": "The Last Sweep",
+      "poem": "The shop smells of talc and bay rum still.\nHe sweeps the dark hair into piles\u2014\nNot his own, which grayed years ago,\nBut the hair of men he'll see tomorrow.\n\nEach stroke moves what men have shed,\nThe small deaths of the day compressed\nInto corners where the broom collects\nGray and brown and black alike.\n\nThe mirror shows him sweeping there,\nAn old man in an empty shop,\nAnd in that glass another broom,\nAnother man, another life.\n\nHe leans against the chair\u2014worn leather,\nWarm still from the last man's weight\u2014\nAnd thinks how little time it takes\nTo sweep away what fell from heads.\n\nThe lock clicks. Outside, the street is dark.\nTomorrow he'll do this again,\nPushing hair toward the door\nLike a man pushing back the years.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

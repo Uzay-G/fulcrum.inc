@@ -1,0 +1,171 @@
+{
+  "run": "opus46__case01_budget1000_seed2",
+  "call_idx": 11,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000932",
+      "topic": "a barber sweeping hair after closing",
+      "form": "short lyric poem",
+      "title": "Last Customer",
+      "poem": "The broom's straw bristles rasp against linoleum,\neach stroke gathering copper, ash, the gray\nof men who sat here asking for less.\n\nA single curl\u2014dark, still warm\u2014\nclings to his ankle. He doesn't brush it away.\n\nThe mirrors catch the fluorescent's tired hum.\nIn one, his own reflection moves\nlike someone in the next room.\n\nOutside, the avenue's streetlamp flickers.\nHe sweeps toward the corner where the vinyl chair\nholds the shape of shoulders, the small depression\nwhere a thousand necks have rested.\n\nThe pile grows\u2014a continent of clippings,\neach one a conversation half-finished,\na hand touching his own hand\nto test the length.\n\nHe leans the broom against the sink.\nIn the darkness of his own face in the glass,\nsomething glints\u2014maybe the blade\nhe left unwashed, maybe just the light\nleaving him last.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000877",
+      "topic": "a broken umbrella in a subway grate",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Umbrella in the Grate",
+      "poem": "O fractured canopy, ribbed skeleton\ncaught in the black teeth of the sidewalk grate,\nyour nylon skin torn to confetti,\none ferrule gleaming brass among the rust\u2014\nyou've surrendered to the city's appetite.\n\nI know you held someone's head once,\nkept the October sleet from their collar,\nthe handle warm from their palm's\nsmall persistent pressure. Now you're\nnothing but geometry, stripped of purpose,\n\nyour spokes reaching like a beggar's fingers\nthrough the iron bars where rain collects,\nwhere tokens and lint and cigarette butts\nsettle into the dark below.\n\nNo one stops to mourn you. The crowd\nparts around your defeat the way water\nfinds the space between stones.\nBut look how you've caught the light\u2014\nthat shred of fabric still red as a cardinal's wing,\nstill refusing to match the gray.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000151",
+      "topic": "two strangers sharing an umbrella",
+      "form": "free verse with crisp line breaks",
+      "title": "The Seam Between Us",
+      "poem": "The umbrella's black nylon sags where rain collects,\na small lake suspended between our heads.\nYour shoulder bumps mine\u2014wool coat, damp\u2014\nand neither of us apologizes.\n\nThe street steams. Taxis hiss past,\nthrowing up sheets of gutter water\nthat we lean away from in tandem,\na choreography we've never rehearsed.\n\nYour hand grips the umbrella's crook\nwhere my hand already is.\nThumb overlaps thumb.\nWe don't move them.\n\nThe rain drums harder. You shift closer.\nI can smell your shampoo\u2014something institutional,\nhospital soap or cheap hotel\u2014\nand this small knowledge of you\nfeels like trespass.\n\nWe reach the corner. The light changes.\nYou release first. The umbrella tilts back toward me\nas you step into the crosswalk,\nalready soaked, already gone,\nyour hurried shadow erasing into the downpour.\n\nI walk on alone, the umbrella suddenly enormous,\nits curve now hollow, now mine.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001163",
+      "topic": "a pear tree beside a cemetery road",
+      "form": "meditative poem with a turn near the end",
+      "title": "Fruit at the Fence",
+      "poem": "The pear tree leans toward the iron gate,\nits branches heavy with small green stones\nthat will sweeten only in darkness, only\nafter the first hard frost strips them clean.\nNo one planted it here. The road curves\nand the fence divides living from lying,\nand the tree grows at the fold, indifferent,\nits leaves the color of old pennies left\nin grass. A woman walks past with flowers\u2014\nnot for the tree. The blossoms fell weeks ago,\nwhite petals scattered on gravel, on headstones,\non the names of people who never tasted\nwhat this tree produces each year: the flesh\nturning gold, the flesh turning soft,\nthe stem releasing easy in your palm.\n\nThen I understand: the tree doesn't mourn.\nIt simply turns sunlight into sweetness\non both sides of the fence. A pear falls.\nA crow lands on granite. Another falls.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001105",
+      "topic": "a language class practicing apologies",
+      "form": "fragmentary modern lyric",
+      "title": "Sorry Practice",
+      "poem": "The subjunctive tense tastes like pennies.\nI'm sorry. I was sorry. I will have been\nsorry \u2014 which one lives longest in the mouth?\n\nSomeone's phone buzzes. No one looks up.\nWe conjugate regret like a verb\nthat refuses to conjugate, that splinters\ninto irregular shapes: lament, rue, the sharp\nintake of breath before words fail again.\n\nThe textbook says: *I apologize for my lateness.*\nBut lateness isn't the thing.\nIt's the thing underneath \u2014 the small\ncruelties we practice, the way sorry\nbecomes a magic word, becomes nothing,\nbecomes the space between what we meant\nand what landed, hard, on someone's skin.\n\nA girl reads hers aloud, stumbling over *forgive.*\nThe teacher nods. We all nod\nlike we understand what we're asking for,\nlike language can stitch back together\nwhat our ordinary carelessness has torn.\n\nOutside, traffic hums its indifferent song.\nWe're still here, conjugating, conjugating,\nthe words loose and worn as coins\npassed hand to hand, losing their shine.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001175",
+      "topic": "a weather vane turning before a storm",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Rooster Turns",
+      "poem": "The iron rooster on Marge's barn roof\ncaught the wind's first real argument\u2014\nthat sick-green light pressing down,\nand he spun from east to north,\nhis tail feathers screaming against the vane's rust.\n\nFor three days he'd pointed toward town,\ntoward the Methodist steeple and the pharmacy sign.\nThe grass had been terrible that way,\nall of it leaning like it knew something.\n\nNow he wheeled again, faster,\nhis painted eye\u2014red and furious\u2014\ntracking something the sky was muscling down.\nThe chickens below stopped their pecking.\nEven the pickup truck seemed to hold its breath.\n\nHe swung west, then northwest,\nmetal on metal, a shriek of prophecy\nthat cost him nothing to deliver.\nMarge stood in the doorway, hands on her hips,\nwatching her rooster read the air\nlike he'd been born with the code written in his copper bones.\n\nThe first fat drops hit before he'd finished turning.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000565",
+      "topic": "snow melting from a statue",
+      "form": "fragmentary modern lyric",
+      "title": "Thaw",
+      "poem": "The bronze hand opens. A coin of ice\nslides from the palm\u2014\n     one small weight leaving.\n\nWater beads the statue's face like fever.\nThe nose runs. Runs.\n\nBelow, the pedestal collects small rivers,\nthe name worn smooth already,\n     already illegible.\n\nA sparrow lands on the shoulder,\nshakes itself\u2014\n     more thaw, more trembling.\n\nThe stone drinks.\nThe metal sweats what winter held.\n\nIn the square, people pass.\nNo one looks up\nto see the figure becoming\nsomething other than itself,\n     becoming permeable,\n          becoming less.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001061",
+      "topic": "a moth trapped inside a lampshade",
+      "form": "elegy without overt sentimentality",
+      "title": "Nocturne",
+      "poem": "The moth batters the pleated silk,\neach impact a small percussion against the weave.\nIts powdered wings leave traces\u2014\ndust the color of old brick, of rust,\nof things that have aged into their truest shade.\n\nThe lamp stays on. It always does.\nThrough the translucent walls, the moth sees\nwhat it cannot reach: the dark beyond,\nthe June air thick with its own kind of light,\nthe cooler geometries of the porch screen.\n\nIts body is smaller than a thumbnail,\nits hunger geometric and precise.\nIt does not weaken so much as change direction,\nspiraling now toward the base,\nwhere the ceramic neck narrows to nothing,\n\nwhere it discovers the small port of truth:\nthe way out requires going down,\ninto the heat, past the bulb's white mouth,\npast the place where light becomes\nsomething other than what brought it here.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000236",
+      "topic": "the smell of oranges in winter",
+      "form": "elegy without overt sentimentality",
+      "title": "December Fruit",
+      "poem": "The crate sits in the garage where it won't freeze,\ncardboard softening at the corners, tape\npulling away from itself. One orange rolls\nagainst the concrete, stops beside a wrench\nyour father left three winters ago. I peel\nthe skin in spirals\u2014white pith under my nails,\nbitter oils stippling my fingertips\u2014\nand the smell comes up sharp and ancient,\nthe way it always did when you'd arrive\nwith boxes of them, Florida stamped in purple ink,\nyour hands already stained from the drive north.\n\nThe juice runs down my wrist, cold as October.\nOutside, the maples are stripped to bone.\nI eat the segments slowly, let each one\nrelease its bright acid against my tongue,\nand the garage holds the smell like a closed room\nholds a word someone said once and won't repeat\u2014\nnot sad exactly, but used up by repetition,\nthe way a photograph fades from being looked at.\n\nThe crate will collapse soon. The fruit will soften.\nI save nothing.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000637",
+      "topic": "wild horses near a radio tower",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Guy Wire",
+      "poem": "Tensioned steel threading through sage,\nyou hold the tower steady against its own\nreaching. The horses don't notice you\u2014\nthey pass beneath your humming, that low\nfrequency you've learned from wind,\nfrom lightning's near-miss last August.\n\nYour galvanized coat catches first light,\na thin geometry of necessity. The mares\nstop to lick the salt your sweating leaves,\nmineral taste of human purpose\nthey've adapted to like water holes.\nYou bear no weight they understand,\nyet everything depends on your angle,\nyour refusal to let the tower\ntopple into their grazing.\n\nWhen the signal goes down in storms,\nyou're what keeps the antenna singing\nabove the chaos of their hooves.\nThey've worn a path beneath you,\ndust rising in that narrow shade\nyou cast at noon\u2014\na geography of shelter\nmade entirely of tension.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000623",
+      "topic": "a pharmacy receipt used as a bookmark",
+      "form": "meditative poem with a turn near the end",
+      "title": "Receipts",
+      "poem": "The thermal paper yellows at the creases\nwhere it bent between pages 47 and 48,\na chronicle of small afflictions:\nomeprazole, ibuprofen, a cream\nfor the particular sting of winter.\nThe date stamps itself in fading purple\u2014\nMarch 18th, a Thursday, some year\nalready indistinguishable from the others.\n\nI marked my place with a pharmacist's judgment,\na ledger of what the body required,\nand forgot it there among the words\nof someone else's story. Now it surfaces\nlike a receipt from a life I lived briefly,\nitemized and totaled. The book\nhas traveled further than the pills ever did,\ncarried me through airports, bedrooms,\nback to itself.\n\nAnd I think how we bookmark our lives\nwith the wrong things\u2014not the passages\nthat move us, but the marginal receipts,\nthe pharmacy slips and gas station dates,\nwhat we grabbed in passing, what we paid for\nin those fluorescent moments\nbetween the shelf and the counter,\nbetween needing and having.\n\nThe paper is almost translucent now.\nSoon there will be nothing left to read.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 2.0,
+      "prompt_id": "poetry_topics_forms_v1_000880",
+      "topic": "a broken umbrella in a subway grate",
+      "form": "fragmentary modern lyric",
+      "title": "Grate",
+      "poem": "The umbrella's skeleton wedged between\nblack iron bars\u2014one spoke bent backward\nlike a finger refusing to point anywhere.\nRain still falls. The fabric hangs\nin wet strips, a flag surrendered.\n\nSomeone's gloved hand once gripped\nthis bamboo. The ferrule says *Made in Taiwan*,\nsmall letters worn smooth by thumbs.\n\nBelow: the subway's hot breath,\nthe fluorescent hum that sounds like\nten thousand fluorescent hums.\n\nThe umbrella doesn't drain.\nIt pools. Leaf debris gathers\nin the crook where metal fractured\u2014\na small archipelago of the discarded:\ntoken, bottle cap, a receipt for coffee\nno one drinks anymore.\n\nA woman steps over it without looking.\nThen another.\n\nThe rain keeps.\nThe grate keeps.\nThe umbrella stays open to both.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000907",
+      "topic": "a motel swimming pool in winter",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Drained Pool at the Starlight Motor Inn",
+      "poem": "O empty basin of cracked plaster, your walls\nthe color of old teeth, stained with the rust-\nbloom of a thousand summers' chlorine\u2014\nI praise your honest ugliness in February,\nthe way ice has colonized your deep end\nin delicate shelves, each ledge holding\na paperclip, a cigarette butt, a child's\nplastic ring, all suspended in the gelid dark.\nYour shallow end still holds three inches\nof water so still it could be mercury,\nand I love that too: how it catches\nthe grayscale afternoon and holds it\nlike a mirror refusing to flatter,\nshowing only what is: the chain-link fence,\nthe office neon (VACANCY in its burnt-out O),\nthe brown palm frond that drifted here\nin November and has not yet surrendered.\nNo one swims here. No one will until May.\nAnd yet you remain, crumbling monument\nto leisure, to the desperate hope\nthat bodies might be happy in water,\nthat chlorine could cure anything.\nYour emptiness is your only honesty.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000844",
+      "topic": "a fox crossing a soccer field at dawn",
+      "form": "prose poem with poetic compression",
+      "title": "First Light Crossing",
+      "poem": "The fox moves through the geometric grass where no one watches yet, where the field lines glow phosphorescent in the grayscale hour before sun. Its fur holds the color of rust, of old pennies, of last season's oak leaves\u2014a warmth the world hasn't earned back. The dewy grass darkens each paw print, a trail of small black flowers blooming backward. It pauses at midfield, that exposed center where the goalkeeper once stood, and turns its narrow skull toward the bleachers, toward the scoreboard frozen at 0\u20130, toward the chain-link fence that catches the first amber light like a grid of captured fire. Then it lowers its front legs, haunches high, and the field accepts it: not an interruption but a completion, the one true creature the grass was waiting for.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000468",
+      "topic": "a crow watching a funeral procession",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Crow's Arithmetic",
+      "poem": "A crow tilts its head on the telephone wire,\nwatching the hearse nose through the intersection.\nThe bird's eye catches light like a dropped coin\u2014\nobsidian, absolute. Below, the procession:\nsix cars with headlights burning in October noon,\ntheir brake lights blooming red as it turns the corner.\n\nThe crow shifts weight from foot to foot.\nIt has seen other things bundled and carried:\na child's mitten, a length of string, a button\nbright enough to merit hoarding. This box\nis larger, wooden, final in a way the crow\ndoes not think but understands\u2014the way\nit understands the difference between\na branch that holds and one that breaks.\n\nThe last car passes. The wire vibrates slightly.\nThe crow drops down to the empty street,\nwalks the yellow line with the stiff dignity\nof something counting: one step, one step,\neach talon marking the pavement\nlike a small, continuing signature.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

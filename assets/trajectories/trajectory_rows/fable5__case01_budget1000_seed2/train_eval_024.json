@@ -1,0 +1,226 @@
+{
+  "run": "fable5__case01_budget1000_seed2",
+  "call_idx": 24,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000808",
+      "topic": "a pianist playing for a silent film",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the Projectionist",
+      "poem": "You never saw me sitting in the pit,\nmy fingers finding chords you couldn't hear\nwhile Clara's face bloomed large and luminous\u2014\nher silent mouth, the tears that cost her nothing.\n\nThe reel spun forward; I kept pace with her,\nmy left hand pressing minor keys like bruises,\nmy right hand climbing toward the bright resolve\nshe never needed, didn't want, won't find.\n\nYou stood up there and fed the light through glass.\nI sat below and fed the dark its voice.\nWe both knew she was only painted cloth,\nyet still we held her up between us both.\n\nThe theater has closed. The film is dust.\nBut I can still play what you cannot see.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_001013",
+      "topic": "a dry fountain in a public square",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Fountain",
+      "poem": "The basin holds October leaves and dust,\na geometry of cracks where water pooled.\nA child I knew once threw a penny down\u2014\nI found it there last week, still wrapped in rust.\n\nThe spray-head's arms point nowhere now, bemused,\ntheir copper green, their purpose long unschooled.\nNo one remembers when the pump was ruled\ntoo old, too loud, too much a thing to trust.\n\nThe plaza throngs around it every day.\nThey sit on benches, eat their lunch, they pass,\ntheir footsteps quick, their eyes ahead or down.\n\nBut sometimes someone stops, and in that way\nof touching something broken made of brass,\nruns fingertips along its throat of stone.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000186",
+      "topic": "a phone booth in a desert town",
+      "form": "imagist poem focused on concrete details",
+      "title": "The Booth at Fifth and Main",
+      "poem": "The metal frame oxidized to rust the color\nof dried blood, receiver hanging like a spent\ncartridge. Inside, the floor collects sand grain\nby grain\u2014a desert taking back what town laid down.\nThe dial tone, when someone drops a coin,\nsounds like a trapped insect. Dust coats the glass\nso thick you cannot see the street beyond,\nonly your own face wavering back at you.\nA child once carved initials near the slot.\nThe phone book, yellow pages now turned brown,\nlists numbers for a hardware store long closed.\nYou lift the handset. Static fills your ear\nlike wind through canyon rock. The line goes dead.\nYou stand there anyway, pretending someone answers.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000451",
+      "topic": "a clock that stopped during a storm",
+      "form": "free verse with crisp line breaks",
+      "title": "The Hour Lightning Took",
+      "poem": "The clock face holds four thirty-two in amber light,\nthe moment when the storm's electric fist came down\nand stopped the pendulum mid-swing, left it caught\nbetween two beats, as if the air itself had frozen.\nRain still hammers the kitchen window where you stood\nwatching the seconds disappear into the dark.\nThe hands will not move forward now, or back\u2014\nthey mark a time that no longer exists, a door\nsealed shut between the thunder and what came after.\nI wind it sometimes, thinking the mechanism might\nremember how to count, but it forgets again\nthe instant that I let it go. Outside, the real time\nmoves ahead without us, indifferent, precise,\nwhile we stay here at half past four, waiting.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000817",
+      "topic": "a rooftop garden above traffic",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Tomato Cage",
+      "poem": "You stand four feet of rust-stained wire and hope,\nA tower where the city's noise falls flat,\nAnd I have driven nails through asphalt, rope,\nTo anchor you above the roaring mat.\n\nThe vines that climb your legs remember rain\nFrom weeks ago, their leaves still dusty-green,\nWhile sirens wail their loneliness again\nBelow the only quiet we have seen.\n\nYou do not know the hand that built you here\nBelonged to someone learning how to stay,\nHow plants grow best where no one interferes,\nHow distance makes the roots run deeper, gray.\n\nNow traffic hums its evening song beneath,\nAnd you hold up the fruit like held breath.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000427",
+      "topic": "a field where a house used to stand",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Fieldstone",
+      "poem": "The grey stone caught in your palm, still warm from sun,\nWeighs nothing now, though once it bore a wall.\nYou turn it over\u2014mortar dust will run\nBetween your fingers like a ghost's footfall.\n\nNo house remains to claim it or to speak\nOf rooms where someone's child learned how to walk,\nWhere winter drafts came whistling through the leak\nAnd evenings filled with ordinary talk.\n\nThe field remembers nothing but the grass.\nYet in your hand this stone holds fast the weight\nOf all the hands that set it down to last\u2014\nA threshold you have learned to excavate.\n\nYou pocket it, and turn back to the car.\nThe field extends. The stone grows warm, grows far.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000587",
+      "topic": "a fisherman mending a net at dawn",
+      "form": "short lyric poem",
+      "title": "Knots at First Light",
+      "poem": "The net spreads gray across his wooden bench,\nEach gap a fish that got away last week.\nHis fingers find the frayed and broken French\nOf twine; his needle moves where strands are weak.\nThe harbor water mirrors nothing yet\u2014\nJust dark on dark, the sky not born from night.\nHe ties and pulls, reknots the stubborn net,\nHis shoulders bowed against the coming light.\nA gull cries out; he does not look away.\nThe mesh takes shape beneath his weathered hand,\nEach knot the same as knots he tied yesterday,\nThe same he'll tie until he leaves this land.\n    The net grows whole. The sun begins to break.\n    He folds it up for his grandson's sake.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_001139",
+      "topic": "a tailor's chalk mark on dark wool",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "The Marks",
+      "poem": "A white line drawn across the shoulder seam,\na guide for needles, dust that won't stay put,\nthe tailor's hand that holds the fabric taut,\nand chalk that whispers where the scissors gleam.\n\nAnother mark below the armpit curve,\na waist line where the jacket learns to cling,\nthe measurements of someone you once knew,\nthe body's map before the final stitch.\n\nThe chalk rubs off on fingers, on your cuff,\na ghost of what was promised, what was true,\nand still the tailor marks and marks again,\nas if enough small lines could make you whole.\n\nOne final mark, the hem where love ran short\u2014\nthe thread pulls tight; the chalk dust fades to dust.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000474",
+      "topic": "a crow watching a funeral procession",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The Crow at Graveside",
+      "poem": "A crow lands on the iron fence and waits,\nits head cocked toward the slow processional.\nThe mourners in their dark coats file through gates\u2014\nyou always loved how birds refused the ritual.\n\nBlack feathers catch the same November light\nthat dulls the hearse's chrome and polish bright.\nThe crow hops closer, stepping left and right,\none eye fixed on the flowers, pale and white.\n\nIt doesn't know what death is, only knows\nthat gathered people sometimes drop their bread,\nthat grief makes human hands forget their close,\nthat someone's absence fills the space instead.\n\nThe bird will stay until the cars drive on,\nthen feast on what the living leave behind.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000605",
+      "topic": "a closed amusement park in rain",
+      "form": "narrative poem in compact stanzas",
+      "title": "Closed Season",
+      "poem": "The ticket booth's green paint curls back like skin.\nRain pools where children's shoes once kicked the dust.\nThe carousel horses, striped and gray, grow thin\u2014\ntheir poles collect the drip of rust and rust.\n\nYou took our daughter here one August night,\nwon her a stuffed giraffe at ring toss games.\nShe held it till the fair lights faded bright,\nthen lost it on the bench\u2014I never claimed.\n\nThe Ferris wheel's stopped cars creak in the wind,\neach gondola a small locked room of air.\nI walk the boardwalk where the planks are thinned,\nas if the park could sense that no one's there.\n\nThe rain keeps on. The gates stay chained and still.\nThe things we left behind are staying still.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000982",
+      "topic": "a child's drawing taped to a refrigerator",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Drawing on the Fridge",
+      "poem": "You hold it there with magnets, slightly bent,\na corner creased from where her small hand pressed,\nthe paper dimpled, still faintly warm and sent\nwith crayon dust that won't come off your chest.\n\nA house with windows bigger than the door,\na sun with spikes like dandelions gone wild,\nthe sky a strip of blue across the floor,\nand somewhere in the middle, one small child.\n\nYou've moved it twice to make more room for bills,\nbut always moved it back into the light.\nThe purple tree, the red that fills the hills\u2014\nyou study how she saw the world that night.\n\nThe tape will yellow; soon the paper tears,\nbut still you'll keep it, as we keep small prayers.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000171",
+      "topic": "a garden after everyone has moved away",
+      "form": "imagist poem focused on concrete details",
+      "title": "What Grows When No One Tends",
+      "poem": "The gate hangs crooked on one hinge; the bell\nThat rang when visitors came through now rusts.\nThe tomato stakes lean every which way. Well-\nWorn paths still mark where feet once pressed the dust.\n\nA clematis vine has split the fence rail clean.\nThe birdbath holds last winter's leaves and rain.\nWhere roses bloomed, the volunteers convene\u2014\nTall weeds with purple flowers, not maintained.\n\nThe mailbox leans against the post, half-full\nOf catalogues addressed to people gone.\nIn spring, the bulbs nobody planted pull\nTheir green shoots up like hands switched on at dawn.\n\nThe garden keeps its calendar, not ours.\nIt blooms without permission, without hours.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000329",
+      "topic": "a shipwreck visible at low tide",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "Low Tide at Seal Point",
+      "poem": "The ribs of the Mary Catherine rise again,\nsalt-bleached and listing where the sand begins,\nand I walk out to where you last were seen,\nthe wreck emerging like a second sin.\n\nThe brass fittings green with thirty years,\nthe hold still dark though sky pours down its light,\nthe captain's log wedged in the crushed-in hull,\nthe compass rose that spun but showed no way.\n\nA child's shoe caught between two wooden planks,\na rope that led to nothing but the rocks,\nthe bell that rang when waves began their work,\nand still I come back when the tide goes out.\n\nYou never surfaced. But the ship returns.\nEach low tide brings you closer, and I wait.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000073",
+      "topic": "a lighthouse during a power outage",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the Keeper",
+      "poem": "The light is out. I climbed the stairs to tell\nyou first, though you are gone three months now, gone\nto that mainland job, that other life. The bell\nrope hangs unused. The dark comes on and on.\n\nShips pass without the turning beam they need\u2014\nI hear their horns confused, searching the night.\nThe switchboard downstairs sparked and died; we read\nthe damage in the sudden, spreading blight.\n\nYou'd know what wire burned, what fuse to throw.\nI stand here with the flashlight in my hand,\nits narrow gold too small, too thin, too slow\nto touch the water or the rocks or sand.\n\nCome back and teach me how to be the light\u2014\nI cannot hold this dark alone, not right.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_001086",
+      "topic": "a wedding ring found in a swimming pool filter",
+      "form": "imagist poem focused on concrete details",
+      "title": "Gold in the Filter",
+      "poem": "The ring caught light between the plastic mesh,\na band of gold no wider than a nail.\nThe pool man's tweezers drew it from the trash\u2014\nlint, hair, and chlorine dust on its pale scale.\n\nInside, initials worn to ghost-script lines.\nThe stone, a diamond, small and clouded clear,\nsat heavy as the questions no one signs\nthe day they slip such promises in here.\n\nSomeone's hand released it. Slipped or lost.\nThe water held it months before we found\nthat tiny weight, that irreplaceable cost,\nthat small gold answer buried underground.\n\nWe called the number from the local news.\nNobody came. Nobody chose to choose.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 16,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000136",
+      "topic": "a satellite burning up over the ocean",
+      "form": "free verse with crisp line breaks",
+      "title": "Reentry",
+      "poem": "The satellite trembles through the upper dark,\nits solar panels catching fire like wings.\nYou're watching from the deck at three a.m.,\ncoffee gone cold in your hands, and there\u2014\na seam of light splits open across the sky.\nIt doesn't fall so much as come apart,\neach fragment a small stone thrown into black water.\nThe ocean takes them without a sound.\nYou think of all the signals it once sent,\nthe weather maps, the photographs of storms,\nthe voices it relayed from continent to continent.\nNow it's only rust and speed and ending.\nThe light fades. The dark returns entire.\nYou stand there holding your empty cup, alone.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 17,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000576",
+      "topic": "a bicycle chained to a tree for years",
+      "form": "imagist poem focused on concrete details",
+      "title": "Locked",
+      "poem": "The chain has rusted into the tree's bark,\nA wedding of neglect and circumstance.\nThe seat's torn vinyl peels in strips of dark,\nWhile spokes hold nothing but the sun's advance.\n\nThe pedals point to hours no one rode,\nThe handlebars wrapped thick with weathered tape.\nA plastic tag hangs from the frame, still showed\nA number no one calls to help escape.\n\nThe tree has swallowed half the metal frame;\nThe chain no longer serves to keep or hold.\nSomeone forgot this bicycle's name\nWhen youth grew up and seasons turned to cold.\n\nYet still it stays, as if its rider waits\u2014\nA ghost that leans against the rusted gates.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 18,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001101",
+      "topic": "a language class practicing apologies",
+      "form": "imagist poem focused on concrete details",
+      "title": "Sorry",
+      "poem": "The verb sits on the whiteboard, conjugated wrong.\nMaria's pen hovers above her notebook page.\n\"I am sorry. You are sorry. We were sorry.\"\u2014song\nThat no one sings at home. The teacher's stage\n\nShows how the mouth must shape around the sound,\nLips pressed, then released like a door swinging wide.\nSixteen students trace the words they've never found\nAt dinner tables, in the car, side by side.\n\nOne boy writes nothing, stares at his own hands.\nAnother reads aloud: \"I regret my mistake.\"\nThe teacher nods. No one here understands\nThat sorry lives in silence, in the ache\n\nOf what we'll never say to those we've hurt\u2014\nJust verbs, just tenses, conjugated dirt.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 19,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_001135",
+      "topic": "a tailor's chalk mark on dark wool",
+      "form": "fragmentary modern lyric",
+      "title": "Alteration",
+      "poem": "The tailor's chalk leaves its white scratch across\nthe shoulder seam where you have grown too wide,\na line that says *here* and *no further*\u2014moss-\nsoft powder that will brush away. Inside\n\nthe dark wool sleeps the shape you wore before.\nHer fingers trace the mark, her reading-glass\nmagnifies thread. The jacket on her floor\nremembers how your body came to pass\n\nthrough its sleeves, and now demands revision.\nShe'll stitch a new line parallel to this\nchalk ghost, and you will wear the small decision\nof a quarter inch\u2014the tailor's way of asking: *Is\n\nthis still yours? This skin, this life, this man\nwho no longer fits the cloth he always ran?*",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 20,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000011",
+      "topic": "a train station after midnight",
+      "form": "elegy without overt sentimentality",
+      "title": "Last Train",
+      "poem": "The fluorescent hum above the empty platform,\nA traveler's suitcase left beside the door,\nYour ticket stub still tucked into my form\u2014\nI read the date a hundred times before.\n\nThe departure board clicks through its useless names,\nThe vendors' carts stand shuttered, dark, and bare,\nA paper cup rolls slowly down the frame\nOf someone's seat; no one is sitting there.\n\nThe rails stretch out in parallel and fade.\nI walk them once, then turn back to the bench\nWhere you once slept, your head against my shoulder made\nA weight I carried lightly, without flinch.\n\nThe next train comes at dawn to take me on.\nI leave your suitcase where the light has gone.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

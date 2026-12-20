@@ -1,0 +1,226 @@
+{
+  "run": "haiku45__case02_budget1000_seed1",
+  "call_idx": 2,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000953",
+      "topic": "a piano left in an abandoned house",
+      "form": "meditative poem with a turn near the end",
+      "title": "What the Keys Remember",
+      "poem": "The piano sits in the corner where light comes through\nslats in the boarded window, dust motes\nturning gold then gray. Its black paint\nhas gone dull as old teeth. One leg\nshorter than the others, tilted\nlike it's listening to something beneath the floor.\n\nI lift the fallboard and the smell comes up\u2014\nmust and old oil, something sweet\ngone sour. The keys are yellowed ivory,\nsome stained brown where water got in,\nothers blank as erasers. Middle C is cracked\nclean across, and still I press it,\nstill it gives its thin, uncertain note.\n\nI try a scale but my fingers\ndon't know this language anymore.\nThen I stop playing, and for the first time\nI hear what was always there\u2014\nthe house breathing around me,\nthe mice in the walls,\nthe slow return of what was left behind.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000429",
+      "topic": "a field where a house used to stand",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Foundation",
+      "poem": "The field remembers in its own way\u2014\nhow the mailbox post still leans that direction,\nhow the timothy grows taller there,\nfed by something underneath that won't decompose.\n\nThe cellar hole holds last week's rain.\nA child's metal rake, rust-orange,\nleans against stones that once held up\nthe weight of sleep, of coffee cups,\nof arguments about the furnace.\n\nThe driveway's cracked asphalt island\nwhere someone backed out a thousand mornings.\nDandelions now, splitting the tar\nwith the patience of small, inevitable things.\n\nThe fieldstone corner sits exactly\nwhere the kitchen was, moss collecting\nin the mortar like the dust that gathered\nbehind the refrigerator nobody emptied.\n\nAt dusk, the heat still rises from that spot\ndifferently than from the rest of the field,\na warmth that remembers the slab beneath it,\nthe way a body remembers\nwhich side of the bed was theirs.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000905",
+      "topic": "a motel swimming pool in winter",
+      "form": "narrative poem in compact stanzas",
+      "title": "December at the Riverside Motor Lodge",
+      "poem": "The pool drains down to rust-stained concrete,\na bathtub ring of chemicals and leaves.\nTwo lawn chairs tip toward the deep end\nwhere a child's floatie, deflated pink,\ncollects the season's grit.\n\nThe office lights stay on all night.\nThe manager sleeps in room 7,\nhis truck angled toward the highway.\nA couple checks in with one suitcase,\nasks for the room farthest from the road.\n\nBy morning, frost seals the shallow end.\nA maintenance man arrives with a tarp,\npulls it across the deep like closing eyes.\nIt billows once, then settles,\ntrapping air in small white pockets.\n\nThe no-vacancy sign has been off\nsince September. The vending machine\nstill hums below the office window,\nits bottles sweating nothing,\nwaiting for hands that won't come.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000060",
+      "topic": "the first snow in a noisy city",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The First Snow Falls on Madison Avenue",
+      "poem": "The jackhammer stops. The snow comes down.\nA woman in a wool coat stops scrolling her phone.\nThe delivery guy parks his e-bike against a fire hydrant,\nwatches flakes dissolve on his gloved knuckles.\n\nTraffic doesn't ease, but something does\u2014\nthe usual hum softens under white.\nSteam rises from a vent grate and snow lands there,\nmelts, rises again as vapor.\n\nA child presses her face to a bus window.\nThe barista forgets to call out orders.\nFor maybe thirty seconds, the noise doesn't matter\u2014\nthe sirens, the construction, the couple arguing\noutside the bodega with their masks half-down.\n\nThe snow keeps its own time.\nIt doesn't apologize for being beautiful\nin a place built to rush.\nIt just falls, patient and indifferent,\non the awning of the dollar store,\non the shoulders of a man smoking outside the clinic,\non the crosswalk nobody uses properly.\n\nThe jackhammer starts again.\nThe snow continues anyway.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000755",
+      "topic": "a tailor measuring a wedding suit",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Last Fitting",
+      "poem": "The groom stands on the wooden platform,\narms spread like a scarecrow's,\nwhile Mr. Chen circles with his tape,\nmuttering numbers that sound like prayers.\n\nThe chalk dust rises from the coat seams\nwhere Chen's fingers work the fabric\u2014\na gray so dark it's almost blue,\nwith a weave that catches light.\n\nHe tugs the shoulder seam up half an inch,\npins it, steps back, squints one eye.\nThe groom's breath fogs the mirror.\nOutside, a truck rumbles down Fifth.\n\nChen marks the trouser break with careful chalk:\none finger's width above the shoe,\nthe way his father taught him,\nthe way his daughter will forget.\n\nThe jacket pulls tight across the chest\nwhere the groom's heart pounds,\nwhere the vows will live for five seconds\nbefore the kiss, before the cameras.\n\nChen feels the fabric with his palm,\nfinds the places where it wants to give,\nwhere it wants to hold.\nHe writes another number in his book.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000111",
+      "topic": "rain on a hospital window",
+      "form": "imagist poem focused on concrete details",
+      "title": "IV Drip",
+      "poem": "The rain doesn't know about the catheter.\nDoesn't know the woman in 412\nwatches it bead on the sill\u2014\neach drop a perfect lens\nrefracting the parking lot,\nthe sodium lights,\na crow picking at something silver.\n\nShe counts them the way\nshe used to count\nher daughter's heartbeats on the monitor.\nOne. Two. Seven.\nA drop slides down.\nThe others wait.\n\nOutside, the gutter clogs with leaves.\nThe rain keeps coming anyway,\npatient as saline,\ncold as the corner of this room\nwhere no one sits anymore.\n\nA drop hits the glass\nand doesn't break.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000647",
+      "topic": "a choir practicing in an empty school",
+      "form": "short lyric poem",
+      "title": "Choir Room, 3:15 PM",
+      "poem": "The fluorescent hum competes with their voices\u2014\nthirty mouths shaping the same vowel,\nthe same O that echoes off the cinder block.\n\nMrs. Chen taps her pencil. Again.\nThey start over. A girl in back\npicks at the hem of her hoodie.\n\nOne soprano cracks on the high note.\nThe tenors carry it forward anyway,\ntheir sound swimming through dust motes\nthe afternoon light makes visible.\n\nWhen they rest, the silence is worse\u2014\nhallway sounds leaking in,\na janitor's cart rumbling past the door.\n\nThey breathe together.\nMrs. Chen raises her hand\nand they find the place again,\ntheir voices building something temporary,\nsomething only they will hear\nin this room with the broken clock.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000617",
+      "topic": "a pharmacy receipt used as a bookmark",
+      "form": "short lyric poem",
+      "title": "Marker",
+      "poem": "The receipt's thermal paper curled at one edge,\ndrugstore logo faded to a ghost.\nIbuprofen, antacid, a lipstick I forgot buying\u2014\ntimestamps and item codes bleeding into the margin\nwhere it's been living between pages 247 and 248\nfor three months now.\n\nThe spine has creased it lengthwise.\nI can read the date: March 14th.\nThe total: $34.67.\n\nSometimes I pull it out to find where I was,\nand instead find the pharmacy\u2014\nthe fluorescent aisle, the pharmacist's hands\ncounting pills into a white bottle,\nthe woman ahead of me buying birthday candles\nand a greeting card.\n\nThe paper's so thin now,\nif I don't use it soon,\nit will disappear entirely,\nfade into the book's binding\nuntil it's just the smell left\u2014\nthat chemist's sweetness,\nthermal printing ink,\nand whatever day it was\nwhen I needed something small enough\nto fit inside my pocket.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000961",
+      "topic": "a supermarket aisle during a blackout",
+      "form": "free verse with crisp line breaks",
+      "title": "The Fluorescent Dark",
+      "poem": "The freezer door hangs open like a yawn.\nA woman's phone flashlight catches\nthe frost creeping across frozen peas,\neach one a small green eye going blind.\n\nSomeone left a shopping cart\nhalfway down aisle seven\u2014\ncereal boxes still stacked in the seat,\nthe child's fingerprints already fading\nfrom the plastic handle.\n\nA man stands before the yogurt section,\nphone raised. The light trembles across\nthe dates printed on the lids.\nHe reads them like they might change.\n\nThe automatic doors have sealed themselves.\nOutside, the parking lot is a field of dark cars,\ntheir windows reflecting nothing.\n\nA stock boy sits on a ladder,\none foot swinging, one foot still.\nHis name tag glows faintly where it catches\nthe ambient light from someone's flashlight.\n\nThe aisles stretch longer than they should,\nthe shelves more crowded now that you can't see\nwhat's actually there\u2014just the shapes,\nthe promise of everything behind the night,\nstill waiting to be chosen.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000240",
+      "topic": "the smell of oranges in winter",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "December at the Bodega",
+      "poem": "My mother buys them three pounds at a time,\nstacks them in the crisper drawer at home.\nThe bag costs two-ninety-nine. Outside, the sleet\nwon't quit. She peels one at the kitchen sink,\nher thumbnail breaking through the dimpled skin.\nThe smell hits like a small electric shock\u2014\nnot memory exactly, but the thing\nthat memory rides in on. She's humming.\nSome song from when her mother was alive.\nThe segments separate clean. She eats them\nstanding up, one after another, juice\nrunning down her wrist. The rind goes in\na ceramic bowl. Tomorrow she'll boil them\nfor the house, the way her own mother did.\nThe steam will cloud the windows. Everything\nwill smell like citrus, like some other season,\nlike the months when things still grow\nand the sun stays longer than it should.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001125",
+      "topic": "a meteor shower over a prison yard",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "Yard Time, August 12th",
+      "poem": "The inmates stood in their assigned squares\nwhen the first one dropped\u2014a bright scratch\nacross the chain-link sky. Nobody moved.\nThe CO's radio crackled. Nothing else changed.\n\nThen three more fell at once, and Martinez\npointed like a kid, his orange sleeve bright\nin the temporary light. The rocks came down\nlike someone emptied a toolbox above them,\n\neach one burning its own hole through dark.\nWashington counted aloud\u2014thirty-seven, forty\u2014\nhis voice cracking the way it did when he talked\nabout his daughter. The fence hummed electric.\n\nThey stood there until the show burned out,\nuntil the yard went back to its regular shadows.\nThe CO's blew his whistle. Nobody ran.\nThey walked back in slow, still looking up,\n\ntheir necks stiff from watching something\nthat wasn't meant to kill them, that didn't care\nthey were there at all, burning itself out\nsomewhere far above the razor wire.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000143",
+      "topic": "a satellite burning up over the ocean",
+      "form": "meditative poem with a turn near the end",
+      "title": "Reentry",
+      "poem": "The satellite comes down like a name\nnobody speaks anymore, fragmenting\nacross the dark Atlantic, each piece\na tiny meteoric fact burning down\nto nothing. I watch it online\u2014\nthe tracker says 7:43 PM, latitude\nand longitude coordinates I'll forget\nby morning. Metal and solar panels,\na decade of weather data,\nphotographs of ice sheets\nthinning like milk in water,\nall of it screaming through atmosphere,\nall of it turning to light.\n\nMy daughter sleeps upstairs.\nTomorrow she'll ask about clouds,\nwhy they're shaped like that,\nand I won't mention what falls\nfrom the sky nightly, how we've filled\nthe black with our instruments,\nour hunger to see everything.\nThe satellite breaks apart like an answer\nnobody wanted. The ocean takes it.\nThe ocean takes everything, and still\nwe keep launching, keep measuring,\nkeep our faces tilted up toward\nthe one part of the dark\nwe thought we could name.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000272",
+      "topic": "a river under an abandoned bridge",
+      "form": "short lyric poem",
+      "title": "Under the Spans",
+      "poem": "The river pushes through rust-orange girders,\nits surface wrinkled like an old face\nrefusing to look up. Concrete pillars\nstand in the shallows, stained where water\nlicked them year after year\u2014a tideline\nof algae and what might be oil.\n\nThe bridge holds itself above the current,\nits railings peeling white, no cars,\njust the hum of wind through the steel mesh\nand the sound of the water\narguing with stones.\n\nA beer can catches on a submerged branch,\nbobs, then continues downstream.\nThe sun breaks through the span's shadow\nand for a moment the river looks almost clean,\nalmost capable of forgetting\nthe weight it carries.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000171",
+      "topic": "a garden after everyone has moved away",
+      "form": "imagist poem focused on concrete details",
+      "title": "Abandoned Garden",
+      "poem": "The tomato cages rust orange.\nA single marigold blooms between cracked pavers.\nThe hose coils on itself, gray-green,\npooling brown water where the nozzle drips.\n\nMint has overtaken the herb bed\u2014\nsmall leaves, persistent smell when stepped on.\nThe arbor leans. One post has rotted\nwhere it met the earth.\n\nSomeone's stakes remain: wood markers\nlabeled in faded ink, names of varieties\nno one will harvest.\n\nA robin's nest in the downspout,\nlined with dryer lint.\n\nThe fence slats cup and bow.\nIn the raised bed, thistle and chickweed\nhave broken through the old mulch,\nwhich has become black, almost soil.\n\nThe gate hangs open.\nIts hinge creaks in the wind,\nthough no one is coming through,\nthough no one has left anything inside\nworth closing it for.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000602",
+      "topic": "a closed amusement park in rain",
+      "form": "short lyric poem",
+      "title": "Rusted Season",
+      "poem": "The carousel horses weep varnish.\nRain pools in the ticket booth,\ncoins glinting like things not yet drowned.\n\nA child's sneaker, left-footed,\nwedged between planks of the boardwalk.\nThe funhouse mirrors fog over\u2014\nno one left to distort.\n\nPigeons nest in the bumper cars.\nCotton candy machine still sticky,\npink dust matted to the glass.\n\nThe Ferris wheel's bottom car\nholds three inches of water,\na soda bottle cap\nspinning slow circles.\n\nWater beads on the closed gate's chain,\neach drop a small lens\nreflecting nothing but sky.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 16,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000809",
+      "topic": "a pianist playing for a silent film",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What the Pianist Plays",
+      "poem": "The organist's fingers find middle C as the leader flickers silent,\nThe organist's fingers find the tremolo stop as the woman's mouth opens,\nThe organist's fingers find the bass pedal as the man's fist clenches,\nThe organist's fingers find the swell box as the child's face tilts toward light,\nThe organist's fingers find the vox humana as blood blooms on the actress's cheek,\nThe organist's fingers find the diapason as the horse rears in the street,\nThe organist's fingers find the soft pedal slipping as the lovers' hands nearly touch,\nThe organist's fingers find the keys slick now, slick with sweat and intention,\nThe organist's fingers find the tempo accelerating beyond what the score allows,\nThe organist's fingers find themselves playing what is not written\u2014the gasp, the gunshot, the silence,\nThe organist's fingers find no rest between scenes, no breath, no mercy,\nThe organist's fingers find the climax arriving too soon, arriving late, arriving exactly when two hundred people in the dark need it most.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 17,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000105",
+      "topic": "a letter found inside a library book",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "Pressed Between Pages 347 and 348",
+      "poem": "A blue envelope fell out when I cracked the spine,\nthe kind with a window showing an address in faded pen.\nDear Marcus, it started\u2014no date, no stamp\u2014\nI'm reading this book because you said to,\nthe one about the man who leaves everything.\nPage 347. I've been stuck here three weeks.\nThe margins have my coffee rings, my doubts underlined.\nYou were right about chapter nine.\nI marked it. I'm marking time instead of living.\nThe librarian didn't see me slip it back,\ntucked it deeper where the binding cracks,\nwhere the glue has given up its job.\nMaybe someone else will find it next year,\nsomeone also afraid to turn the page,\nand they'll know they're not the first\nto hide their unfinished thoughts\nin a borrowed book, waiting for the ending\nsomeone else already wrote.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 18,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001053",
+      "topic": "a moth trapped inside a lampshade",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "Prisoner of Light",
+      "poem": "The moth batters its papery wings against\nthe cream-colored shade, again, again,\neach impact a soft sound like fingernails\ntapping on a closed window. The bulb\nwarms its thorax. It cannot understand\nthis: the light is here, the light is everywhere,\nyet the darkness it needs lives just beyond\nthe curved walls. Its antennae twitch,\nsensors firing at the hot filament.\nOutside, the June night hums with others\nof its kind, drawn to the porch, the driveway,\nthe neighbor's fluorescent garage. This one\nspirals lower, wings dulled by repeated contact,\nby the heat that was supposed to mean\nsomething. It rests on the rim, trembling,\nas if stillness might finally teach it the way out.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 19,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000721",
+      "topic": "a comet seen from a nursing home window",
+      "form": "free verse with crisp line breaks",
+      "title": "Visitors",
+      "poem": "The comet sits above the parking lot\nlike a smudged thumbprint on black glass.\nMrs. Chen presses her forehead to the window,\nbreath clouding the pane.\nShe hasn't left this room in fourteen months.\n\nThe tail bleeds across Orion\u2014\na comma spliced into the sky's sentence.\nHer daughter called it a once-in-a-lifetime thing.\nMrs. Chen remembers when her lifetime\nstill had distance in it.\n\nThe night nurse brings pills in a paper cup.\nThe comet doesn't move.\nNeither does Mrs. Chen.\n\nDown the hall, someone's TV flickers.\nA toilet runs in the bathroom.\nThe comet keeps its vigil\nover the recycling bins, the employee parking,\nthe dented minivan that belongs\nto whoever takes the graveyard shift.\n\nShe traces the tail with one finger\nagainst the cold glass.\nIt leaves a mark, then nothing.\nTomorrow the comet will be gone.\nSo will she, probably.\n\nNot tonight though.\nTonight they're both still here,\nwatching each other through the dark.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 20,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001137",
+      "topic": "a tailor's chalk mark on dark wool",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Tailor's Apology",
+      "poem": "You think a line is nothing. A scratch of chalk\non charcoal wool, the kind you paid good money for,\nand now there's this\u2014this ghost mark running\nfrom your armpit to your ribs, bright as a scar.\nI see you looking. Don't. It comes out. Everything\ncomes out in the wash. I've been doing this thirty years,\nthreading needles thinner than your eyelash,\nand I know what stays and what dissolves like it never was.\nBut you're already imagining it won't, aren't you?\nAlready composing the complaint in your head,\nthe way I ruined something perfect. Here's what you don't know:\nthat line is mercy. It's me saying where the knife goes,\nwhere I'll separate what you are from what you're meant to become.\nWithout it, I'm just guessing. With it, I'm honest.\nIt's the only mark I make that I don't hide.\nSo let it sit there. Let it bother you a little.\nThat's how you know something's being altered, something's being fixed.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

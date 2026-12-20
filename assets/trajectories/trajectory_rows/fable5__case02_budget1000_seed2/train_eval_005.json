@@ -1,0 +1,138 @@
+{
+  "run": "fable5__case02_budget1000_seed2",
+  "call_idx": 5,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000675",
+      "topic": "a city bus crossing a bridge at sunrise",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The 6:47 A.M. Westbound on the Hawthorne Bridge",
+      "poem": "The bus lurches forward at the stoplight on Alder, diesel engine\n    grinding its same old song, and Mrs. Chen in the back\n    clutches her phone showing her daughter's ultrasound\u2014a smudge, a possibility\u2014\nwhile the driver, Marcus, who's been running this route for nineteen years,\n    notices the light hitting the water different today, copper and fractured,\n    notices the new kid in the backwards baseball cap vaping by the window,\n    notices the woman in the blue scrubs crying silently into her mask\nas the bus tilts onto the bridge's spine and the city drops away below,\n    all those sleeping people in their apartments, all that longing\n    folded into the small hours, and the sun cracks open the sky\n    like an egg nobody asked for, like grace arriving exactly on schedule,\n    and Mrs. Chen looks up from the ultrasound and sees her own face\n    reflected in the glass\u2014older than she remembers, worn in new places\u2014\nand she thinks of her mother who crossed oceans, and her mother's mother,\n    and the bus keeps moving, always moving, carrying them all\n    toward whatever comes next, toward the east side where the warehouses\n    are being converted to lofts, toward jobs and hospitals and the people\n    they will disappoint or hold, and the driver doesn't know it yet\n    but he's been teaching his daughter to drive and today is the last day\n    she'll ask him for help with anything, and the light keeps falling\n    like it has something to tell them\u2014that nothing arrives on time,\n    that everything is already ruined and beautiful, that we're all just\n    trying to get across.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001089",
+      "topic": "a wedding ring found in a swimming pool filter",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "What the Filter Held",
+      "poem": "The ring came up in the mesh basket Tuesday morning, gold gone\ngreen at the edges, the stone\u2014some kind of crystal or glass\u2014\nfilmed with algae like a cataract. The pool man held it\nbetween his thumb and finger, turning it under the sun where it caught\nnothing, gave nothing back. Three initials inside, worn nearly smooth:\nJ to M, 1987. Thirty-some years of chlorine, or maybe just\nsix months, or maybe it slipped off last weekend when someone\ndove too deep trying to touch bottom, trying to prove something\nabout themselves to the teenagers watching from the shallow end.\nI called the number on the fence, the house two blocks over,\nbut no one answered, the lawn uncut, the mailbox rusted shut.\nI left it on their porch in a baggie. By Friday the baggie was gone\u2014\nwhether taken by them or blown into the street I'll never know.\nLast night I dreamed the ring was heavy as a stone, that I wore it,\nthat it fit perfectly, that I couldn't remember whose initials they were,\nonly that they meant something once, that someone stood in front of witnesses\nand believed in the weight of it, believed it would hold.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000120",
+      "topic": "rain on a hospital window",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Third Floor, 3:47 AM",
+      "poem": "The rain came down like it had a grudge, like it had been waiting\nall week to find the hospital and wouldn't stop its work,\nand Marcus in 314 couldn't sleep anyway, his mother's breathing\na metronome he'd memorized over seventy-two hours, beep and hiss,\nbeep and hiss, so when the water started its percussion on the glass\nhe watched it like it was the only honest thing in the room,\neach drop its own small argument against the IV lines and monitors,\nagainst the fluorescent noon that never ended, against his phone\nwhere his ex had texted *how is she* at 2 AM like grief\nwas suddenly her business again, and he didn't answer, just\nwatched the water find the seams in the window frame,\nwatched it pool and race and disappear, watched it come again\nin sheets so thick the parking lot below became a theory,\nwatched it because his mother's oncologist had said *we'll see*\nwhich meant *no*, which meant *maybe three months if she's lucky*,\nand Marcus thought about luck then, about how the rain\ndidn't choose where it fell, didn't care about clean windows\nor dying women or men at three in the morning who couldn't cry\neven though their chest was a closed fist, and he pressed his forehead\nagainst the cold glass and for the first time in three days\nhe wasn't grateful for the hospital's shelter, wasn't grateful\nfor the climate control or the expertise, was just furious\nat the rain for being so indifferent, so relentlessly alive,\nso certain it would return tomorrow and the day after,\nso sure of its own continuation.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000887",
+      "topic": "a beekeeper removing a hive from a church wall",
+      "form": "short lyric poem",
+      "title": "Removal",
+      "poem": "The beekeeper's hands move through June light like someone\ndefusing something, like someone who knows the difference\nbetween fear and respect. Thirty thousand bees\nhave built their geometry into the limestone,\ninto the mortar between stones laid in 1887,\nand he does not apologize to the priest\nwho watches from the vestry door, who has already\ndecided this is a sign of something\u2014\nthe beekeeper does not care what.\nHe lifts the first comb the color of old ivory,\nheavy as a child's skull, and the bees climb his arms\nlike they are climbing toward a queen he cannot see.\nThe church smells like honey and dust and the particular\nmustiness of pews where no one sits anymore,\nwhere the organist quit in March, where the hymnal pages\nhave gone the color of weak tea. He thinks of his daughter\nasking why bees matter, and he does not say\nbecause they are disappearing, because everything\nuseful is disappearing, because sometimes you save\nwhat you can reach, even if it means\nstanding alone in a dead church at dusk\nwith ten thousand bees in a box, with the understanding\nthat they will leave here and build again, and again,\nand never once will they thank him for it.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_000697",
+      "topic": "a locksmith opening a stranger's door",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Pick Set in Its Velvet-Lined Case",
+      "poem": "You small instruments of access, your steel shanks worn silver\nat the working ends where ten thousand locks have taught you\ntheir particular geometries, their individual resistances\u2014\nI watched Marcus the locksmith from Roto-Rooter, invoice #47829,\nslide you from your burgundy case at 2:47 p.m. on a Tuesday\nwhen Mrs. Chen's daughter couldn't find the key to her mother's apartment,\nthe one in Forest Hills where the old woman still lived though she'd stopped\nanswering the phone three weeks ago, and your tension wrench\nwent in first, that small L-shaped prophet feeling for the bind,\nthen your hook pick, your rake, each one a question asked\nin the language of tumblers and springs, and I heard you working,\nthat faint metallic whisper, almost musical, almost obscene,\nthe sound of the lock's secrets being coaxed into alignment,\nand when it clicked\u2014that small definitive sound like a sigh\u2014\nI realized we were entering a space that wasn't ours,\nthat these tools in your burgundy case had made you\na kind of thief who was also a savior, depending on the story,\ndepending on what we found behind that door:\nthe silence we found, the three weeks of silence,\nthe cold apartment that smelled like jasmine tea gone bad,\nthe body on the bed, arranged almost peacefully,\nand Marcus saying quietly into his phone: \"Yeah, send someone,\"\nwhile you lay in your case beside his leg, having done\nexactly what you were designed to do, having kept no secrets,\nhaving opened everything, having solved nothing.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000323",
+      "topic": "a shipwreck visible at low tide",
+      "form": "meditative poem with a turn near the end",
+      "title": "What the Shoals Return",
+      "poem": "The wooden ribs of the Mary Catherine surface each October when the moon pulls\nthe Atlantic back like a sheet from a bed where something has died,\nand we walk out across the exposed dark sand still warm from its covering,\nour sneakers squeaking against the mineral-packed floor, my daughter pointing\nat the barnacles crusted white as calcium deposits on bone, at the iron bolts\noxidized the color of old pennies, at the hull's curve still holding its intention\nto float though it has held nothing but water and small fish for forty-three years.\nShe asks what happened to the people and I say a nor'easter in 1981, February,\nthe captain was a man named Kowalski, or maybe Kowalski's son\u2014I don't remember\u2014\nand seven others whose names are in the maritime museum in Portland but not\nin my head where I've only stored the fact of their drowning, the abstract mathematics\nof loss, until now, until she kneels and touches the wooden plank soft with rot,\nasks if they knew, if they felt it happening, and I understand she's asking\nwhat I've never asked, that she's asking how long the cold takes, how long\nbefore the body stops its argument with the water, and I see that I brought her here\nnot to teach her about history or the indifference of weather or the useful lesson\nthat we are small, but because I needed to show her something that doesn't disappear,\nsomething that keeps returning, that even when covered by sand and tide and years,\npushes back up through the dark to be examined again, to be known by the living,\nand I think of her mother who died when she was four, how my daughter asks me\nwhat she looked like every month or so as if each time is the first time,\nas if the story hasn't been told, and I tell it again, the small details I have left,\nand she listens like she's learning it for the first time, and I see now\nthat this is how we survive: not by letting things stay buried, but by walking out\neach year to the shoals when the tide goes out, to touch what was lost,\nto say the names aloud even if we've gotten them wrong, to let our children\nhold the wreckage, and in holding it, hold us, hold what remains.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000071",
+      "topic": "a lighthouse during a power outage",
+      "form": "elegy without overt sentimentality",
+      "title": "The Light Keeper's Shift, November 14th",
+      "poem": "The diesel generator failed at 11:47 p.m. according to the maintenance log\nno one bothered to update, and the beam went out like a held breath,\nlike my father's eyes when he finally stopped looking toward the door,\nand I stood in the lamp room at Heceta Head watching the darkness\ncollect itself into something almost purposeful, almost like arrival.\nThirty-seven ships passed that night\u2014I counted, though I had no radio,\nno way to warn them, just the sound of their horns, each one a small\nanimal calling into the nothing, and below me on the rocks the tidepools\nheld their small fires of bioluminescence, dinoflagellates spinning in the black,\nand I thought how we light what we need to see, how my mother used to\nleave the porch light burning even after I moved across three states,\nhow I never called to tell her not to, how the electric bill climbed\nand climbed like something that refused to accept its own irrelevance.\nWhen the crews arrived at dawn with their parts and their clipboards,\nI didn't tell them about the ships, about how their captains had learned to read\nthe absence itself, the negative space where light used to be, the way\na blind man learns the room by what it doesn't give him.\nThey replaced the bulb anyway. The beam came back at dusk, precise\nand brilliant, and everyone slept better, everyone felt safer, and nothing\u2014\nabsolutely nothing\u2014had changed about the dark that waited just beyond it.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000047",
+      "topic": "the first snow in a noisy city",
+      "form": "short lyric poem",
+      "title": "First Snow on Atlantic Avenue",
+      "poem": "The plows haven't come yet, just the salt trucks,\nand the snow is still clean enough to see the city through it,\nthe fire escape on the bodega, the neon Bud sign,\nMrs. Chen's reflection in her shop window as she sweeps\nthe accumulation from her threshold at 6:47 a.m.,\nher broom making that sound like a thousand small apologies.\nThe K train rumbles underneath and the snow shivers.\nA man in a peacoat\u2014actually a pea coat, the fabric\ncoming unseamed at the shoulder\u2014stops in the middle of the sidewalk\nand just stands there, his face tilted up,\nand I think he might be crying but it could be the cold,\nthe way cold makes your face do things without permission.\nThe traffic light at the corner blinks red, red, red\nonto the whiteness, and a delivery truck from Russo's Bakery\nidles, its brake lights painting the snow pink,\nand inside that truck are probably still-warm loaves\nnobody's going to want to eat because everyone's distracted,\neveryone's watching the sky do this impossible, ordinary thing,\nand I'm thinking about my father who died in April\nand how he never saw the first snow that year,\nand how that seems important somehow,\nhow the seasons didn't wait for him to be ready,\nhow the city just went on being loud and beautiful\nand indifferent to his absence,\nand how right now, in this moment,\nthat feels like the most honest thing I know.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000121",
+      "topic": "a farmer listening to distant thunder",
+      "form": "free verse with crisp line breaks",
+      "title": "Storm Coming in from the West, 4:47 PM",
+      "poem": "The combine sits idle in the northeast corner where I left it,\none header still raised like a hand asking a question\nnobody's going to answer today. The sky's that particular green\nthey don't have a name for, that color between bruise and envy,\nand the thunder\u2014not close enough yet to rattle the silo bolts\nbut close enough that I've stopped pretending to check the soil\nmoisture on the eastern forty. My father used to say you could tell\nhow far by counting, that every five seconds meant a mile,\nbut my father also said a lot of things that turned out to be negotiable:\nthat hard work compounds like interest, that the land remembers\nwho tends it, that staying put means something. The rumble again,\nlonger this time, the kind that travels through your sternum\nbefore your ears catch up. I'm thinking about the soybeans\u2014\nnot yet ready, still that vulnerable lime-green, still susceptible\u2014\nand my daughter who texted from Columbus two hours ago,\nthe kind of text that means she's not coming back for Thanksgiving,\nthat means something's shifted in how she sees this place,\nthe way thunder shifts the light, the way it makes you stand\nin the yard doing nothing but wait, calculating loss\nin increments of five-second silence, knowing the storm\nwill arrive whether you're ready or whether you've spent\nyour whole life getting ready, whether you've planted anything\nworth saving.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_001108",
+      "topic": "a language class practicing apologies",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the One I Haven't Named",
+      "poem": "Dear absent architect of my silences, today in Room 307 of the language building\nwhere the radiator hisses its single note and Marcus kept checking his phone,\nwe practiced saying sorry in seven conjugations, the instructor\u2014Ms. Chen, who has\na daughter in Singapore she hasn't seen in three years\u2014wrote on the board:\nLo siento, Je suis d\u00e9sol\u00e9, Mir tut es leid, and we went around the circle,\neach of us apologizing for something we hadn't done, or had done exactly,\nand when it came to Jennifer she said \"I'm sorry I didn't call my mother back\"\nand the room went quiet except for the radiator's metallic breath,\nand I thought of you, not because you're my mother or because I haven't called,\nbut because there is a way of saying I was wrong that requires a witness,\nrequires the other person to be absent enough that you can finally speak,\nand the instructor said \"Now apologize in the past tense, apologize for something\nalready finished,\" and we did, we conjugated our regrets into something that happened\nto someone else, and I apologized for the October rain in 2019, for the way\nI held the phone without speaking, for the silence that was also a kind of speaking,\nand Marcus translated it into German and the instructor nodded and wrote a check mark\nand I realized that apology is just another way of saying: I know you're not here\nand that's partly why I can finally say this, that's partly why the words\ncome out shaped like something true, like something that might reach you\neven though you won't hear it, even though the semester ends in four weeks\nand we'll all scatter and Jennifer will call her mother and Marcus will delete\nthe group chat and I will still be holding this letter I'm writing to you\nin a language I'm just learning, watching the chalk dust fall like snow\non Ms. Chen's desk, like snow on the daughter she cannot reach, like snow\non everything we meant to say and didn't, everything we're only saying now.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000415",
+      "topic": "the moon over a laundromat",
+      "form": "fragmentary modern lyric",
+      "title": "The Moon Witness at Spin City Laundromat on Route 9",
+      "poem": "The moon doesn't care about the lint trap overflowing\nor Marcus from the night shift dropping quarters into machine 7\nthe way a priest drops wafers on a tongue,\ndoesn't care that his ex-wife's pillowcase is in there\nstill holding the shape of her head, the sweat stain at the edge\nthat smells like her drugstore shampoo, that particular\ncoconut-chemical ghost he can't wash out of his own hair.\nThe moon hangs there anyway, indifferent and full,\npressing its face against the plate glass like a child,\nwatching him fold and refold the same fitted sheet\nseven times, eight times, because the corners\nwon't cooperate, because his hands are shaking,\nbecause the fluorescent tubes overhead buzz\nwith a frequency that mimics his mother's voice\ncalling him useless in the basement of his childhood.\nThe moon cares nothing for the Spanish-language sign\ntaped to the coin machine, nothing for the teenager\ntexting in the plastic chair, nothing for this particular\nTuesday in March when Marcus is forty-three\nand has forgotten what his own bed looks like.\nBut I care. I watch the moon watch him watch the clothes\ntumbling behind the glass drum, round and round,\nand I understand that we are all just trying to get clean,\nthat some of us will never make it,\nand that the moon will keep its vigil anyway,\nindifferent as a judge, as a god,\nas a witness who will never testify.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000036",
+      "topic": "moss growing over a broken machine",
+      "form": "imagist poem focused on concrete details",
+      "title": "The Thresher in the North Field",
+      "poem": "Green threads through the intake valve.\nRust blooms where the belt snapped in '03.\nMoss loves the Honda engine block\u2014\nsoft pelt of it, emerald where July doesn't reach.\nA spider's filament between the tines.\nThe hopper mouth: dark, half-full of last year's chaff,\nnow mulch, now soil-in-waiting.\nMoisture beads on the feathered leaves.\nSpores settle in the cooling fins like dust,\nlike the dust my father wiped from his hands\nthe day he parked it here, said *enough*,\nwalked back to the house where my mother\nwas already packing his things into boxes\nmarked *DONATE* in her careful capitals.\nThe moss knows nothing of this.\nIt simply arrives, simply stays,\nturning decay into a living thing,\nsoft as the hair I found in his comb\nweeks later, still coiled there,\nstill waiting to be used.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

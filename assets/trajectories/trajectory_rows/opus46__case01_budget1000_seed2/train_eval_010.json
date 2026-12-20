@@ -1,0 +1,116 @@
+{
+  "run": "opus46__case01_budget1000_seed2",
+  "call_idx": 10,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 2.0,
+      "prompt_id": "poetry_topics_forms_v1_000264",
+      "topic": "an empty theater before rehearsal",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Before the Lights",
+      "poem": "The stage holds its breath, bare boards\ncatching dust motes in the window's angle.\nA single chair sits center, abandoned.\nIn the wings, coiled rope and sandbags\nwait like sleeping animals.\n\nThe red velvet seats rise in their rows,\nempty eyes that will soon see\nwhat no one has decided yet.\nA coffee cup on the director's table,\nlipstick stain on the rim, cold.\n\nSomewhere backstage, a door closes softly.\nThe rigging chains hang motionless.\nA script lies open to page three,\nmargin notes in three different hands\narguing in pencil.\n\nThe curtain is drawn. Nothing moves\nexcept the slow fall of afternoon\nthrough the high windows,\nrehearsal an hour away still,\nthe stage perfectly patient, perfectly still.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 2.0,
+      "prompt_id": "poetry_topics_forms_v1_000062",
+      "topic": "a lighthouse during a power outage",
+      "form": "short lyric poem",
+      "title": "Unlit",
+      "poem": "The beam has stopped its turning.\nSalt wind moves through the gallery,\ntouching the cold lamp's glass.\n\nBelow, ships feel their way\nlike blind men with canes,\nthe horizon erased.\n\nA gull lands on the railing\u2014\nno warning light to scare it off.\nIt preens, indifferent.\n\nThe keeper climbs down empty stairs.\nIn the cottage, he lights candles,\ntheir small flames reflected nowhere important.\n\nOutside, the dark is complete,\nthe way it must have been\nbefore anyone thought to warn the living.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000766",
+      "topic": "a ferry horn in dense fog",
+      "form": "free verse with crisp line breaks",
+      "title": "Foghorn",
+      "poem": "The horn splits the gray\u2014\na brass throat calling\nthrough milk-thick air.\n\nOne long bleat,\nthen silence\nwhere the opposite shore should be.\n\nGulls scatter\nfrom the rail,\ntheir cries swallowed whole.\n\nThe captain leans out,\nhands the wheel to instinct,\nthe ferry's nose pressing forward\ninto nothing.\n\nAnother blast,\ncloser now\u2014\nthe answering horn\nfrom some other vessel\nequally lost.\n\nA buoy clangs.\nWater slaps the hull.\n\nWe are here,\nwe are moving,\nwe exist,\nthe horn insists,\nits voice the only solid thing\nin this dissolving world.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000133",
+      "topic": "a farmer listening to distant thunder",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to My Brother in the City",
+      "poem": "Dear Tom,\n\nThe sky this afternoon turned the color of old bruises\u2014\npurple-green above the south field where the corn\nstands shoulder-high and waiting. I heard it first\nas a low growl, the way the dogs hear it,\ntheir ears pricked toward something I couldn't see.\n\nNow it comes again, that sound like furniture\nbeing dragged across heaven's floorboards,\nrolling in from beyond the tree line where the creek bends.\nThe air tastes like iron and split stone.\n\nI'm standing at the fence post where we carved our initials,\nwatching the light go strange and diagonal through the clouds,\nand I thought of you in your office with its sealed windows,\nhow you never learned to read the land the way it speaks\u2014\nnot in words, but in the weight of waiting,\nthe particular silence before a storm breaks open.\n\nThe thunder rolls closer now. The cattle have scattered to the barn.\nI should go in too, but I'm listening instead\u2014\nreally listening\u2014the way you never do anymore.\n\nYour brother",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000343",
+      "topic": "a grandmother's sewing drawer",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "What Remains in the Mahogany",
+      "poem": "Dear Mother,\n\nI opened your sewing drawer today\u2014that shallow one\nyou kept beside your chair, where your hands lived\nhalf the afternoon. The needles still stand\nin their paper packet, numbered by size.\nYour thimble, dimpled silver, smaller than my thumbnail.\nA spool of navy thread, mostly gone,\nwound down to the cardboard. Buttons in a tin:\nmother-of-pearl from your wedding dress,\nblack plastic from a coat you wore to funerals,\none amber button orphaned, its twin long lost.\n\nThe needle threader you could never find\nsits coiled in the corner, brass and useless now.\nYour reading glasses resting on a half-finished hem,\nthe fabric still pinned as your hands left it.\nI do not know what dress this was,\nwhose shoulders it would have graced,\nor if you ever returned to finish it.\n\nI am learning what you knew with your fingers:\nthat patience lives in small compartments,\nthat some work is never meant to be completed.\n\nYour daughter",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000542",
+      "topic": "a map with one town circled",
+      "form": "short lyric poem",
+      "title": "Red Circle",
+      "poem": "The map's creases fork like veins,\ncoffee-stained at the edges where\nmy thumb has worn the paper thin.\nOne town circled in ballpoint red\u2014\nthe ink has bled through to the back,\na small wound in the paper.\n\nI've memorized the roads leading there:\nRoute 9 curves past a reservoir,\nthe state forest blooms green\nin the cartographer's careful hand.\nDistance rendered in inches,\nin the space between my fingernail\nand the next joint.\n\nThe circle wobbles slightly,\ndrawn by someone's uncertain hand\u2014\nmine, probably, months ago\nwhen I still believed in arrivals.\nThe town itself is barely visible:\na dot with a name I've stopped pronouncing.\n\nNow the map lives folded in my glove box,\nthat red circle fading like a scar,\nand I take different routes.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000721",
+      "topic": "a comet seen from a nursing home window",
+      "form": "free verse with crisp line breaks",
+      "title": "The Visitor",
+      "poem": "A smudge at first,\nthen unmistakably a tail\u2014\ngossamer, bent.\n\nMrs. Chen leans forward in her wheelchair,\nbreath fogging the glass.\nThe night sky splits open\nlike her granddaughter's letters,\ninfrequent and careful.\n\nShe remembers the last one:\nforty-three years ago,\nher husband pointing at the dark,\nhis hand warm on her shoulder.\n\nThis comet doesn't know\nabout arthritis,\nabout the plastic cup on her nightstand,\nabout the aide who comes at six.\n\nIt simply arrives,\ntrailing dust and time,\nindifferent as a passing car\u2014\nexcept it's not passing.\nIt's traveling toward something\nshe'll never see.\n\nShe presses her palm to the cold pane.\nTomorrow the nurses will find her there,\nstiff-fingered, smiling.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000722",
+      "topic": "a comet seen from a nursing home window",
+      "form": "short lyric poem",
+      "title": "Visitor",
+      "poem": "A scratch across the November dark,\ndust and ice remembering\nthe sun it fled a thousand years ago.\n\nMrs. Chen taps the window glass\nwith one finger, the other hand\ntrembling in her lap.\n\n\"Do you see it?\" she whispers,\nthough I'm standing right beside her.\n\"Do you see how it's leaving?\"\n\nHer breath makes a small cloud\non the pane. The comet's tail\nstreams behind it like hair\ncoming loose from a braid.\n\n\"It won't come back,\" she says.\n\"Not for us.\"\n\nWe watch it slip behind the oak tree,\nbehind the parking lot lights,\nbehind the shape of everything\nwe thought we'd stay for.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000537",
+      "topic": "the quiet after fireworks",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Sweep",
+      "poem": "I find the paper tubes in the grass,\nstill warm, still smelling of sulfur and char.\nMy daughter's plastic cup overturned by the fence.\nThe neighbors' chairs pushed back like they fled\u2014\nmaybe they did, inside for the A.C. and reruns.\n\nI stand here alone with the debris,\nthe spent casings scattered like bullet shells,\nred and blue paper curled at the edges.\nA bottle cap. Someone's lost earring.\nThe sky is just black now. Entirely black.\n\nI sweep it all into a pile,\nmy broom making that soft scratch-scratch sound\nthat nobody hears anymore, everybody's inside.\nThe smoke has thinned to nothing.\nEven the dog stopped barking ten minutes ago.\n\nI could leave it. Let the morning dew\nmat it all down, let the wind take what's light.\nInstead I gather it in the dustpan,\nfeel the weight of what we've thrown up and watched fall,\ncarrying it all toward the trash can's open mouth.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000934",
+      "topic": "a barber sweeping hair after closing",
+      "form": "prose poem with poetic compression",
+      "title": "Closing Time",
+      "poem": "The broom whispers across linoleum still warm from the day's bodies. Hair collects in drifts\u2014copper, black, silver, the color of his own temples now. Each stroke gathers what fell from heads bent under his hands, the small surrenders of grooming. A wedding ring catches fluorescent light as he sweeps, and he thinks of the groom who sat in chair three that morning, nervous, asking for \"just a little off the top.\" The mirror reflects the empty stations, the vacant chairs tilted back like mouths. He piles the hair into the dustpan, a tangle of other people's lives\u2014split ends, dandruff, the debris of becoming someone presentable. The fluorescents buzz. Outside, the street is cooling. He sweeps again where he's already swept, the bristles making their soft percussion, the only sound now in the shop that held laughter, complaints about weather, the hum of clippers all day long. Tomorrow it begins again.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

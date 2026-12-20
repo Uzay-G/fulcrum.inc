@@ -1,0 +1,116 @@
+{
+  "run": "opus46__case01_budget1000_seed2",
+  "call_idx": 3,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000345",
+      "topic": "a grandmother's sewing drawer",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "What Survives in the Drawer",
+      "poem": "My grandmother kept thimbles like teeth,\nsilver-dimpled, worn smooth as river stones.\nThe drawer smelled of mothballs and machine oil,\nof 1987 trapped in felt.\n\nShe'd pull out spools\u2014tomato red,\nforest green, a gold that caught the light\nlike something she'd stolen from a church\u2014\nthread wound so tight it hummed.\n\nHer fingers moved the needle through silk\nthe way a surgeon moves through skin,\nprecise, inevitable, pulling closed\nwhat wants to come apart.\n\nWhen she died, my mother brought me that drawer.\nI opened it looking for her hands.\nInstead: needles still threaded with her last project,\na child's dress she never finished,\nthe seam half-made, holding the shape\nof what she meant to do,\nthe way her thimble sits on the table now,\na silver bell that will never ring.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000350",
+      "topic": "neon reflected in puddles",
+      "form": "narrative poem in compact stanzas",
+      "title": "After Hours on Fifth",
+      "poem": "The bar's pink neon bleeds into the street,\npooling where the rain has gathered deep.\nA woman's heel sinks, breaks the mirror\u2014\nmagenta fractures into smaller magentas,\neach shard still holding its electric pink.\n\nShe doesn't look back. Her coat swallows\nthe reflected glow as she passes under\nthe awning's shadow, leaving only\nher footprints: dark negatives where\nneon pooled a moment ago.\n\nThe puddle reforms, patient and dumb.\nBlue from the laundromat across the way\nslides in to marry the pink. Purple blooms\nlike a bruise. A delivery truck's headlights\nwash it all away, then it returns,\n\nstubborn as hunger, the city's\nsmall phosphorescence gathering\nin this one impossible low place\u2014\nneither street nor sky, neither\nreal nor its hungry ghost.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000232",
+      "topic": "the smell of oranges in winter",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Navel Orange in December",
+      "poem": "O dimpled sphere, your skin like creased silk,\noil-bright against the frost-edged window,\nyour weight honest in my cold palm\u2014\nnot sweet like memory, but *present*,\na small sun rolled through my kitchen.\n\nWhen I press my thumb to your rind,\nthe air breaks open: citrus and resin,\nthat sharp clarification that cuts\nthrough woodsmoke and the staleness\nof recycled heat. It is the smell\nof something tropical refusing\nto apologize for its brightness,\nfor arriving here in the dark months\nlike an argument you cannot win against.\n\nI do not peel you for the fruit.\nI peel you for this: your skin's white pith\nreleasing its invisible perfume,\nthe way the scent clings to my fingers\nfor hours\u2014a small defiance,\na chemical memory of elsewhere\nthat lives beneath my thumbnail,\nthat I find again when I touch my face,\nwhen I pull my hand from my pocket\ninto the January cold.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000263",
+      "topic": "an empty theater before rehearsal",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Stage Holds Its Breath",
+      "poem": "The velvet seats exhale dust in the half-light,\neach one a small mouth closed against speech.\nGilt peels from the boxes like old skin.\nA single clarinet reed lies on the apron,\nabandoned\u2014or forgotten, which is the same thing\nwhen no one comes to claim it. The ropes\nsmell of hemp and something older: the sweat\nof a thousand performances, each one erasable.\n\nI walk the boards. My footsteps don't echo;\nthey're absorbed, as if the stage itself\nis listening, patient, the way a mouth waits\nfor teeth. The work light casts a circle\nof unreasonable yellow. Outside this ring,\nthe seats rise in darkness like a congregation\nwho've already decided not to believe.\n\nThen I see it: a child's shoe, small as a fist,\nwedged between floorboards. Red velvet, silver buckle.\nSomeone danced in this shoe once. Someone small\nstood here under these lights and became\nsomething else entirely\u2014the stage transforming them\nthe way water transforms the shape of whatever sinks.\n\nThe shoe stays. The stage remembers\neven what it was never meant to keep.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001044",
+      "topic": "a crane lifting glass above the city",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Elevation",
+      "poem": "The crane's cable hums a single note,\ntaut as a cellist's string before the bow,\nlifting a panel that catches the 4 p.m. glint\u2014\na rectangle of sky torn from sky.\n\nBelow, the city breathes its exhaust,\nits sidewalks stippled with gum and rain,\nwhile above, the glass ascending swallows\nthe clouds whole, holds them suspended.\n\nA man on the street below stops, squints upward.\nThe panel rotates. For a moment, he sees himself\nreflected and enormous, a giant made of light,\nbefore the crane rotates again and he vanishes.\n\nThe glass arrives at the forty-third floor,\nwhere workers in harnesses guide it home\u2014\nthis pane that will frame the city's own face\nback to itself, a mirror feeding mirrors.\n\nBy evening, it will be invisible,\njust another surface through which\nthe living watch the living,\nthe glass so clear it stops being glass at all.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000651",
+      "topic": "a choir practicing in an empty school",
+      "form": "imagist poem focused on concrete details",
+      "title": "September Acoustics",
+      "poem": "The custodian's mop handle leans in the corner,\nlistening. Thirty voices rise from the bleachers\u2014\nnot yet blended, each throat its own instrument,\na viola fighting a soprano for the same vowel.\n\nFluorescent hum underneath. A radiator's tick.\nSomeone's phone buzzes. The director's baton\ncatches light, leaves a brief white scratch in air.\n\nThe high notes scatter like pigeons\nthat have found their way into the gymnasium\u2014\nnowhere to land but the vaulted ceiling,\nthe industrial fans that don't turn.\n\nOne voice breaks free, soars actually soars,\na girl in the third row, her mouth making\nthe shape of a word in a language\nnone of them speak yet.\n\nThe director's hands hold it, barely,\nlike water cupped in palms.\n\nThen it's gone. They start again. The baton falls.\nDust moves through the shafts of October sun,\neach particle catching, releasing light\u2014\nthe only thing here that knows how to sustain.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001119",
+      "topic": "a meteor shower over a prison yard",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Yard",
+      "poem": "The men stand in their circles on the concrete,\nheads tilted like flowers seeking water,\nand the sky cracks open with its casual violence\u2014\nwhite threads burning through August.\n\nNo one speaks. The guards watch\nthe watchers watching light die.\n\nA meteor leaves its signature\nacross the dark, that brief autobiography,\nand someone's hand finds someone's shoulder,\nthe way prisoners' hands do\u2014\ncareful, almost formal, a grammar of touch\nlearned in cells where bodies are currency.\n\nThe shower falls like mail\nthat will never reach them,\nlike letters written in fire,\nlike the world is finally\nthrowing its trash at their faces\nand calling it beauty.\n\nOne man weeps. Another counts.\nA third simply stands, mouth open,\nas if he could swallow the burning,\nas if he could hold inside himself\nthis one night when even the heavens\nbend toward the forgotten,\nwhen light has nowhere else to go\nbut down, down to the yard,\nwhere it lands on their upturned faces\nlike recognition from a god\nwho cannot afford to look away.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000915",
+      "topic": "a motel swimming pool in winter",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "Vacancy",
+      "poem": "The pool at the Starlight hasn't drained since October.\nLeaves make their slow spiral down through chlorine,\nbrown fingers reaching the bottom where a flip-flop\nfloats like something that almost learned to swim.\nThe concrete's fractured into continents.\nIce forms at the edges\u2014not real ice yet,\njust that skin of slush that breaks when you step,\nand I step, because the office girl said nobody comes here,\nsaid the owner's in Reno or dead or both.\nThe water's gone the color of old nickels.\nI can see the drain grate, the ladder's bolts,\nthe drain that leads somewhere beneath the blacktop.\nA magpie lands on the diving board, head cocked,\nstudying me the way I'm studying the water\u2014\nlike there's something down there worth the cold,\nworth the ache in your chest when you break the surface.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000747",
+      "topic": "a scarecrow after harvest",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "What the Straw Man Knows",
+      "poem": "I've held this posture since September broke,\narms spread like I'm still waving off the crows\u2014\nthough they came anyway, ate what they wanted,\nleft their black feathers caught in my burlap shoulders.\nThe farmer took his harvest three weeks back,\nleft me here in this stub-field, this nothing,\nmy wooden spine tilted where the wind pushed hardest.\nMy face is a pillowcase with two button eyes,\nand I've learned that watching doesn't change a thing.\nThe frost comes at night now, stiffens my straw,\nand I don't flinch. Can't flinch. This is the only\ntruth I know: standing still is its own kind of work.\nThe crows return sometimes, perch on my crossbar,\ntheir claws like needles through old cloth.\nThey don't fear me anymore. Nobody does.\nI'm the thing left behind after usefulness dies,\na monument to nothing, or maybe to this\u2014\nthe way the field goes silver under the moon,\nhow silence tastes like rust and dry earth,\nhow even a scarecrow learns to love being forgotten.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000270",
+      "topic": "an empty theater before rehearsal",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "Stage Call",
+      "poem": "The house lights hum their waiting song,\na sound like insects trapped in amber.\nDust motes spiral through the beam,\neach one a tiny spotlight's dancer.\n\nHe pushes through the velvet door,\nhis coffee cup still warm, still breathing\nsteam into the cold orchestra pit\nwhere no one's played in seven weeks.\n\nThe stage is bare except for one\nforgotten chair, its fabric split,\na mouth that's swallowed countless scripts,\nforgotten lines, forgotten names.\n\nHe climbs the wooden stairs, each step\na signal flare nobody answers.\nThe curtain smells of must and must,\nthe particular dark that lives in folds.\n\nHe sets his cup upon the boards,\nand watches it become important\u2014\na prop, a character, a thing\nthat waits to be transformed by entrance.\n\nThe empty seats behind him hold\ntheir breath in perfect rows,\neach one a mouth about to open,\neach one a mouth about to sing.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

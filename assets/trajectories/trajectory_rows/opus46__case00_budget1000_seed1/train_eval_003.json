@@ -1,0 +1,61 @@
+{
+  "run": "opus46__case00_budget1000_seed1",
+  "call_idx": 3,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000953",
+      "topic": "a piano left in an abandoned house",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Upright",
+      "poem": "In the front room where light falls through\na missing pane, the piano stands\nwith its lid propped open like a mouth\nmid-sentence. Dust has settled on the keys\nin archipelagos\u2014ivory yellowed to the color\nof old teeth. A spider's web connects\nthe pedals, intricate and purposeful.\n\nI press middle C. The note arrives\nthin and surprised, as if the house\nitself had gasped. The string still holds\nits tension after years of no one\nlistening. I try a chord\u2014something simple,\nsomething that might have been a hymn\u2014\nand the wood remembers its own voice,\nbrittle but insistent, calling back\nto the child who sat here once, small hands\nreaching. The sound fills the room\nlike water finding its level, and I understand\nonly now, playing these broken intervals,\nthat abandonment is what we do to beauty,\nnot what beauty does to us.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000429",
+      "topic": "a field where a house used to stand",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Foundation",
+      "poem": "The cellar hole holds water after rain,\na dark rectangle where the kitchen was.\nGrass has claimed the chimney brick, and ferns\nuncurl their fiddleheads through mortar gaps.\nA rusted hinge still fastens to a stone\u2014\nthe door swung here once, daily, and the mail\ncame through the slot we cannot find.\nThe field forgets its purpose slowly. Clover\nspreads where linoleum wore thin.\nThe well-stone marks the place they drew their water,\nand sometimes, working in the soil,\na fragment turns\u2014blue willow pattern,\na woman's shoe in leather, hard as horn.\nThe stone wall borders what was garden.\nWild roses ramble over what was fence.\nWhatever held the life here down\nnow rises: thistle, yarrow, the persistent\nsmall geometries of lichen on the rocks,\neach year the field more field, less memory,\nthe way a sentence slowly leaves the tongue.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000905",
+      "topic": "a motel swimming pool in winter",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Drained Pool",
+      "poem": "The pump seized in November.\nBy December, leaves had settled\nto the cracked concrete floor\u2014\noak and maple, curled at edges,\na few still bearing frost.\n\nThe ladder, bolted to nothing,\nled down to air. A child's\nplastic shovel lay tilted\nnear the deep end, its handle\nbleached by seasons of sun.\n\nThe motel office kept its vacancy\nsign dark. No one came to drain it\nproperly. Rain collected, turned\nthe trapped leaves into paste.\nCracks became small streams.\n\nIn January, ice formed\nin the shallow end\u2014\na sheet so clear you could see\nthe drain's dark mouth below,\nwaiting still, though the pump\n\nwouldn't turn again. Spring\nwould bring a crew with nets.\nThey'd dredge the decomposed,\nrefill the basin, shock the water\nback to blue. But that was months away.\n\nFor now the pool held nothing\nbut itself: a basin of cold air,\na hole where someone once splashed,\nwhere chlorine and laughter\nhad briefly claimed the winter ground.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000060",
+      "topic": "the first snow in a noisy city",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "First Snow on Broadway",
+      "poem": "The jackhammer stops. That's how we know.\nThe flakes come down like someone switched\nthe city off, and now the sirens\nsound far away, almost polite.\nA woman checks her phone, looks up\u2014\nher face goes soft the way it does\nwhen she forgets to keep it hard.\nThe scaffolding holds still. A pigeon\nlands on the Korean deli's awning,\nshakes itself. Nobody honks.\nThe snow fills in the potholes first,\nmakes them beautiful for one hour.\nA kid in a puffy jacket points\nat nothing we can see. The plows\nare coming\u2014we all know this\u2014\nbut right now the avenue looks\nlike something that could last,\nlike something worth the waiting.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000755",
+      "topic": "a tailor measuring a wedding suit",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Inseam",
+      "poem": "The tailor kneels with pins between his teeth,\nchalk dust on his dark trousers, a measuring tape\nlooped around his neck like a stethoscope.\nHe marks the hem with a silver pencil,\nhis hand steady, practiced. The groom stands\non the wooden block, arms at his sides,\nlooking past the three-way mirror\nat nothing in particular. One leg slightly shorter\u2014\nthe tailor notes this without comment,\nadjusts the tape, makes another mark.\nThe fabric holds the shape of a stranger's body\nuntil steam and needle remake it.\n\"Stand still,\" he says, though the man hasn't moved,\nand pins the inside seam with the precision\nof someone closing a wound.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

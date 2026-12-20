@@ -1,0 +1,94 @@
+{
+  "run": "fable5__case00_budget1000_seed1",
+  "call_idx": 4,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000105",
+      "topic": "a letter found inside a library book",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "What Falls From the Stacks",
+      "poem": "A Visa bill slipped from *The Odyssey*, \nmarked overdue in someone's looping hand\u2014\n$47.82, minimum payment due.\nThe date: March, two years back.\nI stood in the return section, holding it\nlike evidence, like a photograph\nof a stranger's debt, their failed promises\nto themselves written in Arial font.\n\nThe library had processed the book,\nstamped it clean, reshelved it\namong a thousand others someone might rent.\nBut this person\u2014I pictured them in a coffee shop,\ntired, giving up, using the bill\nas a bookmark they'd never come back to claim.\n\nNow I'm the one holding their carelessness,\ntheir small surrender, reading\nwhat they meant to hide or lose.\nI could throw it out. Should.\nInstead I slip it back\u2014\nsame book, same page, same dark voyage home.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001053",
+      "topic": "a moth trapped inside a lampshade",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Lamp",
+      "poem": "A moth beats against the pleated shade\nas though the paper were a white-hot sky.\nIts wings\u2014dust-colored, intricate as lace\u2014\nleave no mark. The bulb beneath throws heat\nlike a small sun trapped in its own glass hell.\n\nIt circles. Always circles. The geometry\nof the shade becomes a prison made\nof light itself. What called it here?\nThe brightness that would kill it,\nthe warmth that dissolves the will to flee.\n\nI could tip the lamp, let darkness in.\nInstead I watch it tire, watch the frantic\npowdering slow to something like a waltz\u2014\none final spiral downward toward\nthe source that made it beautiful and doomed.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000721",
+      "topic": "a comet seen from a nursing home window",
+      "form": "free verse with crisp line breaks",
+      "title": "Trajectory",
+      "poem": "The nurse adjusts the blinds.\nMrs. Chen leans forward in her chair,\nboth hands on the walker's cold aluminum,\nand there it is\u2014\na smudge of light\ndragging its tail across the black like a finger\nthrough spilled milk.\n\nShe remembers the last one.\n1986. Her husband still alive,\nstill believing things.\nThey'd driven to the desert,\nspread a blanket on rocks that held the day's heat,\nand waited.\n\nNow the comet moves\nbehind the bare oak tree,\nreappears above the parking lot\nwhere her daughter's car sits\nthree days unvisited.\n\nThe light is old.\nCenturies old, the young aide explained,\ntraveling all this time to reach her window.\n\nMrs. Chen nods.\nShe understands about arrivals.\nHow long the journey.\nHow brief the seeing.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001137",
+      "topic": "a tailor's chalk mark on dark wool",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Tailor's Hand",
+      "poem": "Listen, I've marked ten thousand seams,\nmy chalk worn to a nub the size of a pea,\nand this line here\u2014see how it glows\nagainst the navy, almost phosphorescent,\na ghost path the shears will follow?\nThe client thinks I'm careless, leaving marks,\nbut he doesn't know my hand remembers\nthe geometry of his crooked shoulder,\nhow his left side pulls an eighth inch higher.\nThis chalk isn't accident. It's argument.\nIt says: here is where the fabric lies,\nhere is where the body's truth begins.\nTomorrow I'll brush it away\u2014\nit vanishes like breath on glass\u2014\nbut for now, in this cold back room,\nunder the bare bulb's stare, I let it stay.\nThe chalk speaks what the man won't admit:\nnothing fits without adjustment.\nNothing hangs right on us as we are.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000275",
+      "topic": "a river under an abandoned bridge",
+      "form": "narrative poem in compact stanzas",
+      "title": "Low Water",
+      "poem": "The bridge's shadow splits the current clean\u2014\na rust-stain bleeding from the western pier.\nA shopping cart lies tilted in the shallows,\nits child seat facing upstream, patient, empty.\n\nThe water's dropped below the rusted bolts.\nWhere fishermen once stood, the mud cracks open.\nA beer can catches light, then lets it go.\nThe concrete pilings stand like broken teeth.\n\nAbove, the road goes elsewhere now.\nNo footsteps on the planks, no rattle\nof a truck bed crossing to the farms beyond.\nJust the sound of water finding stone,\n\nfinding the small things we have lost\u2014\nthe cart, the can, a child's blue shoe\nthat spins and spins in the same eddy,\nrefusing to be carried anywhere at all.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000900",
+      "topic": "a beekeeper removing a hive from a church wall",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Removal",
+      "poem": "The beekeeper came on a Tuesday morning\nwith smoke and a white suit that made him\nlook like an astronaut entering the vestry.\nTwenty thousand bees had claimed\nthe stone above the baptismal font\u2014\na dark geometry spreading like a bruise.\n\nHe lit the smoker, ancient tool,\nand the bees rose in a panic of wings,\na sound like static from a broken radio.\nThe priest watched from the nave,\nhands folded, saying nothing\nas the man unscrewed the hive box\nand the queen, fat and purposeful,\ncrawled into her new darkness.\n\nBy noon it was done. The wall\nstood bare and lighter somehow,\nthough nothing had changed but this:\nthe bees were gone, the church was clean,\nand somewhere in the truck bed,\nin a wooden box smelling of smoke and honey,\ntwenty thousand hearts beat on.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000369",
+      "topic": "a mountain road blocked by fog",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Whiteout at Mile 47",
+      "poem": "The road disappears fifteen feet ahead,\nnot like a curtain drawn but as if\nthe asphalt simply ends, surrenders\nto a gray that tastes of moisture, stone.\n\nMy headlights die in it. The yellow line\nbleeds out. A truck passed hours ago\u2014\nI heard its grinding gears, never saw\nthe cab, just red taillights dissolving.\n\nThe pines are still here, I know this,\ndark veins behind the milk-white skin,\nbut knowing isn't seeing. A jay calls\nfrom nowhere, from everywhere at once.\n\nI could turn back. The valley's clear,\nthe radio crackling with weather warnings,\nwith routes that take the long way down.\nInstead I lean forward, hands steady,\n\nand inch ahead into the soft erasure,\ntrusting that the road still holds its shape\nbeneath this borrowed blindness,\nthat what I cannot see is still there.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000228",
+      "topic": "the smell of oranges in winter",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "Citrus in December",
+      "poem": "The dimpled skin yields to my thumbnail\u2014\na small tearing, and the air thickens\nwith something between sweetness and the mineral\nbite of a cold that hasn't yet killed everything.\n\nMy mother peeled them this way,\none long ribbon of white pith falling\nto the kitchen counter where the light\nturned her hands the color of old honey.\n\nNow I hold the segments to the window.\nEach one a small lantern. The juice\ncollects in the webbing between my fingers,\nsticky, purposeful as a child's grip.\n\nOutside, the maples are stripped to their\narchitecture. Inside, this small warmth\u2014\nnot comfort exactly, but the evidence\nof something that ripened elsewhere,\nthat traveled through dark months to arrive\nhere, at my wrist, at the exact moment\nI needed to remember what the sun tastes like.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

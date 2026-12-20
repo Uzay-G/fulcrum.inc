@@ -1,0 +1,94 @@
+{
+  "run": "fable5__case00_budget1000_seed2",
+  "call_idx": 4,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000270",
+      "topic": "an empty theater before rehearsal",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Stage Before",
+      "poem": "The house lights hum their voltage song,\none spotlight catches dust that swirls.\nA coffee cup sits on the boards,\nhalf-full, a lip-mark on the rim.\n\nThe director's notes are scattered\u2014\nblocked in pencil, crossed in red.\nSomeone left a script open\nto Act Two, scene where nobody speaks.\n\nThe velvet seats hold their silence,\nfive hundred mouths that won't open yet.\nA rope hangs coiled in the wings.\nSomewhere backstage, a door swings shut.\n\nThe stage is a room before the people come,\nbefore the words find their shape in air,\nbefore the light knows what to hold.\nJust this: the dust, the coffee, the waiting dark.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000088",
+      "topic": "an old dog dreaming beside a stove",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "A Letter to My Brother, Written in Winter",
+      "poem": "Dear absent one, I write to thee this eve,\nAs ancient Fido dreams beside the fire\u2014\nHis grizzled muzzle twitches, doth relieve\nThose phantom hunts that once were his desire.\n\nThe hearth-glow bathes his silver-matted fur,\nAnd lo! his paws do twitch in sleep's deep spell,\nWhile embers crack and softly rise and stir\u2014\nWhat golden fields within his dreaming dwell?\n\nHis ribs expand with breath both slow and deep,\nA rattling sigh escapes his solemn throat;\nOne ear doth fold as downward falls his sleep,\nHis dreams like smoke from chimney-fires remote.\n\nOh brother! thou art far from this warm room,\nYet here, beside this beast of quietude,\nI see reflected in the amber gloom\nHow time o'erwhelms both man and servitude.\n\nThe dog doth pace through meadows of his youth,\nWhile I\u2014mere witness to his reverie\u2014\nDo contemplate what bittersweet truth\nLies 'tween his dreaming and his reality.\n\nCome home, that thou might'st see him ere he fades,\nThis faithful soul who dreams beside the flame,\nFor soon shall Death conduct him through the shades\u2014\nWould that thy hand might stroke his weary frame.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000008",
+      "topic": "a train station after midnight",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Midnight Platform",
+      "poem": "Beneath the iron canopy's eclipse, where gaslight doth\nin sickly pools upon the vacant stones,\na solitary bench receives the weight of hours,\nits wooden slats worn smooth by transit-worn\nand weary souls who knew not rest nor home.\nThe clock face hangs like some great lidless eye,\nits hand suspended 'tween the twelve and one\u2014\ntime frozen in this temple built for motion,\nwhere engines sleep in shadow'd rows, their breath\nturned into mist that curls o'er rail and tie.\n\nA porter's whistle echoes through the vault,\nyet none doth answer. Only pigeons stir\nupon the rafters, restless in the dark.\nThe schedule board creaks gently in the draught\u2014\nall destinations canceled, all trains delayed\nbeyond the measure of a mortal's waiting.\n\nBut hark! What phantoms rise from off the track?\nNot ghosts of travelers, but morning's gleam\u2014\na silver thread that spreads across the rails,\nand I perceive at last this station lives\nnot in its arrivals, but in all\nthe journeys never taken, dreams deferred,\nthe thousand destinations left untrod,\nand in that lack finds strange and perfect peace.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000699",
+      "topic": "a locksmith opening a stranger's door",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The Locksmith's Art",
+      "poem": "See how his weathered fingers trace the ward,\nThat labyrinthine path of brass and steel\u2014\nEach tumbler speaks in whispers to the bard\nWho knows what secrets locks do oft conceal.\nThe stranger's threshold yawns before his touch,\nA portal 'tween the guarded and the free;\nYet in that moment, does he know as much\nOf what lies hid as what his eyes do see?\n\nThe key\u2014that humble instrument of trust\u2014\nDoth turn within the mechanism's breast,\nAnd lo! the door swings wide, as it must,\nTo chambers locked against the uninvest.\nBut what of him who holds the master's art?\nWhat burden rests upon his faithful soul,\nTo own the power to breach each private heart,\nTo render every sanctuary whole?\n\nHe leaves no mark upon the polished frame,\nNo trace but that which dwelling-place requires,\nAnd takes with him no fortune, gold, nor fame\u2014\nOnly the knowledge that ascends, inspires:\nThat trust is kept by those who have the means\nTo shatter it, yet do not\u2014and therein\nLies virtue vast as all that lies between\nThe locked-fast door and those who dwell within.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001055",
+      "topic": "a moth trapped inside a lampshade",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Prisoner of Flame",
+      "poem": "Within the crystalline sepulchre of light,\nA moth doth beat its powdered wings in vain,\nAnd circles ever 'round the burning bright,\nAs if some ancient sorcery held chain.\nO'er curved glass walls the pallid creature flies,\nAgain, again, in spirals ever tight,\nThe golden radiance blinds its dusty eyes\u2014\nThat cruel star it cannot reach in flight.\n\nThe lamp's warm breath doth singe each fragile scale,\nAnd still it seeks some passage to the dark,\nIts frantic dance, a melancholy tale,\nOne final gesture 'gainst the glowing arc.\nHow strange that beauty born to seek the moon\nShould perish seeking this false orb of day\u2014\nA prisoner of its own desire's croon,\nUntil at last it falls to ash and gray.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000957",
+      "topic": "a piano left in an abandoned house",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Piano-Keeper Speaks",
+      "poem": "Behold this instrument of ivory and oak,\nAbandoned in the parlour, gathering dust and time!\nOnce did these keys sing forth beneath the tender stroke\nOf fingers fair and nimble, moving unto rhyme.\nO'er ebony and pearl there danced a maiden's hand,\nWhile moonlight through the casement poured its silver gleam\u2014\nBut she hath fled this melancholy, wasted land,\nAnd left the music silent as a broken dream.\n\nThe moths do feast upon the velvet of the stool,\nAnd spiders weave their tapestries 'tween string and frame.\nWhat cruel and relentless hand of fate and rule\nDid steal away the voice that bore so bright a name?\nI come here in the gloaming, faithful to my charge,\nTo dust the weathered fallboard, lift the lid with care,\nAnd touch\u2014most lightly\u2014middle C, so deep and large,\nA note that hangs like phantom-breath upon the air.\n\nNo maestro shall return to bid these strings awake,\nNo student fresh and hopeful shall attempt a scale.\nThe very wood doth splinter, groan, and groan and break\u2014\nAnd I, devoted keeper, watch the slow travail.\nYet still I do believe some soul shall come one day\nTo resurrect the music from this house of woe,\nAnd bid the sleeping sonatas rise and play,\nAs once they did in ages past, all long ago.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001068",
+      "topic": "a taxidermy deer in a roadside diner",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Buck at Mel's Diner",
+      "poem": "O'er Formica tables stained with spilled caffeine,\nThere stands a noble stag in glassy death,\nHis glass eyes fix'd upon the neon sheen\nOf Budweiser signs, bereft of vital breath.\n\nHis flanks, once fleet o'er autumn's burnished field,\nAre now preserved in dust and taxiderm art,\nThe sawdust stuffing doth his form conceal,\nA trophy mounted near the pie cart.\n\nThe waitress passes with her coffee pot,\nHer weary gaze scarce lingering upon\nThat majesty reduced to static thought\u2014\nA death made permanent, forever drawn.\n\nWhat hunter's pride once gleamed within his eye\nNow mirrors back the fry cook's lullaby,\nThe clinking cups, the register's shrill cry,\nWhile truckers eat and watch the deer and die.\n\nHis antlers catch the fluorescent glare,\nA crown of calcium in stagnant air,\nAnd none who hurries past doth stop to share\nThe sorrow locked within his vacant stare.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000645",
+      "topic": "wild horses near a radio tower",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Herd at the Tower",
+      "poem": "O'er the dusty plain where the wild steeds roam,\nA tower of steel doth rise, far from home,\nIts antenna arms stretched toward the sky,\nWhere once only hawks did soar and fly.\n\nThe horses came down from the mesa's crest,\nTheir manes like flame, their flanks at rest,\nThey circled the tower with eyes of fire,\nDrawn to the hum of that human spire.\n\nThe youngest mare, with coat of black,\nDid rear upon her muscled back,\nAnd pawed the earth where concrete lay,\nWhere civilization held its sway.\n\nThe signals pulsed through metal veins,\nWhile hoofbeats thundered o'er the plains,\nTwo worlds\u2014the wild and what we've wrought\u2014\nMet in that moment, subtly caught.\n\nThe herd did turn ere break of dawn,\nTheir shadows stretched o'er the barren lawn,\nAnd left the tower humming still,\nA sentinel upon the hill.\n\nYet in the distance, faint yet clear,\nThe echo of their flight we hear,\nAs nature's heart and mankind's mind\nDance on in measures undefined.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "run": "opus46__case03_budget1000_seed0",
+  "call_idx": 18,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000424",
+      "topic": "a field where a house used to stand",
+      "form": "prose poem with poetic compression",
+      "title": "Foundation",
+      "poem": "The cellar hole fills with rainwater each spring, a dark mirror that reflects nothing but sky. Brick dust still colors the grass in a perfect rectangle where the Hendersons lived for forty years, where their daughter learned to ride a bicycle on the packed dirt drive, where the mailbox stood crooked on its post. Now milkweed grows through the scattered stones, and a fox has denned in what used to be the basement, its paw prints crossing the rubble like a signature. The field remembers in its own way\u2014the soil here is richer, darker, fed by decades of ash and human debris. Sometimes a child finds a blue china cup fragment in the grass and holds it up to the sun. The foundation stones have sunk deeper each year, pulled down by frost and time, until soon they'll disappear entirely and nothing will mark the place except this faint depression, this slight hollow where the earth still settles, still mourns the weight it once carried.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000174",
+      "topic": "a garden after everyone has moved away",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "What the Garden Knows",
+      "poem": "The tomato stakes still lean the way she set them,\nthough no one comes to tie the suckers back.\nThe bean poles stand like question marks, forgetting\nwhat hands once guided tendrils on their track.\n\nThe border stones have settled half an inch\u2014\nthe frost heaved them while the house grew cold.\nA volunteer tomato splits its pinch\nof yellow skin: the seed was never sold.\n\nThe perennials don't ask why no one weeds them.\nThe roses have gone simple, wild, and thin.\nThey don't require an answer or believe them,\nthe promises we made and didn't mean.\n\nThe gate swings open on a single hinge.\nThe mailbox holds the catalogues of springs\nthat came and went. The garden doesn't cringe\nat small betrayals and forgotten things.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000988",
+      "topic": "a child's drawing taped to a refrigerator",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Note Left on the Fridge",
+      "poem": "Dear Tom, I'm sending you this drawing that\nour daughter made last Tuesday after school.\nIt's stuck up here with tape\u2014I couldn't flat\nit out; she'd made the paper curl and full\n\nof wrinkles from her grip. The sun's a blob\nof yellow marker, and the house has walls\nthat lean like it might topple. There's a dog\n(I think) with seven legs. She said it calls\n\nto her at night. The stick figures are us\u2014\nyou're taller, which she got exactly right,\nthough she gave me an extra hand. No fuss,\nshe said; I needed it. She drew the light\n\nthat comes through windows gold. The grass is blue.\nI wish that you could see her standing near,\nexplaining what each crooked line means. You\nshould hear her voice. I'm keeping you right here.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000663",
+      "topic": "a city bus crossing a bridge at sunrise",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The 6:15 to Downtown",
+      "poem": "The bus lurches onto the bridge at dawn,\nits windows full of people half-asleep,\ntheir coffee steaming in the dimming dark\nas streetlights flicker off in ones and twos.\n\nBelow, the river catches fire and gold\u2014\nnot metaphor, but actual light that splits\nthe water into copper, rose, and bronze.\nA woman presses her forehead to the glass.\n\nThe driver takes the curve without a pause,\nknows every bolt and groan of this old span,\nand we are lifted, weightless for a moment,\nbetween the sleeping city and the sky.\n\nSomeone's phone buzzes. Someone coughs. The brakes\nhiss gently as we slow to the far side,\nwhere the world is waiting in its ordinary clothes,\nand the sun continues its relentless climb.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000924",
+      "topic": "a telescope pointed at a cloudy sky",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Impediment",
+      "poem": "I've aimed this tube at nothing much all night,\nat clouds that drift like milk across the lens,\nand though I know the stars are burning bright\nbeyond this murk, their light arrives as mist.\n\nThe eyepiece fogs. I wipe it with my cuff.\nSome nights the sky forgives and spreads itself,\nbut not tonight\u2014tonight the air's so rough\nwith vapor that the heavens hide in wool.\n\nI could go in. The coffee's getting cold.\nInstead I stand here, patient as a heron,\nbecause there's something in the way it holds\nthe light I cannot see but know is there.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_001136",
+      "topic": "a tailor's chalk mark on dark wool",
+      "form": "elegy without overt sentimentality",
+      "title": "The Mark",
+      "poem": "A line of white across the charcoal weave,\na seam that never will be stitched, just worn.\nThe tailor's steady hand had marked the sleeve\nwhere it would end before the cuff is torn.\n\nThe chalk dust sits like frost that doesn't melt,\na promise made in measurements and pins.\nHe knew the length before the coat was felt\nagainst a shoulder where the work begins.\n\nBut cloth wears thin, and chalk marks fade to gray,\nand what was meant to guide the needle's path\nbecomes the ghost of what we couldn't say\u2014\nthat nothing fits exactly in the math.\n\nThe jacket hangs unworn these several years,\nthe line still there, a guide to what was meant,\na pale and patient ghost that perseveres,\nwhile seams unmade stay perfect and unspent.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000709",
+      "topic": "a vending machine glowing in a motel hallway",
+      "form": "prose poem with poetic compression",
+      "title": "Fluorescent Mercy",
+      "poem": "The machine hums its lonely fluorescence at 2 a.m., casting a blue-green rectangle across the stained carpet of the Shady Pines corridor. Inside, spiral coils hold their small promises: salt and sugar, the bright geometries of candy wrappers, a row of Coke cans sweating under LED panels. A man in a wrinkled suit stands before it, studying the prices like they're decisions that matter, his reflection ghosting across the glass\u2014tired, older than he was yesterday. He feeds a dollar bill into the slot and watches it reject him twice before accepting his offering. The machine accepts what the night won't. He takes the bag of chips that falls without grace, the crinkle of it loud in the hallway's hush, and turns back toward room 212 where no one waits, the glowing box resuming its vigil for the next hollow hour, the next person seeking what glows when everything else is dark.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001194",
+      "topic": "a library book returned with sand in its pages",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Returns",
+      "poem": "The librarian finds the grains between the pages,\na beach pressed into chapter seven's spine,\nsalt-stiff the binding, bookmark made of ages\u2014\na postcard from some life that wasn't mine.\n\nI see the tide line where the reader sat,\nthe thumbprint stains of sunscreen, sweat, and sun,\na paperback that traveled in a hat,\nits margins full of notes, its reading done.\n\nShe brushes off the sand into a bin,\nrewrites the card, reshelves it on the shelf.\nBut something of the ocean lingers in\nthe book\u2014not mine, yet somehow truest self.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000120",
+      "topic": "rain on a hospital window",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "Vigil",
+      "poem": "The rain comes down in sheets against the glass,\nand I sit here at three a.m., half-dead,\nwatching it blur the parking lot below\nwhere people rush between the cars and dread.\n\nMy mother's down the hall in room four-oh-eight,\nthe monitors beside her bed go beep,\nand I could go back there and hold her hand,\nbut first I need to watch the rain and weep.\n\nThe droplets race each other down the pane\u2014\nsome fast, some slow, some sideways with the wind\u2014\nand I don't know which one will reach the sill,\nthe way I don't know how this will begin\n\nor end, or if she'll wake up asking why\nthe window's dark, the world outside is black,\nor if tomorrow morning when the sun\nbreaks through, I'll want to go back in or back.\n\nThe rain keeps falling, patient and precise,\nand I keep sitting here and staring through\nat nothing, really, everything at once\u2014\nthe street, my hands, the thing I'm scared is true.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000018",
+      "topic": "a childhood kitchen remembered years later",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Linoleum Floor",
+      "poem": "The kitchen linoleum wore a map of rings\u2014\ncoffee cups that marked the morning counter,\nand where my mother's slippered foot would ring\nthe worn spot by the stove, year after year.\n\nI see the cabinet with the glass-front door,\nthe Depression glass in green so pale it glowed,\nand how she'd hum while kneading bread, before\nshe'd let me press my small fist in the dough.\n\nThe icebox hummed its low persistent song.\nMy father's chair still scraped against the floor\nthe same way every night. I stood not long\nenough to memorize it all\u2014until I roared\n\naway at eighteen, certain I would change.\nNow every kitchen feels a little strange.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000199",
+      "topic": "migrating birds over a parking lot",
+      "form": "prose poem with poetic compression",
+      "title": "Layover",
+      "poem": "The geese arrive in the fluorescent dark above the asphalt, their formations breaking into argument and reconvening, wings catching the sodium glare of the parking lot lamps. Below them, a woman locks her car and doesn't look up\u2014the honking is just noise, part of the ambient percussion of departure. But the birds see it all: the white lines painted like a grid, the oil stains blooming at each parking space, the shopping cart abandoned near the median. They drop lower, lower, some of them peeling away to investigate the reflected light pooling between the concrete islands, mistaking it for water. The woman walks toward the supermarket entrance, pulling her coat closer. By morning the birds will be gone, their droppings speckling the windshields of sedans, their brief chaos already absorbed into the usual disorder of the lot\u2014just another layer deposited on this temporary kingdom of steel and tar that rises and falls with the seasons of human hunger.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000871",
+      "topic": "a broken umbrella in a subway grate",
+      "form": "free verse with crisp line breaks",
+      "title": "Grate",
+      "poem": "The umbrella's ribcage splayed against the bars,\nIts fabric torn like skin that won't hold in.\nThe rain keeps falling through the metal grid\nWhile someone upstairs walks into the wet.\n\nA spoke points upward at the grimy sky\u2014\nA finger making one last accusation.\nThe handle, black, lies broken at an angle,\nStill grasping at the air it cannot reach.\n\nCommuters step around it, eyes ahead.\nThe grate has claimed ten thousand smaller things:\nA MetroCard, some coins, a yellowed gum,\nBut never something quite so large before.\n\nTomorrow morning, someone else's foot\nWill nudge it deeper down into the dark,\nWhere it will rest among the city's teeth,\nA small white tooth among the iron rest.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000711",
+      "topic": "a vending machine glowing in a motel hallway",
+      "form": "imagist poem focused on concrete details",
+      "title": "Neon Arithmetic",
+      "poem": "The machine hums its electric prayer at three a.m.,\nA blue-white box that cuts the darkness clean.\nBehind the glass, the candy bars are sealed,\nEach one a small geometry of want.\n\nThe hallway stretches out on either side\u2014\nClosed doors, a bucket, someone's muted cough.\nThe coil spring waits to drop its spiral gift,\nAnd in the reflection, my face goes thin and strange.\n\nI feed the quarters in like feeding time,\nEach coin a small decision made and gone.\nThe mechanism grinds, the coil turns its slow\nRotation, and the chocolate falls to grace.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000372",
+      "topic": "a mountain road blocked by fog",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Trucker Kills His Engine",
+      "poem": "I've run this pass a thousand nights or more,\nbut tonight the fog came down like God's own fist\nand closed the road an hour from the store\nwhere I was due. I can't see ten feet through the mist.\n\nThe headlights just bounce back at me in white,\nso I've pulled over on the shoulder here\nand killed the diesel engine for the night.\nBehind me, three more rigs have stopped in fear.\n\nYou learn to read the mountains like a face\u2014\nthe way they breathe, the moods they're in, their tells.\nThis fog means stay. This fog means know your place.\nI've seen what happens when a man rebels.\n\nThe radio's gone to static and to snow.\nMy coffee's cold. My hands are cold. And still\nI wait for it to break, this thing I know\nwill break\u2014that's all the wisdom that I will.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000113",
+      "topic": "rain on a hospital window",
+      "form": "meditative poem with a turn near the end",
+      "title": "Vigil",
+      "poem": "The rain arrives like someone at the door\nwho knocks but doesn't give their name away.\nEach drop strikes glass\u2014a small, persistent roar\nthat fills the space between the night and day.\n\nInside, the monitors emit their beep,\na rhythm underneath the storm's own sound.\nMy mother's breathing shallow, long, and deep,\nher hand still warm where mine can still be found.\n\nThe weather doesn't care what brings us here\u2014\nto waiting rooms, to chairs that don't recline.\nThe rain just falls on every pane, each year,\non those who heal and those who draw the line.\n\nBut then a gust moves through the downpour's rage,\nand for one moment all the droplets shine\nlike someone turned a page, and on that page\nthe whole dark sky reversed itself as mine\u2014\n\nas if the rain were rising, not descending,\nas if this night might lift instead of stay.\nI watch the glass. The weather has no ending.\nBut neither, I have learned, does light delay.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

@@ -1,0 +1,226 @@
+{
+  "run": "opus46__case00_budget1000_seed2",
+  "call_idx": 27,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000184",
+      "topic": "a phone booth in a desert town",
+      "form": "prose poem with poetic compression",
+      "title": "The Last Booth in Sands",
+      "poem": "The phone booth stands where the post office burned down in '94, its metal frame still holding the shape of usefulness, though the receiver hangs like a dead bird and the dial tone\u2014if you press your ear close enough\u2014sounds like wind through an abandoned mine shaft. Inside, someone has carved a phone number into the metal box, seven digits leading nowhere, and below it, in different handwriting, the words *she answered*. The booth's glass panels are frosted with dust so thick you can't see through to Main Street, only your own reflection, ghostly and temporary, the way you appear to yourself in dreams you've already forgotten. On summer afternoons, the metal burns hot enough to blister; on winter nights, frost blooms across the glass like flowers that only cold can grow. A coyote pissed on the base once\u2014you can smell it still, that territorial marker, that animal insistence that something alive was here. Now people drive past without slowing. The booth remains, a monument to the moment before everyone carried the world in their pocket, when distance still meant something, when you had to want someone badly enough to stand in a metal box under the sun and feed coins into the dark.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000561",
+      "topic": "snow melting from a statue",
+      "form": "imagist poem focused on concrete details",
+      "title": "Thaw",
+      "poem": "The bronze nose first\u2014\nwater finding the seam where the sculptor's hand\nlifted away. Drip. A sound like a clock\nnobody wound.\n\nHis eyes stay locked on the park's far trees\nwhile meltwater pools in the hollow of his collarbone,\na small, temporary lake\nwhere a sparrow lands, drinks, leaves.\n\nThe patina cracks. Green oxidation\nflakes like old paint, like skin\nshedding its winter. His raised palm,\nmeant to hold something\u2014a torch, a laurel\u2014\ninstead catches snow's memory: weight,\nthen absence.\n\nBy afternoon the base is surrounded\nby a dark ring. His feet emerge\ngreen-filmed, patient, as if walking\ntakes centuries.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000933",
+      "topic": "a barber sweeping hair after closing",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "Last Light in the Chair",
+      "poem": "The broom whispers across linoleum,\ncollecting copper, silver, black\u2014\na man's day measured in clippings.\nThe mirror holds his tired face\nas he sweeps toward the corner\nwhere hair accumulates like snow\nagainst the baseboard, fine and dark.\n\nHe stops. One strand catches the last sun\nthrough the front window, glossy as a nerve.\nIt doesn't belong to anyone now.\nThe dustpan opens its metal mouth.\n\nOutside, the street empties itself.\nHe leans the broom in shadow,\nlocks the door behind him,\nleaving the chairs upright and waiting,\ntheir leather seats still warm\nwith the weight of other men's heads,\nother men's small surrenders to the blade.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000720",
+      "topic": "a vending machine glowing in a motel hallway",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Machine at the Riverside Motel",
+      "poem": "The hallway smelled like rust and old cigarettes,\n2 a.m. and I couldn't sleep for the hum.\nDown past the ice machine, past room 12,\nit glowed like a jukebox nobody played\u2014\nthose fluorescent tubes painting everything\nthe color of a clinic at 3 AM.\n\nI fed it two dollars for whatever it held:\na bag of chips that cost more than it should,\nthe bag mostly air, mostly promise.\nThe spiral turned slow as a prayer wheel.\n\nThe bag dropped. I caught it before it fell.\nSome kid had written on the wall beside it\u2014\n*Here lies my dignity*\u2014in ballpoint blue.\n\nI stood there eating, studying my reflection\nwavering in that glass like something\nabout to dissolve, the machine still humming\nits one true song, and I thought:\n*This is the moment. This is what you get\nfor all your wanting. This bag. This light.\nThis hallway that leads nowhere but back.*",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000146",
+      "topic": "a satellite burning up over the ocean",
+      "form": "elegy without overt sentimentality",
+      "title": "Reentry",
+      "poem": "The metal shell remembers its assembly\u2014\nrivets, sealant, the engineer's steady hand\nin a clean room in '94. Now it tumbles\nthrough the thermosphere like a stone\nthrough dark water, friction turning its skin\nto light, to ash, to nothing the instruments\ncan measure anymore. Below, the Atlantic\nkeeps its indifference, its swallowing.\nA fishing boat's radar catches the signature\u2014\na bright smear moving fast\u2014then loses it\nthe way the eye loses a shooting star\nmid-wish. The captain notes the time.\nNo one down there knows this thing was looking,\nall those years, at the curve of home,\ncollecting its data like prayer beads,\nuntil the orbit finally failed\nand brought it back the only way it could:\nburning through the air that had never held it,\nreturning to the salt that will never remember\nit fell.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001041",
+      "topic": "a crane lifting glass above the city",
+      "form": "imagist poem focused on concrete details",
+      "title": "Crane",
+      "poem": "The cable tightens. One sheet of glass\u2014\nbeveled edge catching the 9 a.m. sun\u2014\nrises past the fire escape where a woman\nhangs wet shirts that will never dry.\n\nThe metal hook trembles. Below,\nthe street vendor's umbrella tilts\nat the exact angle of attention,\nwatching the rectangle ascend\n\nlike a caught breath held too long.\nThe glass reflects clouds, then the steel\nframe of the building it will become part of,\nthen\u2014for one moment\u2014the crane itself,\n\nthat skeletal thing of pulleys and want,\ndoubled in the pane as it swings\nover the intersection where someone\ndropped their phone three days ago.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001143",
+      "topic": "a piano lesson heard through an apartment wall",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "Through the Wall",
+      "poem": "The child's fingers arrive before the melody,\neach key a small collision, then another.\nC major\u2014she finds it like a light switch,\non, off, on. The teacher's voice cuts through:\n*Again.* Not unkind, but edged with something\nthat sounds like disappointment in advance.\n\nI've stopped pretending to read. My coffee\nhas gone the temperature of surrender.\nThe passage repeats\u2014a phrase she'll master\nin five years, perhaps, or never. The wall\nbetween us might as well be paper.\nI hear the teacher's foot tap the pedal,\nhear the sustain bloom and fade, bloom and fade,\neach repetition a small argument with time.\n\nThen\u2014silence. Not the silence of stopping,\nbut the silence of listening. The child\nmust have played something right, something that held.\nThe teacher doesn't speak. Even I hold my breath\nin this apartment that isn't mine, in this hour\nthat belongs to someone else's discipline,\nsomeone else's small, relentless becoming.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000210",
+      "topic": "migrating birds over a parking lot",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "What the Geese Saw Over the Target",
+      "poem": "The geese came down through October smog,\ntheir GPS gone haywire again,\nand found instead of marshland\u2014asphalt,\na thousand cars with their engines ticking,\nchrome and fluorescence, a woman loading\nher cart with paper towels and spring water.\n\nThey circled once, twice, the flock tightening,\nand one\u2014the navigator, maybe\u2014\nturned back north toward the memory of reeds,\nbut the others had already landed,\nwebbed feet slapping the painted lines,\nhonking at their own reflections in the glass doors.\n\nA kid pressed his face to the window.\nHis mother pulled him back.\nThe birds didn't care, just waddled\nthrough the automatic doors like they owned it,\nlike the flickering fluorescents were stars,\nlike survival meant finding the next thing, anywhere.\n\nBy evening they'd gone, heading nowhere\nin particular, just up and away,\nand the lot was clean again, empty,\nexcept for an oil stain shaped like a wing.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000148",
+      "topic": "a satellite burning up over the ocean",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Message to the Drowned",
+      "poem": "Dear\u2014I watched it fall through the weather systems,\na piece of you orbiting backward into atmosphere,\nthe way your letters came unsealed, water-damaged,\nsmelling of the mail cart's rust. The satellite\nbroke apart over the Sargasso Sea at 11:47 PM,\nwhich was morning where you were, or nowhere.\nThe newscaster said fragments scatter across coordinates\nno one will ever map. I thought of your mother's ring,\nhow you sent it back in a padded envelope addressed\nin handwriting you'd practiced to make illegible.\nThe ocean takes what falls. The sky returns nothing.\nTonight I stood on the beach and tried to see\nthe bright streak everyone said would be visible\u2014\nthat moment when metal becomes light, becomes\nash, becomes the same nothing that held you\nbefore you learned to leave. I saw only clouds.\nI saw only the place where you were looking\nwhen you turned away.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000612",
+      "topic": "a closed amusement park in rain",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Caretaker Speaks",
+      "poem": "I come here Tuesdays with the rust-oil and rags,\nwalk the boardwalk where the horses forgot to gallop,\ntheir poles vertical as gravestones in the rain.\nSomeone's pink shoe, size five, lodged in the swan boats\u2014\nI don't fish it out. Let it belong to something now.\nThe Tilt-A-Whirl's a clock that stopped at 3:47,\nits colors running like a child's wet watercolor.\nI hose the ticket booth though no one's bought a ticket\nin fourteen months. The rain does this\u2014keeps asking me\nwhy I'm here, why I remember the screaming,\nthat particular pitch when the Ferris wheel\nclimbed toward the clouds and held us there,\nsuspended, certain we were flying.\nThe mechanism's seized. Even the birds won't perch here.\nBut I polish the mirrors in the funhouse anyway,\nlean my face against the wet glass of the ticket window\nand see myself stretched thin, almost virtuous,\na man who tends something beautiful while it dies.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000342",
+      "topic": "a grandmother's sewing drawer",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "What She Kept",
+      "poem": "I never threw away a button.\nNot the mother-of-pearl from my wedding dress,\nnot the chipped horn from your grandfather's coat,\nnot the plastic ones stamped with tiny flowers\nthat came on a card I bought in 1983\nand used exactly one of. The rest survived\nin the tin with the Swedish label, among the bobbins\nwound tight as my jaw those years. I saved the thread too\u2014\nevery color I might need someday, organized\nby my own system nobody else understood.\nThe needles, the thimbles worn thin as dimes,\nthe seam ripper I used like a surgeon's scalpel,\nthe measuring tape that coiled like a snake\nin its metal case. You think this was patience.\nIt was something else. It was keeping\nthe small sharp things that could make holes\ninto something whole, keeping my hands\nbusy so they wouldn't shake, keeping\nthe possibility of repair in a drawer\nwhere I could reach it in the dark.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000024",
+      "topic": "a childhood kitchen remembered years later",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Steam",
+      "poem": "The linoleum wore a map of stains\u2014\ncoffee, beet juice, something darker\nI never learned the origin of.\nMother's hands moved through flour dust\nlike a woman wading through shallow water,\nher wedding ring clicking against the mixing bowl.\nThat sound. The specific pitch\nof gold on ceramic, which I can still hear\nbeneath the roar of my own kitchen now,\nmy own hands following the grooves\nher hands wore into the countertop.\nThe old refrigerator hummed a note\njust slightly off from the rest of the world.\nI thought that was what love sounded like\u2014\nthat minor chord, that patient hum,\nthe small steam rising from a pot\nshe never told me I'd spend my life\ntrying not to forget.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000055",
+      "topic": "the first snow in a noisy city",
+      "form": "fragmentary modern lyric",
+      "title": "The City Quiets",
+      "poem": "Snow on the fire escape.\nSnow on the bodega awning\u2014\nthat green canvas worn through at the seams.\n\nA taxi horn dies mid-bleat.\nThe usual argument\nat the corner store\nbecomes two people\nsimply standing.\n\nFlakes catch in the scaffolding\nlike thoughts interrupted.\nLike someone finally\nlistening.\n\nThe city doesn't stop.\nBut something in it\npauses\u2014\nthe way a hand\nheld under running water\nlearns it can be held.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000041",
+      "topic": "moss growing over a broken machine",
+      "form": "elegy without overt sentimentality",
+      "title": "After the Assembly Line",
+      "poem": "The stamping press has seized mid-strike.\nRust blooms like a flower no one planted.\nIn the joint where the lever locked,\nmoss arrives in its patient green,\nthreading through the gap where oil\nonce ran like blood through a thing's veins.\n\nI touch it. Soft as the nape of a neck.\nThe machine does not remember\nwhat it made\u2014widgets, casings, the small\nnecessary parts of larger machines.\nOnly that it stopped.\n\nNow the moss knows what to do.\nIt doesn't mourn. It doesn't celebrate.\nIt simply arrives, spore by spore,\nturning rust to velvet,\nturning silence into the only sound\nthat matters: the slow work of becoming\nsomething other than what you were meant to be.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001151",
+      "topic": "a piano lesson heard through an apartment wall",
+      "form": "elegy without overt sentimentality",
+      "title": "The Scales Next Door",
+      "poem": "C major bleeds through plaster, a child's finger\nfinding middle C again, again\u2014that single note\nlike a stone dropped in still water. Then the exercise,\nhalting, determined: up five keys, down five.\nThe metronome's tick no louder than a watch\nmeasuring what we cannot keep. Some days\nthe same Hanon routine, the same mistakes\nat the same measure\u2014I've learned them by heart\nthe way you learn a neighbor's cough, their footsteps,\nthe particular way they close a door.\nToday there's something new: a piece, almost musical,\nbefore the wooden scales resume. My hand\nunclenches. I realize I've been listening for weeks\nfor her to break through that wall of repetition,\nfor one moment when the discipline becomes\nsomething she wants. The metronome stops.\nSilence. Then one note, held longer than necessary\u2014\nnot defiance, just a child noticing she can.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 16,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000234",
+      "topic": "the smell of oranges in winter",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "December's Brightness",
+      "poem": "The fruit sits in a bowl of pewter light,\nits skin dimpled as an old woman's hand.\nOne segment split\u2014the oils rise, bright\nand sharp, cutting through the kitchen's bland\nDecember cold. I was eight when winter meant\nthis scent: my grandmother's careful knife,\nthe white pith sticky on her thumbs, the spent\npeels curled like boat hulls. In that life,\nnothing else mattered. Not the snow's slow burn\nagainst the windows, not the radiator's hiss.\nJust this: the weight of sweetness I could turn\nbetween my palms, the way her mouth would miss\nthe taste by seconds\u2014she would always eat\nthe segments whole, let juice run down her wrist,\nand I would watch as if it were complete\nredemption, as if winter could persist\nonly as long as oranges were peeled,\nas long as her hands stayed warm, her hunger sealed.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 17,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000487",
+      "topic": "a greenhouse in late autumn",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Greenhouse in November",
+      "poem": "Glass house of rust and persistent green,\nyour aluminum frame weeping condensation,\nyour panes clouded with the breath of things\nstill reaching toward a sun that leaves by four.\n\nInside, the tomato vines have turned to wire,\ntheir fruit small and hard as marbles,\nbut you shelter them anyway\u2014\nthis is your only argument against December.\n\nThe geraniums have forgotten their red.\nBasil bolts to flower, bitter and resigned.\nAnd yet you hold them, translucent keeper,\nyour slanted roof collecting what light remains,\nbending it back down like a mother's hand\non a forehead gone cool.\n\nEven your broken pane\u2014\nwhere the boy's stone found its mark in August\u2014\nlets in the cold you cannot stop,\nthe way you cannot stop time, or growth,\nor the particular ache of things\nthat refuse, still, to die.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 18,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000551",
+      "topic": "a map with one town circled",
+      "form": "elegy without overt sentimentality",
+      "title": "The Circled Town",
+      "poem": "A ballpoint pen, its blue near black,\nhas drawn a perfect O around Millbrook.\nThe map is creased where someone folded it\u2014\nnot here, but somewhere else, repeatedly,\nuntil the paper softened like old cloth.\n\nMillbrook sits in the valley's crease.\nA road runs through it, two gas stations,\nthe railroad bed where nothing runs.\nSomeone drew that circle there and stopped.\n\nThe pen's mark has faded to the blue\nof old denim, old sky. I know\nwhat the circle means: I'm looking for it,\nor I've already left. Either way,\nthe town waits in its circumference,\na place small enough to fit inside\nthe space of someone's wanting,\nlarge enough to disappear.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 19,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000924",
+      "topic": "a telescope pointed at a cloudy sky",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Obstruction",
+      "poem": "The lens collects what isn't there\u2014\na milk of nothing, soft and close.\nSome nights the sky refuses to declare\nitself, and still we turn the brass,\nstill focus down through layers where\nstarlight drowns in cloud and gauze.\n\nThe eyepiece holds a perfect gray,\na blank so absolute it seems\na kind of answer. Moths navigate\nby what they cannot see. The dreams\nwe don't remember shape the day\nmore than the ones we do. The beams\n\nwe send out never need to land\non something solid to be true.\nThis instrument was built to understand\nthe distance, yet the distance knew\nwe'd come here empty-handed,\nlearning what the clouds already knew.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 20,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000816",
+      "topic": "a rooftop garden above traffic",
+      "form": "imagist poem focused on concrete details",
+      "title": "Aerial Plot",
+      "poem": "The tomatoes lean toward the sound of horns\u2014\nroots in salvaged soil, leaves dusted\nwith particulate from the street below.\nA bee, confused by altitude, enters\nthe wire cage meant for wind.\nThe mint has broken its terracotta vessel.\nBasil flowers despite the gardener's pinching back.\nThree stories down, a taxi idles.\nThe peppers are still green, will never ripen\nbefore the lease expires.\nShe waters at dawn when the city\nis a throat clearing itself.\nThe parsley bolts. Everything bolts here\u2014\ntime moves differently in containers,\nin borrowed light.\nA pigeon lands on the railing, its neck\na small bruise of iridescence,\nand the woman does not shoo it away.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

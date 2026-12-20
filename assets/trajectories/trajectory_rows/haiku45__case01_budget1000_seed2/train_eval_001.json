@@ -1,0 +1,61 @@
+{
+  "run": "haiku45__case01_budget1000_seed2",
+  "call_idx": 1,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000629",
+      "topic": "a pharmacy receipt used as a bookmark",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What the Receipt Remembers",
+      "poem": "The date stamped in thermal ink, already fading.\nThe antibiotic for the ear infection that wouldn't quit.\nThe generic ibuprofen, three bottles because they were on sale.\nThe eye drops prescribed after the exam that cost more than the drops themselves.\nThe bookmark sliding between pages 247 and 248, marking the place where the protagonist almost left.\nThe total in the corner: $87.43.\nThe coupon expired last Tuesday.\nThe pharmacy tech's initials scrawled in ballpoint.\nThe shelf location codes for items never picked up.\nThe child's name printed for the liquid suspension.\nThe warnings in tiny gray text: May cause drowsiness. Do not exceed recommended dose.\nThe fine line between the receipt and the book, both recording interruptions.\nThe moisture from someone's pocket warping the paper's edge.\nThe pressed flowers that will never be flowers, only stains.\nThe accumulation of refills, each one a small admission.\nThe page where the story continues without you, the page the bookmark holds separate, trembling, afraid to let go.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000701",
+      "topic": "a locksmith opening a stranger's door",
+      "form": "elegy without overt sentimentality",
+      "title": "The Locksmith's Call",
+      "poem": "A stranger's threshold, brass plate worn to silver.\nThe locksmith kneels with picks arranged like instruments\u2014\ntension wrench, rake, hook\u2014each one a question\nposed to the cylinder's deaf interior.\nThe tumbler yields. A small sound, almost apology.\n\nInside: the dust of weeks on a console table,\nmail fanned across the floor like cards played badly.\nA houseplant reduced to brittle stems.\nThe air tastes of closed windows and forgetting.\n\nHe leaves the door ajar, the way the daughter asked,\ndoes not inventory what remains.\nOutside, the truck idles. His next appointment\nwaits three blocks east, another lock, another life\nsealed against time and necessity.\n\nHe does not think about the space between\nknowing how something works and understanding why\na door stays closed, or why someone calls a stranger\nto open it. The bolt slides home again\nin the mechanism. He pockets his fee.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000669",
+      "topic": "a city bus crossing a bridge at sunrise",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "First Light Over the Trestle",
+      "poem": "The bus exhales its morning route,\nwheels humming on the bridge's spine,\nwhile underneath the river bends\ntoward whatever light will find it.\n\nA woman holds her coffee steady,\nwatching how the sun breaks gold\nacross the girders, wet and slick\nfrom hours of the night's release.\n\nThe driver's hands know this crossing\u2014\nsame arc, same angle, same small sway\nas metal speaks to metal,\nas the weight of thirty people\nbecomes a prayer the bridge absorbs.\n\nBehind the tinted glass,\nthe city still sleeps in purple shadow,\nbut here, suspended, between\nwhat was dark and what grows bright,\nthe bus pushes forward\nlike a hand turning a page,\nlike breath drawn after holding still too long.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000406",
+      "topic": "the moon over a laundromat",
+      "form": "free verse with crisp line breaks",
+      "title": "Fluorescent Vigil",
+      "poem": "The moon hangs over the laundromat\nlike a quarter someone forgot\nin the lint trap.\n\nInside, a woman folds white sheets\nthat smell of chemical lavender.\nThe dryers hum their mechanical prayer.\n\nOutside, the moon does nothing\u2014\ndoesn't judge the stains,\ndoesn't offer solutions.\n\nA child presses his face to the window,\nwatching his mother's hands move\nin and out of steam.\n\nThe parking lot holds three cars.\nThe moon holds itself.\n\nBoth are patient.\nBoth are used to waiting\nwhile the spin cycle turns everything\nthe color of absence.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000033",
+      "topic": "moss growing over a broken machine",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "What Rust Forgets",
+      "poem": "The machine sits in the woods behind the barn,\nits gears seized decades ago, bolts corroded\nto the color of old blood. Now moss creeps\nacross the iron like a green memory,\nsoft as breath, filling the spaces\nwhere oil once ran. A fern unfurls\nfrom the cracked engine block. Lichen\npaints the flywheel in shades of ash and copper.\n\nThe machine wanted to cut something once\u2014\nhay, maybe, or grain. It wanted purpose\nand the farmer's hands guiding it forward.\nBut the seasons wore away its ambition.\nRain found the seams. Roots pressed upward\nthrough the seat where no one sits anymore.\n\nNow it is becoming something else:\na slope of green, a gathering place\nfor beetles and spores. The moss knows nothing\nof what this was. It only knows\nthe slow work of turning metal into soil,\nthe patient mathematics of return.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

@@ -1,0 +1,226 @@
+{
+  "run": "haiku45__case00_budget1000_seed0",
+  "call_idx": 2,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000835",
+      "topic": "a burned cookbook in a rented room",
+      "form": "fragmentary modern lyric",
+      "title": "What Remains",
+      "poem": "The spine cracked like a femur.\nPages curled at the edges,\ntheir margins thumbed brown\nbefore the fire took them.\n\nBeef Bourguignon. Coq au Vin.\nThe recipes for the life\nshe thought she'd have\u2014\nnow illegible, the letters\nsinged to shadows.\n\nA kitchen that wasn't hers.\nLinoleum worn to gray threads\nwhere she'd stood at the stove\nin someone else's rented heat,\n\nfollowing instructions\nfor dishes no one came to eat.\n\nThe landlord found it\nin the metal wastebin,\nits cover melted into itself,\na small dark fist.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000808",
+      "topic": "a pianist playing for a silent film",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the Projectionist",
+      "poem": "Dear unseen friend behind the booth,\nyour beam cuts through the dark while I\nkeep time with what you cannot hear\u2014\nthe actress's mouth opens, closes,\nopens. My fingers find the minor keys\nfor her abandoned suitcase, the way\nit settles on the platform as the train\npulls away. You must see her face\nenormous, her eyes wet with glycerin.\nI see only the ivory I've memorized,\nthe black keys waiting like a second language.\nWhen you slow the reel for the final embrace,\nI slow with you, stretching the chord\nuntil it almost breaks. Your light\nand my sound, we've never met,\nyet we birth this story together\u2014\nyou who show them what to feel,\nme who shows them how to feel it.\nThe film ends. The lights rise.\nThey applaud a woman on a screen\nand a woman at a piano,\nnever knowing we were two halves\nof a single breath the whole time.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000484",
+      "topic": "a greenhouse in late autumn",
+      "form": "prose poem with poetic compression",
+      "title": "November Glass",
+      "poem": "The tomato vines have turned to paper, their stems brittle as old receipts. Outside, the maples drop their currency in rust and gold, but here the air hangs thick and still, smelling of soil that won't freeze, of the gardener's stubborn refusal. Condensation beads the glass panels like cataracts. A single pepper hangs swollen and red among the withered leaves\u2014incongruous, almost accusatory in its ripeness. The concrete floor is slick with spilled water from yesterday's watering, a dark map of small devotions. Even the light comes through differently now, lower and amber, making shadows of the tomato cages look like abandoned bird traps. Nothing dies here; everything merely waits in this suspended season, this heated argument with winter pressed against the walls.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000984",
+      "topic": "a child's drawing taped to a refrigerator",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Magnet",
+      "poem": "The drawing curls at one edge where her fingers\nworked the tape too thin. A house with windows\nlike surprised eyes, smoke that spirals into nothing.\nThe sun in the corner wears a crown of rays.\n\nBelow it, her name in letters that lean left,\nsome capitals scattered like she couldn't decide\nwhich rules applied. The refrigerator hums,\nkeeps its cold things cold behind her brightness.\n\nAt dinner she will ask if we can see it,\nthis paper she has made from nothing much\u2014\na marker, a scrap, the afternoon's loose hour.\nWe will say yes, we see it, and mean it.\n\nTonight it will catch the kitchen light\nand cast a thin shadow on the stainless steel,\ntwo thicknesses of vision where there was one,\nthe real house and the imagined house,\nboth equally present, both equally gone.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000088",
+      "topic": "an old dog dreaming beside a stove",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to My Brother, Who Never Came Home",
+      "poem": "Dear Tom,\n\nThe old dog twitches by the stove again,\nher paws sketching runs through snow that melts\non the kitchen tiles each time she wakes.\nHer breath comes shallow, warm against the grate\nwhere last night's ash still holds the shape of logs.\n\nI watch her ear flick at a sound\u2014your truck?\u2014\nbut it's only the thermostat clicking off.\nHer dream-legs paddle faster now, urgent,\nchasing something down a field we both remember,\nthe one behind the Hendersons' place\nwhere you taught her to retrieve the blue ball.\n\nShe whimpers once. Her tail goes still.\n\nThe house is quiet except for the tick-tick\nof cooling metal, and I'm sitting here\nwith your old Carhartt draped across my knees,\nwondering if dogs forgive us for staying,\nor if they simply forget to ask.\n\nShe settles deeper into sleep,\nher muzzle resting on the worn spot\nwhere you always sat to pull your boots off.\n\nI'm writing this in case you wonder\nif she's forgotten you. She hasn't.\nSome nights I think she dreams of you more faithfully\nthan I do anymore.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000765",
+      "topic": "a tailor measuring a wedding suit",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Inseam",
+      "poem": "The tailor kneels with pins between his teeth,\nchalk dust rising off his apron cuff.\nYou stand there in your father's shoes, too big,\nthe fabric bunching at your ankles.\nHe pulls the tape taut from your hip to heel,\nmutters numbers\u2014thirty-two, thirty-two and a quarter\u2014\ninto his phone like he's calling in an order.\nThe mirror shows you boxed in wool,\na stranger wearing your face.\nHe tugs the shoulder seam a half-inch left.\nYour mother sits in the plastic chair\nwatching his hands work, the same hands\nthat took apart her own dress in 1998,\nlet it out twice, brought it back smaller.\nHe says come back Thursday, Tuesday's too soon,\nthe buttonholes won't be ready.\nYou step down from the platform,\nstill cuffed and wrong,\nalready becoming someone else.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000891",
+      "topic": "a beekeeper removing a hive from a church wall",
+      "form": "imagist poem focused on concrete details",
+      "title": "Removal",
+      "poem": "The smoker's blue exhale rises through rafters.\nBees cling to whitewashed brick like a breathing rind.\nHis veil catches light where it nets his shoulders.\nOne hand steady on the frame, the other\ncoaxing the queen into the screened box\u2014\nher gold abdomen heavy with eggs.\nThe church smells of must and honey,\ncompeting sweetnesses.\nA bee lands on his wrist. He doesn't move.\nThe comb tears where it's anchored deepest.\nRaw wood beneath, dark with time.\nHe brushes the stragglers into a cloud,\nwatches them spiral, reorient, follow\nthe pheromone trail into exile.\nThe wall, stripped bare now, shows\nits scars: white plaster chipped black underneath,\na map of what was built here.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000553",
+      "topic": "a map with one town circled",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the Cartographer",
+      "poem": "Dear M\u2014\n\nI found it this morning, folded in your desk:\nthe highway map, worn soft as chamois cloth,\none town circled in red ballpoint, the ink\ngone slightly brown with time. Millbrook. Population 847.\nThe circle's thick enough that the pen must have paused there,\ntraced that loop three times, maybe four.\n\nI've driven past the sign myself\u2014\nthe green reflective marker, the grain elevator,\nthe diner with its Formica counter, plastic chairs.\nNothing marks it as the place you chose to mark.\n\nDid you sit there at a counter like that one,\nwatching steam rise from a coffee cup,\nthe waitress's hand moving from table to table\nwith the practiced arc of someone who knows the weight\nof every plate she's carried?\n\nOr were you only passing through, and saw\nin Millbrook's ordinariness the shape\nof something you needed to name?\n\nI'm leaving the map where I found it.\nSome questions are drawn in ink for a reason\u2014\nto be preserved, not answered.\n\nYour absence.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000586",
+      "topic": "a fisherman mending a net at dawn",
+      "form": "free verse with crisp line breaks",
+      "title": "Knots Before Light",
+      "poem": "The fisherman's hands know the dark still\u2014\nfingers reading each torn diamond of mesh\nlike braille, finding the place where scale-shine\nescaped. His needle, bone-thin, pulls\nthe twine through. One knot. Another.\nThe harbor holds its breath, rocks invisible\nbut audible, small collisions of water and stone.\n\nHe does not look at the sky.\nThe net draped across his knees\nsmells of brine and yesterday's mackerel.\nA gull cries three times, moves on.\nHis thumb presses the knot tight\u2014\nthe way you'd seal an envelope\nwith news that cannot wait.\n\nBy the time the first boats motor past,\ntheir diesel smoke already blackening the air,\nhis work is invisible: the net whole again,\nnothing to show what was broken,\nwhat his hands remembered\nin the grammar of repair.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000885",
+      "topic": "a broken umbrella in a subway grate",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "What the Grate Took",
+      "poem": "A woman drops it on the platform edge,\nblack nylon torn like a mouth mid-scream,\nthe metal ribs bent sideways, one spoke\npunched clean through the canopy.\nShe doesn't look back.\n\nThe C train screams into the station\u2014\nwind sucks the umbrella down,\ntumbles it through the iron grate's\ndiamond teeth. It catches there,\nwedged between the rails and the dark,\nhalf-open like a hand refusing\nto let go of something already gone.\n\nBy evening, five trains have passed.\nThe umbrella hasn't moved.\nA tourist photographs it.\nA girl drops her MetroCard trying to retrieve it.\nThe MTA doesn't come.\n\nDays later, the fabric grays with soot,\nthe handle cracks, the spoke still jutting\nupward like an accusation\nat the fluorescent lights that never flicker.\nNobody thinks about where it came from,\nwhose shoulder it once kept dry.\nThe grate holds it like evidence\nof someone's ordinary leaving.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000447",
+      "topic": "the last peach at a roadside stand",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Vendor's Apology",
+      "poem": "You want this one? Sure, take it\u2014I won't stop you.\nBeen sitting here since Tuesday in this wire basket,\nfuzzy skin splitting at the seam where it caught\nagainst the crate. The others sold Thursday morning\nto a woman in a tennis visor who didn't even squeeze,\njust pointed. This one I kept meaning to compost,\nthen forgot. Now look\u2014that soft spot near the stem\nhas gone the color of rust. You can still eat around it.\nI'll knock a dollar off. My daughter said I should've\nbrought them in last week when they were tight\nand perfect, when people actually stopped. But I was late\ngetting to the stand, my truck wouldn't start,\nand by the time I arrived with these six crates,\nthe farmer's market three miles up was already\npicking its teeth. So here we are. You and me\nand this last peach that nobody wanted when it mattered.\nI won't tell you it tastes like summer or nostalgia\u2014\nit tastes like August heat and a lot of sitting still.\nBut it'll be sweet enough. Take it.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000965",
+      "topic": "a supermarket aisle during a blackout",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Dark Aisle",
+      "poem": "The freezer hums its final breath and dies.\nA woman stands before the yogurts, blind\u2014\nher phone's weak bulb illuminates the dates.\nBehind her, someone strikes a lighter twice.\n\nThe cereal boxes catch a phantom glow,\ntheir cartoon faces floating in the gloom.\nA child reaches up and takes a box\nhis mother cannot see him take.\n\nThe fluorescent rods tick slowly as they cool.\nA man in aisle three counts the cans by touch,\nhis fingers reading labels like Braille\u2014\nbeans, beans, and beans again.\n\nThen footsteps. Someone wheels a cart\ntoward the stockroom, toward the manager's voice\ncalling names that echo back unchanged.\nThe woman puts the yogurt down.\n\nShe walks toward the exit where the sun\ncuts through the automatic doors\nthat won't open, won't let the daylight in.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001159",
+      "topic": "a pear tree beside a cemetery road",
+      "form": "prose poem with poetic compression",
+      "title": "The Pear Tree at Blackstone Gate",
+      "poem": "The pear tree leans its branches toward the iron fence where visitors pass with flowers wrapped in cellophane. Its fruit hangs heavy in August, sweet-skinned and stippled with rust, while below the ground the names blur into shadow and moss. A child once climbed these limbs and broke one reaching too far. It healed crooked, now grows at an angle that catches the morning light like a bone set wrong but still bearing weight. The blossoms come each spring regardless\u2014white petals that fall on granite and granite alike, that fill the air with a smell the dead cannot answer to, that simply happen, year after year, in the space between the living world and the arranged stones.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000336",
+      "topic": "a grandmother's sewing drawer",
+      "form": "imagist poem focused on concrete details",
+      "title": "Grandmother's Drawer",
+      "poem": "The bone buttons roll like knuckles\nwhen I tilt the wood.\nSilk thread oxidized to rust,\nwound on cards the size of postage stamps.\nA thimble dimpled silver,\ndent-maps of a thousand needle-pricks.\nNeedles threaded with hair\u2014\nwhose, I cannot know.\nThe scissors' handles worn smooth,\none screw loose, opening with a soft rattle.\nA card of hooks and eyes,\ntheir metal pairs still married.\nBeneath: scraps folded small,\ncotton from a dress, velvet from a cuff,\nwool the color of old pennies.\nThe drawer smells of cedar and dust,\nof fingers that knew\nexactly how much thread to pull.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000258",
+      "topic": "an empty theater before rehearsal",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "House Lights",
+      "poem": "The stage floor holds its dust like memory\u2014\na swept diagonal where the broom gave up.\nOne folding chair leans back row seven, its aluminum\nstill cold. The curtain, a burgundy exhale,\ndivides the empty house from nothing much.\n\nA coffee cup sits on the director's table,\nlipstick rim, half-full, yesterday's ambition.\nThe work lights hum their single fluorescent note.\nSomewhere in the flies, a rope creaks.\nA pigeon, or wind. The difference dissolves.\n\nThe seats face forward in their perfect rows,\neach one a small mouth closed. No program\nin the racks. No bodies to receive the story\nthat will happen here, the careful collision\nof light and gesture, the words rehearsed\ninto new shapes. For now, just this\u2014\nthe stage waiting in its own attention,\na held breath before the first voice breaks it.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 16,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000635",
+      "topic": "wild horses near a radio tower",
+      "form": "narrative poem in compact stanzas",
+      "title": "Electromagnetic Grazing",
+      "poem": "The stallion's mane stands vertical, each hair\na filament conducting what the tower\nbroadcasts downward\u2014country stations, weather,\nthe 911 dispatcher's afternoon calls.\nHis mares ignore the hum, crop the brown grass\nbetween the guy-wires' shadow and the fence.\nA colt startles at the blinking red light,\nbolts three strides, then settles to his mother's flank.\n\nThe tower's paint peels white in the high wind.\nBelow, the herd moves as a darker stain\nacross the basin, and the transformer box\n\u2014green metal, humming\u2014marks the boundary\nwhere sage turns to dust. At dusk, the signal\nstrengthens. The lead mare lifts her head, ears\ntracking something the others cannot hear:\nthe world beyond this place, compressed and riding down.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 17,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000521",
+      "topic": "a kitchen light seen from the street",
+      "form": "elegy without overt sentimentality",
+      "title": "The Window Above Maple Street",
+      "poem": "A sixty-watt bulb burns behind gauze curtains,\nsteady as a pilot light, casting its small\ngeometry of gold onto the brick wall.\nSomeone stands there\u2014I see the shadow pass,\na shoulder, the quick gesture of a hand\nreaching for a glass or setting down a plate.\n\nThe neighborhood has gone quiet. Cars sleep\nin driveways. The maples hold their darkness.\nOnly this: the warm rectangle, the shape\nof ordinary work, the knife against the board,\nthe steam rising and dissolving\ninto the ordinary air of an ordinary house.\n\nI have walked past this window a hundred times.\nTonight it occurs to me that I will die\nwithout ever knowing who lives there,\nwhat they are cutting, whether they find\nsalt enough in their food, if they stand\nat this same counter thinking of someone\n\nturning the corner onto a dark street,\nsomeone they cannot reach, who cannot reach them\u2014\njust this light, persistent, unsentimental,\nthe way a room keeps burning\nlong after everyone who might have loved you\nhas learned to walk past without looking up.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 18,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000699",
+      "topic": "a locksmith opening a stranger's door",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The Master's Hand",
+      "poem": "The locksmith kneels where no one asked him why\u2014\njust work orders, addresses, the metallic hum\nof his truck idling at the curb. His fingers\nfind the pins like a pianist reading braille,\neach resistance a note he's learned by heart.\nThe tumblers fall in sequence, small and sure.\nThe bolt slides back. He stands, his tool belt heavy\nwith skeleton keys and picks worn smooth as stones.\nThe door swings open to a stranger's threshold:\nsunlight crossing hardwood, dust motes turning\ngold in the afternoon, a room that doesn't know him.\nHe hands the key forward without meeting eyes,\npockets the check, and turns back to the weather\u2014\nthe sky going grey, the lock already forgotten,\nanother address waiting in his appointment book,\nanother door between a person and their own.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 19,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000166",
+      "topic": "a garden after everyone has moved away",
+      "form": "free verse with crisp line breaks",
+      "title": "Succession",
+      "poem": "The tomato cages rust into orange filigree.\nBindweed has claimed the trellis,\nwrapping itself around the wood\nlike fingers around a wrist.\n\nThe stone path, once swept,\nnow buckles where roots\npush up from underneath\u2014\nthe earth refusing to stay pressed down.\n\nA single zucchini has gone the size of a forearm,\nits skin hardened to armor.\nNo one picks it.\nIt stays.\n\nThe rain barrel overflows\ninto the beds where basil has gone woody and tall,\nflowering despite itself,\nits smell sharp as accusation.\n\nA robin nests in the raspberry bramble.\nThe fence leans\u2014one board already fallen,\nstill lying where it dropped\namong the volunteer lettuce and spent pea vines.\n\nNext year the sumac will arrive.\nThen the maple seedlings.\nThe garden will become a different kind of garden,\nand the earth will remember nothing\nof the hands that held it.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 20,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000819",
+      "topic": "a rooftop garden above traffic",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The Tomatoes Don't Hear It",
+      "poem": "The tomatoes lean toward the sun,\ntheir leaves dusty from the highway below.\nA semi horn cuts through afternoon\u2014\nthe basil shudders, recovers.\nSomeone has tied each plant\nwith strips of old t-shirt, faded blue.\n\nThe bees come anyway,\nmoving between the peppers and thyme,\ntheir work the only sound that matters here.\nA pigeon lands on the tar paper,\ncocks its head at the lettuce,\ndecides against it.\n\nFourteen stories down,\nbrake lights pulse like a red tide.\nUp here, a woman kneels\namong the pots, pruning dead growth,\nher fingernails dark with soil.\nShe doesn't look at the city.\n\nThe tomatoes will be sweet\u2014\nthey always are, fed on this height,\nthis small defiance of concrete and speed.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

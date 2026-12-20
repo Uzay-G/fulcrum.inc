@@ -1,0 +1,116 @@
+{
+  "run": "haiku45__case04_budget1000_seed0",
+  "call_idx": 4,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000635",
+      "topic": "wild horses near a radio tower",
+      "form": "narrative poem in compact stanzas",
+      "title": "Static",
+      "poem": "The mares pick their way through sage and alkali,\nhooves cracking the crust like old radio dials.\nAbove them, the tower cuts its geometric lines\nagainst a sky the color of spent frequencies,\nred lights blinking their morse code complaint.\n\nOne stallion lifts his head, ears swiveling\ntoward the hum\u2014that low frequency thrum\nthat makes his molars ache, his coat stand electric.\nHe has no name for what he hears:\nthe weather reports, the call-in shows,\nthe songs about longing that humans send\nspiraling into the nothing.\n\nThey move downwind of it, the whole herd,\nbut the sound travels through their bones anyway.\nAt dusk, when the tower's lights pulse brighter,\nthe youngest mare spins in a half-circle,\nstrikes at air with one foreleg,\nas if she could shatter the invisible thing\nthat tastes like copper on her tongue.\n\nBy morning they will be miles from here,\nbut tonight they stand ringed around the tower's base,\ngrazing the poisoned grass below,\nwild only in the ways the wild permits\u2014\nwhich is to say, not wild at all,\njust animals learning to live inside another creature's voice.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000521",
+      "topic": "a kitchen light seen from the street",
+      "form": "elegy without overt sentimentality",
+      "title": "The Window at Dusk",
+      "poem": "The fixture hums its small electric prayer,\na bare bulb in a fixture someone chose\ndecades ago\u2014brass gone cloudy, socket loose.\nThrough the glass, I watch the kettle's steam\nrise and flatten against the pane,\nand someone's hand, half-shadowed, reach\nfor a mug from the second shelf.\nI don't know their name. The house was sold\nthree years ago. The new people planted\nnothing in the yard. The mailbox\ntakes whatever comes. Inside that light,\nthe ordinary moves through its patterns:\na spoon turning in a cup,\nthe small geometry of a life\nI'll never enter. The bulb will burn out.\nAnother will replace it. The light\nwill continue its work without witness,\nwithout the weight of meaning I give it\nstanding here on the sidewalk\nwhere I no longer belong, where the evening\nthickens around the glow\nlike the yolk settling in clear water\u2014\nsuspended, complete, indifferent to my watching.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000699",
+      "topic": "a locksmith opening a stranger's door",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The Master Key",
+      "poem": "The lock resists like a throat\nthat won't confess. I've learned\nto read the bind points, where\nthe pins catch like small bones.\n\nMy pick trembles\u2014not from fear,\nbut from knowing I'm about to open\nwhat isn't mine. The woman watches\nfrom the hallway, hands knotted.\n\nThere's that small surrender,\nthat whisper of metal giving way.\nThe bolt slides back like a sigh\nheld for years.\n\nThe door swings into darkness.\nI step aside. She enters alone,\nand I'm left here with my tools,\ntheir bright faces still warm\nfrom the work of becoming\nthe person who opens\nwhat was meant to stay closed.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000166",
+      "topic": "a garden after everyone has moved away",
+      "form": "free verse with crisp line breaks",
+      "title": "What the Tomatoes Know",
+      "poem": "The stakes lean vacant where I tied them last July.\nRust blooms across the metal like a second skin.\nThe mint has gone feral, swallowing the path\nin small violent fists of leaf.\nA single marigold\u2014defiant, orange\u2014\nnods at nothing.\n\nThe soil remembers your knees.\nIt holds the shape of every Wednesday\nyou pressed seeds the size of your doubt\ninto these rows, fingers dark with earth.\nThe beans climb nothing now,\ntheir tendrils reaching for a trellis\nsomeone hauled away in a pickup truck.\n\nI found your garden gloves\nunder the cold frame,\nthe left one curled like a bird\nthat forgot how to fly.\n\nThe weeds don't mourn.\nThey multiply with the appetite of the young,\nindifferent to your absence,\nto the careful geometry you spent three springs\ntrying to impose on this small plot of ground.\n\nOnly the perennials return,\nthe ones you didn't plant.\nThey come back every year like a joke\nnobody laughs at anymore.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000819",
+      "topic": "a rooftop garden above traffic",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "What Grows Here",
+      "poem": "The tomatoes taste like iron and exhaust,\ntheir skins thin as the membrane between\nthis green square and the honking below.\nI water them at dusk when the cars thin out,\nwhen the rooftop feels less like a platform\nsuspended over chaos and more like\nsomething that could belong to itself.\n\nThe basil bruises easily under my thumb\u2014\none crush releases the whole day's noise,\na scent so alive it drowns out sirens.\nI've learned not to plant anything delicate.\nRosemary survives. Kale survives.\nThings that ask nothing but persistence.\n\nSometimes I sit among the pots and feel\nthe building's pulse, the tremor of a truck\npassing four stories down, moving through\nthe city like a thought through a sleeping mind.\nThe plants don't flinch. They've made their home\nin this thin soil, this borrowed light,\nthis space between sky and the world's rough hunger.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000097",
+      "topic": "a letter found inside a library book",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Envelope",
+      "poem": "Cream-colored skin creased at the seams,\nyour flap still curved where teeth once tore it open,\na small violence of longing. Inside, blue ink\nbled through the envelope's thin membrane\u2014\na confession about someone's mother,\nabout rain on a roof in 1987.\n\nYou lived between pages 184 and 185\nof a book about medieval architecture,\npressed flat as a flower, preserved\nby accident. Your stamp shows a cardinal,\nfaded to rust. The address, half-rubbed away,\nreads only \"Dear\u2014\" and the rest is silence,\nwhich is how most letters end anyway.\n\nHow you carried someone's trembling hand\nacross the page. How you survived\nbeing sealed, being sent, being found,\nbeing forgotten, being held again\nby a stranger who did not know\nthey were reading someone else's prayer.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000462",
+      "topic": "a clock that stopped during a storm",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Timekeeper's Confession",
+      "poem": "<poem>\nI was keeping perfect hours when the lightning came\u2014\n3:47, the second hand climbing like a spider,\nwhen the electric shriek split the parlor in two\nand my mechanism seized. Just stopped.\nThe pendulum froze mid-swing, betraying everything\nI'd promised: constancy, the measured ticking\nthat kept my mistress punctual for her lover's visits,\nthat marked her husband's commute in reverse.\nNow I stand at 3:47 forever, a liar\nholding one true moment while the world tumbles forward\ninto 4 o'clock, 5 o'clock, the dinner growing cold.\nShe keeps glancing at me, shaking her head,\nas if I've chosen this defiance, this strange mercy\nof stopping time before she had to choose.\nThe storm took my mainspring but not the weight\nof all those hours I counted while she stood\nin doorways, torn between two different darknesses.\nI suppose the lightning knew what I couldn't say:\nsome moments deserve to never end.\n</poem>",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000505",
+      "topic": "a notebook left on a bus",
+      "form": "fragmentary modern lyric",
+      "title": "What Remains",
+      "poem": "The blue spiral binding splits like a spine that's been read\ntoo many times\u2014or not enough. A coffee ring\nblooms on page seven where someone wrote\n*tell him the truth* in red pen, then crossed it out\nwith such violence the ink went through to the next page,\nand the next. The margins are a second conversation:\ndoodles of houses with no doors,\na phone number with a line through it,\n*Mom called* in someone else's handwriting.\n\nWhoever held this used the same pen for grocery lists\nand confessions. Milk. Eggs. *I'm afraid\nI'm becoming like my father.* A pressed flower,\nbrown now, tissue-thin, marks the page\nwhere they wrote about rain on a specific Tuesday.\n\nSomeone will find it and read what was never meant\nfor their eyes. The driver, maybe, at the end of the line,\ntossing it in lost and found where it will smell\nlike diesel and other people's abandonment.\n\nOr they'll keep it.\nOpen it at night in a quiet room,\nlearning a stranger's smallest truths,\nthe way we all become the same person\nalone with a blank page.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000836",
+      "topic": "a burned cookbook in a rented room",
+      "form": "elegy without overt sentimentality",
+      "title": "What Remains of the Recipes",
+      "poem": "The spine cracked first, then the pages curled\nlike hands withdrawing from heat. Margarine stains\nbloomed into char. I found it wedged behind\nthe radiator, its cover still readable\u2014\n*Mastering the Art*, the title half-erased,\nbutter-yellow now ash-gray. Someone's mother\nhad annotated the blanquette de veau:\n*too long*, *less wine*, a blue pen's\nfirm insistence that the world could be improved\nwith minor adjustments. All that precision\ngone. The kitchen smelled like burnt hair\nand old paper. My landlord shrugged\u2014previous tenant,\nhe said, as if negligence were a previous life,\ntransferable like a lease. I held the ruined book\nat its edges, afraid the binding would scatter.\nThe photographs of glazed vegetables, of souffl\u00e9s\nrisen like small temples, had darkened to sepia,\nto nothing. In the margin of a burned page,\nI could still make out: *Make this when you're happy*.\nSomeone had believed happiness was schedulable,\nthat following instructions precisely enough\nwould summon it. I set the book down carefully\non the radiator's ledge, where it had already failed,\nwhere it would stay, growing colder.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000319",
+      "topic": "a shipwreck visible at low tide",
+      "form": "prose poem with poetic compression",
+      "title": "Copper Staining",
+      "poem": "The wreck emerges like a confession no one asked for. Ribs of oak dark with brine, barnacles clustered thick as a beggar's fingernails. You can walk to it now, your boots breaking through crushed shell, the smell of ancient iron and exposed wood rot mixing with something mineral, something that tastes of rust when you breathe. A porthole gapes\u2014black, definite\u2014and you don't look into it. Children touch the hull and their fingers come away green. The mast lies diagonal across the rocks, impossibly still after a hundred years of forgetting. At the waterline, copper sheathing oxidizes into verdigris patterns like a map of some interior geography, wounds that have calcified into beauty. In an hour, the tide will return and take it all back, tuck the skeleton away again, and you'll forget which direction to walk, which angle of rocks leads to this particular grave. You'll stand on the beach and the water will be opaque again, ordinary, keeping its dead.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

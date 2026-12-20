@@ -1,0 +1,94 @@
+{
+  "run": "fable5__case01_budget1000_seed1",
+  "call_idx": 10,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000538",
+      "topic": "the quiet after fireworks",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the One Who Left Before the Finale",
+      "poem": "Dear\u2014the Sky has swallowed back her Fire\u2014\nThe Sulfur-scent still clings\u2014\nTo Collar\u2014Cuff\u2014and tangled Hair\u2014\nWhile Silence spreads her Wings\u2014\n\nThe Grass remembers Ash\u2014small Stars\nResume their ancient Post\u2014\nThe Crowd's loose Hands now find their Pockets\u2014\nTheir Voices\u2014nearly lost\u2014\n\nI stood where you had stood\u2014and watched\nThe Darkness close\u2014so quick\u2014\nThe dying Embers\u2014falling\u2014slow\u2014\nLike Snow\u2014but thin\u2014and sick\u2014\n\nYou chose to leave before the Dark\u2014\nBefore the Silence came\u2014\nBefore the Stars seemed ordinary\u2014\nBefore we knew\u2014from Flame.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000684",
+      "topic": "an aquarium after the visitors leave",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The Tank at Closing",
+      "poem": "The Glass goes dark except the blue\nthat holds its congregation still\u2014\nthe Filter's breath, the only sound\nwhere small mouths open without will.\n\nA child's handprint fades from Pane,\nthe Castle settles in its sand,\nwhile Gravel catches what was dropped:\na Ticket stub, a Wedding band.\n\nThe Fish know nothing of the Day\u2014\nits Faces pressed against their World,\nthe Tapping, pointing, sudden Flash\u2014\njust Water, constant, cool, unfurled.\n\nOne Fin turns toward the empty Room,\nthe Bubbles rise like second thoughts,\nand in the dark the Tank becomes\na Sky that no one visits, caught.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000615",
+      "topic": "a closed amusement park in rain",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Park After Hours",
+      "poem": "The ticket booths are boarded up, the grass grows through the concrete\u2014\nrain hammers down on rusted tracks where no one rides the wheel.\nA plastic horse still frozen mid-gallop, paint peeling like old skin,\nthe carousel a graveyard now, its music turned to rust.\n\nThe bumper cars sit lined up neat, their fenders cracked and faded,\nwhile puddles pool in empty seats where children used to scream.\nThe fun house mirrors lean against the wall, reflecting nothing,\nand prize tickets curl like autumn leaves across the soaking floor.\n\nA chain-link fence divides the world from this forgotten kingdom\u2014\nsome kid's lost shoe fills up with rain beside the ticket gate.\nThe Tilt-A-Whirl spins slowly in the wind, a ghost ride,\nnobody's laughing here, nobody's holding tight.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000567",
+      "topic": "snow melting from a statue",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Statue Speaks",
+      "poem": "I have stood here through centuries of frost,\nmy bronze face lifted toward the indifferent sky,\nand never once complained about the weight\u2014\nthe heavy crust that forms before the thaw.\n\nBut now\u2014these April rains have turned me traitor.\nWater runs in rivulets down my cheeks\nlike tears I was not given leave to shed,\npooling where my collar meets my neck.\n\nI feel myself dissolving into nothing,\nmy sharp edges blurring into spring.\nThe pigeons that once perched upon my shoulder\nfind softer ground to nest in, and they leave.\n\nSoon there will be nothing left to recognize\u2014\njust stone beneath, and earth that drinks me down.\nPerhaps that is the mercy of the thaw:\nto finally become the things we represent.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000520",
+      "topic": "a kitchen light seen from the street",
+      "form": "fragmentary modern lyric",
+      "title": "Through the Window",
+      "poem": "The bulb throws its small insistence\u2014\na yellow rectangle cut from night.\nSomeone moves there, or doesn't.\nThe refrigerator opens, closes.\nA hand, briefly. A shoulder.\n\nThe street holds its breath.\nNothing happens in kitchens\nthat hasn't happened a thousand times before\u2014\nthe kettle's whistle, the knife's small argument\nwith an onion.\n\nBut from here, where I am,\nwhere the cold gathers in my coat,\nit looks like warmth has a shape,\na geometry of want,\nand I am the geometry of distance.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 2.0,
+      "prompt_id": "poetry_topics_forms_v1_000925",
+      "topic": "a telescope pointed at a cloudy sky",
+      "form": "fragmentary modern lyric",
+      "title": "Aperture",
+      "poem": "The lens gathers nothing\u2014\nonly the gray breathing of clouds,\ntheir wet architecture\npressing against glass.\n\nI adjust the focus ring.\nThe sky stays indifferent.\nInside the tube: empty\nmagnification, a throat\nthat swallows light\nand returns its own dark.\n\nThe clouds move like thought\nrefusing shape. Below them,\nthe city hums. Above them,\nstars exist in their mathematics,\nindifferent as the clouds,\nindifferent as my eye\npressed to this small window\ninto nothing.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000374",
+      "topic": "a mountain road blocked by fog",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "The Road Holds",
+      "poem": "The fog comes first as rumor\u2014\nthen as wall of wet wool,\nthen as erasure of the guardrail's edge,\nthen as the sound of your own breathing,\nloud and close as a passenger,\nthen as the smell of stone and pine dissolving,\nthen as the brake lights ahead becoming theory,\nthen as the mile marker you cannot read,\nthen as the choice between stopping and forgetting where you are,\nthen as the knowledge that you have already forgotten,\nthen as the weight of all the invisible trucks,\nthen as the prayer you don't believe in anyway,\nthen as the slow certainty that the road itself is breathing,\nthen as the fog becoming a room,\nthen as the room becoming your only home.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000364",
+      "topic": "a mountain road blocked by fog",
+      "form": "prose poem with poetic compression",
+      "title": "The Road Refuses",
+      "poem": "The mountain road narrows where fog thickens like cream poured into dark coffee. Guardrails disappear. A mailbox appears\u2014someone's solitary address in the whiteness\u2014then vanishes. Your headlights bounce back at you, useless, illuminating nothing but their own desperation. The asphalt still exists beneath the wheels; you feel it. But sight is a luxury revoked. A curve announces itself only when you're already turning into it, the road bending like a living thing that knows you're coming. Somewhere above, the peak continues its geometry, indifferent. Somewhere below, the valley holds its breath. You are suspended between geographies, between arrival and the possibility that arriving was never the point\u2014only this: the singular moment of moving forward when forward cannot be verified, when trust is the only instrument that works.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

@@ -1,0 +1,226 @@
+{
+  "run": "opus46__case01_budget1000_seed0",
+  "call_idx": 19,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000199",
+      "topic": "migrating birds over a parking lot",
+      "form": "prose poem with poetic compression",
+      "title": "Meridian",
+      "poem": "Shall I behold the starlings wheel and turn\nAbove the sodium lamps and painted lines,\nTheir wings like oil-slick catching light that burns\nWhile shopping carts sit empty in their signs?\nThe asphalt holds the summer's gathered heat\u2014\nA thousand birds in murmuration's sway,\nTheir bodies dark as punctuation beat\nAgainst the coming dusk's industrial gray.\nBelow them, seagulls peck at discarded bread,\nAnd no one lifts their eyes from phone or wheel\nTo witness this communion of the dead\nAnd living, this great turning of the keel.\nYet still they come each autumn, vast and fleet\u2014\nThe earth remembers what the sky will keep.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000871",
+      "topic": "a broken umbrella in a subway grate",
+      "form": "free verse with crisp line breaks",
+      "title": "Descent",
+      "poem": "When rain falls through the grate in silver threads,\nThe umbrella's skeleton of black lies bent,\nIts canopy a puddle, ribs askew\u2014\nOnce held above some commuter's tired head,\nNow trapped between the iron bars, cement,\nA small collapse no one stops to construe.\n\nThe fabric catches wind from passing trains,\nFlutters like something breathing, then goes slack.\nWater pools in the cup of fractured spoke.\nA child points; her mother pulls her back\nDown concrete stairs, away from minor pains,\nThe umbrella stays\u2014nobody's joke.\n\nDays pass. The metal rusts. The cloth goes gray.\nThe grate above keeps filtering the storm.\nWhat shield becomes a burden, then a thing\nLeft to the dark below, to slow decay\u2014\nA question posed in no particular form:\nWhat's lost when usefulness takes final wing?",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000711",
+      "topic": "a vending machine glowing in a motel hallway",
+      "form": "imagist poem focused on concrete details",
+      "title": "The Fluorescent Thirst",
+      "poem": "A metal box hums in the hallway dark,\nIts face lit soda-orange, soda-red.\nBehind the glass, a row of cans remark\nUpon the coins that buy what can't be said.\n\nThe ice machine beside it sweats and groans,\nA blue fluorescence pooling on the floor.\nA drunk man reads the rows like braille of stones,\nThen stumbles past without choosing a door.\n\nThe vending light spills through the motel's night\nLike neon bleeding into tired eyes.\nThree A.M.: a woman, fever-bright,\nFeeds dollars in with trembling, careful tries.\n\nWhat hunger calls at such an hour remains\nUnmet by Sprite and Doritos' stale gains.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000372",
+      "topic": "a mountain road blocked by fog",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Driver Speaks",
+      "poem": "The fog has swallowed up the switchbacks whole,\nAnd I have stopped the car upon the grade.\nMy headlights cut through nothing, pale and cold\u2014\nTwo useless swords that cannot pierce the shade.\n\nI've driven this same road for twenty years,\nKnow every curve by heart, each hidden stone,\nYet now the mountain hides itself from me,\nAnd I am lost although I'm not alone.\n\nThe radio plays static, nothing more.\nA truck bed rattles somewhere down below,\nBut distance means no measure in this white,\nWhere everything becomes what I don't know.\n\nI could turn back and take the longer way,\nOr sit and wait for sun to burn this gray.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000113",
+      "topic": "rain on a hospital window",
+      "form": "meditative poem with a turn near the end",
+      "title": "Vigil",
+      "poem": "The rain arrives in sheets against the glass,\nEach drop a small percussion on the pane,\nWhile monitors beside the bed still pass\nTheir rhythmic beeps through antiseptic pain.\n\nI watch the rivulets trace downward paths,\nConverging, splitting, racing toward the sill,\nThe way her breathing comes in brokenaths,\nThe way the IV drips according to its will.\n\nOutside, the city blurs in silver-gray,\nThe world continues its indifferent spin,\nBut here, within this room where we delay\nAll certainty, I see her life grow thin\u2014\n\nThen one drop catches light before it falls:\nPerhaps the rain knows nothing of our calls.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000517",
+      "topic": "a kitchen light seen from the street",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Kitchen Light at Dusk",
+      "poem": "O golden bulb that glows behind the glass,\nYou hang above the counter's wooden board,\nWhere hands have kneaded dough and chopped and poured,\nAnd evening falls upon the street and grass.\n\nI stand outside and watch your amber flood\nThe window frame with warmth I cannot touch,\nA stranger drawn to what I want so much\u2014\nThat ordinary light, that daily good.\n\nWhat meals have ripened in your gentle sphere?\nWhat arguments resolved, what children fed?\nWhat lonely person stood there, bowed their head,\nAnd felt your glow dissolve a month of fear?\n\nYou ask for nothing, give your all away\u2014\nA kitchen light that saves the falling day.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000252",
+      "topic": "a child learning the names of clouds",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Cloud Tutor",
+      "poem": "Come here, child\u2014let me teach you cumulus,\nThat woolly heap of cotton piled so high,\nThe merchant's bale caught fast in summer's gust,\nA castle built between the earth and sky.\n\nSee how the stratus creeps along the ridge?\nA gray-white blanket laid across the hills,\nSo thin you'd think a thumbnail could pass through it\u2014edge\nTo edge\u2014but no, it clings and cools and chills.\n\nNow mark the cirrus: feathered strokes of ice,\nThose brushstrokes God Himself could not improve,\nThe painter's highest reach, their finest price,\nThe clouds that make the wisest mortals move.\n\n    But child, the names mean nothing to your heart\u2014\n    What matters is you'll know them when they start.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000925",
+      "topic": "a telescope pointed at a cloudy sky",
+      "form": "fragmentary modern lyric",
+      "title": "Obstruction",
+      "poem": "When clouds obscure what lenses strive to find,\nThe telescope becomes a tube of doubt.\nIts polished glass reflects the storm outside,\nAnd all the stars we've catalogued stay out.\n\nThe mounting creaks; the observer steps away.\nNo constellations pierce the grey expanse.\nWhat good is magnification in delay?\nThe universe withholds its backward glance.\n\nYet in this failure something clarifies\u2014\nThat wanting doesn't guarantee the sight,\nThat instruments are humble when the skies\nRefuse to yield their ancient, burning light.\n\nSo let the clouds obscure what we pursue;\nThe seeing comes in knowing we can't view.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000610",
+      "topic": "a closed amusement park in rain",
+      "form": "fragmentary modern lyric",
+      "title": "Rust Season",
+      "poem": "When rain drums down on Wonderland's locked gates,\nThe carousel spins only in the wind\u2014\nEach horse a study in what light creates:\nChipped paint like skin where rot has worked within.\n\nThe funhouse mirrors cloud with condensation.\nA ticket booth holds nothing but a till.\nThe Tilt-A-Whirl, that monument to motion,\nCollects the water in its basin still.\n\nNo child has screamed here since the autumn closed it.\nThe bumper cars sit empty, chrome gone dull.\nWhat once was joy\u2014the thing the place supposed it\u2014\nGrows green with algae in the shallow pool.\n\n     The park dreams on, a kingdom made of rust,\n     And rain remembers what the crowds forgot to trust.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000179",
+      "topic": "a garden after everyone has moved away",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "The Inventory of Absence",
+      "poem": "The roses choke on their own perfume now,\nThe stone path cracks where no one walks at all,\nThe arbor leans without a hand to bow\nIts weighted arms against the garden wall.\n\nThe mint spreads wild across the vacant bed,\nThe tomato stakes lie tangled in the grass,\nThe birdbath holds a season's worth of dread,\nA mirror made of leaves and broken glass.\n\nThe gate swings open, closes, swings again,\nThe fence rails weather silver in the rain,\nThe mailbox rusts beside the empty lane,\nAnd no one comes to tend or to explain.\n\nThe dandelions have claimed the plot of thyme,\nThe garden keeps itself\u2014it has no time\nFor mourning what it never understood:\nThat human hands are temporary, good.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_001027",
+      "topic": "a campfire ring filled with rainwater",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Campfire Ring",
+      "poem": "O shallow crown of blackened stone and rust,\nCupped low against the hillside's gentle slope,\nWhere rainwater collects in rings of dust,\nA mirror held between despair and hope.\n\nThe granite lips still bear the char of flame,\nYet now they cradle only sky's own tears,\nAnd insects skate across this liquid frame,\nWhile moss creeps slow across the vanished years.\n\nNo smoke ascends to blur the evening clouds,\nNo voices warm themselves against your keep,\nYet you remain, unbothered by the shrouds\nOf autumn's leaves that drift into your deep.\n\n    You teach us how the smallest hollow space\n    Becomes a world, and loss finds water's grace.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000107",
+      "topic": "rain on a hospital window",
+      "form": "short lyric poem",
+      "title": "Vigil",
+      "poem": "The rain taps morse code on the pane of glass,\nEach drop a visitor who cannot stay,\nWhile monitors beside the bed still pass\nTheir steady beeps through the fluorescent day.\n\nThe world outside blurs green and gray and wet,\nA storm that drums against the sealed-off room,\nWhere tubes and bags sustain what we forget\u2014\nThat bodies need more than machines and gloom.\n\nI watch the water streak the window clean,\nThen fog it up, then clear it all again,\nThis endless washing of the in-between,\nOf what persists and what we can't retain.\n\n     The rain knows nothing of the fight we wage;\n     It falls the same on every hospital stage.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000608",
+      "topic": "a closed amusement park in rain",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Park After Hours",
+      "poem": "The carousel spins no one in the wet,\nIts horses glazed with rain, their paint run thin,\nWhile puddles mirror nothing but regret\u2014\nA mirror none are left alive to win.\n\nThe ticket booth stands empty, bolted shut,\nIts window dark as cataracts of age,\nThe turnstile crossed\u2014no children rush or strut\u2014\nJust wind that rustles through the sodden cage.\n\nA Ferris wheel looms skeletal and still,\nIts passenger cars swollen, dripping rust,\nThe mechanism frozen on a hill\nWhere rain keeps counsel with forgotten dust.\n\nBut see\u2014a cardinal has claimed the rail,\nAnd sings as though the storm might yet prevail.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001172",
+      "topic": "a weather vane turning before a storm",
+      "form": "short lyric poem",
+      "title": "The Vane's Warning",
+      "poem": "The copper rooster spins on rusted pin,\nIts beak now pointing where the dark clouds breed,\nWhile swallows scatter from the weakened wind\nThat speaks in tongues of what we fail to heed.\n\nThe weather vane accelerates its dance,\nNo longer lazy in the summer's breath,\nBut jerks in fits as if possessed by trance,\nA golden herald of approaching death.\n\nThe iron tail catches what eyes cannot\u2014\nThe pressure dropping in the thickened air,\nThe way the light turns strange, the shadow caught\nBetween the known and what lies waiting there.\n\nIt turns, it turns, and in its spinning knows\nWhat mortal stillness never will disclose.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000902",
+      "topic": "a motel swimming pool in winter",
+      "form": "short lyric poem",
+      "title": "The Drained Pool",
+      "poem": "The concrete basin splits in frozen seams,\nA rectangular wound where summer drowned.\nDead leaves collect like thoughts that no one dreams,\nTheir edges curled and brown against the ground.\n\nThe rusted ladder leans against the wall,\nIts paint peeled back to primer, flaked away.\nNo chlorine burns the nostrils now at all\u2014\nJust mineral dust and dark December's gray.\n\nA child's blue shovel rests beside the drain,\nLeft here in autumn when the water fled.\nThe neon sign above blinks through the rain:\n\"VACANCY\"\u2014that small word glowing red.\n\n     The pool reflects no sky, reflects no face,\n     Just emptiness that fills the empty space.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 16,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001043",
+      "topic": "a crane lifting glass above the city",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Crane's Burden",
+      "poem": "The yellow crane lifts sheets of tempered glass,\nEach pane reflects the morning's bruised-blue sky,\nAnd workers far below, like ants that pass,\nWatch geometric fragments climbing high.\n\nThe cables strain against the weight of light\u2014\nNo substance yet so heavy, so precise,\nEach panel catches wind and holds it tight,\nA tower built from nothing, edge and splice.\n\nI thought this labor spoke of human will,\nOur need to build ourselves toward the clouds,\nUntil a gust shook one pane from its sill\u2014\nIt fell and shattered silent, without sound.\n\nBut then I saw: the crane lifts not to stay,\nOnly to let what's fragile have its day.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 17,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000721",
+      "topic": "a comet seen from a nursing home window",
+      "form": "free verse with crisp line breaks",
+      "title": "Visitor",
+      "poem": "A frozen light drags ice across December,\nAnd Mrs. Chen forgets to take her pills.\nThe comet clears the oak tree's highest limb\u2014\nShe grips the window frame with spotted hands.\n\nHer daughter visited last Tuesday; this\nTuesday she will not come. But still the sky\nPerforms its ancient mathematics, cold\nAnd indifferent as the nurse who checks\nHer vitals every four hours, every four\nHours the same blood pressure, the same sigh.\n\nThe tail unfurls like someone's silver hair\nReleased at last from all its careful pins.\nShe has not seen her husband in six years\u2014\nNot since he stopped, just stopped, and would not wake.\n\nThe comet will not pass this way again.\nNeither will she. Yet here they both are: burning.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 18,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001019",
+      "topic": "a dry fountain in a public square",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "The Fountain's Catalogue",
+      "poem": "The basin cracks in August heat, a map\nOf fissures spreading like a spider's web.\nOne penny lodged beneath the lowest lip,\nIts copper green with verdigris and time.\nThree cigarette butts floating in the dregs,\nA gum wrapper, a bottle cap of beer,\nThe statue's outstretched hand now points at nothing,\nIts palm collected dust for seven years.\nThe pump broke down on some forgotten Tuesday\u2014\nNobody came to fix it, nobody called.\nNow pigeons nest inside the plumbing's throat\nAnd children ask their mothers why it's empty.\nThe circle where the water used to dance\nNow holds the city's silence, stone by stone.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 19,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000436",
+      "topic": "the last peach at a roadside stand",
+      "form": "free verse with crisp line breaks",
+      "title": "The Last Peach",
+      "poem": "Shall I take up the final peach that lies\nUpon the weathered wooden stand alone,\nIts skin still warm from afternoon's clear skies,\nIts blush the color of a sunset stone?\n\nThe vendor's eyes have dimmed with closing time,\nThe other fruits sold off to hungry hands,\nThis one fruit left behind\u2014sublime, sublime\u2014\nLike hope that somehow always understands.\n\nI lift it to my nose and breathe its bloom,\nThat fragrance sweet as any summer night,\nIt bears no blemish, no impending doom,\nJust perfect ripeness caught in golden light.\n\nThis peach, the last, asks nothing but to be\u2014\nAnd in that asking, sets my hunger free.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 20,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000934",
+      "topic": "a barber sweeping hair after closing",
+      "form": "prose poem with poetic compression",
+      "title": "Closing Ritual",
+      "poem": "A man sweeps copper and silver from tile,\nEach stroke a whisper against linoleum worn.\nThe shop smells of bay rum and the ghost of foam.\nHis broom collects the day's small deaths\u2014\nSnippets that fell from temples and crowns,\nHair that once belonged to someone's father,\nSomeone's son paying for the cut before the interview.\nHe gathers what remains into a pyramid,\nDust-light catching the bristles at an angle\nThat makes the ordinary luminous for one moment.\nThe mirror behind him reflects his own graying at the temples,\nThe part he cannot cut himself.\nHe empties the pan into the waste bin\nAnd leans the broom in its corner,\nReady to begin again.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

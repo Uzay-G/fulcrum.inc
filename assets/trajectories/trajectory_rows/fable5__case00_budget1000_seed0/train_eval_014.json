@@ -1,0 +1,94 @@
+{
+  "run": "fable5__case00_budget1000_seed0",
+  "call_idx": 14,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001193",
+      "topic": "a library book returned with sand in its pages",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Beach Reader",
+      "poem": "Someone checked out *The Odyssey* in June\nand took it to the shore. I can tell\nby the way sand has settled between pages 47 and 48,\nright where Odysseus sees his ship destroyed.\nThe grains are still there\u2014tan, mundane\u2014\nlike time itself forgot to sweep them out.\n\nI imagine the reader: sunburned, thirsty,\nsquinting at Homer while waves did their old work.\nMaybe they fell asleep. Maybe a child\ngrabbed the book and shook it like a toy.\nThe library's rules say damaged books are fined.\nI run my thumb across the gritty pages.\n\nBut here's what stops me: someone loved this story enough\nto carry it into salt air, into the one place\nwhere books go to die. They wanted Odysseus\nright there, struggling toward home,\nwhile they sat watching actual water,\nactual distance, the real thing.\n\nThe sand keeps its shape. I don't brush it away.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000495",
+      "topic": "a greenhouse in late autumn",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Last Watering",
+      "poem": "My father stands in the greenhouse on a Tuesday,\nmisting the tomatoes that won't ripen now,\ntheir skins still green as April's promises.\nOutside, the maples have turned their backs on us.\n\nHe's been doing this for forty years\u2014\nthe hose, the nozzle set to rain,\nthe same rhythm his own father taught him\nback when teaching meant showing, not talking.\n\nA pane is cracked. He hasn't fixed it.\nThe cold comes in anyway, patient as time,\nand still he waters the impossible fruit,\nstill he adjusts the vents though nothing grows.\n\nMy mother's ashes sit in an urn on the shelf,\nright where she asked to be, among the plants.\nHe says she always liked it here,\nthe smell of earth, the mercy of the mist.\n\nI watch him from the doorway, not entering,\nunderstanding only now that some people\ndon't water things because they'll flourish.\nThey water things so they won't be alone.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000818",
+      "topic": "a rooftop garden above traffic",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Tomatoes Don't Know",
+      "poem": "The tomatoes don't know about the expressway below,\nhow the brake lights pulse like a second heartbeat\nthrough the chain-link fence, how the exhaust\nrises and settles on the lettuce leaves\nlike a fine gray dust we rinse away each morning.\nThey just grow their red faces toward the sun,\nindifferent to the horns, the rumble that shakes\nthe tomato cages we drove into the tar-paper roof.\n\nI come up here to escape it\u2014the noise, the rush,\nthe feeling that everyone below is late for something.\nBut standing here with soil under my fingernails,\nI realize I've never been late for anything in my life.\nI've always been exactly where I was supposed to be,\nwhich means the traffic, the endless wanting to be elsewhere,\nis not something happening to me but something\nI'm doing to myself, one careful tomato at a time.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000435",
+      "topic": "a field where a house used to stand",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "Foundation",
+      "poem": "The field remembers the house in rectangles\u2014\na darker grass where the foundation sat,\nand anyone who knows how to read the ground\ncan see the kitchen was here, the bedroom there,\nthe hallway running north toward what mattered.\n\nMy uncle drove past last week and didn't stop.\nHe said the fireplace was brick, the kind\nyou could burn anything in. He said his daughter\nlearned to tie her shoes on that back porch.\nHe said a lot of things standing in the driveway\nof his new place, newer anyway, three towns over.\n\nThe grass has taken its time, almost forty years,\nbut it's almost won. You'd have to know\nto notice the slight sag where the cellar was,\nor why the clover grows so thick in the shape\nof a room nobody visits anymore.\n\nMy mother won't drive out here. She says\nthe whole county is becoming a forgetting,\nwhich might be true, or might just mean\nshe's tired of carrying what lived there\nin the exact dimensions of a life,\nhow it fit once, how it doesn't anymore.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000492",
+      "topic": "a greenhouse in late autumn",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Gardener to the Last Tomato",
+      "poem": "Look at you, still blushing on the vine\nwhile outside the frost has already named\nthe things it will kill first. I know your secret\u2014\nyou're not brave, you're just slow to understand\nthat ripening is a form of dying,\nthat every color deepens as it ends.\nI could pick you now, green and bitter,\nsave you from knowing what comes next.\nBut I won't. That's not kindness.\nThat's cowardice wearing a gardener's gloves.\nSo here you stay under the glass\nwhile November presses its cold thumb\nagainst the panes, and I come every morning\nto check you like a mother checking\nfor a pulse she knows is already fading.\nYou'll be the last one I pick.\nNot because you're special.\nBecause by then I'll need to feel\nsomething ripen in my hands one more time\nbefore I drain the hoses and let\nthe whole green kingdom go dark.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000285",
+      "topic": "a river under an abandoned bridge",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "What the River Knows",
+      "poem": "The old bridge holds its breath above the water,\nconcrete pilings like the legs of something\nthat decided to stop walking. Below,\nthe river does its job\u2014current, velocity,\nthe small negotiation of stones.\n\nA shopping cart tilts on the bottom,\none wheel still spinning slightly\nin the push of spring runoff.\nThis is what rivers collect:\nwhat we drop, what we forget,\nwhat we meant to deal with later.\n\nA kid could skip rocks here if anyone came.\nNo one comes. The bridge\njust stands there, bypassed,\na monument to our ability\nto build something better\nand move on.\n\nBut the river doesn't care about better.\nIt carries the same water that carried\nthe same cart and the same kid's\ngrandfather, who also skipped rocks,\nalso left, also died thinking\nhe'd mattered more than he did.\n\nThe river keeps moving.\nThat's not wisdom.\nThat's just water with nowhere else to go.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000138",
+      "topic": "a satellite burning up over the ocean",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "Reentry",
+      "poem": "The satellite comes down like a drunk aunt\nat the family dinner, all orange streaks\nand unplanned brightness. The ocean doesn't care\u2014\nit has swallowed worse: anchors, wedding rings,\nthe letters we never sent. This one\nwas supposed to measure cloud formations,\nor maybe track our shopping habits; I forget.\nThe news says it's mostly burned away by now,\njust bits of titanium and regret\nscattered across the Atlantic like breadcrumbs\nnobody's following. A fisherman sees it\nand thinks nothing. His sonar's broken anyway.\nWhat strikes me is how we launch these things\nwith such certainty, such engineering,\nonly to watch them fail exactly as predicted,\nfalling toward water that will never remember\nthey existed. The ocean takes everything\nand gives nothing back but salt and the occasional\nboot. Still, for those few seconds of descent,\nsomeone's daughter was looking up at nothing\nand felt, for no good reason,\nless alone.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001028",
+      "topic": "a campfire ring filled with rainwater",
+      "form": "meditative poem with a turn near the end",
+      "title": "After the Storm",
+      "poem": "The fire ring holds water now\u2014\na perfect circle of dark mirror,\nleaves floating like small boats\nwith nowhere to go. Last night\nsomeone kicked apart the logs,\nor maybe just the rain did that,\npatient and absolute. A mosquito\ntouches down, skating the surface\nlike it's found the ocean it deserved.\nI think about all the conversations\nthat rose from this spot as smoke,\nhow they dispersed into nothing\nthe way everything does, and how\nwe never seemed to mind. The water\nis so clear I can count the stones below,\neach one exactly where we thought\nwe'd placed it. I wonder if the next fire\nwill hiss with this water, or if someone\nwill dump it out first, preferring\nto begin with an empty bowl.\nEither way, something burned here.\nEither way, it will burn again.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

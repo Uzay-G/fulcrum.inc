@@ -1,0 +1,61 @@
+{
+  "run": "fable5__case04_budget1000_seed1",
+  "call_idx": 1,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000308",
+      "topic": "a museum guard at closing time",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Last Rotation",
+      "poem": "He walks the marble corridors at dusk,\nfootsteps echoing off the polished floors,\nchecking that each frame hangs straight,\neach velvet rope is taut. The Caravaggio\nstill holds its shadow in the corner\u2014\nhe's seen it ten thousand times, the saint\nmid-martyrdom, so still it barely bleeds.\n\nHe turns off the track lights, one by one,\nwatching the paintings darken into themselves.\nThe Egyptian cat, green stone worn smooth\nby a thousand museum hands, sits patient\non its pedestal. He does not touch it anymore.\n\nBy the north entrance, he pauses.\nThrough the tall windows, the city hardens into evening.\nHe thinks of all the eyes that left this building today\u2014\nhow they looked at these objects and moved on,\nhow he alone remains, turning the key,\nknowing the paintings continue their vigil\nwithout witness, without the burden of being seen,\nfinally themselves in the dark.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001120",
+      "topic": "a meteor shower over a prison yard",
+      "form": "fragmentary modern lyric",
+      "title": "Yard Count",
+      "poem": "The guard's flashlight catches one\u2014\na streak already gone.\nMen stop mid-sentence,\nheads tilted toward chain-link.\n\nSomeone whispers trajectory.\nSomeone else counts:\none, two, the third\nburns green at the edge of vision.\n\nThe concrete's still warm.\nA moth circles the lamp.\nThey've forgotten the rules\nabout looking up together\u2014\n\nthis brief permission\nthe sky grants equally,\nindifferent to fences,\nto the notebooks where names\n\nare checked and rechecked.\nOne man's mouth opens.\nThe meteor doesn't care.\nIt falls anyway.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001169",
+      "topic": "a pear tree beside a cemetery road",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What the Pear Tree Knows",
+      "poem": "The pear tree stands alone beside the cemetery road,\nits branches heavy with fruit no one picks,\nits roots deep in soil that holds names.\nEach spring it flowers white, indifferent.\nEach summer it hardens its green pearls tighter.\nThe headstones nearby wear lichen like lace.\nThe pear tree wears nothing but itself.\nA child once carved initials in its bark.\nNow the scar has healed over, smoothed, become part of the ring count.\nThe funeral processions pass slowly, tires crunching gravel.\nThe pear tree watches hearse and mourner both.\nIt has watched them come for forty years.\nIt knows the names before the stones are set.\nIt knows them in the tightening of its grain.\nIn the way wasps return to the same nest.\nIn the way roots press deeper where the deepest names go down.\nThe pear tree does not mourn.\nIt simply stands, bearing its small hard fruits,\nwaiting for the woman who will not return with her ladder,\nthe girl who carved so carelessly into its skin,\nwho is now beneath the grass that grows thick here,\nwhere the pear tree's shadow falls longest at dusk.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000616",
+      "topic": "a pharmacy receipt used as a bookmark",
+      "form": "free verse with crisp line breaks",
+      "title": "Paper Memory",
+      "poem": "The receipt curls at one edge,\nthermal paper browning already\u2014\na bookmark pressed between pages\nof someone else's crime novel.\n\nTimestamps bleed into timestamps:\n9:47 AM, a Tuesday.\nIbuprofen. Lip balm. Antacid.\n$23.47.\n\nThe spine of the book creases\naround this slip of pharmacy detritus,\nholding the place where the detective\ndiscovers the locked door.\n\nShe hasn't returned to the story in weeks.\nThe receipt marks chapter seven\nlike a flag planted in snow,\nlike evidence gathered but never filed.\n\nWhen she finally opens it again,\nshe won't remember which chapter,\nonly that small rectangle of witness\u2014\nthe date she bought relief,\nthe page she abandoned,\nthe reader she almost was.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000855",
+      "topic": "a fox crossing a soccer field at dawn",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Fox's Morning Run",
+      "poem": "The mist hung thick across the pitch at five,\ngoal posts like bones in the half-light.\nA fox pushed through the chain-link gate,\nher russet coat still matted dark with dew,\nand trotted down the centerline as if\nshe owned the place, as if the painted stripes\nmeant something in her world\u2014a path,\na promise, some direction home.\n\nThe sprinklers had shut off an hour before.\nHer paws left prints in the soaked grass,\nsmall deliberate marks a kid might follow\nbefore school, before the whistle blew,\nbefore this field belonged to anyone again.\nShe paused at midfield, nose up, testing air,\nthen cut hard left toward the treeline,\ndisappearing into the pines like smoke.\n\nBy seven the groundskeeper would arrive\nto rake the goals and check the nets.\nHe'd see the tracks, shake his head,\nand maybe smile, thinking of his daughter's\nfoxes from her nature book at home.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

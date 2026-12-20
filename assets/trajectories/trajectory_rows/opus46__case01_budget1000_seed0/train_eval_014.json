@@ -1,0 +1,116 @@
+{
+  "run": "opus46__case01_budget1000_seed0",
+  "call_idx": 14,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000176",
+      "topic": "a garden after everyone has moved away",
+      "form": "elegy without overt sentimentality",
+      "title": "The Garden Left Behind",
+      "poem": "The tomato stakes still lean where hands arranged\nThem years ago; the soil remembers change.\nThe fence boards weathered into silver-gray,\nEach knot a year that nobody could stay.\nThe roses have turned feral, wild, and thin,\nWith thorns that catch at anything within.\nThe brick walk buckles where the roots push through,\nAnd moss has claimed the spaces, soft and blue.\nThe arbor frame stands empty, paint all gone,\nIts trellises support what carries on.\nNo footprints cross the beds of overgrown\nForgotten herbs that scatter seed and bone.\nThe gate hangs open on a single hinge,\nIts rust dissolving at the weathered fringe.\nWhat blooms here blooms for nothing and for no one,\nIndifferent as the rain, the wind, the sun.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000124",
+      "topic": "a farmer listening to distant thunder",
+      "form": "prose poem with poetic compression",
+      "title": "Storm Coming",
+      "poem": "The farmer stands between the rows of corn,\nHis weathered hands gripping the fence post worn,\nAnd listens to the thunder roll and break\nAcross the ridge where lightning seems to shake.\n\nThe distant sound grows louder, deep and low,\nA warning that the wind will soon blow,\nThe clouds are gathering, dark and gray and wide,\nThe smell of rain comes rolling countryside.\n\nHe knows this sound as well as his own name,\nEach summer brings the thunder back the same,\nThe crops need water, need the storm to fall,\nYet hail can strip the leaves from stalk and all.\n\nSo there he waits, both hopeful and afraid,\nHis silhouette grows darker in the shade,\nThe thunder rolls once more across the land,\nAnd trembles through the calluses of hand.\n\nThe storm draws near, inevitable, sure,\nA force that mortals cannot long endure,\nHe turns to walk back toward his house and door,\nAnd listens as the thunder shakes once more.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000851",
+      "topic": "a fox crossing a soccer field at dawn",
+      "form": "elegy without overt sentimentality",
+      "title": "Fox at Midfield",
+      "poem": "The fox emerges where the chalk lines fade,\nA rust-red form across the dewy glade.\nHer breath makes clouds in the September cold,\nHer ribs show sharp beneath her coat of gold.\n\nShe pauses at the center spot and turns,\nWhere yesterday the grass still wet and burns\nWith morning light that gilds the goal line white\u2014\nThe field lies empty in the early light.\n\nShe crosses toward the far goal with her pace\nUnhurried, leaving prints upon the space\nWhere children's feet will pound this afternoon,\nWhere whistles blow beneath the rising moon.\n\nThe fox moves through the painted penalty box,\nPast nets that hang like empty mesh and locks,\nAnd reaches then the boundary of the field\nWhere trees begin and wild grass is revealed.\n\nShe does not look behind at what she's crossed,\nThat human stage of measured gain and loss.\nThe sun breaks gold across the eastern rise,\nAnd fox-shaped shadows vanish from our eyes.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000691",
+      "topic": "a locksmith opening a stranger's door",
+      "form": "free verse with crisp line breaks",
+      "title": "The Locksmith's Courtesy",
+      "poem": "The stranger's door swings wide on oiled hinges,\nA brass knob turning smooth beneath his thumb.\nHis pick slides out with satisfying twinges,\nThe cylinder clicks back\u2014the lock's old drum.\n\nHe does not ask what crime was left inside,\nWhat bills unpaid or letters sealed away.\nThe key teeth mark the wax, his practiced guide,\nA map of mechanisms worn by day.\n\nThe client stands beside him, pale and tense,\nTheir fingers trembling near their empty pockets.\nHe jingles coins, hears copper's consequence,\nAnd slides the door frame free of all its sockets.\n\nThe hinges creak. The threshold yawns before them.\nA room of dust and chairs that wait like ghosts.\nHe pockets his receipt and walks toward the door rim,\nKnowing nothing of the lives his labor posts.\n\nHis truck idles outside on Turner Street,\nThe next call waiting on his ringing phone.\nAnother lock, another stranger's seat,\nAnother threshold he will make his own.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000943",
+      "topic": "a barber sweeping hair after closing",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to My Father, Undelivered",
+      "poem": "Dear Pop, I sweep the floor at closing time,\nAnd watch the hair collect in silver grime.\nThe scissors rest upon the leather chair\nWhere you once sat to have me cut your hair.\n\nEach strand I gather speaks a customer\u2014\nThe banker's pomade, the widow's silver blur.\nI push the broom in arcs across the tiles,\nAnd find your whiskers mixed with someone's curls.\n\nThe mirror holds the shop in evening light,\nMy shoulders bent, my movements growing slight.\nYou taught me how to clean before you go,\nTo leave the place as white as winter snow.\n\nThe dustpan fills with years of other men,\nTheir grooming rituals come again, again.\nI dump it in the trash beyond the door,\nAnd sweep the corners of the empty floor.\n\nThe neon sign reflects across my hands\u2014\nYour trade, your shop, all that was ever planned.\nI lock the door and turn the dead bolt twice,\nAnd carry home the scent of bay and spice.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000674",
+      "topic": "a city bus crossing a bridge at sunrise",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "The Number 7 at Dawn",
+      "poem": "The bus lurches forward, exhaust plume gray,\nAnd wheels find purchase on the bridge's way.\nThe driver's knuckles white upon the wheel,\nAs metal groans beneath the chassis's steel.\nA woman clutches shopping bags of bread,\nWhile sleeping commuters nod their heavy head.\nThe first light breaks across the river's face,\nAnd casts the bridge in gold's reluctant grace.\nThe tires count the seams: one, two, and three,\nEach expansion joint a small catastrophe.\nThe engine labors, climbing toward the peak,\nWhere morning pigeons scatter, small and sleek.\nA child presses fingers to the pane,\nAnd watches water shimmer far below the main.\nThe bus rocks slightly in the gusting wind,\nAs if the dawn itself had grown too pinned.\nThe brakes exhale, the doors gasp open wide,\nAnd light floods in like something crucified.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000936",
+      "topic": "a barber sweeping hair after closing",
+      "form": "imagist poem focused on concrete details",
+      "title": "After Hours",
+      "poem": "The broom sweeps copper strands across the tile,\nEach whisker curls and catches in the pile.\nThe mirrors catch the last fluorescent gleam,\nWhere foam and aftershave still wet the seam.\nA damp towel hangs askew upon the rack,\nIts white now stained with shadow, sweat, and black.\nThe chair spins slowly, empty, chrome that glints,\nWhile scattered hairs collect in dusty hints.\nThe bottles stand in rows of amber glass,\nTheir labels bright where daylight came to pass.\nHe sweeps the corner where the clippers lay,\nSmall metal shavings from the closing day.\nThe dustpan fills with curls of every shade\u2014\nGrey, gold, and brown that time itself has made.\nOutside, the street lamps flicker into place,\nWhile bristles scratch across the tiled space.\nHe leans the broom against the porcelain sink,\nWhere lather circles down the drain to drink.\nThe shop grows quiet, locks click into place,\nAs darkness settles in the barber's space.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000944",
+      "topic": "a barber sweeping hair after closing",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "The Accumulation",
+      "poem": "The hair falls soft upon the checkered floor,\nThen more hair falls, and then there comes more,\nThe broom moves left, the broom moves right again,\nEach stroke reveals what hides beneath the skin,\nThe clippings gather in the bristles' teeth,\nDark strands mixed up with silver underneath,\nA woman's curl lies tangled with a man's,\nThe day's small deaths collect in growing strands,\nHis shoulders ache, the handle worn and smooth,\nThe pile grows high\u2014he cannot seem to move\nThe growing mass from corner into bin,\nMore hair appears where he has swept just been,\nThe mirrors gleam but do not show his face,\nThe shop grows cold, a vast and empty place,\nHe sweeps again, the rhythm grows more fast,\nEach stroke erasing what he swept just past,\nThe broom grows heavy, weighted down with time,\nThe hair keeps falling, falling, always time,\nUntil the floor reflects the neon sign,\nAnd still the broom must move along the line.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000289",
+      "topic": "a small fire kept alive through the night",
+      "form": "prose poem with poetic compression",
+      "title": "The Last Ember",
+      "poem": "The fire breathes with paper scraps and pine,\nA orange fist that opens and will close.\nI feed it twigs the size of my own spine,\nAnd watch the smoke describe what no one knows.\nThe kettle sits beside the dying glow,\nIts belly warm, its whistle sleeping still.\nOutside, the frost creeps down the meadow's brow,\nAnd splits the birch bark hanging on the hill.\nI do not sleep but sit with arms crossed tight,\nMy knees drawn up against the growing cold.\nEach piece of wood I place becomes the night,\nEach flame a hand that cannot bear to hold.\nThe ash falls silent, soft as felt, as snow,\nAnd gathers in the crater, pale and deep.\nThe coals will last until the dawn breaks low\u2014\nI tend this small and necessary keep.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000386",
+      "topic": "bees inside a ruined chapel",
+      "form": "elegy without overt sentimentality",
+      "title": "Matins",
+      "poem": "The bees have built their combs where angels burned,\nEach hexagon a cell of golden light.\nThe stone that held ten centuries has turned\nTo dust and scaffold for their appetite.\n\nThey labor through the broken rose window,\nTheir wings a constant hum against the air,\nWhere organ pipes once swelled with song so low,\nNow only industry and buzz declare\n\nThat life persists where prayer has long since fled.\nThe altar steps are sticky with their work\u2014\nThe honey pools where supplicants once bled\nTheir knees, and now the bees will never shirk\n\nTheir purpose in this chamber, void and stark.\nThey know no loss of what the building was,\nNo memory of candlelight and dark,\nNo grief that shaped the human world's applause.\n\nThey fill the spaces that the faithful leave,\nTurn ruin into something almost sweet.\nNo sermon speaks of what we should believe\u2014\nJust mathematics making ruin complete.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

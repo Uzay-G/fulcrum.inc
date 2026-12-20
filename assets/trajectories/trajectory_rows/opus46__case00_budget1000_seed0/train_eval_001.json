@@ -1,0 +1,61 @@
+{
+  "run": "opus46__case00_budget1000_seed0",
+  "call_idx": 1,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000161",
+      "topic": "two strangers sharing an umbrella",
+      "form": "elegy without overt sentimentality",
+      "title": "Shared Shelter",
+      "poem": "Two strangers tilted toward the umbrella's black dome,\nshoulders nearly touching, the rain a third presence\nbetween them. Neither spoke. The street gleamed\nlike a fish's belly. Her grocery bag\u2014cilantro, onions\u2014\npressed against his coat. He shifted the handle\nto his other hand. They walked perhaps four blocks\nbefore she peeled away without looking back,\nwater already finding the gap where she'd been.\nHe continued alone, the umbrella suddenly too large,\nits canopy a hollow thing above his head.\nThe rain fell through anyway, or seemed to,\na small cold line down his spine.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000411",
+      "topic": "the moon over a laundromat",
+      "form": "imagist poem focused on concrete details",
+      "title": "Lunar Wash",
+      "poem": "The moon hangs above the laundromat's flat roof,\npale as a quarter left in the dryer.\n\nInside, a woman folds fitted sheets\u2014\nthe moon watches through the front window,\nits light pooling on linoleum\nwhere someone spilled detergent.\n\nThe machines spin.\nThe moon doesn't.\n\nAt midnight, a drunk man enters\nto wash his work shirt.\nThe moon sees him feed bills\ninto the slot, watches the drum\nturn like a slow eye.\n\nSteam rises and fades.\nThe moon stays fixed.\n\nWhen he leaves, lint clings\nto his dark sleeves\u2014\nsmall moons of their own.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001139",
+      "topic": "a tailor's chalk mark on dark wool",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "The Tailor's Line",
+      "poem": "A ghost-white scratch across the weave,\na whisper of what must be cut away,\nthe chalk held firm between practiced fingers,\npressed hard enough to leave its mark,\nhard enough that it won't fade before the shears arrive,\nhard enough that the fabric remembers where it was touched,\nwhere the measurement fell short,\nwhere the shoulder seam will finally surrender its excess,\nwhere the body inside will be remade,\nwhere the old coat becomes something smaller, tighter, true,\nand the chalk dust rises like a prayer said backward,\nlike a name being unmade letter by letter,\nlike all the wool that came before this moment\nsuddenly understanding it was always meant to disappear,\nto fall away in dark spirals on the cutting room floor,\nto become nothing but lint and memory,\nwhile the tailor's mark\u2014that thin white line\u2014\nholds steady, insistent, refusing to be ignored,\nsaying here, here is where you end,\nhere is where you must be less\nto finally fit.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001090",
+      "topic": "a wedding ring found in a swimming pool filter",
+      "form": "fragmentary modern lyric",
+      "title": "Chlorine Witness",
+      "poem": "A gold band\ncaught in the mesh\u2014\nsomeone's finger lighter now,\nthe water still circulating\nits small weight.\n\nThe filter hums.\nHow long had it been spinning\nthrough the deep end,\ncollecting nothing but clarity,\nuntil this?\n\nA gardener finds it.\nShe holds it up to sun,\nsees the scratches,\nthe inscription she cannot read\nbecause her eyes are tired\nand the glare is sharp.\n\nShe leaves it on the filter's rim.\nBy evening, a child will pocket it.\nBy morning, it will be gone.\n\nThe water keeps moving.\nThe filter keeps catching\nwhat falls through\u2014\nleaves, hair, whatever\nthe swimmers shed.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000905",
+      "topic": "a motel swimming pool in winter",
+      "form": "narrative poem in compact stanzas",
+      "title": "Ice Memory",
+      "poem": "The motel pool in February holds\na skin of ice, opaque and thick.\nOne corner's cracked where something fell\u2014\na branch, a stone, a child's lost shoe.\n\nThe painted bottom, turquoise-blue,\nshows through in patches where the sun\nburned weak holes through the frozen face.\nA beer can rests against the drain.\n\nThe ladder's rungs are glazed and white.\nThe diving board points at gray sky\nlike an accusation nobody answers.\nAt night the ice contracts and groans.\n\nCome spring, the manager will drain it,\nscrub the rust, refill the shell.\nBut now it waits, locked in its cold,\nremembering the bodies that once broke it.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

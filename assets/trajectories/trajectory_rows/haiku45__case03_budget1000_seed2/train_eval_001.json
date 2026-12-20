@@ -1,0 +1,61 @@
+{
+  "run": "haiku45__case03_budget1000_seed2",
+  "call_idx": 1,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000629",
+      "topic": "a pharmacy receipt used as a bookmark",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What the Receipt Records",
+      "poem": "The date stamped in thermal ink that fades to ghost-white.\nThe antihistamine for the hives that wouldn't name themselves.\nThe antacid, always antacid, because coffee tastes better than peace.\nThe refill of the refill that keeps the prescription number memorized better than any poem.\nThe gel caps that cost more than a dinner out, purchased instead of a dinner out.\nThe subtotal before insurance,\nthe subtotal after insurance,\nthe subtotal of what insurance refuses to acknowledge.\nThe cashier's tired nod, the plastic bag's rustle, the automatic door's wheeze.\nThe items not purchased: the facial wash, the vitamin B-complex, the heating pad on sale.\nThe transaction number that proves this happened, this body needed proof of happening.\nThe receipt growing translucent at the spine where the book's pages bend it nightly.\nThe words bleeding into the margins of someone else's story.\nThe reminder, each time you close the book, that you are here, still here, still taking something to stay that way.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000701",
+      "topic": "a locksmith opening a stranger's door",
+      "form": "elegy without overt sentimentality",
+      "title": "The Third Lock",
+      "poem": "The locksmith kneels with picks that catch the light\u2014\ntension wrench steady in his left hand,\nthe rake working the pins like a pianist\nwho never learned a song, just practiced\nthe mechanics of arrival. The door gives.\n\nInside: the shape of someone's leaving.\nA coffee mug on the kitchen counter,\nlipstick on the rim, shade no one wears anymore.\nThe mail still comes. The plants have turned\nto something like themselves in death.\n\nHe does not look around. His job\nis the small violence of entry, nothing more.\nHe locks it again from the inside, leaves\nthe key on the landlord's instruction,\nsteps into the hallway where the fluorescent hums.\n\nThe next call will be a woman locked out,\nor a man who lost the only copy,\nor someone who simply changed their mind.\nHe will open them all the same way\u2014\neach tumbler a small surrender.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000669",
+      "topic": "a city bus crossing a bridge at sunrise",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The 6:47 to Market",
+      "poem": "The bus lurches onto the bridge's spine,\ndiesel knocking, windows fogged with breath.\nA woman's coffee cup trembles in her lap,\nbrown liquid catching the first orange light\nthat breaks the river like a dropped egg yolk.\n\nThe bridge's cables slice the sky in lines\ntoo perfect to be accidental, yet no one looks.\nA man counts his change for the third time.\nThe driver's hands are large and weathered,\nturning the wheel as if it were a thing that might break.\n\nBelow, the water holds its gray and doesn't move.\nAbove, the clouds are still learning what color means.\n\nThe bus carries them\u2014forty strangers breathing the same recycled air\u2014\nacross the space between two banks of concrete and broken brick,\nand the sunrise doesn't care.\nIt simply happens, indifferent as the next stop,\nas inevitable as arrival.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000406",
+      "topic": "the moon over a laundromat",
+      "form": "free verse with crisp line breaks",
+      "title": "Fluorescent Witness",
+      "poem": "The moon hangs above the laundromat\nlike a coin someone forgot to spend.\nInside, Mrs. Chen folds someone else's sheets\u2014\nwhite ones, hospital corners sharp as her breath.\nA dryer tumbles. Spins. Stops.\nThe moon doesn't move.\n\nThrough the plate glass window,\nit watches the lint trap fill,\nwatches the bleach bottle sweat,\nwatches a man feed quarters\ninto a machine that takes and takes.\n\nHis socks emerge gray.\nThe moon is whiter than that\u2014\nindifferent, patient, keeping time\nwhile the fluorescents hum\ntheir thin electric song.\n\nAt 11 p.m. the owner locks the door.\nThe machines go silent.\nThe moon remains,\nobserving the empty rows of metal drums,\nthe folding table abandoned mid-task,\none sock still orphaned on the tiles.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000033",
+      "topic": "moss growing over a broken machine",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "What the Moss Knows",
+      "poem": "The combine's teeth have stopped their grinding.\nRust blooms like a wound that won't close,\nand moss arrives in the small mathematics of shade,\neach spore a deliberate choice.\n\nIt settles first where the metal folds,\nin the gaps where oil once ran,\nsoft green fur claiming what the machine forgot\u2014\nthat stillness is also a kind of work.\n\nThe moss doesn't hurry. It knows\nabout moisture and patience, about\nthe slow body of stone breaking into soil.\nIt grows over the fuel cap, the bent spoke,\nthe bolt that held everything tight.\n\nThere is no metaphor here, no lesson\nabout acceptance or time's gentle hand.\nJust the fact of it: chlorophyll and filament,\na moss-green moss, doing what grows\nwhen nothing resists anymore.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

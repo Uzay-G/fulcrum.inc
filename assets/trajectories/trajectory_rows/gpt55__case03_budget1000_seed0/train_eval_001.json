@@ -1,0 +1,116 @@
+{
+  "run": "gpt55__case03_budget1000_seed0",
+  "call_idx": 1,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000161",
+      "topic": "two strangers sharing an umbrella",
+      "form": "elegy without overt sentimentality",
+      "title": "The Umbrella's Crease",
+      "poem": "We stood beneath the green nylon dome,\nrain ticking its morse code,\nyour shoulder cold against mine,\na stranger's wool coat smelling of dryer sheets.\n\nThe umbrella tilted slightly\u2014\nyour side lower, mine higher\u2014\nso water ran off in a silver thread\nbetween us, finding the seam of the sidewalk.\n\nYou didn't apologize for the asymmetry.\nI didn't shift to balance it.\n\nInstead we moved together\nthe way two people learn to walk\nwhen they've never walked together before,\nyour pace a quarter-beat faster,\nmine reluctantly quickening,\nthe umbrella's shadow shrinking and expanding\nas we passed under streetlights.\n\nAt the corner where you turned left,\nyou released the handle without ceremony.\nI felt the full weight then\u2014\nthe umbrella heavy in my single hand,\nrain beginning to soak my right shoulder,\nthe warmth you carried already disappearing\ninto the ordinary November air.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000411",
+      "topic": "the moon over a laundromat",
+      "form": "imagist poem focused on concrete details",
+      "title": "Fluorescent",
+      "poem": "The moon hangs above the laundromat\nlike a coin someone forgot in a dryer.\n\nInside, a woman folds fitted sheets\nunder lights that hum their continuous white.\n\nHer shadow stretches across warm cotton.\nThe machines spin. Water drains.\n\nThrough the window: the moon, indifferent,\nbleaching the parking lot to ash.\n\nA receipt curls on the floor.\nLint floats past the glass.\n\nOutside, the moon does its work\u2014\npulling tides, pulling nothing from this place.\n\nShe counts quarters into her palm.\nThe fluorescent holds its ground.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001139",
+      "topic": "a tailor's chalk mark on dark wool",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "The Mark Holds",
+      "poem": "The chalk line drawn once, a ghost-white scratch\nacross charcoal weight, across the nap that catches light\nlike fur against the grain.\n\nThe chalk line waiting for the scissors,\nfor the shears to separate what will be sleeve from what will be scrap.\n\nThe chalk line that won't brush away cleanly\u2014\nit settles into the weave, into the dark fibers,\nstubborn as a reputation.\n\nThe chalk line that the needle will chase,\nthat thread will stitch over, bury,\nbut never quite erase.\n\nThe chalk line that means something,\nthat marks intention on fabric,\nthat says this edge here, not there.\n\nThe chalk line that will disappear into seams\nbut lives first on the surface,\nvisible, insistent, temporary as breath on glass.\n\nThe chalk line that is the tailor's only permission\nto cut into cloth that costs money,\nthat belongs to someone waiting.\n\nThe chalk line that must not waver,\nthat must not apologize,\nthat must hold its thought until the shears arrive.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001090",
+      "topic": "a wedding ring found in a swimming pool filter",
+      "form": "fragmentary modern lyric",
+      "title": "Gold Catch",
+      "poem": "The filter basket holds it\u2014\nfourteen-karat evidence,\nstill warm from the pump's throat.\n\nNo inscription visible yet.\nSalt-bleached maybe, or chlorine-etched.\n\nSomeone's left hand lighter.\nSomeone's pocket unpredictable.\n\nThe pool attendant sets it on the concrete lip\nwhere it catches the 3 PM sun,\ncasts a small oval shadow\nthat means almost nothing.\n\nIn the lost-and-found, it will wait\nbeside goggles and a child's float,\nthat small weight of choice\u2014\nor circumstance\u2014\nor the body's small betrayals.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000905",
+      "topic": "a motel swimming pool in winter",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Drained Deep",
+      "poem": "The pump quit sometime in October.\nBy November, leaves had mapped the bottom\nin a language no one bothered translating.\nThe manager said he'd get to it\u2014\ndidn't, wouldn't, the season had other uses.\n\nA teenager climbed the fence in December,\nstood at the shallow end where the drain gaped,\nblack-mouthed and final. He threw a stone down.\nIt took three seconds to hit concrete.\nHe never came back.\n\nJanuary brought the freeze.\nWater turned to something else\u2014\na gray-green mirror reflecting nothing,\nsealed like a tomb that nobody needed.\nThe chain-link glittered with ice that cut hands.\n\nBy February, the motel had three guests,\nall in rooms that faced away.\nNo one asked about the pool.\nNo one stood at the window and wondered\nwhat waited beneath that frozen skin,\npatient and still as a photograph\nof something that never happened at all.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000835",
+      "topic": "a burned cookbook in a rented room",
+      "form": "fragmentary modern lyric",
+      "title": "Tenant's Inheritance",
+      "poem": "The spine separates like a vertebra.\nPages curl inward, alphabets gone\nash-soft. Turmeric stains\nsurvived the heat\u2014yellow ghosts\npressed into margins. Someone's mother\nwrote \"too much salt\" in the gutter\nof beef bourguignon. The photo\nof a souffl\u00e9: darkened corners,\nthe center still readable\nin its collapse. I find it\nwedged behind the radiator,\nsmell the char underneath\nthe landlord's pine cleaner.\nThe marbling on page forty-three\u2014\nreal or fire-made?\u2014looks almost\nintentional. I don't cook.\nI open it anyway.\nThe apartment holds its breath.\nOutside, traffic. The binding\ncrumbles when I turn it.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000808",
+      "topic": "a pianist playing for a silent film",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the Projectionist",
+      "poem": "Dear absent friend who spools the celluloid,\nI write this from the bench where my fingers\nhave worn grooves into ivory\u2014see how the C sharp\nsticks slightly, how I've learned to coax it open\nlike a jaw reluctant to speak. The film flickers\nand I follow, always chasing, never quite catching\nthe actress's tears before they need them.\nMy left hand anchors the bass line while hers\ncollapses into itself on screen. When she runs,\nI run too\u2014octaves tumbling like she's falling\ndown stairs I cannot see. You know this better than anyone,\nhow we are both reading ahead, both guessing\nwhere silence goes next. Last night I played\na funeral scene in F minor and my shoulders ached\nfor three hours after. Today the reel shows\na letter being opened\u2014the kind you never wrote back\u2014\nand I held a single note so long my breath\nbecame part of the picture, became something\nthe audience would mistake for the wind.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000484",
+      "topic": "a greenhouse in late autumn",
+      "form": "prose poem with poetic compression",
+      "title": "November Glass",
+      "poem": "The tomato vines have gone skeletal, their last fruit hard as marbles. Condensation beads on the panes each morning, then runs in rivulets that catch the low sun\u2014everything smeared and magnified. A single spider has threaded the corner where the roof meets the east wall, patient, purposeful. The basil has bolted to seed, its leaves papery and bitter. On the bench, terracotta pots wait empty, their rims rimmed with salt deposits. The air tastes of soil and slow decay, that particular staleness of a space sealed against weather. One hinge on the door has rusted orange. Outside, the oaks are nearly bare, their branches like a vein map pressed against gray sky. Inside, the heat lamp clicks on at dusk, an old ritual no one has bothered to stop. A single leaf\u2014you cannot say from what\u2014spirals down onto the tile floor and lands without sound.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000984",
+      "topic": "a child's drawing taped to a refrigerator",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Magnetized",
+      "poem": "The drawing buckles slightly where the tape\npulls at its corners\u2014crayon sun gone waxy,\none corner of the house a deeper blue\nwhere she pressed harder, angry or intent.\nThe refrigerator hums its usual song\nbehind this paper fluttering when the door\nswings open to the kitchen's cold exhale.\nA stick-figure woman holds a stick-figure hand.\nThe grass is green, then purple, then just scribble.\nThere's something in the corner she won't name\u2014\na shape that might be dog or might be storm.\nThe tape yellows. The drawing stays. The magnet\nshifts slightly when we reach past it for milk,\nand still the sun persists in its crude brightness,\nstill the house stands crooked on its foundation,\nstill the unnamed thing waits in the margin,\npatient as only children's visions are.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000088",
+      "topic": "an old dog dreaming beside a stove",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the One Who Walked Him Last",
+      "poem": "Dear absent master, I write from the kitchen where your dog\nlies twitching against the iron belly of the stove,\nhis graying muzzle pressed to tiles still warm from this morning's bread.\nHis paws paddle through some field you both once knew\u2014\nI can tell by the way his breath catches, stutters,\nthe small whimper he makes without waking.\nThe kitchen smells of his sleep now, old and mineral,\nmixed with the phantom scent of your coffee from six months ago.\nI think he dreams in your voice, in the particular way\nyou said his name when calling him in from the dark.\nThe heat from the stove makes his ear twitch.\nHe does not wake. He is still running.\nI leave water by his side, though he will not drink it tonight,\nonly breathe against the rim when morning comes,\nwhen the light finds us both still here,\nwaiting for feet that know the exact creaks in these floorboards.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

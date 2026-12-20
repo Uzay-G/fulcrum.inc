@@ -1,0 +1,226 @@
+{
+  "run": "haiku45__case01_budget1000_seed2",
+  "call_idx": 17,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000320",
+      "topic": "a shipwreck visible at low tide",
+      "form": "narrative poem in compact stanzas",
+      "title": "Wreck at the Turning",
+      "poem": "The hull breaks through the sand like a fist,\nbarnacled wood the color of old rust,\nribs exposed where the planking gave way.\nA child fills her bucket with seawater,\nsteps over the scattered ironwork\u2014\nbolts thick as a man's thumb, bent sideways.\n\nThe captain's log swells on the beach,\npages warped into a solid block,\nink bled into the leather binding.\nHerring gulls pick at the caulking,\nfiber by fiber, building their cases\nwith what the Atlantic refused to keep.\n\nBy evening the tide will erase this,\nsmooth the sand back to its blank face.\nTomorrow another layer of salt,\nanother season of grain working down\ninto the wood, turning oak\ninto something that will never float again.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001063",
+      "topic": "a moth trapped inside a lampshade",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the Extinguished",
+      "poem": "Dear\u2014\n\nI have not called you to witness this:\nhow the moth's wings powder the pleated fabric,\ndust-bloom on linen the color of old cream,\nand the creature circles, circles, its body\nthe size of a thumbnail, frantic geometry\nagainst the bulb's false sun. The lamp\nstill burns. I haven't the mercy to switch it off\u2014\nsome cowardice in me wants to watch,\nwants you to watch too, the way it batters\nthe same section of shade, again, again,\nas though repetition might alter the walls.\nIts antennae tremble against the seam.\nI think of you in whatever dark you've entered,\nwhether you circle there too, whether\nyou've forgotten the taste of unfiltered air,\nthe simple exit of an open window.\nThe moth will exhaust itself by morning.\nI will find it still, or find the husk it leaves\u2014\nthat papery nothing that proves\nit was ever here at all.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000285",
+      "topic": "a river under an abandoned bridge",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Underpass",
+      "poem": "The river takes what the bridge won't carry\u2014\nshopping carts, a child's sneaker, froth\nthat catches light like cellophane.\nConcrete pilings rise from silt,\ntheir surface glazed with mineral stain,\nthe color of old pennies left in rain.\n\nA man stands knee-deep, rod bent,\nwaiting for something that won't bite.\nAbove him, the bridge holds nothing now\u2014\nno cars, no footsteps, just the hum\nof a wind that's learned the structure's shape,\nhow to move through its empty arches.\n\nThe water moves its brown argument\nbetween two worlds that stopped talking.\nOn the far bank, sumac leans\ntoward its own reflection,\npatient as a thing that has forgotten\nwhat it was supposed to become.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000765",
+      "topic": "a tailor measuring a wedding suit",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Inseam",
+      "poem": "The tailor kneels with pins between her teeth,\nher fingers following the crease\nwhere fabric hasn't learned its shape.\nShe marks the shoulder seam with chalk\u2014\na quick white line that smells like dust.\nThe groom stands still, one hand against the mirror,\nwatching her work the tape measure\ndown the outside of his leg,\nthe metal end tapping his shoe.\nShe tells him to relax. He doesn't.\nShe marks again where the jacket breaks\nabove his wrist, pulls the sleeve taut,\npins it with three quick moves.\nNow the collar\u2014she tugs it smooth,\nadjusts the notch where lapel meets shoulder.\nHis jaw shifts. She feels it through her fingers.\nThe mirror shows what she already knows:\nthe place will hold. The seams will hold.\nShe stands, removes the pins from her mouth,\nclips them to the cushion on her wrist.\nHe steps down from the platform slowly,\ncareful not to tear the basting thread,\nand thanks her. She nods,\nalready marking where it comes back for hemming.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000291",
+      "topic": "a small fire kept alive through the night",
+      "form": "imagist poem focused on concrete details",
+      "title": "Ember Watch",
+      "poem": "The fire narrows to a fist of coals,\ntheir surface like dried plums, split and dark.\nA log shifts. Sparks rise toward the tent cloth\u2014\nbright points that vanish before reaching it.\n\nThe smoke smells of split oak, of resin\nburning back to its original state.\nMy fingers, holding the poker,\ncatch the heat rising in waves.\n\nAt three a.m., the coals have grayed.\nI blow\u2014a line of orange splits the ash,\nreveals the glowing seam beneath.\nTwo pieces of kindling catch, then hold.\n\nThe flames climb thin and blue around the wood,\neating toward the center.\nIn an hour, this will be coal again.\nIn two hours, I will blow on it once more.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000969",
+      "topic": "a supermarket aisle during a blackout",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Inventory",
+      "poem": "The freezer case exhales its last cold breath\ninto the dark. Fluorescent tubes go black.\nSomeone's cart stops midway down the aisle\u2014\nabandoned near the cereal boxes, their\ncardboard spines still upright, still aligned.\nA child's voice asks about the lights.\nThe linoleum reflects nothing now.\nI can make out the script on bottles,\nthe printed dates on yogurt lids,\nonly by the gray wash coming through\nthe front windows\u2014parking lot sodium\nmixing with what's left of afternoon.\nA woman's hand reaches past mine\ntoward the milk she cannot see is spoiled.\nWe both know it. The air tastes thick.\nBehind the registers, a manager's flashlight\nsketches the architecture of the shelves\u2014\nall those small alphabets of want\nsuddenly illegible, suddenly the same.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000647",
+      "topic": "a choir practicing in an empty school",
+      "form": "short lyric poem",
+      "title": "Acoustics",
+      "poem": "The fluorescent hums its single note\nbeneath their voices\u2014twenty-three throats\nshaping the held O of a Bach chorale.\nMrs. Chen stops them at the fermata.\n\"The tenors are swallowing the line.\"\n\nA radiator ticks. Someone's sneaker\nsqueaks against linoleum. The alto section\nbreathes in unison, a sound like wind\nfinding the space between two buildings.\n\nThey begin again. The empty cafeteria\nsends their sound back fractured, delayed\u2014\neach voice chasing its own echo\nuntil the walls themselves seem to sing,\nuntil there is no difference between\nwhat leaves the mouth and what returns.\n\nWhen they stop, the silence is so thick\nyou can hear the custodian's keys\nthree hallways over, a car passing\non the street beyond the parking lot,\nand underneath it all, the building's hum,\nconstant, indifferent, alone.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000515",
+      "topic": "a kitchen light seen from the street",
+      "form": "narrative poem in compact stanzas",
+      "title": "Witness",
+      "poem": "The bulb behind the cafe window burns\nat 6 a.m., a small sun in the exhaust-blue.\nSomeone has wiped the counter. Wet crescents\nstill darkening the laminate. A hand\u2014\nI see only the wrist, bone-thin, tattooed\nwith something blue\u2014reaches for the coffee.\nThe fluorescent trembles. Outside,\nthe sidewalk is learning its daily cold.\nI have stopped walking. The hand sets down\na cup. Steam rises like a question\nalready answered. The light catches\nthe rim, that small gold. The figure turns\u2014\nI cannot see the face, only the shoulder\nhunching toward warmth, toward something\nI recognize as need. The bulb hums.\nI move on. The light stays.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000433",
+      "topic": "a field where a house used to stand",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the Previous Tenant",
+      "poem": "The foundation stones still hold their rectangle,\ndarker than the surrounding loam,\nand the milkweed has learned to root there,\nits pods splitting like tiny fists.\nI found a blue-rimmed plate fragment\nhalf-buried near the northeast corner\u2014\nthe glaze intact, the break clean.\nThe timothy grows taller where your kitchen was,\nand I've noticed the deer bed down\nprecisely where your bedroom opened to the yard.\nThere's a rust stain on one stone\nthat might have been a gutter,\nmight have been something spilled.\nI'm not here to reclaim anything.\nI'm writing because the field remembers\nin its own grammar\u2014the way the grass\nforms a slightly sunken oval,\nthe way the apple tree at the margin\nstill produces though no one tends it,\nsmall fruit the foxes take in August.\nI wanted you to know the stones are still warm at dusk.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000918",
+      "topic": "a telescope pointed at a cloudy sky",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "What the Lens Collects",
+      "poem": "The tube's brass throat aims at nothing\u2014\nat quilted gray, at cumulus knots\nthat shift their bellies every three seconds.\nInside, the mirror waits, precise,\ngrinding its patient curve toward light\nthat doesn't come. A thumbprint\nsmudges the eyepiece. The observer\nlowers his eye anyway, sees dust motes\nswirl in the shaft of afternoon leaking\nthrough the observatory's slit roof.\nThe clouds thicken. He adjusts the focus ring\u2014\nthat small, deliberate click\u2014\nas if precision could penetrate\nwhat refuses to be seen. Outside,\na cardinal lands on the dome's rim,\nits red body a brighter fact\nthan anything the heavens offer today.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000131",
+      "topic": "a farmer listening to distant thunder",
+      "form": "elegy without overt sentimentality",
+      "title": "The Storm Holds Off",
+      "poem": "He stops the tractor mid-row, engine ticking down,\nand tilts his face toward the sound that comes\nfrom behind the far ridge\u2014not rain yet,\njust the low percussion of air breaking.\n\nThe beans around him stand knee-high, pale-veined leaves\nalready angling their undersides upward.\nHe knows this grammar: the atmospheric pressure\ndropping like a stone down a well.\n\nHis father stood this way once, listening\nto the same delayed threat, the same interval\nbetween thunder and the field's first genuine dark.\nThat was thirty years. The man is dead.\n\nThe clouds won't move for another hour, maybe two.\nHe could finish this section, could push farther north.\nInstead he waits, hand resting on the warm metal\nof the hood, feeling its small heat surrender\n\nto something larger and unnamed,\napproaching through the standing air,\ncarrying no message except\nthis: it comes. It comes.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000798",
+      "topic": "a pianist playing for a silent film",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "Accompaniment",
+      "poem": "The pianist's fingers find the keys before\nthe leader's baton drops. On screen, a woman\nturns from a window\u2014her mouth opens\nto words no one hears. The musician plays\na tremolo, left hand rippling like disturbed\nwater. A car approaches. The actress's eyes\nwiden. The pianist strikes octaves, sharp\nand declarative. The film stutters slightly\u2014\na splice, a repair\u2014and she adjusts, holding\na suspended chord while the scene catches up,\nthe automobile's hood filling the frame.\nHer shoulders curve over the keyboard.\nIn the dark theater, no one watches her hands,\nonly the pallid figures caught mid-gesture,\nmid-flight. When the woman on screen clasps\nher throat, the pianist descends the scale\nlike something breaking apart deliberately,\neach note distinct and placed with the precision\nof someone setting down fragile objects\nin a box, knowing the lid will close.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000566",
+      "topic": "snow melting from a statue",
+      "form": "elegy without overt sentimentality",
+      "title": "Thaw",
+      "poem": "The bronze cheek weeps what winter held.\nWater finds the channel of the smile,\npools in the hollow of the collarbone\nwhere pigeons nested, where leaves gathered.\n\nWhat was solid seeps now\u2014\na steady drip against the pedestal,\neach drop's percussion marking time\nthe sculptor never calculated.\n\nThe patina doesn't run green.\nOnly clear water, ordinary water,\nthe kind that fills the park's stone basins,\nthat the groundskeeper will mop away.\n\nThe figure's eyes stay fixed upward.\nNothing in the posture shifts.\nBut the snow line recedes daily,\nrevealing what was always there\u2014\n\nthe slight erosion near the base,\nthe place where weather has begun\nits long, unsentimental work,\nthe way the stone itself remembers.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001148",
+      "topic": "a piano lesson heard through an apartment wall",
+      "form": "meditative poem with a turn near the end",
+      "title": "Adjacent Key",
+      "poem": "Through drywall thin as skin, the C-major scale\nclimbs its rungs: each note a small percussion,\na child's finger finding the ivory again,\nagain. The metronome\u2014I count its beats\nagainst my own pulse, waiting for the mistake.\nIt comes: a flattened third, the teacher's voice\ntoo low to parse, then repetition, the scale\ndescending now, slower, as if the child\nwere learning how to put something down\ncarefully, with both hands.\n\nI have never seen this room.\nThe wall holds only sound: the bench scraping,\na page turned with the whisper of expensive paper.\nThen silence\u2014not the silence after music ends,\nbut the silence before it starts again,\nthe child's small breath caught\nbetween one phrase and the next.\n\nMy own hands rest on the desk.\nThere is no music here, only the evidence\nof someone else learning the distance\nbetween what they intend and what emerges.\nI could move. I could close this window.\nInstead I listen to the child begin\nthe same passage a fourth time,\nand something in that repetition\u2014\nnot the reaching toward perfection,\nbut the lived, stubborn fact of trying\u2014\nmoves like a hand opening.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000859",
+      "topic": "a passport photo booth in a train station",
+      "form": "prose poem with poetic compression",
+      "title": "Platform 7, Between Trains",
+      "poem": "The booth smells of static and the previous occupant's cologne. Four blank walls, a stool bolted to linoleum, a mirror that doesn't quite align with the camera lens so you practice tilting your chin, then stop\u2014the timer counts in red numerals on the small screen. Your reflection fractures across the chrome trim. The flash occurs three times in succession, bright enough to leave coins of light floating in your vision. When the prints emerge from the slot below, they are still warm, your face rendered in chemical scales of gray, the background a white so blank it might be anywhere or nowhere. You hold them by their edges like playing cards. Outside, a departure board clacks through its alphabet. The booth's curtain, a shade of blue that exists only in transit stations, exhales against the passing crowd.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 16,
+      "score": 2.0,
+      "prompt_id": "poetry_topics_forms_v1_001118",
+      "topic": "a meteor shower over a prison yard",
+      "form": "meditative poem with a turn near the end",
+      "title": "Yard Count at Midnight",
+      "poem": "The guard's flashlight catches\nnothing but air, then dust\nsuspended in the beam\u2014\nthose fragments falling through\nthe chain-link diamonds,\nburning themselves clean\nin the atmosphere we all\nbreathe here, measured and still.\n\nNo one looks up.\nThe men know better than wonder.\nThe concrete holds its heat\nfrom yesterday. A meteor\nleaves its white scar\nand the fence doesn't move.\n\nBut the light reaches anyway,\nthrough every mesh square,\nilluminating nothing\nthe searchlight doesn't already know,\nand still the sky\nempties itself completely,\nindifferent to who witnesses,\nwho counts the seconds\nuntil it's dark again.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 17,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000126",
+      "topic": "a farmer listening to distant thunder",
+      "form": "imagist poem focused on concrete details",
+      "title": "Anvil Work",
+      "poem": "The sky darkens unevenly,\nbruised purple at the ridge.\nHe stops the scythe mid-swing,\nblade catching light one last time.\n\nThat sound\u2014not yet rain,\nnot the crack itself but what precedes it,\na door closing in another county.\nHis forearms ache. Sweat cools.\n\nThe wheat bends, doesn't break.\nA jay cuts through the darkening,\nits call thin as wire.\n\nHe knows the smell before it arrives:\niron in the air, the ozone signature,\nthe way light thickens before release.\n\nThe thunder again, closer now,\nrolling over the ridge like something\nheavy shifting in its sleep.\n\nHe plants the scythe upright in the stubble,\nturns toward the house where his wife\nhas already closed the shutters on the north side.\n\nThe first fat drops explode against his forearm,\nwarm and deliberate as a hand.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 18,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000731",
+      "topic": "a comet seen from a nursing home window",
+      "form": "elegy without overt sentimentality",
+      "title": "Perihelion",
+      "poem": "The nurse adjusts the blinds\u2014venetian slats\ncutting the November dark into ruled lines.\nMrs. Chen leans forward in her wheelchair,\nbreath fogging the glass. On the sill,\na plastic cup of water, half-drunk yesterday.\n\nThe comet crosses the upper left quadrant\nlike a smudge on an X-ray, nothing\nthe eye wants to hold. Still, she holds it.\nHer daughter mentioned the trajectory,\nthe calculations, how long until it returns.\n\nShe won't. The thought arrives\nunbidden, without drama. She touches the window\u2014\nthumb to cold pane\u2014and feels the distance\nbetween her body and that burning tail,\nhow light travels indifferent to witnessing.\n\nThe comet will pass. The blinds will close.\nThe cup will be cleared by morning.\nMrs. Chen settles back into the chair's worn indent,\nhaving seen what was appointed to be seen,\nhaving asked for nothing but the view.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 19,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001173",
+      "topic": "a weather vane turning before a storm",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "Vane",
+      "poem": "The rooster's iron beak swings northwest,\nfinds purchase in that quarter where the light\ngoes thin. The ball joint groans\u2014a sound like teeth\non foil\u2014as pressure systems trade their weight.\n\nBeneath the verdigris, brass fittings catch\nwhat sun remains. Three hours, maybe four,\nbefore the clouds compress to charcoal, before\nthe first fat drops leave dimples in the dust.\n\nThe vane knows this already. Its pivot knows.\nMetal speaking to metal in that small\nlanguage of friction and compliance, telling\nthe weathered wood below: shift your gutters,\nbring in the garden chairs, the forecast written\nnot in words but in the body's turn toward danger.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 20,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001087",
+      "topic": "a wedding ring found in a swimming pool filter",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Gold Band from the Deep Filter",
+      "poem": "You arrive corroded, a cipher of salt,\nlodged in the mesh where leaves decompose\nand the season's accumulated hair tangles\ninto gray rope. Your interior inscription\u2014\nillegible now, worn to suggestion\u2014\nonce promised something definite.\n\nThe chlorine has done its work:\ntarnished you silver at the edges,\nexposed the alloy's true nature,\nthat base metal pretending nobility\nthrough plating. Yet you persist,\na perfect circle still, unbroken,\nyour weight authentic in the palm,\nheavier than anything chosen so carelessly\nand lost so finally to the blue.\n\nWhat fingers did you slip from?\nWhat specific instant of inattention\u2014\nthe dive, the cannonball, the sudden\ncold? You know the exact temperature\nof departure. You have memorized\nthe filter's plastic grid, the darkness\ninterrupted only by the pump's rhythm,\nthat mechanical patience that found you\nand held you until someone\nreached in, curious, and drew you out\ninto the chlorinated light.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

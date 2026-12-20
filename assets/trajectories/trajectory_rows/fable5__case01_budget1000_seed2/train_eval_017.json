@@ -1,0 +1,138 @@
+{
+  "run": "fable5__case01_budget1000_seed2",
+  "call_idx": 17,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_001173",
+      "topic": "a weather vane turning before a storm",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "Vane",
+      "poem": "The copper horse swings north, then west, then back,\nits verdigris coat catching the first wind\u2014\nthe kind that lifts the dust before the black\nclouds gather. You're inside, the windows pinned\n\nshut for the storm. I watch the weathered thing\nspin like a compass losing north, like doubt\nmade visible. The air has that sharp sting\nof ozone, electricity about\n\nto break. The vane tilts, stutters, finds its way\ntoward whatever's coming\u2014that dark bloom\nabove the ridge. You hum in there. The day\ngrows strange. The horse points home into the gloom.\n\nWe know what follows. Rain will come. The wind\nwill pass. The vane will settle, creaking, pinned.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_001087",
+      "topic": "a wedding ring found in a swimming pool filter",
+      "form": "ode to an ordinary object",
+      "title": "The Ring in the Filter",
+      "poem": "Gold band, caught in the mesh where leaves decay,\nyou gleam beneath the chlorine's bitter sting.\nI fish you out\u2014my father's\u2014and survey\nthe small weight of your unforgiving ring.\n\nHe wore you forty years without a word,\nworked with his hands until the gold grew thin.\nNow in the filter, where the lost are stirred,\nyou rest among the hair and dust and skin.\n\nMy mother asked me not to search at all;\nsome things, she said, are meant to disappear.\nBut I have pulled you from the concrete wall\nand hold you to the light, and you are clear.\n\nThe pool we built the summer that he died\nstill holds what sinks, what floats, what turns to tide.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000954",
+      "topic": "a piano left in an abandoned house",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "What Remains",
+      "poem": "The piano's ivory has yellowed like old teeth,\nits fallboard propped open to the dusty air.\nI touch one key\u2014it breaks the settling grief,\na single note that no one hears or marks.\n\nYour fingers knew these keys more than my own;\nI watched you play what I could never learn.\nThe bench still holds the shape where you have grown\ninto the woman I could not discern.\n\nNow spiderwebs connect the pedals down,\nand morning light falls through the broken pane\nto stripe the music rack with gold and brown\u2014\nthose sheets you left, annotated in your pen.\n\nSome rooms remember those who leave them well;\na piano knows what silence will not tell.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000610",
+      "topic": "a closed amusement park in rain",
+      "form": "fragmentary modern lyric",
+      "title": "After Hours",
+      "poem": "The carousel horses wear their paint like scars,\nrain pooling in the hollows of their eyes,\nand you are reading me the defunct stars\non faded tickets\u2014how the light once flies.\n\nWe walk the boardwalk where the booths stand dark,\ntheir mirrors cracked, their prizes turned to dust,\nthe Ferris wheel a skeleton of arc\nagainst the clouds, oxidized, stripped of trust.\n\nYour hand finds mine beneath the ticket booth\u2014\nthat small admission we have always owed.\nThe rain forgets what it once knew of youth;\nwe stand exactly where we used to go.\n\nSome joy, once spent, asks nothing to return.\nThe soaked earth drinks what even loss can learn.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000979",
+      "topic": "a child's drawing taped to a refrigerator",
+      "form": "prose poem with poetic compression",
+      "title": "What She Left on the Door",
+      "poem": "Your daughter's crayon sun sits crooked in the corner, yellow bleeding past the pencil line she drew and then ignored. The house beneath it tilts. A stick figure\u2014you, she said, though the proportions offer no proof\u2014stands beside a shape that might be grass or might be fire, green and orange doing what they please. You've taped it there with the corner folds already soft from handling, the tape browning at its edges like a wound that's learning how to scar. When you reach for milk, your hand moves around it. When the light changes at four o'clock and crosses the kitchen, it casts her name\u2014written in letters that lean like wind\u2014into your palm. She is at school now, bent over a desk, drawing something else, something she'll leave behind without a second glance. You'll keep this one until it fades. Some marks we make outlast the maker's certainty.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000402",
+      "topic": "a radio playing in another apartment",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "Through the Wall",
+      "poem": "The jazz leaks through at three a.m. again,\na woman's voice I'll never see or know,\nsinging about a man who brought her pain\u2014\nI recognize the record, hear it slow.\n\nShe plays it every Thursday when he's gone,\nthe same few tracks in sequence, worn and deep.\nI lie here in the dark and wait it out,\nmy hand against the plaster, cold and steep.\n\nThe trumpet answers her; they rise and fall.\nI think of how she must sit in that room,\nperhaps with whiskey, perhaps with nothing there,\njust shadows moving slowly through the gloom.\n\nWhen silence comes at last, around four-ten,\nI do not sleep. I listen for it then.\n\n<budget: 847 tokens used>",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000822",
+      "topic": "a rooftop garden above traffic",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Gardener Speaks",
+      "poem": "I planted tomatoes where the exhaust rises thick,\nwhere semis downshift through the canyon below.\nYou said a rooftop garden was impractical, sick\u2014\na rich person's whim. But look how they grow.\n\nThe soil I hauled up here in buckets, by hand,\ncosts more per pound than the vegetables yield.\nThe city's indifference spreads on every hand;\nstill I water this small, defiant field.\n\nSome mornings I find the leaves filmed gray with smog.\nI wipe them clean like a mother's work.\nYou left before the first fruit swelled the fog;\nyou never saw how the green could break through murk.\n\nThese hands know what your doubt could never see:\nthat beauty grows where it has no right to be.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001134",
+      "topic": "a tailor's chalk mark on dark wool",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Alteration",
+      "poem": "The tailor's chalk leaves its pale ghost upon\nthe dark weave, a line I trace with one\nfingertip while you stand motionless before\nthe mirror, pinned and waiting. The mark shows\nwhere the seam will travel\u2014shoulder, hip, cuff\u2014\na map of small corrections. You don't look\nat me, only ahead at your reflection,\nat the stranger wearing your old suit made new.\nThe chalk dust clings to my fingernail, faint\nas breath on winter glass. Tomorrow you'll wear\nthis coat to the place where I cannot follow.\nI mark the hem in silence, measuring\nthe space between what fits and what we keep.\nSome small adjustments ask no words at all.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000454",
+      "topic": "a clock that stopped during a storm",
+      "form": "prose poem with poetic compression",
+      "title": "The Hour the Storm Took",
+      "poem": "The clock stopped at four-seventeen, its hands\ncaught mid-stride like yours on my shoulder\nbefore the thunder shook the kitchen window.\nYou were leaving; I was letting you leave.\nThe electricity died, but the clock had already\nsurrendered\u2014some small mechanism inside\nhad simply given up, the way we do.\nI never wound it again. For months it hung there,\na stopped mouth, and I found myself checking it\nthe way you check a phone for a message\nthat will not come. Four-seventeen became\nthe time of everything: the moment before,\nthe moment after, the only moment that mattered.\nSome light, once seen, asks nothing to be said.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000128",
+      "topic": "a farmer listening to distant thunder",
+      "form": "meditative poem with a turn near the end",
+      "title": "Storm Coming",
+      "poem": "The sky darkens green above the north field where\nI stand among the late corn, listening hard.\nA low sound rolls across the ridge; the air\nGrows thick, electric, and my hand grips the yard\n\nStick I've been using to check soil. The sound\nComes closer, breaks apart, and rolls again\u2014\nNot threatening yet, but filling all around\nThis open ground where I am small, where then\n\nAnd now collapse into a single wait.\nMy father stood this way in fields like this,\nListening to what the weather had to state.\nI understand now what he could not miss:\n\nThe thunder speaks of what we cannot hold\u2014\nSome things arrive, and we grow brave, and old.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000572",
+      "topic": "a bicycle chained to a tree for years",
+      "form": "short lyric poem",
+      "title": "The Bicycle",
+      "poem": "The chain has seized the frame to bark so long\nthat rust blooms orange where the paint wore thin.\nOne wheel still holds its true; the other's gone\u2014\na spoke bent inward like a closing pin.\n\nThe seat has cracked to show the wood beneath,\nand vines have wound the handlebars with green.\nA child's initials carved there, half a wreath,\nthe only mark of who once rode this scene.\n\nYou used to say the best journeys were short,\nthat getting there was less than being found.\nI pass this tree most days without a thought,\nuntil the day I stopped and looked around\u2014\n\nand knew that some things, left behind, don't rust\nso much as slowly turn to what we trust.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000763",
+      "topic": "a tailor measuring a wedding suit",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "The Inseam",
+      "poem": "The tailor's tape hangs loose around my neck,\nand I remember how you'd watch me dress\u2014\nhow you would smooth the collar, check the spec\nof every button, fuss with each redress.\n\nHe marks the cuff with chalk, that whispered line,\nthe way your fingertip once traced my wrist.\nI stand upon the platform, trying to align\nmyself with what you said I'd somehow missed.\n\nThe mirror shows a man I don't quite know,\npinned at the shoulders, hemmed at every seam.\nThe tape pulls tight. I feel it when you go\u2014\nthat measured distance, neither real nor dream.\n\nHe asks me how the fit feels. I say fine.\nSome seams, once sewn, we're meant to leave unsigned.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

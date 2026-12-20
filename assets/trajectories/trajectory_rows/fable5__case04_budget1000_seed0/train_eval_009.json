@@ -1,0 +1,138 @@
+{
+  "run": "fable5__case04_budget1000_seed0",
+  "call_idx": 9,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000178",
+      "topic": "a garden after everyone has moved away",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "What the Tomatoes Know",
+      "poem": "Dear M,\n\nThe stakes you drove in July have rusted to the color\nof old pennies. The tomatoes still come, though no one\npicks them\u2014they split their skins like overstuffed envelopes,\nwasps tunneling through the soft rot. I found your glove\nunder the basil, the leather cracked into a map\nof nowhere. The cilantro has gone to seed, those delicate\numbels browning to lace you could tear with a thought.\n\nYour corner, where you always knelt to deadhead the roses,\ngrows only grass now, and something with purple flowers\nI don't know the name of. The hose still coils\nby the faucet, a snake that's forgotten how to drink.\n\nYesterday I noticed the gate hangs half-open\u2014\nit creaks the same three notes every wind.\nI didn't close it.\n\nThe soil still holds the shape of your knees.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000094",
+      "topic": "a letter found inside a library book",
+      "form": "prose poem with poetic compression",
+      "title": "Bookmark",
+      "poem": "Dear M\u2014I found your letter pressed between pages 187 and 188 of the Penguin Classics edition, the one with the water stain on the cover shaped like a continent. The envelope was cream-colored, the kind they don't make anymore, and your handwriting\u2014all those sharp descenders in *y* and *g*\u2014made my chest do something I won't name. You'd written the date in the top corner: March 14th, no year. I sat in the library's third-floor carrel where the light comes gray through those tall windows, and I didn't open it. Instead I held it the way you might hold a bird that could still fly away, and I read the title of the book you'd marked: *The Odyssey*. Of course it was. The bookmark itself was a receipt from Caf\u00e9 Lucia on Amsterdam Avenue, the one that closed in 2019\u2014I looked it up\u2014and it was dated six years before that. You were reading about a man trying to get home while you waited, I think, for someone else to come back to you. I placed your letter back exactly where I found it, spine and pages cradling it like a small secret the book had kept all this time, and I checked it out anyway.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_000822",
+      "topic": "a rooftop garden above traffic",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "Letter to the Architect Who Left the Plans",
+      "poem": "Dear M\u2014\n\nI stand where you meant the tomatoes to go, where the clay pots\nstill wear your pencil marks, faded now like old tattoos.\nBelow us, the FDR Drive drums its endless B-flat,\nand I've learned to sleep through it the way you said I would.\n\nThe basil has gone woody\u2014three years of neglect\nmakes a plant bitter, turns its leaves the color of old pennies.\nI replanted it anyway, ran my thumbnail down the stem\nthe way you showed me that June when the heat was obscene.\n\nThe rabbits came back. You'd hate that. You said\nthey'd eat everything, and they did, everything except\nthe sage, which grew thick as a fist, grey-green and indestructible.\nI've been using it. Burning it sometimes, just to watch the smoke rise\npast the water towers, past the helicopter route you could predict\nby sound alone.\n\nI watered the basil this morning at 6 a.m.\nThe city was still dark. A delivery truck idled three stories down.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000530",
+      "topic": "the quiet after fireworks",
+      "form": "narrative poem in compact stanzas",
+      "title": "After the Show",
+      "poem": "Dear M\u2014\n\nThe sulfur hangs like wet wool over the fairground.\nA child's glow stick, dropped near the bleachers,\nstill throbs its chemical green against the trampled grass.\nYou would have hated the noise\u2014the way it rattled\nthe fillings in your teeth, you always said\u2014\nbut you loved this part, the cleanup,\nwhen the vendors packed their cardboard boats\nand the parking lot became a grid of taillights\nbleeding into nothing.\n\nI found a bottle cap twisted into the dirt,\nsome brand neither of us recognized.\nThe air tastes like metal and burnt paper.\nA couple walks past eating melted ice cream\nfrom the same cone, their shoulders touching.\nThe ferris wheel's bulbs dim one section at a time,\nlike a thought you can't quite hold.\n\nI pocket the bottle cap.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000771",
+      "topic": "a ferry horn in dense fog",
+      "form": "imagist poem focused on concrete details",
+      "title": "Fog Horn at 6:47 AM",
+      "poem": "Dear M,\n\nThe horn doesn't announce\u2014it excavates.\nThree blasts, each one a shovel through the gray,\nand the ferry's bow materializes\nlike a wet thumbnail pressed against gauze.\n\nGulls scatter from the rail where you'd have stood,\nyour coffee cooling in a paper cup\nstamped with a logo no longer in business.\n\nThe horn again. The sound has weight here,\nsinks through fog like a stone through milk.\nOn the dock, a man in a reflective vest\nchecks his clipboard as if the list might change,\nas if names could rearrange themselves in mist.\n\nThe horn's third call\u2014longer now, more certain\u2014\npulls the whole vessel forward inch by inch.\n\nI watch the wake appear, a dark seam\nopening in the whiteness,\nclosing behind us as we leave.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000314",
+      "topic": "a museum guard at closing time",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "Closing Statement",
+      "poem": "Dear M,\n\nI count the velvet ropes first\u2014seven, always seven, though one frays at the clip.\nI count the bench legs: twenty-eight across the marble where you used to sit Tuesdays.\nI count the spotlights dimming in sequence, click, click, click, like a mechanism losing faith.\nI wipe the fingerprints from the Caravaggio's glass\u2014smudges of school groups, of mothers holding children up.\nI wipe the bench where your coat left an impression, still holding the shape of your spine.\nI empty the donation box: thirty-two dollars, a Canadian penny, a button.\nI empty my lungs of the day's recycled air, the whispered explanations I gave to no one.\nI lock the east wing where the Rothkos hang like bruises no one asks about.\nI lock the bathrooms, the utility closet, the gift shop's register drawer.\nI lock the front doors at 5:47\u2014thirteen minutes early because the silence has become too actual.\nI lock myself out, still holding the key, unable to turn it the final time.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000715",
+      "topic": "a vending machine glowing in a motel hallway",
+      "form": "fragmentary modern lyric",
+      "title": "Night Clerk at the Riverside",
+      "poem": "Dear M\u2014\n\nThe machine hums its fluorescent sermon at 2 a.m.,\ncasting that particular blue no natural light produces.\nI've memorized the exact angle where the bulb reflects\noff the Sprite can on the third shelf\u2014how it becomes\nalmost a small window into somewhere else.\n\nYour room is three doors down. I know you're awake.\nThe vending machine accepts no bills larger than five,\nrejects them with a sound like a throat clearing.\nSomeone's left a sock on the carpet. A navy Smartwool.\nThe machine's coil for the Cheetos rotates counterclockwise.\n\nI pressed my palm against the glass once when you were asleep.\nThe cold traveled up my arm like news I couldn't deliver.\nBehind the rows\u2014Lay's, Doritos, those sad fruit cups\u2014\nthere's nothing but a metal box, a motor, the terrible\nefficiency of wanting reduced to buttons and small doors.\n\nOutside, the Arkansas heat hasn't broken yet.\nThe machine keeps its own climate.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_000612",
+      "topic": "a closed amusement park in rain",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Night Watchman Counts",
+      "poem": "Dear Mr. Castellano,\n\nThe Tilt-A-Whirl won't turn tonight\u2014\nits horses fixed mid-gallop, rain\npooling in the cup seats where kids\npressed their sticky palms last August.\nI walk the midway with my Maglite,\nboots loud on the boardwalk. The Scrambler's\nchains have rusted into something like prayer.\nAt 2 a.m. the carousel organ plays itself,\nor so it sounds\u2014just the wind through the speakers\nyou had shipped from Atlantic City in '94.\nThe ticket booth where Linda sold all summer\nstill has her gum wrapper wedged\nbetween the register and the drawer.\nI don't remove it.\nThe Ferris wheel stands locked against the black,\neach gondola sealed like a mouth that won't speak.\nRain ticks on the striped canvas booths\nwhere nobody wins the oversized bears anymore.\nBy dawn, I'll have walked this sodden circle four times,\nthe beam of my light catching the torn posters\u2014\n*Summer of Dreams, June through Labor Day*\u2014\nand I'll clock out without turning off anything,\nleaving the carousel wound tight as a fist.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000754",
+      "topic": "a tailor measuring a wedding suit",
+      "form": "prose poem with poetic compression",
+      "title": "The Inseam",
+      "poem": "Dear M\u2014\n\nThe tailor's pins taste like metal when he holds them between his teeth. His shop on Fulton smells of steam and sizing, and the three-way mirror splits you into infinities while he kneels with his tape measure looped around his neck like a stethoscope listening for your heartbeat in the wool. He marks the inseam with chalk, a small white X at your ankle bone, and I watch from the velvet chair how the fabric catches light differently when it's pinned versus hanging free\u2014how potential and actual are only a fold apart. He mutters dimensions: 32, 28, 17.5 shoulders. His fingers are callused from forty years of this, pressing seams with an iron that hisses like breath held too long. The suit jacket drapes where you'll stand in three weeks, empty now but already shaped by the idea of you inside it, the shoulder seams aligned with shoulders not yet present, the lapels folded toward a chest I won't touch. He pins the hem at exactly the height your shoes will reach. When you step down from the platform, the chalk marks remain on the carpet like footprints leading nowhere.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000861",
+      "topic": "a passport photo booth in a train station",
+      "form": "imagist poem focused on concrete details",
+      "title": "Platform 9, 3:15 PM",
+      "poem": "Dear M\u2014\n\nThe booth smells of hot metal and someone's perfume,\nChanel or a knockoff, lingering from the woman before.\nI feed the slot four pounds fifty in coins\u2014\nthey drop like teeth.\n\nThe stool adjusts down, then down again.\nMy knees nearly touch the velvet curtain's hem,\nthat purple-gray thing that hasn't been washed\nsince the referendum.\n\nThe screen shows me in negative first\u2014\na ghost pulling itself together\u2014\nthen the flash kills the thought before I can brace.\nFour shots in sequence, my face a stranger's\nflinching from her own arrival.\n\nThe prints slide out warm, still damp,\nsmall enough to lose in a coat pocket\nwhere they'll curl like old letters\nyou'll never read.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000712",
+      "topic": "a vending machine glowing in a motel hallway",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Machine at the Sycamore",
+      "poem": "Dear M,\n\nyou never came down for the ice at 2 a.m.\nso I stood before its humming altar, fluorescent\ntubes casting their institutional violet\non my bare feet. the machine's face\nglowed like a small city\u2014rows of spiral coils\nholding their bright hostages: Cheetos\nin a bag printed with a cartoon sun,\nSnickers in their brown armor, a bottle\nof Sprite sweating against the glass door.\nI fed it a wrinkled five, watched\nthe mechanical arm descend with such\ndeliberation, such purpose, as if\nit understood the weight of wanting\nsomething cold and small at 3 a.m.\nin a place where the walls smell\nof other people's sleep. The can\ntumbled into the slot with a sound\nlike a prayer finally answered.\nI carried it back to room 114,\nset it unopened on the nightstand beside\nyour empty pillow.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000250",
+      "topic": "a child learning the names of clouds",
+      "form": "fragmentary modern lyric",
+      "title": "Naming",
+      "poem": "Dear M,\n\nToday you pointed at the sky above Meridian Street\nand said \"cumulus,\" the word thick in your mouth\nlike a marble you'd been holding all morning.\n\nI didn't correct the pronunciation.\n\nThe cloud was breaking apart\u2014you saw that,\nwatched it shed itself like wet cotton from a comb.\nYou said it again: cumulus, cumulus.\n\nAs if repetition could hold it.\n\nThe way your finger stayed raised even after\nthe shape dissolved into nothing particular,\ninto just air doing what it does.\n\nI wanted to tell you: they're always leaving.\nInstead I named the next one.\nStratus, I said. Watch how it doesn't move.\n\nBut it was moving. We both knew.\n\nYour hand dropped. You turned to me\u2014\nthat specific tilt of your head when you're deciding\nwhether I've lied or simply failed to see\nwhat was actually there.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

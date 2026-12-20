@@ -1,0 +1,281 @@
+{
+  "run": "opus46__case03_budget1000_seed1",
+  "call_idx": 30,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_001118",
+      "topic": "a meteor shower over a prison yard",
+      "form": "meditative poem with a turn near the end",
+      "title": "Perseids Over C-Block",
+      "poem": "The August sky cracks open like a Marlboro pack,\nand through the razor wire above the yard,\ninmates stop mid-pace to watch the stones fall\u2014\nnot metaphorical stones, but actual debris\nfrom Swift-Tuttle's tail, burning through atmosphere\nat forty-two miles per second, brighter than the sodium lights\nthat flatten everything into the color of old custard.\n\nMartinez from D-2 points with a hand\nthat broke a man's orbital socket in 2019.\nHis cellmate, quiet Delancey, counts aloud:\none, two, three\u2014as if each streak\ncould be subtracted from his sentence,\nas if mathematics and wonder were the same thing.\n\nThe guards don't look up. They know\nwhat falls from space cannot be stopped,\ncannot be strip-searched or logged in the system.\nFor eleven minutes, the men own something\nthe electrified fence cannot contain.\n\nThen the show ends. The yard empties.\nBack in their cells, they will remember\nnot the meteor shower, but the moment before it\u2014\nthe ordinary August night, the ordinary yard,\nwhen they still believed in things arriving from nowhere,\nstill believed in gifts that required nothing\nbut the stupid, dumb luck of being awake\nwhen the universe decided to remind them\nthey were small enough to disappear completely,\nand no one would file the paperwork.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000516",
+      "topic": "a kitchen light seen from the street",
+      "form": "imagist poem focused on concrete details",
+      "title": "Kitchen Window, 11 P.M.",
+      "poem": "The fluorescent hum behind glass\u2014\na Philips 60-watt casting its grid\nacross the Formica counter where someone\nhas left a half-peeled Sunkist orange,\nits oils still bright under the glare.\n\nA copper kettle sweats on the burner.\nSteam rises and disappears\nlike a thought nobody finished.\n\nThe calendar on the wall shows\nlast month still\u2014July's cottage\nin the Catskills, already obsolete.\n\nThere is a hand, briefly, reaching\nfor a coffee mug (blue, chipped rim),\nthen nothing. Stillness. The kitchen waits\nlike a stage between acts, the orange\ngrowing darker, the kettle cooling\ninto silence.\n\nFrom the sidewalk, I am the audience\nwho paid no admission,\nwho was never invited.\n\nThe light stays on though no one\nmoves behind it anymore\u2014\njust the orange, just the kettle,\njust the small bright room\nperfecting its loneliness.\n\nI walk toward my own dark door,\nunderstanding for the first time\nthat I am the only one\nwho will remember this.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000620",
+      "topic": "a pharmacy receipt used as a bookmark",
+      "form": "narrative poem in compact stanzas",
+      "title": "Chlorophyll",
+      "poem": "The CVS receipt\u2014seventeen inches of thermal paper\u2014\nslips between pages 184 and 185 of *The Remains of the Day*,\na bookmark by accident, then by design.\nAtorvastatin 20mg, 90-count. Fluticasone nasal spray.\nThe date stamp reads March 14th, 2019.\nThe total came to $47.63 after the ExtraBucks discount.\n\nEach time I return to Stevens' quiet butler,\nthe receipt rises to meet me like a pressed flower,\nbut heavier\u2014a carbon copy of a life\nmeasured in prescription refills and checkout lane impulses:\nChapStick for $2.49. A bottle of Robitussin.\nThe register printed my entire pharmaceutical history\nin tiny, fading numbers that blur from humidity and time.\n\nI've read this novel four times since then.\nThe receipt has traveled with it, a stowaway,\nuntil the thermal ink has nearly disappeared,\nleaving only the ghost of transactions,\nthe phantom weight of what the body needed.\n\nSometimes I wonder if the pills are still in me\u2014\nif those molecules, ground down and absorbed,\nstill move through my bloodstream like invisible bookmarks,\nkeeping my place in some other story,\nsome other person's unfinished page.\n\nToday I open the book and the receipt crumbles\ninto ash-fine fragments on my lap.\nAll the prices have finally faded to white.\nI cannot remember what I was cured of.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000253",
+      "topic": "a child learning the names of clouds",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to My Mother, Who Left Before the Naming",
+      "poem": "Dear M\u2014\n\nToday Iris pointed at the sky above Prospect Park\nand asked what the white thing was called. I said cumulus,\nand she repeated it three times like a spell, cumulus cumulus,\nher mouth working around the Latin as if tasting pomegranate seeds.\n\nI remembered you teaching me the same,\nstanding on the fire escape of the Astoria apartment,\nyour cigarette smoke rising to meet the clouds halfway.\nYou said stratus like a whisper, like something shameful.\n\nNow I'm the one with the guidebook\u2014Meteorology for Young Minds,\nits pages already coffee-stained, already falling apart.\nI point to the high, feathered ones: cirrus.\nThe towers that mean rain by dinner: cumulonimbus.\n\nIris asked if they had names before we named them,\nand I couldn't answer. I told her the clouds were just waiting\nfor someone to call them, the way a child waits\nin a coat by the window for someone who isn't coming back.\n\nLast week she drew them all in her sketchbook\u2014\nneat rows of cumulus like sheep, stratus like her father's drawn-out sighs,\nand one she labeled \"the sad one\" without knowing\nit was altocumulus, the broken kind that brings no rain.\n\nI'm teaching her what you taught me:\nthat the sky is full of names, that naming is how we hold things,\nthat some clouds dissolve before we finish speaking.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000390",
+      "topic": "bees inside a ruined chapel",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Hive at St. Catherine's",
+      "poem": "The bees moved into the bell tower in June,\nten thousand of them threading through the crack\nwhere the copper dome had split like a dropped egg.\nThey built their hexagons on the hymnal shelves,\nsealed the organ pipes with propolis the color of rust.\nThe priest\u2014Father Marek, seventy-three, arthritis\u2014\ndidn't call the exterminator. He brought them water in a Tupperware,\nwatched them drink from the plastic rim like pilgrims at a font.\n\nBy August the hive had become a second congregation.\nThey hummed Gregorian in their own frequency,\nvibrating the broken stained glass until the blues went electric.\nThe bees didn't need the roof. They made their own cathedral\nfrom spit and mathematics, each cell a perfect prayer\nthe way the stone walls never were.\nFather Marek sat in the pews\u2014empty except for spiders\u2014\nand listened to them work.\n\nWhen the diocese sent the inspector in September,\nshe stood in the nave for ten minutes without speaking.\nThe bees had sealed the crucifix with honeycomb.\nYou couldn't see Christ anymore, just gold, just sweetness,\njust the slow architecture of survival.\nShe wrote her report in the parking lot.\nFather Marek read it standing up: condemned, unsafe, irreversible.\n\nThat night he unscrewed the bottle of Jameson from the rectory cabinet,\nwalked to the tower where the bees slept,\nand understood finally what grace looked like\u2014\nnot salvation, but the simple decision to build\ninside the wreckage of someone else's faith.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000931",
+      "topic": "a barber sweeping hair after closing",
+      "form": "free verse with crisp line breaks",
+      "title": "After Hours",
+      "poem": "The broom's bristles catch every curl\u2014\ncopper, black, silver mixed like old coins\nin the dustpan's metal mouth.\nHe sweeps in figure-eights, the same motion\nhe's used for thirty-seven years,\npushing hair toward the center where it gathers\nlike lint, like proof.\n\nThe fluorescents hum their closing song.\nHe pauses at the mirror where Mr. Chen sat this morning,\nwhere the old man watched his reflection disappear\nstrand by strand, replaced by something scalp-colored,\nsomething honest. The barber had used the Number 2,\nsteady hand, no apologies.\n\nNow the hair forms small dunes across the linoleum.\nHe sweeps again\u2014not missing anything,\nthe way a man sweeps when the sweeping itself\nis the only conversation left.\nThe pile grows. Black and gray and the occasional\nstubborn blonde from the teenager who came in at five.\n\nHe dumps it into the trash, hears the papery whisper\nof all those heads leaving his shop for the last time.\nTomorrow he'll sweep again.\nTomorrow the same hair will fall\nand he will gather it, knowing\nno one remembers their hair once it's gone\u2014\nhow it lived on his floor\nlonger than it lived on their heads.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000174",
+      "topic": "a garden after everyone has moved away",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The Zoysia Remembers",
+      "poem": "The Zoysia remembers their footsteps,\nthe particular weight of the mother\npressing down near the mailbox\nwhere she stood with her coffee mug\u2014\nMikasa, cream-colored, chipped at the rim\u2014\nwaiting for the school bus that never came early.\nThe father's boots left prints in March mud\nbeside the tomato cages, those rusted towers\nhe'd assembled from Home Depot kits,\nthe instructions still folded in the garden shed.\n\nNow the grass grows thick and uncut,\na green that deepens toward black\nin the late August heat. The peony\nbeside the fence has split its buds\nwithout witness, pink petals\nscattered like a child's abandoned playing cards.\nThe hose still coils by the spigot,\nthe nozzle set to mist,\nthough no one comes to turn the valve.\n\nI've seen the photos online\u2014\nthe new people's Instagram posts,\nthe Instagram captions, the likes\u2014\nbut they photograph the house's bones,\nits clean angles, its limestone porch.\nThey do not see the garden yet.\nThey will see it soon enough,\nwhen August becomes September,\nwhen the Zoysia stops pretending\nit can survive on rain alone,\nwhen it begins to yellow at the edges,\nthen brown, then die back\ninto the clay it came from,\ntaking with it the weight of every footstep,\nevery coffee break, every moment\nthe family stood together\nin this one small rectangle of earth\nbefore they became strangers to it.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000080",
+      "topic": "an old dog dreaming beside a stove",
+      "form": "narrative poem in compact stanzas",
+      "title": "Pilot Light",
+      "poem": "The old Lab twitches on the linoleum,\nher graying muzzle inches from the Wedgewood's warmth,\npaws paddling through some field the kitchen cannot hold.\nThe burner's low hum\u2014that steady pilot light\u2014\nbecomes the engine of her sleep, mechanical and sure.\n\nShe chases something. A tennis ball? A child?\nThe yellow one, the one that split last August.\nHer back leg jerks. A soft whimper escapes,\nthe kind she makes when the furnace kicks on\nand she remembers running is still possible.\n\nThe stove ticks as it cools between uses.\nShe does not know this sound is dying,\nthat the pilot flame is slowly choking on its own exhaust,\nthat soon the house will grow cold\nand she will have to move.\n\nHer dream doesn't end. It just gets slower,\nthe way the kitchen light now yellows everything it touches\u2014\nher coat, the chipped bowl labeled MAGGIE in fading paint,\nthe space where the young one used to sit and feed her butter.\n\nWhen she wakes, she won't remember any of it.\nThe stove will be cold. She will want to go outside.\nBut for now, she is still running.\nThe pilot light hums. She hums back.\nIt is the only language they have left.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000283",
+      "topic": "a river under an abandoned bridge",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the Bridge's Shadow",
+      "poem": "Dear one who walked here when the iron held,\n\nI'm writing from beneath the rusted span\nwhere the Schuylkill moves its brown intelligence\npast the graffitied pylons\u2014someone tagged\na blue-outlined heart here in 2003,\nthe year you stopped answering. The water\ndoesn't care. It moves the way you didn't,\ncontinuous, indifferent, carrying\nthe Styrofoam cup from someone's breakfast,\na grocery bag from the ShopRite on Frankford,\nthings that meant something once, briefly buoyant.\n\nThe bridge above me is a structure now,\nnot a crossing. Its concrete deck is splitting\ninto a geography of cracks\u2014\nyou could read it like a palm, predict something\nabout what's coming. The pigeons have stopped\nnesting in the girders. Even they know\nwhen a thing is finished. There's a smell\nof pennies and wet stone and diesel fuel\nfrom the trucks that still rumble overhead,\nshaking loose the sediment of rust.\n\nI come here because the bridge remembers\nyour footsteps better than I do. It held you.\nI am only this current, this carrying away.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000875",
+      "topic": "a broken umbrella in a subway grate",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Descent",
+      "poem": "The red umbrella\u2014a Totes, the kind sold\nat every bodega for $12.99\u2014\nwedged spine-up in the subway grate\nlike a ribcage someone forgot to bury.\n\nRain had stopped hours ago. The Q train\nscreamed past below, pulling the umbrella deeper\nwith each percussion of air, a small drowning\nin reverse, sinking toward the tunnel's dark throat.\n\nI watched a woman in a Burberry coat\nstep over it without breaking stride.\nThen a man in construction boots\nkicked at the fabric absently, moved on.\n\nBy evening it had torn along the seams,\nthe canopy fluttering red and desperate\nagainst the metal bars\u2014a bird that learned\ntoo late it couldn't fly through iron.\n\nA transit cop passed. The umbrella passed.\nThe city kept its rhythm, indifferent as a heartbeat.\n\nAnd I understood then that some things\ndon't fall all the way down before they're forgotten\u2014\nthey just get caught between,\nthe way a hand gets caught waving goodbye\nto someone who's already gone.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000937",
+      "topic": "a barber sweeping hair after closing",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Push Broom",
+      "poem": "You bristles of tamped horsehair, worn gray as a sidewalk,\nyour wooden handle lacquered once, now sticky with pomade,\nyou are the priest who absolves this room of its evidence.\n\nTonight you gather what the clippers left behind\u2014\ncopper spirals of a banker's fade, silver threads\nfrom the old man who comes Thursdays, the child's\nfine blonde wisps that clung to the leather chair\nlike something trying not to be forgotten.\n\nYou push them toward the corner where they pile,\na small cairn of becoming-nothing, and the fluorescent\nhums its approval. Your bristles know this choreography\u2014\nthe figure-eight across linoleum, the satisfying scrape\nat the baseboard where hair hides like contraband.\n\nEach sweep is a small erasure. By morning, the floor\nwill gleam, and no one will know that here\na man watched his reflection disappear\none careful inch at a time. That here, someone cried\nunder the cape. That here, a decision was made.\n\nYou broom, you humble instrument of forgetting,\nyou collect what we shed and call it clean.\nBut the bristles hold everything: the DNA\nof every head that's ever sat in that chair,\nground into your fibers now, a fossil record\nyou'll carry until you fall apart completely\u2014\nwhich is to say, until you've finally done your job.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000241",
+      "topic": "a child learning the names of clouds",
+      "form": "free verse with crisp line breaks",
+      "title": "Nomenclature",
+      "poem": "The teacher points at the sky above the tetherball court\nand names them: cumulus, she says, like cotton candy\nat the Jersey Shore, though this child has never seen\nthe Shore, only seen cotton candy dissolve\non her tongue at the Costco snack bar,\npink turning to nothing.\n\nStratus, she says, the flat gray that sits on Mondays,\nand the child nods though she thinks of her father's\nface some mornings, how it hangs there\nbefore he speaks, before he doesn't.\n\nCirrus: the wispy ones, the teacher says, brushstrokes,\nand the child imagines her mother's paintbrush\nin the garage studio, the one that never got finished,\ndried bristles like angel hair caught in the bristles.\n\nBy October the child knows them all\u2014\ncan identify a lenticular forming over the hills,\nspot the mammatus before the storm,\nspeak their Latin names like incantations\nthat might stop weather, might stop time.\n\nBut then one afternoon in November,\nwalking home past the Dunkin' on Prospect,\nshe sees a cloud that matches nothing\nin her notebook. Not quite stratocumulus.\nNot quite anything. She stares until it separates,\nbecomes two things, then three, then air.\n\nShe realizes the teacher never taught her\nthe name for clouds that disappear\nwhile you're still looking at them.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001015",
+      "topic": "a dry fountain in a public square",
+      "form": "fragmentary modern lyric",
+      "title": "The Plaza at 3 PM",
+      "poem": "The fountain's basin holds cigarette butts and a single euro,\ngreen oxidation blooming where the copper lip\nonce curved like a mouth mid-song.\nThe pigeons know better than to gather here.\n\nA woman in a burgundy coat sits on the rim\u2014\nnot the fountain itself, mind you, but the concrete apron,\none palm pressed to the weathered stone\nas if checking a child's forehead for fever.\n\nThe pump mechanism, visible through the drain grate,\nresembles the exposed ribs of something that tried to sing\nand gave up mid-phrase. Rust scales\nthe copper pipes like a disease with its own logic.\n\nWhen the city council voted to shut it off,\nsomeone said \"temporary maintenance.\"\nThat was 1997.\n\nNow the moss creeps in patient columns,\neach morning adding a millimeter of green argument\nagainst the architect's original vision\u2014\nthe vision of water, of movement, of a beating heart\nin the center of things.\n\nA child asks her mother why it doesn't work.\nThe mother doesn't answer.\nShe's looking at her phone,\nwhere a notification glows like the only fountain still running,\nstill bright,\nstill promising something will pour out\nif she waits long enough.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000100",
+      "topic": "a letter found inside a library book",
+      "form": "fragmentary modern lyric",
+      "title": "Bookmark",
+      "poem": "The letter falls from page 247 of the Dover edition,\nserif font on onionskin, postmarked 1987.\n*Dearest M\u2014*\n\nSomeone's careful cursive, blue ink gone lavender.\nThe spine of that book has never been cracked\nuntil today, until your hands\u2014\nthe spine doesn't know your name.\n\n*I watched you drink your coffee at the Ritz on Fifth,\nthe one with the green awning that's gone now.*\n\nA sentence fragment, then nothing.\nThe next page describes a monastery in Umbria.\nThe next page describes light through centuries of glass.\n\nSomeone pressed this letter here like a flower,\nlike a prayer, like a debt.\nPressed it and walked away, or forgot,\nor meant to come back.\n\nThe due date card shows six names in ballpoint,\nsix different slants of handwriting across fifty years.\nNone of them named M.\n\nYou hold the letter by its edges.\nThe book smells like the basement where it waited,\nlike someone's longing kept in climate control,\nalphabetized, spine-out, unshelved.\n\nOutside, Fifth Avenue has another awning now\u2014\nburgundy, *Herm\u00e8s* in gold.\nThe coffee is expensive.\nThe woman at the next table, drinking it, is not M.\n\nWill not be M.\nWas never going to be M.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000676",
+      "topic": "an aquarium after the visitors leave",
+      "form": "free verse with crisp line breaks",
+      "title": "The Tank at Closing",
+      "poem": "The fluorescent strips hum their 60-cycle dirge\nabove the acrylic rectangles where nothing\nmoves but filtered water, the bubble curtain\nstopped mid-rise like a held breath.\n\nA child's handprint\u2014strawberry jam, probably\u2014\nsmears the glass at eye level. The attendant\nwill scrub it tomorrow with a chamois cloth\nthe color of a Band-Aid.\n\nThe neon tetra school has forgotten\ntheir figure-eights. They hover\nnear the plastic castle, that Styrofoam\nDisneyland, waiting for the glass\nto remember what it means to be looked through.\n\nThe angelfish drifts like a bookmark\nsomeone abandoned in a book\nno one will finish. Even the gravel,\nthose tiny pebbles the size of BB pellets,\nseems smaller now\u2014less landscape,\nmore confession.\n\nThe heater ticks. The pump exhales\nits mechanical breath into the dark\nof the closed museum, into the gift shop\nwhere stuffed octopi still wear their fixed smiles,\nwhere no one buys them anymore.\n\nThe tank glows alone now,\na television no one's watching,\nbroadcasting its fluorescent sermon\nto rows of empty chairs\u2014\n\nand we are all the fish here,\nsuspended in our lit boxes,\nwaiting for the world to press its face\nagainst the glass again.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 16,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000209",
+      "topic": "migrating birds over a parking lot",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "Departure Protocol",
+      "poem": "The starlings arrive first, ten thousand of them, their wings like a Venetian blind snapping shut over the Best Buy marquee. Then the warblers, threadbare as cashmere, cutting through the Cinnabon smell rising from the food court. A single hawk watches from the Sprint tower\u2014motionless, radioactive with purpose. The geese come in their arithmetic formations, honking their GPS coordinates into November. Below them: a woman with a shopping cart full of returns, each bag a small white flag. The pigeons, those staying behind, peck at a Chick-fil-A wrapper near the crosswalk. The sandpipers arrive confused, looking for water, finding only the Buick's oil slick rainbow. More geese, then more, their calls stacking like inventory sheets\u2014*awwk, awwk, awwk*\u2014each layer adding weight to the sky. A man jumps into his Camry without looking up. The clouds, which have been waiting, begin their descent. The migrations intensify: cardinals flash their red like warnings, warblers scatter like torn credit cards, the hawk finally moves\u2014one great stroke downward\u2014and in that moment the parking lot's true purpose reveals itself: not a place where people buy things, but a way station, a rest stop between two versions of nowhere, and every living creature here, even the one unlocking his car with a button, is simply passing through.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 17,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000368",
+      "topic": "a mountain road blocked by fog",
+      "form": "meditative poem with a turn near the end",
+      "title": "Route 49 North",
+      "poem": "The fog sits on the asphalt like a Chevy left running\nin a closed garage\u2014gray, exhaust-thick, patient.\nI've driven this road twice a month for three years,\nknow the mile marker where the guardrail rusts,\nwhere the Texaco sign flickers its price in digits\nno one can read anymore. Today the mountains\nare erased. Not hidden\u2014erased, the way a mistake\nis erased on a chalkboard, leaving only\nthe ghost of what was written.\n\nThe radio says Route 49 is passable but slow.\nI creep forward at twenty miles per hour,\nhands at ten and two like I'm taking a test.\nA semi's taillights materialize ten feet ahead\u2014\nred dots floating in nothing, proof\nthat anything exists beyond this whiteness.\nI follow it the way a believer follows a God\nwho shows only his absence.\n\nAt the summit, there should be a vista,\nthe valley spreading out in greens and purples,\nthree states visible on clear days.\nI reach it by odometer, not sight,\nand brake where the shoulder should be.\nThe fog is so complete it's almost restful,\nlike being inside a thought that's forgotten\nwhat it was thinking about.\n\nThen it occurs to me: I'm not waiting for this to lift.\nI'm not frustrated or impatient.\nI'm parked at the top of the world\nin a car that smells like coffee and dog hair,\nand I can't see the ground beneath me.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 18,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001163",
+      "topic": "a pear tree beside a cemetery road",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Pear Tree at Riverside Memorial",
+      "poem": "The pear tree leans toward the cemetery road like a man\nlistening for his name in traffic. Its trunk,\nscarred by winters and the careless pruning of the groundskeeper's saw,\nstill produces fruit each September\u2014small, hard pears\nthe color of old butter, each one stippled with lenticels\nlike the age spots on my mother's hands.\n\nI have passed this tree forty times now, maybe more.\nThe headstones behind it multiply. The Johnsons. The Chens.\nSomeone's unnamed infant under a stone the size of a loaf.\nThe pear tree produces anyway. Wasps gather at the fruit's\nsoft spots. The flesh inside stays dense, nearly inedible,\nrequiring patience, requiring the right moment\u2014\n\nthat brief week when the skin gives slightly to pressure,\nwhen the seed-case loosens just enough to bite through.\nI never wait for that moment. I drive past.\nLast month I stopped the car, actually stood beneath the branches,\nreached for one of the hard pears still clinging in October.\nIt came away warm in my palm. I bit down.\n\nThe flesh was perfect. Sweet. Exactly ripe.\nI realized then that no one had ever picked one before\u2014\nnot the groundskeeper, not the families visiting their dead,\nnot in the forty years since the cemetery planted it here\nas ornamentation, a living thing beside the statues of angels.\nIt had been ripening in secret, feeding itself on what lay below,\n\nand I had been the first to taste what it made from that soil.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 19,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000603",
+      "topic": "a closed amusement park in rain",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Meridian Park After Hours",
+      "poem": "The Tilt-A-Whirl rusts in its figure-eight grave,\neach cup a tin mouth open to October rain,\nand I am thinking of my daughter's hand\u2014\nhow it gripped the safety bar at seven,\nhow the operator, Derek in his orange vest,\nspun us faster, faster, her screams indistinguishable\nfrom laughter, from terror, from pure animal joy.\n\nNow the carousel horses stand in their permanent gallop,\npaint flaking like old skin, their brass poles\nthe color of old pennies nobody bothers to throw.\nThe bumper cars sit dark in their oval arena,\nsalt-stained and dented, each one a small history\nof collision and forgiveness, of spinning back\nfor one more gentle crash.\n\nThe Ferris wheel\u2014that skeleton of rivets and intention\u2014\nleans slightly, as if tired, its gondolas hanging\nlike empty promises someone made long ago.\nRain pools in each seat where children sat,\ntheir feet dangling over the town's small geometry,\nbelieving they could see forever from up there,\nbelieving the world was smaller when you rose above it.\n\nThe game booths stand shuttered: ring toss, balloon darts,\nthe rigged basketball hoops that taught us\nthe systematic nature of our own insignificance.\nAnd there, still visible on the rotting plywood:\nthe faded photo of a stuffed panda the size of a man,\nthe prize nobody won, the prize that never existed\nexcept as a reason to keep trying.\n\nI come here sometimes in the off-season,\nclimb through the fence where the chain has rusted through,\nand I understand finally: this is what we build\nnot to last, but to teach the temporary\nhow to matter.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 20,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000163",
+      "topic": "two strangers sharing an umbrella",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "What I Didn't Tell You",
+      "poem": "Dear M\u2014\n\nOn Fifth and Madison, rain fell like someone had overturned\na bucket of pennies. A man in a charcoal coat\u2014gray eyes,\na scar along his jawline\u2014held his New Yorker over his head,\nuseless, the pages already darkening. I had my red umbrella,\nthe one you bought me in Barcelona, the handle still sticky\nwith your fingerprints from the shop on Las Ramblas.\n\nI stepped under his periphery without asking. He didn't flinch.\nWe walked three blocks like that, my umbrella a shared roof,\nthe rain drumming its one percussion against nylon. He smelled\nlike bergamot and the wet wool of a man who takes the 6 train.\n\nHe didn't thank me. I didn't introduce myself. At 52nd Street\nhe simply veered left, nodded once\u2014the smallest gesture, barely\na twitch of his chin\u2014and disappeared into a building that said\n*Cardiology Associates* on its brass plate.\n\nI kept walking. The umbrella felt lighter after he left.\nLast week I got your postcard from S\u00e3o Paulo:\n*the light here is impossible, you'd hate the humidity.*\n\nI didn't mention the stranger. I'm mentioning him now.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 21,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000372",
+      "topic": "a mountain road blocked by fog",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Dispatcher at Route 89 North",
+      "poem": "Listen, I've been watching the cameras since dawn\u2014\nnot the kind that click and forget, but the live feed\nwhere I see the hairpin at mile marker 12, the guardrail\npainted that institutional yellow that won't stay bright,\nand now the fog rolling in like someone's burning\na whole warehouse of cotton in the valleys below.\n\nIt's not romantic, what I'm watching. It's not\nthe fog in your daughter's watercolor, all mystery\nand soft edges. This fog is a thing that *takes*.\nLast October, a Subaru went through the barrier there\u2014\nthe driver walked away, lucky bastard, but the car\ndidn't come back the same way it went down.\n\nI'm calling it now: Route 89 closed northbound from 11 to 16.\nI type this, send it to the highway signs, watch the text\nbloom orange in the mist like a promise nobody keeps.\nThe phones start\u2014always they start. *My mother's coming down\nfrom Reno.* *I have to get to the hospital.* *How long?*\n\nHow long? Until the fog lifts or until it doesn't,\nuntil I've watched nothing for hours, static and white\nand the occasional red tail-light swimming through it\nlike something dying slowly in a tank.\nI've learned not to call it a wall. A wall you can see.\nThis is a wall that watches back,\nand I'm the one paid to remember every person\nI told to turn around, every one who didn't listen,\nthe way the fog just swallows the proof.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 22,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000788",
+      "topic": "a single shoe beside a canal",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Left Oxblood",
+      "poem": "A Ferragamo loafer, size nine, sits on the canal path\nlike a small monument to someone's Tuesday.\nThe leather has that particular crease across the toe\nthat comes from real walking\u2014not the showroom gloss\nbut the worn-down map of actual feet,\nactual errands, actual small betrayals.\n\nOne shoe knows things the other will never know.\nIt has been to places its twin cannot imagine,\nseparated mid-stride, mid-thought, mid-whatever\ndecision led someone to the railing at dusk.\nThe canal water holds the November color of weak tea,\nreflects the rust-stain on the shoe's heel where salt\nhas been working for seasons.\n\nI don't pick it up. That's not the point.\nThe point is that it's still here, still waiting\nin the exact geometry of abandonment,\nwhile the other shoe is somewhere else\u2014\na foot away, a mile away, in a closet,\nin a donation bin at Goodwill on Amsterdam Avenue,\nbeing worn by someone else's commute.\n\nThe two shoes were a matched set once.\nThey had a plan. They believed in symmetry.\nNow one rests on concrete in failing light,\nstill creased in the shape of the foot that wore it,\nstill holding the warmth of someone who walked away,\n\nand I understand finally: the missing shoe\nis not the tragedy. This one is.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 23,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000392",
+      "topic": "a radio playing in another apartment",
+      "form": "short lyric poem",
+      "title": "Through the Wall",
+      "poem": "The neighbor's radio bleeds through drywall\u2014\na jazz station, 88.1 FM, the saxophone\na golden needle threading the gap\nbetween our two lives. I know it's Miles Davis\nby the muted trumpet, the way it hesitates\nbefore each phrase like a man choosing words\nhe'll regret. Three a.m. and I'm learning\nthe geography of her insomnia: the volume peaks\nwhen she moves to the kitchen (I hear ice,\na spoon against glass), drops when she returns\nto bed. Some nights it's talk radio, a man's voice\nexplaining commodity futures, crop reports\nfrom Nebraska. I've stopped trying to sleep\nand started keeping time with the static,\nthat white noise that sounds like rain\non a highway you're not driving.\n\nLast week the radio went silent for six days.\nI realized I'd been waiting for it the way\nyou wait for a heartbeat through a stethoscope,\nconvinced that silence means something has stopped.\nWhen it returned\u2014same station, same hour\u2014\nI felt the way a prison guard must feel\nseeing an empty cell suddenly occupied again:\nrelieved and hollowed out at once.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 24,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000899",
+      "topic": "a beekeeper removing a hive from a church wall",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "The Removal",
+      "poem": "And the beekeeper comes in his white suit like a penitent,\nand the priest steps back from the wall where honey has bled through the limestone,\nand the bees know what is happening because they always know,\ntheir frequency shifting from the hymnal of staying to the dirge of leaving.\n\nAnd he lifts the first frame\u2014ten thousand bodies clinging like a bruise\u2014\nand they rise in a cloud that tastes of the church's air, of candle wax and old prayer books,\nand the suit fills with sound, a static only his body understands.\n\nAnd the bishop watches from the doorway, worried about liability,\nabout the liability of holiness, about whether God lives in the wall or in the bees,\nand the beekeeper doesn't answer because he's already moved past such questions,\n\nhis hands moving through the architecture of their hunger,\neach frame a page they've been writing in wax for three seasons,\neach cell a word in a language that predates the church,\nthat predates the beekeeper's grandfather who taught him this,\nthat will outlast his grandchildren.\n\nAnd the last frame comes free\u2014it weighs nothing and everything\u2014\nand the remaining bees scatter like doubt, like second thoughts,\nlike prayers no one thought to speak,\nand he carries the box toward the door, toward the truck, toward the field three miles away,\n\nwhere they will build again, where they always build again,\nwhere the queen will lay eggs in darkness and call it home,\nand the priest will touch the wall where the hive was,\nfeeling the warm stone still humming with absence.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 25,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000351",
+      "topic": "neon reflected in puddles",
+      "form": "imagist poem focused on concrete details",
+      "title": "Fluorescent Geometry",
+      "poem": "The Pink's Hot Dogs sign bleeds across rainwater\non Milwaukee Avenue\u2014magenta lifting\nfrom asphalt like something learning to breathe.\nA puddle holds the neon's 1950s script,\neach letter a small, drowning theater.\n\nThe reflection doesn't mirror so much as *translate*\u2014\nthe sign says FOOD but the water reads DOOF,\nbackwards and deeper, a language\nthe pavement has always known.\n\nA Schwinn wheel cuts through it.\nThe neon shatters into separate frequencies,\nmagenta and cyan swimming apart,\nthen knitting back together as the tire passes.\n\nI watch a woman in a North Face jacket\nstep over without looking, her reflection\nerasing the sign entirely for one second\u2014\nshe becomes the only real thing,\nthe neon just light drowning in light.\n\nBy midnight the puddle will freeze.\nThe sign will keep broadcasting into ice,\na message preserved like a fly in amber,\nreadable only if you kneel,\nonly if you remember that what glows\nat night has already died\u2014\nthese photons left their source\nyears ago, traveling so far to arrive\nat this exact corner where no one\nis watching them arrive.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

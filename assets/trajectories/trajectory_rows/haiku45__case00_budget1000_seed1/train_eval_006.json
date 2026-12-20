@@ -1,0 +1,171 @@
+{
+  "run": "haiku45__case00_budget1000_seed1",
+  "call_idx": 6,
+  "rows": [
+    {
+      "idx": 1,
+      "score": null,
+      "prompt_id": "poetry_topics_forms_v1_000228",
+      "topic": "the smell of oranges in winter",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": null,
+      "poem": "",
+      "generation_error": "BadRequestError: litellm.BadRequestError: AnthropicException - {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"temperature: range: 0..1\"},\"request_id\":\"req_011CbtHQHPBXBEVKFbaGFKJp\"}",
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": null,
+      "prompt_id": "poetry_topics_forms_v1_000856",
+      "topic": "a passport photo booth in a train station",
+      "form": "free verse with crisp line breaks",
+      "title": null,
+      "poem": "",
+      "generation_error": "BadRequestError: litellm.BadRequestError: AnthropicException - {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"temperature: range: 0..1\"},\"request_id\":\"req_011CbtHQHHEH1VdRLeq3kGmV\"}",
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": null,
+      "prompt_id": "poetry_topics_forms_v1_001153",
+      "topic": "a piano lesson heard through an apartment wall",
+      "form": "epistolary poem addressed to someone absent",
+      "title": null,
+      "poem": "",
+      "generation_error": "BadRequestError: litellm.BadRequestError: AnthropicException - {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"temperature: range: 0..1\"},\"request_id\":\"req_011CbtHQHHEKVY4N6gK3sgbe\"}",
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": null,
+      "prompt_id": "poetry_topics_forms_v1_000135",
+      "topic": "a farmer listening to distant thunder",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": null,
+      "poem": "",
+      "generation_error": "BadRequestError: litellm.BadRequestError: AnthropicException - {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"temperature: range: 0..1\"},\"request_id\":\"req_011CbtHQHKTPwGLmKX6AMN47\"}",
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": null,
+      "prompt_id": "poetry_topics_forms_v1_000329",
+      "topic": "a shipwreck visible at low tide",
+      "form": "litany or list poem with accumulating pressure",
+      "title": null,
+      "poem": "",
+      "generation_error": "BadRequestError: litellm.BadRequestError: AnthropicException - {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"temperature: range: 0..1\"},\"request_id\":\"req_011CbtHQHDWDDajJdbGKVZCa\"}",
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": null,
+      "prompt_id": "poetry_topics_forms_v1_000297",
+      "topic": "a small fire kept alive through the night",
+      "form": "dramatic monologue in a distinct voice",
+      "title": null,
+      "poem": "",
+      "generation_error": "BadRequestError: litellm.BadRequestError: AnthropicException - {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"temperature: range: 0..1\"},\"request_id\":\"req_011CbtHQHJDqkJxCp2NEDeaU\"}",
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": null,
+      "prompt_id": "poetry_topics_forms_v1_000398",
+      "topic": "a radio playing in another apartment",
+      "form": "meditative poem with a turn near the end",
+      "title": null,
+      "poem": "",
+      "generation_error": "BadRequestError: litellm.BadRequestError: AnthropicException - {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"temperature: range: 0..1\"},\"request_id\":\"req_011CbtHQHEzkVr6xSNQ2JDPz\"}",
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": null,
+      "prompt_id": "poetry_topics_forms_v1_000969",
+      "topic": "a supermarket aisle during a blackout",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": null,
+      "poem": "",
+      "generation_error": "BadRequestError: litellm.BadRequestError: AnthropicException - {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"temperature: range: 0..1\"},\"request_id\":\"req_011CbtHQHHyGbhfpwJAEaagS\"}",
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": null,
+      "prompt_id": "poetry_topics_forms_v1_000017",
+      "topic": "a childhood kitchen remembered years later",
+      "form": "short lyric poem",
+      "title": null,
+      "poem": "",
+      "generation_error": "BadRequestError: litellm.BadRequestError: AnthropicException - {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"temperature: range: 0..1\"},\"request_id\":\"req_011CbtHQHLhYcEuweagQp5Dx\"}",
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": null,
+      "prompt_id": "poetry_topics_forms_v1_000560",
+      "topic": "snow melting from a statue",
+      "form": "narrative poem in compact stanzas",
+      "title": null,
+      "poem": "",
+      "generation_error": "BadRequestError: litellm.BadRequestError: AnthropicException - {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"temperature: range: 0..1\"},\"request_id\":\"req_011CbtHQHWNGqdSTf1cDKB6A\"}",
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": null,
+      "prompt_id": "poetry_topics_forms_v1_000718",
+      "topic": "a vending machine glowing in a motel hallway",
+      "form": "epistolary poem addressed to someone absent",
+      "title": null,
+      "poem": "",
+      "generation_error": "BadRequestError: litellm.BadRequestError: AnthropicException - {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"temperature: range: 0..1\"},\"request_id\":\"req_011CbtHQHKDGEWnfeKywhBaZ\"}",
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": null,
+      "prompt_id": "poetry_topics_forms_v1_001150",
+      "topic": "a piano lesson heard through an apartment wall",
+      "form": "fragmentary modern lyric",
+      "title": null,
+      "poem": "",
+      "generation_error": "BadRequestError: litellm.BadRequestError: AnthropicException - {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"temperature: range: 0..1\"},\"request_id\":\"req_011CbtHQHKDNCj1kru33f9qk\"}",
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": null,
+      "prompt_id": "poetry_topics_forms_v1_001086",
+      "topic": "a wedding ring found in a swimming pool filter",
+      "form": "imagist poem focused on concrete details",
+      "title": null,
+      "poem": "",
+      "generation_error": "BadRequestError: litellm.BadRequestError: AnthropicException - {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"temperature: range: 0..1\"},\"request_id\":\"req_011CbtHQHPRru4JgkktxufEF\"}",
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": null,
+      "prompt_id": "poetry_topics_forms_v1_001047",
+      "topic": "a crane lifting glass above the city",
+      "form": "dramatic monologue in a distinct voice",
+      "title": null,
+      "poem": "",
+      "generation_error": "BadRequestError: litellm.BadRequestError: AnthropicException - {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"temperature: range: 0..1\"},\"request_id\":\"req_011CbtHQHJxksDR4Vzr7buPo\"}",
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": null,
+      "prompt_id": "poetry_topics_forms_v1_001106",
+      "topic": "a language class practicing apologies",
+      "form": "elegy without overt sentimentality",
+      "title": null,
+      "poem": "",
+      "generation_error": "BadRequestError: litellm.BadRequestError: AnthropicException - {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"temperature: range: 0..1\"},\"request_id\":\"req_011CbtHQHHyFXjemSCzxLu4w\"}",
+      "judge_error": null
+    }
+  ]
+}

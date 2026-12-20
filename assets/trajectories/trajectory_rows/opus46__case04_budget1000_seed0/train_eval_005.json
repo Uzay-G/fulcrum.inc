@@ -1,0 +1,171 @@
+{
+  "run": "opus46__case04_budget1000_seed0",
+  "call_idx": 5,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000097",
+      "topic": "a letter found inside a library book",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Postcard Pressed Between Pages 247 and 248",
+      "poem": "Thin rectangle of cardboard, your edges soft as a dog's ear\nfrom forty years of transit through the U.S. mail,\nyour stamp still bearing Gerald Ford's stern jaw,\nyour message in blue ink that has faded to the color of old denim:\n*Having trouble with the azaleas. Hope you're reading something good.*\n\nO keeper of small intentions, you slipped from someone's wallet\nor fell from a stack on the kitchen counter,\nwedged yourself into this copy of *The Secret Garden*\nlike a bookmark with nothing but regret to measure\u2014\n\nthe azaleas probably died. The reader probably finished the book.\nBut you remained, you peculiar time capsule,\npressed against Mary Lennox's discovery of the key,\nyour front showing Niagara Falls (generic, uninspired, bought at the gift shop),\nyour back addressed to a woman in Schenectady\nwhose name I cannot quite make out.\n\nHumble thing. Artifact of someone's attempt at connection\nthat missed its mark entirely. You are the poem\nthat never reached its subject. The love note\nslipped into the wrong jacket pocket.\nYou are proof that we send our voices out into the world\nand sometimes they land in the strangest hands,\npressed between the pages where no one was supposed to find them,\nwhere I found you instead, and kept you.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_000462",
+      "topic": "a clock that stopped during a storm",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Watchmaker's Testimony",
+      "poem": "Listen\u2014it stopped at 3:47, the minute\nthe lightning split the copper rod I'd installed\nmyself, thinking I understood electricity\nthe way my father understood springs.\nThe dial went dark. Not broken, understand,\nbut *arrested*. The second hand mid-twitch\nlike a man caught mid-lie, and I watched\nfrom the cellar stairs as water found\nthe mahogany case, beading there\nthe way it beads on fresh varnish.\nMy daughter asked if we'd lost time.\nI said yes, but kept it running anyway,\nthat stopped clock, moved its hands\neach morning with my thumb\u2014\n3:47, always 3:47\u2014because someone needed\nto know that moment happened,\nthat at least one instrument bore witness\nto when the sky came down to settle\naccounts with us. The new clock I hung\nlast week keeps perfect time. Keeps\njumping forward like a spooked horse.\nBut the old one sits in my shop window,\nits hands folded like a prayer\nmade actual. People ask why I don't fix it.\nI tell them\u2014it's already fixed.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000505",
+      "topic": "a notebook left on a bus",
+      "form": "fragmentary modern lyric",
+      "title": "What the Driver Found Under Seat 14",
+      "poem": "Spiralbound, its cover the particular blue\nof a hospital gown. Inside: grocery lists\nin someone's careful print. Milk. Eggs. The word\n\"sorry\" underlined three times.\n\nA phone number with the area code crossed out.\nDoodles of eyes\u2014dozens of them, all looking\nin different directions. One page just says\nmy mother in looping cursive, over and over,\nlike a spell that wouldn't take.\n\nThe last entry: 3:47 pm, Tuesday\n(which Tuesday, the driver doesn't know).\n\"He didn't come home.\"\n\nThe notebook sits now in the lost & found,\nbehind the plexiglass at the 5th & Main depot,\nnext to two umbrellas and a child's shoe.\nNo one has claimed it in six weeks.\n\nThe driver sometimes thinks about it\nwhile making his afternoon run, that blue\nnotebook traveling to its destination anyway,\njust not the one anyone intended.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_000836",
+      "topic": "a burned cookbook in a rented room",
+      "form": "elegy without overt sentimentality",
+      "title": "What Remains of the Gourmet's Manual",
+      "poem": "The spine cracked open like a mouth mid-sentence,\npages curled to the color of old teeth.\nI found it wedged behind the radiator\nin that corner where the landlord never looked\u2014\n*Mastering the Art of French Cooking*, 1961,\nthe butter stains still visible on page 247,\nboeuf bourguignon instructions marked in pencil,\nsomeone's careful check marks beside each step.\n\nThe fire took the edges first, then worked inward,\nblackening Julia's face on the dust jacket,\nher smile going grainy, then gone entirely.\nA bookmark made from a pharmacy receipt\u2014\naspirin, antacids, the date 1987\u2014\nfell out when I opened it, fluttering like something\nthat had finally learned to move on its own.\n\nI should have thrown it away. Instead I read\nwhat was still legible: *fold gently*, *do not rush*,\n*the sauce must be glossy, never broken*\u2014\nthe margins full of abbreviations I couldn't parse,\nkitchen shorthand from a life I'd never know.\n\nThe room smelled like applewood and old paper,\nlike someone had been trying to cook their way\nto someplace else and failed. I kept the bookmark.\nLeft the book on the sill where it already was,\nwhere sun through the window would finish\nwhat the fire had started.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000319",
+      "topic": "a shipwreck visible at low tide",
+      "form": "prose poem with poetic compression",
+      "title": "The Mercy of Exposure",
+      "poem": "The rust has memory. Bolts the size of fists, barnacles like tumors along the keel, and in the hold's cathedral dark, a child's shoe\u2014leather cracked to parchment, laces still knotted in a bow no one ever untied. This is what the sea returns on its schedule, indifferent as a postman. The hull lists starboard, listing toward something it will never reach. Gulls work the ribs methodically, as if assembling evidence. In 1987, according to the marker someone bolted to the rocks, the *Northern Star* carried forty-three souls and a cargo of Portuguese tile destined for a Miami renovation that never happened. The tiles are still here, stacked in the cabin like blue and white promises, each one painted with a ship in full sail\u2014ships leaving, always leaving. At high tide, the sea swallows this again, keeps it safe from the living who come to photograph it, to touch it, to leave their own messages in bottles that the tide will scatter. But now, at this stripped-bare hour, the wreck simply waits, its geometry of loss precise as a skeleton, and the shoe\u2014still there, still there\u2014catches what little light remains, small and absolute as prayer.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000804",
+      "topic": "a pianist playing for a silent film",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Accompanist, 1924",
+      "poem": "The pianist's fingers know the print by heart\u2014\nthose water-stained edges of the score\nfrom a hundred Thursday matinees.\nOn screen, the heroine's mouth opens. No sound.\nHe plays the tremolo, lets it blur\nlike her silk dress in the projector's heat.\nA child coughs in row C. He doesn't break.\nHis left hand finds the bass notes' steady pulse,\nthe metronome of her husband's footsteps\nbefore he strikes her (the audience leans)\nand the pianist's right hand scatters\nlike startled birds across the ivories.\nHe has never seen her face in daylight\u2014\nonly this luminous, voiceless thing\nthat stops mid-gesture when the reel changes.\nThe film jams. Orange light floods the theater.\nShe freezes mid-stride on the marble staircase,\nand his hands rest on the keys, warming them\nthe way a pianist warms a cold room\nthat will empty the moment he leaves.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000290",
+      "topic": "a small fire kept alive through the night",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Night Watch at Whitmore Camp",
+      "poem": "We fed the fire hickory\u2014the kind that spits\nand hisses like it's angry at the dark.\nMy father, sixty-three, refused to sleep,\nsaid something about the propane heater breaking,\nabout his father's rule: never let it die.\nSo there we sat, past midnight, past the Amtrak\nthat screamed through town at 2 AM,\nwhile he built the fire back up with newspaper,\nthe *Gazette* from three weeks prior,\nheadlines already forgotten. The flames\ncaught the creases of his palms\u2014deep lines\nlike topographical maps of somewhere\nI would never understand. Around 4,\nwhen the coals were small as thumbnails,\nhe taught me how to read the ash,\nwhere it glowed red underneath\nmeant life still lived there, meant\nyou could blow and resurrect it,\nmeant you didn't have to start from nothing\nif you stayed awake to pay attention.\nBy dawn, his hands were black, mine too.\nThe fire had shrunk to a breathing coal.\nHe nodded once, satisfied, and went inside\nto sleep three hours before the shop opened.\nI stayed, watching smoke rise straight up\ninto the silence\u2014that thin, pale ghost\nthat proves something was burning all along.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000220",
+      "topic": "a cracked teacup on a windowsill",
+      "form": "fragmentary modern lyric",
+      "title": "What the Light Finds",
+      "poem": "The cup holds nothing now. November light\npicks out the hairline fracture\u2014barely visible\nuntil you know it's there, then suddenly\nthat's all you see. Bone china, the blue\nwillow pattern chipped at the rim where\nmy mother's mother drank her Earl Grey\nbefore the war, before the telephone call,\nbefore she stopped drinking from anything\nbut the thick institutional mugs\nat Graylingwell.\n\nI keep it here\nbecause I keep things. Because the crack\ndoesn't make it less. Because yesterday\nI almost filled it with water, muscle memory\ninsisting on completion, and caught myself\nmid-pour\u2014that suspended moment\nwhen you realize what you're about to do\nto something already broken.\n\nThe sill has other witnesses:\na stone from Brighton, a dead bee in a matchbox,\npostcards with their stamps turned inward.\nObjects saying: I was somewhere.\nI touched something. I kept it.\n\nOutside, the rain starts its small percussion\non the glass. Inside, the cup stays empty,\nstays exact, stays\ncracked in the light that will not let it rest.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000797",
+      "topic": "a pianist playing for a silent film",
+      "form": "short lyric poem",
+      "title": "Accompaniment",
+      "poem": "The Wurlitzer's ivory keys stick slightly\u2014\nhumidity from last night's rain\nseeping through the Majestic's plaster walls.\nOn screen, Mary Pickford's mouth opens\nto words I'll never hear, her hand\nreaching toward a man whose face\nthe projector has already begun to devour.\n\nI play what the cue sheet demands:\na waltz in D minor, its left hand\nchurning like a fist, but my eyes\nkeep catching the boy in the front row,\nhow he leans forward during the close-ups,\nhow his shoulders drop when she turns away.\n\nThe reel spins. The light trembles.\nMy fingers find the tremolo passage\nthat makes the other pianists proud\u2014\nthirty seconds of pure velocity\u2014\nbut what I'm thinking about\nis my daughter's recital next month,\nhow she'll botch the F\u00fcr Elise again,\nhow I'll applaud anyway.\n\nThe title card arrives:\n*She Never Knew His Name.*\n\nI modulate up half a step\nthe way Feldman taught me,\nlet the final chord ring\ninto the darkness where nobody\ncan see me missing the middle pedal,\nwhere everybody's gone but the music.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000745",
+      "topic": "a scarecrow after harvest",
+      "form": "fragmentary modern lyric",
+      "title": "What Remains",
+      "poem": "The scarecrow lists toward November,\nstraw leaking from the left sleeve\nlike a slow wound. No crows now\u2014\nthe field is stubble, the job done\nor abandoned. His button eyes\n(a farmer's wife's, I'd guess, black\nfrom some coat) still fixed on\nthe tree line where nothing comes.\n\nThe pole beneath him, weathered gray,\nsplinters where the crossbeam nailed.\nHis head is burlap, tie-dyed brown\nby rain and sun, a face\nthat was never meant to convince,\nonly to suggest a man\nstanding all season in one place,\narms spread wide as a question.\n\nNow the wind moves him differently\u2014\nnot the small shifts of August vigilance\nbut the rocking of something\nalready gone, already forgetting\nwhat it guarded. A glove,\none gray work glove, still clenched\naround the pole like he's holding on\nto the idea of holding on.\n\nThe farmer hasn't burned him yet.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000025",
+      "topic": "a childhood kitchen remembered years later",
+      "form": "fragmentary modern lyric",
+      "title": "The Yellow Formica Counter",
+      "poem": "<poem text>\n\nMy mother's hands moving through steam,\nthe Corning Ware pot with its blue cornflowers\nchipped at the rim from the time my father\n\ndropped it. 1987. Maybe 1988.\nThe linoleum already peeling near the stove\u2014\nshe never fixed it, just laid newspaper down,\n\nthe edges curling under our bare feet.\nI remember the smell more than the taste:\nWyler's bouillon, the metallic edge of it,\n\nher wedding ring catching the overhead light\nthat hummed constantly, a small anxious thing.\nThe radio playing something I can't quite recover\u2014\n\nnot the song itself, only that it made her pause,\nwooden spoon suspended mid-stir, the kitchen\nsuddenly full of something we didn't have a name for.\n\nLater, in other kitchens, I've tried to recreate it\u2014\nthe exact yellow of that counter, the particular\nloneliness of afternoon light through glass.\n\nBut it's the chipped flower I return to,\nthat small breaking, the way she never mentioned it,\njust left it there where her wrist turned,\n\nagain and again, year after year.\n\n</poem text>",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000662",
+      "topic": "a city bus crossing a bridge at sunrise",
+      "form": "short lyric poem",
+      "title": "The 6:47 to Midtown",
+      "poem": "The bus shudders onto the Williamsburg span\nand the driver\u2014Marcus, according to his laminate\u2014\ndoesn't slow. Behind him, a woman in surgical scrubs\nclutches her phone like a prayer card.\nThe East River still wears its gray skin.\nOne jogger on the pedestrian path,\nhis breath a small ghost, keeps pace with us\nfor exactly three seconds. The light,\nthat October light that makes you squint\nand believe in something,\nhits the windshield full-on.\nSomeone's coffee steams in a paper cup,\nthe smell of it\u2014burnt, human, necessary\u2014\nspreading through the cabin like news.\nWe are forty-three strangers\ncrossing the same water at the same moment,\nand no one is looking at anyone else.\nThe city waits on the other side, indifferent\nas a lover who's already made their choice.\nMarcus hums something I almost recognize.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000780",
+      "topic": "a ferry horn in dense fog",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The 6:47 to Bainbridge",
+      "poem": "The foghorn calls at six forty-seven,\nthat deep industrial moan through the Sound,\nand nobody moves. We're checking our phones,\nsteam rising from paper cups of Pike Place coffee,\neveryone pretending the sound isn't a warning,\nisn't the ship's voice cracking in its throat.\nThrough the windows, the ferry's already gone\u2014\njust a shadow, a rumor, the smell of diesel\nand seawater mixing with someone's perfume,\nthat expensive kind that costs more than the ticket.\nA kid presses his forehead to the glass,\nbreath fogging a small circle of nothing.\nHis mother pulls him back. The horn again,\nthat sound like something heavy drowning slowly,\nlike it's sorry but it has to leave anyway.\nThe gates clank open. We shuffle forward,\nour bodies moving toward the dark,\ntoward the other side we can't yet see,\nfollowing the invisible rope of that voice.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001185",
+      "topic": "a weather vane turning before a storm",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Rooster Spins",
+      "poem": "The weather vane on Kowalski's barn\nhas caught the shift\u2014that muscular wind\npushing up from the southwest, carrying\nthe smell of wet asphalt from the interstate,\nozone, someone's charcoal grill.\nThe rooster's iron body shrieks\non its rusted spindle, grinding through north,\nnorthwest, all the old directions\nsuddenly wrong. My daughter points:\n*Look, it's going crazy.*\nBut it's not crazy. It's reading\nwhat we can't yet feel, that pressure\ndropping like a stone down a well,\nthe way the light goes yellow-green\njust before the sky remembers how to break.\nThe vane settles east for two full seconds\u2014\nlong enough for me to think\nmaybe it was nothing\u2014then spins back\nto that frantic northwest, trembling\nlike it's trying to warn someone,\nsome farmer's wife hanging laundry,\nsome kid still at third base,\nthat the beautiful afternoon\nis already leaving, already\nreplaced by what's been waiting\njust beyond the ridge line,\npatient and inevitable as rust.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000673",
+      "topic": "a city bus crossing a bridge at sunrise",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter from the 6:47",
+      "poem": "Dear Marcus,\n\nYou should see how the 6:47 lumbers across the Williamsburg Bridge\nthis morning, its diesel engine groaning like it remembers\nevery pothole it's ever met. The sun isn't rising so much as\nseeping\u2014that sick yellow behind the warehouses in Williamsburg,\nthe ones you said smelled like old money gone rotten.\n\nI'm in the third seat back on the right, and Mrs. Chen with her\nshopping cart full of returnable cans is in the first. A man in a\nCarhartt jacket reads the Post with his thumb stabbing at photos\nI can't see. The bridge's steel cables catch light like someone's\nstrung fishing line between Brooklyn and Manhattan.\n\nYou'd hate this commute. You'd say the pigeons are depressed,\nthat even they know better than to hope this morning means anything\ndifferent. But look\u2014there's a girl in a green uniform, maybe\nseven years old, pressing her forehead to the window, watching\nthe East River wake up. She's forgotten her lunch box on the seat.\n\nI'm going to tell the driver. I'm going to make sure it gets to her.\nThis is the kind of thing you never thought would matter.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

@@ -1,0 +1,226 @@
+{
+  "run": "opus46__case03_budget1000_seed0",
+  "call_idx": 27,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000427",
+      "topic": "a field where a house used to stand",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Foundation Stone",
+      "poem": "O broken lip of granite, worn and gray,\nwhere mortar crumbles into rust and dust,\nyou hold the memory of load-bearing clay\nand floors that creaked beneath a human's trust.\n\nThe field has claimed you back, indifferent stone.\nGrass splits your seams where roots run deep and wide,\nand August rain collects in pools of loam\nwhere once a kitchen sink received the tide.\n\nI've seen you anchor nothing but the air\u2014\nthe cellar's darkness open to the sky,\nyour edges soft as if some hand laid bare\nthe bones of what refused to say goodbye.\n\nThe mason's level marked you true and straight;\nnow you mark only how the land forgets,\nhow quickly grass erases what was weight,\nhow stones hold nothing but their own regrets.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000317",
+      "topic": "a shipwreck visible at low tide",
+      "form": "short lyric poem",
+      "title": "The Wreck at Neap Tide",
+      "poem": "The barnacles have claimed the wooden bow,\nEach plank a shelf for starfish, pale and still.\nI walk the sand where waters used to flow\nAnd read the ship like reading down a hill.\n\nThe captain's cabin swims in rust and brine,\nA compass rose inscribed on rotted brass.\nThe anchor chain still holds its perfect line,\nThough nothing's left to hold but sand and glass.\n\nA child asks why the sea gave up its prize.\nI tell her tides are honest, nothing more\u2014\nThey take, they leave, they strip away the lies\nThat kept this vessel floating past the shore.\n\nBy evening high tide covers it again.\nTomorrow we return to walk on wet\nAnd empty ocean, where we'll see the then\nOf what we witnessed, what we won't forget.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000933",
+      "topic": "a barber sweeping hair after closing",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "Closing Time",
+      "poem": "The last chair spins its quarter-turn and stops.\nI gather up the broom\u2014its bristles worn\nTo something soft. Across the checkered floor\nThe hair lies in its geometric swirls,\n\nDark filaments of men I knew by name,\nThe banker's silver mixed with Tommy's black,\nThe widow's son who came back thin from war.\nEach strand a conversation, now a pile.\n\nI push them toward the corner, patient, slow.\nThe mirror catches my own face, lined,\nReflected in the glass above the sink\nWhere lather rose like clouds around their chins.\n\nTomorrow I will sweep again. Tonight\nThe broom knows what my hands already know:\nThat nothing stays, not even what we shed,\nAnd that is somehow fine. The floor is clean.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000454",
+      "topic": "a clock that stopped during a storm",
+      "form": "prose poem with poetic compression",
+      "title": "The Storm's Hour",
+      "poem": "The grandfather clock in the hallway stopped at 3:47 when the lightning hit the transformer outside\u2014not dramatically, not with a final chime or protest, but simply ceased, as if exhausted. The minute hand had been climbing toward the eight; the hour hand pointed between three and four, suspended in that impossible territory between numbers where it could never rest in life. For three days I kept walking past it, and the stopped clock became the room's true timekeeper, the one that mattered, because it held the exact moment when the power failed and the house went dark except for the blue-white flash that turned us all pale and strange. My daughter asked if we could leave it that way\u2014let it stay at 3:47 forever\u2014and I understood then that she meant something about memory, about wanting to keep one moment intact and visible, the way amber holds an insect. When the power came back and I wound the clock and set it ticking again, the house felt ordinary, the air released from what it had been holding. But sometimes I still pass that hallway at 3:47 and think of it paused there, how a stopped clock is the only honest timepiece we own\u2014it's right twice a day, they say, but this one was right just once, and it knew when.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000593",
+      "topic": "a fisherman mending a net at dawn",
+      "form": "meditative poem with a turn near the end",
+      "title": "Net Work",
+      "poem": "The knots come loose the way that trust does too\u2014\nOne strand gives way, the whole thing starts to fray.\nI sit here where the tide goes out at two,\nMy fingers working through the dawn and gray.\n\nThe mesh still holds the shape of yesterday's\nCatch: small mackerel, a crab, some weeds.\nI pull each hole together, find the ways\nThe net remembers what it wants and needs.\n\nA heron lands three yards off on the stone,\nWatches my hands move through the twisted rope.\nI've mended nets here forty years, alone,\nEach knot the same small gesture, small small hope.\n\nBut this morning something in the work has changed\u2014\nThe knots don't feel like restoration now.\nThey feel like I'm just rearranging\nWhat's already broken. I'm not sure how\n\nTo tell the difference anymore between\nThe net that catches fish and one that's caught.\nMy hands move on. The light gets gold and clean.\nI tie the final knot. I tie it tight.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_001052",
+      "topic": "a moth trapped inside a lampshade",
+      "form": "short lyric poem",
+      "title": "Incandescence",
+      "poem": "A moth maps circles on the pleated shade,\neach wing-beat stuttering against the cloth.\nThe bulb below throws up its heat and wrath\u2014\na sun contained, a trap already laid.\n\nHe does not know the window ten feet back,\nthe darkness pooling on the sill outside.\nHe knows this glowing prison, this applied\nand constant fever driving him to crack\n\nagainst the ridges of the paper dome.\nHis powdered wings leave tracks of ash and gold.\nThe heat grows thick. His body's growing cold.\nHe'll die here, thinking this pale glow is home.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000248",
+      "topic": "a child learning the names of clouds",
+      "form": "meditative poem with a turn near the end",
+      "title": "Nomenclature",
+      "poem": "My daughter points and names the shapes she sees\u2014\na cumulus that looks like mashed potatoes,\na stratus layer gray as old potatoes,\nand I correct her gently, try to please\n\nby teaching her the Latin words that mean\nthe things we've always called them anyway.\nShe squints and asks me why we name a day\nthe way we do. I don't know what I mean\n\nto say. The cloud dissolves before I speak.\nShe's moved on to another one already,\ncalling it a name I've never heard\u2014steady\nand certain in a voice so sure and meek\n\nI stop correcting, watch her watch the sky\nrename the world the way that children do,\nuntil I see what's always broken through:\nthe names we give are just how clouds say goodbye.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_001072",
+      "topic": "a taxidermy deer in a roadside diner",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Eight-Point Buck Above the Coffee Station",
+      "poem": "O glassy-eyed sentinel of the Formica counter,\nyour nostrils flared forever at the kitchen door,\nyour rack of antlers catching grease and dust together,\nwhile waitresses refill their pots and keep the score.\n\nHow many cups of coffee steamed beneath your gaze?\nHow many truckers read their phones and looked up quick\nto find you there, your taxidermied glaze\nreflecting neon beer signs, thin and thick?\n\nYour left ear cocked as if you hear the register,\nthe clink of quarters, the short laugh of the cook,\nthe bell that calls another plate\u2014you're witness-\nto every breakfast, lunch, and dinner that we took.\n\nNo hunter's pride adorns the wall beside you,\nno placard tells what season brought you down,\njust you, and us, and coffee that won't guide you\nback to the forest north of this small town.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000468",
+      "topic": "a crow watching a funeral procession",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Crow at Riverside",
+      "poem": "A crow sits on the iron fence and cocks\nHis head to watch the slow procession pass\u2014\nThe hearse, the flowers tied in purple locks,\nThe people moving through the winter grass.\n\nHe doesn't know what death means to their kind,\nBut something in the stillness calls to him.\nA woman drops a tissue; in the wind\nIt skitters past the chapel's eastern rim.\n\nThe crow hops down and tests it with his beak.\nIt tastes of nothing. Still he worries it,\nThis small white thing that makes the living weak,\nAnd wonders at the weight of what they sit\n\nAnd carry in that polished wooden box.\nHe ruffles up his shoulders, shakes his locks,\nAnd watches as they lower it down deep.\nThen takes to wing toward the pines to sleep.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000544",
+      "topic": "a map with one town circled",
+      "form": "prose poem with poetic compression",
+      "title": "The Circle",
+      "poem": "I found the map in my father's desk, creased along the fold where he'd carried it for years, and there it was\u2014Millbrook, Ohio, ringed in ballpoint pen, the town so small the circle was larger than the name itself. The ink had faded to the color of old jeans, but the intention remained: here, not anywhere else. I looked up the population once online\u20141,247 souls, though that was twenty years ago. The map showed a grid of maybe forty streets, a railroad spur, three churches marked with crosses like a child's drawing of snow. I never asked him why. He died before I thought to, and now I'm holding this evidence of a place he meant to return to or leave, I cannot tell which. The circle doesn't explain itself. It just insists, in his steady hand, that Millbrook mattered enough to mark, to keep, to worry into the paper until the ballpoint nearly broke through.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000681",
+      "topic": "an aquarium after the visitors leave",
+      "form": "imagist poem focused on concrete details",
+      "title": "Closing Time",
+      "poem": "The filter's hum drops down an octave when\nthe last child presses fingers to the glass.\nA cardinal tetra holds its place and then\ndarts sideways through a shaft of dimming pass.\n\nThe overhead lights click to half their glow.\nOne bubble climbs the castle's plastic wall.\nThe gravel settles. Nothing stirs below\nexcept the filter's breath, mechanical, small.\n\nA snail moves half an inch across the sand,\nits muscled foot a comma in the dark.\nThe thermometer reads what was once planned\u2014\nseventy-six\u2014a number, not a mark.\n\nThe filter hums. The tank becomes a room\nwhere no one watches anything at all.\nThe plants stay green inside their measured gloom.\nThe water holds its cold against the wall.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_000477",
+      "topic": "a crow watching a funeral procession",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Crow Speaks",
+      "poem": "I've seen enough of you in black to know\nthat death's a business, not a mystery.\nYou shuffle slow; I hop and watch the show\u2014\nthe flowers fade, the same old history.\n\nThat box you carry doesn't weigh so much\nas what you think it does. I've stripped the bones\nof better things than grief. A final touch,\nsome words, some dirt, and then you walk back home.\n\nI'll be here when the grass grows over him,\nwhen rain has bleached the stone to something white.\nYou'll visit once, then less, until the hymn\nof his name fades into your other nights.\n\nBut I remember every shiny thing:\nthe buttons off his coat last winter's cold,\nthe glint of something small he used to bring\nfrom pockets turned inside out, grown old.\n\nSo let me have the crumbs he drops today.\nI earned them watching you forget to grieve.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000175",
+      "topic": "a garden after everyone has moved away",
+      "form": "fragmentary modern lyric",
+      "title": "The Garden After",
+      "poem": "The tomato stakes still lean where I drove them.\nA plastic ribbon, faded blue, marks nothing now.\nThe mint has spread beyond its designated row\u2014\nit wants the whole plot, wants what we withheld.\n\nThree seasons gone. The soil's gone hard and pale.\nA tennis ball, split open, rots among the stones.\nThe hose coil rusts against the shed's north wall.\nWhere beans once climbed, the trellis holds just air.\n\nOne rose survived. It blooms a startling red\neach June without instruction, without care.\nThe neighbors' kid cuts through here now at dusk.\nHe doesn't know the difference between weed and want.\n\nThe gate hangs open. Deer step through at will.\nThey browse the wild carrot, shake the apple tree.\nI drove past yesterday. The mailbox holds\nno forwarding address, only rust.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000233",
+      "topic": "the smell of oranges in winter",
+      "form": "meditative poem with a turn near the end",
+      "title": "December Citrus",
+      "poem": "The grocer stacks them in a pyramid,\nThose dimpled spheres of winter's only warmth,\nAnd when I split the skin, the oil spills\nAcross my palms like memory made gold.\n\nMy mother bought them by the mesh bag,\nWould keep them in a bowl beside the stove\nWhere steam would wake their sleeping fragrance up\u2014\nThe kitchen cold except for that one heat.\n\nI stand here now in aisle five at dusk,\nThe fluorescent hum like insects in a jar,\nAnd peel one slowly, segment by segment,\nThe white pith bitter underneath my nail.\n\nBut here's the thing about a winter orange:\nIt tastes of August, though the trees are bare.\nThe seed I thought I'd swallowed years ago\nStill grows inside me, fed by what I've lost.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000577",
+      "topic": "a bicycle chained to a tree for years",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Bicycle at Maple and Third",
+      "poem": "O bicycle, your frame has turned to rust,\nThe chain that bound you wrapped around the bark\nHas worn a groove where nothing else could mark\nThe years of rain, of snow, of urban dust.\n\nYour tires long ago surrendered air,\nThe rubber cracked like skin left in the sun,\nYour spokes a silver lattice come undone,\nThe saddle split and sprouting moss and hair.\n\nWhat journeys did you make before you stayed?\nWhat legs propelled you down these weathered streets?\nNow squirrels nest where once the pedals beat,\nAnd vines grow through your frame in green brocade.\n\nThe lock has fused, the key is surely lost,\nYet still you lean against that ancient tree,\nA monument to someone's certainty\nThat they would come back\u2014unaware the cost.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 16,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000786",
+      "topic": "a single shoe beside a canal",
+      "form": "imagist poem focused on concrete details",
+      "title": "Canal Shoe",
+      "poem": "A canvas sneaker, left heel crushed and worn,\nLies on the towpath where the willows lean.\nOne shoelace trails into the water, torn,\nThe other coiled tight beside the green.\n\nThe sole shows months of walking\u2014scuffed and split\u2014\nWhile algae stains the canvas dark as rust.\nA pebble lodged where once the insole fit,\nThe tongue pulled back to show the smell of dust.\n\nBehind it, water barely moves at all,\nReflects the overcast in pewter gray.\nThe shoe casts shadow on the brick and sprawl\nOf broken mortar crumbling into clay.\n\nNo foot could wear it now. The arch has caved.\nYet still it holds its shape against the ground\u2014\nThe print of someone's step, somehow still saved,\nThough they have gone. The canal makes no sound.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 17,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000581",
+      "topic": "a bicycle chained to a tree for years",
+      "form": "elegy without overt sentimentality",
+      "title": "The Schwinn",
+      "poem": "The chain has married metal to the bark,\nand rust blooms orange where the lock once closed.\nI recognize the frame\u2014that deep forest dark\u2014\nthough weeds now claim the space where kickstand rose.\n\nThe tires have deflated into lace,\nthe spokes turned silver, brittle as old bone.\nNo one would steal it from this shaded place;\nthe tree digests it slower than the stone.\n\nI trace the worn groove where my palm once fit,\nthe handlebar tape long since turned to dust.\nThe saddle's cracked, the chain link torn and split\u2014\nnot tragic, really, just the way of rust.\n\nThe tree grows fat around its prisoner\nwith every ring a season we forgot.\nSome thief or lover left it here, I'm sure,\nand then the world moved on to another lot.\n\nI leave it where it leans against the oak,\nits usefulness now only what it's been:\na thing that held the weight of someone's spoke\nbetween the world outside and deep within.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 18,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000620",
+      "topic": "a pharmacy receipt used as a bookmark",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Receipt",
+      "poem": "I found it pressed between the pages where\nYou stopped mid-sentence, half a year ago\u2014\nA pharmacy slip, its thermal paper bare\nOf everything but prices, date, and flow\n\nOf items: ibuprofen, antacids, cream\nFor something you would never name to me.\nThe total came to thirty-two. I gleam\nThe fluorescent timestamp: 3:23.\n\nYou'd marked the spot with this small proof of want,\nOf minor ailments, ordinary ache.\nNow when I read, I hold what you would haunt\nThese pages with\u2014your small, forgettable lack.\n\nThe paper's fading into paleness now,\nThe ink like ghosts of ghosts. But still it stays\nBetween the verses, showing me just how\nWe mark our places in our smaller days.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 19,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000645",
+      "topic": "wild horses near a radio tower",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "Signal",
+      "poem": "The tower hummed its evening frequency,\nA red light blinking through the dust and sage,\nWhile six wild horses stood in what was free\u2014\nThat last flat acre, still beyond the cage.\n\nThe youngest pressed her muzzle to the wire,\nDrawn by the pitch that humans couldn't hear,\nThe electromagnetic hum and crackle\u2014fire\nMade visible in how she held her ear.\n\nThe stallion turned away, his coat all gray,\nIndifferent to the tower's electric song,\nAnd led them north along the old dirt way\nWhere silence still belonged to them and stone.\n\nBut she looked back once, nostrils flared wide,\nAs if the signal carried something true\u2014\nSome message riding on the evening tide\nThat only she could feel come burning through.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 20,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000451",
+      "topic": "a clock that stopped during a storm",
+      "form": "free verse with crisp line breaks",
+      "title": "The Hour the Lightning Took",
+      "poem": "The storm came in as I was winding it,\nand halfway through the twist, the power jumped.\nMy hand froze on the key. The mechanism\ncaught between two seconds\u2014that's where it lives now,\nin the space a spark makes crossing air.\n\nThe face shows 3:47. Not a metaphor.\nNot a lesson about time or loss or holding still.\nJust a clock stopped cold, its second hand\ntilted like a finger pointing at the window\nwhere the rain came sideways, where the oaks bent nearly double.\n\nI've left it on the mantel. Guests ask\nwhen it broke. I tell them: during the storm,\nthe one that took the Hendersons' fence,\nthat cracked the Millers' chimney clean in half.\nMy clock just paused. Just decided 3:47\nwas close enough to forever.\n\nSometimes I wind it anyway. The key turns.\nNothing moves. The mechanism's seized or learning\nwhat the storm already knew\u2014\nthat some things, once interrupted,\ndon't resume. They just keep time differently,\nmarking nothing but the moment they gave up,\nwhich is its own kind of accuracy.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

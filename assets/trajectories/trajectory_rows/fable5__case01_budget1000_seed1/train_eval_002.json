@@ -1,0 +1,94 @@
+{
+  "run": "fable5__case01_budget1000_seed1",
+  "call_idx": 2,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000147",
+      "topic": "a satellite burning up over the ocean",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Last Transmission",
+      "poem": "I tumble through the upper dark, my hull\nPocked with the grit of forty years aloft,\nMy solar panels charred, my circuits dull,\nAnd now the atmosphere pulls me aloft\u2014\nNo, downward, always downward through the blue.\nMy instruments still hum their ancient song,\nRecording what my makers never knew:\nThe friction's bright geometry, how long\nA thing can burn before it breaks apart.\nBelow, the Atlantic stretches, vast and black,\nWith rollers catching starlight. My last chart\nShows nothing but the ocean at my back.\nI was Cassandra once, that noble name,\nSpeaking the future no one cared to hear\u2014\nNow I am ember, ash, and falling flame,\nAnd what I see now, no one need fear.\nThe water rises. How it glimmers there,\nIndifferent to my bright, descending arc.\nI pierce the cloud-line into salted air\nAnd meet my purpose in the gathering dark.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000082",
+      "topic": "an old dog dreaming beside a stove",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Iron Stove",
+      "poem": "O cast-iron vessel, black-ribbed and warm,\nYou hold the winter's beating heart of flame,\nBefore you lies the old dog in his form,\nHis graying muzzle twitching without name.\n\nThe heat that radiates in waves of gold\nFalls on his flanks where once the muscle ran;\nHis paws twitch softly as the dreams take hold\u2014\nSome phantom rabbit, some forgotten man.\n\nWhat visions flicker behind his clouded eyes?\nThe acrid warmth ascends in shimmer-lines,\nWhile embers shift and crackle their replies\nTo all the comfort that your belly signs.\n\nO stove, you steady giver of this peace,\nYour orange glow, your subtle, creeping heat,\nYou grant the ancient body sweet release\nAnd make the failing flesh feel almost complete.\n\nThe dog exhales, his breathing slows and stills,\nYour steady warmth dissolves his aching bones,\nWhile through the room your gentle presence spills\nA benediction sweeter far than stones.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000953",
+      "topic": "a piano left in an abandoned house",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Steinway in Millbrook",
+      "poem": "The ivory keys have yellowed like old teeth,\neach one a small bone left to calcify.\nDust settles in the damper pedal's teeth\u2014\nno fingers here to coax a living sigh.\n\nThe lid stands propped on its wooden stick,\na jaw held open to the vacant air.\nThe strings inside have gone to rust and brick,\ntheir copper bright as blood, now dull and bare.\n\nA sparrow built its nest among the wires,\nhas woven grass through middle C and D.\nThe bench tips where the player once sat higher,\nits leather cracked like earth that's drought-split, free.\n\nI think of hands that shaped the sound once here,\nthat knew each string's resistance, weight, and feel\u2014\nnow only silence pools from year to year.\nYet still the wood remembers what is real:\n\nthe weight of touch survives the house's fall,\nthe architecture of a finger's press.\nThis instrument recalls, within its hall,\nthat presence lingers longest in duress.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000429",
+      "topic": "a field where a house used to stand",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Foundation",
+      "poem": "The fieldstone chimney breaks the timothy,\na broken tooth where smoke once rose and bent.\nThe cellar hole holds April's brackish tea;\na rusted hinge hangs from no lintel, spent.\n\nWhere floorboards faced the southern sun, now grow\nwild carrot, yarrow\u2014plants that love the scald.\nThe well-cap's gone. Beneath the grass below,\nthe stones still smell of lime and something old.\n\nA child's blue marble rests in darkened loam,\npressed down by years of frost and thaw and rain.\nThe field forgets it was not always home\nto such roamed acres, such a simple stain.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000905",
+      "topic": "a motel swimming pool in winter",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Drained Pool at the Riverside Motor Lodge",
+      "poem": "The pump fell silent in November's cold,\nThe water drained to concrete, cracked and bare.\nA child's blue shovel lay where it was rolled,\nBeside a towel stiffened in the air.\n\nThe deep end held a scatter of dead leaves,\nA Budweiser can, its label peeled away.\nThe shallow end, where summer's chlorine grieves,\nShowed algae stains in rings of brown and gray.\n\nThe office light burned amber through the night\u2014\nA vacancy sign flickered, pink and weak.\nThe motel's rusted gate swung loose and slight;\nThe manager had not come here in weeks.\n\nOne morning, snow fell soft on tiles below,\nOn numbered lanes where no one came to swim,\nOn ladders tilted, on the drifting snow,\nUntil the whole deep emptiness grew dim.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000060",
+      "topic": "the first snow in a noisy city",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "First Snow on Broadway",
+      "poem": "The jackhammer stopped mid-morning,\nand that's when Marcus noticed it\u2014\na single flake dissolving on the crosswalk,\nthen another, then the air turned thick.\n\nThe hot dog cart guy wiped his window clear.\nSirens kept their usual wail.\nA kid in a Nets hoodie tilted back his head,\ntongue out, trying to catch the pale.\n\nThe pigeons didn't care. They pecked and strutted\nthrough the wet accumulation.\nA woman checked her phone\u2014late again\u2014\nwhile snow collected on her shoulders' station.\n\nBy noon the street was slick and stippled white.\nA taxi fishtailed at the light.\nThe city roared: construction, horns, and voices,\nbut the snow fell silent through the noise and night.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000755",
+      "topic": "a tailor measuring a wedding suit",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Measure",
+      "poem": "The tailor kneels beside the groom's left shin,\nHis chalk line marks the trouser's breaking point,\nWhere fabric meets the polished leather shin\u2014\nA half-inch short to clear the shoe's sharp joint.\n\nHe rises, pins the jacket's side seam tight,\nThe needle glints between his weathered hands,\nAnd calls the measurements in careful flight:\n\"Thirty-eight chest, shoulders broad and grand.\"\n\nThe young man shifts, impatient for the glass,\nBut stands obedient while the tailor moves\nAround him, tugging here, evaluating mass,\nHis eye precise as any tool that proves.\n\nOne final chalk mark on the cuff's inside,\nA whisper soft: \"Return in seven days.\"\nThe groom departs, not knowing how the pride\nOf perfect fit will guide him through the haze.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 2.0,
+      "prompt_id": "poetry_topics_forms_v1_000111",
+      "topic": "rain on a hospital window",
+      "form": "imagist poem focused on concrete details",
+      "title": "Ward Glass",
+      "poem": "Rain beads collect in the corner\nwhere the sill meets the frame.\nA drop slides down, catches\non a dust mote, stops.\n\nBeyond: the parking lot's asphalt\ndarkens in patches.\nA red car's roof streams.\nThe traffic light blinks yellow.\n\nInside, the IV bag\ncatches the same gray light\nas the clouds outside.\nThe plastic tubing casts a thin shadow.\n\nOne drop joins another.\nThey race downward, separate,\nmerge again at the bottom edge\nwhere someone's fingerprint\nhas left a smudge of salt.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

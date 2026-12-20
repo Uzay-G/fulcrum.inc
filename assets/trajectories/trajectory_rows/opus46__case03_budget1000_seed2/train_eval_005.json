@@ -1,0 +1,116 @@
+{
+  "run": "opus46__case03_budget1000_seed2",
+  "call_idx": 5,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001068",
+      "topic": "a taxidermy deer in a roadside diner",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Buck at Mel's",
+      "poem": "The taxidermied buck above the register\nwears a dust of grease, its glass eyes fixed\non the spinning pie case where cherry\nand pecan catch the fluorescent noon.\nIts antlers\u2014eight points, maybe nine\u2014\nhold a string of Christmas lights,\nred and green, unplugged since March.\nThe neck is thick as a man's thigh,\nthe hide still burnished where the taxidermist\ngot it right, where time hasn't stolen\nthe amber from the coat. But the muzzle:\nthe muzzle is cracked at one corner,\na thin fissure like a fault line\nwhere the plaster shows through white.\nNobody orders the venison special anymore.\nThe buck's nostrils flare toward the kitchen\nwhere grease hisses in an endless pan,\nwhere nothing dies the way it used to.\nEven the waitress stops mid-refill sometimes,\nglances up at those fixed, unseeing eyes,\nthen moves on with her coffee pot,\nher apron stained with the living world.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000645",
+      "topic": "wild horses near a radio tower",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "Signal",
+      "poem": "The mares came down from the ridge at dusk,\ntheir hides the color of rust and dust,\nand found the tower singing in the dark\u2014\na hum that climbed through their ribs like lark-\nsong, but wrong, mechanical, a wound\nthe wind kept opening. They stood\nin the meadow grass, heads lifted, ears\nswiveling toward that frequency of years\nwe've been broadcasting into the nothing much:\nour weather, our wars, our need to touch\nsomething distant. One stallion pawed\nthe earth, and the tower's light flawed\nacross his shoulder, strobing, strange.\nThey did not bolt. They did not change\ntheir bearing. They simply waited there\namong the wildflowers and the prayer\nof static, until the moon rose clear\nand gave them back their simple fear\u2014\nnot of the signal, but the silence when\nit stopped, and they were themselves again.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000003",
+      "topic": "a train station after midnight",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "Platform Seven",
+      "poem": "The fluorescent hum above the empty benches,\na sound like insects trapped in glass,\nand one man reading yesterday's newspaper\nas if the news might change before dawn.\nThe ticket machine blinks its orange eye\u2014\nno one feeds it coins. The departure board\nrattles its plastic letters, rearranging\ndestinations no one's buying tonight.\nA woman's heels click the terrazzo once,\ntwice, then stop. She sits. She doesn't look up.\nOutside the tall windows, the rails gleam\nlike something wet and living, and the dark\npresses against the glass with the weight\nof all the hours between midnight and six.\nThe train, when it comes, will be half-empty.\nThe train, when it comes, will be exactly on time.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000371",
+      "topic": "a mountain road blocked by fog",
+      "form": "elegy without overt sentimentality",
+      "title": "The Pass at Daybreak",
+      "poem": "The road stops here where granite meets the cloud,\nnot white but grey as old wool carded thin.\nA guardrail rusts. The pines stand dark and loud\nwith dripping\u2014not rain, but the fog's slow skin\nsweating through needles. There was a town ahead,\nor so the map insisted. Now we know\nonly this: the way forward might be dead\nstone, might be air. The fog won't tell us so.\n\nA truck idles somewhere in the murk.\nIts brake lights bloom and fade like something's last breath.\nWe do not honk. We do not call out. Work\nis what the waiting is. This road's a death\nthat moves at five miles per, that takes its time.\nThe fog tastes of diesel, wet bark, time.\n\nWe could turn back. The valley spreads below\u2014\ngreen, certain, visible. It always will.\nInstead we sit. The engine ticks. We know\nonly the headlights' reach, the mountain's will\nto hide itself, the way that solid things\ndissolve when something vast moves in between.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000916",
+      "topic": "a telescope pointed at a cloudy sky",
+      "form": "free verse with crisp line breaks",
+      "title": "Aperture",
+      "poem": "The lens gathers nothing but drift\u2014\ncumulus shouldering cumulus,\na congregation of white noise.\n\nStill, you angle the tube\nas if precision matters,\nas if the eye pressed to cold glass\nmight find some architecture\nin the blur.\n\nThe clouds don't break.\nThey thicken, soften at the edges\nwhere the sky bleeds into itself.\n\nWhat you're really seeing\nis the instrument's own longing,\nthe polished mirror's hunger\nfor a star that won't arrive,\nthe way it holds the dark\njust long enough to make you believe\nsomething was almost there.\n\nYou adjust. You wait.\nThe tube stays faithful\nto its one fixed angle\u2014\na prayer that knows\nit won't be answered.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000862",
+      "topic": "a passport photo booth in a train station",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Booth at Platform Nine",
+      "poem": "Hail, small shrine of fluorescent truth,\nyour curtain rod a guillotine of cloth,\nyour stool adjustable as penance,\nfour lights burning like interrogation.\n\nYou ask nothing but stillness\u2014\nchin level, eyes ahead, the slight\ntilt of the head that says I exist,\nI am going somewhere, I belong\n\nto a nation of numbers and borders.\nYour mirror shows what no lover will:\nthe unguarded face, the morning's\nhonest geography of sleeplessness.\n\nClick. The mechanism speaks\nits mechanical absolution. In ninety seconds\nyou birth four selves, slightly varied,\neach one true, each one a lie.\n\nYou stand here, patient metal deity,\nwhile trains groan their departures,\nwhile hands thrust coins into your slot\nlike prayers into a reliquary\u2014\n\nand you deliver: the small square gospels\nthat will open gates, let us pass through,\nprove we are who we say we are,\nthough the booth knows better.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000430",
+      "topic": "a field where a house used to stand",
+      "form": "fragmentary modern lyric",
+      "title": "Foundation",
+      "poem": "The stone lip where the cellar was.\nGrass has taken the angles.\n\nA nail, still holding nothing.\nThe chimney brick scattered like a game\nsomeone quit mid-play.\n\nHere, the kitchen window faced east.\nHere, the back door swung out\nonto a garden row.\n\nNow only the wild carrot,\nthe self-seeded apple, the bindweed\nwriting its own geometry.\n\nOne spring the lilac returns,\nblooms purple and useless,\nremembers the woman who planted it,\n\nthe way the field remembers\nthrough its forgetting\u2014\neach year the grass grows thicker,\neach year the stones sink deeper\ninto the dark that holds them.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001090",
+      "topic": "a wedding ring found in a swimming pool filter",
+      "form": "fragmentary modern lyric",
+      "title": "Catch",
+      "poem": "The filter's mouth exhales its weekly burden\u2014\nleaves, a child's plastic bauble, hair\nin the shape of something's last\nswimming. And then: gold.\n\nA band. Still warm from the machine's\nturning, still glistening with chlorine-bright\nwater that catches the light like a small\nbetrayal. Someone's third finger, left hand\u2014\n\nthe groove worn deep as a river stone,\nsmooth from years of touching, being touched.\nI hold it. It weighs almost nothing.\n\nThe pool goes on its blue business.\nSomewhere a woman reaches across\nthe breakfast table, her hand suddenly\nincomplete. Or she doesn't notice yet.\n\nThe ring turns in my palm.\nWhat is found is not necessarily lost\nfor good. What is lost\nturns up in the strangest mouths.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000675",
+      "topic": "a city bus crossing a bridge at sunrise",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The 6:15 Over the Trestle",
+      "poem": "The diesel engine coughs and turns the key,\nthe driver shifts into the waiting dawn\u2014\nfluorescent panels flicker on to see\nthe faces of the ones who travel on.\n\nA woman grips her thermos, coffee-black,\nher reflection doubles in the rain-slicked glass.\nThe bridge begins\u2014its iron frame cracks back\nbeneath the wheels like bones, like bones of brass.\n\nBelow, the river slides its pewter tongue,\nstill half-asleep, still holding back the light.\nThe bus leans into curves, its cables strung\nso tight they hum a single, aching note.\n\nAn old man's newspaper shakes in his grip.\nA boy with blue lips counts the passing poles.\nThe sunrise breaks\u2014a wound without a skip\u2014\nspilling gold across their morning souls.\n\nThey cross the bridge. They always do, they must.\nThe trestle holds. The engine holds. They rise\ninto the day, all of them, all of us,\ncarrying our small and ordinary lives.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001089",
+      "topic": "a wedding ring found in a swimming pool filter",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The Filter's Keep",
+      "poem": "A gold band caught in the mesh, still gleaming\nas if it had just slipped from the finger\nthat wore it through years of chlorinated mornings.\nThe filter-man's tongs retrieve it, dripping,\nand holds it up to the sun\u2014a small O\nof light suspended in light, a pure\ntestimony to something lost, or given,\nor simply forgotten in the deep end\nwhile bodies kicked and turned through blue.\nThe inscription swims in shadow still,\ntwo names worn smooth as river stones.\nHe sets it on the concrete lip to dry,\nand it catches fire again, that modest\nburning. No one comes to claim it\nthat day, or the next. It stays there,\na tiny monument to the space between\nkeeping and losing, between the vow\nand the water that takes all things\ninto its forgetting, then spits them back.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

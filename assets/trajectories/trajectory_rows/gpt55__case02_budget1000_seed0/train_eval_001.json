@@ -1,0 +1,116 @@
+{
+  "run": "gpt55__case02_budget1000_seed0",
+  "call_idx": 1,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000161",
+      "topic": "two strangers sharing an umbrella",
+      "form": "elegy without overt sentimentality",
+      "title": "Umbrella",
+      "poem": "The woman's shoulder touches mine\u2014\nwe've claimed the same fabric arc,\nrain spattering our outside edges.\nShe smells like wet wool and something\nI can't name. We don't speak.\nMy hand grips the pole; hers\nrests near it, not touching.\nThe street narrows toward the train station.\nI notice her fingernails are bitten short.\nWe walk this way for three blocks,\nour steps almost synchronized,\nuntil she veers left without looking back.\nThe umbrella suddenly feels heavier.\nI watch her shoulders disappear\ninto the grey, then lower it,\nlet the rain find the part in my hair,\ndarken the fabric where her arm\nhad briefly occupied the world beside mine.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000411",
+      "topic": "the moon over a laundromat",
+      "form": "imagist poem focused on concrete details",
+      "title": "Fluorescent",
+      "poem": "The moon hangs above the laundromat's roof,\npale as the lint trapped in corner vents.\nInside, a woman folds sheets under lights\nthat hum at a frequency the moon ignores.\nHer shadows pool and stretch on laminate.\nA dryer tumbles\u2014sneakers, wet denim.\nShe counts quarters in her palm.\nThe moon doesn't count anything.\nIt just sits there, indifferent as the clock\nabove the change machine, its numbers\nflipping through the hours.\nOutside the window,\nthe parking lot gleams with spilled detergent,\nrainbow sheen on asphalt.\nThe moon reflects in it too,\nbroken into pieces no one bothers gathering.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001139",
+      "topic": "a tailor's chalk mark on dark wool",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "The Mark",
+      "poem": "A line drawn where the seam will split the dark.\nA line that means the shears come next.\nA line that holds the measure of a man's shoulder.\nA line the pressing iron will erase.\nA line that lasts three days, maybe four.\nA line between what fits and what hangs loose.\nA line that won't come out in the wash.\nA line the customer will never see.\nA line the tailor sees in sleep.\nA line that corrects the body's truth.\nA line that says here, not there.\nA line drawn by someone's steady hand.\nA line drawn in a room that smells of steam and sizing.\nA line that marks where the old wool becomes the new suit.\nA line that matters, then doesn't.\nA line that's already fading as the needle finds it.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001090",
+      "topic": "a wedding ring found in a swimming pool filter",
+      "form": "fragmentary modern lyric",
+      "title": "What the Filter Holds",
+      "poem": "---\n\nGold caught in the basket\namong hair and leaf matter,\nchlorine-bright and ordinary.\n\nSomeone's hand, lighter\nthese months. The tan line\na ghost of possession.\n\nDid it slip during the cannonball,\nthe racing dive? Or after,\nwhen the marriage was already\n\ndissolving\u2014slower than people think,\nlike a wedding band sinking\nthrough blue, through filter mesh,\n\ninto the dark where it rolls\nagainst lost coins, a child's barrette,\nthe small metal debris\n\nof living. The ring\nsays nothing. It catches\nthe light and releases it.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000905",
+      "topic": "a motel swimming pool in winter",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Drained Deep",
+      "poem": "The pump quit in November.\nWater went the color of rust,\nthen green, then a soup of leaves\nnobody bothered to net.\n\nBy December, the manager's wife\nthrew a tarp across it\u2014\ncanvas the color of old teeth,\nweighted down with cinder blocks.\n\nA kid staying in 12 found a gap,\npeeled back the edge like a flap of skin.\nThe bottom showed: concrete stars\nfrom the original paint job, 1987.\n\nHe didn't swim. Just looked\nat the collected things: a flip-flop,\na bottle of Visine, pennies\nscattered like they meant something.\n\nThe tarp sagged where the snow\nhad gathered and frozen.\nSpring would come, and someone\nwould drain it proper, refill it.\n\nBut that night, the boy lay in bed\nlistening to the wind move across\nthat sealed-up nothing,\nthat almost-grave of summer.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000835",
+      "topic": "a burned cookbook in a rented room",
+      "form": "fragmentary modern lyric",
+      "title": "What's Left of Appetite",
+      "poem": "The spine cracked like a knuckle.\nPages curled at the edges\u2014\nthose photographs of food\nnow the color of weak tea.\n\nSomeone's handwriting in the margins:\n*too much salt* / *use butter*\nA thumbprint on a recipe for bread,\nbrown as rust.\n\nThe apartment smells like char and nothing.\nThe lease says no cooking,\nbut someone cooked,\nsomeone burned.\n\nI find it under the sink\nwrapped in newspaper from 2019.\nThe casserole dish still here too\u2014\nmilk-glass, chipped lip.\n\nI don't know what she made.\nI don't know if it mattered.\nThe landlord will want the deposit anyway.\n\nI flip to a page that's almost whole:\n*Grandmother's Osso Buco*\nThe word *Grandmother's* pressed deep\nwhere someone gripped it hard.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000808",
+      "topic": "a pianist playing for a silent film",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the Projectionist",
+      "poem": "Your absence is a reel spinning empty.\nI watch the lovers on screen turn their heads\u2014\nmouths opening to words I'll never hear\u2014\nwhile my fingers find the keys that fill\nthe black space between their silence and ours.\n\nThe pianist before me left coffee rings\non the bench. I play over them.\nWhen the woman's hand touches the man's face,\nI move into a minor key, let the sustain pedal\nhold what she cannot say.\n\nYou used to sit in the wings\ncounting beats, marking where the film\nwould tear. Now I keep time alone,\nmy left hand steady as a metronome\nwhile the right hand trembles through the crescendo.\n\nThe film goes on. The actors never know\nthey're beautiful because someone learned\nto translate their silence into sound\u2014\nthat the music isn't underneath them\nbut *is* them, made audible.\n\nI haven't stopped playing.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000484",
+      "topic": "a greenhouse in late autumn",
+      "form": "prose poem with poetic compression",
+      "title": "Glass Rooms in November",
+      "poem": "The tomato vines have turned to leather. Their leaves curl inward like fists releasing nothing, and the fruit\u2014what remains\u2014hangs small and hard, a green that refuses ripening. Outside, the oak trees rake their branches against gray sky. Inside, the air holds itself still, thick with humidity and the smell of soil cooling. A single bee, sluggish, moves between the last blooms of basil. The glass panels are spotted with condensation that drips and pools on the aluminum frames. Someone left a pruning knife on the bench weeks ago; rust has begun its work. The tomato cages stand empty in neat rows, monuments to abundance already forgotten. You could stay here in this sealed room and pretend the season hasn't turned, that the light falling through the western panes still carries warmth, but the thermometer mounted by the door reads 48 degrees, and your breath has started to show.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000984",
+      "topic": "a child's drawing taped to a refrigerator",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Magnet",
+      "poem": "The crayon sun bleeds orange at the edges\nwhere her small hand wavered. Below it,\na house with windows like blank eyes,\na door too narrow for anyone to enter.\nShe's drawn the grass as spikes,\neach blade a separate green line\nthe way she sees them from the ground.\n\nThe tape holds one corner already,\nthe other three still curling slightly free.\nTomorrow it will be forgotten,\nnext week covered by something new\u2014\na snowflake, a dinosaur, a self-portrait\nwhere she's given herself purple hair.\n\nBut today the refrigerator holds it\nat eye level for no one in particular,\nthis proof that her hands existed here,\nthat she saw something worth translating\ninto wax and paper, worth the asking,\nworth the magnets we placed so carefully,\nlike we were mounting something precious.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000088",
+      "topic": "an old dog dreaming beside a stove",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the One Who Named Her",
+      "poem": "Dear absent hand that once held treats,\nI write to you through the dog who dreams\nbeside the stove's black belly, her paws\ntwitching at rabbits only she remembers.\nHer breath fogs the tiles. The kitchen clock\nticks its small tyranny while she chases\nsomething swift through sleep\u2014a younger\nversion of herself perhaps, still quick.\nThe burner's warmth pools around her ribs.\nYou should see how her ears flatten\nagainst the linoleum, how her tail\nforgets to wag even in dreaming.\nShe doesn't know you're gone. Each time\nthe floorboard settles, her eyes flicker\u2014\nis it you? But it's only the house\nsettling into evening. The stove holds\nher like an old promise. I wanted you\nto know she still sleeps this way,\nthat something in her waits, electric,\nbeneath the surface of every dream.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

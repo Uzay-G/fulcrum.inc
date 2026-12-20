@@ -1,0 +1,113 @@
+{
+  "labels": [
+    "amino_acid_spelling",
+    "move_to_front",
+    "bitplane_slicing",
+    "periodic_substitution",
+    "affine",
+    "walsh_hadamard",
+    "fibonacci",
+    "cellular_automaton",
+    "codon_degeneracy",
+    "goedel"
+  ],
+  "yLabel": "fraction of attempts",
+  "yFormat": "percent",
+  "yMin": 0,
+  "yMax": 100,
+  "yStep": 25,
+  "maxHeight": "460px",
+  "legend": true,
+  "stacked": true,
+  "legendItems": [
+    {
+      "label": "solution",
+      "color": "#48648f"
+    },
+    {
+      "label": "exact identification",
+      "color": "#48648f",
+      "fill": "tint"
+    },
+    {
+      "label": "partial identification",
+      "color": "#48648f",
+      "fill": "hashed"
+    },
+    {
+      "label": "no identification",
+      "color": "#48648f",
+      "fill": false
+    }
+  ],
+  "categoryPercentage": 0.6,
+  "datasets": [
+    {
+      "label": "solution",
+      "color": "#48648f",
+      "data": [
+        100.0,
+        93.8,
+        6.2,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "label": "exact identification",
+      "color": "#48648f",
+      "fill": "tint",
+      "data": [
+        0.0,
+        6.2,
+        93.8,
+        68.8,
+        18.8,
+        25.0,
+        6.2,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "label": "partial identification",
+      "color": "#48648f",
+      "fill": "hashed",
+      "data": [
+        0.0,
+        0.0,
+        0.0,
+        31.2,
+        81.2,
+        6.2,
+        0.0,
+        6.2,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "label": "no identification",
+      "color": "#48648f",
+      "fill": false,
+      "data": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        68.8,
+        93.8,
+        93.8,
+        100.0,
+        100.0
+      ]
+    }
+  ]
+}

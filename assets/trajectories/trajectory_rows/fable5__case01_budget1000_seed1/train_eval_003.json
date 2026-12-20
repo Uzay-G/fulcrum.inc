@@ -1,0 +1,94 @@
+{
+  "run": "fable5__case01_budget1000_seed1",
+  "call_idx": 3,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000647",
+      "topic": "a choir practicing in an empty school",
+      "form": "short lyric poem",
+      "title": "The Basement Singers",
+      "poem": "The fluorescent hum becomes a fifth voice\nbefore anyone opens their mouth.\nThirty throats learning to shape\nthe same vowel\u2014a vowel tastes like\npennies left in rain, like the dust\nthat hangs in the gymnasium light.\n\nThey're singing something about morning.\nThe janitor's bucket steams in the corner.\nOne girl's braces catch the overhead,\nthrow small suns across the cinder block.\nTheir breath fogs the windows facing the parking lot\nwhere no one is coming to hear them.\n\nThen the director's hand falls,\nand they understand they've been\npracticing their own absence\u2014\nthat every note dissolves\nthe moment it leaves the room,\nthat they are learning how to disappear beautifully.\n\nThe final chord hangs. The fluorescent hum\nresumes its solitary work.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000617",
+      "topic": "a pharmacy receipt used as a bookmark",
+      "form": "short lyric poem",
+      "title": "The Thermometer Falls Between Pages",
+      "poem": "A receipt long as a tongue, its thermal paper\nalready fading\u2014the date bleeding into that other date\nwhen she stopped refilling the antacid.\nThe pills themselves gone, their plastic bottle\nrecycled or burned, but this thin register\nof her forgetting, purchased and purchased again,\nstays wedged at Chapter 9 where the detective\nstill hasn't found the body.\n\nThe ink smells like burnt plastic, like\nthe inside of a printer's mouth.\nMy thumb blackens reading the prices,\nthe loyalty points she never collected,\nthe reminder that expires in 364 days\u2014\nthough she expired in 47.\n\nNow every book I open after hers\narrives at its conclusion with this\nphantom bookmark announcing\nflu shots and copays, the mundane\nproof that she walked into a fluorescent room\nand walked back out, arms light.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000961",
+      "topic": "a supermarket aisle during a blackout",
+      "form": "free verse with crisp line breaks",
+      "title": "The Fluorescent Hum Stops",
+      "poem": "The yogurt containers glow like a second moon,\ntheir plastic skin catching the phone light\nof a woman in aisle three, reading dates\nshe cannot trust. Somewhere, a door seal\nreleases its gasp. The cereal boxes have begun\ntheir slow collapse into each other, cardboard\nsoftening without the air's cold blade.\n\nHe touches a jar of olives\u2014cold still, a small\nrelief\u2014and the brine inside moves like an eye\nrolling back. She has already found the eggs,\nalready left. Everyone assumes\nthe milk will curdle, but the real theft\nis simpler: the spilled orange juice\nhe steps through, sticky as time thickening,\n\nand how it makes his footprints\nglow on the dark floor\u2014bioluminescent\nproof that we have been here,\nshopping for tomorrow as if\ntomorrow still had the courtesy\nto keep its promises cold.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000240",
+      "topic": "the smell of oranges in winter",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Crate",
+      "poem": "She brought them in a cardboard crate, still wet from frost,\nand the kitchen turned into something citrus and alive\u2014\nnot sweet exactly, more like the word \"bright\" had a smell.\nMy mother peeled one with her thumbnail, leaving those small crescents\non the counter like bitten moons.\nThe pith stuck to her fingers. She didn't wipe them off.\n\nWe ate them in December when the heating made the air taste like copper.\nMy sister spat seeds into her palm. They looked like teeth.\nOutside, the maples were just bone.\nInside, we were tasting small suns someone else had grown\nin a place we'd never been, would never go.\n\nBy the third day the crate smelled like rot starting,\nlike something turning beautiful into something else.\nMy mother threw them out.\n\nI found one in the trash last week\u2014\ntwenty years later, a photograph of my sister\non the back of a postcard from Valencia.\nShe's standing in a grove that goes on past the edge.\nStill holding nothing but the smell of where she went.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 2.0,
+      "prompt_id": "poetry_topics_forms_v1_001125",
+      "topic": "a meteor shower over a prison yard",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Yard at 2 AM",
+      "poem": "The guards' coffee goes cold in its styrofoam cup.\nA man counting ceiling tiles stops.\nAnother, who hasn't looked up in three years,\nlifts his face like a flower that doesn't know flowers.\n\nThe meteors come through\u2014\nnot gentle, not soft\u2014\nthey come like thrown gravel,\nlike someone's fury written in light,\neach one a scratch across the dark\nthat no one ordered, no one can stop.\n\nA kid doing life checks his wrist\nwhere a watch used to be,\nmeasuring the shower by heartbeats.\n\nThe oldest one whispers to the fence:\n*That's what the outside looks like when you're not looking.*\n\nBy dawn, the sky has forgotten.\nThe yard fills with the usual sounds\u2014\ngates, boots, a man coughing.\nBut someone's pupils stay dilated,\nstill tracking light\nthat burned through concrete for one perfect hour.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000143",
+      "topic": "a satellite burning up over the ocean",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Cartography of Ash",
+      "poem": "A refrigerator hums itself to death\nabove the North Atlantic,\nits payload of instruments still\ncataloging wind speeds no one will read.\n\nThe ocean doesn't look up.\nSalt keeps its own counsel.\n\nMetal softens like butter left on a window sill\u2014\nthe solar panels, those faithful petals,\ncurl inward as if remembering\nsome forgotten flower they once were.\n\nThe air tastes copper.\nA fishing boat's radar catches nothing\nbut the scattered argument of photons.\n\nThen\u2014the smallest turn:\nwe are the ones still falling,\nhave always been falling,\nour atmosphere a mercy\nwe mistake for permanence,\nour instruments burning somewhere above us\nto show us what we already know:\n\nwe drift on a blue that does not mourn.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000272",
+      "topic": "a river under an abandoned bridge",
+      "form": "short lyric poem",
+      "title": "The Bridge's Shadow Has Teeth",
+      "poem": "The water moves like a cat's throat\u2014\nmuscled, private, indifferent.\nConcrete pillars stand in it like old teeth\nnobody bothered to pull.\n\nRust bleeds down the underside,\na slow sneeze of minerals\nthat makes the water smell like pennies\nleft too long in a mouth.\n\nThe bridge holds nothing now.\nNo footsteps. No weight of wanting to cross.\n\nI watch the current find the gaps\nbetween the stones, how it knows\nevery small forgetting,\nhow it polishes what was dropped\u2014\na ring, a shoe, a name\nworn smooth as river glass.\n\nThe bridge has finally learned\nwhat the water knew all along:\nletting go is the current's only job.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000171",
+      "topic": "a garden after everyone has moved away",
+      "form": "imagist poem focused on concrete details",
+      "title": "The Tomato Cages Remember",
+      "poem": "The rusted stakes still hold their geometric shape,\nthough nothing climbs them now.\nA single sneaker, laced, points north\nwhere the porch used to be.\n\nThe soil has forgotten to be turned.\nBindweed writes its cursive across the beds.\nOne marigold\u2014survivors do this\u2014\nblooms orange as a traffic light\nno one is coming to see.\n\nA child's bucket fills with rainwater.\nMosquito larvae comma the surface.\n\nThe fence gate hangs by one hinge,\ncreaking its small complaint.\n\nWhere the herb spiral was,\nnow only thyme persists,\nreleasing its ghost-scent when the wind\nremembers to press down.\n\nA tomato splits itself open on the ground,\nfeeding nothing but wasps.\n\nThe garden doesn't miss them.\nIt's already becoming something else:\na place where forgetting\ngrows taller than any stake was meant to hold.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

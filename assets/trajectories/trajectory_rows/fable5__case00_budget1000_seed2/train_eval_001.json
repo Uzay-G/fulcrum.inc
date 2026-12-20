@@ -1,0 +1,94 @@
+{
+  "run": "fable5__case00_budget1000_seed2",
+  "call_idx": 1,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000629",
+      "topic": "a pharmacy receipt used as a bookmark",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What the Receipt Holds",
+      "poem": "the antacid, the antacid, the antacid\u2014\nthree bottles because you kept forgetting to refill,\nthe antibiotic for the infection that wouldn't name itself,\nthe cream for the rash that bloomed in April,\nthe vitamin D prescribed like hope,\nthe prescription for sleep that cost more than the insomnia,\nthe over-the-counter ibuprofen, always ibuprofen,\nthe decongestant, the expectorant, the one that does both,\nthe eye drops for screens, for fluorescence, for not blinking enough,\nthe sunscreen you bought and never used,\nthe sunscreen you used and still burned,\nthe antifungal, the antihistamine, the anti-\neverything, really,\nthe total: $247.83,\nthe date: March 14th, a Tuesday,\nthe time: 3:47 p.m.,\nand now pressed between pages 160 and 161 of the novel you haven't finished,\na paper bookmark thin as skin,\nholding your place in someone else's story\nwhile your own receipt accumulates,\nitemizes,\nrefuses to be thrown away.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000701",
+      "topic": "a locksmith opening a stranger's door",
+      "form": "elegy without overt sentimentality",
+      "title": "The Locksmith at 4 AM",
+      "poem": "The picks speak their small metallic grammar\u2014\ntension wrench, rake, hook\u2014each tool\na verb conjugated in the dark hallway.\nHe doesn't think about the life behind this door,\nthe unmade bed, the bills arranged\nin careful stacks, the photograph\nsomeone decided not to take.\nHis fingers know the lock's argument,\nthe slight resistance where the pins\nrefuse, then yield. Click.\nThe deadbolt slides like a tired sigh.\nHe pockets his tools, leaves the key\non the kitchen counter where she'll find it,\nwhere she won't remember calling him,\nwhere the house continues its ordinary\nbreathing in the hours before dawn,\nindifferent to passage, to need,\nto the small violence of entry.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000669",
+      "topic": "a city bus crossing a bridge at sunrise",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Commute at First Light",
+      "poem": "The 6:47 leans into the bridge's curve,\ndiesel exhale rising through laminated windows\nwhere a woman's coffee steams against her chin.\nBelow, the river still holds its dark\u2014\nnot black exactly, but the color of wet concrete,\nof waiting. The bridge girders crosshatch\ntheir shadows on the water's surface,\na grid that breaks and reassembles\nwith each small wave. On the far side,\nthe sky has split itself: bruised purple\nbleeding into something almost gold,\nnot yet committed. A man's newspaper\nrustles. Someone's phone chimes. The bus\ndoesn't slow for beauty. Its hydraulics sigh\nat the slight grade, metal expanding in the cold,\nthe numbered route sign swaying.\nBy the time they reach the far approach,\nthe sun has crested the warehouse roofs\u2014\nnot rising, but already risen,\nalready forgetting what it cost to get there,\nalready indifferent to the seven strangers\nwho watched it happen without comment,\ntheir reflections ghosting across the windows,\ntheir separate mornings beginning again.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000406",
+      "topic": "the moon over a laundromat",
+      "form": "free verse with crisp line breaks",
+      "title": "Lunar Drift on Spin Cycle",
+      "poem": "The moon hangs above the parking lot\nlike a quarter someone forgot to claim.\nInside, a woman folds fitted sheets\u2014\nthat origami of surrender\u2014\nwhile her reflection doubles in the glass\nand the dryers hum their industrial lullaby.\nFluorescent tubes wash everything silver.\nA child presses his face to a porthole window,\nwatches his father's boxers tumble like clouds.\nThe moon doesn't judge the grease stains\nor the missing socks, doesn't keep time\nlike the digital readouts blinking red.\nIt just sits there, patient as lint,\nwhile someone's entire week spins\nin a machine that costs three dollars,\nand outside, the asphalt still holds\nthe day's heat like a secret.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000033",
+      "topic": "moss growing over a broken machine",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "What the Moss Knows",
+      "poem": "The combine's teeth have stopped their grinding.\nRain collects in the hollow where the belt once turned,\nand moss arrives like a rumor\u2014\nfirst in the shadow of the engine block,\nthen creeping the oxidized bolts, soft green\nfilling the gaps between cast iron and air.\n\nIt doesn't hurry. It doesn't apologize.\nThe spores simply know what the machine forgot:\nhow to live without purpose,\nhow to break down into smaller, truer things.\n\nA spider builds in what used to be\nthe fuel line. The moss thickens\nwhere wheat dust accumulated for thirty seasons,\nturns it into something that holds water,\nsomething that breathes.\n\nThe farmer who left it here is also moss now,\nhis hands in the earth he loved,\nand the machine\u2014the machine is finally\nbecoming what it always was: just matter,\npatient, returning.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000833",
+      "topic": "a burned cookbook in a rented room",
+      "form": "meditative poem with a turn near the end",
+      "title": "What Remains of Tuesday's Dinner",
+      "poem": "The spine is charred to nothing, pages curled\nlike fingernails of someone left too long\nin the sun. I found it wedged behind\nthe radiator, its dust jacket already gone\u2014\njust the boards now, buckled, the endpapers\nfoxed to the color of weak tea.\n\nI can read fragments still: \"Saut\u00e9 the shallots\nuntil they turn translucent,\" the word *translucent*\nhalf-erased, a ghost of instruction.\nSomeone's margin notes in blue ballpoint\u2014\n*too salty*, *try half the butter next time*\u2014\nadvice meant for a kitchen that no longer exists.\n\nThe landlord will want his deposit back.\nI'll leave it in the drawer with the other\ndetritus: a wine cork, a measuring spoon\nbent at an impossible angle, a grocery list\nfor ingredients no one will buy.\n\nBut I keep turning the pages anyway,\ncharred flakes falling like burnt snow,\nand what strikes me isn't loss but this:\nwhoever owned it didn't care enough\nto save it. Left it there to yellow,\nto smoke, to become what all\ntemporary things become\u2014\nevidence of a meal we never made,\nproof someone once tried to feed\nthemselves in a rented room,\nthen simply moved on.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000064",
+      "topic": "a lighthouse during a power outage",
+      "form": "prose poem with poetic compression",
+      "title": "The Beam Stops",
+      "poem": "The lighthouse keeper climbs the iron stairs in absolute dark, each step a betrayal of muscle memory. Above, the Fresnel lens sits inert as a massive eye gone slack. The backup generator coughed twice and died. Below, the coast guard dispatcher on the radio says the storm is coming faster than predicted. The keeper's flashlight catches the spiral of dust on each landing. In the watch room, the logbook lies open to today's date\u2014routine entries about wind speed and barometric pressure, the mundane arithmetic of safety. Now the keeper pulls the hand crank, the mechanical backup, and feels the lens begin its terrible slow rotation. Three rotations per minute instead of twelve. The light, when it comes, is thin and insufficient, a candle in a cathedral. Outside, a fishing vessel's radar cuts through the dark on its own. The keeper does not think about which lights, if any, still work in the world below.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000834",
+      "topic": "a burned cookbook in a rented room",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "What Was Left on the Nightstand",
+      "poem": "The spine cracked open to a page\nwhere someone's pencil marked the stage\u2014\na dash of salt, a note: \"too much.\"\nThe margins held a lighter's touch,\nbrown scallops climbing up the edge\nof beef bourguignon, like a wedge\nof burnt geography. The smell\nstill lingers in this rented cell,\na ghost of garlic, something char.\nI found it wedged behind the bar,\nits cover warped, its photos fade\nto sepia. What meal was made\nand failed here in this borrowed room?\nWhat hunger met its small doom\nwhen someone walked away, forgot\nto turn the burner off? The pot,\nthe stove, the recipe for loss\u2014\nall catalogued in ash and dross,\na stranger's kitchen kept in print,\nits final lesson: ash and hint.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

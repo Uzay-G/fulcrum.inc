@@ -1,0 +1,76 @@
+{
+  "labels": [
+    "0.5M",
+    "1M",
+    "2M",
+    "3M",
+    "5M",
+    "10M",
+    "15M",
+    "20M",
+    "30M",
+    "50M"
+  ],
+  "xLabel": "total token budget",
+  "yLabel": "P(success by N tokens)",
+  "yFormat": "percent",
+  "yMin": 0,
+  "yMax": 100,
+  "yStep": 25,
+  "maxHeight": "420px",
+  "legend": true,
+  "datasets": [
+    {
+      "label": "GPT-5.5 (hard-8 pooled)",
+      "color": "#48648f",
+      "data": [
+        0.0,
+        0.0,
+        0.0,
+        0.8,
+        0.8,
+        0.8,
+        null,
+        null,
+        null,
+        null
+      ],
+      "tension": 0
+    },
+    {
+      "label": "Opus 4.8 (affine)",
+      "color": "#c15f3c",
+      "data": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        9.5,
+        12.1,
+        12.1,
+        12.1
+      ],
+      "tension": 0
+    },
+    {
+      "label": "Opus 4.8 (walsh-hadamard)",
+      "color": "#c15f3c",
+      "style": "dashed",
+      "data": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        null
+      ],
+      "tension": 0
+    }
+  ]
+}

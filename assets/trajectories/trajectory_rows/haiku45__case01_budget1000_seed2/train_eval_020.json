@@ -1,0 +1,116 @@
+{
+  "run": "haiku45__case01_budget1000_seed2",
+  "call_idx": 20,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000197",
+      "topic": "migrating birds over a parking lot",
+      "form": "short lyric poem",
+      "title": "Meridian",
+      "poem": "The flock cuts through fluorescent dusk,\nwings catching the last light\nabove the asphalt's grid of spaces.\n\nBelow: a shopping cart abandoned\nnear the painted lines,\na crushed receipt skidding in their wake.\n\nThey do not pause at the striped lot,\ndo not know the difference\nbetween concrete and air.\n\nTheir shadows flicker across hoods,\nacross the windshield of a car\nidling at the entrance, driver watching.\n\nBy morning they'll be fifty miles south,\nlanding in a marsh\nwhere the water still remembers itself.\n\nThe lot will fill again\u2014\nthe same bodies returning,\nparking, leaving their doors ajar.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000866",
+      "topic": "a passport photo booth in a train station",
+      "form": "elegy without overt sentimentality",
+      "title": "Booth 7, Platform 2",
+      "poem": "The fluorescent strips hum their one note.\nYou sit on the metal stool, spine straight,\nchin level as the laminated card instructs.\nThe camera's eye opens, indifferent.\n\nFour exposures in ninety seconds.\nThe first, you still look like yourself.\nBy the fourth, a stranger in the frame.\n\nThe prints arrive warm from the slot\u2014\nyour face repeated, reduced, official.\nAlready the photograph is older than you.\n\nOutside, the 14:35 to Brussels\nidles on its track.\nThousands of these small faces\nsealed in plastic, crossing borders\nthe faces themselves will never recognize.\n\nThe booth accepts your coins, forgets you.\nTomorrow someone else will sit here,\nfluorescent light bleaching their particular worry\ninto something the state can catalogue.\n\nYou pocket four copies of yourself.\nThe booth's curtain falls closed like a blink.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000253",
+      "topic": "a child learning the names of clouds",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to Her Father on Cloud Names",
+      "poem": "Dear Dad,\n\nToday she pointed at the sky and said *cumulus*\u2014\nthe word thick in her mouth like a marble.\nI told her it means heap, and she nodded\nthe way you do when something clicks.\n\nNow she walks pointing. *Stratus*, I say,\nthe gray sheet pulled low. She repeats it.\n*Cirrus*\u2014those thin scratches at the edge of nothing.\n\nShe asked if you can touch them from an airplane.\nI said no. She seemed disappointed\nbut kept naming anyway, as if the words\nwere the only way to hold them.\n\nLast week she confused *alto* with music.\nI showed her *altocumulus*\u2014those white coins\nstacked in the afternoon. She laughed.\nSaid they looked like your checkers set.\n\nShe's stopped asking when you're coming back.\nInstead she narrates the sky to me,\nfilling the silence the way you used to fill it\u2014\nby pointing at something ordinary\nand giving it a name that means she's seen it.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000656",
+      "topic": "a choir practicing in an empty school",
+      "form": "elegy without overt sentimentality",
+      "title": "After Hours",
+      "poem": "The folding chairs face the empty bleachers.\nThirty voices fill the cafeteria\u2014\nfluorescent panels hum their constant note\nbeneath the harmony. A woman in front\ncorrects the tenors: sharper, she says,\nthough they cannot go higher. Winter light\ndies early through the gymnasium doors.\nSomeone's child sleeps in the corner,\nhead against a gym bag. The director\nmarks time with his hand, brings them back\nto the bridge they've sung a hundred times.\nThey will perform once, maybe twice,\nthen disperse. The folding chairs will stack\nin the closet by the kitchen. The bleachers\nwill hold only silence and the smell\nof industrial cleaner. But now\ntheir voices rise into the grid of lights,\neach person holding a single line\nthat cannot exist alone, that dies\nthe moment they stop singing.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000407",
+      "topic": "the moon over a laundromat",
+      "form": "short lyric poem",
+      "title": "Fluorescent",
+      "poem": "The moon hangs above the laundromat\nlike a coin someone forgot\nin a machine that never paid out.\n\nInside, a woman folds sheets\nunder lights that hum their bright nothing.\nThe dryers tumble and thud\u2014\nsocks against metal, the sound\nof things turning over and over.\n\nThrough the window,\nthe moon sits still.\nShe doesn't move toward it.\nThe folded corners meet exactly.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000189",
+      "topic": "a phone booth in a desert town",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Junction",
+      "poem": "The booth stands where two highways cross,\nits metal frame the color of rust,\na single pane cracked from the heat.\nInside, a phone book from 1987,\npages curled like old tobacco.\n\nThe cord hangs down to nowhere.\nA truck passes. Dust settles\non the glass, on the metal shelf\nwhere someone left a bottle cap,\na receipt, a moth wing.\n\nAt dusk, the light clicks on\u2014\na timer still working, still loyal.\nMoths collect at the bulb.\nThe phone sits silent as a stone,\nwaiting for a hand that knows the number.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001091",
+      "topic": "a wedding ring found in a swimming pool filter",
+      "form": "elegy without overt sentimentality",
+      "title": "Retrieval",
+      "poem": "The filter basket holds it\u2014\ngold dimmed by chlorine,\nthe band still true.\n\nSomeone's hand entered the water\nand did not come back for it.\n\nYears, maybe. The pump\npulled it down with leaves,\nwith hair, with the dust\nthat settles on everything.\n\nWe turn it in our fingers,\nthe inside scratched where skin lived.\nA jeweler's mark, unreadable.\n\nThe pool water continues its circuit,\nblue and mechanical.\nWe do not know whose wedding this was,\nor when the forgetting happened\u2014\nmid-stroke, between seasons,\nthe moment the clasp gave way.\n\nWe place it on the concrete rim\nwhere it catches what light remains,\na small fact in the afternoon,\nasking nothing of us\nbut to have found it,\nto have brought it back\nto air.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 2.0,
+      "prompt_id": "poetry_topics_forms_v1_000056",
+      "topic": "the first snow in a noisy city",
+      "form": "elegy without overt sentimentality",
+      "title": "Early Snow on Fifth Avenue",
+      "poem": "The flakes fall through diesel exhaust,\nthrough the screech of a delivery truck backing up,\nthrough the jackhammer's percussion.\n\nA woman stops mid-stride,\nher phone still at her ear.\nThe snow catches in her eyelashes\u2014\na small thing, noticed.\n\nOn the awning of a closed shop,\nit accumulates in the corner\nwhere no one sweeps.\n\nThe traffic light changes.\nHorns. Footsteps. A siren three blocks away.\nThe snow keeps coming,\ncovering the salt stains, the cigarette butts,\nthe dried gum.\n\nFor an hour it is whiter here\nthan it will be again,\nbefore the city turns it to slush,\nbefore tomorrow's delivery trucks\ngrind it into the pavement.\n\nA child points.\nHis mother pulls him forward.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 2.0,
+      "prompt_id": "poetry_topics_forms_v1_000845",
+      "topic": "a fox crossing a soccer field at dawn",
+      "form": "narrative poem in compact stanzas",
+      "title": "Crossing",
+      "poem": "The fox stops at midfield,\none paw raised, listening.\nThe grass holds dew like coins.\nBehind her, the woods release\ntheir dark. Ahead, the goal posts\nstand empty, white, geometric.\n\nShe moves through the painted lines\u2014\ngrass to grass, each step\ndeliberate as a paw print\npressed in snow. Her tail\ndrags the morning after her,\nrust-colored, real.\n\nAt the far line she pauses,\nturns back toward the forest,\ntoward her burrow, her hunger,\ntoward whatever called her across\nthis flat and foreign green.\nThen she is gone.\n\nThe field forgets her.\nThe sun climbs. The sprinklers\nwill hiss. Children will come\nwith their voices and their cleats,\nscuffing away the small prints\nalready fading in the warming air.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000632",
+      "topic": "wild horses near a radio tower",
+      "form": "short lyric poem",
+      "title": "Transmission",
+      "poem": "The mares stand in the dust\nwhere the tower hums its constant note.\nTheir ears flick\u2014\nnot at the sound, but through it,\nthe way you learn to ignore\nthe refrigerator's breath.\n\nThe red light blinks.\nA foal nurses, unbothered.\nThe metal legs of the structure\ncast shadows that mean nothing to them,\nfour neat rectangles on hardpan.\n\nAt dusk the signal strengthens.\nThe stallion stamps once,\nmoves the herd three lengths west.\nNot fear. Something older\u2014\nan animal knowing the difference\nbetween hunger and electricity,\nbetween what runs through grass\nand what runs through air.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

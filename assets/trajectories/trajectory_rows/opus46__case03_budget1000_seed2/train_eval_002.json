@@ -1,0 +1,61 @@
+{
+  "run": "opus46__case03_budget1000_seed2",
+  "call_idx": 2,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000833",
+      "topic": "a burned cookbook in a rented room",
+      "form": "meditative poem with a turn near the end",
+      "title": "What Remains",
+      "poem": "The spine has gone the color of a bruise.\nPages curl like fingers remembering\nsomething they held\u2014butter, salt, the precise\nmoment when egg whites break into peaks.\n\nI found it wedged behind the radiator,\nits margin notes in someone else's hand:\n*too much cardamom* underlined twice,\na phone number scratched out, then underlined.\n\nSomeone lived here before me. Cooked.\nFailed at things. Left evidence\nof preference, of argument with recipes,\nof a life conducted in this room\n\nthat smells now of must and the ghost\nof vanilla. I should throw it away.\n\nInstead I open to a page where the words\nhave burned into illegibility\u2014\njust the photograph remains,\na cake intact and gleaming,\nbeautiful because it never had to be eaten,\nnever had to disappoint anyone.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000064",
+      "topic": "a lighthouse during a power outage",
+      "form": "prose poem with poetic compression",
+      "title": "Blackout",
+      "poem": "The lighthouse keeper climbs the spiral stairs with a flashlight that barely reaches the next landing. The bulb\u2014forty thousand candlepower, salvaged from a ship decommissioned in '82\u2014sits dark in its Fresnel lens. Outside, the Atlantic does not care. A fishing boat cuts its engine two miles out, drifting. The keeper's hand on the iron rail is warm, the only warm thing in the tower. In the watch room, the logbook lies open to yesterday's entry: *Wind NE 18 knots, visibility excellent.* He doesn't write today. The backup generator failed its monthly test; the utility company said tomorrow, maybe Tuesday. He descends carrying the flashlight like it's something he's stolen, something that might still be useful, and stands on the catwalk where salt spray has already begun to rime the railing. The light in his hand cuts a thin yellow line across the dark water. A buoy blinks miles away, solar-powered, insistent as a heartbeat.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000834",
+      "topic": "a burned cookbook in a rented room",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The Tenant's Inheritance",
+      "poem": "The spine's already gone, the pages\ncurled like something trying to remember\nits shape. I found it wedged behind\nthe radiator\u2014someone's mother's hand\nin the margins: *too much salt, reduce heat*.\nA grease stain blooms across the beef\nbourguignon, brown as old blood.\nThe photograph of the author,\nblack-haired woman in pearls, singed\nat one corner. The cake recipes\nburned worst of all, as if sugar\ncatches fire differently, more eagerly.\nI sit on the bed that isn't mine\nand read what I can salvage:\n*fold in gently*\u2014the rest ash.\nSomeone left this. Someone\ndidn't come back for it.\nI could throw it out. Instead\nI turn another page, careful,\nwatching my fingertips darken.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000316",
+      "topic": "a shipwreck visible at low tide",
+      "form": "free verse with crisp line breaks",
+      "title": "Low Tide",
+      "poem": "The hull emerges like a wound opening backward\u2014\nribs of wood dark with thirty years of salt,\nbarnacles thick as a drunk's beard.\n\nMy daughter touches the splintered rail.\nHer fingers come away sticky.\n\nA shoe, still laced. A square of teak\nthe color of dried blood.\nThe anchor chain loops through itself\nlike something trying to remember how to move.\n\nShe asks what sank it.\nI don't know. Storm, maybe.\nNegligence. The usual story.\n\nA crab tilts sideways from an empty porthole.\nThe wood smells like copper and brine,\nlike the back of my own mouth.\n\nIn four hours the water returns.\nAlready the tide has turned.\nAlready the ship is being taken back.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001141",
+      "topic": "a piano lesson heard through an apartment wall",
+      "form": "free verse with crisp line breaks",
+      "title": "Etude",
+      "poem": "The C-major scale rises\nthrough the plaster like water\nfinding its level. A child's finger\nlands on each key with the certainty\nof someone learning that things\nhave names. Then comes the stumble\u2014\nthe same three notes, again, again,\nas if repetition might change\nwhat the hand already knows\nit cannot do. The mother's voice,\npatient as a metronome.\nOne more time. The girl begins\nat the beginning. I sit\nwith my coffee cooling on the sill,\nwatching the neighbor's curtain\nmove slightly in the heat.\nThere is something in the deliberate\nfailing, the small fist rising\nto try once more, that makes me\nthink of my own mother's hands\nmoving across a kitchen counter,\nkneading the same dough\nshe'd kneaded a thousand mornings,\nnever getting it exactly right,\nnever stopping.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

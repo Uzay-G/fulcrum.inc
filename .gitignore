@@ -1,0 +1,12 @@
+_site/
+.sass-cache/
+.jekyll-cache/
+.jekyll-metadata
+.jekyll-server.pid
+jekyll.log
+vendor/
+.bundle/
+.DS_Store
+.vercel
+.env*.local
+__pycache__/

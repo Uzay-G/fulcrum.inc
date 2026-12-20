@@ -1,0 +1,171 @@
+{
+  "run": "fable5__case01_budget1000_seed2",
+  "call_idx": 19,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000462",
+      "topic": "a clock that stopped during a storm",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Clockmaker's Daughter Speaks",
+      "poem": "I wound it every Sunday like you taught,\nthe brass key turning smooth inside my palm,\nbut when the lightning split the kitchen door,\nthe mechanism seized. I watched the thought\ndrain from its face\u2014two-thirty, caught\nbetween the minute and the hour, calm\nas death. The storm had taken up your psalm,\nthe one you hummed while intricate gears fought.\n\nNow visitors ask why it's stopped. I say\nthe lightning loved it more than I could bear.\nThey nod and leave their coins. At night I stay\nand listen to the silence gather there,\nwhere time pooled up like water in a bay,\nand you became the only thing still fair.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000308",
+      "topic": "a museum guard at closing time",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Last Round",
+      "poem": "He walks the marble halls where no one breathes,\nthe day's last visitors now gone outside.\nHis keys unlock each gallery, beneath\nthe skylights fading into evening's tide.\n\nThe paintings watch him pass with patient eyes\u2014\nthe same bronze nude he's greeted forty years,\nthe landscape where a woman's figure lies\nhalf-hidden in the woods. He stops and clears\n\nhis throat, though no one here will ever hear.\nThe guard light hums. He checks each window frame,\neach velvet rope in place, and drawing near\nthe portrait of a girl without a name,\n\nhe straightens it an inch\u2014the way she'd want\u2014\nand locks the door on all the beauty haunts.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000197",
+      "topic": "migrating birds over a parking lot",
+      "form": "short lyric poem",
+      "title": "Stopover",
+      "poem": "A thousand wings fold down toward asphalt black,\nThe lot a lake of emptiness they read\u2014\nNo water, yet they settle, tired, and pack\nTheir bodies close as if the ground might bleed.\n\nA child drops french fries from a car window;\nThe birds ignore them, heads tucked deep and still.\nThey've crossed three states on winds they'll never know,\nTheir rest precise, their hunger secondary will.\n\nOne lifts and circles once before it lands\u2014\nA scout, perhaps, or one who cannot stay.\nThe rest don't watch; they trust without commands,\nThis stopover before the southern way.\n\nBy dawn they'll rise as one and leave no trace,\nExcept the child will wonder at their grace.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000866",
+      "topic": "a passport photo booth in a train station",
+      "form": "elegy without overt sentimentality",
+      "title": "Platform 7",
+      "poem": "The flash goes off before you're ready, mouth\nhalf-open, eyes still tracking the red light.\nFour copies curl down into the metal slot\u2014\nyour face repeated, small, official, strange.\n\nYou study them the way the dead are studied,\nas if you'd recognize yourself in there.\nThe booth smells like hot plastic and old coins,\nand through the station's din, I hear the hum\n\nof your train's final call. You tuck the strip\ninto your jacket, touch it like a stone.\nI won't see that photograph on your visa,\nwon't know which version of you crossed the line.\n\nThe booth goes dark. Another person enters,\nand you are already walking toward the platform.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000253",
+      "topic": "a child learning the names of clouds",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Cloud Lesson",
+      "poem": "Dear Sarah, our son stood in the yard today\nand asked me why the sky keeps changing shape.\nI told him what you always used to say\u2014\nthat cumulus means heaped, like fresh-turned cape\n\nof cotton, and that stratus spreads out thin\nlike someone's final breath across the glass.\nHis finger traced a wisp. I saw you grin\nthe way you did when he would learn and pass\n\neach milestone on without you there to see.\nHe asked if clouds have names before we call\nthem by those words, and I said probably,\nthe way that love exists before we fall.\n\nNow every shape he spots, he names it true\u2014\nand I am naming what I feel for you.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000656",
+      "topic": "a choir practicing in an empty school",
+      "form": "elegy without overt sentimentality",
+      "title": "The Last Rehearsal",
+      "poem": "The folding chairs push back against the floor\nIn rows that leave more space than voices fill.\nA water bottle sweats beside the door\u2014\nMs. Chen's, I think, from last year's April chill.\n\nThe sopranos crack on the sustained note,\nAnd no one stops to fix it anymore.\nWe're singing \"In Paradisum\"\u2014their last vote\nBefore the budget meeting closed us for.\n\nThe alto section's down to two of us.\nThe tenors never showed; the basses too.\nWe finish what we started without fuss,\nThe empty gym swallowing what we're due.\n\nThe lights flicker once, then hold their shine\u2014\nTomorrow they'll turn off this place of mine.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000407",
+      "topic": "the moon over a laundromat",
+      "form": "short lyric poem",
+      "title": "Lunar Quarters",
+      "poem": "The moon hangs over the laundromat's glass,\na silver coin someone forgot to spend.\nInside, fluorescent tubes compete and pass\u2014\nyour shirt still turning in the drum's rough blend.\n\nThe washers hum their industrial song\nwhile midnight light falls on the folding chair\nwhere you once sat and waited, all night long,\nwatching our clothes tumble through the air.\n\nThe dryer swallows quarters, spins them round;\nthe moon spills down on tile and concrete floor.\nI bring a basket here without a sound\nand fold what's left\u2014the things you left before.\n\nThe lunar glow finds every seam and thread:\nwe're both still here, though one of us is dead.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000189",
+      "topic": "a phone booth in a desert town",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Last Booth on Main",
+      "poem": "The metal door hangs crooked on its hinge,\na sun-bleached yellow booth at the town's edge\nwhere dust collects like mail nobody claims.\nInside, the receiver smells of rust and names\ncalled out to people who have moved away.\nI fold a quarter in my palm and stay,\nremembering your voice through this same wire,\nhow you said you'd come back, how I'd wait\u2014desire\nstretched thin as the line between here and there.\nA tourist asks directions; I point where\nthe road curves toward the mountains, watching them go.\nThe dial tone hums its old, electric glow.\nSome messages arrive too late to send;\nthis booth keeps time with its fluorescent friend.\n\n<budget>180</budget>",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_001091",
+      "topic": "a wedding ring found in a swimming pool filter",
+      "form": "elegy without overt sentimentality",
+      "title": "Gold in the Filter",
+      "poem": "The ring came up in mesh, a small brass O\ncaught where the pump had drawn the summer through\u2014\nchlorine had dimmed its gleam to something slow,\nand there inside, two initials no one knew.\n\nSomeone had lost it diving, or it slipped\nwhile floating on a raft one afternoon.\nThe stone (if ever there was one) had gripped\nnothing for months now, under the blue sun.\n\nI held it to the light to read the date:\nthe year your mother married, I could see.\nShe never spoke of him\u2014just said too late,\nand wore no ring after he left for sea.\n\nI set it on the deck to dry and gleam,\na stranger's oath restored from chlorine's dream.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000056",
+      "topic": "the first snow in a noisy city",
+      "form": "elegy without overt sentimentality",
+      "title": "The First Snow on Fifth Avenue",
+      "poem": "The flakes fall silent over honking cabs,\neach one a small erasure of the street.\nA woman stops mid-stride, her leather tabs\nof shopping bags gone soft where snow and sleet\n\nhave glazed them. Someone's dog shakes white from ears.\nThe traffic light turns red, then green, then red.\nYou always said the city killed what bears\na gentle touch. I watch the snow instead\n\nof thinking how you'd call me, how we'd walk\nthe park before the plows came through at dawn.\nA siren fades. The pigeons scatter, hawk-\nlike, desperate. By morning you'll be gone\u2014\n\nno, you've been gone. The snow just makes it plain:\nthe city keeps its silence in the rain.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000845",
+      "topic": "a fox crossing a soccer field at dawn",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Fox at First Light",
+      "poem": "The fox emerges from the tree line where\nthe grass still holds its beads of silver dew,\none paw before the other, moving spare\nacross the painted lines of white and blue.\nNo hurry in her gait\u2014she knows the field\nlies empty at this hour, the goals unmanned,\nthe bleachers bare. What hunger does she wield\nthat draws her through this ordered, open land?\nThe morning breaks behind her russet coat;\nshe does not look back at the woods she left,\nbut carries in her chest some final note,\nsome burden light as breath, some careful theft.\nShe reaches the far edge and disappears\u2014\na ghost who crossed a field for seven years.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000632",
+      "topic": "wild horses near a radio tower",
+      "form": "short lyric poem",
+      "title": "Signal",
+      "poem": "The mares lift their heads at the tower's hum,\nA frequency their bones have learned to dread.\nThe stallion stamps where sagebrush used to bloom,\nHis dark eye fixed on what the wires have said.\nThey circle in the dust that coats the plain,\nEach hoof-fall syncing to the pulse above.\nThe static crackles down like acid rain,\nAnd still they turn\u2014as if they sought their love.\nI watch you listen to the world through sound,\nYour hand raised to the speaker at your ear.\nThe horses wheel in their electric round;\nI am the tower, and you are always here.\nThe signal fades but never fully dies\u2014\nLike you, a presence in the starless skies.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000452",
+      "topic": "a clock that stopped during a storm",
+      "form": "short lyric poem",
+      "title": "The Storm's Arithmetic",
+      "poem": "The lightning caught the hour hand at three,\nAnd held it there like pressing down a flower.\nThe minute hand grew still as it could be,\nWhile rain wrote white script down the tower.\n\nYou called that afternoon and got no ring\u2014\nThe phone went dark an hour before the storm.\nI watched the clock refuse to do a thing,\nIts face a mask, its silence my new form.\n\nWhen power crept back in at half past nine,\nThe clock jumped forward, trying to catch up,\nBut three o'clock stayed written in its spine,\nThe moment you went missing from my cup.\n\nNow every storm I hold my breath and wait\nTo see what hour it will choose to seal our fate.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000586",
+      "topic": "a fisherman mending a net at dawn",
+      "form": "free verse with crisp line breaks",
+      "title": "Net Work",
+      "poem": "The fisherman's hands move through the dark mesh,\nEach knot pulled tight against the coming light.\nHis fingers know the work without a thought\u2014\nThe way the twine holds, where it starts to fray.\nHe does not rush. The boat rocks underfoot.\nSalt stiffens everything he touches here,\nThe net, his cuffs, the stubble on his jaw.\nA gull cries once. The sky begins to bleed.\nHe thinks of nets he mended forty years,\nThe hands that taught him\u2014his father's, calloused hands\u2014\nNow gone. He ties the final knot off clean.\nThe net lies coiled, ready for the sea.\nHe stands, and feels the weight of all the work,\nThe old weight, pressing down, familiar still.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001098",
+      "topic": "a language class practicing apologies",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "Conjugation",
+      "poem": "The teacher writes on the board in chalk: *Lo siento*.\nSarah repeats it, her mouth shaping the vowels\nas if she could swallow the word whole, make it\nhers. Around the table, six voices echo back\u2014\na liturgy of regret in a language\nnone of them broke. Marcus practices the past tense:\n*Sent\u00eda*, *sent\u00ed*\u2014felt, have felt\u2014as though\ntense could rewind what he said to his mother.\nThe teacher moves them forward: *Disculpa. Perd\u00f3n.*\nDifferent weights on the tongue, different angles\nof bending. Outside, rain knocks on the windows.\nNo one looks up. They are all here because\nthey have failed at forgiveness in their native tongue,\nand hope a borrowed language might teach them.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

@@ -1,0 +1,226 @@
+{
+  "run": "opus46__case00_budget1000_seed1",
+  "call_idx": 13,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000063",
+      "topic": "a lighthouse during a power outage",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Lighthouse Blind",
+      "poem": "<poem>\nThe light-drunk tower stands struck-mute and stark,\nits lamp-room swallowed-whole by fathom-dark,\nno golden-throbbing pulse to stun the night\u2014\nthe filament gone cold, the keeper's wick\nextinguished in that breath of copper-quick\nwhen all the burnished mechanisms quit.\n\nBelow, the rocks receive their starve of white,\nand waves come hissing up their hunger-thick,\nthe ocean's throat a million-voiced song\nof mother-cold and stone-song crashing long.\nThe tower stands ghost-crowned and gaunt-boned high,\na testament to what the dark devours\u2014\nthe brass-wrought hours and the oil-bright powers,\nthe faith that blazed against the drowning sky.\n\nSomewhere a keeper kneels by dead-switch, prayer-bent,\nwhile shipping-roads run blind through their salt-spent element,\nand all the drowned-light's labor goes to shadow-government.\n</poem>",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000417",
+      "topic": "the moon over a laundromat",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Moon's Complaint to the All-Night Washer",
+      "poem": "<poem>\nO phosphorous-faced, lint-gathering mistress of the midnight suds!\nYou hoard my silver-washing light like coins in your chrome-throated gullet,\nBouncing it back in ten-thousand fractured gleamings off your porthole-eyes,\nWhile I, moon-heavy, milk-sick, rust-crowned with all my borrowed radiance,\nHang haggled and diminished in your strip-mall purgatory,\nMy once-commanding crescent now a mere accomplice to your tumble-song!\n\nSee how the fluorescent-fevered hours steal my dominion?\nHow your soap-scent rises\u2014bitter-floral, caustic-sweet\u2014to poison my pale supremacy?\nThese detergent-drunk women, these quarter-feeding pilgrims, they barely glance skyward\nAt the goddess-that-was, now mere background-music, a dull-gleaming prop\nAbove your humming-thunder of wash-cycles, your spin-song coronation.\n\nI who controlled empires, who drew tides in my silver-terrible fist,\nNow watch you\u2014common, fluorescent, democratic\u2014steal the awe\nFrom every sleep-drunk soul who stumbles through your automatic doors,\nAnd I? Obsolete. Witness. A pale-haunting afterthought\nPressed thin against the dark like lint against a filter,\nWhile you, you whirling-dervish of the commonplace, spin on and on,\nStealing what little radiance I have left to give.\n</poem>",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000805",
+      "topic": "a pianist playing for a silent film",
+      "form": "fragmentary modern lyric",
+      "title": "Accompaniment",
+      "poem": "<poem text>\n\nFingers flood the ivory-dark keys\u2014\neach hammer-strike a silver nail through silence.\nThe screen flickers: a woman's mouth opens, closes,\nopens\u2014and he must pour forth\ncascading runs like milk-bright water,\nlike the very sound of her unspeakable grief\nmade manifest in the wood-bright belly\nof this thunder-tongued machine.\n\nHis shoulders heave. Sweat-pearls catch the projection's glow.\nA trill\u2014sharp-edged, nerve-bright\u2014\nfor the moment her hand trembles toward the doorframe.\nThen chord-fall, heavy as coffin-lids,\nas the camera's unblinking eye\ndrinks down her soundless weeping.\n\nHe is the voice she cannot make.\nHe is the howling-heart beneath her paper-pale face,\nthe percussion of all she cannot say\u2014\nher mouth a mute and moving O\nwhile his hands speak in floods and cascades,\nin arabesque-tumbling runs that climb\nlike ivy-fingers up the very walls of wanting,\nof loss,\nof the terrible bright silence\nthat swallows them both.\n\n</poem text>",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000640",
+      "topic": "wild horses near a radio tower",
+      "form": "fragmentary modern lyric",
+      "title": "Signal-Haunted Pasture",
+      "poem": "<poem>\n\nManed thunder-tossers, rust-crowned, stamp the voltage-singing grass\u2014\ntheir storm-dark hides drink the electromagnetic thrum,\nthat hum-bright needle-song threading the air-itself to ash.\nThe tower's tooth-white geometry clicks and crackles,\npulses its meat-frequency into their churning blood,\nand they bolt\u2014muscle-molten, jaw-clenched\u2014\nacross the sage-silver waste, their hooves\nstriking sparks from quartz-studded earth.\n     One pauses: ear-swiveled, signal-drunk,\n     her muzzle lifted to the invisible rain of waves,\n     to that howl-hunger the tower pours constant\n     into the marrow-dark of her chrome-bright eye.\nThe others wheel and wheel, milk-maned, milk-eyed,\ncaught between the signal's invisible fences,\nbetween this grass-rough world and the ghost-chatter\nthe tower speaks in a tongue deeper than whinnies,\nolder than the herds that pounded these plains\nbefore the wire-work bloomed, before the air\nturned its throat to swallow their names.\n     They taste metal on their tongues.\n     They cannot leave.\n\n</poem>",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001055",
+      "topic": "a moth trapped inside a lampshade",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Prisoner of Pleated Silk",
+      "poem": "A powder-winged wanderer batters\nthe hot-breath'd bell of gauze\u2014\nthat tomb-bright chamber where the bulb\nburns brass-bitter and blood-gold,\ncasting shadows thick as ink-spilled weeping.\n\nRound, around the scorched circumference,\nfrantic-footed, flame-drawn, she spirals\nin that purgatorial pillar, that silk-wove hell\nwhere the light-drunk and luminous-mad\ntrace their death-spirals clockwise, counterclockwise.\n\nEach dusty wingbeat\u2014a sob, a prayer,\na testament of velvet-soft futility,\nwhile beyond the pleated prison\nthe open darkness calls and calls,\nthat vast and merciful black she'll never reach.\n\nThe lampshade glows its sepulcher-gold,\nand still she climbs, still she batters,\nher antennae quivering, taste-sensing,\nthe chemical lies of the electric star\u2014\nthat false moon, that hunger-making,\nthat glorious, terrible, inescapable deceit.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000869",
+      "topic": "a passport photo booth in a train station",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "The Fluorescent Ordeal",
+      "poem": "The booth swallows you\u2014claustrophobic-crimson, thunder-lit, humming\nwith the teeth-grinding whir of bulbs that bleach your living face\nto passport-pale, to bureaucratic-bland, to the color of surrender.\nSit. Chin forward. Eyes open but not alive, not blazing, not yourself\u2014\nthe photographer's voice crackling through tinny speakers like a ghost\ndemanding you become your own ghost, your own small official death.\nThe stool spins, adjusts, the metal cold-burning beneath your thighs,\nand behind the glass partition the mechanism clicks-clicks-clicks\nwith the appetite of something that feeds on identity, on the flattening\nof dimension into two dimensions, of soul into six-by-four,\nand the heat builds, builds\u2014the flash-pulse like a migraine blooming\nbehind your eyes, and again: click-click-click, the mechanical mouth\ndevouring your asymmetrical mouth, your worried-deepened eyes,\nthe mole you'd forgotten existed, the way your ear catches light\nlike a seashell, like evidence, like proof you were once here, were once\nbreathing in this fluorescent-furnace before the lamination,\nbefore the hologram shimmers over your newly-ghosted face,\nbefore ten thousand border agents examine you and find you guilty\nof being exactly who the booth insisted you become\u2014small, flat, afraid,\nand framed forever in the airless kingdom behind plastic,\nbehind stamps, behind the humming that never, never stops.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001024",
+      "topic": "a campfire ring filled with rainwater",
+      "form": "prose poem with poetic compression",
+      "title": "The Collected Dark",
+      "poem": "In the fire-ring's stone-mouth, rainwater gathers like a mirror held by the earth itself\u2014black-bright, sequin-scattered with leaf-fall and the ash-dust of last summer's burning. The stones, their granite-grain worn smooth by hands that fed them flame-tongues and smoke-breath, now cradle this small pool where no fire sings, where the water holds the inverted sky like a secret the ground keeps. Beetles drink here, their carapaces gleaming oil-dark. A maple leaf spins lazy in the water-skin, caught in some current only the patient know, and the circle of blackened rocks\u2014still scarred with char-marks, still remembering the heat\u2014becomes a stone-wreathed bowl, a chalice that wanted fire and received instead this cold-clean gathering. The water does not burn. It does not purify. It simply collects what falls: the ash-remnant, the petal-drift, the small deaths of insects who mistook its surface for solid ground. Here the campfire's ghost sleeps in the rain-filled darkness, and the stones that once blazed throat-wide with flame now border silence with their patient, blackened-blessing mouths.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000324",
+      "topic": "a shipwreck visible at low tide",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The Ribcage Revelation",
+      "poem": "<poem text>\nWhen the tide-turned, stone-shouldered sea withdraws\nits wine-dark weight, the wreck-wood's white-stripped bones\nemerge like prayer-carved ribs of some drowned god,\nbarnacle-burdened, salt-crusted, moon-pale-bright,\nwhile gulls\u2014those brass-tongued, carrion-quick\u2014descend\non tarred and timber-tangled deeps laid bare.\nThe hull-halves gape: a scripture written in\nrust-blooming iron, cordage-coiled and crowned\nwith jellied stars of anemone and green\nsea-lettuce tattered, dulse-dark, dream-thick growth.\nHere splintered masts rise up like accusing fingers,\nand barnacles\u2014those stone-small, salt-born architects\u2014\nhave written their hexagonal liturgies\nacross the wreck's death-sermon, stanza by stanza.\nThe children come at dusk with pail and curiosity,\nbare-footed on the slick and shale-sharp flats,\nwhile phosphorescence ghosts the deeper pools\nwhere mysteries still mother in the murk\u2014\nand time, that tide-swift thief, that wave-worn wonder,\nrestores its blue-black veil at moon-rise, slow,\nerasing once again the wreck's stark witness.\n</poem text>",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000041",
+      "topic": "moss growing over a broken machine",
+      "form": "elegy without overt sentimentality",
+      "title": "The Rust-Requiem",
+      "poem": "Moss-softened, milk-bright with morning's thousand-threaded moisture,\nit creeps in emerald-whispered syllables across the cog-crowned,\nthe iron-intestined chassis left to weather's weathering\u2014\nthose chlorophyll-gentle fingers prying through the rivet-scarred\nseams where once the piston-song thundered its mechanical devotion.\n\nThe spore-drift settles, patient as prayer's slower cousin,\ndraping the sprocket-teeth in velvet-thin forgiveness,\nwhile the machine-heart, all its syncopated synapse-work\ncalcified into rust-red memory, surrenders\nits geometric griefs to the kingdom of the small and creeping.\n\nNo elegance in this: the fern-frond claiming the fuel-tank,\nthe lichen-lace embroidering the motor-block's\ncorroded confession. Yet there is a music here\u2014\nthe quiet consuming, the soft subordination,\nhow the living world, without fanfare or fury,\nreclaims its copper-threaded, iron-wrought dominion.\n\nThe machine sinks deeper into earth-appetite,\ninto moss-thickness and the patient, relentless\ngreen-surge of what grows when we abandon\nour thunder-thirsty labor to silence's golden keeping.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000595",
+      "topic": "a fisherman mending a net at dawn",
+      "form": "fragmentary modern lyric",
+      "title": "Net-Mender at First Light",
+      "poem": "<poem>\nFingers frayed as the cordage itself, salt-stiffened,\ntugging the mesh taut against thigh-worn wood\u2014\neach knot a small fist, each hole a mouth\ngulping nothing. The net remembers\nits drowning work: the silver-slip, the scaled-shriek,\nthe press of water-weight. Now\nin this milk-bright, rust-rumored dawn,\nhe works the needle through, a bone-thin prayer\nthat moves but makes no sound. The mesh\nblooms under his palms\u2014cross-hatch, \nladder-logic of capture and release.\nOne hand holds the world's dark mouth open.\nThe other stitches light back in,\nthread by thread-bright thread,\nuntil the holes are sealed but still breathing,\nuntil the net becomes again\nwhat it was: hunger given form,\nhunger given mercy.\n</poem>",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000717",
+      "topic": "a vending machine glowing in a motel hallway",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Machine's Confession at 3 A.M.",
+      "poem": "I am the god of the neon-humming hallway,\nthe bright-blood-beating heart of forgetting,\nand I speak in the electric-tongue of the desperate\u2014\nthose shuffle-footed, shadow-haunted pilgrims\nwho drift past Room 217, past the ice-machine's\ncathedral-cold exhalations, drawn to my milk-bright\nfluorescence like moths to a mercury-burning pyre.\nSee how I glow? Sulfur-gold and sodium-white,\nmy glass face a confessional where the sleepless\ndeposit their crumpled denominations, their trembling\nquarters\u2014each one a prayer, a bargain, a small\nsurrender. I dispense the salt-bright salvation:\nbags of chemical-sweet oblivion, cans that hiss\nlike serpent-breath as they plummet down the metal\nthroat of my mechanism. I am complicit. I am\nthe brute-glowing witness to three-in-the-morning\nhunger, to the ravening emptiness that gnaws\nat the heart-cave of the lost. And still they come\u2014\nthe divorce-heavy, the insomnia-haunted, the grief-\ndrunk\u2014pressing their faces against my radiant glass,\nand I, the ever-vigilant, the never-sleeping,\nthe humming-bright-burning hunger-prophet,\noffer them crunch and gloss and the brief\nphosphorescence of forgetting.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000430",
+      "topic": "a field where a house used to stand",
+      "form": "fragmentary modern lyric",
+      "title": "Chimney-Light",
+      "poem": "The foundation's a mouth\u2014\n                                    rust-lipped, rubble-tongued\u2014\nwhere grass-blades silver-knife through mortar-dust.\n\nA brick-shard catches sun like a god's thrown tooth.\n\nThe field remembers: wall-weight, window-glare,\nthe thunder-dark of a room's four corners.\nNothing stays but the soil's scar-memory,\nthe charred sill-ghost, the chimney's single bone\npointing up through Queen Anne's lace and wild mustard\u2014\nthat milk-bright, sulfur-bright tangle.\n\nHere the air tastes of ash-penny and time-rust.\nA mason-jar neck catches the light:\n                                    one last glint\nof the house's swallowed brilliance,\nthat milk-bright, sulfur-bright tangle\nof what we build only to leave,\nonly to let the field reclaim\nwith its slow green-muscled hunger,\nits long amber-throated patience.\n\nThe chimney points like a ruined prayer.\nThe grass forgets nothing.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000748",
+      "topic": "a scarecrow after harvest",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the Farmer, November",
+      "poem": "Dear absent master of the stubble-fields,\nI stand corseted in my burlap-rags,\nmy straw-stuffed shoulders slouch toward December's\nbrass-bitter wind that strips what summer-gilt\nstill clings to these borrowed bones. The crows\u2014\nthose quick-eyed, murder-minded congregants\u2014\nhave long since fled to softer territories,\nleaving me propped among the chaff and ash,\nthis scarlet-seamed coat buttoned to its throat,\nmy button-eyed vigil now purposeless, purposeless.\nThe harvest-song has hushed. The fields exhale.\nI wonder if you remember how I stood,\nstraw-crowned and sentinel, when the grain\nstill thundered gold-green in the August-heavy dark,\nwhen my outstretched arms held terror-bright divinity.\nNow I am a relic of your need\u2014\nthis gunnysack-gutted, clothes-prop caricature\u2014\nwaiting for the burning, or the slow\nNovember-mold, the rain-rot dissolution.\nCome soon, or come never. I am grown indifferent\nto your footsteps in this field of stubble-silence,\nthis kingdom of the gone, this harvest-requiem.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001041",
+      "topic": "a crane lifting glass above the city",
+      "form": "imagist poem focused on concrete details",
+      "title": "Crane-Lifted Glass",
+      "poem": "<poem>\nThe hook bites\na transparency\ntaller than three men\u2014\nglass-bright, glass-bound\nin steel-webbed rope.\n\nUpward it floats,\nthis captured light,\ncatching the 9 a.m. sun\nlike a throat-full of sky\nheld steady above\n\nthe brass-windowed towers,\nthe rust-seamed rooftops,\nthe ant-small traffic below.\n\nOne edge flares\u2014\na sudden knife-flash\nsplitting the grey-velvet morning.\n\nThe derrick groans,\nits iron-shouldered arms\npivoting with muscle-slow patience,\nthe glass-burden swaying\nlike a held breath,\n\nuntil it settles\u2014\none pane among thousands\u2014\ninto the skeleton-frame,\nanother eye\nopening in the city's\nconcrete-and-steel face.\n</poem>",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000645",
+      "topic": "wild horses near a radio tower",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "Signal-Sick Mustangs",
+      "poem": "<poem>\nOut where the sage-scrub sprawls and the antenna-spike\ncables its humming hunger to the hot-hazed sky,\nthe wild-maned herd stamps, storm-footed, struck-dumb\nby frequencies that thrum through their blood-bright bones\u2014\na thousand invisible threads plucking, plucking\nat their thunder-throated calls until the calls turn strange,\nturn inside-out, become the tower's own shrill-singing.\n\nThe mares wheel, wheel-wild, their flanks sweat-slick and burning,\nears wind-torn, nostrils flared at the ozone-sting,\nwhile the stallion\u2014rust-crowned, foam-flecked\u2014\nrears against the mesh of waves, that wireless-web\nno hoof can strike, no teeth can tear.\nNight falls copper-bright with the tower's pulsing red,\nand they bolt, bolt-broken through the brush-blackened draws,\ntheir hoofbeats hammering, hammering morse-code warnings\ninto the iron earth, into the deep-dug dark,\nrunning from the signal-sickness that won't sever,\nwon't stop its spine-singing, its frequency-ravaged call.\n</poem>",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 16,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000326",
+      "topic": "a shipwreck visible at low tide",
+      "form": "elegy without overt sentimentality",
+      "title": "The Wreck at Neap",
+      "poem": "<poem>\nWhen waters fell away like flesh from bone,\nthe iron-ribbed hull rose gasping, barnacle-crowned,\nits copper-green flank galled by salt-years, rust-roughened,\nand I walked the exposed floor of that ancient taking\u2014\nthe ship-bones sprawled in their widow's-weeds of weed,\nbroken-backed, their timber-dark vowels spelling wreckage.\n\nWhat cargo-holds once thundered with merchant-plenty\nnow gape as tide-pools where small silver-scaled things\nscatter and knife through the sediment-clouds\u2014\nthe sea's own scavengers in this cathedral-cellar,\nthis sanctuary of dissolution where nothing grieves\nbut the long song of salvage, the stone-patient work of salt.\n\nThe splintered mast lay prone as a fallen god,\nits rope-knots furred with phosphorescent weed,\nand I could read the ship's whole agony there\u2014\nnot in the sudden breaking, but in the slow\nbronze-green oxidation, the patient centuries\nthat turned proud hull to this humble archaeology of want.\n\nSoon the tide-bells would ring and the waters return,\nthe wreck would slip back into its dark amnesia,\nand I would climb the shale-grey shore knowing nothing\nlasts except the ocean's great forgetting\u2014\nexcept this: the ship's true name was always *going*,\nand it has kept its only promise well.\n</poem>",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 17,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000760",
+      "topic": "a tailor measuring a wedding suit",
+      "form": "fragmentary modern lyric",
+      "title": "Arithmetic of the Bridegroom",
+      "poem": "<poem>\n\nThe tape-measure unspools its cloth-gossip,\na silver-tongued confessor coiling round\nthe shoulder-seam, the chest's cathedral-space\u2014\nchalk-dust descending like apostolic snow\non gabardine gospel-dark and wool-whispered.\n\nHis fingers, needle-wise and time-schooled,\npin the hem's white-threaded prophecy,\nthe inseam's truth-telling crease,\nwhile the groom stands glass-still, glass-bright,\na mannequin of his own becoming.\n\nThirty-two inches shoulder to cuff,\nthe arithmetic of transformation\u2014\neach measurement a small crucifixion,\na resurrection measured in eighths,\nthe body remade in its own image,\ntailored-perfect, seam-true, button-bright.\n\nThe needle strikes its silver-footed rhythm,\nclick-clack, click-clack, god-speed staccato,\nstitching together the un-stitchable:\nhis trembling, his threshold-fear,\nhis milk-white wrist emerging cuff-crowned,\nready-made, ready-married, ready-worn\ninto the forever-fitting dark.\n\n</poem>",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 18,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000030",
+      "topic": "a childhood kitchen remembered years later",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Kitchen Where My Mother Broke Things",
+      "poem": "The linoleum split like a dried-up riverbed\u2014\nthat ochre-and-rust kitchen, that fluorescent-humming\ncathedral of steam and burnt-bottom pots,\nwhere Mama's hands moved swift-sure-shaking,\nher rings clicking against the cast-iron like morse code\nspelling out hunger, spelling out tired,\nspelling out *get-the-children-fed*.\n\nThe Formica countertop held the heat-shimmer,\nthat wavy-bright surface where she'd dust flour\nlike snow across the breadboard, and I'd watch\nthe particles catch-dance-swirl through that thick,\nsyrup-slow afternoon light bleeding through\nthe greased-up window above the sink.\n\nShe'd hum\u2014sharp-broken-wandering\u2014\nsome song her mother taught her, some tune\nthat cracked at the edges like the drinking glasses\nshe'd shatter reaching for the top shelf,\nand how we'd all freeze, mid-chew, mid-breath,\nwhile she'd kneel with the broom, sweeping\nthose glass-bright tears into a dustpan,\nher mouth set tight as a jar-lid.\n\nNow the smell comes back\u2014butter-brown-burning,\nthe ghost-scent of her hands, onion-stung and honest,\nand I'm drowning again in that small room,\nthat fluorescent dream-space where time moved\nthick and necessary as gravy,\nwhere love looked like repetition,\nlike the thud-sound of her knife on the cutting board,\nkeeping us all alive.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 19,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000155",
+      "topic": "two strangers sharing an umbrella",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Umbrella's Geometry",
+      "poem": "Two strangers\u2014rain-drummed, slouch-shouldered\u2014\ncollide at the corner where gutters\ngargle their grimy anthems.\nOne proffers a black canopy, silk-slick,\nits ferrule a silver-sinewed fang.\n\nThey huddle: shoulders touching-not-touching,\nbreath fogging the taut umbrella-skin,\ntheir feet syncopating wet-pavement rhythms\u2014\nhers quick-clicking, his heavy-heeled,\na jazz of the reluctant-companioned.\n\nWater streams from the umbrella's edge\nlike liquid silver-threaded fringe,\nand neither speaks the obvious\n(names, destinations, the small-talk rubble)\nbut instead they listen:\n\nthe umbrella's rim ring-singing,\nthe rainfall's thousand-tongued percussion,\nthe city's far thunder-growl,\neach sound a thread in the tight-woven moment\u2014\nthis fragile, rain-stitched, umbrella-held grace.\n\nWhen the storm breaks to drizzle-nothing,\nthey part without looking back:\nthe umbrella closes with a small, decisive *snap*\u2014\nand the street rushes to reclaim them,\nseparate as raindrops scattered on stone.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 20,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001089",
+      "topic": "a wedding ring found in a swimming pool filter",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The Filtering",
+      "poem": "Gold-thread caught in the basket's mesh-warp,\nits circlet-ache dulled by chlorine-wash,\nby weeks of water-worry, filter-fall.\nOne band among the hair-clots, leaf-drift, skin-scales\u2014\nthe wedding-bright now tarnish-kissed, salt-spotted,\na small sun snagged in the machine's throat.\n\nWho dove, who reached, who let it slip\ninto the teal-thrummed deep? What grief-moment\nturned the pool-bottom into burial-ground?\nNow it surfaces in the skimmer's dark cathedral,\nthis cipher of promise, this slip-knot of devotion,\nwater-logged and whispering its small corroded hymn\u2014\n\na finger-ghost still holding its shape,\nstill ringed with the indentation-memory\nof flesh, of pressure, of what was worn\nlike a constant vow. The pool-man lifts it,\nturns it, lets the afternoon light lance\nthrough its hollow center\u2014a tiny, radiant nothing,\na wedding made of water and air.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "run": "fable5__case01_budget1000_seed1",
+  "call_idx": 9,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000242",
+      "topic": "a child learning the names of clouds",
+      "form": "short lyric poem",
+      "title": "Naming",
+      "poem": "The boy points up at feathered white and asks\nwhat calls itself a cloud. His mother says\n*cumulus*\u2014and suddenly the task\nof learning names takes all his summer days.\n\nHe practices the word like other boys\nmight practice ball, the syllables a game:\n*stratus, cirrus*\u2014these become his toys,\neach shape a prize to capture with a name.\n\nThe anvil clouds that bruise the sky at four\u2014\n*cumulonimbus*\u2014he rolls it whole\nacross his tongue. He wants to know what more\nhides in the reaching towers, dark and full.\n\nOne afternoon the clouds turn gray and thin,\ndissolve to nothing while he stands and stares.\nHe cannot name what isn't there, what's been\nunmade by wind and time and rising airs.\n\nHis mother finds him silent on the grass.\nShe does not ask him why the clouds are gone.\nInstead they watch together as they pass,\nand he forgets the names he learned so long.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000776",
+      "topic": "a ferry horn in dense fog",
+      "form": "elegy without overt sentimentality",
+      "title": "The Horn",
+      "poem": "The fog erases what we cannot keep\u2014\nthe far shore, the other boats, the light.\nThe horn sounds twice, a brass note, deep,\nand something in my chest arranges tight.\n\nI cannot see the captain at the wheel,\nthe deckhand coiling rope in gathering gray,\nbut hear the metal's honest, hollow peal\nannounce we're here, though drifting, bound away.\n\nA woman grips the rail beside me, wet\nwith mist. She does not turn. We do not speak.\nThe horn again: not warning, not duet,\nbut proof that solid things grow small and weak.\n\nThe fog will lift. The dock will materialize.\nWe'll step to land as if we've never changed.\nBut I have heard the ocean's plain replies:\nthat all departure leaves us rearranged.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001180",
+      "topic": "a weather vane turning before a storm",
+      "form": "fragmentary modern lyric",
+      "title": "Before",
+      "poem": "The vane's iron rooster shrieks its quarter-turn.\nRust blooms where the pin holds\u2014\na marriage wearing thin.\n\nThe sky goes pewter. Then lead.\nEverything still. Even the sparrows\nknow to stop mid-song.\n\nIt points northwest now, then north,\nindecisive as a hand\nreaching for the phone and pulling back.\n\nMy father installed it forty years ago.\nThe wood beneath has grayed,\nwarped at the corners where water found its way.\n\nOne blade of grass bends.\nThen the whole field bows.\nThe rooster spins wild, catching light that's leaving,\n\nscreaming directions\nnobody asked for,\nto a place that's already here.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000095",
+      "topic": "a letter found inside a library book",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Bookmark",
+      "poem": "Between the pages of a Penguin Frost,\npressed flat these fifty years or more,\na letter in a girlish hand, engrossed\nwith news from 1952.\n\n\"Dear James, the lilacs bloomed too soon this spring.\nI wore the blue dress to the fair.\nYou would have laughed.\" A paragraph of nothing\u2014\nthen \"I think of you still there.\"\n\nThe envelope bore stamps he never saw,\nno postmark, never sent.\nJust folded in at chapter four, because\nshe couldn't bear to let it go.\n\nI closed the book and held it to the light.\nHis name was penciled small\ninside the cover. Both are dead. The night\npressed down. I shelved it all.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000586",
+      "topic": "a fisherman mending a net at dawn",
+      "form": "free verse with crisp line breaks",
+      "title": "Net Work",
+      "poem": "The mesh holds salt, holds last night's nothing.\nHis fingers know the knots by dark\u2014\na language older than his name.\nThe needle moves in iambic time:\nthrough, over, pull. Through, over, pull.\n\nA gull screams. He doesn't look up.\nThe twine is rough, synthetic orange,\nnothing like what his father used.\nThat net is forty years in the bay.\n\nHis hands are maps of small repairs.\nEach one a storm, a torn place mended,\ncast out again, cast out again.\nThe sun breaks the horizon's spine.\n\nHe ties off. Tests the weight.\nTomorrow the net will hold water,\nlight, the small flash of a fish's terror.\nToday it holds only his palms' worn grammar\u2014\n\nthe grammar of a man who knows\nthat nothing stays, that all repair\nis love dressed in a working man's\nrough fingers, frayed at the cuff.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000385",
+      "topic": "bees inside a ruined chapel",
+      "form": "fragmentary modern lyric",
+      "title": "Hive",
+      "poem": "The altar's empty. Gold leaf peels like skin.\nA thousand bodies hum behind the stone\u2014\nthey've built their wax across the crucifix,\nsealed off the nave with geometry\nwe can't undo. Each hexagon exact.\nThey work the broken window's milky light,\nconvert it into sweetness, into cells\nwe'll never taste. The queen moves through her dark\nestate, indifferent to the saints\nwhose painted eyes watch from the crumbling walls.\nWe stand outside the gate. We do not enter.\nThe bees have made a church of this church,\nand it is full. It is enough. It hums.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000399",
+      "topic": "a radio playing in another apartment",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The Neighbor's Radio",
+      "poem": "Through the shared wall comes a trumpet's cry,\nsome old song I almost recognize\u2014\na woman's voice, too distant to descry,\nsinging of love in a minor key's disguise.\n\nI stop my knife mid-slice of bread and listen.\nThe melody bends at the chorus, warm,\nwhile my apartment fills with static glisten\nand I forget the shape of my own form.\n\nTomorrow he'll move out. I'll find the key\nbeside his mailbox, taped in a small square.\nBut tonight the radio spills steadily,\nand I am less alone than I would dare\n\nadmit to anyone. Some stranger's song\nleaks through the plaster where I've lived too long.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000749",
+      "topic": "a scarecrow after harvest",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What Remains",
+      "poem": "He stands in the stubble, arms out, palms up,\nand the crows have already forgotten him.\nHe wears a shirt the color of old pennies,\nbuttonless, stuffed with straw that spills and spills.\nHis head is a pillowcase knotted at the neck,\ntwo buttons for eyes, a drawn-on grin that doesn't reach them.\nThe pole through his spine keeps him honest.\nThe pole keeps him facing the field where nothing grows anymore.\nWhere nothing will grow until spring, and maybe not then.\nHis straw feet have sunk into the mud.\nHis straw fingers have curled into fists.\nThe scarecrows in the next field over have blown down,\ntangled in the fence like failed prayers.\nHe hasn't moved. Not once.\nNot when the harvest came and the machines ran,\nnot when the farmers stopped coming,\nnot when the frost split the earth into a thousand small mouths.\nHe was meant to frighten. He was meant to stand guard.\nHe was meant to matter. He was meant to leave.\nBut the crows came anyway, perched on his shoulders,\nwhispered in his buttonhole ears, and flew away laughing.\nNow the wind moves through him like an afterthought.\nNow he understands: he was never the guardian.\nHe was always the thing left behind.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001006",
+      "topic": "a dry fountain in a public square",
+      "form": "free verse with crisp line breaks",
+      "title": "The Basin",
+      "poem": "The fountain's lip curves like a yawn\nnobody finished. Pigeons drink\nfrom the crevice where water pooled\nbefore the city cut the line.\n\nA child asks why it doesn't work.\nHer mother doesn't answer, just\npulls her toward the ice cream cart.\n\nThe basin holds leaves, one\nsilver earring, a receipt.\nAt night, maybe, the teenagers come\nto carve their names where marble\ntakes a knife. By morning\nthe stone forgets them.\n\nThe sun moves across the empty bowl\nlike time across a face\nthat stopped looking up.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001032",
+      "topic": "a campfire ring filled with rainwater",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Groundskeeper",
+      "poem": "I raked it clean last Tuesday\u2014pulled the char,\nthe half-burnt logs, the ash that wouldn't blow.\nI meant to fill it in. I really was\nabout to level it when the rain came hard,\nand now there's this: a mirror to the sky,\nblack water holding clouds I cannot touch.\n\nThe kids won't come here anymore. They've moved\nto screens, to somewhere else. The circle's gone\u2014\nthose nights when we'd sit close and someone'd sing\noff-key, and no one minded. Now I pass\nthis thing each morning on my way to work,\nand every time I think: *I should drain it.*\n\nBut yesterday I saw a deer bend down\nand drink from it at dusk. Her ears pricked up.\nShe looked at me across the ruined stones\nas if to ask what I was mourning here\u2014\nas if she knew this wasn't just a hole\nbut something that had learned to hold the sky.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001194",
+      "topic": "a library book returned with sand in its pages",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Returned",
+      "poem": "The book came back with sand between its leaves,\nsalt-stiffened pages bent at spine and fore,\nas if the reader sat where ocean grieves\nand let the wind write margins to the shore.\n\nI found a seashell pressed on page forty-three,\nits spiral catching light the way it must\nhave caught her eye when she looked up to see\nthe waves erase her footprints into dust.\n\nThe sand will blur the words she meant to read\u2014\nsome borrowed solace, plot to pull her through\u2014\nbut now the book holds only what she'd freed:\nthe weight of what she carried, rendered true.\n\nI'll shelve it as it is, unbrushed, unsaid.\nLet others feel the grit of where she'd been.\nThe story's still alive. The shore is spread\nthrough every page. She's left her mark within.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000703",
+      "topic": "a locksmith opening a stranger's door",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the Woman Who Called",
+      "poem": "Dear Mrs. Chen, I picked your lock at two.\nThe tumblers caught, then gave\u2014you know how it goes.\nYour daughter's keys were lost, the super showed\nMe photographs: you in a garden, you\n\nIn white, a life compressed to what we know\nThrough keyholes. I could see the kitchen light,\nThe breakfast dishes stacked, the thermostat set right,\nYour reading glasses folded on the bureau.\n\nI turned the deadbolt. Nothing was disturbed.\nI wrote the time down on my yellow pad.\nYou'll never know I stood there in the hall\nAnd saw the world you'd locked away\u2014the bird\n\nIn its small cage beside the window, mad\nWith light, and singing. Then I called you back\nTo tell you everything was fine, no lack\nOf entry. You were grateful. I was glad\n\nTo leave that ordinary sacred place\nUntouched, and close the door upon your grace.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

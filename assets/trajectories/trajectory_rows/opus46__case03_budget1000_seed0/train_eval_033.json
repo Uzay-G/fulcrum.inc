@@ -1,0 +1,226 @@
+{
+  "run": "opus46__case03_budget1000_seed0",
+  "call_idx": 33,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000960",
+      "topic": "a piano left in an abandoned house",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Steinway in Maple Grove",
+      "poem": "The keys were yellowed like old teeth when I\npushed through the door that hung on one hinge.\nThe bench still held the dent of someone's thigh\u2014\nsome kid who quit, or died, or learned to cringe.\n\nI played a C. The sound came out all wrong,\nlike something drowning in its own decay.\nThe pedals stuck. I couldn't play along\nwith what the instrument had tried to say.\n\nThere was a photograph, face-down, nearby:\na girl in 1987, smiling wide.\nHer mother's hands above her\u2014I knew why\nthey'd left this thing here when they learned to hide.\n\nI closed the lid and wiped the dust away.\nThe house breathed back at me, and I went home.\nSome songs just aren't supposed to play.\nSome instruments were always meant to moan.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_000701",
+      "topic": "a locksmith opening a stranger's door",
+      "form": "elegy without overt sentimentality",
+      "title": "The Locksmith's Call",
+      "poem": "I let myself into a stranger's grief\u2014\nthe dead bolt turned like bone beneath my pick,\nand there it was: the kitchen, still, the chief\nexhibit of a life gone thin and sick.\n\nHer daughter called me. Ninety-three years locked\ninside that house, the key lost years ago.\nI found her in the bedroom, gently mocked\nby dust that settled on her like fresh snow.\n\nThe hinges sang. I did not look around\nat photographs or pills or unmade bed.\nI simply turned the tumblers, heard the sound\nof mechanisms yielding to the dead.\n\nShe paid me cash. I pocketed it quick\u2014\nthe only honest work I've ever done:\nto open doors, to turn my careful pick,\nand leave before the cleanup had begun.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_000567",
+      "topic": "snow melting from a statue",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Statue Speaks",
+      "poem": "I've stood here forty years without a face\u2014\nthe snow keeps coming back to hide my shame,\nand when it melts, I'm naked in this place,\na general whose wars nobody can name.\n\nThe pigeons know me better than the town.\nThey've sketched their white contempt across my chest.\nEach spring I watch the dirty water crown\nmy boots, and feel the cold recede to rest.\n\nA child today pressed fingers to my knee\nwhere bronze shows through like skin worn down to bone.\nHer mother pulled her back. They didn't see\nhow grateful I became to be alone.\n\nThe snow slides off my shoulders like a shrug.\nI'm lighter now, or so the wind suggests\u2014\nas if forgetting were a warm embrace,\nand thaw the only mercy I possess.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000844",
+      "topic": "a fox crossing a soccer field at dawn",
+      "form": "prose poem with poetic compression",
+      "title": "First Light Poacher",
+      "poem": "The fox crosses the soccer field at dawn the way a thief moves through a house he knows by heart\u2014low, purposeful, one paw before the next, the white tip of his tail like a small flag he cannot help but wave. The grass is glazed with dew that beads on his rust-colored coat. He pauses at the center circle, that perfect geometry of human ambition, and lifts his head: the goal posts stand empty, their nets slack as if they've given up. Behind him, the bleachers sleep. Ahead, the tree line waits like an open door. He is not running from anything, not yet. His breath makes small clouds in the cold. For this moment he owns the field more absolutely than any team ever has, than any child who ever scored and ran in circles screaming. Then he moves on, leaving a single line of prints across the damp chalk of the sideline, a sentence no one will read.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000065",
+      "topic": "a lighthouse during a power outage",
+      "form": "narrative poem in compact stanzas",
+      "title": "Dark Watch",
+      "poem": "The generator coughed once and went silent.\nI stood in the lamp room, my hand on the switch\nthat wouldn't switch anything back on. The night\nswallowed the coast like a stone swallows light.\n\nBelow, in the keeper's cottage, my daughter slept\nthrough the knock-knock of my heart against bone.\nThe Fresnel lens hung above me, a crown\nof useless glass catching nothing but dark.\n\nI thought of the boats out there, their radar screens\nshowing my lighthouse as just another rock,\ntheir captains adjusting course by instinct alone\u2014\nthe way I learned to find my way home\n\nbefore electricity promised to help. My father\nkept oil lamps burning in this very room,\nclimbed these stairs with fire in a tin can\nand gave the ships his own small breath.\n\nSo I lit the lantern my grandfather left,\nhung it where the great lens caught and held it,\na needle of flame in the swallowing dark\u2014\nand the boats, I swear, began to steer clear.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000939",
+      "topic": "a barber sweeping hair after closing",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Closing Time",
+      "poem": "The broom's soft whisper on the checkered tile,\neach stroke a meditation, nothing grand\u2014\njust copper, gray, and black in twisted piles,\nthe day's small ruins gathered by my hand.\n\nI've watched men leave here lighter than they came,\ntheir shoulders straighter, foreheads cleared of hair.\nI never learn their names, and they the same,\nyet something passes in that barber's chair.\n\nNow mirrors show the shop the way it's meant:\nempty, honest, mine. The radio's off.\nI sweep the corners where the loose hairs went,\nand think of all the heads I've had to coif.\n\nThe floor will gleam tomorrow when I'm gone,\nerased by someone mopping at the dawn.\nTonight it's mine\u2014this small, ordinary throne\nof bristles, dust, and everything I've sown.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000616",
+      "topic": "a pharmacy receipt used as a bookmark",
+      "form": "free verse with crisp line breaks",
+      "title": "Margin",
+      "poem": "The CVS receipt curls between pages 247 and 248,\nits thermal paper already fading at the edges\u2014\na ghost receipt for a ghost reader.\n\nI bought diphenhydramine at 11:47 p.m.,\npaid cash, declined the ExtraBucks offer.\nThe date stamp blurs like watercolor.\n\nNow it marks my place in a book\nabout a woman who couldn't sleep either,\ncouldn't turn the page without witnesses.\n\nThe receipt is longer than the chapter.\nSix items, three of them coupons for things\nI'll never need badly enough to buy.\n\nWhen I close the book, the receipt creases.\nWhen I open it again, the crease holds,\na permanent fold in something already temporary.\n\nThe ink fades faster than the glue.\nBy the time I finish this novel,\nthe only thing left will be the crease.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000433",
+      "topic": "a field where a house used to stand",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the Previous Owners",
+      "poem": "Dear strangers in the photographs I found\u2014\nthe Polaroid of you beside the well,\nyour daughter's bike still rusting in the ground\nwhere clover's taken over where you'd dwell\u2014\n\nI came here looking for the house, not you.\nThe realtor said it burned in '82.\nNow I stand in this field of Queen Anne's lace\nand try to read the scorch marks on this space.\n\nYour mailbox post still angles toward the road.\nI found a butter churn half-buried here,\nand near the foundation's final eroded load,\na child's shoe, small enough to cause real fear.\n\nTell me\u2014when you left, did you look back?\nDid you feel the house contract and crack?\nI swear I smell the phantom smoke sometimes,\nand hear the boards still settling in their rhymes.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000669",
+      "topic": "a city bus crossing a bridge at sunrise",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Early Run",
+      "poem": "The 6 a.m. lurches across the bridge,\nhalf-full of nurses going home, night shift\nstill glazed behind their eyes. A man adjusts\nhis grip upon the chrome and yawns at light\n\nthat breaks the river into copper coins.\nThe driver doesn't brake for yellow\u2014knows\nthe timing of this crossing like a prayer,\nthe way the span suspends between two banks.\n\nA woman's coffee steams against the glass.\nBelow, a jogger pounds the path alone.\nThe bus sways slightly, rhythm of the road,\nand no one speaks, but something in the air\u2014\n\nthe angle of the sun, the diesel fume,\nthe squealed hydraulics at the next red light\u2014\nmakes everyone look up at once, as if\nthey'd heard their names called out from very far.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000117",
+      "topic": "rain on a hospital window",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Night Nurse Watches",
+      "poem": "I've seen the rain before on this same pane\u2014\nit streaks the view of parking lot and street,\nblurs out the traffic lights to one soft stain,\nmakes everything that's broken look complete.\n\nMy mother's in the bed behind me now,\nher breathing thin as paper, thin as glass.\nThe monitor goes beep. I don't know how\nto tell her that the night will come to pass.\n\nSo I watch rain instead of watching her.\nEach drop runs down and finds the one below,\nand they move faster, heavier, a blur\u2014\nI almost think I understand the flow.\n\nThe world out there is washing itself clean.\nIn here, the sheets need changing once again.\nI've seen a lot of rain and lot of pain.\nThey're not the same thing, though they look the same.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000313",
+      "topic": "a museum guard at closing time",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the Night Janitor",
+      "poem": "Dear Marcus, I know you're coming soon\u2014\nI'm locking up the Dutch still lifes again,\nthose grapes that never rot, that dumb bassoon\ncollecting dust behind the windowpane.\n\nA kid today pressed both his palms against\nthe Vermeer glass and left two perfect smears.\nI watched the smudge bloom there, so dark and dense,\nit looked like he was drowning in the years.\n\nI cleaned it with my breath and microfiber cloth.\nThe painting underneath swam back in place\u2014\nthe girl still gazing down, indifferent, both\nof us just holding steady in this space.\n\nYou'll find the North Wing thermostat at eighty-two.\nThe Egyptian room's third case won't lock.\nI've left the keys where they have always been. It's true\nI've said goodbye to nothing here but rock.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_001174",
+      "topic": "a weather vane turning before a storm",
+      "form": "prose poem with poetic compression",
+      "title": "The Rooster Knows",
+      "poem": "The copper rooster on Mabel's barn swings like a drunk looking for his door, and I've stopped pretending not to watch. All morning it pivoted east, then north, then back again\u2014the air itself becoming indecisive, thick, tasting of iron and coming rain. My neighbor used to say the vane reads what we can't yet feel, that the wind carries news from miles away, from places where the sky has already turned that shade of bruised plum. I'm sixty-three and I've learned to trust small trembling things: the way a heron freezes before the egret flies, how dogs refuse to settle in their beds, how my own left knee begins its creaking hours before the barometer drops. The rooster spun one final time just now, pointing due west where the clouds are gathering like a thought too large to finish, and I came inside and locked the cellar door because some warnings don't need words, just the spinning insistence of copper catching what the rest of us are still too stubborn or too blind to see.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000537",
+      "topic": "the quiet after fireworks",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "What the Dog Knows",
+      "poem": "The sky goes back to being just the sky.\nMy neighbor's porch light flicks off \u2014 he's done too.\nThe sulfur smell hangs thick. I hear a sigh\nfrom somewhere in the dark, or maybe two.\n\nMy daughter fell asleep against my chest\naround the eighteenth burst of red and gold.\nI didn't move. Her weight became the best\nexcuse I had to sit there in the cold.\n\nThe crickets start again their broken song,\ntentative, like they're checking if it's safe.\nI think about how nothing lasts that long \u2014\nnot even wonder on a child's small face.\n\nThe smoke drifts toward the trees. A bottle cap\ncatches the last reflected light, then dies.\nI know I should get up and close the gap\nbetween us and the house, but here's the prize:\n\nthis moment where the world forgets itself,\nwhere aftermath feels almost like a gift,\nwhere she sleeps on, some small and precious elf,\nand I am just the ground beneath her drift.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000676",
+      "topic": "an aquarium after the visitors leave",
+      "form": "free verse with crisp line breaks",
+      "title": "After Hours",
+      "poem": "The filter hums its solo through the dark.\nA neon tetra ghosts against the glass\u2014\nno crowd to press their faces, slack with awe.\nThe castle turret settles in the sand.\n\nOne angelfish circles what it knows:\nthis blue rectangle, this economy\nof oxygen and flakes at feeding time.\nThe snail leaves silver trails across the stone.\n\nNobody watches how the light refracts\nthrough water nobody thinks deep enough\nto see as anything but scenery,\na backdrop for the gift shop and the crowd.\n\nBut here, alone, the tank sustains its hum,\nits small and perfect dark, its measured cold.\nThe fish do not perform. They simply move\nthrough water that will hold them till they don't.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000841",
+      "topic": "a fox crossing a soccer field at dawn",
+      "form": "free verse with crisp line breaks",
+      "title": "Fox at Dawn",
+      "poem": "The fox crosses the field\nthe way a thought crosses a sleeping mind\u2014\noblique, necessary, leaving no apology.\n\nDew jewels its russet shoulder.\nThe goal posts stand like empty promises,\ntheir nets still holding nothing but air.\n\nIt does not run.\nIt does not hurry.\nOne paw, then another, each step\n\na small decision made in the dark hours\nbefore the sprinklers hiss alive,\nbefore the children arrive with their shin guards\n\nand their hunger for victory.\nThe fox knows something the field doesn't:\nthat crossing is enough,\n\nthat the other side waits\nindifferent and patient,\nthat nothing here is really owned.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 16,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000236",
+      "topic": "the smell of oranges in winter",
+      "form": "elegy without overt sentimentality",
+      "title": "The Crate",
+      "poem": "My mother kept them in the basement chill,\nthose dimpled spheres in wooden slats that smelled\nof citrus oil and something close to earth\u2014\nthe way a room smells when the furnace burns.\n\nShe'd bring one up on Sunday, slice it clean,\nthe knife releasing that bright, brief perfume\nthat died the moment air got at the flesh.\nWe ate them segment by segment, our fingers\n\nsticky, the white pith catching at our teeth.\nNow winter comes and I stand in the cold\nproduce aisle, grab one, bring it to my face.\nThe smell's the same\u2014that sharpness, that small shock\u2014\n\nbut I'm alone with it. The basement's gone.\nThe furnace silent. And my fingers, clean.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 17,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000741",
+      "topic": "a scarecrow after harvest",
+      "form": "imagist poem focused on concrete details",
+      "title": "October Stand",
+      "poem": "The straw man lists against November wind,\nhis burlap shirt unbuttoned at the seams.\nOne button eye hangs loose\u2014a thread of whim\u2014\nwhile crows ignore him now, or so it seems.\n\nThe fields are stripped. The combine came and went.\nHis job is finished, though no one fired him.\nJust standing there, his purpose spent,\na scarecrow when there's nothing left to rim.\n\nThe stuffing shows where deer have torn his side.\nHis stick arms angle down like tired prayer.\nRain-darkened straw clings where the mice would hide\nbefore the harvest tore the stubble bare.\n\nHe'll stand here through December's honest cold,\nuntil some farmer burns him come the spring\u2014\na totem of the stories farmers told\nabout what fear could do, what guards would bring.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 18,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_001047",
+      "topic": "a crane lifting glass above the city",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Operator",
+      "poem": "I've lifted worse than glass\u2014a man once, dead\nweight in a harness, swaying like a bell.\nThis pane's four tons of nothing, smooth and spread\nbeneath my hook like water in a shell.\n\nThe city's teeth grin upward at my cab.\nI thread it through the sky with one hand still,\nsmoke-break dangling, watching how the slab\ncatches the sun and throws it like a frill.\n\nTwenty years I've done this\u2014moved the world\none slab, one girder, one man's dream at a time.\nThe glass catches fire, gets folded, curled\ninto a building's face. I keep the time.\n\nMy daughter asked what I build. I said *light*\u2014\nthese windows, all this clarity and height.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 19,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001189",
+      "topic": "a library book returned with sand in its pages",
+      "form": "prose poem with poetic compression",
+      "title": "The Book of Beaches",
+      "poem": "The returned copy of *The Odyssey* still smells like coconut oil and salt. Sand trembles loose from the spine each time the librarian opens it\u2014not the fine powder of playground beaches but actual grit, tan and stubborn, the kind that lodges under fingernails for weeks. Someone read this in the sun, dog-eared page 247 where Odysseus finally sees Ithaca, and the particles settled into the gutter like tiny fossils. The due date slip shows three weeks overdue. No fine was paid, no apology left. But whoever held those pages wet their thumb to turn them, left sweat marks and salt rings that have now crystallized into ghosts of their own reading\u2014a map of where they've been, written in the margins of someone else's longing.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 20,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000262",
+      "topic": "an empty theater before rehearsal",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the House Light",
+      "poem": "O dimmer switch, you brass-plate god of gray,\nyour dial worn smooth by thirty years of thumbs,\nyou hang there waiting for the stage manager's say,\nwhile dust motes drift like idiot's light drums.\n\nI've watched you turn the house from black to gold,\nwatched audiences file in and settle down,\ntheir chatter dying as you did your work, bold\nambassador between the stage and town.\n\nRight now you're off, and all the seats sit bare,\nthe curtain's closed, no actor's yet to come.\nBut you already know what will occur there\u2014\nthe hum of bodies, breathing, holding some\n\nsmall hope they'll see themselves up on that stage,\ntransformed and true. You'll dim them to the dark,\nthe only mercy we can give this age:\na moment when the world becomes a spark.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

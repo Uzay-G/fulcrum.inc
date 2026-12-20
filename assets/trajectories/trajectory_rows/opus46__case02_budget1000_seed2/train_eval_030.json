@@ -1,0 +1,226 @@
+{
+  "run": "opus46__case02_budget1000_seed2",
+  "call_idx": 30,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000600",
+      "topic": "a fisherman mending a net at dawn",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Net",
+      "poem": "The fisherman's hands move before his brain wakes,\nmuscle memory older than coffee, older than thought.\nHis fingers know the knots\u2014the sheet bend, the clove hitch\u2014\nthe way a body knows how to breathe at 4 a.m.\n\nThe net spreads across his lap like a tired animal,\nmesh holes gaping where the rocks tore it yesterday,\nwhere the storm threw its tantrum against the breakwater.\nHe threads the needle with practiced aggression,\npulls the synthetic twine taut, knots it off with his teeth.\n\nOutside, the harbor is still dark and breathing.\nGulls haven't started their daily complaint.\nThe boats sit low in the water like sleeping cattle.\n\nHis coffee's gone cold on the wooden crate beside him.\nHis thumbnail is black where he crushed it last week.\nHis wife is still asleep in their narrow bed upstairs,\nand he's here in the boathouse doing what his father did,\nwhat his father's father did, this small resurrection\nof a net that will die again in a month, or two weeks,\nand be born again under these same hands\nin this same chair where the dawn finally breaks\nand the work is never finished and never really matters\nand means everything in the world.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_000419",
+      "topic": "the moon over a laundromat",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What the Moon Witnesses Through the Laundromat Window",
+      "poem": "The moon sees Mrs. Chen feeding quarters into machine number seven,\nher fingernails still stained with the restaurant's garlic and ginger.\nThe moon sees the teenager in the corner folding fitted sheets\nthat will never lie flat, never stop fighting her hands.\nThe moon sees the divorced man sorting colors from whites\nas if this sorting matters, as if anything matters at three a.m.\nThe moon sees the mother of twins asleep in the plastic chair,\nher chin tilted back, her mouth open like an empty pocket.\nThe moon sees the ghost-white socks accumulating in the lost-and-found bin,\norphans no one will claim.\nThe moon sees the fluorescent lights humming their terrible song,\nbrighter than the moon itself, erasing the moon's authority.\nThe moon sees the fabric softener dispenser's blue liquid never dispensing,\nhas never dispensed, will never dispense.\nThe moon sees the couple arguing in Spanish beside the industrial dryer,\nher hand on his chest, not pushing, just holding.\nThe moon sees the lint trap overflowing with the week's erasures,\nwith the small deaths of fibers.\nThe moon sees the child pressing her face against the warm glass,\nher breath clouding the view, then clearing, then clouding again.\nThe moon sees itself reflected in the spinning windows,\nmultiplied and trapped and turning, turning, turning,\ndoing laundry endlessly, never getting clean.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000925",
+      "topic": "a telescope pointed at a cloudy sky",
+      "form": "fragmentary modern lyric",
+      "title": "Aperture",
+      "poem": "The lens collects nothing but gray.\nA throat of cloud-stuff, gathering.\nI thought there were stars behind\u2014\nthe catalog promised them,\ncoordinates precise as prayer.\n\nInstead: this pearl-dense nothing,\nthis soft refuse of weather.\nThe eyepiece warm against bone.\nMy pupil dilates into absence.\n\nA plane passes, its wing-light\nmore real than anything I came for.\nThe scope trembles on its tripod,\npointing at the same blank canvas\nas my unaugmented eye.\n\nWhat difference does magnification make\nwhen there is nothing to enlarge?\nThe clouds don't part. They thicken.\nI see my own breath fogging the glass\u2014\nmoisture called up from living,\nfrom the body's small rebellion.\n\nBelow, the city glows orange,\nthat light scattering upward,\npolluting the sky I cannot see through anyway.\nPerfect symmetry: blindness matched with blindness.\n\nI lower my face from the instrument.\nThe naked sky spreads enormous and blank.\nSomehow this is what I wanted.\nSomehow this is exactly the aperture I needed\u2014\nwide enough to contain all my forgetting.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000087",
+      "topic": "an old dog dreaming beside a stove",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Old Dog's Testament",
+      "poem": "Listen, I've earned this spot by the cast-iron stove,\nthis throne of warmth where the linoleum buckles\nand the kettle's ghost-voice still hisses in my ears.\nForty-seven winters I've watched the fire-door glow,\nwatched it swallow cordwood and pine knots,\nwatched the family gather like moths\u2014\ntheir voices thin now, their hands uncertain on my head.\nI dream of the creek behind the barn, that cold shock,\nhow my legs still obeyed then, how the mud between my pads\nfelt like prayer. Now I smell the heat rising through my gray coat,\nfeel it enter my bones like a memory becoming real.\nThe boy\u2014he's a man now, isn't he?\u2014\nused to sleep here too, his small back against my ribs.\nWe were both burning then, full of some wild purpose.\nThe stove ticks and settles. I twitch my paws.\nIn this dream I'm running again through snow so thick it's almost sky,\nrunning toward something I almost remember,\nsomething that smells like his voice and tastes like coming home.\nBut the heat keeps pulling me back, back\nto this dark room, this red-eyed god,\nthis final good warmth before the long, long cold.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000545",
+      "topic": "a map with one town circled",
+      "form": "narrative poem in compact stanzas",
+      "title": "Waymark",
+      "poem": "The cartographer's red circle, thumb-worn,\nsits over Millbrook like a target or a wound\u2014\npopulation 847 according to the census\ntaken the year my mother left.\n\nI trace the line with my finger, the ink\nstill slightly raised, still slightly wet\nthough the map is thirty years old,\ncreased at the fold where it lived in his coat.\n\nHe never went back. Said the hills there\nheld their breath too long, that the Baptist church\nhad windows of such blue it made you doubt\nthe world existed anywhere else.\n\nNow I'm driving I-40 westbound at dawn,\nthe GPS a small tyranny on the dashboard,\nbut I've got his map spread across the passenger seat,\nthat red circle like a compass rose\npointing only backward.\n\nThe town appears: a traffic light, a Dairy Queen,\nthe skeletal remains of a textile mill.\nMain Street narrows to two lanes. I park\nwhere the map shows no parking existed.\n\nIn the diner, coffee tastes like his hands\u2014\ntobacco and metal and time\u2014\nand the waitress doesn't know me\nbut the booth knows me, the worn vinyl\nremembering the shape of my father's waiting.\n\nI fold the map carefully, the crease deep now,\nand drive out the way I came,\nthe circle burned into my vision like an afterimage,\nlike a place that exists only because someone\ndecided it mattered enough to mark.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000340",
+      "topic": "a grandmother's sewing drawer",
+      "form": "fragmentary modern lyric",
+      "title": "Threading",
+      "poem": "Needles bent like arthritic fingers, eyes gone cloudy.\nA thimble dented from decades of small collisions.\nSpools of thread\u2014burgundy, cream, a brown so old it's almost rust.\nButtons orphaned from coats no one wears anymore.\nA measuring tape curled like a snake in a shoebox.\nScissors with handles worn smooth by her grip, one blade slightly loose.\nBobbins wound tight, dense as her silences.\nA scrap of velvet\u2014wine-colored, the weight of it real in your palm.\nSafety pins linked together, a chain of temporary fixes.\nNeedle-threader, bent wire looped at the end, useless now.\nThe smell: metal, dust, something like old sweetness.\nHer wedding dress pattern\u2014still in the envelope, tissue paper brittle as old skin.\nA pincushion shaped like a strawberry, pins bristling like quills.\nSeam ripper with its little silver fork for pulling thread from thread.\nEverything here is about holding together what tears.\nEverything here is about keeping your hands busy\nso your hands don't shake.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000355",
+      "topic": "neon reflected in puddles",
+      "form": "fragmentary modern lyric",
+      "title": "Phosphorescence",
+      "poem": "The pink sign bleeds its cursive\ninto standing water\u2014\na word I can't read backwards,\nletters dissolving like medicine\nin the mouth of the street.\n\nAbove: the actual neon, rigid in its glass tube.\nBelow: its twin, uncertain,\nrippling when a taxi passes,\nwhen someone's heel breaks the surface.\n\nThe reflection swallows less light\nthan the source. Always a theft,\nthis doubling. The puddle's depth\nis maybe three inches\u2014\nI could cup it in my palms\u2014\nbut it holds an entire storefront,\nan entire night sky\ncompressed into asphalt's shallow cup.\n\nA woman steps through it.\nHer shoe erases blue.\nThe sign reforms itself\nbefore she reaches the curb.\n\nThere is no metaphor here.\nOnly this: the electric hunger to be seen,\nthe way light refuses to stay\nwhere it's meant to stay,\nhow it reaches down\ninto whatever will hold it,\nhowever briefly,\nhowever falsely,\n\nand we stand there watching\nboth versions flicker and fail.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001129",
+      "topic": "a tailor's chalk mark on dark wool",
+      "form": "prose poem with poetic compression",
+      "title": "The Chalk Line",
+      "poem": "The tailor's thumb presses the stick against charcoal wool, and a whisper of white appears\u2014ephemeral as breath on winter glass. This mark is instruction, is prophecy, is the skeleton beneath the garment that will soon hide it. The chalk dust rises in particles so fine they hang in the workshop light like suspended snow, like the ghost of precision itself. She draws the line from armhole to hem with the sureness of someone who has made this gesture ten thousand times, her wrist steady, her eye measuring the grain of the weave, the nap that catches light differently depending on direction. The mark will vanish when the wool is pressed with steam, when the needle replaces chalk with thread, when the temporary becomes the permanent. But now it exists in its purity\u2014a straight white promise on dark fabric, a boundary between what the cloth is and what it will become. Her fingers are stained with the residue of a thousand garments, chalk embedded in the whorls of her fingertips like a second set of fingerprints. This line she draws is not art; it is labor. It is the invisible architecture that makes the visible world wearable.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000579",
+      "topic": "a bicycle chained to a tree for years",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The Bicycle's Testimony",
+      "poem": "The chain has grown its own patina\u2014\ncopper-green whispers where steel met steel,\nand the lock, that small metal heart,\nhas rusted into a language only weather reads.\nThe tree's bark has swallowed the anchor point,\nsmooth scar tissue covering the wound,\nwhile the bike remains: chrome flaking like old paint,\ntires deflated to their final shape,\nspokes catching light they no longer deserve.\n\nSeasons have written themselves across the seat\u2014\nbird droppings, pollen, the dust of ten thousand\npassing footsteps that never stopped.\nThe handlebars point nowhere now,\nbent slightly leftward as if still turning\ntoward some destination the rider forgot,\nor chose not to reach.\nA child once traced its frame,\nleft her name in the rust with a stick,\nand the letters are still there\u2014\nfading, but there\u2014\nproof that someone saw it,\nthat it mattered enough to mark.\n\nThe tree will outlive it, of course.\nThe tree will eventually absorb it,\npull it deeper into the embrace of rings and growth,\nuntil the bicycle becomes the tree's secret,\nbecomes memory disguised as wood.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000788",
+      "topic": "a single shoe beside a canal",
+      "form": "meditative poem with a turn near the end",
+      "title": "What the Canal Keeps",
+      "poem": "A single shoe beside the water\u2014\nleather darkened by the rain,\nlaces still threaded through their eyelets\nlike a question no one asked.\n\nThe canvas toe points toward the opposite bank\nwhere willows lean down to drink,\ntheir green fingers trailing across the surface\nas if searching for what fell.\n\nI've watched the water long enough\nto know it takes nothing by accident.\nA glove, a child's toy, a wedding ring\u2014\neach object surrenders on its own schedule.\n\nThis shoe sits patient as a monument.\nThe rubber heel is worn smooth at one edge,\nproof of a particular weight, a particular gait,\nsome person's exact way of moving through the world.\n\nThe other shoe is gone.\nMaybe it floated downstream to the lock gates,\nmaybe it snagged on the canal bed's hidden branches,\nmaybe someone pulled it out and carried it home.\n\nBut standing here, I understand:\nthe shoe left behind is the one that remembers.\nIt holds the warmth of the foot that abandoned it,\nthe shape of a life that chose to step away.\n\nThe water doesn't judge what it swallows.\nIt simply holds what we release,\nand what remains on the bank\u2014\nthis small, patient leather\u2014\n\nteaches us that loss has weight,\nthat absence leaves its mark on solid ground.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000947",
+      "topic": "a piano left in an abandoned house",
+      "form": "short lyric poem",
+      "title": "Black Keys",
+      "poem": "The piano squats in the corner like a sleeping animal,\nits lid propped open on a stick,\ndust motes drifting through the cavity\nwhere strings still hold their tarnished breath.\n\nSunlight through the broken window\nfalls across the yellowed keys\u2014\nsome ivory chipped to the quick,\nothers darkened to the color of old teeth.\n\nA sparrow has built its nest\nin the space where middle C should sing.\nTwigs and lint and a blue button\nnest where hammers once struck felt.\n\nI press a key. The note arrives thin,\nalmost a question, almost a memory\nof a girl practicing scales,\nof someone's mother humming while she played.\n\nThe piano does not forgive the years\u2014\nit simply waits, listing slightly\ntoward the wall where roses climb\nthrough the frame where a mirror hung,\n\nstill holding the shape of song\nin its wooden bones,\nin the geometry of strings\nthat no one will ever touch again.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000885",
+      "topic": "a broken umbrella in a subway grate",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Umbrella Down",
+      "poem": "She dropped it Monday morning, rush hour,\nthe L train platform packed with bodies\npushing toward the doors. Black nylon,\naluminum spokes bent like arthritic fingers\u2014\nit tumbled through the grate, landed\non the third rail bed among the gravel,\ncigarette butts, a MetroCard from 2019.\n\nShe watched it settle there, one panel\ntorn open like a mouth, and thought\nabout her mother buying it at Target,\nthe receipt still in the jacket pocket.\nThe train pulled in with its metal screech.\nNobody stopped. The doors opened.\nShe stepped aboard with her wet coat.\n\nDown there it waits in the fluorescent flicker,\ncaught between the concrete and the void,\nits handle curved like a question mark,\ngathering moisture and the city's ash.\nSometimes a worker sees it on their route,\nnotes it, moves on. Sometimes it rains\nand the water pools around its broken ribs.\n\nShe never went back for it.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000693",
+      "topic": "a locksmith opening a stranger's door",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Locksmith's Mercy",
+      "poem": "The stranger's key is lost somewhere between\nthe grocery store and home, between the rain\nthat fell at three o'clock and now, at five,\nwhen darkness settles on the apartment stairs.\nI arrive with my leather pouch, my picks\narranged like surgeon's instruments, like teeth.\nThe lock is a Schlage, brass-bodied, worn smooth\nby twenty years of turning. I can feel\nthe binding pin before I see it\u2014that slight\nresistance that tells me everything: this lock\nhas never been changed, this door has held\nthe same secrets since the building was young.\n\nMy tension wrench trembles as the cylinder gives.\nClick. The mechanism surrenders. I turn the knob\nand step aside\u2014this threshold isn't mine to cross.\nThe stranger exhales, steps into the dark hallway,\nand I imagine what waits: the familiar smell\nof home, the particular arrangement of chairs,\nthe light switch at exactly the right height\nfor her hand. She thanks me. I nod. I think\nof all the doors that open for all of us daily\u2014\nsome with keys we've carried so long\nwe've forgotten we were ever locked out,\nand some that require a stranger's steady hands\nto remember what it means to come home.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000287",
+      "topic": "a small fire kept alive through the night",
+      "form": "short lyric poem",
+      "title": "Vigil",
+      "poem": "The embers breathe like something still alive,\ntheir rust-red hearts collapsing into themselves,\nthen flaring when you feed them the next stick.\nYour hands are warm on one side only.\nThe darkness beyond the circle is absolute\u2014\nnot absence of light but presence of weight,\npressing against your shoulders, your neck.\nYou cannot sleep. The fire requires this:\nyour attention, your small negotiations\nwith ash and oxygen, the way you coax\na flame from what wants to die.\nAround three, when cold moves deepest,\nyou remember your mother did this once,\nkept a fire through a winter night\nwhen the furnace failed, and you watched her face\nglow gold and hungry in the dark,\nwatched her refuse to let it go.\nNow the wood is almost gone.\nYou place the last piece carefully,\nand it catches like a prayer answered,\nblazing up to show you your own hands,\nstrange and temporary,\nholding back the night for one more hour.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_001036",
+      "topic": "a crane lifting glass above the city",
+      "form": "free verse with crisp line breaks",
+      "title": "Elevation",
+      "poem": "The crane's hook catches morning light,\na metal throat swallowing sky.\nBelow, the city breathes in gray exhaust\u2014\ndelivery trucks, the scrape of construction,\na woman's heels clicking the sidewalk\nwho will never look up.\n\nBut the glass rises.\nA sheet of it, maybe twelve feet wide,\ncatches the sun and fractures it\ninto a thousand small cathedrals\nthat slide across the neighboring buildings,\nacross the faces of workers eating sandwiches\nin their numbered office chairs.\n\nThe cable strains. The beam swings\u2014\nnot graceful, but honest,\na violent choreography of weight and angle.\nThe glass panel trembles,\nholding its breath of nothing,\nits pure transparency,\nas it climbs past the fortieth floor\nwhere the air tastes different,\nwhere wind moves through your ribs.\n\nAnd for a moment, suspended,\nthe city below becomes\na map of its own longing\u2014\nall those boxes stacked and waiting,\nand this one ascending thing,\nthis fragile mirror going higher,\nhigher,\ncatching what cannot be held.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 16,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_001193",
+      "topic": "a library book returned with sand in its pages",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Book of Shores",
+      "poem": "Sand falls from the spine like an hourglass running backward,\neach grain a small hour stolen from the beach,\nfrom someone's afternoon pressed between chapters\nof whatever story held them there\u2014\nsalt-worn pages curling at the edges,\nthat particular grit that works into everything,\ninto the crease of a paperback, the binding's cloth.\n\nI imagine the reader's wet thumb turning pages,\nthe book laid open on a towel, sun-bright and necessary,\nhow the story leaked into skin while skin leaked salt water\nback into the words. A transaction. An exchange.\n\nNow it returns to us, this borrowed thing,\nits margins written in small dunes,\nand I think: what arrogance, to expect books\nto stay clean, to remain what we made them\u2014\nbound and pristine, untouched by the world's insistence.\n\nBut then I see it differently: the sand\nis not damage but testimony. Each grain\na small anchor, proof that someone took this story\nsomewhere that mattered, somewhere real,\nwhere wind moved and salt air tasted of distance,\nwhere the book was less important than the beach,\nless important than being alive in the light.\n\nI brush the sand carefully into my palm\nand let it rest there\u2014warm, ordinary, absolute.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 17,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000185",
+      "topic": "a phone booth in a desert town",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Last Booth in Mojave Wells",
+      "poem": "The chrome receiver hangs like a dried scorpion,\nits coiled cord frayed at the base where teenagers\npicked at plastic in the summer of '89.\nDust collects in the coin slot\u2014pennies no one wants,\na dime from 1967 wedged deep as a fossil.\n\nBehind the glass, thermometer reads 127 degrees.\nA tumbleweeds snags against the folding door.\nSomeone carved initials: M + J, their love\nnow flaking in the heat, letters half-erased.\n\nThe booth still stands on Copper Avenue,\nacross from the shuttered Greyhound station,\nthe pharmacy, the Baptist church turned storage.\nIts light flickers nightly though no one calls,\nthough the phone company forgot it years ago.\n\nA woman drives through once a month\nfrom Phoenix, parks her Cutlass in the dust,\ndrops in quarters no one needs to validate.\nShe holds the handset, says nothing, listens\nto the hum of distance, to the sound of staying.\n\nWhen she leaves, the booth resumes its vigil\u2014\nstripped of purpose, full of purpose,\na prayer box for the vanished, a monument\nto the last time anyone here needed\nto speak across the miles just to be heard.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 18,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000547",
+      "topic": "a map with one town circled",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Circled Town",
+      "poem": "O ballpoint pen, your blue-black tip has blessed\nthis creased cartography, this paper worn\nat folded edges where a thumb has pressed\na thousand times. You traced that perfect ring\u2014\nnot hurried, not artistic, but assured\u2014\naround the name I cannot speak aloud:\nMillbrook, population 3,847,\nelevation 412 feet, two traffic lights,\nthe Elks Lodge on Sycamore, the diner\nwhere my mother drank her coffee black\nand watched the rain on Route 9.\n\nYour circle holds it like a stone in water,\nkeeps it from drifting into the unmarked white\nof all the roads I've traveled since, all towns\nI've driven through without stopping.\nThe ink has faded where my finger rests,\na blue thumbprint on the cartography,\nproof that I was here, that I was looking,\nthat I drew this boundary in ballpoint blue\nto say: this place. This small, ordinary place\nwhere nothing extraordinary happened\nexcept that I lived there, and the living\nis enough. Your simple ring, anonymous pen,\nhas made it sacred.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 19,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000028",
+      "topic": "a childhood kitchen remembered years later",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the Woman Who Owned the Linoleum",
+      "poem": "Dear Mother, I've returned to that kitchen only in memory,\nwhere the linoleum curled at its edges like dried apple skin,\nand the refrigerator hummed its single note all through the night\u2014\nthat sound I've chased in every kitchen since, that cold monk's chant.\n\nYou stood at the stove with your back curved like a question mark,\nsteam rising from the pot to fog your glasses, those thick-rimmed ones\nthat made your eyes enormous and kind. The chickpeas were boiling.\nI can smell them still, that earthy mineral smell, nothing fancy.\n\nThe sunlight came through the window above the sink in bars,\ndust motes spinning like they had somewhere important to be,\nand you would hum\u2014not songs, just sounds, frequencies of attention\u2014\nwhile your wooden spoon scraped the bottom of the pot.\n\nI want to tell you what I've learned about kitchens since then:\nhow they are the only honest rooms in a house, how hunger\nis the only language that never lies. How I've tried to recreate\nthat exact temperature of safety you made between the walls.\n\nBut I cannot. The linoleum is gone. You are gone.\nStill, sometimes I stand at my own stove and hum your hum,\nand the steam rises, and I am eight years old again,\nand you are just about to turn around and see me.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 20,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000718",
+      "topic": "a vending machine glowing in a motel hallway",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the Night Clerk",
+      "poem": "Dear Marcus, do you remember the humming?\nThat fluorescent box at the end of the hall\u2014\nthe one by the ice machine, where the carpet\nwore thin in a path like a scar\u2014\nit glows the color of a bruise turning yellow,\ncasting its light on the mint-green walls\nat three in the morning when I cannot sleep.\n\nThe Doritos bag catches the glare like a tiny sail.\nThe Snickers bars are aligned like coffins,\nand somewhere inside, a motor turns,\nkeeping everything cold and perfect and untouched.\nI stood there in my bare feet, Marcus,\nin the shirt you left behind,\nwatching my own face ghosted in the glass.\n\nThe machine knew nothing of our argument.\nIt offered only its static companionship,\nthe soft electrical song of a place\nthat asks nothing of anyone.\nI wanted to punch through and steal\na bag of chips I didn't want,\njust to break the spell of its patient waiting.\n\nBut I didn't. I stood there instead,\nand the vending machine stood with me,\nboth of us glowing in that terrible hallway,\nboth of us keeping our distance,\nboth of us filled with things\nwe would never give away for free.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

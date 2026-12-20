@@ -1,0 +1,182 @@
+{
+  "run": "fable5__case01_budget1000_seed1",
+  "call_idx": 18,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000292",
+      "topic": "a small fire kept alive through the night",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Banked Coal",
+      "poem": "Margaret, sixty-three, who tends the stove\neach winter night in her corner shop,\nhas learned the exact moment when to stop\nfeeding the fire\u2014how coals compress and move\n\nlike breathing animals beneath the ash.\nShe spreads them thin, then covers them with care,\na gray-white blanket settling through the air,\nand leaves them there to smolder, not to flash.\n\nAt two a.m. she wakes without alarm,\ndescends the creaking stairs in wool and shawl,\nlifts back the ash to find them burning small,\na buried ruby keeping vigil warm.\n\nShe stirs them gently, feeds them one more log.\nThe fire takes and holds. She climbs back up.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000129",
+      "topic": "a farmer listening to distant thunder",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The Waiting",
+      "poem": "Old Henry stopped the plow at three o'clock,\none hand upon the moldboard, listening\u2014\nthat low percussion rolling from the west,\nthe way his father's father learned to read\nthe sky before the radio, before\nthe satellite. He'd walked this field since '67,\nforty acres of his life turned black each spring.\nThe thunder came again, more certain now,\nthe way a letter sounds when sealed and stamped.\nHis wife was dead six years. His knees were shot.\nThe corn stood shoulder-high and needed rain,\nor didn't\u2014Henry couldn't tell anymore\nwhat crops required and what they could survive.\nHe closed his eyes. The sound moved closer still.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000967",
+      "topic": "a supermarket aisle during a blackout",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Fluorescent Tube",
+      "poem": "O pale rod burning in the dark, you hold\nMrs. Chen, age seventy-two, suspended here\namong the canned tomatoes, row on row of gold,\nwhile all the city's lights have disappeared.\n\nYour mercury hums alone above her head\u2014\none tube among a hundred, gone to black\u2014\nand she stands motionless beside the bread,\none hand extended, tracing her old track.\n\nFor forty years she pushed a cart through aisles\nlit up like heaven, humming with its song,\nthe fluorescent hymn that sold her small, clean smiles\nand made the ordinary hours long.\n\nNow you persist, a single breath of white,\nand she remembers: you are what makes night.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000732",
+      "topic": "a comet seen from a nursing home window",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "Mrs. Kowalski Watches",
+      "poem": "I've seen seventy-three winters from this chair,\nand now they tell me one more thing will fall\u2014\na ball of ice that's traveled everywhere\nbut here, through dark, to visit us at all.\nMy daughter drove me in at eighty-two,\nsaid \"Mother, you'll have nurses, TV, care,\"\nbut what I have is this: a window, true,\nand something burning through the winter air.\nThe other residents, they sleep or stare\nat programs flickering in the common room.\nI've kept my spot since August, watching there,\nmy cardigan, my blanket, my small bloom\nof breath against the glass. Tomorrow night\nthey say it peaks. I'll see it burn. That's right.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000950",
+      "topic": "a piano left in an abandoned house",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Steinway at Ashford",
+      "poem": "Margaret at twenty-three played Chopin here,\nher fingers bright as water on the keys,\nwhile outside 1952 turned cold and clear\nand her mother pruned the ornamental trees.\n\nThe bench still holds the dent where she would sit,\nher posture perfect, shoulders squared and high.\nThe ivory has yellowed, cracked a bit;\nthe pedals rest beneath a layer's dye.\n\nNo one has touched it since the day she left\u2014\nnot for the war, not for a man, not love,\nbut for the silence, for the way bereft\nher hands had grown of everything above.\n\nThe house exhales its dust through broken panes.\nThe music ebbs. The wood remembers pain.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000137",
+      "topic": "a satellite burning up over the ocean",
+      "form": "short lyric poem",
+      "title": "Reentry",
+      "poem": "Margaret watched the news at sixty-three,\nher husband's ashes scattered years before,\nand saw the satellite come down to sea\nlike something finally allowed to pour\n\nits light away\u2014a bright and falling thing\nthat crossed the dark in seconds, burning white.\nShe thought of how his last words didn't ring\nthe way she'd hoped; they flickered, came out light.\n\nThe fragment fell beyond the shipping lanes,\na metal body breaking into heat,\nand she sat in the kitchen's winter pains,\nremembering his hands, how they'd retreat\n\nfrom hers before the end. The ocean took\nwhat fell to it that night. She closed her book.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000648",
+      "topic": "a choir practicing in an empty school",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "After School, Room 127",
+      "poem": "The tenors lean against the radiator's hiss,\ntheir folders dog-eared, one man's wedding ring\ncatching the fluorescent flicker. Mrs. Kowalski,\nsixty-three next month, adjusts the alto line\u2014\nshe knows them all by breath, by how they shift\ntheir weight when something's hard. Outside, the buses\nidle in their rows. She counts them in: one-two,\none-two, and suddenly the air tastes like\nSeptember 1979, when she was young\nand sang in someone else's basement for\na boy who never came. These voices\u2014Jeremy\nwho works at Home Depot, Sandra with her\nthree kids waiting in the car\u2014they fill\nthe empty room as if it were a church.\n\nAs if it were enough.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000116",
+      "topic": "rain on a hospital window",
+      "form": "elegy without overt sentimentality",
+      "title": "Vigil",
+      "poem": "The rain rehearses what the doctors know:\nthat nothing stops, that all things fall and run.\nMargaret, seventy-three, has watched it flow\ndown glass since dawn, each drop a small undone\ndecision of the clouds. Her husband sleeps\nthree floors below, his breathing metered out\nby machines that count the minutes in their beeps.\nShe counts them too. The rain does not doubt\nits purpose\u2014it arrives, it leaves, returns.\nThe window holds it briefly, then lets go.\nA drop collects itself, hesitates, turns\nto silver light, and disappears below.\nShe rests her palm against the cool pane there.\nThe rain falls. Falls. She does not move her chair.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000432",
+      "topic": "a field where a house used to stand",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "What the Foundation Knows",
+      "poem": "The cellar's gone, but I know where it was\u2014\nthat slight depression where the timothy\ngrows darker green, where every April thaws\na little deeper than the rest. I see\n\nmy father's boot prints in the clay still, sharp\nas yesterday, though it's been forty years.\nThe fieldstone corner, worn down to its warp,\nmarks where the kitchen stood. No one clears\n\nthis acre now. The county let it go.\nI walk the perimeter each Sunday, tracing\nthe rectangle of what I used to know\u2014\nthe parlor here, the bedroom there, the bracing\n\nposts that held the second story up.\nThe earth remembers everything we built.\nIt drinks the rain like it's a final cup.\nMy mother's roses turned to silt.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000223",
+      "topic": "a cracked teacup on a windowsill",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to Thomas, Five Years After",
+      "poem": "Dear Thomas, I found it this morning\u2014your cup,\nthe one with the blue rim you chipped on the sink\nthat Tuesday in March when you'd stayed up\nall night with the sick calf. I didn't think\n\nI'd kept it. The cabinet's been full for years\nof matching sets, white ones, the practical choice.\nBut there it sat, gathering dust and my tears,\nthat small broken thing. I heard your voice\n\nsaying \"it's fine, it holds the tea just the same\"\u2014\nand you were right, always right in that way,\nseeing use where others saw only shame.\nThe crack catches light on this November day\n\nand spills it across the sill like a map\nof everywhere we were, everywhere gone.\nI'm drinking from it. The broken cup helps.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000295",
+      "topic": "a small fire kept alive through the night",
+      "form": "fragmentary modern lyric",
+      "title": "The Vigil",
+      "poem": "Mrs. Chen, seventy-three, tends the brass bowl\nwhere her husband's photograph curls at the edges\u2014\nthe fire small, deliberate, kept alive since four\nwhen the doctor called. She adds a stick of sandalwood.\nThe ash collects like snow that never melts.\nHer daughter slept an hour. The clock reads two.\nOutside, the street is empty as a held breath.\nShe has kept other fires: the stove in '62,\nthe lamp beside his bed when pneumonia came.\nThis one is different. This one is hers alone.\nThe embers pulse\u2014a heartbeat, then a sigh.\nShe thinks of his hands, how they always found\nthe warm place on her back. She feeds the flame.\nIt doesn't ask. It only takes what's given.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000262",
+      "topic": "an empty theater before rehearsal",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the House Light Dimmer",
+      "poem": "O brass knob worn by thirty years of hands,\nyou sit beside the wings where Marcus waits\u2014\nthe stage manager, sixty-three, who stands\neach dawn to coax the theater from its gates.\n\nThe auditorium breathes darkness still.\nThree hundred seats face nothing but the void.\nHe turns you slowly with his practiced will,\nand forty lamps above begin their void\u2014\n\nnot all at once, but gradual as thought,\nthe empty stage emerging row by row,\nas if the world itself were being brought\nfrom nowhere into being, soft and slow.\n\nYou are the joint between the dark and sight,\nthe marriage of his touch and naked light.\nHe holds you like a prayer he can't recite.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001098",
+      "topic": "a language class practicing apologies",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "Conjugating Regret",
+      "poem": "Mrs. Kowalski, seventy-three, repeats \"I'm sorry\"\nin present tense, her accent still the old Warsaw.\nThe fluorescent strips hum above the folding chairs.\nShe says it wrong\u2014*I am sorry*\u2014but the teacher nods,\nwrites nothing down. Around the table, seven mouths\nshape apologies in the conditional: *I would be*.\nA man with trembling hands tries *I had been sorry*,\npast perfect, as if sorrow works like that, layered,\nretrievable. But Mrs. K. knows better. She has held\nher daughter's silence for nineteen months, a gap\nthat fills with words she cannot make in English\u2014\nthe *I'm sorry* of a mother who took her own side\nin an argument about a man, a choice, a life.\nNow she practices the grammar of repair,\nconjugating tense by tense, as if the right verb form\ncould resurrect what simple negligence destroyed.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000204",
+      "topic": "migrating birds over a parking lot",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Margaret Watches Them Go",
+      "poem": "Margaret, fifty-three, who'd worked the lot\nattendant's booth for twenty-two years, stood\nwatching the geese ink themselves across asphalt,\ntheir shadows quick as thought, then gone for good.\n\nShe'd counted cars, not birds\u2014the daily tally\u2014\nbut something in October's slant light made\nher notice how they navigated the valley\nbetween the strip mall and the shopping arcade,\n\nhow one fell back (an injury? age?) and circled\nwhile the others held their V without a break,\nthe whole formation bending, then it spiraled\ndown toward the pond behind the garden rake\n\nand mulch bags. She thought of her daughter's postcard\nfrom Seattle, three years unvisited. The birds\nclimbed higher than the mall's sign. Margaret's card\nhad said: \"I'm happy here.\" No other words.\n\nShe locked her booth and drove home through the dusk,\nknowing they would return next spring. They always do.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000490",
+      "topic": "a greenhouse in late autumn",
+      "form": "fragmentary modern lyric",
+      "title": "Mrs. Thorne's Last Tomato",
+      "poem": "The glass panes sweat. November air\npresses against her fifty-three years\nof tending\u2014tomato vines gone woody,\ntheir leaves the color of old pennies.\n\nShe mists them anyway. The nozzle\ncatches light that won't sustain them.\nOne fruit, still green, still hardening\non a vine she'll pull tomorrow.\n\nShe doesn't take it in. Leaves it\nwhere it hangs, a small refusal,\nher hand on the thermostat dial,\nturning down the heat degree by degree.\n\nThe glass will fog. The plants will drop.\nWhat grows here dies here.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 16,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000387",
+      "topic": "bees inside a ruined chapel",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Beekeeper's Daughter Speaks",
+      "poem": "I came here after Father died, to see\nwhat he had left behind in that stone nave\u2014\nthe hives stacked where the altar used to be,\nten thousand workers in their wooden grave.\n\nThe roof was open to the April sky,\nand they had built their combs across the pews,\nmade gold where priests once lifted chalices high,\ntheir humming less a hymn than what we lose.\n\nI didn't light the smoker. Instead I stood\namong the broken hymn books, let them land\non my bare arms\u2014they knew me, understood\nthe daughter's scent, the steadiness of hand.\n\nOne crawled across my wedding ring and stayed.\nI watched it taste the metal where he's laid.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

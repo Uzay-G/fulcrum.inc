@@ -1,0 +1,281 @@
+{
+  "run": "haiku45__case00_budget1000_seed0",
+  "call_idx": 6,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000180",
+      "topic": "a garden after everyone has moved away",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Garden on Maple Street",
+      "poem": "The tomatoes split themselves open on their stems\nnobody bothered picking them. The cages rust\nwhere they held green weight all summer. A coffee mug\nsomeone left on the deck\u2014blue, from the Marriott\u2014\ncollects rain and leaves like a tiny unplanned fountain.\n\nThe zucchini grew monstrous and fell. The basil\nwent to seed in purple spikes. The front path\nthe woman walked every morning checking for beetles\ngrows over with clover now. I see where she kneeled,\nthe darker soil still holding the shape of her hands.\n\nThe fence they built together\u2014he hammered, she measured\u2014\nsplits at the joints. Two tomato plants\nhave grown wild between the boards. In August\nthey'll flower anyway. In fall\nsomething will find them and eat their fruit.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000550",
+      "topic": "a map with one town circled",
+      "form": "fragmentary modern lyric",
+      "title": "Navigation",
+      "poem": "The circle is ballpoint pen, 1987,\nthe ink now brown as old blood.\nSomeone pressed hard\u2014you can feel it\non the reverse, the town's name\nraised like a scar: Millbrook.\n\nPopulation 3,200 then.\nThe map is Texaco, the creases\nworn through at the fold.\nA coffee ring (Styrofoam cup, the 80s)\nblooms around the marked town\nlike a halo or a stain.\n\nNo notes explain the circle.\nNo dates. Just the pen's committed loop\nand the roads radiating outward\nin their thin red lines\u2014\nall the other towns\nleft unmarked, left behind.\n\nThe map smells like a glove compartment,\nlike decisions made in a car\nwith the radio on.\n\nSomeone was heading there.\nSomeone circled the place they meant to arrive.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001155",
+      "topic": "a piano lesson heard through an apartment wall",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "Through the Wall",
+      "poem": "The neighbor's kid starts on middle C again,\nsame wrong note she hit yesterday, the day before.\nI can picture the teacher's finger pointing\u2014\nthere, *there*\u2014while the girl's small hands\nfreeze above the keys like she's forgotten\nwhat her own fingers know.\n\nThree measures in, she stops.\nSilence. Then the teacher plays it through,\neach note deliberate as someone\nplacing coins on a table one by one.\n\nThe girl tries. Closer this time.\nI've learned the piece now, waiting for her\nto get it right. My coffee goes cold\nin the cup I hold against my chest.\n\nWhen she finally plays it clean,\nno hesitation, just the pure\nrun of eight notes like water\nfinding the low place\u2014\n\nI don't clap. I just sit there\nin my dark room, on her side\nof the wall, listening to her\ndo it again, and again, and\nget it right.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000178",
+      "topic": "a garden after everyone has moved away",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "What Grows Here Now",
+      "poem": "The tomato cages still stand in their rows,\nrusted orange, holding nothing but air.\nYour pencil marks on the shed\u2014\"6/15, beans up\"\u2014\nhave faded to ghost-script I can almost read.\n\nThe mint has taken the whole east corner.\nIt smells exactly as it did when you pinched it\nbetween your thumb and the letter you were writing,\nthe one you never sent.\n\nI pulled the dead zucchini vines last week.\nThree of them had split open from the inside,\nseeds scattered like small accusations.\nThe soil still holds the shape of your knees.\n\nThe apple tree drops fruit no one picks.\nThey rot where they fall, sweetening the ground.\nI thought you should know this continues\u2014\nthe useful work of damage, the quiet\n\npersistence of roots you set in place\nbefore you learned how to leave.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000094",
+      "topic": "a letter found inside a library book",
+      "form": "prose poem with poetic compression",
+      "title": "Bookmark",
+      "poem": "Found between pages 147 and 148, a letter folded twice, the creases worn soft as cloth. The ink has faded to the color of old tea. *My dearest,* it begins, then nothing\u2014the rest addressed to someone who read these same words forty years ago, maybe fifty. The handwriting slopes left, urgent. On the back of the envelope, a grocery list in different hand: milk, eggs, bread, the ordinary needs. I held both pieces\u2014the passionate declaration and the mundane accounting\u2014like a scale that would never balance. The book itself was *Collected Poems*, checked out seventeen times according to the stamp inside the cover. I don't know if she ever wrote back. I don't know whose hand held this page, whose eyes traced these particular words hoping for different ones to follow. I returned the letter to its pages, closed the book, and shelved it spine-out where someone else might find it. The librarian didn't ask questions when I checked it out.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000822",
+      "topic": "a rooftop garden above traffic",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Keeper",
+      "poem": "I come up here mornings before the lights change,\nbefore the horns start their argument below.\nSeventeen tomato plants in reclaimed crates,\neach one I've named for someone who left.\nThe soil cost more than I expected\u2014\ndark as the inside of a good boot, expensive.\nDown there, they're already bumper to bumper,\ntheir exhaust rising like a second weather system.\nI deadhead the basil with my thumbnail.\nThese leaves don't know about the gridlock,\nthe thousands of small surrenders happening beneath them.\nMy neighbor thinks I'm foolish, dragging water upstairs\nin five-gallon buckets, talking to the eggplants.\nBut look: something breaks open here without asking permission.\nSomething refutes the asphalt with its particular green.\nI tie twine between the stakes, patient work,\nthe way you'd lace a boot that belonged to someone gone.\nThe city roars. The plants harden their waxy skins.\nI'm still here, still reaching for something that grows.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000530",
+      "topic": "the quiet after fireworks",
+      "form": "narrative poem in compact stanzas",
+      "title": "After the Shells",
+      "poem": "The smoke hangs in layers\u2014\nblue at the bottom, gray above,\nthen nothing. My ears ring\nwith the absence of sound,\nthat high frequency hum\nthat means they're still working,\nstill processing the last report.\n\nOn the grass, a child's sparkler stick,\nbent at the middle, its cardboard burnt\nto the color of old pennies.\nSomeone's shoe print fills with dew.\n\nThe parking lot empties in reverse\u2014\ntaillights, then brake dust,\nthen the sound of the gate chain\nbeing wrapped around its post.\n\nI stay to watch the smoke separate\ninto weather, into nothing particular.\nA moth circles the last streetlamp,\nconfused by its sudden importance.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000771",
+      "topic": "a ferry horn in dense fog",
+      "form": "imagist poem focused on concrete details",
+      "title": "Fog Horn",
+      "poem": "The three-second blast arrives before the ferry itself\u2014\na sound that separates into layers:\nthe brass complaint, the metal vibration in your chest,\nthe silence after that seems to swallow the dock.\n\nForty-three pilings groan in response.\nThe water, invisible, laps against wood darkened\nto the color of wet newspaper.\n\nA child's hand finds your coat pocket.\nShe cannot see the boat. Neither can you.\nOnly the horn knows where it is,\npulling itself through the gray by sound alone,\nthe way a blind man reads a doorway.\n\nTwo minutes later: the hull emerges.\nSolid. Inevitable.\nThe horn falls silent.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000314",
+      "topic": "a museum guard at closing time",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "The Last Hour",
+      "poem": "He empties the trash from Gallery Three\u2014\na crumpled museum map, a receipt from the caf\u00e9,\nsomeone's child's drawing of the Caravaggio.\nHe checks the temperature gauge: 71.2 degrees.\nHe straightens the velvet rope.\nHe counts the security cameras blinking their small red eyes.\nHe notices the fingerprint on the glass case\u2014\nthumb and forefinger, someone measuring the width\nof something precious. He does not wipe it away yet.\nHe locks the medieval manuscripts in their climate-controlled vault,\neach page numbered, catalogued, archived from touch.\nHe walks the empty corridors where his footsteps\nare the only sound, amplified, belonging to no one.\nHe checks the bathroom stalls, the supply closet,\nunder the benches where coins gather like prayers.\nHe sets the alarm system: 4-7-2-3-9.\nHe turns off the lights in sequence\u2014\nfront gallery, east wing, the Renaissance room\u2014\nuntil only the exit signs glow green,\nand he stands in the dark with forty years of strangers\nstill suspended in frames behind him.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000715",
+      "topic": "a vending machine glowing in a motel hallway",
+      "form": "fragmentary modern lyric",
+      "title": "3 AM at the Desert Winds",
+      "poem": "The machine hums its fluorescent prayer\u2014\nDoritos, Cheetos, something called Combos\narranged like reliquaries behind scratched plastic.\nA quarter someone left in the coin return,\nheads up. The carpet smells like bleach\nand the previous tenant's cigarettes.\n\nThrough the hallway window, the neon sign\nflickers: VACANCY / VACANCY / VACANCY.\nSomeone's ice bucket sits abandoned\noutside room 127.\n\nI press B7. Nothing happens.\nPress it again. The coil turns slowly,\nmethodical as a clock mechanism,\nand the bag drops\u2014\nthat small violence, the fall\ninto the metal chamber below.\n\nMy fingers find it, still warm.\nOutside, the desert breathes against the glass.\nThe machine goes back to humming,\nwaiting for the next person\nwho cannot sleep.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000612",
+      "topic": "a closed amusement park in rain",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Operator's Last Shift",
+      "poem": "I came to drain the pools before the rust\ntook everything. The Tilt-A-Whirl still held\nits rain like forty coffee cups, each seat\na place where someone screamed or held hands\nor sat alone. I ran my finger through\nthe water, tasted it\u2014just metal, just\nthe taste of time. The ticket booth had letters:\n\"We'll Be Back.\" That was '09. The paint\nchips fall like snow in August here. I found\na child's shoe under the Scrambler, pink,\none lace still knotted. Left it where it was.\nThe carousel horses' eyes gone milky white,\ntheir poles slick and singing when I touched them.\nI locked the gate at five, same as always.\nSame turn of the key. The hinges didn't\nneed me anymore, but I came anyway,\nwalking the perimeter in rain that fell\nlike it was sorry, like it knew something\nthe sun had forgotten about this place.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000754",
+      "topic": "a tailor measuring a wedding suit",
+      "form": "prose poem with poetic compression",
+      "title": "The Tailor's Arithmetic",
+      "poem": "The groom stands on the platform in his father's shoes, which are too narrow. The tailor kneels with pins between her teeth like a seamstress from another era, her measuring tape draped across her shoulders. She calls out numbers\u201432, 18, 9\u2014and writes them in a ledger bound in black cloth, pages yellowed at the edges. The inseam requires three measurements because his left leg is slightly shorter, a fact he's never mentioned to anyone. She notes this without comment, her fingers working the cloth at his shoulders, at his collarbone. The groom watches his reflection in the three-way mirror, seeing himself multiplied, and in each version his shoulders seem to shrink. Outside, traffic passes. The tailor breathes through her nose, concentrating. When she stands, she is exactly five feet tall. She hands him a ticket\u2014number 47\u2014and tells him to return in two weeks. He descends the platform carefully, as if the floor might give way.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000861",
+      "topic": "a passport photo booth in a train station",
+      "form": "imagist poem focused on concrete details",
+      "title": "Platform Four",
+      "poem": "The booth smells of spent flash and vinyl seats.\nA woman adjusts the height lever\u2014\nthree clicks down\u2014and the stool sighs.\nBehind the curtain, her face hollows\nunder fluorescent rings.\nThe camera's shutter sounds\nlike a paperclip striking glass.\nShe emerges holding four identical squares,\nstill warm, her expression caught\nbetween a smile she abandoned\nand the one she's practicing now.\nShe holds them at arm's length:\nthe woman who will cross borders,\nthe woman who stayed in this station\nfor ninety seconds.\nBoth real.\nBoth hers.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000712",
+      "topic": "a vending machine glowing in a motel hallway",
+      "form": "ode to an ordinary object",
+      "title": "Fluorescent Mercy",
+      "poem": "You hum through the 2 a.m. dark,\nyour plastic face a small cathedral\u2014\nrows of chips arranged like offerings,\neach bag its own bright prayer.\nThe coil tightens, releases,\na mechanical kindness to the insomniac,\nthe worried father, the woman\nwho couldn't sleep in 204.\nYour light catches the scuffed linoleum,\nmakes it shine like something precious.\nInside your glass, the vending company's logo\nfades under the fluorescence\u2014\nsomeone's name on a service contract,\nsomeone's job to keep you stocked.\nYou cost nothing to stand there,\neverything to the hand that reaches.\nThe dollar bill catches, and you wait,\npatient as a saint,\nwhile someone decides between salt and sweet,\nbetween hunger and the smaller comfort\nof a cold can sweating in their grip.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000250",
+      "topic": "a child learning the names of clouds",
+      "form": "fragmentary modern lyric",
+      "title": "Nomenclature",
+      "poem": "The book shows cumulus\u2014\ncotton, she says, though cotton\ndoesn't move like that, doesn't\nbreak apart at the edges\ninto smaller cottons. Stratus,\nthe teacher writes on the board.\nA sheet. A ceiling. She learns\nthe Latin roots, the names\nfor what she's always seen\nbut never held still long enough\nto call anything. Cirrus,\nthose thin ones, fingernail\nscratches across the blue.\nShe points at the window.\nThat one? Altocumulus.\nThat one? Just wind, I tell her,\nwhich isn't a name at all.\nShe looks at me like I've failed\nat something simple. Outside,\na cloud dissolves into nothing\u2014\nnot a name, just the forgetting\nof a shape she almost knew.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 16,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000172",
+      "topic": "a garden after everyone has moved away",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Tomato Cage",
+      "poem": "Rust blooming across the metal joints\nwhere no tomatoes will climb this year,\nthe three legs still splayed wide\nas if bracing for weight that won't come.\nA single leaf\u2014last season's, papery\u2014\ncaught in the lowest ring.\nNo one untwisted the wire\nwhen they loaded the truck.\nNo one thought it worth taking.\n\nI recognize the particular angle\nof something left behind not from neglect\nbut from the quick math of moving:\nthis stays, this goes, this doesn't matter.\nExcept it does\u2014the way rust\nhas found every seam, every overlap,\npatient work of months,\nthe garden's one remaining task,\nthe only thing still growing here,\nslow and necessary as grief,\nbut quieter, asking nothing,\njust the metal returning\nto what it came from.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 17,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000209",
+      "topic": "migrating birds over a parking lot",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "Inventory of Departure",
+      "poem": "The cardinal at 6:47 a.m., perched on the light standard.\nThe flock of starlings splitting the clouds above aisle C.\nForty-three shopping carts arranged like sleeping animals.\nThe shadow of wings crossing the reflective stripe.\nAsphalt still wet. Oil rainbows. Crushed bottle glass.\nTwo birds colliding with the window of the closed pharmacy.\nA feather\u2014white-tipped, still warm\u2014on the hood of a Subaru.\nThe woman in the minivan, watching, lunch bag unopened.\nThe sound of beating, urgent, against the glass doors.\nMigration routes drawn by instinct over concrete poured in 1987.\nSeventeen birds, then twenty-three, then a number too large to count.\nThe flock moves northeast toward the tree line, away, always away.\nOne lagging. One circling back.\nThe sky they navigate is the same sky reflected in puddles near the dumpsters.\nWhere they're going: marshland, safe corridors of cattail and current.\nWhere they are: a place that was once a field.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 18,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000100",
+      "topic": "a letter found inside a library book",
+      "form": "fragmentary modern lyric",
+      "title": "Bookmark",
+      "poem": "Between pages 247 and 248,\na postcard addressed in blue ink\nto someone named Margaret.\nThe stamp is Swedish, 1987.\n\n*Dear M\u2014* it begins.\nNothing after that. The sentence\nstops mid-thought, or mid-feeling,\nthe way a hand stops\nwhen it forgets what it wanted to say.\n\nThe book's due date slip shows\nit circulated seven times.\nSeven readers before me\npassed through these pages\nwithout noticing the half-written apology,\nthe address crossed out in haste.\n\nThe postmark says October.\nWinter was coming.\nMargaret never received this.\nOr she did, and returned it,\nand someone\u2014ashamed or grieving\u2014\nslipped it back between the words\nlike a pressed flower meant to mean something.\n\nI read the book twice through.\nI read around the postcard,\nthe way you read around a closed door.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 19,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000092",
+      "topic": "a letter found inside a library book",
+      "form": "short lyric poem",
+      "title": "Bookmark",
+      "poem": "Pressed between pages 187 and 188,\na postcard from 1987\u2014\nthe Outer Banks, a lighthouse\nno one's visited in decades.\n\nOn the back, in blue ballpoint:\n*Got here Tuesday. The light still works.\nYou should see it.*\n\nNo signature. No date sent.\nThe stamp shows a president\nalready dead when the card arrived,\nif it arrived at all.\n\nSomeone shelved this book\nwithout noticing. Or noticed,\nread those seven words,\nand chose to leave them here\u2014\n\na message to whoever\npulled this particular spine\non this particular afternoon,\na stranger's small insistence\n\nthat something was worth seeing,\nthat the light was still burning,\nthat they had stood there\nand wanted to say so.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 20,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000959",
+      "topic": "a piano left in an abandoned house",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "Inventory",
+      "poem": "The bench worn smooth on the left side only.\nForty-three keys that won't sound.\nA coffee ring on middle C, rust-colored, old enough to be mineral.\nSheet music for \"Clair de Lune,\" the corner folded where someone's thumb caught it.\nMouse droppings in the sustain pedal.\nIvory yellowed to piano-key yellow, which is its own color now.\nA child's pencil mark on the fallboard: \"Sarah 1987.\"\nThe dampers stuck mid-rise like hands mid-prayer.\nDust thick enough to write in, which someone did: a heart, a question mark.\nThe lid propped open with a stick, though there's nothing left to air out.\nStrings visible now, some corroded to cinnamon.\nA bobby pin wedged between D and E flat.\nThe whole thing listing slightly east toward the window.\nNo one has touched this in so long the silence sounds different\u2014\nnot absence, but presence, the weight of all those notes\nheld down and held down and never released.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 21,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000140",
+      "topic": "a satellite burning up over the ocean",
+      "form": "narrative poem in compact stanzas",
+      "title": "Reentry",
+      "poem": "The tracking station lost it at 2:43 AM,\na blip that stuttered once, then nothing.\nForty-seven kilograms of aluminum and solar cells\nbeginning their argument with atmosphere\u2014\nfriction singing frequencies no ground receiver\nwould ever catalog.\n\nA fishing boat eight miles offshore\nsaw the streak: not a star, too close,\ntoo green at the edges. The captain\nnoted it in the logbook's margin,\none sentence between tide readings.\n\nBy dawn, the ocean had closed\naround whatever fell. Somewhere\nin that dark column, a camera\nbuilt to map ice shelves\nwas already cooling, salt water\nfinding the smallest circuit boards,\nthe patient work of dissolution\nbeginning its mathematics.\n\nThe captain's logbook sat in the pilothouse,\nits one-sentence witness already fading\nwhere coffee had spilled across the page.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 22,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001000",
+      "topic": "a storm drain carrying cherry blossoms",
+      "form": "fragmentary modern lyric",
+      "title": "April Drain",
+      "poem": "The metal grate holds them first\u2014\npink petals in the cross-hatched square,\neach one a small coin someone forgot\nto spend. Water backs up, patient,\ntouching the underside of flowers\nbefore pulling them through.\n\nBelow, in the dark\nribbed tunnel, they travel\nin small rafts of themselves,\nbillions of cells that opened\nfor five days now moving\ntoward the river's mouth.\n\nA boy crouches, watching one\ncatch on a edge of rust.\nHe doesn't retrieve it.\nThe current wins, as it always does\u2014\npetals tumbling past the pipe's\nconcrete elbow, toward the culvert,\ntoward the bay where they'll dissolve\ninto whatever blooms there next.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 23,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000338",
+      "topic": "a grandmother's sewing drawer",
+      "form": "meditative poem with a turn near the end",
+      "title": "What Remains in the Drawer",
+      "poem": "The spools sit in their wooden slots\u2014\nseventy years of thread colors\nshe'll never use again.\nRust-brown silk from a dress\nthat fit her daughter once.\nA needle threaded still,\nabandoned mid-repair,\nthe fabric long gone to dust.\n\nThimble dented from her thumb,\nbuttonhole scissors with one blade\nthat doesn't close quite right\u2014\nshe worked around it,\nlearned its particular angle.\n\nI find a receipt dated 1987,\nprice of elastic, two dollars,\ngrocery store on Maple Street.\nThe store is a dental office now.\n\nMy hands are smaller than hers were.\nI test the scissors,\nfeel where her grip shaped the metal,\nand something turns\u2014\n\nnot toward meaning,\nbut toward the simple fact\nof the drawer closing again,\nthe spools waiting in darkness,\nas if waiting were a kind of work.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 24,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001133",
+      "topic": "a tailor's chalk mark on dark wool",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Line",
+      "poem": "A tailor's chalk leaves a ghost path\nacross charcoal wool\u2014\none continuous mark from shoulder seam\nto where the hem will break,\na whisper of calcium carbonate\nworn from a stick small enough\nto fit between two fingers.\n\nThe woman who drew it\nhas drawn ten thousand such lines.\nHer eyes are not what they were.\nShe squints toward the window.\n\nBut the mark itself\nis almost beautiful\u2014\nnot quite white, not quite visible\nuntil light catches it at an angle,\nand then it's everywhere,\na path that must be erased\nbefore the suit is worn,\nbefore it becomes\nsomething other than instruction.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 25,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000415",
+      "topic": "the moon over a laundromat",
+      "form": "fragmentary modern lyric",
+      "title": "Lunar Wash",
+      "poem": "The fluorescent hums its single note.\nA woman folds fitted sheets\u2014\nthe corner trick her mother showed her,\nhow to make two into one smooth rectangle.\n\nOutside, the moon sits\nbehind the Dumpster, patient,\nthe color of detergent foam.\n\nInside: the spin cycle's tremor,\na child's sock pressed against the dryer glass,\nlint from a hundred other lives\ncollecting in the trap.\n\nShe doesn't look up.\nThe moon doesn't either.\nBoth of them know about waiting\u2014\nhow long it takes for things to dry,\nhow the light keeps changing\nwhile you're not watching,\nhow you return to find\nwhat you left is still there,\nstill damp,\nstill yours.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

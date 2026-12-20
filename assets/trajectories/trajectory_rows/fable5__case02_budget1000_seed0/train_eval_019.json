@@ -1,0 +1,171 @@
+{
+  "run": "fable5__case02_budget1000_seed0",
+  "call_idx": 19,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000391",
+      "topic": "a radio playing in another apartment",
+      "form": "free verse with crisp line breaks",
+      "title": "Through the Wall",
+      "poem": "The neighbors' radio bleeds through at 6 a.m.\u2014\na jazz station, alto sax climbing the scale\nlike someone hauling themselves up a rope\nthey've tied to nothing. I lie still,\nmy wife already gone to her shift at the hospital,\nthe sheets still holding her shape. The music\nframes each small sound: the fridge's gasp,\na car door, a man's voice saying something\nI can't quite hear but recognize as apology.\nI learned last week their son was arrested,\nsaw him once in the hallway in a borrowed suit,\nhis mother's hand on his shoulder like a bird\nthat might fly away. Now the sax bends\ninto something blue and searching, and I think\nof my father, who drove a milk truck for thirty years,\nwho played trumpet in the basement on Sunday mornings\nbefore the neighborhood woke\u2014the same song over,\nover, never getting it right, never stopping.\nI get up without turning on lights,\npour coffee in the dark, and listen\nas the music swells against the thin wall\nbetween us, between everyone, that wall\nthat holds nothing back, really,\nlets everything through.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000279",
+      "topic": "a river under an abandoned bridge",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "What the Current Knows",
+      "poem": "The river slides beneath the bridge my father\nbuilt in '82, its steel grown orange as old coins,\nthe bolts loose now, weeping rust into water\nthat no longer needs the crossing. I stand alone\nwhere the graffitied underside holds names\u2014\nMarcus loves Dee, 1997, the letters already fading\nlike breath on cold glass. The current moves\nwith the weight of someone's entire life: the grocery clerk\nwho used this route to work until the new road opened,\nthe boy who carved his sweetheart's name and drowned\ntwo summers later three counties north. I watch\nthe water take a plastic bag, a Styrofoam cup, the way\nit takes everything eventually, gently, without ceremony.\nThe bridge hums when a truck passes\u2014still used, still standing,\nthough fewer now, and fewer. I think of my father's hands,\nhow they steadied the theodolite, how sure he was\nthe crossing would matter forever. The river knows better.\nIt knows that structure and flow cannot marry,\nthat what we build to last gets slowly swallowed.\nI drop a stone and watch the circles break apart,\nreform, break apart again\u2014the river's only answer\nto the weight we leave behind, its patient, glittering reply.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000801",
+      "topic": "a pianist playing for a silent film",
+      "form": "imagist poem focused on concrete details",
+      "title": "Accompanist",
+      "poem": "The pianist's left hand trembles at the trill\u2014\nher father played Chopin in Warsaw before the war,\nbefore the camps, before she learned to breathe\nin a dark theater with only the flicker to guide her.\nHer fingers find the keys without looking,\nmuscle memory older than her name.\nOn screen, the actress weeps into a handkerchief,\nsilent, drowning in her own muted voice.\nThe afternoon light cuts through the projection booth window,\ndust motes rising like small prayers.\nA stagehand who lost his son in Korea\nsits in the empty orchestra pit,\nlistening, his cigarette smoke curling blue into the dark.\nShe plays the storm scene now\u2014\nher right hand wild, her left steady as a heartbeat,\nthe keys alive under her palms like something breathing,\nlike something she's been trying to save.\nOutside, the street vendors are closing their carts,\nthe city dimming into evening.\nShe will play through the final credits,\nthrough the actor's name dissolving into black,\nher hands still moving, still reaching,\nas if the music alone could hold all of them together\u2014\nher father, the actress, the grieving stagehand\u2014\neveryone who ever loved something\nthey could never quite touch.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_001097",
+      "topic": "a language class practicing apologies",
+      "form": "short lyric poem",
+      "title": "Perd\u00f3n",
+      "poem": "In the fluorescent hum of 3 p.m., Mrs. Chen writes\n*I am sorry for* on the whiteboard in her careful hand,\nand we conjugate our regrets like verbs that won't behave\u2014\nMaria, who hasn't spoken to her mother in two years,\nmouths the words without sound, her pen dead in her fist.\nThe boy from S\u00e3o Paulo, whose father took the car and didn't come back,\nreads his sentence aloud: *I am sorry for the broken glass.*\nMrs. Chen nods, marks nothing in her grade book.\nOutside, the parking lot shimmers. A woman in scrubs\nleans against a Honda, smoking, her name tag still clipped\nto her collar though her shift ended hours ago.\nWe practice the past tense: *I was wrong. I was careless.*\nThe girl next to me\u2014she lost her brother to the highway last spring\u2014\nwrites *forgive me* seventeen times in the margin\nwhere no one asks her to, her handwriting smaller and smaller,\nuntil the letters blur like something seen through rain.\nMrs. Chen says, *Good. Again.* And we begin once more,\nour voices thin and reaching, learning a language\nfor the things we cannot take back, the things\nthat break us open in the middle of an ordinary Tuesday,\nthe fluorescent lights burning steady overhead,\nburning, and burning, and never going out.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_001177",
+      "topic": "a weather vane turning before a storm",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Weathervane on Carpenter's Roof",
+      "poem": "You tilted thing, rusted rooster with one eye knocked clean off by a branch\nin '09, the year my father stopped speaking to my mother except to ask\nfor the salt, and you've been spinning ever since like a broken compass,\nlike a man trying to find his way home through rooms he built himself\u2014\nthe wind comes sideways now, green-dark, the temperature dropping\nso fast you can taste the copper of it, and your arrow trembles, hesitates,\nthen swings north, north again, as if you're learning some terrible alphabet,\nsome urgent grammar the clouds are teaching all at once, and I think of Mrs. Chen\nnext door who watches you from her kitchen window while her daughter\nignores her calls from Sacramento, and I think of the boy on the corner\nwhose mother left him a note and a fifty-dollar bill, and how he stares at you\nthe way people stare at priests\u2014looking for answers in your dumb pointing,\nyour honest bewilderment, and the rain hasn't started but it's coming,\nyou know it's coming the way a body knows betrayal before the words arrive,\nand still you turn, still you lift your broken beak and try to name the direction\nof the next dark thing, the next unbearable shift, teaching us all that sometimes\nthe only grace is to keep your eye on what's moving toward you,\nto meet it without flinching, without the mercy of looking away.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000788",
+      "topic": "a single shoe beside a canal",
+      "form": "meditative poem with a turn near the end",
+      "title": "What the Canal Keeps",
+      "poem": "The left shoe sits upright on the towpath, its leather\ncreased at the ankle where a foot lived there,\nwhere someone\u2014a woman, I think, from the narrowness\u2014\nstood waiting or walking toward the bridge.\nIt's a good shoe, practical, the kind my mother bought\nat the outlet mall in 2003, before the stroke took her\nability to shop, to want anything but sleep.\nThe laces are tied. The tongue hasn't collapsed inward.\nA family of mallards moves through the water, the mother\nherding three ducklings in a V, her beak pecking at nothing,\nat air, at her own exhaustion. Upstream, a man in\na yellow vest checks the lock gates, his clipboard clutched\nlike a wound he's learning to live with. The shoe casts\na small shadow on the stone. All morning I've been\nthinking about the word abandon\u2014how it means both\nto leave behind and to throw yourself into something\ncompletely, the same gesture split into two verbs.\nThe ducklings have begun to scatter, testing the current,\nand their mother doesn't call them back, just follows,\njust lets them learn the shape of the water that will hold them\nwhether they fight it or surrender. The shoe\ncatches the light. Someone will find it. Someone\nwill pick it up and carry it home, will set it\nin a window where it will slowly fade, a small shrine\nto a journey they'll never know the end of,\nand that will have to be enough\u2014the not knowing,\nthe shoe remaining, the canal moving forward.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000218",
+      "topic": "a cracked teacup on a windowsill",
+      "form": "meditative poem with a turn near the end",
+      "title": "What Breaks Into Light",
+      "poem": "The cup my mother brought from Portugal in 1987,\nwrapped in her good slip, sits where I left it\nthis morning after my second coffee\u2014the crack\nrunning from the rim like a river on an old map,\na geography of carelessness. Outside, November\nhas turned the maples the color of rust, and a woman\nwalks past with a stroller, her free hand pressing\na cigarette to her lips like a secret she's keeping\nfrom the sleeping child. I know nothing of her\nexcept that she pauses at the corner, closes her eyes\nfor three full seconds. The cup is rimmed with gilt\nthat my mother said came from hand-painting\nin Covilh\u00e3, though I've never looked that up,\nnever needed to confirm what she said was true.\nMy daughter called yesterday to say she'd moved in\nwith someone, that she's happy, that she wanted\nto tell me before anyone else knew. The sunlight\ncatches the crack now, splits into separate rays\nas if the break were not a failure but a prism,\nand I think of my mother wrapping that cup so carefully,\nimagining hands\u2014mine, eventually\u2014holding it without knowing\nthat hands always eventually let go, that the holding is only\na temporary arrangement of gravity and need, and I lift it\nto my lips anyway, drink what's left of the cold coffee,\nand the jagged edge does not cut me.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001116",
+      "topic": "a meteor shower over a prison yard",
+      "form": "imagist poem focused on concrete details",
+      "title": "Yard at Midnight, August",
+      "poem": "The guards have stopped counting.\nForty men in gray, chins lifted,\nwatching the sky crack open\u2014\neach streak a white wire\nburning itself to nothing.\nThe fence casts its shadow-grid\nacross the concrete still warm from day.\nMartinez, who murdered his stepfather in 1987,\npoints without speaking.\nThe young one from Fresno\u2014his mother\nstopped writing letters in March\u2014\nstands so still his uniform seems empty.\nA meteor leaves its green tail\nlike a scar that heals as you watch it.\nThe captain's hand rests on his belt.\nNobody moves.\nNobody needs to.\nThe sky is doing what it does:\nthrowing its dead light down\nwhere anyone can see,\nwhere even men\nwho will never leave this yard\nget to be small enough\nto fit inside wonder.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000312",
+      "topic": "a museum guard at closing time",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Last Circuit",
+      "poem": "I've locked the Vermeer\u2014that girl with the pearl, same girl\nI've locked for seventeen years, my daughter's age now, funny\nhow that works, how a painting ages you instead of the other way.\nThe night guard, Marcus, he's in the back smoking, thinks\nI don't know, but I do, his wife left him in September, took\nthe golden retriever, left the house keys on the piano bench.\nI know these things the way you know the weight of a door\nyou push a thousand times. Today a woman stood before the Caravaggio\nfor twenty minutes, not moving, just breathing, and I thought\nabout my son, how he stopped breathing at three days old,\nhow the hospital let me hold him wrapped in their white blanket\nlike he was just sleeping, like I could rock him awake. The marble floors\nshine now under my mop, my shoulders aching in that good way,\nthe way that means you've done something real, something that matters\nto someone, even if it's just keeping the light from the skylight\nfrom falling on dust. I'll go home, make coffee, sit in the kitchen\nwhere my wife pretends to read but mostly listens to me not speak,\nand tomorrow I'll unlock that girl again, that pearl caught\nat her ear like a question nobody asked, like a small grief\nnobody noticed, like the most beautiful thing in the world\nthat nobody gets to take home.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_000769",
+      "topic": "a ferry horn in dense fog",
+      "form": "prose poem with poetic compression",
+      "title": "Three Blasts at the Narrows",
+      "poem": "The horn splits the fog into thirds. It is 6:47 a.m. and I am holding a thermos of coffee that has gone cold while I wait for the 6:15 to depart\u2014my daughter is in Portland now, teaching high school chemistry, which means she measures things for a living and I am here measuring the minutes between departures. The ferry captain, a woman named Diane who lost her son to an overdose in 2008, pulls the cord again, and the sound arrives like a hand placed on the back of your neck\u2014solid, real, something to believe in. I can see nothing but the gray breathing around us, the guardrail, my own shoes. There is a man in a red windbreaker two cars up who keeps turning around as if expecting someone, as if the fog might suddenly deliver what he's been waiting for. There is a boy, maybe eight, pressing his face against the passenger window, his breath making small circles of clarity that vanish. Diane knows every current beneath us by sound alone, by the ferry's trembling. My daughter called at 11 p.m. last Tuesday to say she'd given a student a second chance on a quiz because he'd missed the first sitting for his mother's funeral. Three blasts means we're moving, means the invisible opposite shore is real and drawing toward us despite all evidence of its absence. The boy has stopped fogging the window. His father is asleep in the driver's seat. The red windbreaker has finally faced forward. And in that moment when the horn falls silent and we are suspended in the white, suspended together in what we cannot see, I understand that everything I love is either arriving or already here, and I cannot tell the difference.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001088",
+      "topic": "a wedding ring found in a swimming pool filter",
+      "form": "meditative poem with a turn near the end",
+      "title": "What the Filter Held",
+      "poem": "The ring came up in the skimmer basket Tuesday morning, gold gone green,\nand I knew before anyone said her name\u2014she'd been dead three weeks,\nthe pool closed since the funeral, chlorine doing its patient work\non the metal she wore for forty-two years, the kind with the tiny scratch\nfrom when their son was born and she'd gripped his father's hand so hard\nthe prong caught skin. I held it to the light, the stone clouded now,\na diamond that had caught sun at ten thousand morning coffees,\nat the sink while she washed dishes, at the steering wheel driving to work\nas a school nurse, bandaging the scraped knees of children she'd never see graduate.\nHer husband called it an omen\u2014said she was saying goodbye\u2014\nbut I know better. I know it slipped off in the deep end that last August,\nwhen she still swam her laps, her body still moving through water\nlike something that knew its own weight, its own grace.\nI cleaned it with my cloth, the green stubborn at first, then yielding,\ngold glowing back like something returning from a long journey underwater.\nWhen I brought it to him, he wept, but not from pain exactly\u2014\nfrom recognition, the way you recognize a voice calling from another room,\nstill alive in the way it carries, the way it fills the space between you.\nI'd seen them swimming together once, years back, how they matched stroke for stroke,\nhow the water held them both without asking a thing.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000571",
+      "topic": "a bicycle chained to a tree for years",
+      "form": "free verse with crisp line breaks",
+      "title": "The Bike at Millbrook and Fifth",
+      "poem": "The chain has married the oak tree,\nrust blooming like lichen across the metal,\nand the seat\u2014once red, now the color of old blood\u2014\nholds only rain now, only the small cupped shadows\nof leaves. A boy left it here in 2009,\nhis mother said, before the accident on Route 9,\nbefore the closed casket, before she stopped\ncoming to this corner. The tires have deflated\ninto wrinkled skin. The kickstand buckles\nunder nothing. Squirrels nest in the basket\nwhere he kept his lunch\u2014I've seen the shells,\nthe scattered foil from the chocolate his grandmother\nwrapped each morning, her hands trembling with purpose.\nI pass it every day on the way to the clinic\nwhere my daughter sits in a chair and forgets me again,\nand I think how we chain our sorrow to the world\nso we don't have to carry it inside ourselves,\nhow the tree grows around the metal anyway,\nyear after year, the bark healing around the wound,\nand still we cannot unlock what has rusted shut,\nstill we cannot move forward or back,\nonly stand here in the ordinary light,\nwatching the rain fill that broken seat,\nwatching what refuses to disappear.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_000059",
+      "topic": "the first snow in a noisy city",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "First Snow on Amsterdam Avenue",
+      "poem": "The snow falls on the bodega awning where Mr. Chen arranges tangerines,\neach one placed with the care of a man whose daughter stopped calling in October,\nand the snow falls on the scaffolding where the young man from S\u00e3o Paulo\nhammers through his third winter without papers, his fingers purple-knuckled, precise,\nand the snow falls on the bus stop where the woman in the good coat checks her phone\nfor a text from her ex-husband who was supposed to take their son this weekend,\nand falls on the crosswalk where the teenager in the tracksuit jumps the red light,\nlate for a shift at the deli, saving for community college, his mother working nights,\nand falls on the fire escape where the old Russian woman hangs her laundry anyway,\nclothespins between her teeth like a seamstress, like someone who learned not to waste,\nand falls on the hot grate where the homeless man pulls cardboard closer,\nthe snow hissing into steam, erasing him from sight for a moment, a small mercy,\nand falls on the taxi horns, the sirens, the jackhammer down the block, the couple fighting\nthrough the open window on the fifth floor, the snow swallowing every voice,\nevery need, every small catastrophe bundled into this Thursday evening,\nand for maybe three minutes the city holds its breath, turns clean, turns patient,\nand even the snow itself, falling between all these lives we'll never know,\nbecomes a kind of tenderness, a white hand laid across the whole mess and ruin.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000474",
+      "topic": "a crow watching a funeral procession",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The Crow at Riverside",
+      "poem": "The crow tilts its head at the iron gate where mourners file,\ntheir black coats moving like spilled ink across the grass.\nSomeone's grandmother\u2014the pale box tells him nothing,\nbut the child who drops her hymnal, who bends to retrieve it,\nher small fingers trembling as she grips the leather spine\u2014\nhe knows that trembling. He's seen it in the sparrow's clutch\nwhen the nest falls. The priest drones something about dust,\nabout returning, and the crow understands dust perfectly,\nhas nested in it, has buried acorns there for winter,\nhas watched them rot into the very earth the priest describes.\nAn old man stands apart, his shoulders curved as driftwood,\none hand still reaching toward a woman who isn't there anymore\u2014\nthe crow has seen that too, the body's refusal to believe\nwhat the mind already knows. A single rose falls from the casket's edge\nas they lower it down, and the crow\u2014who has stolen buttons,\naluminum foil, a child's ring left on the cemetery bench\u2014\ndoes not swoop for it. Instead he watches the petals scatter,\nred against the raw dirt, and something in his black breast\nrecognizes the extravagance of that gesture, the waste,\nthe tenderness. He spreads his wings and flies toward the pines,\ncarrying nothing, leaving behind only the print of his feet\nin the soft ground, evidence that he was there, that he saw,\nthat even the small dark things of the world bear witness.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000810",
+      "topic": "a pianist playing for a silent film",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Pianist at the Rialto, 1923",
+      "poem": "The keys are yellowed like a smoker's teeth\u2014my father's habit, not mine,\nthough I've inherited his hands, his tendency to rush through the tender parts.\nTonight the screen flickers with a woman's face, her mouth opening\nto words no one will hear, and I'm supposed to feel what she feels,\nto translate her silent scream into C minor, into the tremolo of strings\nI'm playing alone on this bench, this broken Steinway smelling of dust\nand the previous pianist's cologne, a man who drank himself out of work\nlast spring. The film jumps. Her lover appears\u2014he's supposed to be\nher salvation but he's just a shadow, a boy playing a part before he enlisted,\nbefore the war took his left arm and his patience both. I watch his good hand\nreach for her face and I play something tender, something forgiving,\nbecause that's what we do here in the dark, we pretend beauty\ncan still matter, that my mother didn't spend forty years married\nto a man who wouldn't speak to her, that I didn't take this job\nbecause I needed the thirty dollars, that this Rialto isn't slowly emptying\nas people learn to enjoy their silence, their own four walls.\nBut look\u2014look how the light catches her eye, how she believes,\nfor one frame, that she is loved. I play it true. I play it like she deserves it.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

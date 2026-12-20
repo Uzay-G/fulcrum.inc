@@ -1,0 +1,116 @@
+{
+  "run": "fable5__case02_budget1000_seed1",
+  "call_idx": 4,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000272",
+      "topic": "a river under an abandoned bridge",
+      "form": "short lyric poem",
+      "title": "Underpass",
+      "poem": "The river forgets the bridge first\u2014\nits concrete pilings just boulders now,\nmoss-slick, hosting crayfish that don't know\nwhat they're avoiding. The water browns\nwith this year's clay. A shopping cart\nangles downstream, one wheel spinning\nin the current like a prayer wheel\nnobody winds. Someone carved initials\ninto the girder: J + M, 1987.\nThe river doesn't read. It moves\nits cold shoulder toward the culvert,\ncarrying cigarette butts, a child's\npink sneaker, the smell of petrichor\nand rust. The bridge still stands\u2014\ncars cross it daily, their drivers\nnever glancing down, never seeing\nhow the water refuses to acknowledge\nwhat holds it, how it keeps going\nprecisely because nothing is holding it,\nhow it leaves everything behind\nand calls it freedom.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000171",
+      "topic": "a garden after everyone has moved away",
+      "form": "imagist poem focused on concrete details",
+      "title": "Untended",
+      "poem": "The tomato cages rust to lace.\nMint has choked the brick path\u2014\nits smell still sharp, still\nclaiming the air as property.\n\nA child's watering can, green plastic\nbleached to the color of old teeth,\ntips on its side near the fence.\nOne stake still stands crooked,\nthe string long rotted.\n\nBindweed wraps the apple tree.\nIts flowers open white and small,\nbrief as a visitor's politeness.\n\nIn July the zucchini grew\nto the size of a man's forearm.\nNow there is no one\nto harvest it into bread.\n\nThe soil remembers\nevery footstep, every kneel.\nIt darkens where nothing is asked of it,\nwhere the work stops\nand the work begins.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000602",
+      "topic": "a closed amusement park in rain",
+      "form": "short lyric poem",
+      "title": "Closed Season",
+      "poem": "The Tilt-A-Whirl rusts to the color of old pennies.\nRain beads on the ticket booth's plexiglass,\neach drop a tiny, trembling lens. Inside,\na calendar stopped at March, a coffee mug\nwith a clown's grin gone gray with dust.\n\nThe carousel horses have forgotten\nwhat speed feels like. One has lost an ear.\nPaint flakes from their flanks like skin\nafter sunburn\u2014underneath, the wood shows\nits rings, its honest grain.\n\nI walk the midway alone. The game booths\nwith their milk bottles stacked in pyramids,\nthe ring toss nobody ever won,\nsmell of mildew and something sweeter\u2014\nthe ghost of funnel oil.\n\nA child's sneaker, one pink Skecher,\nlodged beneath the Scrambler's base.\nNobody's come back for it.\n\nThe sky empties itself endlessly here.\nEverything drips. Everything\nhas learned to wait.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000809",
+      "topic": "a pianist playing for a silent film",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "Accompaniment",
+      "poem": "The pianist's fingers find the ivory worn smooth as river stone,\nand on screen a woman's mouth opens\u2014no sound, only her face breaking.\nThe left hand drops to bass notes thick as motor oil,\nthe right hand scatters like gravel across the higher keys.\nA man in a suit enters the parlor. The pianist pushes the tempo forward.\nHis shoulders rise and fall with each chord, sweat darkening his collar.\nThe woman's hand reaches toward the man's face and does not touch it.\nThe pianist strikes the same note seven times, eight times, nine.\nThe film flickers. A title card appears: *She knew then.*\nThe music falls into a minor key, into the space between heartbeats.\nOn screen, the man turns away. His coat tails catch the light.\nThe pianist's foot bears down on the sustain pedal until the air itself seems held.\nThe woman's eyes close. The pianist closes his eyes too.\nBut his hands keep moving\u2014muscle memory, stubbornness, the contract he signed\u2014\nmoving across the keys like a blind man reading a letter he's already memorized,\nplaying the ending someone else wrote, playing it over and over,\nbecause the reel keeps turning and she keeps not speaking and the theater is full\nof people watching a story that has nothing to do with the man at the piano\nwhose wrists ache, whose suit smells of yesterday, whose fingers will not stop.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000105",
+      "topic": "a letter found inside a library book",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "Slip of Paper",
+      "poem": "Between the spine and Chapter Three,\na Visa receipt, date-stamped July,\nthe sum circled in blue ballpoint: $847.\nSomeone's name in the margin\u2014*Marcus?*\n*Martin?*\u2014half-erased like they changed their mind\nabout claiming it back.\n\nThe book was checked out in 1996.\nReturned late. Sticker says $2.15.\n\nI know nothing except this:\nthat person bought something expensive\nthey couldn't quite own up to,\ntucked the proof where no one but accident\nwould find it. The paper's gone gray.\nThe ink's bled into the fibers\nlike a bruise that never quite heals.\n\nI put it back exactly where I found it,\nspine-side-down. Let the next reader\nwonder. Let them imagine\nwhat $847 meant to someone\ndesperate enough to hide it\nin borrowed stories about other people's lives.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001053",
+      "topic": "a moth trapped inside a lampshade",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "Incandescent",
+      "poem": "The moth has been batting the pleated silk for hours,\nwings the color of wet newspaper,\nleaving scales like dandruff on the fabric rim.\nIt doesn't know the bulb is what it wants\u2014\nonly that the heat means something,\nmeans food, means the future compressed\ninto a ceramic socket.\n\nI watch from bed, half-asleep,\nthe creature's shadow enormous on the wall,\na hand opening and closing, opening.\nIf I reached up now and unscrewed the shade,\nlet it spiral out into the August dark,\nit would return by dawn, or the next dawn,\ndrawn back to this particular bulb,\nthis particular prison of its own hunger.\n\nWe are both too tired to move.\nThe lamp hums. The moth thuds.\nI think about leaving the window open,\nhow it would find its way or it wouldn't,\nhow some things choose their own small deaths\nover the vast, indifferent dark.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000721",
+      "topic": "a comet seen from a nursing home window",
+      "form": "free verse with crisp line breaks",
+      "title": "Visitation",
+      "poem": "Mrs. Chen's thumb smudges the glass\u2014\nshe has forgotten her daughter's name\nbut not the word for tail, for ice,\nfor the ancient thing that comes back.\n\nThe aide wheels her closer. Outside,\nNovember air thickens against the pane.\nIn the parking lot, a man argues\nwith his GPS. A cardinal lands,\nleaves.\n\nThen it: that smear of light\nthe news promised, the thing\nno one in this hallway will see twice.\nShe leans until her forehead marks the cold,\nbreath fogging the comet's path.\n\nHer hand finds the armrest, grips.\nThe night sky offers nothing\nbut what it always has\u2014\nindifference, distance, the old\nmathematics of return.\n\nWhen it's gone, she asks the aide\nif it was real. The aide says yes.\nMrs. Chen nods, satisfied,\nalready forgetting the word for tail,\nholding only the weight of having seen.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001137",
+      "topic": "a tailor's chalk mark on dark wool",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Tailor's Confession",
+      "poem": "I drew the line where the seam would live,\na ghost-stroke of French chalk on navy wool\nthat my fingers knew before my eyes did\u2014\nthat small resistance, the nap pushing back.\nThirty years of this: the weight of cloth,\nthe way a shoulder wants to slope, the truth\na body keeps and tells in silhouette.\nThis mark I made will vanish under steam,\nunder the needle's insistence, under\nthe man who'll wear it to his daughter's wedding\nand never know I was here, my chalk dust\non his lapel, my arithmetic of inches\nholding him together. Last week\nmy daughter asked what I actually do.\nI showed her the mark\u2014how it disappears.\nShe looked at the empty wool and couldn't see it.\nI couldn't make her understand:\nthe line is the thing. Not the coat. The line\nthat says *here, not there*\u2014the difference\nbetween a man remade and a man\nwho was always already broken.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000275",
+      "topic": "a river under an abandoned bridge",
+      "form": "narrative poem in compact stanzas",
+      "title": "Warranty",
+      "poem": "The Schuylkill carries a Rubbermaid cooler\nlodged between rocks\u2014someone's last picnic\nor first drowning kit. The bridge above,\nits concrete shedding like psoriasis,\nwas meant to last seventy years. It's been eighty-three.\n\nA boy throws pennies down, each one\na small copper lie about wishes.\nThe current doesn't care. It takes\nthe cooler toward Philadelphia,\ntoward the refineries and their chemical breath.\n\nI watched my father under this same arch\nforty years ago, teaching me\nto read the water's muscle, where the eddy\nspirals and holds things. He's dead now.\nThe bridge is still here, crumbling.\n\nThe cooler will break open eventually\u2014\nStyrofoam guts spilling, some sandwich bag\nswollen with river, a child's name\nwritten in permanent marker on the lid.\nBut not today. Today it just moves,\n\nand I move with it, watching from above,\ntoo old to throw coins, too young\nto call it loss.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000900",
+      "topic": "a beekeeper removing a hive from a church wall",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "Extraction",
+      "poem": "The pastor called at 6 a.m.\u2014bees in the vestry wall,\nthree pounds of them, thrumming through plaster like a second heartbeat.\nMarcus arrived with his smoker, bee suit zipped to the chin,\nveil pinned down. He'd done this forty times: houses, barns, a billboard\nadvertising divorce lawyers. Never a church.\n\nHe cut into the wall with a drywall saw, careful,\nthe blade whining. Honey spilled like tears from a wound\nnobody meant to make. The bees didn't scatter\u2014\nthey clung to the comb, fanning their wings, a sound\nlike the whole congregation breathing in.\n\nHe found the queen on a piece of wax, smaller than he expected,\nher abdomen swollen with next month's children.\nMarcus held the frame up to the stained glass window.\nLight moved through her like grace. He thought of his daughter,\nwho wouldn't speak to him after the divorce,\n\nhow she used to ask why bees didn't sting flowers.\nHe boxed them gently. The wall was gutted, hollow, full of\nthe stink of old honey and propolis\u2014the smell of making home\nin a place that wasn't meant for it. He sealed them in.\nDrove them to an orchard ten miles out where the clover was thick.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

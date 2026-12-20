@@ -1,0 +1,226 @@
+{
+  "run": "opus46__case04_budget1000_seed1",
+  "call_idx": 20,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000317",
+      "topic": "a shipwreck visible at low tide",
+      "form": "short lyric poem",
+      "title": "Low Tide at Dunnet Head",
+      "poem": "The hull's still there\u2014the Mary Catherine, 1987,\nrusted ribcage breaking through the sand\nlike something half-digested by the bay.\nI bring my daughter at the ebb, show her\nthe brass porthole I can still unscrew,\nthe galley stove with three good burners,\na tea tin marked Twinings that hasn't rusted through.\n\n\"Can we take it?\" she asks, reaching.\n\"No. It stays.\" I don't tell her why\u2014\nthat her mother and I fought in that cabin,\nthat I've been coming back here for eleven years\nto watch it give itself away piece by piece,\nthe sea taking what I couldn't.\n\nToday the wheelhouse is exposed completely,\nthe ship's clock still mounted on the wall,\nstopped at 4:17\u2014the moment, I imagine,\nit hit the rocks. I wade out to touch the glass,\nsalt water up to my thighs, my hand shaking\nas I trace the numbers frozen there.\n\"Come back,\" my daughter calls from shore.\nThe tide's already turning. It always does.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000871",
+      "topic": "a broken umbrella in a subway grate",
+      "form": "free verse with crisp line breaks",
+      "title": "Canal Street, 6:47 AM",
+      "poem": "The umbrella\u2014black, ribbed nylon\u2014is wedged\nspine-first into the grate, one spoke bent backward\nlike a finger that won't straighten. I know this umbrella.\nI bought it at Duane Reade three years ago\nfor $11.99, the kind that inverts in wind,\nthe kind that never quite closes flush.\n\nMy daughter left it on the 6 train yesterday.\nShe called me crying from her office in Tribeca.\nI told her it was just an umbrella. She said,\nDad, that was a good umbrella, and I heard\nthe small break in her voice, the thing she wasn't saying\u2014\nthat nothing stays, that even the cheap things matter\nwhen they're the ones you've learned to count on.\n\nNow it's down there in the dark between the platform\nand the third rail, rainwater pooling around the ferrule.\nA transit worker will fish it out eventually, throw it in a bin.\nOr it will stay there all winter, slowly oxidizing,\nthe fabric graying, the metal rusting to the color\nof dried blood.\n\nI stand above it, late for work, watching commuters\nstep over the grate without looking down.\nThe L train rumbles. The grate vibrates.\nThe spoke trembles, bent still, permanent now,\nthe way my daughter's voice will stay bent\nwhen she calls me tonight about something else entirely.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000216",
+      "topic": "a cracked teacup on a windowsill",
+      "form": "imagist poem focused on concrete details",
+      "title": "Hairline",
+      "poem": "The cup sits where my mother left it\nthree years ago\u2014Wedgwood, the blue willow\npattern she'd collected since 1987,\nthe year she married my father at City Hall\nand lied to his mother about the venue.\n\nThe crack runs from the rim down the inner wall,\nnot dramatic, just a thin seam\nlike the ones in plaster I've ignored\nin this apartment since the super quit.\n\nSteam rose from it once. Coffee,\nnot tea\u2014she drank her tea at four,\nprecise, in the good china. This was\nthe cup for mornings, the one she held\nwhile telling me over the phone\nthat she and my father were done,\nher voice steady as a metronome.\n\nI rinse it sometimes. The water beads\nalong that hairline fracture,\ncollecting in the groove like it's deciding\nwhether to leak through or hold.\n\nIt never leaks.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000667",
+      "topic": "a city bus crossing a bridge at sunrise",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Number 6 Bus, Golden Gate Bridge, 6:47 a.m.",
+      "poem": "O dented aluminum box, your hydraulic sigh\nas you climb the first suspension cable's curve,\nyour interior still reeking of the night shift\u2014\ncoffee grounds in the mesh cup holder,\na MetroCard dropped between seats, expired 2019.\n\nI'm the only one aboard besides Marcus,\nwho drives this route twelve years, who knows\nthe exact moment the fog breaks and the bay\nturns from gray to that bruised orange,\nwho doesn't even look anymore.\n\nThe windows are smudged with fingerprints,\nnose oils, the ghost map of ten thousand\ncommutes. Through them, the red towers\nemerge like something being remembered.\nMy reflection floats across the suspension cables.\n\nYou groan and settle into the westbound lane.\nMarcus, without turning, says, \"Beautiful day,\"\nthe way you say it when you've stopped\nbelieving in beauty, when it's just\nthe light doing its job, same as us.\n\nThe bridge expands beneath us. I can feel\nthe sway\u2014barely, a cradle motion\u2014\nyour metal frame flexing with the wind,\ncarrying us and our invisible weight\ninto whatever comes next.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000019",
+      "topic": "a childhood kitchen remembered years later",
+      "form": "prose poem with poetic compression",
+      "title": "The Formica Counter at 4 p.m.",
+      "poem": "My mother stood at the avocado sink\u20141987, maybe '88\u2014running her thumb over the edge of a butter knife, testing. The kitchen smelled like the chicken she'd left in the Tupperware to thaw that morning, that specific warm rawness of defrosting meat. I sat at the Formica counter, the gold-and-brown pattern worn smooth in one spot where my father's coffee mug lived. She said, without turning, \"Don't touch the stove.\" I wasn't planning to. The afternoon light came through the window above the sink in that particular slant it only achieved for twenty minutes, and I watched the dust move through it like something alive. She turned the knife over in her hand. \"I'm thinking about cutting my hair.\" She never did. Years later, in her apartment in Arizona\u2014the kitchen there all granite and stainless steel, nothing like that one\u2014I asked her about it, and she said she couldn't remember the conversation at all. But I can see her exactly: the knife, the light, the way her shoulder curved as she bent to look at her reflection in the window, checking something I couldn't name.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000623",
+      "topic": "a pharmacy receipt used as a bookmark",
+      "form": "meditative poem with a turn near the end",
+      "title": "Expired",
+      "poem": "The CVS receipt\u2014forty-seven inches long, \ncurled at the edges\u2014marks page 284 in the biography\nI've been reading since March. Lipitor, $4.99\ngeneric. Omeprazole. A box of bandages, the thin kind\nthat wouldn't stick to anything. Total: $31.47.\nThe date stamp says October 19th, 2022.\n\nI should throw it away. There's a bookmark\nmade of actual leather on the kitchen table,\na gift from someone whose name I've already forgotten.\nBut this paper stays pressed between the pages\nwhere the author describes Lincoln's second inaugural,\nhow he moved through Washington in that tall hat,\nhow people wept when he spoke of malice toward none.\n\nI think about the person who bought these things\u2014\nthe pharmacist who rang them up at 2:14 p.m.,\nthe customer waiting behind in line, the cashier\nalready thinking about his break. Someone was trying\nnot to die. Someone was trying to keep living\nwith less pain, less acid in the stomach.\n\nThe receipt is so thin now, almost transparent,\nthe numbers fading to the color of old teeth.\nI turned the page this morning without meaning to.\nThe bookmark fell onto the floor, and I picked it up\nand put it back exactly where it was,\nwhich wasn't the right place anymore.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000890",
+      "topic": "a beekeeper removing a hive from a church wall",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Removal",
+      "poem": "The reverend called at 6 a.m.\u2014they'd moved in\nbehind the stone, ten thousand of them, humming\nthrough Sunday service like a second sermon.\nI brought my smoker, my veil, the white suit\nthat makes me look like I'm already dead.\n\nThe hive was three years old, built into the mortar\nwhere the church's south wall catches first light.\nI could see the entrance, a dark mouth\nthey'd chewed through granite. The reverend stood back,\ncrossing himself. \"Can you save them?\" he asked.\n\nI didn't answer. I lit the smoker\u2014cedar shavings,\nthat sweet brown cloud\u2014and walked toward the wall.\nThe bees came out angry, confused, landing on my gloves\nlike a decision being unmade. I cut the comb free\nwith my serrated knife, piece by piece,\n\ntheir home falling into the box I held\nagainst my ribs. Thirty pounds of wax and brood,\nof all their work, their geometry, their stored sun.\nOne bee crawled up my neck, under the veil's edge.\nI felt her there, considering. Then she flew away.\n\nThe reverend watched me load the box into my truck.\n\"Where will you take them?\" he said.\n\"To my yard. They'll build again.\"\n\nI didn't tell him that half of them would die\nin the moving, that nothing survives\na removal perfectly. I just drove home,\nthe truck humming with them, all that fury\nand purpose, homeless and searching for home.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_000764",
+      "topic": "a tailor measuring a wedding suit",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "The Groom's Measurements",
+      "poem": "The inseam at twenty-nine and three-quarters inches, his left leg\nslightly shorter than his right, a fact he's never mentioned\nand I don't ask about. The across-the-back measurement at sixteen\nand a half, his shoulders narrow for a man marrying at forty-two,\nmarrying Jennifer, the one he brought here six weeks ago\nin a dress that cost more than my monthly rent. The sleeve length\nthirty-two and one-eighth, his arms long in proportion to his torso,\nwhich means the jacket will need adjustment at the side seams,\nwhich means more time, which means he'll be back here Thursday\nat two p.m., or he won't come back at all and I'll call and his voicemail\nwill be full. The waist measurement at thirty-two, taken loose\nlike he requested, like he's planning to breathe during the ceremony,\nand I write it down knowing he'll have eaten nothing but coffee\nthat morning, knowing Jennifer will have reminded him about his posture,\nabout sucking it in for the photographs. The rise measurement,\nthat difficult one, him standing with his shoes off, my tape measure\nriding up from the crotch seam to his waist\u2014thirteen inches exactly\u2014\nand his eyes looking at the steam pipes in the corner, his jaw tight,\nand I say there, that's good, we're almost done, but we're not almost done,\nwe're just beginning, all the pinning and the second fitting and the inevitable\nphone call two days before the wedding when he'll say it pulls slightly\nat the shoulders, and I'll take it in a quarter-inch, and he'll still be unhappy,\nstill be measuring himself against some standard no tailoring can fix.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000094",
+      "topic": "a letter found inside a library book",
+      "form": "prose poem with poetic compression",
+      "title": "Found in the Dust Jacket of \"The Brothers Karamazov,\" 1987 Edition",
+      "poem": "The envelope was pressed between pages 612 and 613, right where Dmitri confesses. Cream-colored, the kind people used before email, addressed in blue ballpoint to \"My Love\" with no last name. The postmark said Cleveland, June 1983. Inside, a single sentence: \"I'm keeping the baby and I'm not telling him it's yours, so don't come looking.\" The handwriting was tight, furious, each letter pressed hard enough to leave an indent on the paper underneath. I stood in the library's biography section for ten minutes holding this stranger's life, this woman's final word, the ink still faintly blue after forty years. The book itself had a sticker on the spine from the Westlake Public Library\u2014processed, catalogued, returned and checked out dozens of times since then. No one had found the letter before me, or if they had, they'd put it back. I almost did. Instead I closed the book carefully and carried it to the desk. I couldn't return it. Some things, once read, rearrange the shape of your hands.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_001114",
+      "topic": "a meteor shower over a prison yard",
+      "form": "prose poem with poetic compression",
+      "title": "August 12th, Block C",
+      "poem": "The meteor shower was announced three weeks prior by the education coordinator, a woman named DeShonda who'd fought for the yard time like it meant something. We stood in formation, sixty-three of us in our grays, necks craned at the August sky that looked exactly like the sky in May, in February, in every month we've counted here. A kid from Queens\u2014Jamal, twenty-two, armed robbery\u2014said his mother used to wake him for this, the Perseids, whatever, she'd make hot chocolate and they'd sit on the fire escape in the Bronx. He said it like it was a memory of flying. The lights started around 10 p.m., streaks of white against the black that the floodlights couldn't completely kill, and I felt something unfamiliar move through my chest, something I'd trained myself not to feel for the past four years. Next to me, Marcus\u2014thirty years, drug distribution\u2014was crying. Not sobbing, just tears running down his face, and he didn't wipe them. \"Don't be weird about it,\" he said when I looked at him. \"Just don't.\" The yard went quiet except for the distant sound of the generators, and for seven minutes nobody moved, nobody talked back, nobody did anything but stand in the prison yard and watch the sky break apart into fire. When the guards finally called us in\u2014time's up, back to your cells\u2014Marcus said under his breath, \"My daughter's seven. She's never seen this.\" I didn't know what to say. We filed back through the gate, past the razor wire and the secondary fence, and I kept my eyes on my shoes, which were prison shoes, which would never touch a fire escape in the Bronx, which would never leave this yard again in the way that mattered.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000663",
+      "topic": "a city bus crossing a bridge at sunrise",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The 6:47 to Downtown",
+      "poem": "The Number 9 lurches onto the Hawthorne Bridge\nand I'm standing, holding the chrome pole, watching\nthe Willamette turn copper in the first light.\nMrs. Chen in the front seat holds two grocery bags\nfrom the 24-hour Korean market on Division\u2014\nI can see the red netting, what looks like bok choy\nspilling slightly at the top. She's been up all night,\nprobably. The driver, Marcus, who I've ridden with\nfor three years, doesn't say anything, just eases us forward,\nthe bus groaning under the weight of us\u2014\nme and the night-shift nurse in lavender scrubs,\nthe old man with the racing form, the kid\nwith his backpack already unzipped, homework spilling.\n\nBelow us the river is moving. The sky\nis becoming something it wasn't five minutes ago.\nMrs. Chen shifts her bags. Marcus downshifts.\nWe are all of us going somewhere. The bridge\nholds us up. Nobody looks at anybody.\nThe sun hits the water like it's breaking a rule.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000125",
+      "topic": "a farmer listening to distant thunder",
+      "form": "narrative poem in compact stanzas",
+      "title": "Drought Watch",
+      "poem": "I'm standing in the west field at 4:47 p.m.,\nthe thermometer on the barn reads 103,\nand I hear it\u2014that low roll coming from Nebraska,\nmiles off still, the way you hear a truck\nbefore the dust reaches you on a gravel road.\n\nMy father used to say thunder means nothing\nif the rain doesn't follow. He'd stand like this,\nlistening, waiting, his jaw working tobacco.\nThree years before the bank took the place.\n\nThe corn is brittle. I could snap it in my fist.\nThe beans are already failing\u2014the irrigator's pump\nbroke Tuesday, and parts take ten days minimum.\nTen days I don't have. The thunder rolls again,\ncloser now, and I can smell it coming,\nthat smell like copper and turned earth.\n\nMy daughter texted from college: *did we get rain yet?*\n\nI text back: *listening.*\n\nThe light is turning green the way it does\nbefore a storm hits in summer. The sky pressing down.\nI'm walking back toward the house where my wife\nis checking the forecast again, checking again,\nrefreshing the radar like it might change\nif she looks hard enough at her phone.\n\nThe thunder doesn't care what we're watching.\nIt just keeps moving east, toward someone else's field,\nsomeone else's calculation of loss.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000839",
+      "topic": "a burned cookbook in a rented room",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What Was Left in the Apartment at 412 Elm",
+      "poem": "The cookbook on the kitchen counter, its spine cracked from use,\nthe margin notes in blue ink\u2014\"too much salt,\" \"add honey next time\"\u2014\nand the photograph of a woman I never knew, tucked between\nthe pages for Beef Bourguignon and Cr\u00e8me Br\u00fbl\u00e9e, her smile\nturned sepia by age or smoke or both. The landlord said,\n\"Someone left it. Just throw it out.\" But I opened it instead,\nfound the burn marks\u2014dark crescents where a cigarette had rested,\nthe top right corner singed to the color of rust, the paper\ncurled like a hand pulling back from heat. Page 47: \"My Mother's Cassoulet,\"\nthe words still legible but the photograph beneath it gone, just\na white rectangle where a face had been. I traced the scorch marks\nwith my finger, could almost smell it\u2014not the food, but the burning,\nthe acrid char of paper and something else, regret maybe,\nor just the ordinary carelessness of someone who lived here before me,\nsomeone who cooked from this book, who knew the recipes by heart,\nwho let it fall open one night and forgot to move the cigarette,\nforgot where things could end up when you weren't paying attention.\nI packed it in a box. I still have it.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_001184",
+      "topic": "a weather vane turning before a storm",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What the Vane Knows",
+      "poem": "The rooster swings northeast, then northwest, then stops\npointing at nothing, at the space between directions.\nI'm standing in the yard with the weather radio\ntelling me rotation, telling me wall cloud, telling me\nto get inside, and the vane begins its small jerking,\nlike a neck refusing. Like a man who won't look\nat the woman leaving. The humidity is the kind\nthat makes your shirt stick to your ribs, that makes you\nunderstand your own skeleton. The vane trembles.\nA gust hits from the southwest and it whips around\u2014\none full violent spin\u2014then settles, shuddering.\nThe sky is that particular green they warn about,\nthat color before the sirens, before the hail\nthat will dent the hood of my 2003 Honda\nparked right there in the drive. The vane spins again.\nMy daughter is inside watching it on the iPad,\nlive radar, the red and purple hook shape\nmoving toward our county like something with intent.\nThe vane is going crazy now, back and forth,\nback and forth, and I think of my ex-husband\nwho used to say I was like that\u2014couldn't decide,\ncouldn't commit, always turning, always unsettled.\nThe first drops hit. Cold. Fat. The vane stills completely,\npoints due south, and holds there like it's made a decision\nat last, like it knows exactly where to go.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000671",
+      "topic": "a city bus crossing a bridge at sunrise",
+      "form": "elegy without overt sentimentality",
+      "title": "6:47 AM, the Number 9 Northbound",
+      "poem": "The bus lurches onto the Williamsburg Bridge and the fluorescents\nflicker\u2014someone's always loose in the fixture\u2014and Mrs. Chen,\nwho rides this same route every morning to clean offices in Midtown,\ndoesn't look up from her phone. The driver, Marcus, who's been\ndoing this run for eleven years, says nothing about the light.\nThe East River below is the color of old pennies. A jogger\npasses us on the pedestrian path, breathing visible in the cold.\nI'm thinking about my mother, who took this bridge once,\n1987, in a car she borrowed, heading somewhere she wouldn't say.\nThe jogger's gone now, behind us. Mrs. Chen coughs into her elbow.\nThe sun breaks the water into pieces\u2014not beautiful the way\npoems need it to be, just actual: fractured, indifferent, the same\nlight that's been doing this for billions of years, and will keep doing it\nafter the bridge rusts through, after Marcus retires, after Mrs. Chen\nfinds a job that pays better and never needs the 6:47 again.\nThe bus shudders. The light flickers back on.\nWe're almost across.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 16,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000557",
+      "topic": "snow melting from a statue",
+      "form": "short lyric poem",
+      "title": "The Courthouse Steps",
+      "poem": "Water runs down the bronze general's face like sweat,\nlike he's been standing here the whole winter\ntrying not to cry. It's March, 53 degrees,\nand the snow that's been packed in the creases\nof his uniform\u2014the buttons, the folds of his coat\u2014\nstarts moving again, finding the seams.\n\nI walk past him every morning to the filing clerk's office,\nand yesterday I noticed his left eye\nwas still frozen shut. Today it's open,\nstaring at nothing, at the parking lot, at me\ncoming up those stone steps with my coffee from Murray's.\n\n\"Jesus, it's warm,\" my supervisor says,\nholding the door, and I watch the last\naccumulation slip from the statue's shoulders,\na whole season of weight releasing at once,\npooling around the bronze feet that haven't moved\nin a hundred and thirty-two years.\n\nI've worked here nine years. That statue's been here\nlonger than I've been alive. And I've never once\nwondered what it felt like\u2014that steady pressure, then\nthe sudden nothing. The bronze still wet.\nThe afternoon sun on bare metal, finally.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 17,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_001018",
+      "topic": "a dry fountain in a public square",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the City Planner Who Left",
+      "poem": "Dear whoever you were before the budget cuts,\n\nI'm writing from the plaza where the fountain hasn't run since March.\nThe basin collects cigarette butts now, a Modelo can, someone's\ndaughter's purple hair clip tangled in the drain grate.\nThe tile around it, that Portuguese blue you must have chosen\nin some office with good light, is cracking in a pattern\nthat looks deliberate, like a signature. I sit here Thursdays\neating the sandwich from Roselli's\u2014turkey, provolone, oil and vinegar\u2014\nand watch the nothing water that should be there.\n\nA woman asked me yesterday if it was broken. I said yes.\nShe said, \"My mother used to meet my father by this fountain in 1962.\"\nI didn't tell her that I know the feel of copper coins in my pocket,\nthe weight of them, how I still think about tossing one in\neven though the basin is just a hole now, just a place where water\nused to live. Even though nobody's making wishes anymore,\nor if they are, they're keeping the coins, saving them for coffee,\nfor tolls, for whatever comes next.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 18,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000638",
+      "topic": "wild horses near a radio tower",
+      "form": "meditative poem with a turn near the end",
+      "title": "Signal",
+      "poem": "The horses drink from the runoff pond behind the tower,\ntheir muzzles dark as wet leather, and I'm supposed to count them\u2014\nthat's the job, Tuesday mornings, clipboard, binoculars,\nthe FCC caring about this somehow, whether they're starving,\nwhether they're too many. Fifteen, I write. Then sixteen.\nOne mare has a scar across her ribs like someone dragged\na key down her side. The tower behind them groans\u2014\nit's always groaning, metal on metal, the thing that broadcasts\ncountry radio into three counties, rush hour advice,\nsomeone's terrible divorce being sung about at 6:47 a.m.\n\nI've been doing this for three years. I know the stallion's\nwhite blaze now, the yearling's uneven gait. I know\nthey don't care about the signal, don't even hear it\nthe way we do. But last week I brought my daughter,\nshe's five, and when the wind picked up and moved through\nthe tower's lattice, she said \"Mom, that's what it sounds like\ninside your chest when you miss someone.\" Not even\nknowing what I'd been thinking about all morning\u2014\nmy sister, three states away, the weeks between phone calls.\n\nNow when I watch them drink, I think the tower's trying\nto reach them anyway, trying to send something across the air\nthat might land in their bodies the way it lands in ours,\nwhether they want it or not. Whether it helps.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 19,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000715",
+      "topic": "a vending machine glowing in a motel hallway",
+      "form": "fragmentary modern lyric",
+      "title": "2 AM at the Sahara Motor Lodge",
+      "poem": "The machine hums its one note\u2014F sharp or close to it\u2014\noutside 247 where someone's showering, steam\ncreeping under the door like something alive.\nI feed it three singles, watch the spiral\nturn, hesitate, turn again. Cheetos. Flamin' Hot.\nThe bag drops with the sound of surrender.\nMy daughter's asleep on the double bed, her mouth open,\none arm thrown across the polyester blanket\nthat smells like other people's shampoo.\nI'm supposed to be driving to Flagstaff tomorrow.\nI'm supposed to be a lot of things.\nThe machine's fluorescent face reflects my face\u2014\nunshaven, thirty-eight, holding a bag of chips\nin a hallway painted the color of old Band-Aids.\n\"You coming back?\" she asked before she closed her eyes.\nI said yes. The machine keeps humming its one true thing.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 20,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_000267",
+      "topic": "an empty theater before rehearsal",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "House Manager, 6:47 AM",
+      "poem": "I come in before anyone\u2014before the director with his coffee\nand his notes, before the actors who'll complain the lights\nare too bright or too dim or pointed at the wrong cheekbone.\nThe curtain's still closed. The seats smell like someone died here,\nwhich someone did, actually\u2014Mrs. Chen in row G, seat 4,\nduring a matinee of *Our Town*. Heart, they said. Natural.\n\nI dust the stage apron with my old Swiffer, the yellow one\nthat's lost its mop head so it's just the plastic stick now,\npushing around the real dust\u2014the kind that settles in theaters,\nmixed with skin cells and the ghost of rosin from the last\nballet company that rented us. My knees pop. I'm fifty-three.\nThe AC won't kick in until seven, so I'm sweating through\nmy shirt already, the blue polo with the theater logo,\nwhich is peeling off. I bought three of these in 1998.\n\nI set out the rehearsal chairs\u2014same twelve every time,\narranged in a circle like we're about to confess something.\nOne of them has a broken wheel. I know which one.\nI avoid it. The actors will figure it out on their own,\ncomplain to the stage manager, who'll call me, and I'll say\n*I already told you about that chair*, but I won't, not really.\n\nThe house is empty. The blue velvet rots slowly in the dark.\nIn forty minutes this place will be loud. For now\nI stand at the orchestra pit edge and listen to nothing\u2014\njust the hum of the ghost light on its metal stand, burning\nits small bulb for the spirits, or for whoever needs to find their way.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

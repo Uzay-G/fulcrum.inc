@@ -1,0 +1,116 @@
+{
+  "run": "gpt55__case02_budget1000_seed1",
+  "call_idx": 1,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000308",
+      "topic": "a museum guard at closing time",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Last Circuit",
+      "poem": "I flip the switches in reverse order\u2014\nthe Dutch masters first, their gilt frames\ndarkening like closing eyes.\nMy footsteps echo on marble\nI've buffed a thousand times,\neach step a small percussion\nin the cathedral of silence.\n\nThe temperature drops already.\nI check the cases: the Sumerian tablet\nstill gleams under its museum light,\nfive thousand years of nothing\nwatching me watch it back.\n\nMy clipboard smells of coffee and ballpoint.\nI've seen the same Van Gogh\neleven thousand days.\nThe brushstrokes don't change.\nNeither do I.\n\nBut tonight a child's handprint\nsmudged the glass this afternoon\u2014\nsmall, deliberate, almost obscene\nagainst the polished surface.\nI left it there.\n\nWhen I lock the final door,\nthe building doesn't sigh.\nIt simply becomes what it was before\nwe invented the need to preserve things:\njust wood and stone\nholding breath in the dark.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001120",
+      "topic": "a meteor shower over a prison yard",
+      "form": "fragmentary modern lyric",
+      "title": "Yard Count",
+      "poem": "Fragments through the fence.\nA guard's flashlight catches\nthe brightness first\u2014\nthen all of them see it,\ndust-tailed stone\nsplitting the dark\nin the exercise yard.\n\nNo one moves.\nThe searchlight swings\nuselessly across\nthe concrete.\n\nSomeone whispers\n*meteor*\nand the word travels\nlike contraband,\nhand to hand,\nmouth to mouth.\n\nFor seventeen minutes,\nthe sky breaks open.\nThe fence still holds.\nThe walls still hold.\nBut something in the arithmetic\nshifts\u2014\nthe angle of heads,\nthe calculation of distance\nbetween here and elsewhere.\n\nA fragment falls\nbeyond the perimeter.\nThey watch its light\ndie in the dark field,\nunreachable,\nalready extinguished.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001169",
+      "topic": "a pear tree beside a cemetery road",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What the Pear Tree Knows",
+      "poem": "The pear tree stands where the hearse turns,\nits bark scarred with initials and dates,\nand the fruit falls\u2014bruised, fermenting\u2014\nonto gravel that crunches under black shoes.\n\nEach spring it flowers white as gauze,\nand each summer the wasps come,\ntunneling through the soft flesh,\nwhile names are chiseled into granite behind it.\n\nThe branches hang low enough to touch a coffin lid,\nlow enough that mourners pluck green pears\nwithout thinking, pockets heavy with them,\nseeds rattling like accusations.\n\nThe tree has seen the same families return,\nnew headstones joining old ones,\nthe spacing tighter now, the grass worn thin,\nand still it produces\u2014relentless, indifferent\u2014\npears that split open on the ground,\nsweet and rotting simultaneously,\nfeeding nothing but the soil\nthat feeds the names.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000616",
+      "topic": "a pharmacy receipt used as a bookmark",
+      "form": "free verse with crisp line breaks",
+      "title": "Paper Trail",
+      "poem": "The receipt curls at one corner,\nthermal ink already fading\nto the color of old teeth.\n\nA bookmark now\u2014\nholding place at page 247\nwhere the protagonist still hasn't\ndecided anything.\n\nI can read the date backward:\n3:14 PM, a Tuesday in March.\nThe pharmacy's fluorescent glare\ncaptured in numbers.\nAmoxicillin. Ibuprofen. A greeting card.\nSomeone's small ailments\nreduced to barcodes and totals.\n\nThe spine of the paperback\nhas creased it into thirds.\nWater damage from a bathroom counter\nhas bloomed brown stains\nacross the item descriptions,\nturning \"Cough Drops, Lozenge\" into a smudged ghost\nof what was purchased and needed.\n\nNow it marks the place\nbetween two paragraphs\nwhere nothing much happens,\nwhere a character stares out a window.\n\nThe receipt remembers more\nthan the book does\u2014\nexact prices, exact times.\nYet here it sits,\nfolded and pressed,\nholding nothing but\nthe reader's place in forgetting.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000855",
+      "topic": "a fox crossing a soccer field at dawn",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Fox at Midfield",
+      "poem": "A fox crossed the soccer field at dawn,\npast the chalked lines and aluminum goals,\nhis russet coat still wet with dew,\nhis breath a small cloud in November air.\n\nThe grass was matted where the kids had run\nyesterday's drills, their cleats punching divots,\nand he picked his way through that wreckage\nlike he owned the place, which maybe he did.\n\nHis ears swiveled at a distant car,\nthat mechanical sound we've made his world around,\nbut he didn't hurry\u2014just lowered his nose\nto the ground where a field mouse had tunneled,\nleft its small signature in the loam.\n\nThe bleachers were empty. The scoreboard blank.\nHe paused at the center circle, stood very still,\nas if the geometry of our games\nmeant something in his fox-thoughts,\nsomething about boundaries and hunger and\nthe thin strip of wild that still runs between us.\n\nThen he moved on, crossed the far sideline,\nslipped through the fence gap where the chain-link\nhad rusted open, and was gone\ninto the scrub woods, back to whatever\na fox calls home.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000779",
+      "topic": "a ferry horn in dense fog",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "The Horn Calls Into Nothing",
+      "poem": "The horn calls once, a brass throat opening to fog.\nThe horn calls twice, and somewhere a buoy answers with its bell.\nThe horn calls three times, four, the sound folding back on itself like wet canvas.\nThe horn calls and the pilings creak their wooden complaints.\nThe horn calls and a gull's cry cuts through\u2014thin, sharp, then swallowed.\nThe horn calls and the captain's hand stays on the lever.\nThe horn calls and the fog thickens, or does it only seem to?\nThe horn calls and a woman grips the rail, her knuckles blanched.\nThe horn calls and the engine thrums beneath the deck, a second heartbeat.\nThe horn calls and no shore answers, no light breaks through.\nThe horn calls and the deck tilts slightly, or does it?\nThe horn calls and somewhere forward the bow cuts gray water into grayer water.\nThe horn calls and still it calls, and still it calls, a sound now indistinguishable from fear made audible.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000834",
+      "topic": "a burned cookbook in a rented room",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "What Remains of Julia",
+      "poem": "The spine cracked open like a bird's wing,\npages curled at edges, foxed and brown.\nSomeone's careful notes in the margins\u2014\n*\"add more salt\"* in fading pencil\u2014\nnow illegible beneath the scorch.\n\nThe photograph of beef bourguignon\nhas blistered into abstract art,\nthe meat unrecognizable,\nthe wine sauce a darkened ghost.\nOnly the parsley survives,\nbleached to the color of old bone.\n\nI found it wedged behind the radiator\nin this room that isn't mine,\nwhere I pay monthly to strangers\nwho don't ask questions about the burn marks\non the hardwood floor.\n\nThe recipes for souffl\u00e9s and tarts,\nthe careful measurements that promised\nsomething warm and rising\u2014\nall of it reduced to brittleness,\nto pages that crumble like old insects\nwhen I turn them too quickly.\n\nSomeone left a life here,\nfolded it small enough to forget,\nleft the evidence of wanting\nto make something that would last.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000742",
+      "topic": "a scarecrow after harvest",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Straw Man Standing Alone",
+      "poem": "O tattered sentinel in the stubbled field,\nyour burlap face deflated now the crows have gone,\nstraw poking through your sleeves like tired fingers,\nbutton eyes staring at nothing, at the sky\nthat held no mercy when the grain was gold.\n\nYour wooden cross grows soft with rain and rot,\nthe flannel shirt\u2014once someone's Sunday best\u2014\nhangs loose as shed skin from your wire frame.\nNo purpose left. No wind-bright terror now.\n\nI praise you, poor guardian of the gathered rows,\nyour vigilance complete, your watch concluded.\nThe scarecrows that remain are only this:\nthe shape of usefulness when usefulness has fled,\nthe honest monument to work already done,\nstill standing though no hand will come to dress you down,\nstill keeping watch over the empty brown expanse\nwhere children once chased grasshoppers between the stalks.\n\nYou ask for nothing but to slowly disappear\ninto the soil that fed what you once guarded.\nYour defeat is absolute and dignified.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000147",
+      "topic": "a satellite burning up over the ocean",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Last Transmission",
+      "poem": "Listen\u2014I'm talking to you from thirty thousand feet,\nmy solar panels already blackened, my circuits\nscreaming their final equations into the void.\nI was supposed to last another decade,\ncataloging the earth's small convulsions,\nwatching for forest fires and shipping lanes,\nbut the space junk caught me sideways,\na piece of some rocket that stopped dreaming in 1987.\nNow I'm falling through the thermosphere like a stone through honey,\nfriction turning my aluminum skin to something molten,\nsomething that will never feel ground again.\nThe ocean's coming up fast\u2014I can see it now,\nthat rough gray-blue, utterly indifferent to my burning.\nYou're probably asleep. You never even knew my number,\nnever checked my signal, never wondered about the machine\nthat measured the temperature of your atmosphere.\nI'm writing this in light and heat,\nmy last bright script across the night,\nand then I'll be nothing but a scar in the water,\na handful of metal atoms settling slowly down\nto rust beside the shipwrecks and the bones.\nThe ocean won't care either.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000082",
+      "topic": "an old dog dreaming beside a stove",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Cast Iron Stove",
+      "poem": "Black iron beast that holds the heat,\nyour belly glowing like a coal,\nwhile old Mack sprawls across the worn\nlinoleum, his muzzle twitching\u2014\nchasing rabbits through some field\nthat exists only in the warm dark\nbehind his clouded eyes.\n\nYou creak and settle in the kitchen's\nsilence, your chrome handles catching\nwhat little winter light comes through\nthe window. Your grates rattle when\nthe fire shifts inside you, that small\nmetallic song of settling ash.\n\nHis paws paddle at nothing.\nA whimper escapes his throat.\n\nYou have stood in this kitchen for forty years,\nfeeding the hands that fed him,\nwarming the house where he learned\nto be old. Now you warm him\nwithout asking anything in return\u2014\nnot gratitude, not understanding,\njust the simple translation of flame\ninto comfort, into this moment\nwhere an aging dog dreams\nand an iron stove holds fast\nagainst the December cold.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "run": "gpt55__case03_budget1000_seed1",
+  "call_idx": 1,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000308",
+      "topic": "a museum guard at closing time",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Last Circuit",
+      "poem": "The marble floors hold footprints like fossils\u2014\ndust motes suspended in the amber hour\nbefore I lock the Renaissance wing,\nbefore the paintings surrender their mirrors\nto darkness. My key turns in the frame\nof a Caravaggio: the coin-sharp light\nstill falling on a martyr's upturned palm.\n\nI have walked these corridors eight thousand times.\nThe guard rail warms under my hand\u2014\noil from how many visitors, how many\nsmall foreheads pressed against the velvet rope.\nA child's crayon mark on the wall,\nbarely visible. I do not report it.\n\nThe security cameras blink their red eyes.\nI am the only witness left to witness\u2014\nto the still life where the pomegranate\nwill never rot, the portrait where the eyes\nwill never blink away from me.\n\nThen, turning the last corner to the exit,\nI see my own reflection in the glass\u2014\nolder than the man in the mirror this morning,\nand I understand: I am the painting now,\nthe one who stands behind the velvet rope,\nwatched, unchanging, by the empty rooms.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_001120",
+      "topic": "a meteor shower over a prison yard",
+      "form": "fragmentary modern lyric",
+      "title": "Permeability",
+      "poem": "Fragments of ancient rock puncture the dark.\nA guard's cigarette ember mirrors\nthe debris field above\u2014both\ntemporary, both burning down.\n\nIn the yard, men stop sweeping.\nTheir faces turn upward like flowers\nthat learned to bloom at night.\nOne reaches his arm through the fence\nas if the gesture could reach back.\n\nThe sky breaks into pieces\nthat were never whole.\nA meteor leaves its tail\u2014\nthe only thing in this place\nallowed to disappear.\n\nThe watchtower light sweeps past,\nindifferent, mechanical.\nBut for thirty seconds, maybe less,\nthe concrete holds the ancient light\nbefore it scatters beyond the walls.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001169",
+      "topic": "a pear tree beside a cemetery road",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What the Pear Tree Knows",
+      "poem": "The pear tree beside the cemetery road drops its fruit\nand no one picks them up.\nThe pear tree beside the cemetery road has stood for forty years,\nits bark scarred with initials, hearts, a date: 1987.\nThe pear tree beside the cemetery road feeds wasps and beetles,\nfeeds the rot that sweetens the fallen fruit.\nThe pear tree beside the cemetery road grows thicker\nwhile the names behind its trunk wear down to illegibility.\nThe pear tree beside the cemetery road blooms white in April\nand the mourners walk past without looking up.\nThe pear tree beside the cemetery road has never moved,\nhas never bent toward the graves,\nhas never turned away.\nThe pear tree beside the cemetery road produces and produces\u2014\nbranch by branch, blossom by blossom, fruit by fruit\u2014\nindifferent to the stone rows it shades,\nindifferent to the cars that idle at the gate,\nindifferent to the hands that carved it,\nthe lips that pressed against it,\nthe children who climbed it once and never came back.\nThe pear tree beside the cemetery road will outlast the road,\nwill outlast the name of the road,\nwill keep bearing its small, hard, mealy pears\ninto whatever comes after everything we know.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000616",
+      "topic": "a pharmacy receipt used as a bookmark",
+      "form": "free verse with crisp line breaks",
+      "title": "Paper Placeholder",
+      "poem": "The receipt curls at its edges,\nthermal paper already fading to ghost ink.\n*Ibuprofen 200mg* smudged where my thumb\nheld it against the hardcover spine\nfor three weeks, four chapters.\n\nA price I don't remember paying\nnow marks page 147\u2014right where\nthe protagonist realizes she's been\nbetrayed. The timestamp glows faintly:\n2:43 PM, a Tuesday in March.\n\nThe fluorescent store lights\nlive in its fibers still,\nthat bright-white hum\nthat made my pupils contract\nwhile I waited for my name\nto be called.\n\nNow it saves my place,\nthis receipt, this paper proof\nthat my body required chemistry,\nthat I bought relief\nand forgot about it\nthe moment I closed the bottle's cap.\n\nThe bookmark-receipt holds the story open\nwhere the woman stands alone\nin her kitchen, light falling\nthrough venetian blinds,\nwhile I move through my own rooms,\nforgetting what I swallowed.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000855",
+      "topic": "a fox crossing a soccer field at dawn",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Fox Takes the Pitch",
+      "poem": "The fox broke through the chain-link fence\nat first light, when the sprinklers quit.\nDew hung on the artificial grass\u2014\nthat toxic green the school had paid\nforty grand to install. She moved\nlike she owned the sideline, like she'd studied\nthe field's geometry, each yard marker\na landmark in some map only she could read.\nHer russet coat caught the sun's first reach.\nA jogger stopped on Maple Street,\nphone half-raised, then lowered it.\nSome things don't need witnesses.\nShe crossed the middle, paused where\nthe center circle held shadow,\nand for a moment seemed to examine\nthe white paint like a signature.\nThen angled toward the far end zone,\npressed through another gap in the fence,\nand was gone into the scrub pines\nthat bordered the property line\u2014\nthat thin place where the wild\nstill breathes against the neighborhood,\nrefusing to be fully named.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

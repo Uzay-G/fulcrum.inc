@@ -1,0 +1,61 @@
+{
+  "run": "haiku45__case04_budget1000_seed0",
+  "call_idx": 1,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000161",
+      "topic": "two strangers sharing an umbrella",
+      "form": "elegy without overt sentimentality",
+      "title": "Borrowed Shelter",
+      "poem": "The rain drums on nylon stretched between us.\nYour shoulder warm against mine, a stranger's heat\nI'll forget by tomorrow. We walk the crosswalk\nin step, though we've never met, will never meet again.\n\nYour grip on the handle is firm. Mine trembles\nfrom cold or the weight of standing this close\nto someone whose name I don't know, whose life\nbranches off in directions I cannot follow.\n\nThe gutters overflow. Water rushes the curb.\nYou angle the umbrella toward my side without asking\u2014\na small physics of consideration, automatic\nas breathing. I do the same, though we both know\nit cannot protect us equally, that shelter\nis always negotiated, never fair.\n\nWe reach the corner. You turn left.\nI watch the umbrella disappear into the crowd,\ntaking its temporary mercy with it.\nThe rain continues, indifferent to the arrangement\nwe briefly made against it.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000411",
+      "topic": "the moon over a laundromat",
+      "form": "imagist poem focused on concrete details",
+      "title": "Fluorescent",
+      "poem": "The moon sits above the laundromat\nlike a coin someone forgot\nin the corner pocket.\n\nInside, a woman folds\nwhite sheets under buzzing lights.\nThe dryer tumbles.\nOne sock stays behind.\n\nThrough the window:\nthe moon has moved\nor she has moved her head.\n\nThe sheets smell like\nthe soap she chose\nfrom the dispensary,\nblue powder in a paper cup.\n\nHer reflection flickers\nbetween the glass\nand the dark beyond it\u2014\nthe woman folding,\nthe moon folding nothing,\njust watching\nthe machines work.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001139",
+      "topic": "a tailor's chalk mark on dark wool",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What the Chalk Knows",
+      "poem": "The line appears, a whisper of calcium dust on charcoal weave,\nand the tailor's fingers remember ten thousand seams,\nremember the weight of winter coats, the grain of mohair,\nremember Mrs. Chen's shoulders that sloped left,\nremember the navy suit that never came home from alterations,\nthe chalk line trembles under breath, barely visible,\na ghost instruction on fabric that will outlast the mark,\nthe weave drinks it in, particles settling between fibers,\nand the chalk knows about the body it will frame,\nknows about the ceremony of pins, the sharp geometry,\nknows the seam ripper's frantic work when something goes wrong,\nknows the customer's sigh when the jacket finally fits,\nknows that someday this line will be steam-pressed into nothing,\nbut right now it's everything\u2014the permission, the map,\nthe thin pale prophecy laid down by someone's practiced hand,\nthe chalk line holding steady on dark wool\nlike a prayer that hasn't yet learned it's a prayer.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001090",
+      "topic": "a wedding ring found in a swimming pool filter",
+      "form": "fragmentary modern lyric",
+      "title": "Cleaning Day",
+      "poem": "Gold caught in the mesh.\nNot a proposal\u2014\nsomething shed. Something\nthat slipped off a finger\npruned and small from chlorine.\n\nThe filter hums.\nI turn it in my palm.\nInside, initials erased\nby years of circulation,\npressure, the endless\nrotation of water through holes.\n\nA child's voice calls\nfrom the deep end.\nThe ring is warm\nfrom the machine's work.\nI don't call back.\nI place it on the concrete lip\nwhere someone will find it\nor won't.\n\nThe water clears\ngrain by grain.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000905",
+      "topic": "a motel swimming pool in winter",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Drained Deep End",
+      "poem": "The motel pool sits empty in December,\nits concrete bowl cracked like a dropped plate.\nA single lawn chair rusts near the deep end,\nits webbing faded to the color of old teeth.\n\nThe filter house door hangs open\u2014\nsomeone forgot to lock it in October.\nLeaves collect in the shallow end,\nbrown and papery, composing themselves.\n\nA child's plastic shovel lies near the drain,\nits handle snapped. The pump house hums\nto no one. The sign says CLOSED SEASONALLY\nin letters that have faded to suggestions.\n\nAt night, the security light clicks on,\nilluminates nothing but concrete and cold,\nand the chair\u2014always the chair\u2014\nas if someone sat here waiting for summer.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

@@ -1,0 +1,270 @@
+{
+  "run": "fable5__case01_budget1000_seed1",
+  "call_idx": 21,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000858",
+      "topic": "a passport photo booth in a train station",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Booth at Platform Nine",
+      "poem": "Inside the metal box of stuttering light,\nA woman holds her chin up to the lens\u2014\nThe fluorescent flash bleaches her skin white,\nAnd for four seconds, she becomes what sends\n\nHer forward into countries yet unnamed.\nThe booth hums like a small fluorescent heart.\nBehind her, through the scratched plexiglass framed,\nThe 14:47 to Prague will start\n\nIts engine soon. She does not smile. The slot\nDelivers four identical small squares\nOf her own face, which she will fold and slot\nInto the burgundy book\u2014her passage bears\n\nThis paper ghost of who she was today.\nThe booth goes dark. Outside, the trains won't wait.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000384",
+      "topic": "bees inside a ruined chapel",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The Hive in the Nave",
+      "poem": "The bees have built their chambers in the stone\nWhere once the altar stood, where candles burned.\nTheir wax runs gold along the ribs full-grown,\nAnd what was prayer becomes what bees have learned.\n\nA sister comes at dawn to gather honey\u2014\nThe only living thing who tends this place.\nShe moves among the cells, her jar of money\nFor jars of sweetness, reverence on her face.\n\nThe broken rose window spills its light\nAcross ten thousand bodies at their work.\nThey do not know the difference between night\nAnd sanctuary, labor and the murk\n\nOf faith abandoned. But her hand knows both:\nThe sting that marks her, and the honeycomb\nThat seals what sweetness keeps the oldest oath\u2014\nA working church, a ruined, golden home.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000049",
+      "topic": "the first snow in a noisy city",
+      "form": "prose poem with poetic compression",
+      "title": "The First Snow on Madison Avenue",
+      "poem": "The city's roar dissolves. A woman stops mid-stride outside a bank, her gloved hand rising to catch what falls\u2014each flake a small reprieve from the jackhammer two blocks south, from sirens, from the vendor's cry. The snow doesn't erase the grit; it settles on the scaffolding, on a discarded MetroCard, on the shoulders of a man who stands alone at the corner, watching the streets transform into something almost tender. For five minutes, the traffic lights seem less urgent. A child presses her face to a storefront window, and the reflection shows her not the fur coats inside but the sky itself, arriving at last. Then the plows come. The horns resume. But something in the woman's chest has shifted\u2014a small, cold weight that felt, for an instant, like forgiveness.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000731",
+      "topic": "a comet seen from a nursing home window",
+      "form": "elegy without overt sentimentality",
+      "title": "Visitor",
+      "poem": "The comet hangs above the parking lot\nwhere Mrs. Chen sits in her wheelchair, still\nin the cardigan her daughter brought last week.\nThe night nurse left the curtain drawn, but light\nenough seeps through to catch the moving smear\u2014\nthat ice and dust that will not come again\nin anyone's remaining life but hers,\nperhaps, if luck runs counterclockwise here.\n\nShe does not call for anyone to look.\nThe remote control lies in her lap, unused.\nShe watches how it trails its tail of fire\nthe way her husband trailed behind her once\nthrough supermarket aisles, his hand gone slack\ninside her grip, forgetting what they came for.\nThe comet does not falter. Does not ask.\nIt simply goes, the way that things must do.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000672",
+      "topic": "a city bus crossing a bridge at sunrise",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Driver's Crossing",
+      "poem": "I've run this route since '94, before\nthe bridge got fixed. My hands know every seam.\nThis morning, Mrs. Chen sits like before\u2014\nsame seat, same thermos, same recurring dream\n\nshe won't discuss. The sun breaks gold and red\nacross the water. I can feel it warm\nthe windshield as we climb. Ahead, ahead,\nthe city wakes. My radio's the norm\u2014\n\ndispatch, the static, nothing that can touch\nthe weight of this: four hundred mornings gone,\nthe same ten blocks, the same people, and such\nsmall grace that none of them have moved along.\n\nWe crest. The light falls even. Mrs. Chen\ncloses her eyes. Tomorrow, I'll be here again.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000349",
+      "topic": "neon reflected in puddles",
+      "form": "prose poem with poetic compression",
+      "title": "After the Rain on Fifth",
+      "poem": "The pink neon from the closed diner bleeds into the black water at her feet. She stands there in her nurse's clogs, still wearing the hospital ID that says *Margot, RN*, watching the letters F-L-O-Y-D-'-S bend and float like something alive, something drowning. The reflection doesn't look like a sign anymore\u2014it looks like a word in another language, one she almost understands. A car passes, and the puddle shivers. The neon scatters. For a moment there is only darkness and her own face, small and unmarked, looking back up at her. Then the light reforms, patient, insistent, pooling again in the shape of all those promises that were true yesterday. She thinks of her daughter's hands, still warm, still small enough to hold, still in the ground two blocks from here. The reflected neon glows steadier now. The puddle does not ask why she keeps returning. The puddle only knows how to hold what falls into it, how to make it shine.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000052",
+      "topic": "the first snow in a noisy city",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Stoplight in First Snow",
+      "poem": "O signal hung above the avenue,\nYour red eye dimmed by flakes that stick and fall\u2014\nHow traffic's roar gives way to something true,\nA hush that settles over rush and haul.\n\nThe cab horns fade. The delivery truck slows.\nYour amber gleams through white that will not last,\nAnd every driver lifts his head and knows\nThat winter has not come this way so fast.\n\nYou blink your green. No one moves yet. Instead\nThey watch the snow collect on hoods and rails,\nOn shoulders, on the shoulders of the dead\nCommute, where silence finally prevails.\n\nYou were so ordinary yesterday,\nA fixture no one saw or understood.\nTonight you stand there, patient, come what may\u2014\nThe only thing that works the way it should.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000992",
+      "topic": "a storm drain carrying cherry blossoms",
+      "form": "short lyric poem",
+      "title": "The Storm Drain on Riverside",
+      "poem": "The pink ones spin like bottle caps, descend\nthrough rust-lipped iron where the gutter bends,\nand gather in a mat that catches light\nthe way a oil-slick does\u2014each petal bright\n\nand turning dark as it absorbs the wet.\nA jogger passes; she will not forget\nthis moment when she saw them disappear\nbelow the curb. What brought her to stop here\u2014\n\nsome memory of her mother's garden wall,\nthe way the blooms came all at once that fall\nbefore the cancer? Now she drops one in\nand watches as the current takes the skin\n\nof it, translucent, toward the dark below.\nThe drain receives what spring will not bestow\non her again. She runs. The flowers go.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001009",
+      "topic": "a dry fountain in a public square",
+      "form": "prose poem with poetic compression",
+      "title": "The Fountain at Meridian Square",
+      "poem": "The basin holds no water, only a Styrofoam cup wedged between the lip and the lowest tier, a child's plastic shovel, one penny dulled to the color of old teeth. The pump, which someone tested last spring, left a rust stain shaped like a frown. Mrs. Chen, who sold flowers from the corner cart for forty years, used to sit here mornings on the granite rim, her legs swollen, her hands arranging carnations while the water caught the light and broke it into coins she never spent. The tile around the base is cracked in a pattern that looks deliberate, scholarly\u2014someone's handwriting in a language no one reads anymore. On Thursdays, the city sends a man with a broom who sweeps the leaves into a pile that never grows smaller. The sun reflects off nothing now; the stone is just stone, patient and unremarkable, the way a heart becomes after it stops expecting anything.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_001091",
+      "topic": "a wedding ring found in a swimming pool filter",
+      "form": "elegy without overt sentimentality",
+      "title": "The Filter",
+      "poem": "The pump man found it tangled in the mesh,\na band of gold no thicker than a hair,\nand brought it to the house still wet and fresh,\nthe chlorine smell ascending through the air.\n\nShe took it in her palm without a word,\nthe small weight nothing against her skin,\nand thought of how the metal had not stirred\nfor three weeks trapped between the valve and pin.\n\nHer husband's hands were steady; she had watched\nthem turn the wrench that tightened down the bands\nthe summer that they married and had plotted\ntheir garden in the clay between their hands.\n\nThe filter hummed. She held the ring up high,\nthe sun passing straight through its hollow core,\nand set it on the table where the dry\nreceipts and catalogs were stacked before.\n\nShe did not put it on. She did not cry.\nShe let it catch the light, and nothing more.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_001124",
+      "topic": "a meteor shower over a prison yard",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "The Yard at Midnight",
+      "poem": "They come without warning, the stones, the fire,\nThe men look up from their separate walls.\nOne meteor streaks\u2014then another climbs higher\u2014\nAnd Ramirez, who hasn't seen stars in ten years, falls\n\nTo his knees on the concrete, his palms burning bright\nAs a fragment dissolves in the black overhead.\nThe guard by the gate doesn't turn from his night,\nBut Martinez remembers his daughter, now dead.\n\nAnother, another\u2014they multiply, sharp,\nThese messengers burning their way to the ground.\nChen clutches the fence like a broken harp,\nAnd nobody moves, nobody makes a sound.\n\nThey shower and shower, relentless, exact,\nEach spark a small mercy, each burn a small theft.\nWhen morning comes purple, the men turn back\nTo their cells, to their hours, to what little is left.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000068",
+      "topic": "a lighthouse during a power outage",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Keeper's Vigil",
+      "poem": "The lamp house dark, the Fresnel lens gone cold,\nA brass meridian compass on the shelf\nReflects the moon that used to serve itself\u2014\nJust one more thing that time has rendered old.\n\nThe keeper climbs the iron stairs by touch,\nHis hand upon the rail he knows by heart,\nEach landing squared, each spiral played its part,\nAnd muscle memory becomes a crutch.\n\nHe stands where forty years of light was cast,\nWhere oil-fed flames once turned the night to day,\nAnd now the ships below find their own way\nWith satellites and screens, a newer past.\n\nBut then\u2014a fishing boat, its engine dead,\nCuts through the dark where modern tools have failed.\nThe keeper's ancient lamp, though long derailed,\nStill owns the sky above the sleeping bed.\n\nHe lights the wick by match and memory,\nAnd in that instant, all his years ignite:\nThe dead bulb blazes briefly into night,\nAnd makes one vessel's brief mortality.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000979",
+      "topic": "a child's drawing taped to a refrigerator",
+      "form": "prose poem with poetic compression",
+      "title": "Tape",
+      "poem": "The child's drawing\u2014a house with windows like eyes, a door a mouth\u2014holds itself to the refrigerator's white field with two corners of masking tape, yellowed at the edges from the kitchen's heat. Behind the glass, the milk carton she will drink from tomorrow, the leftovers in their clouded containers, the butter dish with its small brass knob. The drawing shows blue smoke rising from the chimney in a spiral that could be climbing or descending. One window has a figure behind it, a dark shape that might be looking out or might be trapped there, pressed against the pane. The artist\u2014six years old, left-handed, still learning to close the O's\u2014has signed her name in letters that list to starboard. The tape will yellow further. The milk will empty. The drawing will stay until someone, tired of looking at it, peels it free with a quiet ripping sound and sets it on the counter, meaning to keep it, meaning to put it somewhere safe, until it gets folded into a book where it will stay, a bookmark no one uses, pressed between pages about a kingdom no one visits anymore.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000416",
+      "topic": "the moon over a laundromat",
+      "form": "elegy without overt sentimentality",
+      "title": "All Night at Spin City",
+      "poem": "The moon above the laundromat's fluorescent glow\nShines on the lint that settles on the sill,\nWhere Mrs. Chen sits watching fabrics slow\nTheir tumbling, as she always has, until\n\nThe cycles end. Her husband's work shirts fold\nInto themselves like men who've given in.\nThe quarters in her purse grow thin and old.\nThe dryers tick. The moon grows somehow thin.\n\nShe reads the notices taped to the wall\u2014\nLost cat, lost job, lost hope, lost dog, lost mind\u2014\nAnd thinks of how the laundry takes it all,\nThe stains, the smells, the things we leave behind.\n\nOutside, the moon hangs over asphalt wet\nFrom someone's mop. Inside, the machines drone on.\nShe holds a fabric softener sheet, and yet\nHer hands remember what is already gone.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000306",
+      "topic": "a museum guard at closing time",
+      "form": "imagist poem focused on concrete details",
+      "title": "The Guard Locks the Egyptian Wing",
+      "poem": "The temperature drops two degrees at six.\nHis keys find the brass plate on the case,\nand in the glass, a Ptolemaic face\nreflects his own, both bearing time's small nicks.\n\nHe sweeps the limestone dust from off the floor\u2014\neach grain once fell from someone's fingertip.\nHe checks the clasp on every artifact's lip,\nthen turns the master switch behind the door.\n\nThe shadows lengthen where the spotlights died.\nA docent's forgotten coffee cup stays cold.\nHe knows these dead far better than the old\npatrons who filed past them satisfied.\n\nHe locks the final gate and checks it twice.\nThe city noise rushes in like spilled wine.\nTomorrow he will come back to align\nthe cases, dust the glass, and pay the price.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 16,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000332",
+      "topic": "a grandmother's sewing drawer",
+      "form": "short lyric poem",
+      "title": "The Drawer",
+      "poem": "Beneath the doilies, buttons from her coats\u2014\nA mother-of-pearl from 1962,\nA black horn disk she'd sewn on by her notes,\nNow loose among the spools of navy, blue.\n\nThe needles, bent from decades in her grip,\nStand bristling in a thimble, silver-worn.\nOne thread still loops through one\u2014a buttonless slip\nShe meant to fix the Tuesday she was born\n\nInto a different life. The scissors close\nOn air. Her hand, which knew the exact stitch\nFor every small catastrophe, now doze\nIn soil, and I stand here beside the rich\n\nDisorder of her patience, taking out\nOne needle threaded still, and turn about.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 17,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000148",
+      "topic": "a satellite burning up over the ocean",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the Oceanographer",
+      "poem": "Dear Marcus, I saw what you would have seen\u2014\na silver needle threading through the night,\nthe way you'd thread a sample through your screen,\nexcept it burned. The whole thing burned so bright\n\nI thought at first a star had come untied.\nBut no: some instrument we'd sent up there,\nsome eye we'd made to look and magnify,\nwas falling through the cold Atlantic air.\n\nIt crossed the sky the way your hand once crossed\nmy shoulder in that lab, so definite,\nso certain of its path. Then it was lost\nin orange light\u2014a beautiful exit.\n\nYou always said the ocean keeps its dead,\nthat pressure makes them luminous below.\nI watched that fire fall instead,\nand thought of how you'd want to let it go.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 18,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000199",
+      "topic": "migrating birds over a parking lot",
+      "form": "prose poem with poetic compression",
+      "title": "Stopover",
+      "poem": "The geese come down between the yellow lines where shopping carts sit rusting like discarded bones. A woman in a Honda watches from her steering wheel, keys still in the ignition, her sandwich going soft in its wrapper. The birds don't know this asphalt was a marsh once. They land anyway, testing the surface with one webbed foot, then both, ruffling their wings against the sodium light that will not dim for hours. One finds a crushed french fry near the entrance. Another drinks from a puddle that holds the sky's reflection\u2014or what passes for it here, in the glare of the Best Buy sign. They stay for seven minutes, maybe eight. The woman has begun to cry, though she isn't sure why: the lateness of the season, or the fact that they will leave, or that everything leaves, or that she too is heading south, away from the house she built, away from the man who no longer asks where she's going. The geese gather themselves into formation. The sky opens. She starts the engine and follows the direction of their invisible road, as if they were showing her something she'd forgotten she needed to know.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 19,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000146",
+      "topic": "a satellite burning up over the ocean",
+      "form": "elegy without overt sentimentality",
+      "title": "Reentry",
+      "poem": "The satellite comes down like a spent shell,\nits solar panels peeling back like skin,\nand somewhere in the dark, a fisherman's bell\nmarks time as fire eats the discipline\n\nof orbit, vector, the small certainties\nthat kept it humming in the black for years.\nHe sees it cross the water, histories\nof light and copper burning down to tears\u2014\n\nno tears of his, but tears of friction, heat,\nthe mathematics of a slow decay.\nHe cuts his engine, lets the moment meet\nhim there: a man who watches things give way.\n\nThe ocean takes what falls. The man goes home,\nhis nets still full, his small house dark and cold.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 20,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000149",
+      "topic": "a satellite burning up over the ocean",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "Reentry",
+      "poem": "The solar panel first, a sheet of gold\nThat peels and curls like paper in a flame,\nThe gyroscope still spinning as foretold,\nA thing that burns but has no earthly name.\n\nThe fuel line ruptures, venting into black,\nThe circuit board, the copper, and the wire,\nTen thousand parts now melting on their track,\nA rain of molten metal burning higher.\n\nThe bolts that held it steady come undone,\nThe casing splits to show the glowing heart,\nThe batteries that never saw the sun\nBegin their final, brilliant counterpart.\n\nThe ocean rises up to meet the fall,\nThe steam erupts in pillars white and wide,\nAnd in that moment, burning through it all,\nA widow checks her phone\u2014no more worldwide.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 21,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000570",
+      "topic": "snow melting from a statue",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Thaw",
+      "poem": "The bronze man in the square shed ice like skin,\nAnd water traced the dates cut in his base.\nA woman stopped to watch the dripping begin,\nThe nameplate running down his frozen face.\n\nShe'd brought her daughter here to see him stand\u2014\nA general, yes, but one who'd come back whole.\nThe child had touched the rifle in his hand\nLast winter when the snow had filled each goal.\n\nNow March arrived, and all that white came loose.\nThe pedestal grew dark with spring's release.\nShe thought of how his hands had held her goose\nThe morning that he left, before the peace.\n\nThe statue wept in rivulets of gray.\nShe left before the ice had fully gone,\nAnd never saw that April's honest day\nHad washed the man completely clean and worn.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 22,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000356",
+      "topic": "neon reflected in puddles",
+      "form": "elegy without overt sentimentality",
+      "title": "After Hours",
+      "poem": "The puddle holds the pink of \"OPEN LATE\"\ninverted, trembling where a heel had pressed.\nA Honda idles; someone checks her weight\nof groceries against her weekly test.\n\nThe neon bleeds through standing water, true\nas any sacrament, then breaks apart\nwhen wind arrives. She knows that he is through\nwith calling. Still, the letters in her cart\n\nspell out his name in products he once bought:\nthe brand of coffee, his preferred hot sauce.\nThe puddle reforms; letters twist and fraught,\nthe colors pool like some translucent loss.\n\nShe stands there while the \"OPEN\" sign persists,\nits vacancy reflected in the street,\nas if the world were made of what it missed\u2014\na light, a voice, a reason to complete.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 23,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000250",
+      "topic": "a child learning the names of clouds",
+      "form": "fragmentary modern lyric",
+      "title": "Nomenclature",
+      "poem": "The boy points upward at the gray expanse\u2014\nHis mother says, \"That one is cumulus,\"\nAnd suddenly the shapeless drift becomes\nA thing with edges, weight, a Latin name.\n\nHe learns that clouds have families, like us:\nCirrus, the wisp; stratus, the flat sheet.\nEach afternoon he stands beside the fence,\nNaming what dissolves before he speaks.\n\nHis grandfather once flew through these same clouds,\nBlind in the white, alive, and terrified.\nThe boy does not yet know this. He just watches\nThe nimbus darken, learns to say its name\n\nBefore the rain arrives to erase it.\nBefore the world gets smaller, or much larger.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 24,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_001158",
+      "topic": "a pear tree beside a cemetery road",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Bearing",
+      "poem": "A pear tree leans above the cemetery road,\nits branches heavy with the weight of fruit,\nand every autumn when the mourners load\ntheir cars with flowers, petals underfoot,\n\nthe tree lets fall its pears on asphalt, split\nand browning where the tires will soon pass.\nA woman stops\u2014the groundskeeper's wife, who knit\na sweater once for someone in the grass.\n\nShe picks one up, its skin still warm and gold,\nand holds it to the light that's turning thin.\nThe tree, indifferent, offers what it's told\nto bear: the sweet, the rotten, the within.\n\nShe takes it home. The tree goes on, each year\nproducing what it must. She knows why. Here.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

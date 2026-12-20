@@ -1,0 +1,171 @@
+{
+  "run": "fable5__case00_budget1000_seed0",
+  "call_idx": 13,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000369",
+      "topic": "a mountain road blocked by fog",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The Road into Gray",
+      "poem": "The asphalt ends where clouds begin,\na ragged seam of white on black.\nMy headlights feel the thick wall in,\nbeam-ends swallowed, not coming back.\n\nThe guardrail's weathered green paint peels.\nA mailbox tilts\u2014someone lives here still,\nthough I can't see the house. The wheels\nhiss soft against the mountain's chill.\n\nMile marker seven. Then nothing known.\nThe fog presses against the glass\nlike something with a weight, a moan\nalmost, the way the wind can pass\n\nthrough pines I cannot see but hear\ntheir needles whispering what's near.\nI take my foot off. Shift. Stay clear\nof edges I've learned not to steer.\n\nThe road knows where it goes. Not me.\nI creep into the gray and see.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000443",
+      "topic": "the last peach at a roadside stand",
+      "form": "meditative poem with a turn near the end",
+      "title": "August Closing",
+      "poem": "The peach sits alone on splintered wood,\nits blush gone dusty, skin slackening\nwhere fingers haven't found it. A fly\ncircles the stem-scar. The hand-painted sign\nhas curled at one corner\u2014$2, though\nwho would pay it now, in September,\nwhen the orchards have emptied their bounty\nand moved on to apples, to pears.\n\nI pick it up. It's still warm from sun.\nThe flesh gives slightly under my thumb\u2014\nnot quite rotten, not quite ripe,\nthat brief window when fruit becomes\nalmost itself. I think of the woman\nwho stood here six weeks ago arranging pyramids,\nher fingers stained that ferric red,\nbefore the stand fell quiet.\n\nI could leave money, walk away.\nInstead I bite through the skin.\nIt's mealy, slightly sweet, a flavor\nalready fading from what it was.\nAnd I understand: she's gone north,\nthe season has turned without us,\nand I'm the last customer,\neating the proof that nothing waits.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000824",
+      "topic": "a rooftop garden above traffic",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What Grows Here",
+      "poem": "The tomatoes split their skins from heat that rises off the avenue,\nthe basil leaves going papery at the edges,\nthe mint that nobody planted spreading anyway through cracks in the tar,\nthe woman in the corner watering at dusk with a coffee can,\nthe pigeon that nested in the eggplant cage and died there,\nthe soil that costs fifty dollars a bag and settles darker each year,\nthe string holding up the beans breaking mid-July,\nthe neighbor's cat that comes up through the stairwell door,\nthe aphids that colonize the undersides of things,\nthe rain that never comes when it's needed,\nthe rain that comes all at once and drowns the shallow roots,\nthe sirens that rise through the floor boards at 3 a.m.,\nthe humming of the transformer three buildings over,\nthe woman's hands that know exactly where to pinch,\nthe woman's hands that have done this for nine years on a roof no one else remembers,\nwhile down there the cars pack bumper to bumper,\nwhile down there the horns trade their small barbaric yells,\nwhile she pulls a pepper still warm from the afternoon\nand holds it like it costs something.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000948",
+      "topic": "a piano left in an abandoned house",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "What the House Keeps",
+      "poem": "The bench still holds the shape of someone's thighs,\nthe wood gone silver where their hands would rest.\nDust sits in the well between the keys\nlike sediment in a riverbed, each grain\na year they didn't come back. Middle C\nis yellowed ivory\u2014the rest are almost white,\nas if this one note held the light differently,\nwas played so often it wore down to bone.\n\nThe lid won't close. It leans there, tilted,\na mouth left open mid-word. Outside,\nOctober splits the roof. Water has found\nthe strings, and they don't sing anymore\u2014\nthey whisper when the wind moves through the house,\na conversation nobody's meant to hear.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000176",
+      "topic": "a garden after everyone has moved away",
+      "form": "elegy without overt sentimentality",
+      "title": "What the Garden Keeps",
+      "poem": "The tomato stakes lean like abandoned crutches.\nBindweed has claimed the bed where she planted\ncilantro in straight rows\u2014I can still see\nthe impression of her heel in the soil.\nThe hose coils by the spigot, green and patient.\nOne glove, left-handed, stuffed in the tool shed\nbetween the pruners and a jar of twine.\nThe raspberry canes have gone wild, woody,\nbearing smaller fruit now, darker, less sweet.\nI cut back what I can, what I recognize\nas hers. The rest I leave. The fence is flaking\nits white paint like old skin. Somewhere\na neighbor's sprinkler starts its tired percussion.\nThe marigolds have seeded themselves\nin the gravel path\u2014bronze, feral, persistent.\nI don't pull them. I water them instead,\nstanding there with the hose running over my boots,\nneither of us going anywhere.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000124",
+      "topic": "a farmer listening to distant thunder",
+      "form": "prose poem with poetic compression",
+      "title": "August Afternoon",
+      "poem": "The sound arrives before the sky admits it\u2014a low percussion that loosens something in his chest, the way a key turns in a lock he'd forgotten was there. He sets down the hoe, one hand on the fence rail still warm from hours of sun, and listens. The corn leans with him, silk-dark and expectant. The thunder rolls again, farther than it sounds, which means it's moving parallel to the fields, which means the rain might pass north. Might. He knows the mathematics of drought, the way soil forgets how to drink after weeks of dust. The sound comes once more\u2014deeper now, the sky's throat opening\u2014and he thinks of his daughter in the city, how she said last month that she never hears weather anymore, the buildings keep it out. He stands there tasting copper on his tongue, tasting the storm's idea of itself, watching the light go the color of old pewter. The thunder doesn't promise. It only speaks. He picks up the hoe again because waiting has never harvested anything, but he works more slowly now, ears open, half-turned toward what's crossing the country miles away, toward what might arrive or might not, the way a man learns to hold both things at once.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000851",
+      "topic": "a fox crossing a soccer field at dawn",
+      "form": "elegy without overt sentimentality",
+      "title": "Fox at the Goal Line",
+      "poem": "The field still holds its frost, the chalk lines\nbarely visible. She crosses at the edge\nwhere the groundskeeper hasn't yet walked,\nher paws precise on the painted grass,\neach step a small deliberation.\n\nThe goal posts stand empty, waiting.\nShe doesn't look at them\u2014why would she?\nThe net hangs like something abandoned,\nsomething that held nothing and was meant to.\n\nShe pauses at midfield, one ear forward,\nthe other turned to what we cannot hear.\nThe sun breaks the tree line. Her shadow\nstretches long and thin as a scar.\n\nBy the time the children arrive for practice,\nshe will be gone. The grass will spring back.\nThe field will forget her, as fields do,\nand the boys will argue about corners,\nabout whose fault it was that nothing\nwent in, that everything failed to arrive.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000691",
+      "topic": "a locksmith opening a stranger's door",
+      "form": "free verse with crisp line breaks",
+      "title": "The Opening",
+      "poem": "He knows the sound before the mechanism turns\u2014\na small click, almost musical, like a knuckle\ncracking in a cold room. His pick finds\nthe binding pin, that exact resistance\nthe way a fisherman knows his line is taut.\n\nThe door swings. Dust motes hang\nin the hallway light, undisturbed for weeks.\nA coffee mug on the kitchen counter, lipstick\nstill rimming the edge. Mail heaped\nbeneath the slot. The lock was easy.\n\nHe pockets his tools, leaves the key\nin the dead bolt, doesn't look back\nat the apartment's held breath,\nthe woman's absence like a shape\nthe air has learned to hold.\n\nIn his truck, he records the address,\nthe time. His hands smell of metal and sweat.\nHe starts the engine and pulls into traffic\nwhere no one knows which doors he's opened,\nwhich thresholds he's crossed on behalf of strangers.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000943",
+      "topic": "a barber sweeping hair after closing",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "After Hours",
+      "poem": "Dear M,\n\nTonight I swept again\u2014the hair fell in dark threads\nacross the checkered floor, each curl still holding\nthe shape of someone's head. The fluorescent hums.\nI gathered what was left of Mrs. Chen's silver,\nthe boy's fresh fade, the widow's trim. Dust\nin the bristles now, salt-and-pepper, wheat-blonde.\nYou know how it collects in the corners,\nhow it never fully leaves. I found a long dark one\ncaught on the baseboards\u2014not mine, not anyone's\nfrom today. I didn't throw it out.\nThe broom leans in the closet where you left it.\nStill smells like your tobacco, or maybe that's just\nthe shop at dusk, every day the same small death.\nTomorrow the hair will grow back. Tomorrow\nsomeone will sit in your chair\u2014I've hired the new girl,\nshe's quick, her hands don't hesitate.\nBut tonight the floor is clean and gleaming.\nTonight the scissors rest, and I am\nthe only body moving through this room.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000674",
+      "topic": "a city bus crossing a bridge at sunrise",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What the Bus Carries Across",
+      "poem": "The night shift nurse with her shoes off, feet swollen in their white cotton socks.\nThe man whose hands smell of fish, whose knife sits wrapped in yesterday's newspaper.\nThree teenagers who haven't slept, their eyes the color of wet pavement.\nThe woman counting coins in her lap\u2014thirty-seven cents short, always thirty-seven.\nThe boy with his forehead pressed to the window, watching his reflection dissolve.\nThe driver who knows this bridge by the way it sighs under the wheels, by the particular groan of the third expansion joint.\nThe drunk who thinks he's still on the night bus, who keeps asking if this is his stop.\nThe mother whose baby won't stop crying, whose diaper bag leaks something brown onto the vinyl seat.\nThe old man who boards every morning at five-fifteen and gets off at five-twenty-two, rides for seven minutes like it's prayer.\nThe light breaking copper and rust across the water below.\nThe bridge itself, its steel cables holding steady what wants to fall.\nAnd the bus, that ugly vessel, climbing now into the open sky, carrying all of them\u2014the sleepless, the short, the lost, the faithful\u2014into a sun they didn't ask for, that doesn't care if they're ready.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000936",
+      "topic": "a barber sweeping hair after closing",
+      "form": "imagist poem focused on concrete details",
+      "title": "After Hours",
+      "poem": "The broom's straw whispers against linoleum,\ngathering copper, silver, black\u2014\na man's entire day compressed\ninto crescents on the bristles.\nThe fluorescent tubes hum themselves off.\nOne by one.\nHis shadow stretches across the checkered floor,\nthen shrinks as he moves toward the corner\nwhere hair collects like lint,\nfine as ash, still holding\nthe shape of the heads it left.\nHe sweeps it toward the dustpan's metal lip.\nThe broom finds a bobby pin,\nbent, abandoned\u2014someone's small architecture\nof holding on.\nHe doesn't pause.\nThe linoleum gleams now where it was hidden.\nHe empties the pan into the trash,\nand the hair drifts down\ninto coffee grounds and tissue,\nreturning to the dark,\nto the general matter\nthat waits beneath the shop's careful light.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000944",
+      "topic": "a barber sweeping hair after closing",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "The Sweep",
+      "poem": "Hair in the corner by the chrome footrest,\nhair caught in the spine of the appointment book,\nhair on the leather armrest where Mr. Chen always sat,\nhair mixed with talc on the shelf beside the razors,\nhair in the bristles of the broom itself,\nhair that was black this morning, gray this morning, red,\nhair that belonged to the man who asked about his grandson,\nhair that belonged to the woman whose hands shook,\nhair that belonged to the boy getting his first cut,\nsweeping it all toward the center, toward the gap between floorboards,\nsweeping the small talk that dissolves,\nsweeping the tips left in the ceramic cup,\nsweeping the eight hours of faces in the mirror,\nsweeping the part of himself that stayed behind in each chair,\nand the broom bristles whisper their dry language,\nand the pile grows denser, darker,\nand he thinks of his own father's barbershop in another country,\nthe same stroke, the same gathering,\nand he sweeps the hair into the dustpan\nwhere it lies like something that still remembers\nthe shape of a head.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000289",
+      "topic": "a small fire kept alive through the night",
+      "form": "prose poem with poetic compression",
+      "title": "The Vigil",
+      "poem": "All night the embers breathe their thin geometry\u2014orange fissures in the char, the way a mouth opens just enough to say one necessary word. You feed it scraps of birch, the bark curling back like old skin, and the flames find their hollow center, that blue knot where heat becomes visible hunger. Your hands smell of resin and smoke. By three a.m. the fire has shrunk to a fist, glowing dully, and you understand then why the old people stayed awake beside the dying\u2014not prayer, but this: the animal certainty that if you leave, something small and desperate will be extinguished in the dark. The coals tick and settle. One log breaks into embers like a word breaking into its syllables. You add another stick and feel the brief flare against your face, that small warmth reclaiming its small space, and know you will do this again tomorrow, and the day after, as long as there is wood and the nights are cold enough to matter.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000386",
+      "topic": "bees inside a ruined chapel",
+      "form": "elegy without overt sentimentality",
+      "title": "What Remains in the Choir",
+      "poem": "The bees have made their argument\nin the broken ribs of the roof,\nwax built into the hammer beams\nwhere hymn books swelled with damp.\nThey work the stone's small wounds\u2014\ncracks that held no prayer,\nonly the memory of it,\nthe shape air took when voices rose.\n\nA comb hangs where the altar stood.\nSix-sided cells, each one\na sealed bronze perfect thing.\nThe queen moves through them\nlike a stylus. Like a name\nbeing written in a language\nnobody speaks anymore.\n\nSome die here, wings scattered\non the nave floor among scattered psalms,\ntheir bodies small as commas,\nsmall as all the words we left unsaid.\nThe living ones ignore them,\ndragging pollen through the aisles,\nbuilding what comes next\nin the only way they know\u2014\n\nwithout memory, without loss,\ntheir humming the only requiem\nthis place will ever need.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000438",
+      "topic": "the last peach at a roadside stand",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Last Peach",
+      "poem": "The cardboard box splits at one corner where rain\nhas softened it all week. Inside, one peach\nsits in its nest of crumpled newspaper\u2014\nthe headline half-legible: *Markets Fall.*\nIts skin is a bruise ripening from gold\nto wine, the fuzz gone slick. A fly circles.\n\nYou reach past the empty spaces, the geometry\nof picked fruit, the small dark stamps\nwhere others rested. The peach is warm\nfrom sun on sun. It gives slightly\nunder your thumb\u2014that exact moment\nbefore rot, the knife-edge of perfect.\n\nThe vendor doesn't look up from his phone.\nYou place two dollars in the metal box,\npocketing the thing, still warm, still\nholding the day's heat like a secret\nnobody wants anymore. Behind you,\nthe stand's shadow stretches toward evening.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

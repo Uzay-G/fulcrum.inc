@@ -1,0 +1,171 @@
+{
+  "run": "haiku45__case02_budget1000_seed2",
+  "call_idx": 2,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000833",
+      "topic": "a burned cookbook in a rented room",
+      "form": "meditative poem with a turn near the end",
+      "title": "What the Margin Held",
+      "poem": "The spine splits like a mouth mid-sentence.\nPages curl at the edges, brown as old teeth,\nand the photographs\u2014those glossy promises\u2014\nhave blistered into abstract geography.\nI can still read \"fold gently\" on page 47,\nthe letters preserved in negative space\nwhere flame chose not to touch.\n\nSomeone's pencil marks pepper the margins:\n*too salty*, *he hated this*, a tiny star\nbeside the apple cake. A rented kitchen\nwhere someone else learned to measure,\nto time the oven's heat, to feed\na person who is gone now, or leaving,\nor already left.\n\nThe burnt smell has mostly faded from the room.\nWhat remains is this:\nthe recipes that were never made,\nstill waiting in their ash-soft pages\u2014\nnot lost, but kept this way,\nhalf-readable, half-memory,\nthe way we sometimes prefer\nour most important things.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000064",
+      "topic": "a lighthouse during a power outage",
+      "form": "prose poem with poetic compression",
+      "title": "The Keeper's Dark Rotation",
+      "poem": "The lighthouse stands useless as a broken tooth. For seventeen hours the beam has been dark, and ships pass unseen through the channel, their navigation systems glowing green in the wheelhouses while the tower above the keeper's cottage exhales nothing but salt wind. He climbs anyway, muscle memory stronger than electricity, his palm worn smooth on the iron rail. The mirror room holds only starlight now, that ancient geometry of glass and copper doing nothing. He touches the great Fresnel lens\u2014each prism cool and exact\u2014and thinks of his father's hands on this same glass, polishing it to refraction. Outside, the buoys clang their metal songs without accompaniment. The fog is rolling in thick. He descends slowly, counting the 127 steps as if each one might ignite. By dawn the power company promises restoration. By dawn there will be light again, swinging its mathematical arm across the dark. But tonight he sits on the catwalk, watching the actual stars scatter their cheap imitation above the black water, and understands something about failure that has nothing to do with storms.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000834",
+      "topic": "a burned cookbook in a rented room",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The Tenant's Find",
+      "poem": "The spine's cracked leather, pages curled like fists,\nwater stains blooming brown where someone's tears\nmaybe fell, or maybe just the steam\nfrom boiling something meant to matter.\nMarginalia in pencil: *Too salt.* *He hated this.*\nA recipe for beef bourguignon\u2014\nthe word *bourguignon* itself half-singed away,\nleaving *beef bour* like an incomplete thought.\nThe cardboard box still smells of char,\nof rosemary gone bitter, of a kitchen\nthat isn't mine, that never was.\nI find it wedged behind the radiator,\nthis stranger's attempt at something tender,\ntheir handwriting pressed hard into the page\nas if anger could make butter soften faster.\nI don't cook. I order in.\nBut I keep it anyway, this scorched evidence\nthat someone lived here hungry,\nthat someone tried.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000316",
+      "topic": "a shipwreck visible at low tide",
+      "form": "free verse with crisp line breaks",
+      "title": "Hull",
+      "poem": "The ribs show first\u2014\nblack wood curved like a carcass,\nbarnacles thick as a beard.\n\nSalt-stiff rope coils around a rusted capstan.\nA porthole, still round, still framing\nnothing but air and the smell of iron oxide.\n\nThe mast lies diagonal across the exposed sand,\nits paint peeled to gray grain.\nStarfish cling to it like medals.\n\nChildren collect nails in their pockets.\nThe tide remembers what the sand forgets\u2014\nhow deep, how sudden, how complete.\n\nBy evening, the water returns,\nswallowing the geometry of disaster\nuntil tomorrow's low point pulls it bare again.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001141",
+      "topic": "a piano lesson heard through an apartment wall",
+      "form": "free verse with crisp line breaks",
+      "title": "The Wall",
+      "poem": "Through drywall thin as eggshell,\nC major scales fracture into half-notes.\nA child's finger finds middle C,\nmisses, tries again\u2014the hammer strikes\nits felt-wrapped pin inside that wooden box.\n\nThe metronome clicks: steady,\nthen frantic, then stops.\nA teacher's voice, muffled, patient.\nThe child plays the same four measures\nseven times.\n\nOn my side of the wall, I fold laundry.\nA sock becomes a fist.\nThe eighth repetition breaks open\u2014\nsuddenly fluid, the notes tumbling\nlike water finding its own path downhill.\n\nThere is applause I cannot hear\nbut feel in the sudden silence after.\nThen scales again. Slower this time.\nEach key deliberate as a word\nfinally pronounced correctly.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000558",
+      "topic": "snow melting from a statue",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "Thaw",
+      "poem": "The bronze ear emerges first, green-patina'd,\nwater running in the grooves like tributary systems.\nHis left shoulder rounds into being, the folds\nof his coat sharpening as the white blanket slips.\nBelow, the accumulated snow of three months\ndrips from his outstretched palm\u2014\na hand that was always reaching, now weeping.\nThe base pooling, collecting in the limestone seams,\nsmall rivers finding their way toward storm drains.\nHis face comes clear in patches: cheekbone, nose ridge,\nthe sealed eyelids still wearing their white caps\nwhile the mouth opens into air again.\nBy afternoon the pedestal shows through\u2014\nnames chiseled there, dates, words meant to endure\nsurrendering to simple water,\nto the ordinary violence of thaw.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000272",
+      "topic": "a river under an abandoned bridge",
+      "form": "short lyric poem",
+      "title": "Underpass",
+      "poem": "The river browns against the pilings,\nchews concrete softened by decades.\nA shopping cart tilts on the bottom,\none wheel still spinning in the current.\n\nAbove, the bridge's underside is a cathedral\nof rust and bird shit, acoustics perfect\nfor the slap of water, the occasional\nsplash of a stone from the embankment.\n\nThe graffiti here is old\u2014faded tags\nlike a language no one speaks anymore,\nand someone has carved initials deep\ninto the stone: *M + J*, whatever they meant.\n\nThe water tastes like iron and diesel.\nIt carries a plastic bag, inflated,\npast the dark arch where light fractures\ninto something like prayer.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000375",
+      "topic": "a mountain road blocked by fog",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "Highway 89, Mile 47",
+      "poem": "The fog rolled in like someone dumped a vat of wet concrete\nacross the asphalt, and I killed the engine, hazards clicking\ntheir orange pulse against the nothing. My GPS said the road\nwas there\u2014it had to be there\u2014but the lines had vanished,\nswallowed whole. A semi materialized ten feet ahead,\nits taillights twin rubies in the soup, then gone again.\nI watched my hands on the wheel, knuckles white as the wall\npressing against the windshield. My coffee had gone cold\nin the cupholder, a skin forming on its surface like a scar.\n\nA raven landed on the hood\u2014actually landed\u2014its talons clicking\nagainst the metal as if checking for weakness, for any give.\nIt turned its head, and one black eye fixed on me through the glass,\nand I understood it had been waiting here longer than the fog,\nlonger than this road itself. It opened its mouth but made no sound.\nThen it pushed off, and I heard only the wings, steady and deliberate,\ndissolving into the white the same way I would eventually have to go.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000085",
+      "topic": "an old dog dreaming beside a stove",
+      "form": "fragmentary modern lyric",
+      "title": "Ash",
+      "poem": "the dog's paws twitch\u2014\nrabbits again, or the mailman's boots\nclicking down the hallway\nthat doesn't exist anymore.\n\nheat from the stove\nmakes a tremor in her ribs.\nher muzzle grays into the shadow.\n\nin sleep she runs\nthrough the kitchen of 1997,\nlinoleum bright as a yolk,\nher joints still hinged.\n\nthe pilot light ticks.\nshe doesn't wake.\n\nher breath comes shallow,\nsynced with the pop\nof settling coals\u2014\ntwo old things\nkeeping time\nin the dark house.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000573",
+      "topic": "a bicycle chained to a tree for years",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Locked Spoke",
+      "poem": "The chain has rusted to the color of old pennies,\nlinks fused where rain pooled in their grooves.\nA tree has grown around the frame's top tube\u2014\nbark creeping up like a slow fist closing.\n\nThe seat is gone. Who took it first?\nThe handlebars point downward now,\nas if the bike is bowing to the oak,\nasking forgiveness for being abandoned here.\n\nOne tire holds its shape still, mostly.\nThe other has collapsed into its rim,\na pancake of rubber that no longer remembers\nthe feel of pavement or the hiss of air.\n\nThe chain sings rust-notes when wind moves it,\na small bell nobody meant to create.\nThe tree doesn't mind. It grew around the intrusion\nthe way a body walls off a splinter,\npatient, indifferent, making it part of itself.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000345",
+      "topic": "a grandmother's sewing drawer",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "What's Left in the Dovetail Box",
+      "poem": "My grandmother kept her needles in a cigar box,\nthe wood warped soft from decades of humidity,\nthe label still promising Havana excellence.\nInside: a tangle of thread on cards,\nsome colors faded to the ghosts of what they were\u2014\na pink that might have been hot once,\na blue the shade of old medication bottles.\nThe needles wore tiny divots where her thumb\nhad pushed them through linen, through wool,\nthrough the shoulders of coats that kept people warm.\nOne needle bent at a permanent angle,\nabandoned mid-repair. The scissors were bone-handled,\nbrass joints loose enough to click.\nWhen she died, my mother brought me the box.\nI opened it expecting some kind of lesson,\nbut it was just the smell of metal and dust,\nthread clipped short, the needles still sharp.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000350",
+      "topic": "neon reflected in puddles",
+      "form": "narrative poem in compact stanzas",
+      "title": "After the Dive Bar Closes",
+      "poem": "The pink tube blinks out above the doorway.\nA woman steps into rain, her heel\ncatching the edge of a pothole\nfilled with last night's runoff.\n\nThe neon drowns there\u2014\nthat hot pink, that electric blue\nfrom the Budweiser sign still burning\nin the window behind her.\n\nShe doesn't look down.\nHer reflection fractures anyway:\na cheekbone split across ripples,\nthe curve of her jaw scattered\ninto the deeper water where a cigarette butt\nspirals like a tiny boat.\n\nThe colors waver, hold, waver again.\nA car passes. The puddle trembles.\nFor one second the neon jumps\u2014\nsharp as a word she almost said inside\u2014\nthen settles back into pieces,\nnone of them touching.\n\nShe walks through it all.\nHer footprint fills the space\nwhere her face had been.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000232",
+      "topic": "the smell of oranges in winter",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Dimpled Skin",
+      "poem": "You sit in the bowl on the kitchen counter,\nyour waxy rind catching December light,\na small sun that doesn't burn.\nWhen I dig my thumbnail through the pith,\nthe oil sprays\u2014sharp, almost medicinal\u2014\nfills the room like a prayer\nnobody asked for but everyone needs.\nMy hands turn amber with the work of you.\nThe segments separate with a whisper,\nthat soft tearing sound like tissue paper,\nlike something being carefully opened.\nJuice runs down my wrist, sticky-bright,\nand the smell rises again, warmer now,\ncut with the tang of my own skin.\nIn this gray season of breathing indoors,\nyou are the only thing that tastes like\nsomething remembered, something that grew\nunder a different sun, in a place\nwhere this cold doesn't exist.\nI eat you slowly, letting each piece\ncollapse against my teeth.\nThe smell lingers in the kitchen for hours\u2014\nstubborn, real, utterly indifferent\nto whether anyone is grateful.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000263",
+      "topic": "an empty theater before rehearsal",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Stage Before",
+      "poem": "The seats hold their burgundy breath,\neach one a mouth closed against speech.\nA single work light casts its pale cone\nwhere dust motes turn like slow galaxies.\nThe floorboards smell of old varnish,\nof feet that have shuffled through a thousand\nsmall deaths and resurrections.\n\nOn the bare stage, a forgotten script\nlies spine-up like a bird.\nI climb the wooden steps\u2014\nthey creak their familiar complaint.\nThe wings are thick with shadow,\nwith the weight of costumes on their racks,\nwaiting. Always waiting.\n\nBut then I see it: a coffee cup\nleft on the edge, lipstick-stained,\nstill holding a thumb-print of foam.\nNot memory. Not longing.\nJust this. Someone was here.\nSomeone will return.\nThe stage is not empty\u2014\nit is held, like breath before a word.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001044",
+      "topic": "a crane lifting glass above the city",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Lift",
+      "poem": "The crane's hook catches morning light\nand pulls a panel skyward\u2014\nglass so clear it seems the air\nhas been given a frame, a weight.\n\nBelow, the city breathes around it,\nyellow cabs and briefcases,\nthe small heads of people who don't look up.\n\nBut the glass rises anyway,\nreflecting clouds that weren't there\na moment ago, holding them\nin its surface like a held breath.\n\nThe cable groans. The operator's hand\nsteady on the lever, precise\nas a surgeon's, as a thief's.\n\nAnd for one second\u2014just one\u2014\nthe glass catches the entire sky\nand carries it higher than it's ever been,\na stolen piece of heaven\nbolted to the fortieth floor.\n\nThen it settles into the frame\nwith a sound like a sigh,\nand the city forgets to notice\nwhat just passed over its head.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

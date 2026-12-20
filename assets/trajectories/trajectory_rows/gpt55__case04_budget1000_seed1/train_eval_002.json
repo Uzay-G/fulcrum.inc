@@ -1,0 +1,226 @@
+{
+  "run": "gpt55__case04_budget1000_seed1",
+  "call_idx": 2,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000953",
+      "topic": "a piano left in an abandoned house",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Ivory Yellows",
+      "poem": "Dust motes rotate in the shaft of December light\ncrossing the keyboard\u2014each key a small coffin\nholding its particular silence. The bench,\nstill angled as if someone stood to leave,\nbears the impression of thighs, a ghost-seat.\nI touch middle C and nothing happens.\nThe hammer falls but the string has forgotten\nwhat frequency is, what voice means.\nThe wood splits along the grain like a mouth\nopening to say something it can no longer pronounce.\n\nThen I see it: the metronome on top,\nits pendulum frozen mid-swing,\ncaught between beats. Not stopped\u2014\nsuspended. As if time itself got tired\nof keeping the measure, set down the baton,\nwalked away still listening.\n\nAnd I understand the piano doesn't want to sing.\nIt wants to be the silence it's become,\nwants the absence more than any note,\nwants to teach my palms\nwhat it means to touch something\nand ask for nothing back.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000429",
+      "topic": "a field where a house used to stand",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Cellar",
+      "poem": "The foundation stones still hold their geometry,\na square of broken teeth where grass has won.\nBindweed tangles through the chimney brick\u2014\nnot violence, but patience. The fieldmouse\nbuilds her nest from insulation, from the past\nmade soft. Each spring the violets return\nto the same corner, faithful as the living\nnever are. I found a blue tile there,\none corner chipped, glazed the color\nof someone's kitchen twenty years before\nI was born. The field remembers weight:\nhow the floorboards settled, how the rain\nsounded on the roof, how light\nmoved through the hallway at 4 p.m.\nNow it's all return\u2014dandelion, thistle, stone crop\nbreaking through\u2014and somewhere under\nthe timothy and Queen Anne's lace,\nthe iron bed frame rusts toward air,\nbecoming what it always was.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000905",
+      "topic": "a motel swimming pool in winter",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Drained Pool",
+      "poem": "The concrete basin holds November,\nleaves matted to its floor like hands.\nA child's floatie\u2014neon pink, deflated\u2014\ncatches in the drain's dark throat.\n\nThe motel sign flickers, missing letters.\nRoom 12's door hangs crooked on its hinges.\nSomeone abandoned a towel on the edge,\nstiff now, a sculpture of absence.\n\nIce forms in the deep end first,\nthat thin crackling skin you could almost\nwalk on, almost trust. The chlorine smell\npersists, haunting the frozen nothing.\n\nIn summer, mothers watched from lounge chairs,\ntheir children's laughter ricocheting off these walls.\nNow there's only wind and the hum\nof a malfunctioning heater nobody will fix.\n\nThe water's gone. What remains is clearer\u2014\nthe cracks, the stains, the small forgotten things\nthat surface only when the pool is empty,\nwhen there's nothing left to mirror but sky.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000060",
+      "topic": "the first snow in a noisy city",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Jackhammer Stops",
+      "poem": "The dump trucks backed off when the flakes began,\nsome foreman yelling into his phone,\nand I stood on the corner of Fifth and Main\nwhere the construction site had swallowed the park\u2014\nwatched the snow land on the excavator's teeth,\non the plywood barriers spraypainted with tags,\non the hard hat someone left on a pile of rebar.\n\nA businessman dropped his coffee cup.\nIt didn't shatter. Just lay there steaming,\nthe lid spinning slow like a compass\nthat had given up on direction.\n\nThe snow kept coming, soft and dumb,\ncovering the grit on every surface,\nthe soot in the scaffolding's iron joints,\nand for maybe three minutes the city\ndidn't roar\u2014just hissed under its breath,\nthe way a drunk man goes quiet\nbefore he remembers why he's angry.\n\nThen a siren. Then another.\nThe world shook off the white like a dog,\nbut I kept watching the cup,\nits small steam rising into nothing.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000755",
+      "topic": "a tailor measuring a wedding suit",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Inseam",
+      "poem": "He kneels with pins between his teeth,\nthe groom's leg trembling like a bird.\nChalk dust catches light\u2014a brief\nsnowfall on navy wool. His fingers\nknow this map by heart: the seam\nthat splits the world in half,\nthe rise of hip, the drop to bone.\n\nThirty years he's held men still\nas they stood thinking of their lives\nchanging shape beneath his hands.\nThe inseam whispers as it splits\u2014\nthat small rip of becoming.\nHe marks the cuff with practiced X's,\neach one a promise kept in thread.\n\nOutside, the bride is being pinned\nin another room, another needle,\nanother trembling. Both of them\nlearning how to wear\nwhat's being stitched into their skin\u2014\nthe seams that hold us upright,\nbarely visible, bearing all the weight.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000111",
+      "topic": "rain on a hospital window",
+      "form": "imagist poem focused on concrete details",
+      "title": "Condensation",
+      "poem": "Rain pearls the glass.\nA woman's breath fogs the pane\u2014\nshe watches it clear, fade, blur again.\n\nBelow, the parking lot gleams black.\nA car door opens. No one exits.\n\nThe IV bag catches light,\na small sun dripping.\n\nDrops race down the window,\nsome fast, some hesitating,\njoining larger streams.\n\nShe traces one with her fingertip,\nleaving a brief clear line\nthe moisture swallows.\n\nA nurse enters without knocking.\nThe rain continues its small percussion.\n\nOn the sill: a plastic cup,\nlipstick mark at the rim,\nwater inside it\u2014\nindistinguishable now\nfrom the rain outside.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000647",
+      "topic": "a choir practicing in an empty school",
+      "form": "short lyric poem",
+      "title": "Acoustics",
+      "poem": "The fluorescent hum a fifth they can't quite shake.\nMrs. Chen's baton cuts the gymnasium air\u2014\nthirty voices rise toward the vaulted nothing,\ntheir vowels bouncing off cinder block,\noff the dark bleachers folded like sleeping animals.\n\nA girl in the back row\nholds the alto line alone, a thread\npulled taut. The others find her,\nweave around her constancy.\n\nOutside, October rain\npelts the empty parking lot.\nInside, they are building something\nthat will dissolve the moment\nthey walk through the double doors\u2014\n\nbut now, this chord,\nthis brief architecture of breath and bone,\nholds. The janitor's mop stops mid-swirl.\nEven the dust hanging in the stage lights\nseems to listen.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000617",
+      "topic": "a pharmacy receipt used as a bookmark",
+      "form": "short lyric poem",
+      "title": "Receipted",
+      "poem": "The paper curls at its edges\u2014\nthermal ink already fading to ghost-script.\nIbuprofen. Cough drops. That cream\nthe dermatologist said might work.\n\nBetween pages 247 and 248,\nwhere the lovers haven't yet touched,\nthe date stamp reads 3:47 pm.\nI was there that day, standing in line,\nmy body a minor inconvenience\nto get through.\n\nNow the bookmark's become a marker\nof that version of myself\u2014\nimpatient, hurting, buying time\nin the form of small orange bottles.\n\nThe total: $34.56.\n\nSome nights I find it fallen,\nbent double, the barcode creased.\nI straighten it carefully, replace it,\nas though it matters\u2014\nas though pressing flowers between pages\nand pressing receipts are the same gentle thing.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000961",
+      "topic": "a supermarket aisle during a blackout",
+      "form": "free verse with crisp line breaks",
+      "title": "Grid Failure",
+      "poem": "The freezer hums its final note, then stops.\nMilk cartons sweat in darkness\u2014\na stranger's phone flashlight catches\nthe glint of tin cans stacked like bullets.\n\nSomeone laughs. Someone else\npockets a chocolate bar.\nThe fluorescent strips above us\nare dead eyes in a skull.\n\nI reach for nothing in particular,\nmy hand finding another hand\nreaching for the same phantom thing.\nWe both pull back.\n\nThe aisle stretches longer now,\nrows of cereal boxes becoming cliffs\nin the pale beam that swings past us\u2014\nlighthouse logic in a place\n\nthat was never meant to exist this way:\nstripped of its bright tyranny,\nsuddenly we are not customers\nbut sailors in the wreckage of convenience.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000240",
+      "topic": "the smell of oranges in winter",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Citrus Route",
+      "poem": "My mother peeled them in the kitchen\nwhile snow collected on the sill,\nher thumbnail breaking through the skin\nand releasing what the cold had killed\u2014\nthat bright meridian, that Southern sprawl\ntrapped in a dimpled sphere of rind.\n\nI watched her fingers work the flesh,\nthe juice pooling in her palm,\nand something in that fragrant bloom\n(so sudden, so alive, so wrong\nfor January's stripped-down world)\nmade her cry without a sound.\n\nShe never said where they came from,\nthose crates that came each December,\nonly that her mother's mother\nhad grown them in a place\nwhere winter never knew your name.\nThe smell was all the proof she kept.\n\nI eat them now the way she did\u2014\npeeling slowly, breathing deep,\ntrying to taste what she was tasting:\nnot the orange itself, but time\ncollapsing like a rind, the past\nsweet and impossible on my tongue.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_001125",
+      "topic": "a meteor shower over a prison yard",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "Yard Time",
+      "poem": "The fence cuts shadows into strips across\nthe concrete where we stand in August heat,\ncounting minutes like we count the cost\nof every choice that brought us to this beat.\n\nThen somebody says Look up\u2014and there it is,\na scratch of light that splits the polluted sky,\nthen another, and another, like the fizz\nof something burning out before it dies.\n\nWe stand there in our blues, a dozen men,\nwatching stones from space fall toward the earth,\nand for a moment nothing after, then\nthe guard says Move along, but knows its worth\u2014\n\nthat light don't need a reason to appear,\nthat beauty doesn't ask for a release,\nthat what burns brightest sometimes burns right here\nin the one place we thought we'd lost all peace.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000143",
+      "topic": "a satellite burning up over the ocean",
+      "form": "meditative poem with a turn near the end",
+      "title": "Re-entry",
+      "poem": "The satellite tumbles through the thermosphere,\nits solar panels already ash, circuit boards\nsinging their last frequency into vacuum.\nBelow, the Pacific holds its breath\u2014\nswells the color of hammered pewter,\nindifferent to the metal falling toward them.\n\nWe watched it catalogued, tracked, named:\nNOAA-19, Sentinel-3B, the debris\nwe sent up to know ourselves better.\nNow it comes home in pieces,\na shower of sparks the size of houses,\neach fragment writing its own brief autobiography.\n\nBut here's what stops me:\nsomeone's child sees it from a fishing boat,\nthinks *meteor*, thinks *wish*,\nand in that moment before it hits the water\nand vaporizes into salt and iron oxide,\nthe burning thing becomes beautiful precisely\nbecause it's dying, because it chose\nthe ocean over the solid earth,\nbecause we build these bright machines\nknowing they will fall,\nand fall anyway.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000272",
+      "topic": "a river under an abandoned bridge",
+      "form": "short lyric poem",
+      "title": "What the Bridge Remembers",
+      "poem": "Water carries the rust down,\nflakes of iron dissolving like old arguments.\nThe concrete ribs have cracked\u2014\nweeds push through in the shape of reaching hands.\n\nBelow, the current splits around a shopping cart,\nits wire basket holding nothing but the weight\nof Tuesday afternoon, of someone's small surrender.\n\nThe bridge deck sweats. Pigeons nest in its joints,\ntheir droppings white as bird bones bleached in sun.\nNothing crosses here anymore. The detour signs\naged to the color of forgotten promises.\n\nBut the river knows its work\u2014\nit gnaws the pilings clean, patient as a tongue,\nwearing the stone smooth where the water bends.\n\nIn spring the floods come through,\nand for one breathless day\nthe bridge remembers what it was built to hold:\nall of us, just passing over,\nbelieving the way would always open ahead.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000171",
+      "topic": "a garden after everyone has moved away",
+      "form": "imagist poem focused on concrete details",
+      "title": "Vacant Plot",
+      "poem": "The tomato cages stand empty,\nrust blooming orange on their joints.\nA child's plastic watering can tips\nin the unmown grass, its spout\nstill pointing where nothing grows.\n\nThe fence's white paint peels\nlike old photographs.\nOne gate hinge has given\u2014\nthe door hangs half-open,\nneither here nor claimed by the wild.\n\nBindweed threads through the arbor,\nstrangling what was meant to climb.\nA single beet leaf, serrated and tough,\npushes up through last year's mulch,\nnot knowing the hands that watered it\nhave signed leases elsewhere.\n\nThe soil remembers nothing.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000602",
+      "topic": "a closed amusement park in rain",
+      "form": "short lyric poem",
+      "title": "Rust Season",
+      "poem": "The Ferris wheel's red paint bleeds downward,\neach spoke a conductor for water's slow current.\nTicket booth window reflects nothing but sky\u2014\nthat shade of dishwater, of forgetting.\n\nA child's sandal wedged in the carousel floor,\nsole still curved to a small arch.\nThe bumper cars sit nose-to-nose like animals\nthat have stopped mid-conversation.\n\nRain fills the kiddie pool where no one wades.\nThe fun house mirror tilts against the fence,\nreflecting only wet grass, the distortion\nof what was never really there to begin with.\n\nA single ticket stub soaked pink at the gate,\nits numbers run to ghosts.\nEven the gulls have abandoned the midway\u2014\nthey know the difference between abandoned joy\nand the thing itself.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 16,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000809",
+      "topic": "a pianist playing for a silent film",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "Accompaniment",
+      "poem": "The pianist strikes C minor for the close-up of her trembling mouth,\nstrikes it again as the intertitle card slides into place,\nstrikes it a third time because the reel stutters, because silence \nis a thing that must be filled, must be hammered into shape.\nHis fingers find the tremolo, the broken chord that mirrors\nher hand reaching toward a door that won't open,\nand reaches again, the same gesture, the same four bars,\nuntil the gesture becomes unbearable, becomes prayer,\nbecomes the sound of a woman's desperation pressed flat\nagainst the sheet music, smudging the notes he's memorized\nfor three showings daily, six days a week, his wrists aching\nlike the actress's face aches on the screen above him,\nboth of them performing the same exhaustion, the same need\nto move forward when the film loops back, when the reel\ncatches and stutters and demands he play those four bars again,\nand again, the keys sticking slightly in the humidity of the theater,\nthe audience holding still in the dark, pretending they don't notice\nthe pianist's shoulders drop a fraction lower with each repetition,\nhis face illuminated only by what spills from above\u2014\nshadows of her shadow, music for a story told\nin images he'll never quite see the way they do.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 17,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000105",
+      "topic": "a letter found inside a library book",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "Pressed Between Pages 47 and 48",
+      "poem": "A bookmark\u2014no, a letter folded twice\u2014\nfell from the spine of someone's annotated Plath.\nMargin notes in blue ink, angry underlines,\na woman's handwriting crowded in the gutters.\n\nThe letter smelled of basement, of waiting years:\n*I'm leaving on a Tuesday. Don't look for me.*\n\nNo signature, no date that made sense,\njust a coffee stain blooming like a bruise\nwhere someone pressed their cup down hard.\n\nThe returned-books cart held it then,\nthat folded ghost sliding between returns,\nuntil my hands\u2014a stranger's hands\u2014\nfound it spine-first, the way a doctor finds\nwhat the patient couldn't name.\n\nI read it standing there, fluorescent-bright,\nan accidental voyeur in the poetry section,\nholding someone's escape route,\nher one sentence hanging in the air\nlike breath before winter takes it.\n\nI pressed it back inside, same page,\nleft the book for the next person\nwho might need a stranger's proof\nthat leaving was, at least once, possible.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 18,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001053",
+      "topic": "a moth trapped inside a lampshade",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "Geometry of Hunger",
+      "poem": "The moth's wings beat against pleated walls,\neach stroke a prayer that leaves dust on silk.\nIt mistakes the curve for sky, the wattage\nfor the star it crossed an ocean to find.\nThree nights now, orbiting the hot filament,\nits body smaller each dawn\u2014\na thumb smudge, a comma, punctuation\nnobody reads. The lamp throws its shadow\nhuge and frantic against the bedroom wall,\na giant's hands clapping, clapping.\nOutside, the real moon slips behind clouds\nindifferent. Inside, the moth spirals\ntighter, its antennae singed,\nits desperation becoming geometry,\nbecoming the perfect circle it will trace\nuntil the space between itself and light\ncloses like a door.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 19,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000721",
+      "topic": "a comet seen from a nursing home window",
+      "form": "free verse with crisp line breaks",
+      "title": "Visitor",
+      "poem": "The comet slides past the double-paned glass\nlike a patient being wheeled down the corridor\u2014\nluminous, indifferent to the faces\npressed against plastic.\n\nMrs. Chen's oxygen tube catches the light.\nShe hasn't spoken in three weeks,\nbut her finger lifts, trembling, toward the pane.\nThat tail of ice and ancient dust\ndoesn't know she's watching.\n\nDoesn't know her daughter called\nto say she couldn't visit this month,\nthat the flights were too expensive.\nThe comet comes anyway,\nburning through decades of darkness\nfor this moment\u2014\nfor her unfocused eyes to find it,\nfor her breath to catch between\nthe measured hiss of the machine.\n\nOutside, the thing continues its business,\nindifferent and magnificent,\nwhile she holds the memory of it\nthe way she holds nothing else anymore\u2014\ntwo bodies, briefly\nin the same dark room.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 20,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_001137",
+      "topic": "a tailor's chalk mark on dark wool",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Cutter's Prayer",
+      "poem": "I've drawn this line a thousand times\u2014\nthe chalk dust rising like a ghost\nfrom my fingertip, that pale insistence\nagainst the navy weight beneath.\nSee how it catches what the cloth hides?\nThe body's truth. A man comes in\nthinking himself one shape, but my line\ntells him otherwise\u2014too broad here,\nthe shoulder blade crying out\nfor mercy, for fabric pulled taut\nlike skin healing over a wound.\nThis mark won't last. By tomorrow\nit'll brush away to nothing, and he'll\nwalk out rebuilt, unknowing\nhow I held his secret in white dust,\nhow I drew the line between\nwho he thinks he is and who\nthe world will see.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "run": "haiku45__case00_budget1000_seed0",
+  "call_idx": 1,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000161",
+      "topic": "two strangers sharing an umbrella",
+      "form": "elegy without overt sentimentality",
+      "title": "The Umbrella's Arithmetic",
+      "poem": "Two strangers tilted toward the same nylon canopy,\nrain needling the fabric with its small insistence.\nHe held the handle. She steadied the edge.\nNeither apologized for the shoulder-touch,\nthat unavoidable geometry of shared shelter.\n\nThe rain drummed its one note. Traffic hissed.\nA pigeon scattered from the awning's corner.\n\nShe noticed his fingernails, bitten to the quick.\nHe counted the broken spokes: three.\nThey walked twelve blocks without speaking,\ntheir footsteps syncing into something\nneither would call rhythm\u2014just the body's\nanimal agreement to move in tandem.\n\nAt her corner, she released the fabric.\nHe continued alone into the downpour,\numbrella tilted backward now, useless,\nas if forgetting, in that moment's separation,\nhow to hold the angle that keeps a person dry.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000411",
+      "topic": "the moon over a laundromat",
+      "form": "imagist poem focused on concrete details",
+      "title": "Lunar Wash",
+      "poem": "The moon through the laundromat window\u2014\na fluorescent twin on the glass.\nQuarters in the slot.\nWater drums fill, then spin.\nHer red jacket tumbles with a man's\ngray work shirts, separating in the heat.\n\nOutside, the moon climbs over the parking lot,\nover the dumpster's crushed cardboard.\nInside, lint collects in the trap.\nA woman folds fitted sheets into\nsmaller and smaller rectangles,\nher hands working the corners.\n\nThe moon doesn't move faster\nthan the dryer's rotation.\nBoth measure time in cycles.\nA child presses his face to the warm glass door,\nfingers leaving temporary marks\nthat fade as the machine cools.\n\nThe moon will be there tomorrow night too\u2014\nindifferent, constant,\nwhile someone else feeds coins\nto another machine.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001139",
+      "topic": "a tailor's chalk mark on dark wool",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "The Tailor's Marks",
+      "poem": "A white line appears on charcoal cloth,\na scratch of calcium that catches light.\nThe tailor's thumb guides the chalk,\npressing firm where the seam must climb.\nAnother mark, parallel, a ghost of intention.\nThe fabric holds these instructions\nlike a body holds scars before the knife.\nMark for the shoulder, mark for the pitch,\nmark where the sleeve will turn and swallow the arm.\nDust rises\u2014invisible until it settles\nin the weave, in the gaps between fibers.\nThe marks multiply: waist, hem, dart,\neach one a promise of transformation.\nThe chalk grows smaller in the tailor's grip,\nworn down by the weight of precision.\nThese lines will disappear under needle and thread,\nbut first they must guide the shears,\nmust show exactly where to cut\nso that nothing precious is lost to the floor,\nso that what remains becomes wearable,\nbecomes a shape that knows its own edges.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001090",
+      "topic": "a wedding ring found in a swimming pool filter",
+      "form": "fragmentary modern lyric",
+      "title": "What the Filter Caught",
+      "poem": "<poem text>\n\nGold caught in synthetic mesh\u2014\na band, still warm from chlorine.\nNo inscription visible yet,\njust the weight of it,\nwater beading like sweat.\n\nSomeone's finger grew thinner.\nSomeone dove deeper than planned.\n\nThe filter hums. It has filtered\nten thousand afternoons:\nbobby pins, a child's retainer,\nthe wedding ring.\n\nIt cannot distinguish\nbetween what we lose\nand what we shed.\n\nThe poolman squints.\nHe's seen worse\u2014\na prosthetic limb once,\na loaded revolver.\n\nBut this one he rinses clean,\nholds it to the sun.\nThe stone catches,\nthrows a shard of light\nacross the concrete lip.\n\nSomewhere a woman\nis still searching the deep end,\nher cupped hands\nclosing on nothing but water.\n\n</poem text>",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000905",
+      "topic": "a motel swimming pool in winter",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Last Guest",
+      "poem": "The pool at the Starlight drains in November,\nits deep end a concrete mouth gone mute.\nA child's flip-flop floats face-down, one white strap\ntangled with leaves the wind keeps pushing in.\n\nThe manager hoses the deck at dusk,\nwater blackening the cracked paint,\nrevealing what summer buried: a bottle cap,\na bobby pin, the pale ghost of spilled sunscreen.\n\nBy December, ice forms in the shallow end,\nthin enough to see through\u2014a window\nto the drain grate below, where a paper cup\nspirals down into nothing, catching light.\n\nThe office sign still glows neon pink.\nInside, the ledger shows three reservations crossed out,\nand one name in January, penciled in light,\nthen erased but still visible as a scar.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

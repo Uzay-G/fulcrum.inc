@@ -1,0 +1,116 @@
+{
+  "run": "opus46__case01_budget1000_seed0",
+  "call_idx": 9,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000180",
+      "topic": "a garden after everyone has moved away",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Tomatoes Don't Know",
+      "poem": "The tomatoes still come up in August\nlike they're supposed to, like someone\nstill lives here checking the soil.\nThe fence leans left where Marcus\nkicked it that summer, and nobody fixed it.\n\nThe hose coils by the shed\u2014green,\npatient, waiting for a hand that won't come back.\nI found a child's plastic watering can\nhalf-buried in the zucchini bed,\nblue paint fading to the color of old sky.\n\nThe weeds know what I know:\nthe house sits empty on Oleander Drive,\nthe realtor's sign gone dark with rain.\nBut the basil still smells like basil,\nthe mint spreads its soft invasion,\n\nand somewhere in the tangle,\nsomething's growing that wasn't planted,\nsomething that doesn't need permission,\ndoesn't wait for the family to return\nto make its small, inevitable claim.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000550",
+      "topic": "a map with one town circled",
+      "form": "fragmentary modern lyric",
+      "title": "The Circle Drawn in Ballpoint",
+      "poem": "My father's thumb wore the paper thin there\u2014\nMillbrook, population 847, though he never said\nwhat number he was counting toward. The ballpoint\nwent over and over the same loop until the ink\npooled, a small black eye on the road map,\n1993, the creases already breaking\nwhere he'd folded it a hundred times in the glove box.\n\nI didn't ask why that town. I was sixteen,\ndriving my own routes by then, erasing myself\ninto distance. But sometimes I'd notice\nhow his hand would hover there\u2014\nnot pointing, not quite touching\u2014\nlike he was checking if it was still burning.\n\nThe map's in my desk now. The circle's faded\nto a ghost impression, almost tender,\nand I've started tracing it with my own pen,\nnot knowing if I'm keeping the mark alive\nor slowly erasing what he meant to say.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001155",
+      "topic": "a piano lesson heard through an apartment wall",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "Through the Soundproof",
+      "poem": "The neighbor's kid plays scales at 3 PM,\nsame time the radiator knocks like code\u2014\nmorse for *I exist, I exist*\u2014and somewhere\nin that metallic stutter lives a C-sharp,\nbent and struggling. The mother's voice cuts through:\n*Again. Not like you're apologizing.*\nSo the child starts over, fingers finding\nthe white keys like they're counting sheep\nthat won't sleep. I stop typing. The mistake\nrepeats three times before it doesn't,\nand I think about my own mother,\nhow she quit piano at fourteen,\nsaid her hands were too small for Chopin,\ntoo large for the life she wanted.\nThis kid's hands are probably still soft.\nThe scales climb higher, stumble,\ncatch themselves. Something in me\nwants to knock back\u2014*You're doing fine,*\u2014\nbut instead I listen to the terrible,\nnecessary music, the sound of someone\nlearning that discipline tastes like\nthe same eight notes forever,\nthat beauty is just the right mistake\nrepeated until it becomes a choice.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000178",
+      "topic": "a garden after everyone has moved away",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the House Agent",
+      "poem": "Dear stranger who will walk these beds in April,\nthe tomatoes have forgotten their stakes.\nThey sprawl like drunks across the flagstones,\ntheir fruit still green, still waiting\nfor hands that left in September.\n\nThe roses have gone feral\u2014\nthose hybrid teas my mother pruned each June\nnow reaching eight feet, thorns thick as thumbs,\nblooms the size of a child's head, obscene and beautiful.\nNo one dead-headed them. No one whispered to them.\n\nYou'll find the asparagus has become a forest,\nferny and useless, and the beans have returned to wildness\u2014\ntheir pods hard as whistles on their vines.\nThe slate birdbath holds three inches of black water\nwhere a sparrow drowns daily, I imagine,\nunwitnessed.\n\nBut here's what you won't see:\nthe forgetting happens gradually. By July\nthe garden will stop calling for us.\nBy August it will have found other work\u2014\nbreaking concrete, returning itself to stone.\n\nIt's almost a kindness.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000094",
+      "topic": "a letter found inside a library book",
+      "form": "prose poem with poetic compression",
+      "title": "Margin Note",
+      "poem": "The envelope fell from page 247 of *Moby Dick*\u2014a 1952 edition with a marbled spine\u2014addressed in fountain pen to someone named Margaret, never sent. Inside, a man had written that he understood now why she left, that the whale in the book was just a whale, nothing more, and wasn't that the point? That some things refuse to mean anything. The paper was thin as onion skin, the kind that yellows at the creases like a bruise turning green. On the back, in different ink, different desperation, he'd sketched her face\u2014badly, mouth too small, eyes that looked like periods instead of windows\u2014and written a date: October, with no year. I held it to the fluorescent light of the library, half-expecting the space between the lines to reveal what he'd erased. Instead I saw only the ghost of his pressure, the indent where his pen had nearly pierced through, where he'd pressed so hard he was trying to mark something permanent on something designed to crumble. I returned the book and left the letter in it, sliding it back to page 247, thinking this is how the dead continue to eavesdrop.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000822",
+      "topic": "a rooftop garden above traffic",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Tomato Speaks",
+      "poem": "I grew here on Aldrich Street's eighth floor,\nroots in last year's stolen potting soil,\nwhile below me the 6:47 crosstown bus\nexhales its diesel prayer. You think\nI'm some metaphor for hope, don't you?\nSome redemption story, proof that green\npersists even in the mouth of engines.\nBut I'll tell you what I know: I'm drunk\non carbon monoxide, my leaves spotted\nwith particulate matter that tastes like\nburned rubber and ambition. When you bite me\nin August, you're tasting the exhaust\nof three thousand commuters who never\nlooked up. I'm not beautiful despite\nthe traffic\u2014I'm beautiful because of it,\nthe way a scar is beautiful, raised and dark,\nproof that something violent happened\nand the body kept its shape anyway.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000530",
+      "topic": "the quiet after fireworks",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Ringing Dark",
+      "poem": "The last shell burst\u2014a chrysanthemum\nof gold that fell like ash into the river.\nMy daughter's hand went slack in mine.\nAround us, people folded blankets, gathered\nthe small flags they'd brought, the plastic cups\nhalf-full of flat beer and melted ice.\n\nSomeone's phone lit up. A dog barked\nthree streets over. The fireworks stand\non Meridian would be closing, the owner\ncounting bills, sweeping powder from the counter\nwhere kids had pressed their faces to the glass\nthat morning, pointing at the biggest mortars.\n\nWe walked home through the Methodist parking lot.\nMy daughter asked why the sky was darker now,\nnot lighter. I had no answer. Halfway there\nshe said the quiet was too loud, and I knew\nshe meant that absence makes a sound\u2014\nthe way a room remembers music.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 2.0,
+      "prompt_id": "poetry_topics_forms_v1_000771",
+      "topic": "a ferry horn in dense fog",
+      "form": "imagist poem focused on concrete details",
+      "title": "Fog Horn",
+      "poem": "The horn\u2014a brass throat\nclearing itself of something.\n\nNot a warning. Not quite.\nMore like a question\nasked into wool.\n\nThe fog doesn't part.\nIt thickens around the sound\nthe way a bruise darkens\naround pressure.\n\nThree o'clock. I know this\nonly by the horn's timing,\nits regular gasp, not by light.\n\nThe ferry's bow\ncuts nothing.\nWater and air have become\nthe same gray substance,\nand the horn keeps asking\nif anything is listening,\nif anything is there,\nif the horn itself\nstill exists.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000314",
+      "topic": "a museum guard at closing time",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "The Closing Walk",
+      "poem": "The vermillion ropes unhook from their brass posts.\nThe marble floor holds the day's footprints in dust.\nThe Caravaggio dims as I kill the north wing lights.\nThe security gate descends with its grinding prayer.\nThe coat check smells of forgotten wool and amber perfume.\nThe gift shop register blinks its red zero.\nThe checklist grows teeth\u2014bathroom stalls, back stairs, the caf\u00e9's copper espresso machine.\nThe medieval swords catch my reflection, warped and halved.\nThe exit signs glow their chemical green, burning holes in the dimness.\nThe bench where the old woman slept three hours remains warm.\nThe water fountains drip their nervous morse code.\nThe temperature drops two degrees when no one is watching.\nThe paintings breathe differently now, faces tilted toward absence.\nThe master key grows heavier each night, cold as a stone pulled from winter.\nThe alarm code I punch is my daughter's birthdate, and I think of her farther away each year.\nThe building settles into its true shape\u2014not a palace but a vault, and I am the only living thing inside it.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000715",
+      "topic": "a vending machine glowing in a motel hallway",
+      "form": "fragmentary modern lyric",
+      "title": "The Vend",
+      "poem": "Machine at 2 a.m. breathing its fluorescent hymn\u2014\nCheetos, Doritos, a single sad protein bar\nwedged behind glass like a saint in a reliquary.\nThe hallway stretches both directions into carpet,\ninto the industrial hum of ice makers,\ninto rooms where strangers' televisions flicker the same blue.\n\nSomeone's left a dollar in the slot.\nNot spent. Just waiting like a prayer\nthat knows no god.\n\nThe machine hums its arithmetic of want:\nseventy-five cents for salt, for the specific geometry\nof crunch. I've seen the moths gather here,\ntheir wings the color of neglect, drawn to this\nsmall sun that asks nothing but coins\nand the terrible clarity of choice.\n\nWhen I press C-7, something shifts\u2014\nnot the snack, but the world's indifference,\nslightly recalibrated. The machine keeps its light on\nfor no one in particular.\nFor everyone, briefly, at the hinge of night.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

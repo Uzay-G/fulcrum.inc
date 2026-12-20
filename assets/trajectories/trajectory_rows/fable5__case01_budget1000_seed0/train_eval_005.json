@@ -1,0 +1,138 @@
+{
+  "run": "fable5__case01_budget1000_seed0",
+  "call_idx": 5,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001185",
+      "topic": "a weather vane turning before a storm",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Rooster Spins",
+      "poem": "The rooster on the barn won't hold still\u2014\nall morning it's been jerking east to west,\na rusted prophet with a broken will,\nits arrow-tail confused about what's best.\n\nMy father bolted it there in '94,\nsaid it would tell us what the sky had planned.\nNow it just stutters, can't decide anymore,\nspins like it's questioning its own demand.\n\nThe pressure's dropping\u2014I can feel it here,\nthat thickness in the air, that pause before.\nThe rooster knows. It's what we came to fear:\nthe way it speeds up, then it speeds up more.\n\nThe clouds are bruising purple at the edge.\nThe rooster's frantic now, a broken thing,\nstill hammering its point against the ledge\u2014\nno answer coming, just the rattle-sting.\n\nIt was supposed to make us safe, that sign.\nInstead it's dancing like the world's come loose,\nand I'm just standing in the failing line\nbetween what's known and what we can't reduce.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 2.0,
+      "prompt_id": "poetry_topics_forms_v1_000673",
+      "topic": "a city bus crossing a bridge at sunrise",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter from the 6:47 A.M.",
+      "poem": "Dear Marcus,\n\nThe bus lurches onto the bridge just as the sky breaks open\u2014\nnot the postcards' gold, but something closer to brass,\nto the corroded penny I found in your coat pocket last March.\nThe driver doesn't slow. A woman in the third row\nadjusts her surgical mask. The Hudson below us\nis the color of wet concrete. I think you'd notice\nhow the steel cables catch the light like fishing line,\nhow a seagull cuts through the girders without hesitation,\nhow the man across the aisle has been reading the same page\nfor six stops, his thumb worn to the binding.\n\nI'm telling you this because you always said\nthe city was ugliest at its edges, and here we are,\ncrossing neither here nor there, suspended,\nwhile the sun does its indifferent work\nand everyone pretends the bridge isn't moving,\nthat we aren't all briefly weightless,\nthat this arrives at an end.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000947",
+      "topic": "a piano left in an abandoned house",
+      "form": "short lyric poem",
+      "title": "What Remains",
+      "poem": "The bench still holds the shape of someone's spine.\nKeys yellowed like teeth in a skull,\nthe ivory cracked into continents.\nA mason wasp has built its mud apartment\nin the dark between the strings\u2014\nthat cathedral of rust and horsehair\nwhere middle C lives now with spiders.\n\nThe fall light through the broken window\nstrikes the wood and makes it glow,\nthat brief conspiracy of dust and gold.\nI press a key. The hammer rises, falls.\nNo sound. Only the small percussion\nof a mechanism remembering\nwhat it means to fail.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000920",
+      "topic": "a telescope pointed at a cloudy sky",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Astronomer's Night",
+      "poem": "She uncaps the tube at midnight,\nlens still warm from afternoon sun.\nThe clouds have moved in from the west\u2014\na gray wall, thick as wool batting.\n\nShe adjusts the finder scope anyway,\ntracks the place where Jupiter should be,\nsees nothing but her own breath\nfogging the eyepiece, then clearing.\n\nHer daughter asks from the porch,\n*Can you see anything?*\nShe doesn't turn around.\nThe mount creaks as she swings it north,\n\nsearching for the Pleiades,\nthat scatter of sisters hidden\nbehind whatever this weather is.\nOne cloud tears. A star appears\u2014\n\njust one, sharp as a pinprick.\nShe steps back from the eyepiece.\nThe cloud seals shut again.\nBy morning the telescope will be beaded with dew,\n\nand she'll leave it there\npointing at nothing,\nthe way her father did\nin his final year.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000283",
+      "topic": "a river under an abandoned bridge",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the One Who Walked Here Last",
+      "poem": "The river moves without permission today,\nbrown with yesterday's rain, carrying a plastic bottle\nneck-down like a drowned bird. I stand where you stood\non the bridge's rotting southern beam, where the span\ndips toward water, and I tell you what the current holds:\na shopping cart, one wheel spinning. A child's sneaker.\nThe smell of rust and leaf-rot, that specific decay\nyou said smelled like your grandfather's garage.\n\nThe bridge is missing three planks now.\nLight falls through the gaps in bars of gold\nthat don't illuminate anything but make\nthe rot more visible. More honest.\n\nI've brought nothing to leave here, no token,\nno message in a bottle\u2014that's literary, you'd say.\nInstead I watch the water take what it wants:\na foam of soap, a branch that struggles briefly, then gives.\n\nThe bridge holds. It's held this long\nby being hollow enough to bend.\nI think you knew that when you left.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000557",
+      "topic": "snow melting from a statue",
+      "form": "short lyric poem",
+      "title": "Thaw",
+      "poem": "The bronze face weeps what it never asked to hold\u2014\na widow's patience pooling at the collarbone.\nBelow, the pigeons have returned to peck\nthe salt-stung grass. One flake slides down\nthe general's cheek like a confession,\nand I watch it fall into his beard,\nthat frozen syntax of a hundred winters.\n\nThe snow crust cracks along his sword arm.\nWater darkens the patina where his hand\ngrips nothing. A drip, another drip\u2014\nthe statue's only conversation now,\nthis small percussion on the marble base,\neach drop a word he's finally allowed to say.\n\nBy April he will stand here burnished clean,\nindifferent again. But now, for this brief thaw,\nsomething mineral and real runs down his face,\nand I cannot tell if it is snow or if the bronze itself\nhas started, at last, to break.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000461",
+      "topic": "a clock that stopped during a storm",
+      "form": "elegy without overt sentimentality",
+      "title": "The Stopped Clock",
+      "poem": "The minute hand caught at 3:47\nwhen lightning split the transformer,\nand now it holds that time\nlike a bone between teeth.\n\nThe storm moved east.\nThe power came back to the neighbors' houses,\ntheir windows bright as aquariums,\nbut this clock\u2014oak-cased, inherited\u2014\nstays fixed on a moment no one else remembers.\n\nI don't wind it.\nThe key sits in the drawer with the Christmas lights.\n\nMy daughter asked why the clock stops smiling,\nmeaning why the pendulum doesn't swing,\nand I told her the truth: some things\nbreak quietly and we let them,\nthe way a photograph yellows\nnot from neglect but from looking,\nfrom too many hands turning the pages.\n\nIt's a good time, though.\n3:47. Not too early, not too late.\nThe hour when light goes amber,\nwhen you might still catch someone at their desk,\nor find them already turning to leave.\n\nI've stopped checking my wrist.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000546",
+      "topic": "a map with one town circled",
+      "form": "imagist poem focused on concrete details",
+      "title": "Circled",
+      "poem": "The pen's ballpoint caught the creased paper\u2014\none town among dozens, its name smudged\nwhere a thumb has worried it for days.\n\nThe circle isn't perfect.\nRed ink, slightly dried out,\nwobbles on the third pass.\n\nAround it: unnamed creeks, county roads\nthat fork and fork again,\nthe topographic contours rising\nlike the ridges on a fingertip.\n\nThe map's folds have worn white\nat the creases. Someone's been here before\u2014\na coffee stain blooming brown\nnear the state line, a grocery list\nwritten on the back in another hand.\n\nThe circled town has three streets marked.\nA water tower. A church.\nThe pen sits on the kitchen table now,\ncap off, its tip drying out,\nbeside an envelope addressed\nbut not yet stamped.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000726",
+      "topic": "a comet seen from a nursing home window",
+      "form": "imagist poem focused on concrete details",
+      "title": "Visitation",
+      "poem": "The night nurse adjusts the blind.\nA scratch in the glass, or a celestial body\u2014\nthe old man cannot tell anymore.\n\nHis daughter's hand on his wrist,\nwarm, uncertain whether he sees it.\n\nThe comet: a thumbprint of light\nsmudging the black above the parking lot.\n\nNo tail. No drama.\nJust a pale comma\nin the margin of November,\nburning its scheduled arc\nwhether anyone watches or not.\n\nHe closes his eyes.\nWhen he opens them,\nit is still there,\nand so is she.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000710",
+      "topic": "a vending machine glowing in a motel hallway",
+      "form": "narrative poem in compact stanzas",
+      "title": "3 A.M., Room 247",
+      "poem": "The Coke machine hums its electric prayer\nat the far end of the hallway, alone\nwith the ice bucket and a fire exit sign.\nInside, the bottles glow like small cathedrals\u2014\ncrimson, gold, the green of something bitter.\n\nA man in a torn undershirt approaches,\ncoins already warming in his palm.\nHe studies the illuminated rows\nas if they might contain an answer,\nas if the fluorescent tubes could tell him\nwhy his wife left, why his hands shake,\nwhy the motel room behind him\ntastes of other people's cigarettes.\n\nHe feeds the machine a dollar.\nNothing happens. He feeds another.\nThe machine considers this, then releases\na bottle of root beer he didn't ask for\u2014\nit drops with a hollow metallic thud.\n\nHe stares at it wedged in the retrieval slot,\nsweating against the cold glass,\nand walks back down the hallway\nleaving it there, untouched,\nglowing in the dark like a tiny sun\nsomeone else will find and claim\nor leave for the night clerk\nto discover in the morning,\nstill cold, still perfect, still waiting.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000440",
+      "topic": "the last peach at a roadside stand",
+      "form": "narrative poem in compact stanzas",
+      "title": "August Twenty-Third",
+      "poem": "The vendor had already packed the scales,\nwiped down the plywood counter streaked with juice,\nwhen the woman in the rental car pulled in,\ndust blooming behind her on the county road.\n\nShe didn't ask the price. Just held it\u2014\nthat last peach, cleft where the pit had split,\nthe skin bruised purple on one cheek,\nwarm from the sun-struck crate.\n\nHer thumb found the soft spot. She closed her eyes.\nHe watched her from the shed, one hand\nstill gripping the canvas sign he'd meant to take down.\n*Closed,* it read. *Back tomorrow.*\n\nShe bit where the bruise was deepest.\nJuice ran down her wrist. She didn't wipe it.\nWhen she looked up, she was crying\u2014\nnot from the taste, he understood,\n\nbut from the taste of the last thing,\nthe thing that meant the season was done,\nthe thing that meant she had driven\nthree hours from the city to find it.\n\nHe charged her nothing. She left a twenty\nunder a stone on the counter,\nand he stood there long after the dust settled,\nthe crumpled bill in his palm, the sweetness still hanging in the air.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000969",
+      "topic": "a supermarket aisle during a blackout",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Aisle Seven",
+      "poem": "The freezer hums its last note, then goes silent.\nA woman's hand hovers above the milk,\nuncertain whether to take it. Behind her,\na man with a flashlight app on his phone\nreads labels he won't need to read again.\nThe cereal boxes glow faintly in their own\nremembered light. Someone's child has dropped\na jar of applesauce\u2014it doesn't shatter,\njust rolls toward the dairy section, slow,\nlike it knows where it's going. The linoleum\nsmells darker now, like copper and dust.\nA stock boy sits on a stepladder,\nsmoking a vape pen in the dark.\nNobody leaves. Nobody comes.\nThe shopping carts stand in their corral\nlike horses that have forgotten\nthey were ever supposed to go anywhere.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

@@ -1,0 +1,226 @@
+{
+  "run": "gpt55__case04_budget1000_seed1",
+  "call_idx": 3,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000275",
+      "topic": "a river under an abandoned bridge",
+      "form": "narrative poem in compact stanzas",
+      "title": "What the River Keeps",
+      "poem": "The bridge rusts above the water,\nits steel beams webbed with orange.\nNobody crosses here anymore\u2014\nthe new highway bypass took them south.\n\nBelow, the river still moves,\nbrown and practical, carrying\na grocery cart, plastic bags,\na child's shoe no one's looking for.\n\nThe concrete pilings hold firm,\ncaked with algae, small shells,\nthe accumulated weight of years\nthe river forgot to carry downstream.\n\nOn summer evenings, kids still come,\ndrop stones from the rail just to hear them hit,\nlaugh at the echo that bounces\noff water that doesn't care\n\nwho built this bridge or why they left it.\nThe river goes on doing its work,\nindifferent to what rusts above it,\npatient as only water can be.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000900",
+      "topic": "a beekeeper removing a hive from a church wall",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Beekeeper at St. Catherine's",
+      "poem": "The reverend called on a Tuesday morning\u2014\nten thousand bees in the stone wall,\nhoney dripping down the whitewash,\na low hum under every hymn.\n\nI came with my smoker, my veil,\nmy brother holding the empty box.\nThe bees were calm, almost willing,\ntheir bodies warm as a fever.\n\nI cut the comb in careful pieces,\neach one heavy with gold and eggs,\nthe queen somewhere in the mass,\nher pheromones pulling them together.\n\nThe priest stood back in his collar,\nwatching me tuck their whole world\ninto pine wood, into darkness,\nwhile they fanned their wings, confused.\n\nBy evening they'd settled, still humming.\nI drove them out to my farm,\nleft them under the oak trees\nto forget this church, this wall,\n\nto remember only the flowers,\nthe endless mathematics of their own making.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000369",
+      "topic": "a mountain road blocked by fog",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "White Out",
+      "poem": "The road narrows where the pines crowd in,\nand fog rolls up from the valley floor\nthick as wool, swallowing the guardrail.\nI can see maybe twenty feet ahead\u2014\nthe asphalt darkening to charcoal,\nthen nothing. A mailbox appears\nlike a buoy, then dissolves.\n\nMy headlights bounce back useless,\ntwo pale fists against a wall.\nThe radio crackles with weather,\nwith warnings I'm already living.\nA truck passed ten minutes ago,\nred taillights fading like a memory,\nand now I'm alone in this gray room,\nhands tight on the wheel,\ncreeping forward because turning back\nmeans descending into the same white,\nand ahead might break open\ninto sun, into the vista of three counties,\nor might not. The fog doesn't care.\nIt just keeps coming, patient and thick,\nthe way forgetting does.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000228",
+      "topic": "the smell of oranges in winter",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "Citrus in the Cold",
+      "poem": "The orange sits in a bowl on the kitchen counter,\nits skin dimpled and bright as a small sun.\nI cut it open in December, in the kitchen\nwhere the radiator clanks and hisses.\nThe smell hits first\u2014sharp, almost aggressive,\na sudden warmth that fills the cold room.\nMy hands are sticky with the juice,\nmy fingernails stained with the oil.\nOutside, the bare maple branches scratch at the window.\nInside, I am twelve again, peeling fruit\nmy grandmother brought from some warmer place,\nthe kitchen smelling like her hands, like citrus,\nlike the only warm thing in a Pennsylvania winter.\nI eat the segments slowly, one by one,\nwatching the light change on the tiles,\nremembering that nothing gold can stay,\nbut this\u2014the smell, the taste, the sticky fingers\u2014\nthis I hold a moment longer before it fades.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000856",
+      "topic": "a passport photo booth in a train station",
+      "form": "free verse with crisp line breaks",
+      "title": "Platform 9, Booth 3",
+      "poem": "The fluorescent hum sounds like a swarm\ntrapped in the ceiling. You sit on the stool,\nknees cramped, forehead against the cold metal box.\nSmile, the recorded voice says. You don't.\nFour flashes. Four chances to look\nlike someone the government will recognize.\nBehind you, a woman's luggage blocks the hallway.\nThe printer whines, spits out strips\nof your face\u2014smaller, paler, your eyes\nalready somewhere else. The photos smell\nlike chemicals and speed. You peel them apart,\ndamp on the back, still warm. In one,\nyou're already leaving. In another, you're\nalready gone. You pocket them anyway,\nthese small rectangular prisons,\nproof you existed here, on your way\nto becoming someone else.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001153",
+      "topic": "a piano lesson heard through an apartment wall",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to My Former Teacher",
+      "poem": "Dear Mrs. Chen,\n\nI'm hearing scales again through the shared wall\u2014\nC major, someone's child, fingers still clumsy\non the keys you used to correct with your pencil.\nThe metronome clicks like a clock in another life.\nI remember your apartment smelled like jasmine tea\nand your hands on my shoulders when I slouched.\nNow I sit here in my own place, older,\nlistening to \"F\u00fcr Elise\" played badly,\nthe same piece you made me master at thirteen.\nThe child stops, starts over. Stops again.\nYou would have said patience, not perfection.\nI wonder if you're still teaching across town,\nif your cat still sleeps on the bench beside the pedal,\nif your students still fear your quiet disappointment.\nI haven't touched a piano in seven years.\nBut tonight I'm sitting close to this wall,\nremembering how your voice sounded saying my name,\nhow certain I was that I would never forget.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000135",
+      "topic": "a farmer listening to distant thunder",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "Storm Coming In",
+      "poem": "The farmer stops his tractor in the south field,\nkills the engine, lets the silence settle.\nThat sound again\u2014a door slamming thirty miles away.\nHe knows it. Knows the way his chest tightens\nwhen the air goes still like held breath.\nThe wheat doesn't move. Even the flies pause.\nHe checks his phone: radar blooming red and orange,\na bruise spreading across the county.\nHis daughter's at soccer practice in town.\nHis wife's got the greenhouse vents open.\nHe calculates: twenty minutes, maybe less.\nThe thunder rolls again, closer now, insistent,\nand he stands there in the dust he's raised,\nboots planted in soil his father worked,\nlistening to what's coming, what always comes,\nwhat you can't stop, only prepare for,\nonly watch the sky and wait.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000329",
+      "topic": "a shipwreck visible at low tide",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What the Tide Leaves Behind",
+      "poem": "The barnacles first, thousands of them crusted gray-white on the hull,\nthen the rivets, twelve inches long, weeping rust into the sand,\nthen the porthole still screwed shut, glass clouded green,\nthen the captain's bathtub, cast iron, listing starboard,\nthen the coal dust, a dark bloom spreading through the tide pools,\nthen the shoes\u2014one leather, one canvas, both pointing inland,\nthen the compass, its needle still trembling north,\nthen the logbook, pages swollen and stuck together like prayer,\nthen the anchor chain, each link thick as a man's fist,\nthen the figurehead's hand, pale wood, fingers outstretched as if beckoning,\nthen the bellows from the galley, still hinged, still opening and closing\nwith the breath of the returning tide,\nthen everything again, swallowed, gone,\nonly the dark line of the wreck marking where you stood\nin the shallows, unable to move, unable to look away.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000297",
+      "topic": "a small fire kept alive through the night",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Night Watch",
+      "poem": "I've got my eye on you, little flame,\ndon't you dare quit on me now.\nSee how you're down to a whisper,\njust orange threads in the black\u2014\nthat's when you need me most.\nI feed you pine needles one by one,\ncareful, the way you feed a baby bird,\nand you come back, you always come back,\nbrightening just enough to show me\nthe circle of stones I've arranged,\nmy boots, the coffee cup gone cold.\nThree hours until dawn.\nYou're smaller than my fist but you're\nthe only warm thing for a hundred miles,\nand I will not blink, will not let\nthe dark take what I've built here.\nLean into the wood, little fire.\nWe've both got work to do.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000398",
+      "topic": "a radio playing in another apartment",
+      "form": "meditative poem with a turn near the end",
+      "title": "Through the Wall",
+      "poem": "The neighbor's radio bleeds through at dusk\u2014\nsome talk show host's voice reaching mid-sentence,\nthen a commercial for mattresses, then jazz.\nI don't know who lives there. I've never seen them\ntake out trash or water plants on the fire escape.\nBut every evening around six, the voices come,\nsteady as someone else's heartbeat\ntraveling through the plaster between us.\n\nI used to turn my own music louder.\nNow I sit by the wall and listen\u2014\nnot to understand, but to know\nsomeone else is home, is feeding a cat maybe,\nis standing in their kitchen with a knife.\nThe radio plays a song I almost recognize.\n\nThen one night it doesn't come on.\nAnd I realize how much I've depended\non that distant murmur to prove\nthe world continues past my own four walls.\nI wait through dinner. Through dark.\nThe silence is so complete it makes me turn\nmy own radio on, loud, like a question\nnobody answers.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000969",
+      "topic": "a supermarket aisle during a blackout",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Power Failure at 9 PM",
+      "poem": "The fluorescent grid goes dark all at once,\nand we stand in aisle seven like fish in a tank\nwhen someone forgets to flip the switch.\nMy eyes adjust to the emergency strips\nglowing red along the floor\u2014arrows\npointing toward exits we don't need.\n\nA woman's hand hovers over the cereal boxes,\nfingers still reaching for the one she wanted.\nAn old man with a basket of tomatoes\ndoesn't move. The freezer hums its last\nmechanical sigh before the compressors\ngive up the ghost.\n\nSomeone's phone flashlight cuts through,\na pale sword across the yogurt display.\nWe don't rush. There's something holy about it\u2014\nthe quiet, the sudden uselessness of choice,\nall these identical products waiting\nin their neat rows for electricity\nto tell us they matter.\n\nI put back the frozen peas I was holding.\nThey're already soft.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000017",
+      "topic": "a childhood kitchen remembered years later",
+      "form": "short lyric poem",
+      "title": "The Blue Kettle",
+      "poem": "Steam rose from the kettle's spout like breath,\nand my mother stood at the stove in her robe,\nhumming something I can't quite place now.\nThe linoleum was worn gold where we walked,\na path toward the refrigerator's hum.\nI remember the jar of instant coffee,\nhow it smelled bitter and dark,\nand the way she poured hot water\ninto her chipped mug with the blue ring.\nYears later I bought the same kettle\u2014\nsame dent on the side, same whistle\u2014\nand when steam hits the kitchen air,\nI'm four again, reaching for her sleeve,\nasking if I could have hot chocolate instead,\nand she says yes, always yes,\nand I taste it now: the sweetness, the milk,\nher hand rough on my shoulder,\nthat small warm room before everything changed.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000560",
+      "topic": "snow melting from a statue",
+      "form": "narrative poem in compact stanzas",
+      "title": "Thaw",
+      "poem": "The bronze lady's face drips\u2014\nher nose runs like it's caught\na winter cold. Yesterday\nsnow sat thick on her shoulders,\nfilled the cup she's held\nfor sixty years. Now it slides.\n\nWater pools at her feet\nwhere pigeons won't land,\nwhere the plaza tiles have cracked\nfrom freeze and thaw,\nfreeze and thaw. Her left eye\nclears first, then her mouth.\n\nA kid on a bike splashes through\nthe puddle, doesn't look up.\nThe statue keeps her gaze fixed\non nothing\u2014the library dome,\nthe parking garage, the sky\nthat's turned the color of old socks.\n\nBy afternoon she'll be dry,\nbronze again, patient.\nBy tomorrow, snow again.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000718",
+      "topic": "a vending machine glowing in a motel hallway",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the One Who Left",
+      "poem": "Dear\u2014I found myself at 2 a.m. in the hallway\nof the Sagebrush Motor Lodge, staring at the machine\nthat glows like a small cathedral. The fluorescent tubes\nhumming their electric prayer. Your jacket is still\nin room 124. I haven't touched it.\n\nThe vending machine holds nothing you'd want\u2014\nDoritos, Snickers, those sad sandwiches wrapped in plastic,\nbut its light is the only honest thing here,\nthe only thing that doesn't pretend to be anywhere else.\n\nI fed it a dollar. Watched the spiral turn,\nwatched a bag of chips tumble down like a small surrender.\nThe machine swallowed my money and gave nothing back\nbut what I asked for. No disappointment in that.\n\nYou used to say I was drawn to broken things.\nThis machine works perfectly. The light stays on\nwhether anyone is watching or not.\n\nI'm writing this in the hallway because you're not\nin the room to read it, which is the whole point.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001150",
+      "topic": "a piano lesson heard through an apartment wall",
+      "form": "fragmentary modern lyric",
+      "title": "Through the Wall",
+      "poem": "The middle C scales up,\nwobbles, breaks. Starts again.\nSomeone's thumb finds the wrong key\u2014\na bright mistake that hangs\nin the plaster between us.\n\nI'm eating cereal. The milk\ngoes soft. A child's voice counts:\none-two-three-four, one-two-three-four,\nmechanical as a metronome,\nthen bored. A parent sighs.\n\nThe same passage repeats.\nAnd repeats. The piano's bench creaks.\nI imagine small feet\ndangling six inches from the floor,\nfingers too short for the stretch,\nthe teacher's hand guiding them down\ninto the next measure.\n\nNow it sounds almost right.\nAlmost like music instead of\nthis labor, this reaching.\nThe child plays it through,\nand I don't hear applause,\njust the soft close of the fallboard,\nfootsteps away.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 16,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001086",
+      "topic": "a wedding ring found in a swimming pool filter",
+      "form": "imagist poem focused on concrete details",
+      "title": "Gold in the Filter",
+      "poem": "The ring sits in the trap,\ncaught between leaf debris\nand a child's plastic dinosaur.\n\nFourteen karat, still warm\nfrom chlorine and sun.\nThe band, thin as a dime's edge.\n\nNo stone. Just the metal\nworn smooth where a finger lived\nfor how long\u2014\n\nfive years? twenty?\n\nThe pool man holds it up.\nWater drips.\nThe engraving inside reads:\n*J to M, 1987.*\n\nHe sets it on the concrete\nnext to his coffee cup,\nwaiting for someone to call.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 17,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_001047",
+      "topic": "a crane lifting glass above the city",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Operator's Prayer",
+      "poem": "I grip the lever like a rosary bead,\nwatching the hook catch light that isn't mine\u2014\nthis sheet of glass, cut clean as a confession,\nrises above the scaffolding and pigeons.\nBelow, the streets are small enough to crush.\nMy hands are shaking, but the crane is steady.\nI've lifted cars, I've lifted steel beams thick as bones,\nbut glass\u2014glass shows you everything you're doing wrong.\nThe sun splits across it like a broken yolk.\nSome kid on the corner stops walking, stares up,\nand I feel the weight of being watched\nwhile holding something that could fall\nand turn the sidewalk into a thousand mirrors.\nThe building's empty floors are waiting.\nI move the boom another inch, careful,\nand the glass catches the whole city,\nswallows it whole, holds it high\nwhere nothing can touch it.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 18,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_001106",
+      "topic": "a language class practicing apologies",
+      "form": "elegy without overt sentimentality",
+      "title": "Lo Siento",
+      "poem": "The teacher writes on the board: I'm sorry.\nWe copy it down, thirty tongues still,\nthen repeat\u2014lo siento, je suis d\u00e9sol\u00e9,\neach word a small stone we turn in our mouths.\n\nMaria apologizes for being late.\nJames for the homework left in his locker.\nWe practice the grammar of regret:\npast tense, conditional, the subjunctive\nfor things that might never happen.\n\nBy October, we know seventeen ways\nto say we were wrong. The teacher\nassigns us real apologies\u2014to someone,\nfor something. We write drafts on lined paper,\ncross out, rewrite. Some letters never sent.\n\nIn December, a girl reads hers aloud:\nto her mother, for the year of silence.\nThe room holds its breath. We have learned\nthat apologies are not forgiveness,\nthat words are just the beginning, the smallest\n\ngesture toward making space where anger lived,\nthe way a door opens and you walk through,\nnot knowing if anyone waits on the other side.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 19,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000503",
+      "topic": "a notebook left on a bus",
+      "form": "meditative poem with a turn near the end",
+      "title": "What the Driver Found",
+      "poem": "A spiral notebook wedged between seat 7 and the window,\nits cover soft as skin, pages warped from coffee or rain.\nThe handwriting starts neat\u2014grocery lists, phone numbers\u2014\nthen loosens into margins, fragments of thought:\n*Mom called again. Why do I always say yes?*\n*The light on 5th Street at 4 PM hits different.*\n\nSomeone's actual life, bound in cardboard and wire.\nThe driver holds it, reading without permission,\na stranger's small confessions, the doodles of a person\nwho existed beside him for forty minutes\nwithout his knowing.\n\nThen the last page: a sketch of the bus interior,\nseat 7 circled, an arrow pointing to the window.\nA note in different ink: *Left this for whoever finds it.\nYou're probably not who I hoped would read these words,\nbut maybe that's exactly right.*\n\nThe driver folds the notebook closed.\nHe drives on. The city doesn't wait.\nBut something about the deliberate leaving\u2014\nthe hope embedded in that circle\u2014\nstays with him like a prayer he didn't pray.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 20,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000483",
+      "topic": "a greenhouse in late autumn",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "November Glass",
+      "poem": "The tomato vines have turned to wire and rust,\ntheir leaves curled back like fingers giving up.\nOutside, the real frost waits behind the glass,\npatient as a cat that knows the door will open.\n\nI water what's left\u2014basil gone leggy and thin,\npeppers still green but they'll never ripen now.\nThe thermometer reads fifty-eight degrees.\nSomeone left the heater off three days ago.\n\nThe ground smells like mulch and old potting soil,\nlike summers that already feel like photographs.\nOne spider web catches the afternoon light,\nsilver between the aluminum frame and a shelf.\n\nI could clean this out, I could let it go,\nbut instead I close the door and walk back\nthrough the dead garden to the house,\nleaving the green things where they are,\nneither quite alive nor ready to surrender.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

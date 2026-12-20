@@ -1,0 +1,226 @@
+{
+  "run": "opus46__case00_budget1000_seed2",
+  "call_idx": 39,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000418",
+      "topic": "the moon over a laundromat",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the One Who Left the Whites Behind",
+      "poem": "Dear ghost of Wednesday nights\u2014\n\nthe moon hangs above the laundromat\nlike a coin someone flicked and forgot,\nand I'm here folding your shirts again,\nthe ones with coffee stains you swore\nyou'd treat with peroxide. The fluorescents\nbuzz their usual hymn. A woman feeds\nquarters into machine seven like she's\npaying rent to loneliness. Your socks\u2014\nI still find them, static-stuck to the drum's\ndark mouth. The moon through the window\nmakes the wet lint gleam silver,\nmakes everything look like it matters,\nlike it's being witnessed. I want to tell you\nthe bleach is cheaper now. I want to say\nI've stopped waiting for the spin cycle\nto end, but that would be a lie\nwe're both too tired to believe.\n\nCome fold something with me.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000429",
+      "topic": "a field where a house used to stand",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Foundation",
+      "poem": "The fieldstone still holds its grid,\na ghost of mortar where the hearthstone lived.\nRust-colored bricks nose up through clover,\neach spring fewer, each year the grass\nwins back its dark arithmetic.\n\nA cellar window frames the dark below\u2014\nno one looking out, no one looking in.\nThe lilac's come wild, its panicles\nso thick the air goes purple,\nand something about that excess,\nthat lavish blooming over a grave,\nmakes it impossible to look away.\n\nThe well survives the house,\nits stone throat still open,\nstill swallowing the sky.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000805",
+      "topic": "a pianist playing for a silent film",
+      "form": "fragmentary modern lyric",
+      "title": "Accompaniment",
+      "poem": "The pianist's hands arrive before she does,\nfingers already reaching for the ivory\nas the reel stutters to life\u2014\na woman in a doorway, mouth open,\nthe kind of silence only film knows.\n\nHe plays the left hand's old complaint,\nthe right hand's small rebellion.\nHer face flickers: joy, then not.\nThe keys wear down under thirty years of this,\nthe same threshold crossed a thousand times.\n\nWhen she leaves the frame,\nhe doesn't stop.\nHis body knows the shape of her exit\nthe way roots know the shape of stone.\n\nThe light from the screen\nmakes his shadow leap\nacross the empty seats,\na second pianist\nplaying everything he can't say.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000762",
+      "topic": "a tailor measuring a wedding suit",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Tailor's Last Fitting",
+      "poem": "I've pinned the shoulders of three hundred grooms,\ntheir chests inflated like they've swallowed clouds.\nThis one won't look me in the eye\u2014smart man.\nHe knows I see the tremor in his wrist,\nthe way his bride's initials on his cuff\nare stitched too tight, pulling the seam awry.\nI mark the inseam with my chalk, precise,\na small white line where he'll walk toward her.\nThe mirror shows him what he wants to believe.\nI show him what he is: a man who flinches\nwhen I touch his ribs with the measuring tape,\na man whose buttons will come undone by dawn.\nI've seen them all\u2014the ones who last, who don't.\nIt's in how they breathe when I say, *Stand still.*\nThis fabric will forgive him many things,\nbut not the way he's learning, just now,\nthat love is something that needs constant mending.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000066",
+      "topic": "a lighthouse during a power outage",
+      "form": "imagist poem focused on concrete details",
+      "title": "Lighthouse, No Current",
+      "poem": "The great lens sits dark\u2014\na wedding ring of rust\ncollecting fog.\n\nBelow, the keeper's hand\nstill moves the useless switch.\nClick. Click.\n\nThe beam exists now\nonly in memory:\nthat slow turn, the way it made\nthe black Atlantic readable.\n\nTonight the rocks\nwrite their own morse code\nin phosphorescence,\nspelling what the light\nalways meant to hide.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001126",
+      "topic": "a tailor's chalk mark on dark wool",
+      "form": "free verse with crisp line breaks",
+      "title": "The Seam",
+      "poem": "A white scratch across charcoal\u2014\nthe tailor's finger following the line\nshe'll cut tomorrow. The chalk catches light\nlike a scar that hasn't healed yet,\na promise made in dust.\n\nUnder her lamp, the wool holds still.\nShe marks where the body will live,\nwhere it will bend at the shoulder,\nwhere it will fail first\u2014the elbow,\nthe inside of the wrist.\n\nThe line is so thin\nyou could erase it with your thumb,\nbut she doesn't. She leaves it\nfor the scissors, for the needle,\nfor the moment when dark fabric\nbecomes a garment with a purpose,\nand the chalk mark\u2014\nthe chalk mark disappears\ninto the seam.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000076",
+      "topic": "an old dog dreaming beside a stove",
+      "form": "free verse with crisp line breaks",
+      "title": "Ember-Dark",
+      "poem": "The old dog's paws twitch\u2014\na rabbit bolts through snow\nthat exists only in the synapse,\nonly in the curl of his graying muzzle.\n\nHeat from the stove warms\nthe left side of his body.\nThe right side grows cold,\nas it always does now.\n\nHe runs through a field\nthat smells of his youth:\npennroyal, a child's bare feet,\nthe particular dust of summer roads.\n\nHis legs remember galloping.\nHis heart, the quick percussion\nof a life not yet compromised\nby time's small betrayals.\n\nThe fire settles with a sound\nlike bones shifting in their sockets.\n\nHe does not wake.\nThe rabbit escapes again,\nand again\u2014\na mercy, this repetition,\nthis impossible second chance\nthat asks nothing but his dreaming.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000620",
+      "topic": "a pharmacy receipt used as a bookmark",
+      "form": "narrative poem in compact stanzas",
+      "title": "Dispensary",
+      "poem": "A receipt curled between pages 47 and 48\u2014\ngeneric ibuprofen, antacid tablets,\nthe date stamped in fading purple.\nShe'd marked her place mid-sentence,\nmid-chapter of someone else's longing.\n\nNow I find it: the spine cracked there,\nher boarding pass to another book,\nanother day. The prices still visible\u2014\n$3.99, $5.47\u2014small arithmetic\nof getting through. The pharmacy's name\nworn soft as a palm print.\n\nSome reader abandons a bookmark\nthe way we abandon regimens:\nforgetting to take the next dose,\nleaving off where it's comfortable.\nBut this one stayed, a bookmark\nabout staying, about the body's\nsmall rebellions, its modest repairs.\n\nI turn the page. The story continues\nwithout her. The receipt grows thinner,\nits numbers fading like a prescription\nfilled so long ago we've forgotten\nwhat it was supposed to cure.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000661",
+      "topic": "a city bus crossing a bridge at sunrise",
+      "form": "free verse with crisp line breaks",
+      "title": "Transit",
+      "poem": "The 6:14 tilts into gold,\nwindows flaring like struck matches.\nA woman's coffee steams against her chin.\nThe bridge girders slice the sun into sections\u2014\neach shadow a rung we're climbing.\n\nBelow, the river still holds its dark.\nAbove, the sky hasn't decided what color\nto keep. The bus driver's hands,\nspotted and sure on the wheel,\nsteady us through this narrow bright.\n\nAn old man sleeps with his forehead\npressed to the window as if\nhe's listening to the light's transmission,\nthat low frequency only the nearly-gone\ncan hear. The bridge ends.\n\nWe descend into the city's\nnormal shadow, that familiar blue,\nbut something in us, still warm,\nstill tilted toward that gold,\nrefuses to arrive.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000176",
+      "topic": "a garden after everyone has moved away",
+      "form": "elegy without overt sentimentality",
+      "title": "What Remains",
+      "poem": "The tomato stakes still standing, their painted numbers\nfading to watercolor ghosts. A single glove\ncaught on the fence, waiting for its pair.\nThe mint has become a tyrant, has learned\nto live without permission. Even the roses\u2014\nthose fussy aristocrats\u2014have gone feral,\ntheir blooms the color of old rust.\n\nThe garden does not mourn. It simply continues\nthe work of becoming something else: a meadow,\na memory, a place where nothing was ever promised\nto stay. The soil remembers the weight of knees,\nthe particular way hands once shaped these rows.\nNow only beetles trace that history,\ntheir signatures small and exact\nin the soft turning of what remains.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000395",
+      "topic": "a radio playing in another apartment",
+      "form": "narrative poem in compact stanzas",
+      "title": "Through the Wall",
+      "poem": "The late show bleeds through plaster\u2014\na woman's voice, alto and practiced,\nreading news of a city I've never seen.\nMarket reports. A fire on the eastside.\nSomeone's lost dog, brown with a white chest.\n\nI lie in the dark mapping her syllables,\nthe way she swallows before difficult names.\nAt 2 a.m. she reads about a train derailment.\nForty miles away. No deaths reported.\nHer relief is audible\u2014a fractional pause,\nthe breath between stranger and stranger.\n\nWhen the station signs off at dawn,\nthe silence is louder than the words were.\nI almost call out to her through the wall.\nAlmost ask if she heard the same things I did,\nif she too was awake, listening to the world\nhappen to someone else.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000206",
+      "topic": "migrating birds over a parking lot",
+      "form": "elegy without overt sentimentality",
+      "title": "Asphalt Crossing",
+      "poem": "The geese write nothing on the October sky,\ntheir V a sentence no one asked to read.\nBelow, a shopping cart tilts in a space\nmarked \"compact\"\u2014some small rebellion\nagainst geometry. The birds don't see\nthe white lines, the reflected clouds\nthat might confuse them into thinking\nwater waits below. They simply go,\nnecks stretched toward a Canada\nthat shrinks each year. One drops\u2014\nnot falls, but settles, as if the air\nhad finally become too thin for wanting.\nThe others hold their shape, indifferent,\nor practiced in indifference. By spring\nthe parking lot will fill with shoppers,\nand someone will find only feathers,\nscattered like apostrophes among the cars,\nmarking nothing, meaning everything.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000948",
+      "topic": "a piano left in an abandoned house",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "What Remains",
+      "poem": "The ebony case splits like a mouth frozen mid-scream.\nIvory keys yellowed to the color of old teeth,\nsome missing entirely\u2014gaps where fingers once knew\nexactly where to land. Dust has settled\ninto the strings like snow that will never melt.\nA child's music book splayed open on the bench,\n\"Moonlight Sonata\" on the cover, the pages\nwater-stained and curled. In the corner,\na metronome stopped at 60 beats per minute,\nas if time itself abandoned the room mid-measure.\nThe pedals still smell faintly of rosin and sweat.\nNo one has played here in years\u2014the silence\nis not peaceful but thick, the kind that presses\nagainst your ribs. You could touch a key now\nand the sound would break like ice,\nsingular and terrible, echoing through rooms\nwhere no one listens anymore.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000978",
+      "topic": "a child's drawing taped to a refrigerator",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "Held",
+      "poem": "The refrigerator hums its cold song.\nAbove it, a house with four windows,\neach one a black square, vacant.\nThe sun is a yellow circle in the corner,\nsmall, as if drawn by someone who'd forgotten\nwhat warmth looked like.\n\nThere's a figure\u2014stick arms raised\u2014\nand beside it, something the size of a fist\nthe child called \"the dog\"\nthough it has no legs, only a tail\nthat curves like a question mark.\n\nMasking tape at the corners, already\nloosening at one edge where the paper\ncurls slightly back, as if trying\nto remember the pad it came from.\n\nThe magnet holds it fast anyway\u2014\na ceramic strawberry, red and definite,\npressing down on this small chaos,\nthis necessary crooked world.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001195",
+      "topic": "a library book returned with sand in its pages",
+      "form": "fragmentary modern lyric",
+      "title": "Sand Signature",
+      "poem": "The book comes back swollen, its spine creased\nlike a hand that's been clenched. Between pages 47 and 48,\na beach someone didn't mean to carry home\u2014\nquartz dust settling in the gutter of vowels.\n\n*A girl read this on a towel.*\n*A man's shadow crossed the open pages.*\n\nThe librarian doesn't mark it damaged.\nJust shakes it over the cart\u2014small avalanche\nonto linoleum, onto her sensible shoes.\nA few grains stick to the back cover's laminate,\nrefusing to be swept away completely.\n\nSomeone else will find them.\nWill feel that grit between their fingers and know:\nthis book has lived. Has been to places\nthe spine never dreamed.\n\nThe sand stays. Microscopic ruins\npressed into the footnotes of a book about architecture.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 16,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000208",
+      "topic": "migrating birds over a parking lot",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the One Who Stopped Looking Up",
+      "poem": "Dear\u2014\n\nToday ten thousand starlings turned the parking lot's sodium light\ninto a ceiling they wouldn't accept. They wrote their names\nin cursive across the asphalt where your car used to be,\neach wing a syllable you never learned to pronounce.\n\nI watched them refuse the usual routes, the old magnetic pull.\nEven birds know when something's been erased.\n\nThey circled the dumpsters, the white lines, the cart corral\u2014\nevery human grid we've drawn to keep ourselves in place\u2014\nand kept climbing. I think they were looking for the exit too,\n\nthe gap in our making. The dark between the lights\nwhere something wild might still be possible.\n\nIf you were here, you'd point at the afterimage burning my vision\nand call it nothing, just migration, just animals\ndoing what animals do. But you're not here to flatten it.\n\nSo I'm telling you: they spiraled once more, deliberate,\nthen split the sky like a seam finally giving way.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 17,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000352",
+      "topic": "neon reflected in puddles",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Puddle's Neon",
+      "poem": "You hold what the sky refuses\u2014\npink and blue bleeding into themselves,\na bar sign's gospel pooled in asphalt's small theology.\nNo one kneels here. No one weeps.\nYet you gather the city's electric prayers,\nthose bent letters spelling OPEN, COLD, LIVE,\nfragmenting across your brown surface\nlike a hymn sung through broken teeth.\nYou ask nothing of the neon but its thirst.\nYou ask nothing of the foot that will erase you\nin one dark step. Still you gleam\u2014\nthat temporary shrine, that spilled shrine,\nholding the light the way a beggar holds a coin\nbefore dawn burns it into ordinary copper,\nbefore the sun arrives to claim everything\nand you vanish into pavement,\ntaking the neon's secret down with you.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 18,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000686",
+      "topic": "an aquarium after the visitors leave",
+      "form": "elegy without overt sentimentality",
+      "title": "After Hours",
+      "poem": "The tanks hold their breath. A single coin\ngleams on the carpet\u2014someone's wish\nleft behind like a prayer no one answered.\n\nThe filter's hum deepens in the dark,\na monk's chant nobody asked for.\nFish move through their lit boxes\nwith the patience of the confined,\ntheir gills opening, closing,\nopening, closing\u2014\n\na rhythm older than wanting.\n\nThe glass sweats. Algae creeps\nits green calligraphy across the stone.\nIn the corner tank, the angelfish\nturns its white flank to the viewing side\nwhere no one is watching now,\nwhere it has never been watched\nin any way that matters.\n\nThe cleaner's cart waits by the door.\nTomorrow someone will scrub the prints\nfrom the glass, each small handprint\na ghost of attention that changed nothing,\nproved nothing, fed nothing but time.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 19,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001017",
+      "topic": "a dry fountain in a public square",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Fountain Keeper's Argument with God",
+      "poem": "Listen. I've swept the basin clean for forty years,\nwatched pigeons map their circuits, dust settle\nlike the memory of water. You think silence\nmeans abandonment? I've kept the coins\u2014\nthousands, wishes pressed into my palm,\ntheir copper warm as prayer. A boy came yesterday,\ndropped a dime, whispered for his mother back.\nI didn't tell him the pump's been broken since March,\nthat I've learned to read the cracks in stone\nthe way you read tea leaves, the way his mother\nread the doctor's face. Here's what I know:\nthe square fills anyway. Children still play here.\nThe old men still argue politics on this rim.\nLast week a couple kissed where the spray used to fall\u2014\ndid you see that? Their hands found each other\nin the drought. So don't send me your rain\nto make things right, to prove something works.\nI'll keep my silence. I'll keep sweeping.\nThe basin's beauty now is what it holds: nothing,\nand everything that happens anyway.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 20,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000839",
+      "topic": "a burned cookbook in a rented room",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What Remains",
+      "poem": "The spine cracked open like a bird's wing.\nThe margins filled with someone else's pencil\u2014*more salt*, *less thyme*, a date from 1987.\nThe photograph of cassoulet, its colors burned to sepia.\nThe stain that might be wine or might be blood.\nThe index card slipped between pages, a recipe for grief written in her mother's hand.\nThe edges curled inward, holding heat that wasn't meant for them.\nThe margins again\u2014corrections upon corrections, a conversation across decades.\nThe title page inscribed: *To Margaret, who will make this her own.*\nThe singed dedication underneath: *but never did.*\nThe bookmark still there, a green ribbon, pointing to a dish for company.\nThe final page, half-consumed, the words *bake until golden* disappearing into black.\nThe smell, still, of almonds and ash.\nThe way it sits on the nightstand of this borrowed room.\nThe way I cannot bring myself to open it.\nThe way the fire found it first.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

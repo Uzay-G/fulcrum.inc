@@ -1,0 +1,116 @@
+{
+  "run": "haiku45__case01_budget1000_seed2",
+  "call_idx": 32,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000868",
+      "topic": "a passport photo booth in a train station",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter from Platform 3",
+      "poem": "Dear M\u2014\n\nI'm writing from the fluorescent booth\nwhere strangers' faces hang like wet laundry,\neach one caught mid-blink, mid-breath,\nthe kind of honest you can't fake.\n\nThe machine ate my first attempt\u2014\nI smiled like I meant it, and it spat the card back.\nThe second time I didn't smile at all.\nThat's the one they'll stamp and file.\n\nYou'd hate this light. It makes everyone\nthe color of old linoleum, makes the small scar\nabove my left eye look like a valley.\nI'm holding still for four seconds while the shutter\ncounts down in my chest.\n\nThe woman behind me taps her purse.\nOutside, a train moans at the platform.\nMy face will go places now,\nthrough checkpoints and hotels,\nacross borders where no one will recognize me.\n\nIt won't matter. The photo stays the same\u2014\nthe one where I'm already leaving.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 2.0,
+      "prompt_id": "poetry_topics_forms_v1_000167",
+      "topic": "a garden after everyone has moved away",
+      "form": "short lyric poem",
+      "title": "Vacant Lot",
+      "poem": "The tomatoes have split their skins,\nred fruit heavy as old coins\nnobody bothered to gather.\n\nBindweed throttles the fence\nwhere someone hammered staples\nin a straight, hopeful line.\n\nA child's plastic shovel\nbleaches near the gate,\nits handle cracked clean through.\n\nThe soil remembers the rows\u2014\nyou can see where boots pressed,\nwhere water always pooled.\n\nNow the crows come.\nThey know what was planted here.\nThey know what's been left behind.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000113",
+      "topic": "rain on a hospital window",
+      "form": "meditative poem with a turn near the end",
+      "title": "Vigil",
+      "poem": "The drops collect like words unsaid,\neach one catching the streetlight\nbefore it slides down the pane.\nI watch them merge, separate,\ntrace their own small paths\nwhile behind me monitors beep\ntheir steady arithmetic of breath.\n\nThe glass is cold. Outside,\nthe city continues its ordinary flooding\u2014\ngutters choked with leaves,\na taxi honking at the corner.\nSomeone's umbrella turns inside out.\n\nAnd I think how rain forgives nothing,\nhow it simply falls where it must,\nindifferent to the rooms it visits,\nthe beds, the names on clipboards,\nthe hands that grip other hands.\n\nThen a drop catches\nthe reflection of this room\u2014\nthe pale walls, the IV stand,\nyour sleeping face\u2014\nand holds them, small and whole,\nbefore letting go.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000663",
+      "topic": "a city bus crossing a bridge at sunrise",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "First Route",
+      "poem": "The bus lurches onto steel and concrete,\nits windows clouded with commuter breath.\nBelow, the river runs the color of wet newspapers,\nrefusing to reflect anything at all.\n\nA woman grips the overhead rail,\nher other hand holding a thermos of coffee\nthat steams in small, deliberate clouds.\nThe driver navigates by muscle memory,\nhands steady on the wheel at this hour\nwhen the city still belongs to delivery trucks\nand the pigeons that haven't learned to sleep.\n\nLight breaks across the bridge's cables\nlike someone drawing a blade through silk\u2014\nnot suddenly, but with intention,\nturning the rivets gold, then amber, then\nthe particular orange of a construction vest.\n\nThe bus groans forward.\nA child presses his face to the window,\nfogging it immediately with wonder,\nalready writing his name in the moisture\nas if to claim this moment,\nthis crossing between night and the day\nthat will ask everything of him.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000889",
+      "topic": "a beekeeper removing a hive from a church wall",
+      "form": "prose poem with poetic compression",
+      "title": "Removals",
+      "poem": "The beekeeper arrives with a cardboard box and slow hands. Inside the church wall, thirty thousand hexagons pulse with their own architecture, older than the mortar, older than the stones the masons fitted. He speaks to the swarm in a voice that sounds like smoke. The priest watches from the doorway, unwilling to enter, afraid the bees have sanctified the wall beyond his authority. The beekeeper cuts carefully around the comb\u2014honey dripping onto his gloved wrist, onto the ancient floor where candles have melted and prayers have pooled\u2014and the bees do not attack him. They know he is moving them, not stealing. They know the difference. When he lifts the last frame, the light from the stained glass window turns the honey amber, then gold, then something that has no name. The wall is hollow now, a vacancy that the church will patch with fresh plaster. But the beekeeper carries the hexagons away whole, carries their mathematics and their sweetness toward an orchard where nothing holy will interfere.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 2.0,
+      "prompt_id": "poetry_topics_forms_v1_000540",
+      "topic": "the quiet after fireworks",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Ringing",
+      "poem": "The sky goes flat. A kid drops\ntheir empty soda bottle on the curb,\nand nobody hears the plastic crack\nbecause everyone's still deaf,\nstill tasting sulfur on their teeth.\n\nMy sister sits on the porch step\npicking spent shell casings from the grass.\nShe won't look up. Behind her,\nthe house lights come back on\u2014\nthe ones we'd switched off for the show.\n\nA dog barks two blocks over.\nThe sound arrives like proof\nthat sound exists, that the world\ndidn't actually end,\njust paused to catch its breath.\n\nI can feel my heartbeat\nin both ears now,\nthat high thin ringing\nthat blooms when absence\ngets too loud to ignore.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000495",
+      "topic": "a greenhouse in late autumn",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Last Watering",
+      "poem": "My mother comes here when the news is bad,\nstands between tomato vines gone brown,\ntheir fruit still hanging like small regrets.\nThe glass sweats in November cold.\n\nShe fills the can from the rusted spout,\nlets water fall on soil that's given up,\non basil bolted into bitter seed,\non geraniums the color of her mother's lipstick.\n\nOutside, the maples have surrendered everything.\nInside, she bends to pull a weed\nthat shouldn't matter anymore,\nthat no one else will see.\n\nThe greenhouse creaks. A pane is cracked.\nShe doesn't fix it.\n\nInstead she walks the narrow aisle,\nher footsteps loud on gravel,\ntouching nothing, watering nothing,\njust moving through the warm dim air\nlike someone reading a letter she already knows by heart.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000670",
+      "topic": "a city bus crossing a bridge at sunrise",
+      "form": "fragmentary modern lyric",
+      "title": "Morning Number 7",
+      "poem": "<poem text>\n\nThe bus groans through its routes\u2014\na metal creature that knows\nonly this city's thighs.\n\nSunrise breaks the bridge's girders\ninto copper teeth.\nA woman's coffee cup\nsweats rings on the vinyl seat.\n\nThe driver's hands: chapped,\nthe color of old coins.\n\nBelow, the river\ndoesn't care about arrivals.\nBelow, a shopping cart\ncrowns itself king of the shallows.\n\nWe lurch forward.\nThe fluorescent hum\nis its own form of prayer\u2014\nnot beautiful, but ours,\nthe particular loneliness\nof seven a.m.,\nof strangers arranged like cargo,\nlike offerings.\n\nThe bridge accepts us.\nAccepts the driver's sigh.\nThe woman licks her finger,\nturns a page.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000370",
+      "topic": "a mountain road blocked by fog",
+      "form": "fragmentary modern lyric",
+      "title": "Switchback",
+      "poem": "The asphalt disappears\ninto itself. Not white\u2014\nsomething between milk and stone.\n\nI downshift.\nThe guardrail becomes a rumor.\n\nFir trees emerge like thumbs,\nvanish. The road makes its familiar argument:\n*keep going, keep going.*\n\nBut the fog has opinions.\nIt presses against the windshield\nwith the weight of cotton batting,\nof held breath.\n\nA mile marker. Then nothing.\nThe yellow line\nthins to a suggestion.\n\nI think of my mother's hand\nbefore she let go\u2014\nhow it hung there in the air,\ndeciding.\n\nThe mountain road continues\nwhether I move or not.\nThe fog continues.\nThis is not metaphor.\nThis is the actual next hundred feet.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000624",
+      "topic": "a pharmacy receipt used as a bookmark",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Pharmacy Bookmark",
+      "poem": "The receipt curls slightly at its edges,\nthin as onion skin, printed in that blue\nthat fades to nothing in strong light.\nBetween pages seventy-three and seventy-four\nit marks a spot the reader will forget\u2014\nthe character's name, the plot's small turn.\n\nOn the back, a list of items small\nenough to fit a coat pocket:\nantacid, vitamin D, a cream for something\nembarrassing. The timestamp reads 2:14 PM.\nTotal due: $28.97, paid in full.\n\nThe bookmark holds its place with the weight\nof ordinary needs, the pharmacy bag\nlong ago recycled, the pills long since\nswallowed or abandoned in a drawer.\nBut this slip remains, pressed flat,\na pressed flower made of purchases,\nkeeping faith with an incomplete story.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

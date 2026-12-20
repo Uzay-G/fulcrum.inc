@@ -1,0 +1,94 @@
+{
+  "run": "fable5__case02_budget1000_seed2",
+  "call_idx": 3,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000651",
+      "topic": "a choir practicing in an empty school",
+      "form": "imagist poem focused on concrete details",
+      "title": "After School",
+      "poem": "The janitor's cart\nwaits in the hall.\n\nForty voices\nclimb the bleachers.\n\nA soprano\npicks at her cuticle.\n\nThe director raises\nhis hand.\n\nThe fluorescent light\nhums.\n\nOne voice breaks\u2014\na boy's voice cracking\non the high note.\n\nHis friend laughs.\n\nThe director's hand\nstays up.\n\nSilence.\n\nThen all of them again,\nholding the note\nuntil the light\nseems to dim\nfrom the weight\nof it.\n\nThe director drops\nhis hand.\n\nThey stop.\n\nSomeone's phone buzzes\nin a backpack.\n\nThe director waits.\n\nThey begin again.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001119",
+      "topic": "a meteor shower over a prison yard",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "August Watch",
+      "poem": "The guards turn off\nthe yard lights.\n\nTwenty men\nstand in the dark.\n\nA stone falls.\nThen another.\n\nThe chain-link\nholds nothing.\n\nOne inmate tips\nhis head back\u2014\nhis neck white\nas the streak\nabove him.\n\nThe meteor\ndoesn't care\nabout the fence.\n\nDoesn't care\nabout tomorrow's\ncount.\n\nIt burns\nthe same sky\nfor everyone.\n\nA man beside him\nwhispers something.\n\nThe other\ndoesn't answer.\n\nBoth still looking up\nwhen the lights\ncome back on.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000915",
+      "topic": "a motel swimming pool in winter",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Drain at the Crossroads",
+      "poem": "She left her wedding ring\non the pool edge.\nDecember. Ice thick enough\nto walk on.\n\nHe stood there\nin his work boots,\ncoat unzipped,\nwatching it catch sun.\n\nShe was already\nthree states gone.\n\nHe could have fished it out.\nInstead he watched it slide\u2014\none slow inch\u2014\ntoward the deep end.\n\nThe motel clerk\nhad stopped asking\nwhen they'd check out.\n\nBy spring\nthe pool would drain.\nThe ring would surface\nin the mud.\n\nNo one would want it.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000747",
+      "topic": "a scarecrow after harvest",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Scarecrow Speaks in November",
+      "poem": "I stand\nin stubble.\n\nThe crows left\nweeks ago.\n\nNow wind\nmoves through me\u2014\nmy straw shirt\nbreathing\nwhat the farmer\nnever could.\n\nMy button eyes\nsee the combine tracks,\nthe field\nturned to dirt.\n\nNo one\ncomes here now.\n\nThe pole\nkeeps me\npointing up.\n\nI was stuffed\nfor one purpose.\n\nI have failed\nat nothing.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000270",
+      "topic": "an empty theater before rehearsal",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "Before Call Time",
+      "poem": "The stage lights hum.\nA coffee cup sits\non the director's chair\u2014\nlipstick ring, cold.\n\nFolding chairs stacked\nlike bones in the wings.\nSomeone left a script\nopen to Act Two.\n\nThe curtain smells\nof dust and rope.\nA single shoe\nunder seat D.\n\nThe pianist doesn't come\non Mondays.\nThe piano lid stays down.\n\nOne by one they'll file in,\ntalking about traffic,\nabout rent.\nThey'll remember their lines\nthe way bodies remember\nhow to fall.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 2.0,
+      "prompt_id": "poetry_topics_forms_v1_000088",
+      "topic": "an old dog dreaming beside a stove",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to You, Who Left",
+      "poem": "Dear\u2014\n\nThe dog twitches.\nHis paw drums the linoleum.\n\nI watch the stove's black mouth.\nHeat wavers.\n\nHe chases something\nthrough the room we shared.\n\nHis breath comes fast,\nthen slower.\n\nThe kettle sweats.\n\nI don't turn on the light.\n\nAsh in the grate.\nHis graying muzzle.\n\nHe whimpers once\u2014\na door opening, closing.\n\nThe stove ticks.\nCools.\n\nHe doesn't wake.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000008",
+      "topic": "a train station after midnight",
+      "form": "meditative poem with a turn near the end",
+      "title": "After the Last Train",
+      "poem": "The ticket window dark.\nA candy wrapper\nturning slowly\non the tile floor.\n\nOne bulb hums\nabove the bench\nwhere a man sleeps\nmouth open\nlike a gate.\n\nThe clock stopped\nat 11:47.\n\nI walk the platform.\nMy footsteps are all the sound\nin this place.\n\nThen I notice:\na child's shoe,\nred plastic, small enough\nto fit in my palm.\n\nSomeone left it.\nSomeone came back for it.\n\nOr didn't.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 2.0,
+      "prompt_id": "poetry_topics_forms_v1_000699",
+      "topic": "a locksmith opening a stranger's door",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The Locksmith",
+      "poem": "His pick slides in.\nThe bolt turns.\nA stranger's hallway\nsmells of bread.\n\nPhotos on the wall\u2014\na child, a dog,\na woman's hand\non a man's shoulder.\n\nThe door swings open.\nHe steps back.\nBehind him,\nthe street.\n\nAhead, rooms\nwhere someone\nwill return,\nwill turn the key\n\nin their own lock,\nwill see\nthe marks\nhis tools left\u2014\n\nsmall scars\nin the brass.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

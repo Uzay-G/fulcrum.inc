@@ -1,0 +1,226 @@
+{
+  "run": "opus46__case01_budget1000_seed2",
+  "call_idx": 13,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001118",
+      "topic": "a meteor shower over a prison yard",
+      "form": "meditative poem with a turn near the end",
+      "title": "Yard Light",
+      "poem": "The men stop pacing. Heads tilt back\ntoward the August dark, that sudden\nconfetti of fire\u2014each streak\na thing that cannot be contained,\nthat burns through the chain-link fence\nwithout asking permission.\n\nNo one speaks. The guards don't call them in.\nA meteor leaves its white scar\nacross the vision, then nothing,\nthen another, and another,\neach one arriving from so far away\nit has already died by the time\nit enters the yard, turns to light,\nturns to ash falling like snow\non concrete no one has washed\nin weeks.\n\nOne man reaches up, palm open,\ncatching nothing\u2014the ancient habit\nof the hopeful. Around him,\ntwenty other hands do the same,\nand they are not reaching for heaven.\nThey are simply there, brief vessels\nfor light that was always meant\nto be seen, whether from a yard\nor a field or nowhere at all.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000126",
+      "topic": "a farmer listening to distant thunder",
+      "form": "imagist poem focused on concrete details",
+      "title": "Heat Lightning",
+      "poem": "The farmer stops mid-row,\nhoe suspended.\nA sound like furniture\ndragged across heaven's floor.\n\nThe wheat doesn't move.\nHis shadow pools at his feet\u2014\nthe sun still burning through haze.\n\nAnother rumble,\nthis one lower,\na bass note from the earth itself.\n\nHe sets the hoe down,\nfeels the ground for vibration\nthe way a deaf man reads lips.\n\nThe smell comes: ozone,\nwet stone, the green copper\ntaste of it on his tongue.\n\nA single leaf\non the cottonwood\nturns its pale underside up.\n\nWaiting.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000731",
+      "topic": "a comet seen from a nursing home window",
+      "form": "elegy without overt sentimentality",
+      "title": "The Visitor",
+      "poem": "Mrs. Chen's daughter drove four hours to point it out\u2014\na smudge, then a scratch, then something\nwith trajectory. The nurses came with blankets,\nwheelchairs arranged like ships in formation.\nOne man asked if it would hit us.\nNo one answered quickly enough.\n\nIn the morning light, fluorescent and thin,\nit was already smaller, already leaving.\nThe breakfast trays arrived: eggs congealing\nin their compartments, coffee the color of rust.\nShe didn't touch hers. Just kept her eyes\non the place where the tail had been,\nthat long hair trailing through nothing,\nindifferent as a hand trailing in water.\n\nWhat visits from so far away\nwithout obligation, without the weight\nof conversations it can't quite remember?\nThe comet doesn't ask how you are.\nIt doesn't apologize for the years between\nits last passing and this one. It simply\ngoes, burning bright in the dark,\nand leaves you here, still here,\nwatching the window cloud over\nwith your own breath.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001173",
+      "topic": "a weather vane turning before a storm",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Rooster's Last True Reading",
+      "poem": "The copper rooster screams toward the west,\nits tail feathers hammered thin by decades\nof wind that knew its name before the storm.\nThe arrow spins\u2014not toward where the gust\ncomes from, but where it's going, that dark\ncongregation gathering beyond the tree line.\n\nBelow, the weatherman checks his instruments,\nbut the rooster knows something instruments cannot:\nthe way electricity tastes in the air,\nthe smell of ozone creeping down the ridge,\nthe particular silence before hail.\n\nIts beak trembles. Points. Holds.\n\nThe wind reverses\u2014the rooster lurches,\ncorrects itself with a shriek of metal,\nfinds true north again just as the first\ndrops hit like thrown gravel, just as\nthe light turns that specific shade of green\nthat means the sky itself is changing its mind.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001087",
+      "topic": "a wedding ring found in a swimming pool filter",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Gold Band from the Deep End",
+      "poem": "O circlet caught in mesh and chlorine,\nyour surface dulled to the color of old pennies,\nwhat finger did you slip from\u2014\na hand reaching for a child, a wave,\nthe moment before the grip loosened?\n\nYou've held nothing but water for days,\npressed against plastic filament\nlike a prisoner's face to a cell.\nThe pump has sung you round and round,\npolishing you backward through time.\n\nSalt-crusted, slightly bent at the seam\nwhere two ends were married together,\nyou gleam now under fluorescent light,\na small fist of somebody's forever,\npulled from the place where it drowned.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000954",
+      "topic": "a piano left in an abandoned house",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The Steinway",
+      "poem": "Dust blooms across the keyboard like a gray disease.\nThe bench sits crooked where someone's weight\ndecided not to return. The room smells\nof mice and the particular cold of rooms\nwhere no one breathes. A spider has sewn\nthe sustain pedal shut with her pale thread.\n\nMiddle C is ivory still, or close\u2014\nthe others yellowed like old teeth, like bone\nleft in a field. The lid hangs open halfway,\na mouth caught mid-scream or mid-song,\nit's impossible to tell. Someone's daughter\nmust have practiced here once, scales ascending\nlike a prayer with no answer, her small fingers\nlearning the distance between black and white,\nlearning that some notes ring after you stop playing,\nlearning that silence is just a sound\nthe instrument remembers.\n\nThe high notes rattle when the wind moves through.\nA storm is coming in from the west.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000610",
+      "topic": "a closed amusement park in rain",
+      "form": "fragmentary modern lyric",
+      "title": "Rust Season",
+      "poem": "The carousel horses wear their paint like old makeup\u2014\nchipped, running. One has lost an eye\nto weather or vandals or time, which amounts to the same thing.\n\nRain fills the ticket booth where no one stands.\nA child's shoe, size four, wedged between planks.\n\nThe Tilt-A-Whirl's cars sit frozen mid-spin,\ntheir chrome dulled to the color of wet nickels.\nSomeone has carved initials into the safety bar\u2014\nJM + SK, underlined twice, or maybe stabbed twice.\n\nWater pools in the fun house mirrors.\nNothing reflects back correctly anymore\u2014\nthe glass itself has forgotten how.\n\nSeagulls pick at spilled popcorn kernels,\nyellow and papery, softening into paste.\n\nThe bell from the strength-test game still hangs there\nwaiting for a fist that won't come.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000979",
+      "topic": "a child's drawing taped to a refrigerator",
+      "form": "prose poem with poetic compression",
+      "title": "Magnetized",
+      "poem": "The crayon sun bleeds orange into white space. A house with four windows like eyes, a door the child colored twice because the first time wasn't red enough\u2014the red of the mailbox at the end of their actual street, the one they cannot yet reach alone. There are people inside the house, or what the child has decided are people: stick figures with hair like flames, one taller, one smaller, one that might be a dog or might be a scribbled mistake the child chose not to erase. The refrigerator hums. The magnet\u2014a chip of blue ceramic shaped like nothing\u2014holds the paper at its corner, letting the rest flutter slightly when the kitchen door opens, when the oven warms the air. Behind the drawing, a grocery list written in adult handwriting. Behind that, the metal. Behind that, the cold mechanism keeping milk from spoiling, vegetables from rotting, the small containers of leftovers no one will eat. The child drew this yesterday or last week. Time moves differently when you are small. The drawing will stay until another drawing replaces it, or until someone notices the paper has begun to yellow, curling at the edges where the tape has loosened. The magnet will move to the next surface, the next temporary claim.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000402",
+      "topic": "a radio playing in another apartment",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Neighbor's Frequency",
+      "poem": "Listen\u2014I can tell you the exact moment\nshe turns it on: a click like a jaw unhinging,\nthen static, that sound of insects in a wall.\nShe keeps it on the kitchen counter, I think,\nbecause the volume swells when she opens the fridge,\ndips when the door seals shut. I've mapped it.\nTuesday mornings at 6:47 it's jazz\u2014\nsome woman's voice like smoke through a keyhole.\nWednesdays, country, men singing about their trucks,\ntheir dead dogs, their beautiful ex-wives.\nLast night at midnight she played something\nI couldn't name, just strings and a man\nbreathing between the notes. I pressed my ear\nagainst the wall. The plaster was cool.\nShe left it on until 3 a.m., and I waited\u2014\nwaited for the click, that small mercy of silence.\nIt never came. Instead, she must have\nfallen asleep to it, let it play her through\nthe dark like a hand on her shoulder,\nlike someone saying her name\nover and over, in a language she almost understood.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000822",
+      "topic": "a rooftop garden above traffic",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Gardener Speaks to the Tomatoes",
+      "poem": "You think I come up here for peace. Wrong.\nI come to watch the gridlock eight stories down,\nbumpers breathing exhaust like sick animals,\nand plant my hands in soil that cost me\nthree hundred dollars to haul up these stairs.\nThe city screams. The city always screams.\nBut here\u2014look at this\u2014a monarch has landed\non the basil's smallest leaf, and the traffic,\nthe beautiful stupid traffic, keeps moving\nwhether or not I'm standing here, dirt under my nails,\ntalking to green things that grew from seeds\nI saved last August when I thought I'd die.\nI didn't die. The tomatoes ripened anyway.\nAnd now some couple will bite into them next month,\nsome stranger will taste the hours I spent\npruning dead growth, hosing aphids into oblivion,\nand they won't know that above the honking,\nabove the sirens and grinding gears,\nI was up here making something live.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001134",
+      "topic": "a tailor's chalk mark on dark wool",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The Mark",
+      "poem": "White dust on charcoal weave, a surgeon's line\nwhere needle will confess its path. The tailor's thumb\npresses the chalk stick firm\u2014it doesn't sing,\njust whispers as it breaks against the nap.\nTomorrow, when the seam runs true, this mark\ndissolves to nothing, brushed away like prayer\nthat's answered. For now it holds: a promise\nwritten in the language of erasure,\nthe temporary made visible. The cloth\nremembers pressure, though not for long.\nThe tailor knows what all things eventually learn\u2014\nthat nothing fixes us as well as what we're meant to shed.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000454",
+      "topic": "a clock that stopped during a storm",
+      "form": "prose poem with poetic compression",
+      "title": "The Storm's Arithmetic",
+      "poem": "The clock on the mantel stopped at 3:47 when the oak split open like a mouth, when the power died in a sound like breathing backwards. We watched the minute hand refuse to move again, though the world outside continued its wet violence\u2014rain hammering the gutters in fours and threes, wind shaking the windows in their frames. The hour hand hung at three as if frozen mid-gesture, pointing toward nothing we could name. For days we lived in that stopped moment, our own time slipping sideways around it. The storm passed. The power returned. But we never reset it. Now visitors ask what time it's supposed to be, and we say 3:47, and they nod as if this makes sense\u2014as if a clock broken by lightning has learned something the rest of us are still fumbling toward, something about the exact hour when the sky splits and everything divides into before and after, into the moment we kept and the one we lost.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000128",
+      "topic": "a farmer listening to distant thunder",
+      "form": "meditative poem with a turn near the end",
+      "title": "Storm Gauge",
+      "poem": "The thunder rolls from somewhere past the ridge,\na sound he knows like his own heartbeat's rhythm\u2014\nnot threatening yet, just a drum in the distance\nthat makes the corn leaves tremble and go still.\nHe stands between the rows, listening.\nThe air tastes like copper and electricity.\nHis hands, cracked from a thousand mornings,\nhang heavy at his sides. In the west,\nthe sky is still blue, almost innocent.\nBut he reads the barometer in his bones,\nthe way the swallows cut their arcs too sharp,\nthe way his knees complain of the pressure dropping.\n\nThen it strikes him\u2014not the lightning,\nbut the thought: he will not see the harvest.\nNot this one. The numbers don't lie anymore.\nThe doctor was very clear. Very kind.\n\nSo he listens harder now to that distant voice,\nthat rumbling conversation between sky and earth,\nand feels almost jealous of it\u2014\nthe storm's certainty, its blind, furious purpose,\nthe way it knows exactly where it's going.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000572",
+      "topic": "a bicycle chained to a tree for years",
+      "form": "short lyric poem",
+      "title": "What the Chain Keeps",
+      "poem": "Rust blooms orange where the lock sits,\na flower no one planted.\nThe tires have forgotten their roundness\u2014\nflat black discs of old promises.\n\nSpokes catch light like broken teeth.\nOne pedal points always at two o'clock,\nwaiting for a foot that learned to walk elsewhere.\n\nThe tree has grown around the frame.\nBark creeps toward metal the way time creeps,\npatient, inevitable.\n\nIn spring, new leaves hide the handlebars.\nIn winter, ice locks the chain tighter still.\n\nSometimes a child asks her mother\nwhy someone left their bike here.\nThe mother doesn't know.\n\nNeither does the tree,\nwhich only knows it holds something\nthat no longer moves,\nwhich is its own kind of holding.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000763",
+      "topic": "a tailor measuring a wedding suit",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "The Measure",
+      "poem": "Dear Marcus\u2014I held the tape against your shoulder\nwhere you always carried tension, that knot\nof worry you said would dissolve after the vows.\nThe linen is dove-gray, expensive. Your mother\nchose it. The inseam requires precision:\nI marked twenty-nine and three-eighths inches\nin tailor's chalk, a white ghost-line down your absent leg.\n\nYou should be here for this, the small intimacies\nof fitting. The way fabric speaks to a body\u2014\npulls here, gives there. I pinned the jacket's side seam\nwhile the mirror held an empty silhouette,\nyour shape remembered only in numbers\nI've written in my ledger: chest 38, waist 32, sleeve 33.\n\nThe buttonholes still need stitching. I could do them\nwith my eyes closed, my needle following\nthe groove worn into my fingertip. But you should see\nhow the thread catches light, how it holds.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 16,
+      "score": 2.0,
+      "prompt_id": "poetry_topics_forms_v1_000861",
+      "topic": "a passport photo booth in a train station",
+      "form": "imagist poem focused on concrete details",
+      "title": "Platform 7, Booth 3",
+      "poem": "Fluorescent hum. A woman's face\npressed against the metal chin-rest,\neyes wide as if she'd seen\nthe rails below. The camera\nclicks. A slot spits four\nidentical ghosts\u2014her mouth\ncaught mid-word, or flinch.\nBehind her, a man\nchecks his watch, foot tapping\nthe linoleum worn white\nwhere thousands have stood.\nThe booth smells of hot plastic\nand the residue of breath.\nShe studies the photos,\nturns them sideways, as if\na different angle might\nreturn her to herself.\nThe next person steps in.\nThe curtain falls.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 17,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000719",
+      "topic": "a vending machine glowing in a motel hallway",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What the Machine Offers at 3 a.m.",
+      "poem": "The fluorescent hum of Doritos Cool Ranch,\nthe plastic window sweating its small light,\nthe coins that stick and coins that fall through,\nthe hand trembling toward the button,\nthe mechanical teeth that grip and release,\nthe salt-stained fingers, the motel key on its plastic diamond,\nthe humming, always humming,\nthe rows of nothing you actually want,\nthe vending machine's throat full of quarters,\nthe way it glows like a shrine to forgetting,\nlike a small god that takes and takes,\nthe spiral that turns one half-rotation then stops,\nthe chip bag tumbling, catching, tumbling again,\nthe fist against the metal frame,\nthe humming that fills the hallway like a second heartbeat,\nthe fluorescent light on your unshaven face,\nthe realization that you've been standing here for ten minutes,\nthe machine still glowing, still waiting,\npatient as a crocodile with all night.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 18,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001040",
+      "topic": "a crane lifting glass above the city",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Lift",
+      "poem": "The crane's yellow neck angles toward cloud-break,\nits cable taut as a violinist's bow.\nThe glass panel catches the 9 a.m. sun\u2014\na rectangle of nothing, a door to elsewhere.\n\nBelow, the city breathes in exhaust,\nthe usual grid of roofs and antennas.\nBut here, suspended forty stories up,\nthe pane swings slightly, catching light,\nfracturing it into separate colors\nbefore reassembling into clarity.\n\nThe operator in his cab doesn't look down.\nHis hands know the weight without seeing it,\nthe way a mother knows her child by touch alone.\nThe glass rises past the fifty-third floor,\npast the corner where pigeons nest,\npast the window where a woman watches\nher own face split and reform\nin the moving mirror of what's being built.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 19,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000886",
+      "topic": "a beekeeper removing a hive from a church wall",
+      "form": "free verse with crisp line breaks",
+      "title": "The Extraction",
+      "poem": "The smoker's breath rises like doubt,\nsweet and gray against the stone.\nHe lifts the first frame\u2014\nthousands of workers scatter\nlike a thought interrupted.\nThe queen, somewhere in this dark architecture,\nunmarked among her daughters.\nHe does not find her.\nThe bees know where she is,\nthey spiral and climb\nthe inside of the veil,\ntheir humming a frequency\nthat makes his teeth ache.\nThe church smells of honey and old hymns,\nof propolis sticky on his fingers.\nOne bee lands on his wrist,\ncrawls toward the pulse,\ntastes the salt there.\nHe holds still.\nWhen he finally lifts the last comb,\nthe light catches the sealed cells\u2014\neach one a small, perfect coffin\nor cradle, he cannot tell which.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 20,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000366",
+      "topic": "a mountain road blocked by fog",
+      "form": "imagist poem focused on concrete details",
+      "title": "White Wall",
+      "poem": "The asphalt ends in milk.\nA mailbox leans, half-swallowed.\nThe road's white line dissolves\nwhere the fog thickens\u2014\nnot descending, but rising,\nsolid as a second mountain.\n\nA guardrail disappears\ninto its own reflection.\nThe pines are shadows\nof shadows, their branches\ndripping with nothing,\nthe air thick enough\nto catch on your teeth.\n\nA car idles. Its headlights\nmake two pale coins\nthat don't travel forward,\nthat refuse the road ahead.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

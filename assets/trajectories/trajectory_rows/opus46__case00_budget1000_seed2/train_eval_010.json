@@ -1,0 +1,116 @@
+{
+  "run": "opus46__case00_budget1000_seed2",
+  "call_idx": 10,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000457",
+      "topic": "a clock that stopped during a storm",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Stopped Clock",
+      "poem": "Praise to you, brass sentinel gone mute,\nhands frozen at 3:47, the exact moment\nlightning split the oak outside your face.\nYou've abandoned your circular tyranny,\nyour tick-tock metronome that governed\nmornings, marked the space between\none breath and the next. Now you stand\nhonest as a broken compass, pointing\nto no hour that exists, no future\nthat matters. The storm took your spring,\nyour escapement, your small urgent heart,\nand left you beautiful in surrender\u2014\nno longer promising anything,\nno longer lying about time's passage.\nThe dust settles on your glass like snow.\nYou are finally free.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000242",
+      "topic": "a child learning the names of clouds",
+      "form": "short lyric poem",
+      "title": "Nomenclature",
+      "poem": "She points upward: *cumulus*\u2014\nthose cotton-stuffed pillows heaped\nlike laundry before the fold,\ntheir flat bottoms bruised gray.\n\n*Cirrus*, I say, and she traces\nthe wisp of horse hair\nbrushed across the blue,\nso thin she almost misses it.\n\nA third type comes: *stratus*,\nthe blank sheet pulled low,\nerasing the far hills,\nturning the world into a room.\n\nShe names them now\nas we walk\u2014each cloud\na small object she's learned to hold,\nthe sky less strange\nin her mouth.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000265",
+      "topic": "an empty theater before rehearsal",
+      "form": "fragmentary modern lyric",
+      "title": "Before the Actors Arrive",
+      "poem": "The stage lights hang like roosting birds\u2014\nunlit, patient. A single coffee cup\nsits center stage, abandoned. Who\nleft it there? The velvet seats\nhold the shape of bodies not yet sitting.\nThe curtain smells of dust and\nsomething older, something that didn't wash out.\nIn the wings, a ladder. A coil of rope.\nThe ghost light burns alone\u2014\nthat small bulb meant to keep\nthe darkness honest. The boards creak\nthough no one walks them.\nA script, spine-broken, splayed\non the director's chair like a bird\nsomeone found already dead.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000904",
+      "topic": "a motel swimming pool in winter",
+      "form": "prose poem with poetic compression",
+      "title": "The Drained Pool",
+      "poem": "The concrete basin holds October leaves and a child's plastic shovel, its handle snapped clean. No one has chlorinated this water in three months. A crack spiders across the deep end where the freeze-thaw cycle works its slow violence. The motel office, two buildings over, keeps its neon sign lit though the rooms are empty\u2014a woman with dyed black hair comes in Tuesdays to collect mail nobody sends. The pool's ladder, bolted to the deck, casts a perfect shadow across the scum line where the water level dropped and stopped. A single painted duck, faded to the color of dishwater, bobs against the drain cover. The sky is the same gray as the concrete. Everything here is waiting for either spring or demolition, and there is no difference.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000283",
+      "topic": "a river under an abandoned bridge",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the Bridge's Shadow",
+      "poem": "Dear one who never learned its name\u2014\n\nthe river still rehearses what it knows:\nhow to carry rust from the girders,\nhow to fold around the pilings' stone legs\nlike hands that have forgotten their hold.\n\nI watched the current take a Budweiser can\ndownstream, spinning. The aluminum caught light\nthe way your hair did, mornings before you left.\n\nThe bridge stands empty of footsteps now.\nGraffiti blooms in tags no one reads anymore\u2014\na language already dead when it was written.\n\nBelow, the water darkens where the arch\nthrows shadow. Even in August heat,\nthat stripe stays cold. I put my hand in once.\n\nYou asked if things forgive us.\nThe river doesn't answer. It just keeps\nits conversation with the stones,\npatient, worn smooth, saying nothing\nthe way you learned to say nothing before you went.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000425",
+      "topic": "a field where a house used to stand",
+      "form": "narrative poem in compact stanzas",
+      "title": "Foundation",
+      "poem": "The cellar hole collects October rain,\na rectangle of dark that holds the cold.\nRust-colored bricks scattered like teeth\nwhere the chimney fell, and here\u2014\na porcelain doorknob, blue forget-me-nots\npainted where some child's hand turned it last.\n\nThe field has taken back its own:\nwild bergamot where the kitchen stood,\nmilkweed where the bedroom was.\nA single slate step leads to nothing,\nworn smooth by feet that no longer walk.\n\nThe timothy grass grows taller each year.\nBy summer, you cannot see the stones at all\u2014\nonly the slight depression where weight\npressed the earth for eighty years,\nwhere a woman hung wet sheets,\nwhere a man read the paper by the window.\n\nNow a fox dens in the cellar hole.\nAt dusk, her kits emerge like sparks,\nplaying in a light that fails\nthe way all things that burn must fail\u2014\ncompletely, without apology.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001179",
+      "topic": "a weather vane turning before a storm",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Pivot",
+      "poem": "The rooster's head swings copper-slow\ntoward what the wind already knows\u2014\nthat pressure dropping in the west\nhas set the trees to second-guessing.\n\nNo squeal of rust, no sudden spin.\nThe vane tips gradual as a door\nclosing on a room you'll enter soon.\nThe pigeons feel it first, lift off\n\nin a scatter of grey silk.\nBelow, the weatherman still writes\nhis forecast in the morning edition,\nbut the iron bird has turned its face\n\nto greet what's coming down the valley\u2014\nthat dark stacked into the horizon,\nthat terrible arithmetic of cloud.\nThe vane knows before the rain does.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000792",
+      "topic": "a single shoe beside a canal",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "What the Left Shoe Knows",
+      "poem": "I landed here three days ago, still damp,\nmy leather creased where his heel pressed it thin.\nThe canal water tastes like rust and gasoline.\nI've watched the swans ignore me, watched a child\npoint and look away. My laces curl like dead\nfingernails. A bottle cap nestles in my arch.\nHe was running\u2014I know the angle of his stride,\nthe violence of his leaving me behind.\nSometimes I think he came back, circled twice,\ndecided I wasn't worth the mud that climbed\nhis calves. Or maybe he just kept on going,\nbarefoot, limping across the wooden bridge\nwhere tourists photograph the light. The right shoe\nnever found me. We were good together once,\na matched pair in a store window on Fifth Street,\nleather so supple it held the shape of nothing\nbut possibility. Now I'm a question\nnobody asks. Water laps my sole.\nThe pigeons know my scent. I'm becoming\npart of the canal's geometry\u2014one more\nforgotten thing learning how to sink.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000488",
+      "topic": "a greenhouse in late autumn",
+      "form": "meditative poem with a turn near the end",
+      "title": "November Glass",
+      "poem": "The tomato vine has turned to string,\nits final fruit hard as a knuckle,\ngreen and going nowhere. Outside,\nthe maples bleed their last coins.\n\nInside, the air tastes of earth and decay\u2014\nthat sweet rot of stems browning in their pots,\nthe plastic trays holding nothing but dried moss.\nA spider web catches dust between the shelves.\n\nI come here to remember summer's riot,\nthe heat that built a small fever in the glass,\nbut the glass is cold now, sweating at dawn,\nand I am learning a different grammar:\n\nhow a plant surrenders its leaves one by one,\nhow the light finds less to do,\nhow I stand here watching what I cannot save\nand call it peace.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000118",
+      "topic": "rain on a hospital window",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "What I'm Telling the Glass",
+      "poem": "Dear\u2014the rain arrives in sheets,\neach drop a small fist against this pane.\nI watch them gather, slip downward\nlike they know something about gravity\nI'm still learning. The radiator\nclicks its metallic complaint. Outside,\nthe parking lot shines\u2014oil-dark,\nreflecting nothing but itself.\n\nI thought I'd tell you how the light\nfractures through wet glass, how\nthe maple tree across the way\nbecomes a watercolor of itself,\nhow even suffering gets soft-focus\nthrough enough precipitation.\n\nBut that would be a lie.\nThe truth is smaller: your chair\nhas been empty four hours.\nThe rain doesn't care. It patterns\nthe window like Morse code\nnobody taught me to read,\n\nand I am still here, listening\nto what it refuses to say.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

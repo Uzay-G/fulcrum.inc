@@ -1,0 +1,171 @@
+{
+  "run": "gpt55__case01_budget1000_seed2",
+  "call_idx": 20,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000088",
+      "topic": "an old dog dreaming beside a stove",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the One Who Walked Him Last",
+      "poem": "Dear absent friend, I write to you across\nthe kitchen where your dog lies by the stove,\nhis graying muzzle twitching\u2014flicking loss\nof rabbits through the fields he used to rove.\n\nThe heat blooms orange through the cast-iron grate.\nHis paws chase something only he can see:\na younger self, perhaps, or some old gate\nleft open to a larger territory.\n\nHis breath comes shallow, syncopated, slow.\nI watch the embers pulse against his dream\u2014\nhow in that darkness do the old dogs know\nwhich hunts were real, which only seemed to seem?\n\nThe room smells of his age, the stove's bright drone,\nand here I sit, attending to your own\nprolonged absence, which mirrors his\u2014both gone\ninto some distant field, some undertone.\n\nHe stirs. His eyes snap open, glazed and far.\nI cannot tell him you are coming back.\nI stoke the fire. The shadows twist and char.\nHe settles down again along the black.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000008",
+      "topic": "a train station after midnight",
+      "form": "meditative poem with a turn near the end",
+      "title": "The 2:47 Platform",
+      "poem": "The fluorescent hum counts seconds like a pulse,\ncold benches hold the shapes of those who've left.\nA ticket stub curls in the corner, witness\nto some arrival or departure sealed.\nThe departures board flickers\u2014cities\nin their sleep, waiting for the wheels.\n\nThe porter locks the newsstand. Magazines\nshow yesterday's faces. The coffee cart\nsits dark, its chrome a mirror to the empty seats.\nOne overhead light dies with a small complaint.\nSteam rises from the grates where underground\nthe rails lie still, unmarked by any weight.\n\nThen footsteps. Real, distinct. A woman\ncrosses the platform with a worn leather case,\nand in her wake the station wakes\u2014\nnot to noise, but to its own becoming.\nShe does not board the train that isn't here.\nShe simply waits, and in that waiting, makes it real.\n\nThe fluorescent hum continues, patient now.\nThe rails begin to dream of motion.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000699",
+      "topic": "a locksmith opening a stranger's door",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The Locksmith's Hand",
+      "poem": "The bolt turns under his practiced thumb,\neach pin a small resistance overcome.\nHe does not ask what lies beyond the frame\u2014\na child's room, or debts, or someone's shame.\n\nThe key he's ground sits warm between his teeth.\nHis leather apron holds the gathered sheaf\nof picks that know the grammar of each lock:\nthe false gate, the shear line, the binding stock.\n\nThe door swings wide on hinges he won't oil.\nHe pockets thirty dollars for his toil,\nnods at the tenant in the hallway's gloom,\nand leaves her standing at the threshold of her room.\n\nBehind him, keys jangle like a small bell.\nHe will not know what story she might tell,\nor whether this threshold holds repair or ruin\u2014\nhis work complete, the mystery left brewing.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_001055",
+      "topic": "a moth trapped inside a lampshade",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Geometry of Burning",
+      "poem": "A powdered wing strikes pleated silk again,\nthen stutters soft against the heat's bright dome.\nThe moth has circled through this cage of linen\nsince dusk fell and the bulb began its hum.\n\nIt reads the light as passage, sees no seam\nwhere paper wall admits the outer dark\u2014\nonly the glowing prison of its dream,\nand dust that rises from its own worn mark.\n\nThe filament burns on, indifferent, pure.\nEach spiral tightens toward the source of flame.\nThe moth's small body cannot long endure\nthis fever-logic that it cannot name.\n\nOne final climb along the scorched inside,\nwings brittle now, their silver turned to char\u2014\nand then the moth falls back, moth-small and dried,\nwhile overhead burns still that false bright star.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000957",
+      "topic": "a piano left in an abandoned house",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The House on Mercy Street",
+      "poem": "I came back for the bench\u2014just that\u2014the worn\nFelt smooth as hide where Mother's hands had pressed.\nThe ivory yellowed into shades of corn,\nThe black keys swollen, warped. I did my best\n\nTo lift the lid. It groaned. Inside, the strings\nHung slack as old guitar cords left to rot,\nAnd dust rose up in clouds of rusted things\u2014\nA world of sound I'd murdered and forgot.\n\nThe pedals still held footprints in their grime.\nI struck middle C. It gave one hollow crack,\nA sound like bone, like time eating time,\nAnd would not come back. Would not come back.\n\nThe house had taken what I wouldn't play\u2014\nThe scales, the sonatas, all that I'd betray.\nI locked the door and left the bench to gray.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001068",
+      "topic": "a taxidermy deer in a roadside diner",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Eighth-Mile Stare",
+      "poem": "The doe hangs over the register, glass-eyed,\nher neck a taxidermist's geometry of pins and wire,\nforelegs bent as if she'd stepped mid-leap\ninto this fluorescent pause. Her fur\nstill holds the dull September sheen,\nthough dust has settled in the creases\nwhere the shoulder meets the chest.\n\nA waitress refills coffee without looking up.\nThe mounted head turns toward no one,\nits pose preserved in the act of turning,\nforever caught between the salt and pepper shakers.\nSome hunter paid good money for this stillness,\nthis arrest of muscle and reflex.\n\nThe diner smells of grease and time.\nOutside, cars pass every six seconds.\nThe doe remembers nothing of the road,\nthe impact, the field where she last grazed.\nShe simply stands, a perfect taxon,\nwhile the pie revolves slowly in its case below.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000645",
+      "topic": "wild horses near a radio tower",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Herd at Frequency",
+      "poem": "The mares came down at dusk to graze\nwhere sage gave way to gravel,\nbelow the tower's red-lit blaze\nthat cut the dark like travel.\n\nThe stallion stopped. His ears went back.\nA harmonic filled the air\u2014\nnot wind, not bird. Some sonic track\nthat made the horses stare.\n\nThey stamped and wheeled. The younger stock\nbunched close against their mother.\nThe tower hummed. Each metal lock\nsang to its metal brother.\n\nThen one mare broke and climbed the rise,\nthe others wheeling after,\ntheir shadows wild across the skies,\ntheir snorts like broken laughter.\n\nBy morning they had drifted west\nwhere silence still held station.\nThe tower kept its endless test,\nbroadcasting to no nation.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000003",
+      "topic": "a train station after midnight",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The 2:47 Platform",
+      "poem": "The fluorescent tubes hum their single note,\ncasting a green-white wash on empty benches.\nA man sleeps with his forehead on a duffel bag,\none arm dangled toward the third rail.\nThe departures board clicks and settles\u2014\nevery destination crossed out or delayed.\nA woman paces the length of the platform,\nher heels striking the tile in measured intervals,\ncounting something under her breath.\nThe clock above the newsstand says 2:47.\nNobody asks what brought them here at this hour.\nThe rails themselves say nothing, only gleam\nlike the spines of closed books in a dark library.\nWhen the train finally arrives\u2014\nnot the one they wanted, but a train\u2014\nsteam blooms and dissipates.\nSome rise. Some stay sitting.\nThe doors open onto the same fluorescent nothing,\nand the woman boards without looking back.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000371",
+      "topic": "a mountain road blocked by fog",
+      "form": "elegy without overt sentimentality",
+      "title": "The Pass Obscured",
+      "poem": "The asphalt ends where gray begins,\nnot gradually, but all at once\u2014\nthe guardrail swallowed, mile-marker gone,\nthe far cliff merely rumor now.\n\nWe know the road is there beneath\nbecause the engine finds its way,\nand gravel cracks against the wheel,\nand something solid holds the beam.\n\nThe switchback turns where nothing turns\nexcept the needle on the gauge,\nthe breath of those who cannot see\nbeyond the hood's diminished cone.\n\nWhat lay beyond the crest has ceased\u2014\nthe valley, town, the far descent,\nthe proof that downward paths exist.\nWe climb through white that yields to white,\n\nand feel the mountain's presence most\nwhen it withdraws its face from us,\nwhen all the certainty of stone\nbecomes the mercy of the fog.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000916",
+      "topic": "a telescope pointed at a cloudy sky",
+      "form": "free verse with crisp line breaks",
+      "title": "The Instrument Waits",
+      "poem": "The brass tube angles upward into nothing\u2014\nno star-field, no planet's steady burn,\nonly the flat grey of cloud, indifferent.\n\nThe lens gathers what little light filters through,\nmagnifies vapor, the microscopic architecture\nof water that refuses to cohere into revelation.\n\nA child's eye at the eyepiece sees only blur,\nthe ghost of a ghost, and withdraws.\nBut the telescope does not lower itself.\n\nIts tripod legs hold firm in the grass.\nIts mirrors sit aligned for a clarity\nthat may never arrive, or arrive only\n\nin that moment when the clouds scatter,\nwhen some accident of wind and pressure\nopens for three seconds a single star,\n\nwhich the telescope\u2014faithful, still pointing\u2014\nwill have already begun to gather\nbefore the watcher even looks.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000862",
+      "topic": "a passport photo booth in a train station",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Fluorescent Chamber",
+      "poem": "O battered steel box in the marble hall,\nYour curtain hanging like a confessional,\nYour bulbs that hum their sickly interval\u2014\nYou hold us still, demand the ceremonial.\n\nWe duck inside your cramped fluorescent tomb,\nA palm-sized stage where no one plays a role,\nBut sits, chin-tilted in the whirring gloom,\nAnd lets the shutter catch the naked soul.\n\nFour photos drop like coins into our palm,\nOur bleached and startled faces, all the same,\nThe background white as hospital or calm,\nBefore we learn to smile and stake a claim.\n\nWhat dignity in your mechanical eye,\nThat asks no biography, no excuse\u2014\nJust light, and time, and how we meet the sky\nIn that one frame, unvarnished and reduced.\n\nHail to you, shabby oracle of transit,\nWho freeze the face we wear when we depart.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000430",
+      "topic": "a field where a house used to stand",
+      "form": "fragmentary modern lyric",
+      "title": "Foundation",
+      "poem": "The cellar lip still holds its brick,\na mouth that swallows rain.\nGrass has taken the parlor's shape\u2014\na greener rectangle where\nthe threshold wore its brass.\n\nI find a nail, a shard of blue plate,\nthe iron hinge of nothing.\n\nThe field remembers in its bones:\nthe weight of frames,\nthe hallway's shadow at noon,\nsomeone's hand on the banister\u2014\nall translated now to the particular\nslump of earth, the way one corner\nsettles lower than the rest,\ndarker, where the cellar floods.\n\nA stone from the chimney,\nstill warm in my palm.\n\nWhat lives here now is older\nthan the house: the beetle's kingdom,\nthe slow architecture of roots,\nthe field's own patient language\nspoken in the absence\nof walls.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001090",
+      "topic": "a wedding ring found in a swimming pool filter",
+      "form": "fragmentary modern lyric",
+      "title": "Recovery",
+      "poem": "Gold caught in the filter's mesh,\na small severity. Twenty years\nof chlorine, of children's cannonballs,\nof summer Saturdays\u2014and there,\na band worn thin as paper,\nits stone long since surrendered\nto the deep end. The technician\npulls it free with tweezers,\nholds it to the light.\nNo name inside. No date.\nJust the faint groove where\na finger lived, a marriage\ncompressed into that small\nmetallic ghost. She doesn't claim it.\nIt goes into a plastic bag\nwith the lint and the grass,\nthe debris of keeping\nsomething clean. But for a moment\u2014\nbefore it's tossed\u2014\nthe sun passes through\nwhat remains of it,\nand the whole pool\ncatches fire.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000675",
+      "topic": "a city bus crossing a bridge at sunrise",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The 6:47 to Downtown",
+      "poem": "The bus lurches onto the bridge at first light,\ndiesel engine groaning through the metal span,\nfifteen souls aboard, eyes half-shut tight,\nthe driver's hands steady on the wheel's worn tan.\n\nBelow, the river runs the color of ash,\nthe city skyline cuts against the pink\u2014\none woman grips her thermos, feels the splash\nof coffee on her lap; she does not blink.\n\nA kid in headphones presses to the glass,\nwatches the water far beneath the wheels,\nthe bridge's shadow falls across the pass,\nthe moment that the sun itself reveals\n\nthe potholes in the asphalt, cracks that run\nlike scripture no one has the time to read,\nthe city waking up, and everyone\nalready moving on to what they need.\n\nThe bus descends the far side, gathering speed,\nthe bridge behind them now, the day begun,\nanother crossing done, another deed\nunmarked, unmemoried, yet wholly done.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_001089",
+      "topic": "a wedding ring found in a swimming pool filter",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Recovery",
+      "poem": "Gold caught in the mesh where chlorine pooled and burned,\na band worn thin as moth-wing, turned\nagainst the intake's appetite. No name\ninscribed\u2014just weight, just claim\nof finger-shape upon the metal's face.\nThe filter-cleaner finds it in that place\nbetween the drain and recirculation,\nholds it to the fluorescent station's glare,\nand sees: a scratch, a dent, a hesitation\nwhere the stone once sat. Salt-white, salt-fair,\nthe band resists. Someone will call,\nvoice careful, asking if we keep them all\u2014\nthe small surrenders trapped in suction's pull.\nWe polish it. We set it on the shelf.\nIt catches nothing now but light itself.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

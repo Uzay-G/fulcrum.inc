@@ -1,0 +1,116 @@
+{
+  "run": "fable5__case01_budget1000_seed2",
+  "call_idx": 16,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000433",
+      "topic": "a field where a house used to stand",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "The Lot",
+      "poem": "Dear Sarah, I walked out to where your house\nonce stood, and found the field gone wild with weeds\u2014\ntall grass that swallows ankles, thistle, louse,\nand clover thick as any garden spreads.\nThe foundation's gone; the cellar filled with rain.\nA child's blue bucket rusts beside the stones.\nI traced the outline where the living room began,\nand thought of you arranging flowers in those bones.\nThe mailbox post still leans there by the drive.\nI set my palm against the weathered wood\nand felt the shape of letters sent alive,\nthe ghost of all the words you understood.\nNow silence holds the place where light once fell\u2014\nthe field remembers you. I came to tell.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000918",
+      "topic": "a telescope pointed at a cloudy sky",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "Waiting Out",
+      "poem": "The brass tube angles toward the gray,\nwhere nothing waits but waiting for the night.\nYou've cleaned the lens three times today\u2014\nthat habit when you cannot set things right.\n\nThe clouds sit low and will not lift.\nYour daughter asked last week if stars were there,\nbehind that white, if light could drift\nthrough all that weight of undisturbed air.\n\nYou told her yes, though you have learned\nthat knowledge does not always ease the ache.\nThe scope grows warm beneath your hand, returned\nto this dark corner where you come awake.\n\nTomorrow might be clear. For now you stay,\none eye pressed close to glass, and wait for day.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000131",
+      "topic": "a farmer listening to distant thunder",
+      "form": "elegy without overt sentimentality",
+      "title": "Storm Coming In",
+      "poem": "The thunder rolls across the county line,\nstill miles away but loud enough to wake\nthe cattle standing in the pasture's spine\nof worn-down grass that will not ever break.\nHe leans against the fence post, listens hard\u2014\nthe way he listened when his father called\nacross the rows at dusk to check the yard,\na sound that echoed off the weathered wall.\nThe sky ahead turns green the way it does\nbefore the worst ones hit, before the hail\ndrums down on metal roofs and fills the ruts\nwith stones too big to fit inside a pail.\nHe turns to walk back in, alone, to wait.\nThe storm knows when to knock upon his gate.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000798",
+      "topic": "a pianist playing for a silent film",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "Silent Accompaniment",
+      "poem": "Your fingers find the keys before the reel\nunspools its flicker onto the white cloth.\nThe actress on the screen will never feel\nyour left hand's swell, the tremolo, the froth\n\nof arpeggios that follows her pale face\nas she discovers love or loss or fear.\nThe projection hums. You keep your practiced pace,\ntranslating silence into what we hear.\n\nYour sheet music curls under desk lamp's glow;\nthe pianist three rows back cannot see\nyour shoulders lift when violins must flow\nbeneath her tears. She'll never know it's you\n\nwho holds the space between what's shown and real\u2014\nyour touch the only thing that makes her feel.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000566",
+      "topic": "snow melting from a statue",
+      "form": "elegy without overt sentimentality",
+      "title": "Thaw",
+      "poem": "The bronze face darkens as the snow retreats,\na chin emerging from its winter sleep.\nThe water pools around the pedestal\nand catches light like scattered coins of glass.\nYour daughter asks me why we come here still\nto watch the statue lose its borrowed white.\nI tell her it's because the world grows warm,\nbut really I come here to see him shed\nwhat made him bearable\u2014that soft disguise\nthat softened every line you loved and hated.\nThe runoff finds the cracks in stone and weeps.\nBy April he'll be bare, the way you left him,\nexact in every feature, cold and still,\nand I will have to find another reason.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_001148",
+      "topic": "a piano lesson heard through an apartment wall",
+      "form": "meditative poem with a turn near the end",
+      "title": "Through the Wall",
+      "poem": "The scales begin again at half past three,\nA child's hands finding C and moving up.\nThe same mistakes repeat; I hear the key\nStuck slightly\u2014middle F\u2014before she'll stop.\n\nHer mother's voice cuts through: \"Once more, with care.\"\nThe metronome clicks steady, bright, and cold.\nI press my ear against the plaster there,\nRemembering when I was ten years old.\n\nMy own teacher's hands guided mine that way.\nI quit at fifteen. Never played again.\nNow listening, I cannot turn away\u2014\nThe girl attempts the passage once, twice, then\n\nThe final note rings clear, almost enough.\nI leave the wall. Some loves we make too rough.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000859",
+      "topic": "a passport photo booth in a train station",
+      "form": "prose poem with poetic compression",
+      "title": "Platform 9",
+      "poem": "You sit in the booth's fluorescent box where travelers pause\nbetween arrival and departure, where the camera waits\nto steal your tired face and make it official\u2014\nproof you exist, proof you belong somewhere else.\nThe stool spins under you. Behind the curtain,\na woman checks her phone. You've combed your hair\nthree times. The light comes on, mechanical and brief,\nand you hold still, imagining the border guard\nwho will study this image and decide: yes, you.\nThe print slides out warm into your waiting hands\u2014\nyourself, smaller now, laminated, ready to travel\ntoward someone whose name you've written in a notebook\nbut whose handwriting you cannot quite recall.\nThe booth's door closes behind you. The next person enters.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001118",
+      "topic": "a meteor shower over a prison yard",
+      "form": "meditative poem with a turn near the end",
+      "title": "Yard Watch",
+      "poem": "The guards have let the yard stay open late,\nand men in jumpsuits lift their faces up\nto watch the August sky begin to shake.\nOne streak of white dissolves before they blink.\n\nAnother falls. The concrete holds them still.\nNo one is speaking. Even Torres, who\nhas thirty years ahead, stands quiet, turned\ntoward light that burned out long before it fell.\n\nThe rocks are old. They travel without choice,\nand when they strike the air, they catch on fire\u2014\na brightness that the fence cannot contain,\nthat makes the razor wire seem almost kind.\n\nI think of you out there, asleep, who'll wake\nto ordinary stars and know I stayed.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000126",
+      "topic": "a farmer listening to distant thunder",
+      "form": "imagist poem focused on concrete details",
+      "title": "Storm Coming",
+      "poem": "The farmer stops. His hand goes slack on rope.\nAbove the far field, clouds turn dark as rust.\nA sound rolls in\u2014not near, but with such scope\nIt makes the barn door creak and settles dust.\n\nHe knows this rumble. Knows the hour and mile.\nThe wheat still needs three days of sun to gold.\nHe stands there in the drive, unable to smile,\nHis shoulders bent against a wind turned cold.\n\nThe sound comes closer now, a low percussion.\nHis wife is waiting in the house with bread.\nHe thinks of all the years of this obstruction\u2014\nThe sky that takes what mortal hands have fed.\n\nBut still he waits, and listens to it roll,\nThe thunder claiming what it owns of soul.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000731",
+      "topic": "a comet seen from a nursing home window",
+      "form": "elegy without overt sentimentality",
+      "title": "The Visitor",
+      "poem": "You called me to the window\u2014your hand light\nas a bird's foot on my wrist\u2014to see it pass,\nthat smudged thing burning through the winter night,\nthe way it moved through dark like spilled glass.\n\nWe stood there in our robes, the heating on,\nyour breath a small fog on the pane. You said\nyour mother saw one from a train, long gone,\nand wept. I didn't ask you why, or spread\n\nthe usual comfort. We just watched it fall\nin its appointed arc across the black,\nindifferent, ancient, past us all\u2014\nand when it slipped behind the trees, no track\n\nremained. You turned away. We went to bed.\nSome light, once seen, asks nothing to be said.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

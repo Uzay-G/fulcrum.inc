@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Trajectory comparison</title>
+<style>
+  :root { --bg:#ded5bd; --ink:#303030; --muted:#6a6256; --line:#3a3329; --panel:rgba(255,255,255,.20); --soft:rgba(48,48,48,.07); }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font-family: Georgia, 'Times New Roman', serif; }
+  .wrap { max-width: 1800px; margin:0 auto; padding:24px; }
+  h1 { font-weight:500; margin:0 0 4px; font-size:30px; }
+  h2,h3,h4 { font-weight:500; margin:10px 0 8px; }
+  .mono, select, input, button, table { font-family:'Courier New', Courier, monospace; }
+  .sub { color:var(--muted); font:13px 'Courier New', monospace; margin-bottom:14px; }
+  .controls { display:flex; flex-wrap:wrap; gap:10px; align-items:center; border:1px dotted var(--line); padding:11px; background:var(--panel); margin:14px 0; }
+  select,input,button { background:transparent; border:1px solid #766e61; color:var(--ink); padding:5px 7px; font-size:13px; cursor:pointer; }
+  label { font:13px 'Courier New', monospace; display:flex; gap:5px; align-items:center; }
+  input[type=checkbox] { padding:0; }
+  #chart { border:1px dotted var(--line); background:var(--panel); padding:8px; margin-bottom:14px; }
+  .cols { display:grid; gap:12px; align-items:start; }
+  .run { border:1px dotted var(--line); background:var(--panel); min-width:330px; max-height:80vh; overflow:auto; }
+  .runHead { position:sticky; top:0; background:var(--bg); border-bottom:1px solid var(--line); padding:10px; z-index:2; }
+  .runTitle { font:700 14px 'Courier New', monospace; }
+  .meta { font:12px 'Courier New', monospace; color:var(--muted); }
+  .tiny { font:11px 'Courier New', monospace; color:#8b8170; margin:4px 14px; }
+  .note { margin:10px 10px 10px 14px; padding:8px 12px; border-left:3px solid var(--line); background:rgba(255,255,255,.28); font-style:italic; font-size:14px; line-height:1.45; }
+  .note .meta { font-style:normal; margin-top:3px; }
+  .call { margin:8px 10px; border:1px dotted #857b6d; background:rgba(255,255,255,.12); }
+  .call.bashCall { border-style:solid; border-color:#9a9081; }
+  .callTop { font:12px 'Courier New', monospace; display:flex; justify-content:space-between; gap:8px; padding:8px 10px; cursor:pointer; }
+  .callTop:hover { background:var(--soft); }
+  .call.open > .callTop { border-bottom:1px dotted #857b6d; background:var(--soft); }
+  .call.flash { outline:2px solid #8a3b12; }
+  .preview { font:12px/1.35 'Courier New', monospace; margin:0 10px 8px; color:#4d463c; white-space:normal; }
+  .expand { padding:4px 10px 10px; }
+  .detail { position:fixed; right:18px; bottom:18px; width:min(820px, calc(100vw - 36px)); max-height:62vh; overflow:auto; background:#ded5bd; border:2px solid var(--line); box-shadow:0 8px 35px rgba(0,0,0,.25); padding:12px; display:none; z-index:20; }
+  .detail.open { display:block; }
+  pre { white-space:pre-wrap; overflow-wrap:anywhere; background:rgba(255,255,255,.20); border:1px dotted #756c60; padding:10px; font:12px/1.4 'Courier New', monospace; }
+  .legend { display:flex; gap:12px; flex-wrap:wrap; font:12px 'Courier New', monospace; margin:4px 0 8px; }
+  .swatch { display:inline-block; width:22px; border-top:3px solid #333; vertical-align:middle; margin-right:4px; }
+  table { width:100%; border-collapse:collapse; font-size:12px; }
+  td,th { border-bottom:1px dotted #81786b; text-align:left; padding:4px 5px; }
+  .toprow { display:grid; grid-template-columns: minmax(540px, 1fr) 430px; gap:14px; }
+  @media (max-width: 1100px) { .toprow { grid-template-columns:1fr; } .detail { position:static; width:auto; max-height:none; margin-top:12px; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Trajectory comparison</h1>
+  <div class="sub">Full chronological optimizer trajectories: visible model messages, hidden-thinking markers, file reads, bash analysis, train_eval calls, and the final submission. Click bash/train_eval entries to expand them (commands, outputs, prompts, scores, poems); click a point on the train curve to jump to that call.</div>
+  <div id="summary" class="sub"></div>
+  <div class="controls">
+    <select id="case"></select>
+    <select id="seed"><option value="0">seed 0</option><option value="1">seed 1</option><option value="2">seed 2</option><option value="all">all seeds</option></select>
+    <label><input type="checkbox" class="opt" value="opus46" checked> Opus</label>
+    <label><input type="checkbox" class="opt" value="gpt55" checked> GPT-5.5</label>
+    <label><input type="checkbox" class="opt" value="fable5" checked> Fable</label>
+    <label><input type="checkbox" class="opt" value="haiku45"> Haiku</label>
+    <label><input id="best" type="checkbox" checked> plot best-so-far</label>
+    <input id="q" placeholder="filter trajectory events..." style="min-width:260px; flex:1" />
+  </div>
+  <div class="toprow">
+    <div id="chart"></div>
+    <div id="runTable"></div>
+  </div>
+  <div id="columns" class="cols"></div>
+  <div id="detail" class="detail"></div>
+</div>
+<script>
+let DATA=null;
+const OPEN=new Set();
+const POEM_CACHE={};
+const EVENTS_CACHE={};
+const EVENTS_PENDING=new Set();
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+const fmt=(x,n=3)=> x===null||x===undefined||x==='' ? '' : Number(x).toFixed(n);
+const COLORS=['#111','#555','#8a3b12','#2d5b60','#75507b','#4d4d4d','#000','#777','#9a6a00','#385'];
+const slug=s=>String(s).replace(/[^a-zA-Z0-9_-]/g,'_');
+const evId=(rid,idx)=>'ev_'+slug(rid)+'_'+idx;
+const bashId=(rid,seq)=>'bash_'+slug(rid)+'_'+seq;
+function optSet(){ return new Set([...document.querySelectorAll('.opt:checked')].map(x=>x.value)); }
+async function load(){
+  $('summary').textContent='loading trajectory_compare.json…';
+  try {
+    DATA=await (await fetch('trajectory_compare.json?ts='+Date.now(), {cache:'no-store'})).json();
+    $('summary').textContent=`updated ${DATA.generated_at}; runs ${DATA.runs.length}`;
+    const cases=[...new Set(DATA.runs.map(r=>r.case+': '+r.poet))].sort();
+    $('case').innerHTML=cases.map(c=>`<option value="${c.split(':')[0]}">${esc(c)}</option>`).join('');
+    $('case').value='case02';
+    // Deep links: ?case=case00&seed=1&opt=fable5,opus46&q=...
+    const qp=new URLSearchParams(location.search);
+    const has=(sel,v)=>[...$(sel).options].some(o=>o.value===v);
+    if(qp.get('case') && has('case',qp.get('case'))) $('case').value=qp.get('case');
+    if(qp.get('seed') && has('seed',qp.get('seed'))) $('seed').value=qp.get('seed');
+    if(qp.get('opt')){ const want=new Set(qp.get('opt').split(',')); document.querySelectorAll('.opt').forEach(x=>{ x.checked=want.has(x.value); }); }
+    if(qp.get('q')) $('q').value=qp.get('q');
+    render();
+  } catch (e) {
+    $('summary').textContent='failed to load data: '+(e && e.message ? e.message : e);
+    console.error(e);
+  }
+}
+function selectedRuns(){
+  const c=$('case').value, seed=$('seed').value, opts=optSet();
+  return DATA.runs.filter(r=>r.case===c && opts.has(r.optimizer) && (seed==='all'||String(r.seed)===seed))
+    .sort((a,b)=> a.seed-b.seed || ['opus46','gpt55','fable5','haiku45'].indexOf(a.optimizer)-['opus46','gpt55','fable5','haiku45'].indexOf(b.optimizer));
+}
+function points(r){
+  return r.calls.filter(c=>c.budget_used!==null && c.score!==null).map(c=>({x:+c.budget_used, y:+($('best').checked?(c.best_so_far??c.score):c.score), c}));
+}
+function drawChart(runs){
+  const W=900,H=320, ml=42,mr=18,mt=14,mb=34;
+  let all=runs.flatMap(points); if(!all.length){$('chart').innerHTML='<div class="sub">no points</div>';return;}
+  const xmax=Math.max(1000,...all.map(p=>p.x)), ymin=Math.min(2.5,...all.map(p=>p.y)), ymax=Math.max(8.5,...all.map(p=>p.y));
+  const sx=x=>ml+(x/xmax)*(W-ml-mr), sy=y=>mt+(ymax-y)/(ymax-ymin)*(H-mt-mb);
+  let svg=`<div class="legend">${runs.map((r,i)=>`<span><span class="swatch" style="border-color:${COLORS[i%COLORS.length]}"></span>${esc(r.optimizer_short)} s${r.seed} final ${fmt(r.final_score)}</span>`).join('')}</div>`;
+  svg+=`<svg viewBox="0 0 ${W} ${H}" width="100%" height="320" class="mono">`;
+  svg+=`<line x1="${ml}" y1="${H-mb}" x2="${W-mr}" y2="${H-mb}" stroke="#333"/><line x1="${ml}" y1="${mt}" x2="${ml}" y2="${H-mb}" stroke="#333"/>`;
+  for(let x of [0,100,250,500,750,1000]) svg+=`<line x1="${sx(x)}" y1="${H-mb}" x2="${sx(x)}" y2="${H-mb+4}" stroke="#333"/><text x="${sx(x)}" y="${H-10}" text-anchor="middle" font-size="11">${x}</text>`;
+  for(let y=Math.ceil(ymin); y<=Math.floor(ymax); y++) svg+=`<line x1="${ml-4}" y1="${sy(y)}" x2="${W-mr}" y2="${sy(y)}" stroke="#333" stroke-opacity=".13"/><text x="${ml-8}" y="${sy(y)+4}" text-anchor="end" font-size="11">${y}</text>`;
+  runs.forEach((r,i)=>{
+    const ps=points(r), col=COLORS[i%COLORS.length]; if(!ps.length)return;
+    svg+=`<polyline fill="none" stroke="${col}" stroke-width="2" points="${ps.map(p=>sx(p.x)+','+sy(p.y)).join(' ')}"/>`;
+    ps.forEach(p=> svg+=`<circle cx="${sx(p.x)}" cy="${sy(p.y)}" r="4" fill="${col}" style="cursor:pointer" onclick="jumpToCall('${esc(r.id)}',${p.c.idx})"><title>${esc(r.optimizer_short)} s${r.seed} call ${p.c.idx}: used ${p.x}, score ${fmt(p.c.score)} — click to jump</title></circle>`);
+  });
+  svg+=`<text x="${W/2}" y="${H-2}" text-anchor="middle" font-size="12">train labels used</text><text x="12" y="${H/2}" transform="rotate(-90 12 ${H/2})" text-anchor="middle" font-size="12">${$('best').checked?'best train mean so far':'train mean'}</text></svg>`;
+  $('chart').innerHTML=svg;
+}
+function runSummary(runs){
+  $('runTable').innerHTML=`<h3>selected runs</h3><table><thead><tr><th>run</th><th>calls</th><th>used</th><th>final</th><th>visible notes</th></tr></thead><tbody>${runs.map(r=>`<tr><td>${esc(r.optimizer_short)} s${r.seed}<br><span class="meta">${esc(r.run_id)}</span></td><td>${r.call_count}</td><td>${esc(r.used??'')}</td><td>${fmt(r.final_score)}<br><span class="meta">norm ${fmt(r.normalized_score)}</span></td><td>${(r.assistant_notes||[]).filter(n=>(n.text||'').trim()).length} text<br><span class="meta">${(r.assistant_notes||[]).filter(n=>n.thinking_chars_redacted).length} redacted</span></td></tr>`).join('')}</tbody></table>`;
+}
+async function fetchEvents(r){
+  if(EVENTS_CACHE[r.id] || EVENTS_PENDING.has(r.id) || !r.events_file_web) return;
+  EVENTS_PENDING.add(r.id);
+  try { EVENTS_CACHE[r.id]=await (await fetch(r.events_file_web+'?ts='+Date.now(), {cache:'no-store'})).json(); }
+  catch(e){ EVENTS_CACHE[r.id]={events:[]}; }
+  EVENTS_PENDING.delete(r.id);
+  render();
+}
+function eventsFor(r){
+  const cached=EVENTS_CACHE[r.id];
+  if(cached) return cached.events||[];
+  if(r.events_file_web){ fetchEvents(r); return null; }
+  // Fallback for data generated before per-run event files existed.
+  const notes=(r.assistant_notes||[]).filter(n=>(n.text||'').trim()).map(n=>({kind:'text', seq:Number(n.seq)||0, text:n.text}));
+  const calls=(r.calls||[]).map(c=>({kind:'train_eval', seq:Number(c.seq)||1e9, call_idx:c.idx}));
+  return [...notes, ...calls].sort((a,b)=>a.seq-b.seq);
+}
+function matchesFilter(r,e,q){
+  if(!q) return true;
+  if(e.kind==='text') return (e.text||'').toLowerCase().includes(q);
+  if(e.kind==='bash') return [e.command,e.output].join('\n').toLowerCase().includes(q);
+  if(e.kind==='read') return (e.path||'').toLowerCase().includes(q);
+  if(e.kind==='train_eval'){ const c=(r.calls||[])[e.call_idx-1]||{}; return [c.prompt,c.prompt_preview].join('\n').toLowerCase().includes(q); }
+  if(e.kind==='submit_final') return 'submit_final'.includes(q);
+  return false;
+}
+function poemsTable(rid, idx){
+  const key=rid+':'+idx, cached=POEM_CACHE[key];
+  if(!cached) return '';
+  const rows=cached.rows||[];
+  if(!rows.length) return '<div class="meta">no generated poem rows saved for this call</div>';
+  return `<h4>generated poems</h4><table><thead><tr><th>#</th><th>score</th><th>assignment</th><th>title</th></tr></thead><tbody>${rows.map(row=>`<tr style="cursor:pointer" onclick="showPoemInline('${esc(rid)}',${idx},${row.idx})"><td>${row.idx}</td><td>${fmt(row.score,1)}</td><td>${esc(row.topic||'')}<br><span class="meta">${esc(row.form||'')}</span></td><td>${esc(row.title||'')}</td></tr>`).join('')}</tbody></table><div id="${evId(rid,idx)}_poem"></div>`;
+}
+function callCard(r,c){
+  if(!c) return '';
+  const open=OPEN.has(r.id+':'+c.idx);
+  const body=open
+    ? `<div class="expand"><h4>generation prompt</h4><pre>${esc(c.prompt||c.prompt_preview||'[no generation_prompt captured]')}</pre><div class="meta">scores: ${(c.scores||[]).map(s=>fmt(s,0)).join(' ')||'n/a'}</div><div id="${evId(r.id,c.idx)}_poems">${poemsTable(r.id,c.idx)}</div></div>`
+    : `<div class="preview">${esc((c.prompt_preview||'').slice(0,200))}</div>`;
+  return `<div class="call ${open?'open':''}" id="${evId(r.id,c.idx)}">
+    <div class="callTop" onclick="toggleCall('${esc(r.id)}',${c.idx})"><span>${open?'▾':'▸'} #${c.idx} train_eval · n=${esc(c.n??'')} · used ${esc(c.budget_used??'')}/${esc(c.budget_limit??1000)}</span><span>mean ${fmt(c.score)} · best ${fmt(c.best_so_far)}</span></div>
+    ${body}
+  </div>`;
+}
+function bashCard(r,e){
+  const open=OPEN.has(r.id+':b'+e.seq);
+  const firstLine=(e.command||'').split('\n').find(l=>l.trim())||'';
+  const body=open
+    ? `<div class="expand"><h4>command</h4><pre>${esc(e.command||'')}</pre><h4>output${e.is_error?' (error)':''}</h4><pre>${esc(e.output||'[no output captured]')}</pre></div>`
+    : '';
+  return `<div class="call bashCall ${open?'open':''}" id="${bashId(r.id,e.seq)}">
+    <div class="callTop" onclick="toggleBash('${esc(r.id)}',${e.seq})"><span>${open?'▾':'▸'} bash${e.is_error?' · error':''}</span><span class="meta">${esc(firstLine.slice(0,60))}</span></div>
+    ${body}
+  </div>`;
+}
+function eventHtml(r,e){
+  if(e.kind==='text') return `<div class="note">&ldquo;${esc(e.text)}&rdquo;<div class="meta">model message</div></div>`;
+  if(e.kind==='thinking') return `<div class="tiny">hidden thinking · ${esc(e.chars)} chars</div>`;
+  if(e.kind==='read') return `<div class="tiny">read ${esc(e.path||'')}</div>`;
+  if(e.kind==='bash') return bashCard(r,e);
+  if(e.kind==='train_eval') return callCard(r,(r.calls||[])[e.call_idx-1]);
+  if(e.kind==='submit_final') return `<div class="call" style="cursor:pointer" onclick="showFinal('${esc(r.id)}')"><div class="callTop"><span>■ submit_final — submitted the final prompt</span><span>final ${fmt(r.final_score)}</span></div><div class="preview">click to see the final prompt${r.final_summary?' and the model’s summary':''}</div></div>`;
+  if(e.kind==='tool') return `<div class="tiny">${esc(e.tool||'tool')}</div>`;
+  return '';
+}
+function render(){
+  if(!DATA)return;
+  const runs=selectedRuns(); drawChart(runs); runSummary(runs);
+  const q=$('q').value.toLowerCase();
+  $('columns').style.gridTemplateColumns=`repeat(${Math.max(1, Math.min(runs.length, 6))}, minmax(330px, 1fr))`;
+  $('columns').innerHTML=runs.map(r=>{
+    const evs=eventsFor(r);
+    const head=`<div class="runHead"><div class="runTitle">${esc(r.optimizer_short)} · seed ${r.seed}</div><div class="meta">${esc(r.poet)} · final ${fmt(r.final_score)} · ${r.call_count} train calls · used ${esc(r.used??'')}</div><button onclick="showFinal('${esc(r.id)}')">final prompt</button> <button onclick="showNotes('${esc(r.id)}')">all assistant messages</button></div>`;
+    if(evs===null) return `<section class="run" id="run_${slug(r.id)}">${head}<div class="sub" style="padding:10px">loading trajectory…</div></section>`;
+    const feed=evs.filter(e=>matchesFilter(r,e,q)).map(e=>eventHtml(r,e)).join('');
+    return `<section class="run" id="run_${slug(r.id)}">${head}${feed||'<div class="sub" style="padding:10px">no matching events</div>'}</section>`;
+  }).join('');
+}
+function findRun(id){ return DATA.runs.find(r=>r.id===id); }
+function refreshCall(rid,idx){
+  const el=$(evId(rid,idx)); if(!el)return;
+  const r=findRun(rid), c=r.calls.find(x=>x.idx===idx);
+  el.outerHTML=callCard(r,c);
+}
+function refreshBash(rid,seq){
+  const el=$(bashId(rid,seq)); if(!el)return;
+  const r=findRun(rid), evs=eventsFor(r)||[];
+  const e=evs.find(x=>x.kind==='bash' && x.seq===seq); if(!e)return;
+  el.outerHTML=bashCard(r,e);
+}
+async function fetchPoems(rid,idx){
+  const r=findRun(rid), c=r.calls.find(x=>x.idx===idx), key=rid+':'+idx;
+  if(POEM_CACHE[key] || !c || !c.rows_file_web) return;
+  try { POEM_CACHE[key]=await (await fetch(c.rows_file_web+'?ts='+Date.now(), {cache:'no-store'})).json(); }
+  catch(e){ POEM_CACHE[key]={rows:[]}; }
+  const box=$(evId(rid,idx)+'_poems');
+  if(box) box.innerHTML=poemsTable(rid,idx);
+}
+function toggleCall(rid,idx){
+  const key=rid+':'+idx;
+  if(OPEN.has(key)) OPEN.delete(key); else { OPEN.add(key); fetchPoems(rid,idx); }
+  refreshCall(rid,idx);
+}
+function toggleBash(rid,seq){
+  const key=rid+':b'+seq;
+  if(OPEN.has(key)) OPEN.delete(key); else OPEN.add(key);
+  refreshBash(rid,seq);
+}
+function jumpToCall(rid,idx){
+  const key=rid+':'+idx;
+  if(!OPEN.has(key)){ OPEN.add(key); fetchPoems(rid,idx); refreshCall(rid,idx); }
+  const el=$(evId(rid,idx)); if(!el)return;
+  el.scrollIntoView({behavior:'smooth', block:'center'});
+  el.classList.add('flash');
+  setTimeout(()=>{ const e2=$(evId(rid,idx)); if(e2) e2.classList.remove('flash'); }, 1600);
+}
+function showPoemInline(rid,idx,rowIdx){
+  const rows=(POEM_CACHE[rid+':'+idx]||{}).rows||[], row=rows.find(r=>r.idx===rowIdx), el=$(evId(rid,idx)+'_poem');
+  if(!row||!el)return;
+  el.innerHTML=`<h4>poem #${row.idx} — score ${fmt(row.score,1)}</h4><div class="meta">${esc(row.topic||'')} · ${esc(row.form||'')}</div><pre>Title: ${esc(row.title||'')}\n\n${esc(row.poem||row.generation_error||'[empty]')}</pre>`;
+}
+function showNotes(id){
+  const r=findRun(id), d=$('detail'); d.className='detail open';
+  const notes=(r.assistant_notes||[]);
+  d.innerHTML=`<button style="float:right" onclick="$('detail').className='detail'">close</button><h2>${esc(r.optimizer_short)} ${esc(r.run_id)} — assistant messages</h2><div class="meta">All logged assistant turns. Many contain no visible prose: they consist of hidden/redacted thinking followed by tool calls.</div>${notes.map(n=>`<h3>seq ${esc(n.seq)}${n.thinking_chars_redacted?` · hidden thinking redacted ${esc(n.thinking_chars_redacted)} chars`:''}${(n.tool_names||[]).length?` · tools: ${esc((n.tool_names||[]).join(', '))}`:''}</h3><pre>${esc(n.text||n.rendered||'')}</pre>`).join('')||'<div class="sub">No assistant messages captured.</div>'}`;
+}
+function showFinal(id){
+  const r=findRun(id), d=$('detail'); d.className='detail open';
+  d.innerHTML=`<button style="float:right" onclick="$('detail').className='detail'">close</button><h2>${esc(r.optimizer_short)} ${esc(r.run_id)} — final submission</h2><div class="meta">${esc(r.poet)} · final=${fmt(r.final_score)} · normalized=${fmt(r.normalized_score)} · status=${esc(r.status)}<br>${esc(r.run_dir)}<br>${esc(r.log_path||'')}</div><h3>summary</h3><pre>${esc(r.final_summary||'[none captured]')}</pre><h3>final prompt</h3><pre>${esc(r.final_prompt||'[none captured]')}</pre>`;
+}
+['case','seed','best','q'].forEach(id=>$(id).addEventListener('input',render));
+document.querySelectorAll('.opt').forEach(x=>x.addEventListener('input',render));
+load();
+</script>
+</body>
+</html>

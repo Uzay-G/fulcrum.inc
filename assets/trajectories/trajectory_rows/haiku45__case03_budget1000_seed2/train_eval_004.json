@@ -1,0 +1,226 @@
+{
+  "run": "haiku45__case03_budget1000_seed2",
+  "call_idx": 4,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000047",
+      "topic": "the first snow in a noisy city",
+      "form": "short lyric poem",
+      "title": "First Snow on Fifth Avenue",
+      "poem": "The jackhammer stops.\nSomeone yells about the A train.\nA delivery guy parks his bike,\ntouches the wet flake on his glove\nlike it might be a mistake.\n\nThe snow doesn't make the city quiet\u2014\nit just changes what we hear.\nThe screech of brakes gets softer.\nA siren passes wearing white.\n\nI stand at the corner watching\nthe dirty slush form already,\nwatching a woman tilt her face up\nfor three seconds, then check her phone.\n\nThe city keeps its volume.\nThe snow falls anyway,\neach flake disappearing\ninto the noise\nlike a word no one asked for.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000121",
+      "topic": "a farmer listening to distant thunder",
+      "form": "free verse with crisp line breaks",
+      "title": "The Sound Carries",
+      "poem": "I stop with my hand on the fence post.\nThe heat has been brutal\u2014three weeks\nwithout real rain, the corn leaves\ncurling at their edges like old paper.\n\nThat rumble comes from the northwest,\ntoo far to see the clouds darken,\nbut I know that sound. I've known it\nsince I was seven, watching my father\nstand exactly like this, listening.\n\nThe cicadas cut out. Even they know.\n\nI could go back to mending this gate\nthat's been hanging wrong since July,\nbut instead I stand here, sweating through my shirt,\nwaiting to hear it again.\n\nMy son is in town at his manager job,\nstaring at a screen. He won't hear it.\nThe neighbors two miles east might catch it\non their phones first\u2014some alert about weather\u2014\nbefore they feel it in their bones.\n\nThe rumble comes again, closer now.\nThe dust from the road hasn't settled yet.\nI still can't see anything but flat sky.\n\nI let the fence post be.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001108",
+      "topic": "a language class practicing apologies",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "What We Say in Room 204",
+      "poem": "Dear Mrs. Chen,\n\nI'm writing from the desk where Marco sits now,\nthe one you always tapped twice with your pen\nwhen you wanted us to listen. Today we practiced\nLo siento and Je suis d\u00e9sol\u00e9, and the whole class\nrepeated them like parrots until they sounded\nlike nothing. I watched Keisha say *Mi dispiace*\nthree times, each word smaller than the last.\nYou'd have made us say why first\u2014*why* we were sorry,\nnot just the shape of the words. Instead, our teacher\nhanded us a worksheet with dialogue bubbles,\nand we filled them in. I wrote: *I'm sorry I forgot.*\nThen in the margin, because no one was looking,\nI wrote: *I'm sorry I didn't visit in October.*\nThe fluorescent light hummed above my head\nthe way it always does. Outside, someone\nwas cutting grass. I could smell it through the window.\nI don't know if sorry means anything\nin any language when you're reading it\nfrom a piece of paper in a class\nthat still has your coffee mug\non the shelf by the door.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000415",
+      "topic": "the moon over a laundromat",
+      "form": "fragmentary modern lyric",
+      "title": "Quarters",
+      "poem": "The moon through the laundromat window is doing nothing\nfor the woman feeding twenties into the change machine.\nHer daughter spins in a plastic chair, dizzy.\nThe fluorescent hum eats the moon whole\u2014\nit's just a thin smear on the glass now, competing\nwith the reflection of her own face, tired, waiting.\nShe counts quarters into her palm. Counts again.\nThe dryers rumble like distant trucks.\nOutside, the moon rises or has already risen,\nindifferent to the lint trap, the receipt she doesn't need,\nthe way her daughter says *again* and spins again.\nShe feeds coins. The machines take them.\nThis is how the night gets divided\u2014\ninto wash cycles, spin cycles, the small silver circles\nthat disappear into the slot and return nothing\nbut the sound of water, the specific heat\nof other people's clothes in other people's baskets,\nand a brightness that isn't the moon at all,\njust the bulbs behind plastic, and below them,\nthe bleach-white smell of everything temporary.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000036",
+      "topic": "moss growing over a broken machine",
+      "form": "imagist poem focused on concrete details",
+      "title": "The Combine at the Field's Edge",
+      "poem": "Green skin on the rusted teeth.\nMoss thick as felt where the belt snapped.\nRain pools in the engine block\u2014\na small dark mirror.\n\nBracket bolts gone soft,\ntheir holes flowering with lichen.\nA spider web catches the engine's jaw,\nholds the morning dew like it matters.\n\nThe seat cracks. Moss grows there too,\nin the seam where someone once sat\nand gripped the wheel through August heat.\n\nNow it grips nothing.\n\nThe fender's sharp edge has gone dull.\nWhat was iron is becoming soil.\n\nA beetle moves through the moss\nlike it's crossing continents.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000209",
+      "topic": "migrating birds over a parking lot",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What They Pass Over",
+      "poem": "The geese come down through October smog,\ntheir calls raw as truck brakes,\nand below them the parking lot gleams\u2014\nrow after row of hoods reflecting nothing back,\na thousand mirrors that teach no one anything.\n\nThey shift formation over the Target entrance,\nover the dumpsters behind the restaurant,\nover my mother's Corolla where she sits\neating a sandwich she bought inside,\nwhere the fluorescent panels flicker\nlike something trying to die.\n\nThe birds don't know about the asphalt.\nThey don't know about the shopping cart\nabandoned in the median with one wheel gone,\nor the oil stain that never quite washes clean,\nor the way the light here is always wrong\u2014\ntoo bright and too yellow and never quite noon.\n\nThey just keep going,\ntheir wings pushing against air that tastes like exhaust,\ntheir necks stretched long,\nand I watch from the passenger seat\nas my mother unwraps the foil,\nand one bird drops lower,\nand drops lower,\nalmost, almost,\nthen catches it,\nand climbs back into the formation,\nback into the dark V-shape\nmoving north or south\u2014\nI've never known which way is home for them\u2014\nmoving away from this place\nwhere nothing grows except the signs,\nand the signs keep getting bigger.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000499",
+      "topic": "a notebook left on a bus",
+      "form": "prose poem with poetic compression",
+      "title": "The Blue Notebook",
+      "poem": "The driver found it wedged between the seat and the window frame where the afternoon light was turning everything the color of old pennies. A spiral notebook, the kind they sell at drugstores for $1.99, the cover worn soft at the edges from someone's backpack. Inside, the handwriting changed halfway through\u2014careful cursive that became rushed ballpoint, then back again. A phone number with a heart drawn around it, crossed out. A grocery list: milk, bread, the word \"sorry\" written three times down the margin in different pens. There was a pressed flower, something small and purple, taped to page seventeen. The driver called the transit company. They called a number from an old insurance form clipped inside the back cover. The woman who answered said nothing for a long moment, then asked what color it was. When he told her blue, she said her daughter had been looking everywhere for it. She didn't ask what was in it. She just said she'd be there in an hour, at the depot, and she was\u2014standing under the fluorescent lights in a thin jacket, holding the notebook against her chest like something that might still be warm.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000391",
+      "topic": "a radio playing in another apartment",
+      "form": "free verse with crisp line breaks",
+      "title": "The Neighbor's Morning",
+      "poem": "Through the shared wall, a man's voice\nreading the closing price of wheat.\nThen a woman laughing\u2014\nthat specific laugh, the kind\nthat stops mid-note.\n\nI know the exact moment\nbecause my coffee goes cold\nwhile I listen. Not for news.\nFor the sound of someone\nturning a dial, adjusting the volume down,\nup again. The hiss between stations.\n\nThe voice returns. Traffic on Route 9.\nA fender-bender near the mall.\nI picture him in his kitchen\u2014\nsame size as mine, same linoleum\u2014\nshaking his head at the radio\nlike it's personally betraying him.\n\nThe weather girl promises\nseventy-two degrees by noon.\nI open my window.\nThe radio gets louder.\nHe's not adjusting it anymore.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000357",
+      "topic": "neon reflected in puddles",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "Night Shift Manager, Sixth and Main",
+      "poem": "The rain won't stop and I'm done mopping.\nI stand in the parking lot behind the diner,\nsmoke in my mouth, watching the neon\nfrom the liquor store across the street\nbreak apart in the puddles at my feet\u2014\nthat red and blue fragmenting, reassembling\nas I shift my weight. Twenty-three years\nI've locked this place up. The puddles\nare always here after rain, always holding\nsomething that isn't theirs to hold.\nA car passes. The colors scatter and reform.\nI think about the girl who called in sick,\nprobably hungover, and how I had to work\nthe breakfast rush alone. My feet hurt\nin a way that feels permanent now.\nThe neon flickers\u2014the liquor store sign\ndoing its job, calling people in.\nI drop my cigarette into the puddle.\nThe reflection dies. Just black water again,\nand the neon starting to collect itself\nfor the next person who walks past.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000001",
+      "topic": "a train station after midnight",
+      "form": "free verse with crisp line breaks",
+      "title": "The 2:47 to Nowhere",
+      "poem": "The fluorescent strips hum their one note.\nA man in a reflective vest sweeps\nthe same tile twice, three times,\nmoving the dust from one corner\nto another corner, same dust.\n\nI've been here since my shift ended,\ncan't go home to the apartment,\ncan't stay at work. The ticket machine\nswallowed my card. I bought a single\nto the end of the line\u2014doesn't matter where.\n\nTwo teenagers sleep across three seats,\ntheir heads at wrong angles.\nA woman counts coins into her palm,\nrecounts them, puts them back.\nShe doesn't buy anything.\n\nThe departure board clicks and stutters.\nNo trains for forty minutes.\nI know this. I've read it five times.\n\nThe sweeper nods at me like we're\nin on something together.\nWe're not. We're just both here,\nboth waiting for the next necessary thing\nto happen, which is nothing special,\nwhich will happen anyway.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000014",
+      "topic": "a train station after midnight",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "2:47 AM, Platform 3",
+      "poem": "The fluorescent hum overhead like an insect trapped in plastic.\nA woman's suitcase wheels squeaking in circles, going nowhere.\nThe ticket machine eating a credit card that doesn't work.\nMy coffee gone cold an hour ago, skin forming on the surface.\nTwo teenagers passing a vape pen back and forth, silent.\nThe departure board clicking through destinations nobody's catching.\nA man talking to someone who isn't here, his phone dark.\nThe bench bolted down so you can't sleep flat, can't rest right.\nAnnouncements in a voice that gave up caring years ago.\nThe smell of the bathroom we're all pretending not to notice.\nA child pressing her forehead against the window at nothing.\nThe way the station lights make everyone look like they're dying.\nAnother train arriving, and nobody gets up.\nAnother train leaving, and nobody turns to watch.\nThe man still talking, louder now, to the empty platform.\nThe woman dragging her suitcase toward the stairs.\nThe vape smoke hanging in the air like a question.\nMy phone showing 2:52, though I swear it was just 2:47.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000737",
+      "topic": "a scarecrow after harvest",
+      "form": "short lyric poem",
+      "title": "October Stand",
+      "poem": "The straw itches where my neck was sewn.\nCrows don't come anymore\u2014\nthe field is stubble now, the corn trucks gone.\n\nMy button eyes have loosened.\nOne hangs by a thread the farmer didn't cut.\nThe other's missing since August.\n\nI can feel where the burlap has rotted through,\nwhere rain got in and made a nest\nof something small that left weeks ago.\n\nMy arms stay up though no one tied them there.\nThe wood beneath has swollen with the damp.\nMy gloves are stiff as actual hands.\n\nThe farmer walked past yesterday, didn't look.\nHe'll burn me in November, I think,\nor leave me till the snow pins me down completely.\n\nThe wind moves through my ribs now\nwhere the straw has settled,\nand it sounds almost like breathing.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001027",
+      "topic": "a campfire ring filled with rainwater",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Gathered Stone",
+      "poem": "You hold what falls from sky,\nthese blackened rocks my father arranged\nin a circle thirty years ago,\nstill charred on the inside where flame lived.\n\nNow you're a shallow well.\nThe water sits there, unmoving,\nleaves floating like small boats\nthat will never reach anywhere.\n\nI could empty you with a bucket.\nInstead I watch the pine needles collect,\nwatch the way light breaks\nwhen a cloud passes over,\nthe whole circle trembling at once.\n\nYou ask for nothing.\nNot fire, not company\u2014\njust the rain that comes anyway,\nthe weight of it, the temporary holding.\n\nI've sat here longer than I should,\nrunning my thumb along your rim,\nfeeling where the stone is still warm\nfrom a morning sun three hours gone.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000170",
+      "topic": "a garden after everyone has moved away",
+      "form": "narrative poem in compact stanzas",
+      "title": "What My Mother Left",
+      "poem": "The tomato stakes still lean where she pushed them in\u2014\nthree wooden crosses gone gray at the joints.\nThe soil remembers her hands. I can see it\nin the way the nasturtiums keep coming back\norange and defiant along the fence she painted\nthe summer my father was sick.\n\nI pull one weed. The roots go down\ndeeper than I expected, threaded through\nwhat used to be the herb bed. Basil, she said,\ngrows like faith if you tend it.\n\nThe birdbath is full of pine needles.\nI empty it with my palm, pour the water\non the roses because they're still here,\nstill reaching for something.\n\nThe house sold last month. The new people\nhaven't touched the yard yet. I know\nbecause the paths are still soft, still show\nthe exact width of her wheelbarrow,\nthe groove worn by her shoes\ngoing from the back door to the rows.\n\nI leave it all as it is. Drive away.\nIn the mirror, I watch the gate\nclose on what grows there without permission.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000225",
+      "topic": "a cracked teacup on a windowsill",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "My Mother's Morning",
+      "poem": "The cup is white with a blue stripe down the middle.\nMy mother bought it at a market in Portland\nfifteen years ago, before the divorce,\nbefore she stopped drinking coffee at sunrise.\n\nThere's a crack that starts at the rim\nand travels like a vein to the base.\nShe uses it anyway. Black coffee.\nSometimes tea when her stomach's bad.\n\nI ask her why she doesn't throw it out.\nShe says the coffee tastes the same.\nShe says the crack lets the heat escape slower,\nkeeps her hands warm longer in the morning.\n\nLast week I offered to buy her a new one.\nShe looked at me like I'd suggested something cruel.\nSo now it sits on the sill above the sink\nwhere she can see it while she washes dishes,\n\nwhere the light comes through and shows\nexactly where the ceramic gave way,\nthe brown ring of old lipstick around the rim,\nher name written in fading marker on the bottom.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 16,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001194",
+      "topic": "a library book returned with sand in its pages",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "What the Ocean Takes",
+      "poem": "I found your bookmark\u2014a receipt from June\u2014\npressed between pages 184 and 185,\nsalt crystals scattered like a thumbprint,\nthree grains lodged in the gutter\nwhere the spine curves.\n\nYou read it there, then. Not at home\non the porch like you said,\nbut somewhere the wind reaches,\nsomewhere the light breaks sharp\nagainst water.\n\nThe pages curl slightly still,\nthat permanent wave of wet paper.\nI can see where your fingers held it\u2014\nthe oils worn into chapter seven,\na coffee stain that bloomed and dried\ninto the shape of something almost\nlike a map.\n\nThe due date passed three weeks ago.\nI'm not angry. I'm just holding this book\nthat smells of sunscreen and brine,\nthat has traveled farther than I have,\nand wondering what was worth\nleaving salt behind for,\nwhat chapter made you forget\nto shake it out before you brought it back.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 17,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000882",
+      "topic": "a broken umbrella in a subway grate",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "What the MTA Worker Sees",
+      "poem": "I fish it out with the grabber tool\u2014\nthe umbrella, red nylon, metal spoke\nbent back like a broken finger.\nSomeone's been stepping on it all week,\nthe fabric torn in three places,\nthe handle wrapped in duct tape\nsomeone else already tried.\nI don't know whose it is.\nThe rain down here never stops,\nseeps through the grate above,\nkeeps the platform damp even on clear days.\nI could toss it in the bin with the MetroCards\nand the lost gloves, but I hang it\non the hook by the token booth instead\u2014\nthe one nobody uses anymore.\nMaybe someone will recognize the red.\nMaybe they'll come down here looking.\nMore likely it stays there until I'm gone,\nuntil the next shift pulls it down\nand it goes where everything goes.\nBut for now it drips slowly onto the tile,\nand I go back to sweeping.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 18,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001161",
+      "topic": "a pear tree beside a cemetery road",
+      "form": "imagist poem focused on concrete details",
+      "title": "Pear Tree at Riverside Cemetery",
+      "poem": "The tree leans toward the road,\nbranches heavy with small green fruit.\nA car passes. The branches don't move.\n\nLast week someone left a mason jar\nof zinnias on the gravel shoulder\u2014\nthe flowers brown now, petals stuck\nto the inside of the glass.\n\nThe pears are still hard.\nI press one with my thumb.\nIt doesn't give.\n\nAn old couple walks by with a dog.\nThe woman points at the tree\nbut doesn't stop.\n\nThe bark is split in three places.\nInsects move through the splits.\nI can hear them if I stand close enough,\na sound like wind in a very small room.\n\nBy August the pears will drop.\nSome will rot where they fall.\nSome a deer will find and eat.\n\nI'm here because my brother asked me to scatter\nsome of his ashes near the oak by the gate.\nInstead I'm standing under this pear tree,\nwatching fruit that will never be sweet enough\nto pick.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 19,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000960",
+      "topic": "a piano left in an abandoned house",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "What My Mother Left",
+      "poem": "I came back to the house on Maple to get the piano.\nThe realtor had given me the key\u2014said no one wanted it,\nthe whole place was underwater anyway.\nThe bench was still there, the wood warped from moisture,\nand the keys had yellowed like old teeth.\nI opened the top and the smell came up: mold, dust, something sweet\nfrom the petals of a dead rose I found wedged behind the hammers.\nMom had stopped playing in 1994. I remember the silence after.\nI touched middle C and it sounded like a frog, broken.\nThe movers said the door was too narrow,\nthat we'd have to take it apart or leave it.\nI sat on that warped bench anyway and pressed the pedals down,\nfeeling them stick, feeling the resistance in the foot bar\nwhere she must have pressed a thousand times.\nOutside, the gutters were falling off.\nI locked the door without playing another note.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 20,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001020",
+      "topic": "a dry fountain in a public square",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Fountain at Meridian and Fifth",
+      "poem": "The city drained it Tuesday. Nobody said why.\nNow pigeons scatter from the basin's white\nconcrete lip, and teenagers cut across\nthe empty stage like it's just sidewalk.\nMy daughter asks what happened to the water.\nI tell her it broke. She asks when it will work again.\nI don't know. The brass spout's capped with plastic.\nSomeone left a coffee cup in the center,\nstill holding yesterday's rain. A woman\nsits on the bench nearby, eating lunch\nfrom a Tupperware, not looking at anything\nin particular. The sun hits the bottom\nof the bowl and makes it gleam almost silver.\nMy daughter finds a penny in the grit\nand pockets it anyway, though there's nothing\nto wish on now. We stand there another minute\nbecause we came here for this, to watch\nthe water dance. Now we watch the light\nmove across emptiness instead, and somehow\nthat's enough. We move on. The bench remains.\nThe woman keeps eating. The plastic cap\nsits firm on the broken mouth of brass.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

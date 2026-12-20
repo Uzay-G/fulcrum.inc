@@ -1,0 +1,116 @@
+{
+  "run": "opus46__case01_budget1000_seed2",
+  "call_idx": 14,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 2.0,
+      "prompt_id": "poetry_topics_forms_v1_000049",
+      "topic": "the first snow in a noisy city",
+      "form": "prose poem with poetic compression",
+      "title": "Hush",
+      "poem": "The jackhammer stops. Traffic lights blink red into nothing. A flake lands on the grime-stuck window of the corner bodega and doesn't dissolve\u2014it holds, pristine against the fingerprints of ten thousand customers. Below, the avenue that never quieted, that roared through every dawn and dusk with sirens and horns and the metallic shriek of the N train, receives its first erasure. The plows won't come for hours. Right now, for these minutes, the city's roughness softens under accumulation. A woman in a wool coat stops mid-stride on the crosswalk. She turns her face upward. The snow catches her eyelashes, the hollow of her collarbone, the place where her gloved hand unclenches. Above, the buildings release nothing but white falling\u2014no neon, no exhaust, no voice. The noise continues underneath it all, of course: the rumble of the subway, the distant wail of an ambulance, the arguing couple in the apartment above the laundromat. But something has changed. Something has remembered silence. Something has come to remind us that before the city had a voice, it was covered in quiet, and quiet can still arrive unannounced, landing softly on the hardest things.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000995",
+      "topic": "a storm drain carrying cherry blossoms",
+      "form": "narrative poem in compact stanzas",
+      "title": "Storm Drain",
+      "poem": "The grate swallows them whole\u2014\nthose petals the rain shook loose,\npink scraps tumbling down concrete\ninto darkness that smells of rust\nand something ancient, decomposing.\n\nA child watches from the curb,\none hand gripping her mother's coat,\ntracking the spiral descent\nas if following a secret\nonly the storm knows.\n\nThe water takes them deeper,\nthrough the underground's stone throat,\nwhere they tangle with leaves\nand the careful debris of spring\u2014\na burial, a transport,\na mercy no one intended.\n\nBy morning the drain is clear.\nThe blossoms have moved on,\ncarried toward the river's mouth\nwhere they'll catch on rocks,\ngather in the shallows,\nbecome something else entirely:\nfood for what feeds below,\nproof that nothing falls\nwithout a destination.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000093",
+      "topic": "a letter found inside a library book",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "Inscription",
+      "poem": "A envelope pressed between pages 247 and 248,\nthe spine cracked there from decades of returning.\nYour handwriting\u2014pencil, not pen\u2014as if\nyou weren't sure the words deserved permanence.\n\n*For Margaret, who loves these old stories.*\n\nDated 1987. The book is about nothing\nshe would have chosen: a thriller, airport paperback,\nsomeone else's forgotten gift. But you signed it anyway,\nleft this small thing in the dark like a seed.\n\nI will never know if she found it,\nif she read your careful loops and felt\nthe specific weight of being remembered.\nThe book smells of basement, of patient time.\n\nYour devotion to an anonymous woman,\nthis evidence of loving someone enough\nto write in the margins of their borrowed life\u2014\nit undoes me, how tenderly we haunt\nthe pages people will open years after\nwe've learned how final our small gestures are.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000462",
+      "topic": "a clock that stopped during a storm",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Clockmaker's Testament",
+      "poem": "Listen: when the lightning found the steeple,\nmy mechanism didn't break\u2014it *chose*.\nAt 3:47, the second hand simply stopped,\na brass finger pointing at nothing,\nat the exact moment the oak split\nand half the town lost power for three days.\n\nThey brought it down, demanded I fix it,\nas if time were something I'd broken and not\nmerely *kept* for fifty years. I wound it,\ntested the escapement, the pendulum's swing\u2014\nall perfect, all useless. It refused.\n\nBecause I'd spent a lifetime lying to them,\nmarking their hours as if hours were real,\nas if the boy who died in that storm\u2014\nstruck walking home from the mill\u2014\nwas any less dead at 3:48\nthan at 3:46.\n\nMy clock knew what I couldn't say aloud:\nsome moments deserve to stop.\nSome silences are truer than any ticking.\n\nLet it hang there in the museum now.\nLet them wind it. Let it run again if it must.\nBut part of it\u2014the part that matters\u2014\nwill always stop at 3:47,\nkeeping time with the boy in the ground.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000308",
+      "topic": "a museum guard at closing time",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Last Light",
+      "poem": "He walks the galleries alone now,\nhis footsteps echoing off marble\nlike a second, slower heartbeat.\nIn the Dutch room, a shaft of sun\ncatches the corner where Vermeer's girl\ntilts her head toward invisible music\u2014\nshe's been listening all day\nwhile he counted heads, redirected fingers,\nwhispered *please don't touch*.\n\nNow the light is leaving her.\nHe doesn't flip the switches yet.\nInstead he stops before each painting\nthe way he never can when crowds\npress forward, breathing humidity,\ntheir hunger for beauty urgent and brief.\n\nA still life with overturned silver.\nApples in a blue bowl.\nHis own reflection in the glass\u2014\na man in uniform, graying at the temples,\nstanding in a room of immortal things.\n\nHe has spent thirty years\nwatching people want.\nBut tonight, as the sky deepens,\nhe understands: the paintings\nwere never waiting for them.\nThey were waiting for this\u2014\nthe museum emptied,\nthe guard alone with what endures,\nfinally allowed to *be* in it,\nnot merely tend it.\n\nHe reaches for the light switch.\nHis hand stops.\nFive more minutes in the gathering dark.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000197",
+      "topic": "migrating birds over a parking lot",
+      "form": "short lyric poem",
+      "title": "Stopover",
+      "poem": "The asphalt still holds yesterday's heat.\nA thousand wings shadow the white lines\u2014\nbrief geometry of rest between\nmagnetic poles they'll never see.\n\nThey land on shopping carts, on bumpers,\non the dumpster behind the pharmacy.\nSome drink from a puddle by the entrance,\nthat iridescent film of oil\nthe only water they can find.\n\nA child presses her face to the glass door.\nThe birds don't flinch.\nThey've learned that humans behind windows\nare different from the ones who move.\n\nBy dusk they'll spiral up again,\nthe parking lot already forgetting them,\nthe spaces filling with new cars,\nnew errands, the ground\nstill warm where they stood,\nstill holding the shape of their weight.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000866",
+      "topic": "a passport photo booth in a train station",
+      "form": "elegy without overt sentimentality",
+      "title": "Fluorescent Interval",
+      "poem": "The booth exhales its chemical breath\u2014\ndeveloper fluid and the ghost of a thousand faces.\nYou sit on the metal stool, chin lifted,\nwhile the camera's eye counts down in beeps.\nFour shots in ninety seconds.\nThe flash blooms white, then white again.\n\nOutside, the 14:47 to Amsterdam idles.\nYou will not be on it.\n\nThe photos slide into the tray\nlike a verdict. In each one, you're already leaving\u2014\nthe person in the image a stranger\nmaking an acceptable expression,\nthe one the government requires.\nNot quite smiling. Not quite yourself.\n\nThey'll go in a drawer for years.\nThey'll age differently than you do.\nOne day someone will find them,\nthese four identical ghosts,\nand not recognize the version of you\nthat had somewhere to go.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000253",
+      "topic": "a child learning the names of clouds",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to My Mother, Who Loved Weather",
+      "poem": "Dear Ma,\n\nToday Marcus pointed at the sky and said *cirrus*\u2014\nthose thin white brushstrokes you used to trace\nwith your finger while we lay in the grass,\nyour voice making shapes into names.\nHe learned *cumulus* from a library book,\nthose cotton-heap clouds you called\n\"the ones that mean something's coming.\"\nHe asked if the gray ones had a name too,\nthe ones that sit on the town like wet wool,\nand I told him *stratus*, though honestly\nI'd forgotten until he asked.\n\nNow he narrates the weather to everyone\u2014\nthe grocer, the crossing guard, his own reflection.\n*Altocumulus*, he announced yesterday,\nthose little clustered ones you said looked\nlike a school of fish suspended, frozen mid-swim.\n\nI never asked you why you needed their names,\nwhy the sky couldn't just be the sky.\nBut watching him lean back, neck craned,\ncalling them out like old friends,\nI understand now: naming keeps them from being\njust another thing we pass through,\njust another thing we fail to really see.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000656",
+      "topic": "a choir practicing in an empty school",
+      "form": "elegy without overt sentimentality",
+      "title": "After Hours",
+      "poem": "The fluorescent hums its single note\nbeneath their voices\u2014sopranos on the risers,\naltos anchoring the middle air.\nMrs. Chen marks time with one raised hand,\nher wedding ring catching the overhead light\nlike a small, persistent thing that won't go dark.\n\nThey are singing Whitacre, something about sleep,\nabout the soul ascending. Outside, the parking lot\nempties. A janitor's cart rattles down the hallway.\nOne girl's voice cracks on the high passage\u2014\nshe doesn't stop, just swallows and continues,\nknowing no one will hear the flaw in this building\nof lockers and linoleum, this place where they learn\neverything except how to keep.\n\nThe sound they make together isn't beautiful\nin any way that matters. It's just\u2014\nthe fact of their staying, their mouths open\nin the shape of a word none of them\nwill remember by morning. Their breath visible\nin winter, invisible now, but still there,\nstill rising toward the acoustic tiles\nthat have absorbed a thousand rehearsals,\neach one already becoming the last.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000407",
+      "topic": "the moon over a laundromat",
+      "form": "short lyric poem",
+      "title": "Lunar Wash",
+      "poem": "The moon hangs above the laundromat\nlike a quarter someone forgot in a pocket\u2014\nbright, circular, indifferent to retrieval.\n\nInside, the fluorescent tubes hum their electric prayer.\nA woman folds a fitted sheet, defeats it,\nfolds it again. The sheet wins.\n\nThrough the plate glass, the moon doesn't care\nabout her 2 a.m. solitude or the daughter\nsleeping in the car outside.\n\nThe dryers tumble: thunder without weather.\nA sock has definitely vanished.\nThe moon is also missing something\u2014half its face\nalways turned away, always keeping\nits darker half secret.\n\nShe presses coins into the slot.\nThe machine groans, fills, begins its small catastrophe.\nAbove the parking lot, the moon does nothing\nbut exist, which is enough.\nWhich is everything.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

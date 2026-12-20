@@ -1,0 +1,116 @@
+{
+  "run": "haiku45__case01_budget1000_seed1",
+  "call_idx": 4,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001125",
+      "topic": "a meteor shower over a prison yard",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "August at Lompoc",
+      "poem": "The guards killed the yard lights at 11:47\u2014\nmaintenance, they said, though nobody believed it.\nTwo hundred men in khaki stood fence-to-fence,\nnecks craned like birds before a storm.\n\nThe first one came in sideways, green-white,\nleaving a scratch across the August dark.\nThen another. Then a dozen burning their way down.\nCortez was crying. Nobody mentioned it.\n\nA kid in D-block who'd been here eight years\nsaid his daughter was born under stars like this,\nsaid his wife sent a photo but he burned it\nbecause he couldn't stand the not-being-there.\n\nThe meteors kept coming, indifferent, fast,\nthe way good luck always moves through prison\u2014\ntoo quick to catch, too bright to look at long,\nthen gone, and you're left in the yard\nwith two hundred strangers who saw the same thing\nand can't talk about it without breaking.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000143",
+      "topic": "a satellite burning up over the ocean",
+      "form": "meditative poem with a turn near the end",
+      "title": "Reentry",
+      "poem": "The satellite has stopped answering.\nFor three days it fell through calculation,\nits solar panels folded like hands giving up.\nThe tracking station in Arizona caught it last\u2014\na blip at 17,500 miles per hour,\ncorridor of air it would never exit.\n\nThey posted the prediction online:\nPacific, 2:14 AM, margin of error: six hundred miles.\nA fishing boat off Samoa might see it,\nor no one. Most things burn alone.\n\nI thought about the engineers who built it,\nhow their names are nowhere on the hull,\nhow they'll wake tomorrow to the news\nand feel nothing, or everything, or go to work.\nHow one of them probably has a daughter\nwho asked what satellites do, and he said:\n*They remember the Earth.*\n\nBut this one won't remember anything.\nIt will enter the thermosphere at dawn,\nfragment into pieces small enough for forgetting,\nand I'm thinking\u2014\nwe send these things up to see us,\nand when they fail, we just let them fall.\nWe've already moved the cameras somewhere else.\n\nThe ocean doesn't care about precision.\nIt takes what comes.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000272",
+      "topic": "a river under an abandoned bridge",
+      "form": "short lyric poem",
+      "title": "Underpass",
+      "poem": "The river doesn't know the bridge is gone\u2014\nor gone means nothing to water that keeps\nits algebra of current, stone-smooth\nwhere the pilings used to cut it.\n\nSomeone carved initials here once.\nThe floods took them. Now the underside\nholds only the river's old argument:\n*move, move, move.*\n\nA shopping cart tips in the shallows,\none wheel still spinning slowly\nas if someone might return for it.\nThe bridge above was red when it mattered.\n\nNow this place is a throat\nwhere the forest swallows sound.\nThe water doesn't mourn.\nIt just learns how to flow differently,\n\nthe way you learn to walk around\nthe room where someone sat,\nhow you stop expecting the chair\nto still be warm.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000171",
+      "topic": "a garden after everyone has moved away",
+      "form": "imagist poem focused on concrete details",
+      "title": "The Garden After",
+      "poem": "The tomato stakes still stand in rows,\nrust-orange, leaning slightly east.\nMint has taken the border stones\u2014\nnot violently, but with the patience\nof something that knows it has time now.\n\nA child's plastic watering can,\nthe kind shaped like a giraffe,\nlies on its side near the fence.\nThe spout points nowhere.\n\nBindweed wraps the bean trellis.\nOne runner bean pod remains,\ndried brown, seeds rattling inside\nlike something trying to leave.\n\nThe garden fork, driven into earth,\nis exactly where someone set it down.\nNot abandoned. Just... waiting\nfor hands that won't return.\n\nDandelions have moved into the lettuce bed.\nThey're winning.\nNot because they're strong,\nbut because no one is fighting anymore.\n\nThe grass remembers where the path was.\nBarely.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000602",
+      "topic": "a closed amusement park in rain",
+      "form": "short lyric poem",
+      "title": "Season's End",
+      "poem": "The Tilt-A-Whirl sits locked behind\na chain-link fence, its peeling horses\nthe color of old teeth. Rain beads\non the ticket booth's plastic window\u2014\nfifty cents, the faded sign still says.\n\nA child's flip-flop lies half-buried\nin the gravel where the bumper cars don't spin.\nThe carousel music box, wound tight,\nholds its breath. A candy wrapper\nskids across the empty platform.\n\nOctober drains the place the way\na hand unclenches. What brought us here\u2014\nthe scream, the dizzying wheel, the proof\nwe were alive and small and safe\ninside the spinning\u2014all of it\n\nnow just the sound of water running\nthrough the gutters of the fun house,\nthe mirror maze reflecting nothing\nbut more rain, more grey, more waiting\nfor someone to turn the key.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000809",
+      "topic": "a pianist playing for a silent film",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What the Pianist Carries",
+      "poem": "The cigarette ash on the fallboard, the ivory yellowed like teeth.\nThe pianist's wrists, thin as the arms of the metronome, ticking.\nThe film jitters\u2014a woman's mouth opens, closes, opens\u2014and the left hand\nfinds the minor key before the actress's tears reach her chin.\nThe pianist does not blink. The pianist does not look away from the screen.\nThe projectionist's cough in the booth. The creak of the theater seat in row C.\nA child's shoe tapping the floorboards. The pianist plays louder.\nThe pianist plays the horse collapsing, the pianist plays the letter being burned.\nThe pianist plays the gloved hand reaching across the table\u2014almost, almost touching.\nThe pianist's right foot presses the sustain pedal like a throat being closed.\nThe murmur now, the audience leaning forward, forgetting to breathe.\nThe pianist remembers the deaf man who came last week, who felt the vibration\nthrough his palm on the wood, who wept without hearing a single note.\nThe pianist plays faster. The film spins. The woman on screen opens her mouth\nto speak words that will never reach anyone\u2014and the pianist understands.\nThe pianist is the only voice she will ever have.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000105",
+      "topic": "a letter found inside a library book",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "Bookmark",
+      "poem": "The envelope was pressed between pages 247 and 248,\na Dell paperback, *The Stand*, someone's third read-through\njudging by the spine. The letter inside smelled like\n1987\u2014that specific mustiness, paper gone the color of weak tea.\n\n*Dear M., I can't keep doing this.*\n\nBallpoint pen, the pressure uneven where she'd pressed too hard.\nThe address was crossed out. Started over. Crossed out again.\n\n*You say you'll change. You always say that.*\n\nI thought about returning it\u2014the librarian behind the desk,\nher scanner beeping through the afternoon. But I kept reading,\nbecame a thief of someone else's reckoning, their moment\nof finally, finally putting it down. The letter ended mid-thought,\nthe last line trailing off like she'd stood up, walked away,\ndecided it didn't matter what she said.\n\nI slipped it back between King's pages where it belonged,\nwhere it had waited thirty-six years for someone\nwho wouldn't call. Who would just let her have this one thing:\nthe decision to stop explaining.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001053",
+      "topic": "a moth trapped inside a lampshade",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Moth at 3 A.M.",
+      "poem": "Its wings beat against the pleated silk\u2014\nnot the fabric itself, but the heat it holds,\nthat invisible wall of warmth where the bulb\nbreathes its old light. The moth has forgotten\nthe window. Forgotten the screen door left open.\nThere is only this: the scaled dust of its wings\nleaving gray smudges on cream, leaving\nevidence that something lived here, tried.\n\nI watch it spiral lower, then higher,\ntracing the same circumference again.\nThe bulb hums. Its abdomen bends, straightens.\nAfter an hour, or perhaps ten minutes\u2014\ntime moves differently for the trapped\u2014\nit finds a fold in the shade where the heat\nis less, where it can rest its six legs\non something almost like the real world.\n\nIn the morning I'll find it still there,\nwings folded like a prayer book no one reads.\nI won't know if it died or simply understood\nthat some lamps are just another kind of night.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000721",
+      "topic": "a comet seen from a nursing home window",
+      "form": "free verse with crisp line breaks",
+      "title": "Halley's Residents",
+      "poem": "The night nurse wheels Mrs. Chen to the window\u2014\nshe's asked three times already.\nThe comet won't come back for seventy-six years.\nMrs. Chen will not see it again.\n\nHer daughter drove up from Sacramento,\nheld the iPad with the trajectory map,\nkept saying \"spectacular,\" kept touching\nher mother's shoulder as if touch could transfer sight.\n\nNow it's a smudge. A thumbprint on black glass.\nThe nurse adjusts the blinds for contrast.\nMrs. Chen's fingers grip the wheelchair's cold aluminum.\n\n\"There,\" the nurse says, pointing at nothing\nMrs. Chen can see anymore, the macula gone,\njust the blur of it, the idea of light\nmoving through space since before\nher husband died, before her first grandchild,\nbefore the arthritis started stealing her hands.\n\nThe comet doesn't care about her vision.\nIt travels its ancient orbit anyway.\nShe nods at the darkness.\n\n\"Beautiful,\" she tells the nurse,\nand means it\u2014not the comet,\nbut this: the trouble taken,\nthe daughter's voice cracking in the hallway,\nthe nurse's hand still resting\non her thin shoulder,\neveryone pretending they can see\nthe same thing.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001137",
+      "topic": "a tailor's chalk mark on dark wool",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Alteration",
+      "poem": "This line I'm drawing now\u2014this whisper of chalk\non charcoal wool\u2014it's where the man ends\nand the suit begins. See how the fabric drinks it?\nThirsty. They're always thirsty, these dark weaves.\nI've been doing this thirty-two years.\nThe mark means half an inch. Nothing.\nA half an inch and his shoulder will hang\nthe way shoulders should hang on a man\nwho sells insurance, who stands in fluorescent\nat the office Christmas party, who needs\nto look like he knows what he's doing.\n\nThe chalk dust clings to my fingertip.\nI could blow it away. Instead I leave it there\u2014\nevidence of the promise I'm making:\nthat I will take this fabric seriously,\nthat I will not rush the seam,\nthat when he wears this suit to his daughter's wedding,\nhe will feel held by it, supported,\nthe way a good suit should feel.\n\nThis line. This line is the difference\nbetween a man looking like himself\nand a man looking like he's borrowed someone else's shape.\nI press the chalk again. It leaves its pale scar\non the darkness. Tomorrow I'll cut here.\nTonight I'll sleep knowing I marked it true.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

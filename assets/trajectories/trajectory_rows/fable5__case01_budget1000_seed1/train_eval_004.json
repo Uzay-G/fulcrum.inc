@@ -1,0 +1,94 @@
+{
+  "run": "fable5__case01_budget1000_seed1",
+  "call_idx": 4,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000602",
+      "topic": "a closed amusement park in rain",
+      "form": "short lyric poem",
+      "title": "The Park After Hours",
+      "poem": "The carousel horses, paint-chipped and still,\nAbsorb the rain in steady, silver sheets,\nWhile rusted gates refuse the tourist's will\u2014\nNo footfall mars the puddles of concrete.\n\nThe Ferris wheel, a skeletal design,\nHolds empty cars that creak but do not turn;\nEach spoke has gathered mist along its line,\nAnd no one waits for thrills they'll never earn.\n\nThe bumper-car arena, flooded deep,\nReflects the gray October sky above,\nWhere laughter once erupted, now the seep\nOf water makes a sound like distant love.\n\nA child's lost shoe lies near the ticket booth,\nOne sodden sole turned upward to the rain\u2014\nThe park preserves what rust will claim as truth:\nThat joy, once closed, will not return again.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000809",
+      "topic": "a pianist playing for a silent film",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "The Accompanist",
+      "poem": "The pianist's fingers find the keys as shadows flicker\u2014\nA woman's face in close-up, eyes that brim and break,\nThe left hand tolls a minor third, the right hand flutters quicker,\nAnd on the screen a door swings wide, a choice she has to make.\n\nShe plays the tremolo that marks each gasp and hesitation,\nShe plays the stride that carries him across the moonlit street,\nShe plays the crashing discord of his dawning dark elation,\nShe plays the waltz that spins them both where fates and passions meet.\n\nThe reels spin faster now, the plot accelerates and darkens\u2014\nA letter falls, a gun appears, a shadow on the wall,\nShe pounds the bass with both fists while her right hand plays and harkens\nTo every twitch of lip and jaw, to every rise and fall.\n\nThe actress clutches at her throat, the hero's hand is shaking,\nThe iris shot grows narrower around the heroine's face,\nAnd still the pianist pounds and pounds, her concentration breaking\nInto pure momentum now\u2014no time, no space, no grace.\n\nThe final frame dissolves to white, her hands come down like thunder,\nThe keys still vibrate with the force of what she's left behind.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000105",
+      "topic": "a letter found inside a library book",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Bookmark",
+      "poem": "A letter slipped from Moby-Dick's last page,\nThe paper yellowed thin as moth-wing dust.\n\"Dear Tom, I've read these waters through my rage\u2014\nCome home. Come home. I've learned to learn to trust.\"\n\nThe ink had faded into something pale,\nThe postmark dated nineteen sixty-three.\nNo envelope, no answer to the mail,\nJust margin notes in crooked poetry.\n\nI held it like a thing that might combust,\nThis stranger's plea, this wrinkled artifact.\nHad Tom come home? Had he? I'd made a thrust\nTo put it back\u2014but couldn't. Not the fact\n\nThat someone loved enough to leave their mark\nIn borrowed words, in someone else's dark.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_001053",
+      "topic": "a moth trapped inside a lampshade",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Prisoner of Light",
+      "poem": "A dusty wing beats against paper-thin\nTranslucent walls that curve on every side.\nThe moth cannot perceive what holds it in\u2014\nOnly the source of what it can't abide.\n\nIt spirals upward toward the burning sphere,\nEach loop a tighter approximation of\nThe logic that compels it ever near\nThe very thing that it mistakes for love.\n\nThe filament glows orange, gold, then white;\nThe creature's body casts a shadow vast\nAgainst the shade\u2014a silhouette of flight\nThat moves in patterns broken, seizured, fast.\n\nOutside, the summer evening settles cool.\nThe lamp stays on. The moth repeats its rule.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000721",
+      "topic": "a comet seen from a nursing home window",
+      "form": "free verse with crisp line breaks",
+      "title": "The Visitor",
+      "poem": "A nurse adjusts the blinds. The comet swings\ninto the frame\u2014that dirty star that flings\nits tail like phosphorescence through the black,\nthe way her husband's Cadillac\n\nonce caught the streetlights on Mohawk Drive.\nShe leans, alive\nto something falling upward through the night,\nits icy dust precise and bright\n\nas any truth the doctor wouldn't say.\nTomorrow it will fade to gray,\nbut now it burns across the pane\nwhere fingerprints and rain\n\nhave left their marks. She knows the score:\nthe body's just a door\nthat closes slow. This light, though\u2014this\narrives as if to seal a kiss\n\nshe never got to give,\nproof that some things move, and live,\nand do not stay.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_001137",
+      "topic": "a tailor's chalk mark on dark wool",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Chalk Line",
+      "poem": "I draw this crooked seam across the nap,\nA ghost-white scratch upon the charcoal weave,\nAnd in that mark I read the final gap\nBetween what is and what you'll wear with ease.\n\nYour shoulder's broad\u2014the cloth will not forgive\nA quarter-inch of error in the cut.\nThis line is prayer made visible, alive\nOnly until the shears sever its strut.\n\nSee how the powder catches on the pile,\nHow soft the wool resists my urgent hand\u2014\nTomorrow when you've worn it for a while,\nYou'll never know the care on which you stand.\n\nThe chalk mark fades. The stitches hold. You move\nThrough crowded streets and no one asks the price\nOf every small precision I must prove\nWith this white ghost-line whispered once, then twice.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000275",
+      "topic": "a river under an abandoned bridge",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Trestle's Crossing",
+      "poem": "The river slides beneath the rusted span\nWhere no one walks and no one cares to cross,\nThe water dark as tea that's long gone tan,\nCollecting bits of foam and ashen dross.\n\nThe girders creak though nothing treads their seam,\nThe bolts have wept their red-brown oxide stain,\nWhile down below, the current splits the dream\nOf what the bridge once promised to obtain.\n\nA beer can tilts upon a moss-slick stone,\nThe current nudges it but will not take;\nThe bridge stands guard above the stream, alone,\nIts purpose lost, its faith about to break.\n\nYet still the water finds its ancient way,\nIndifferent to the structure's slow decay.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000900",
+      "topic": "a beekeeper removing a hive from a church wall",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Hive at Saint Catherine's",
+      "poem": "The beekeeper arrived at dawn to find\nTen thousand workers humming in the stone,\nA golden mass along the church's side\nWhere mortar crumbled and the bees had grown.\n\nHe smoked them gently, coaxed them toward the box,\nTheir anger dulled to something close to calm.\nThe priest stood back beyond the garden rocks\nWhile afternoon heat fell like benedictine balm.\n\nEach comb he cut with care, the wax so pale,\nThe larvae clustered thick as stars in rows.\nThe queen\u2014he knew her by her lengthened tail\u2014\nCrawled toward the dark where all the kingdom goes.\n\nBy sunset, hive and church were both made whole:\nThe wall was bare, the bees had found a home.\nHe sealed the box. One small thing heals the soul\u2014\nTo move what thrives and let it have its own.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

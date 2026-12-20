@@ -1,0 +1,61 @@
+{
+  "run": "opus46__case01_budget1000_seed0",
+  "call_idx": 1,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000161",
+      "topic": "two strangers sharing an umbrella",
+      "form": "elegy without overt sentimentality",
+      "title": "The Umbrella's Geometry",
+      "poem": "The rain finds its angle against your coat,\nfinds mine. We have not spoken names.\nYou hold the umbrella's wooden handle\u2014\nI notice the varnish worn smooth at the grip\u2014\nand I hold the fabric's edge, that particular\ncorner where the seam has started to fray.\nOur shoulders nearly touch. Nearly.\nThe street darkens with wet. A car passes,\nits tires hissing against the asphalt.\nWe walk toward nothing in particular,\ntwo points beneath the black silk,\nthe rain drumming its morse code above us.\nWhen we reach the corner where you must turn,\nyou angle the umbrella toward me\nas if passing a responsibility,\na small thing that has kept us\nfrom drowning, from being entirely alone\nin the falling of water, in the ordinary\ndisaster of weather. You go.\nI continue holding what you released,\nstill warm from your grip, still useful,\nstill nothing like gratitude or love.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000411",
+      "topic": "the moon over a laundromat",
+      "form": "imagist poem focused on concrete details",
+      "title": "Fluorescent",
+      "poem": "The moon hangs above the laundromat,\npale as a quarter dropped in slot number seven.\n\nInside, a woman folds fitted sheets\nunder lights that hum like refrigerators.\n\nThrough the window: the moon,\nindifferent to her creased fingers,\nto the lint floating through air\nlike small ghosts.\n\nA dryer tumbles\u2014\nthunk, thunk, thunk\u2014\nkeeping time with nothing.\n\nShe doesn't look up.\nThe moon doesn't look down.\n\nBoth of them keep their vigil\nover socks that have lost their pairs,\nover a forgotten chapstick in a pocket,\nover the plastic folding table\nthat holds everything temporarily.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001139",
+      "topic": "a tailor's chalk mark on dark wool",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "The Chalk Line Speaks",
+      "poem": "A whisper across weave,\na ghost of direction,\nmarking where the scissors should bite,\nwhere the seam will hold or give,\nwhere the body ends and the garment begins.\n\nIt accumulates\u2014\none line, then another,\ncrosshatching the darkness,\na map only the tailor reads,\nonly her fingers understand.\n\nThe chalk dust settles in the nap,\nimpossible to brush away completely,\na palimpsest of intentions,\nof all the bodies that came before,\nall the bodies still to come.\n\nIt waits under thread and pressure,\nunder the needle's violence,\nunder the steam that will erase it,\nthat must erase it,\nfor the coat to be finished, to be worn, to be real.\n\nBut it was there first\u2014\nthat pale scratch on darkness,\nthat small instruction\nthat made the invisible visible,\nthat held the shape before the shape held itself.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 2.0,
+      "prompt_id": "poetry_topics_forms_v1_001090",
+      "topic": "a wedding ring found in a swimming pool filter",
+      "form": "fragmentary modern lyric",
+      "title": "Caught",
+      "poem": "The filter holds it\u2014\ngold catching light through chlorine,\na small fist of promise\nin the basket with leaves,\ndead insects, a child's plastic toy.\n\nSomeone's finger went bare.\nSomeone dove.\n\nThe water was cold.\nThe water takes everything.\n\nNow it sits on the deck,\ndripping, ordinary as a button,\nas a coin someone threw\nfor luck and forgot.\n\nThe engraving inside\u2014\nthose two initials\u2014\nstill legible.\n\nStill meaning something\nto someone\nwho hasn't come back yet.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000905",
+      "topic": "a motel swimming pool in winter",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Deep End in December",
+      "poem": "The pool at the Marigold sits empty,\nits concrete basin cracked like a dropped plate.\nA beer can floats in three inches of sleet,\nslowly sinking. The diving board\nsags under snow that no one bothers to sweep.\n\nThe gate's been chained since September.\nStill, a kid found his way through the fence,\nleft footprints that filled with ice,\npressed his face against the office window\nwhere the owner sleeps in a vinyl chair.\n\nThe water line marks the tile,\nbrown as a bathtub ring,\na permanent ghost of August.\nLeaves mat the drain. A child's goggles\nrest on the ladder's second rung.\n\nBy spring, the pump will wheeze back to life,\nthe chlorine will bite the air again.\nBut tonight, the pool belongs to no one\u2014\njust the wind moving across it\nlike something that used to know how to swim.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

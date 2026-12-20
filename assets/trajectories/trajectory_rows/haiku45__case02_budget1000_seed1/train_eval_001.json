@@ -1,0 +1,116 @@
+{
+  "run": "haiku45__case02_budget1000_seed1",
+  "call_idx": 1,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000308",
+      "topic": "a museum guard at closing time",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Last Footsteps",
+      "poem": "The marble floor holds the day's scuffs\u2014\nsneaker prints, the smear of a child's palm\non glass I'll wipe clean in ten minutes.\nI walk the Egyptian wing alone now,\nmy shoes echoing off the stone faces\nthat have watched a thousand closings.\n\nThe afternoon light angles through skylights,\ngold on the sarcophagus's painted eyes.\nI check each room the way a shepherd counts,\nturning off spots above the portraits,\ntheir faces darkening into themselves.\n\nIn the Renaissance gallery, a bench still holds\nthe shape of someone's afternoon\u2014\na woman, I think, who sat for an hour\nin front of Artemisia's defiant brushstrokes.\n\nI wonder if she saw herself there,\nor if she was simply resting her feet.\n\nNow the building empties of breath but mine.\nThe guards before me left their coffee rings.\nThe ones after me will find my steps\npressed into the wax, already fading.\n\nOnly the paintings stay awake,\nwatching the dark come on,\nwaiting to be seen again.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001120",
+      "topic": "a meteor shower over a prison yard",
+      "form": "fragmentary modern lyric",
+      "title": "Yard Count at Midnight",
+      "poem": "<poem text>\n\nThe guard's flashlight catches\nnothing but air. Above,\na stone splits itself open\u2014\n\nwhite, deliberate. Then another.\nThe men stop pacing.\nFaces tilted like prisoners\nof something larger than wire,\nthan the concrete apron\nthey've walked a thousand times.\n\nSomeone whispers *wish.*\nSomeone else: *Don't be stupid.*\n\nBut the shower keeps\nits arithmetic\u2014each streak\na brief arithmetic of light\nthat doesn't care about the fence,\nthe razor ribbon, the locked gates\nholding their shapes like lies.\n\nA fragment lands somewhere\nin the yard. Warm. They don't touch it.\n\nBy dawn, the sky\nwill be ordinary again.\nThe count will resume.\n</poem text>",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001169",
+      "topic": "a pear tree beside a cemetery road",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What the Pear Tree Holds",
+      "poem": "The gnarled trunk splits like fingers gripping earth.\nThe leaves catch dust from the hearse tires.\nThe small hard fruit falls onto graves each September.\nThe roots push against headstones, patient, relentless.\nThe birds nest there and sing their sharp songs.\nThe moss creeps up the bark, green and ancient.\nThe branches bow toward the iron gate.\nThe blossoms come in spring, indifferent, abundant.\nThe shadow lengthens across the stone rows at dusk.\nThe rain pools at its base, dark and still.\nThe old man who tends it comes less often now.\nThe fruit splits open, sweet rot spreading.\nThe insects hum their migration through the limbs.\nThe pear tree remembers nothing, asks nothing, gives anyway.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000616",
+      "topic": "a pharmacy receipt used as a bookmark",
+      "form": "free verse with crisp line breaks",
+      "title": "Thin Keeper",
+      "poem": "The receipt from Walgreens marks page 47,\nits thermal paper already fading to ghost-white,\nstill showing the smudged time-stamp:\n2:14 PM on a Tuesday in March.\n\nIbuprofen. Cough drops. A greeting card\nsomeone never sent. The total: $18.43.\n\nI've read past this bookmark three times\nwithout removing it. The edges curl slightly,\nas if the pages are learning to hold it close.\nThe ink\u2014whatever temperature made it appear\u2014\nslowly erasing itself back into blank.\n\nSometimes I press my thumb where\nthe register pressed its thermal needle,\ntrying to feel the heat of that afternoon,\nthat small transaction that meant\nI had a body that ached,\nmoney enough to fix it,\nand somewhere to be.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000855",
+      "topic": "a fox crossing a soccer field at dawn",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "Fox Cuts Diagonal",
+      "poem": "A rust-colored shape breaks the white line,\npaws printing dew-dark tracks across the grass.\nThe fox doesn't hurry\u2014there's no whistle yet,\nno cleats thundering down the field.\nJust the mesh goal boxes standing empty,\nflags limp in the still air,\nand that low sun bleeding orange\nthrough the chain-link fence behind home plate.\n\nShe stops mid-stride near the penalty mark,\none ear swiveled toward the parking lot,\ntoward the sound of a car door closing.\nHer tail drags behind her like a feather duster,\nmatted and honest.\nThen she's moving again, faster now,\ncutting the corner where the sprinklers\nleft their silver signatures on the turf,\nheading for the woods where the field ends\nand the real hunger begins.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000779",
+      "topic": "a ferry horn in dense fog",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What the Horn Calls Through",
+      "poem": "The horn sounds and the pilings vanish.\nThe horn sounds and the water turns to milk.\nThe horn sounds and the woman clutching the rail cannot see her own hand.\nThe horn sounds and the seagulls scatter inland, their cries swallowed.\nThe horn sounds and the engine thrums through the deck plates into your sternum.\nThe horn sounds and someone's child asks why, why, why in a voice already frightened.\nThe horn sounds and the other ferry answers from somewhere in the gray, closer than comfort.\nThe horn sounds and the captain leans forward as if leaning could change what he cannot see.\nThe horn sounds and the fog presses thicker, tighter, a wet blanket wrapped around the vessel.\nThe horn sounds and you grip the cold metal until your knuckles bone-white against the rust.\nThe horn sounds and the two ships pass like held breath, like prayers, like only the sound between them keeping them apart.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000834",
+      "topic": "a burned cookbook in a rented room",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "What the Fire Found",
+      "poem": "The spine cracked open like a jaw mid-sentence.\nPages curled at the edges, brown as old teeth.\nSomeone's grandmother's annotations still visible\u2014\n*more salt*, *less time*\u2014in pencil that wouldn't burn.\n\nThe kitchen smelled like caramel and char.\nBeef bourguignon would never happen here,\nnot in this room where the hot plate\nsat in the corner like a sin.\n\nI found it under the radiator,\nhalf-swallowed by shadow.\nThe photograph of the cassoulet intact\u2014\nglossy, untouched, its beans still gleaming.\n\nThe recipe below it gone.\nJust ash filling the margin\nwhere someone once wrote the date,\ntried to make something matter.\n\nThe landlord never came back for rent.\nNeither did whoever owned this book.\nI placed it on the shelf anyway,\na monument to the temporary,\nto all the meals unmade\nin rooms that were never meant for living.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000742",
+      "topic": "a scarecrow after harvest",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Straw Man Left Standing",
+      "poem": "You tilt in November wind,\nyour burlap face gone soft as wet bread,\none button eye dangling on thread.\nThe field behind you is stubble now,\nthe corn you guarded all summer\nreduced to chaff the combine left.\n\nYour stick arms still reach sideways\nas if pushing away the crows\nthat no longer come, the harvest\nalready dragged to silos,\nand you remain\u2014\na loyalty no one asked for.\n\nStraw leaks from your collar\nin golden wisps that catch\non the fence wire, on themselves.\nYour flannel shirt, once bright red,\nhas faded to the color of rust,\nof things left out too long.\n\nHow you stand there, absurd and faithful,\ndoing your job for an audience\nthat has moved on, moved indoors,\nwhile the field freezes hard\nand your shadow grows thin\nas a pencil mark across the snow.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000147",
+      "topic": "a satellite burning up over the ocean",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "Last Transmission",
+      "poem": "I was a eye in the dark for seventeen years,\ncounting clouds, cataloging ice,\nmy solar panels drinking light\nwhile you slept in your beds.\nNow I am falling through the throat of atmosphere,\nmy aluminum skin blistering,\ncircuits screaming in frequencies\nno one will ever hear.\nThe ocean below is black glass,\nindifferent, already forgetting me.\nMy bolts are coming loose\u2014\nI feel them go, one by one,\nlike teeth from a burning mouth.\nThey told me I was important,\nthat I measured what mattered.\nBut here is what I know:\nthe sea does not care about data,\nand I am just rust now,\njust light breaking into smaller light,\njust noise becoming silence\nabove the waves that will close over me\nlike a hand closing on nothing at all.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000082",
+      "topic": "an old dog dreaming beside a stove",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Cast Iron",
+      "poem": "You squat there, black and heavy,\nyour belly warm as a mother's.\nThe old dog knows this\u2014\nhis muzzle rests on cracked paws,\none ear folded, the other slack,\nwhile your heat rises in waves\nthat smell of last night's cornbread,\nof bacon grease seasoned into your skin\nover forty years of mornings.\n\nHe dreams against your metal legs,\nhis paws twitching\u2014\nrabbit, or maybe the mailman\nwho stopped coming by years ago.\n\nYour surface is a map\nof spatulas and wooden spoons,\nsmall wars won by fire.\nYou have fed this house.\nYou have held what was raw\nand made it golden.\n\nAnd here in the winter dusk,\nthe dog curled at your base\nlike a offering,\nyou ask nothing of him but\nto be here,\nto be warm,\nto be the reason\nhis old body\nstops running.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

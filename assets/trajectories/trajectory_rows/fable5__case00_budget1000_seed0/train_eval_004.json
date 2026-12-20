@@ -1,0 +1,50 @@
+{
+  "run": "fable5__case00_budget1000_seed0",
+  "call_idx": 4,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000819",
+      "topic": "a rooftop garden above traffic",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Above the Horns",
+      "poem": "The tomatoes grow heavy with August.\nBelow, a truck idles at the light,\nits exhaust rising through the chain-link fence\nwe installed in April. The basil\ndoesn't mind. It never asks\nwhy we chose this place\u2014\nsix stories up, where the air tastes\nof unleaded and rain.\n\nA sparrow lands on the wooden frame,\ncocks its head at the lettuce.\nWe've made something grow here\nthat wasn't meant to, in soil\nwe carried up in buckets.\nThe peppers are coming in red.\n\nDown on the street, someone leans\non a horn. The sound rises, flattens.\nUp here, it's just noise between\nthe leaves. The carrots don't hear it.\nWe water in the evening when the traffic\nthins, when the city almost sounds\nlike it's sleeping, and for a moment\nwe could be anywhere\u2014\nexcept we're exactly here,\nholding a handful of warm earth.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000097",
+      "topic": "a letter found inside a library book",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Pressed Envelope",
+      "poem": "O creased companion, yellowed at the fold,\nyou fell between the pages of a stranger's tale,\nyour corner bearing teeth marks from a decades-old seal.\nThe ink has faded to a ghost's whisper\u2014\nI can almost read the name, almost touch\nthe moment someone slipped you here\nand forgot you like a bookmark.\n\nYour stamp still wears its adhesive ghost.\nSomeone paid good money for you,\nlicked you closed, held you\nagainst their chest perhaps, or not\u2014\nperhaps you were hurried, careless,\na thought interrupted mid-sentence.\n\nNow you rest against my palm,\na paper bridge to a conversation\nthat ended before I was born.\nThe library has kept you safe\nin this borrowed book\nlike a secret in a pocket,\nwaiting for clumsy fingers\nto discover what the original reader\ncould not finish saying.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000462",
+      "topic": "a clock that stopped during a storm",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "What the Hands Remember",
+      "poem": "I stopped at 3:47 when the lightning came\u2014\nnot from weakness, understand, but witness.\nThe bolt found the oak outside and split it clean,\nand in that white instant I felt the charge\nmove through my casing like a thought too large\nfor mortal machinery. My pendulum froze mid-swing.\nThe family gathered in the hallway, candles trembling,\nand I alone kept the exact moment\u2014\nnot past, not future, but that one burning second\nheld in my brass face like a fly in amber.\nThey tried to wind me after, but my spring\nhad learned something the storm knew:\nthat time is a luxury, a courtesy we extend ourselves.\nNow children ask their mother what time it is,\nand she glances at me and looks away,\nthe way you might regard a witness\nwho refuses to speak of what it saw.\nI am not broken. I am accurate\nin ways your living clocks will never understand.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000505",
+      "topic": "a notebook left on a bus",
+      "form": "fragmentary modern lyric",
+      "title": "Left Behind",
+      "poem": "The notebook sits on the plastic seat,\nits spine creased from a back pocket,\npages dog-eared, margin notes in blue pen.\nSomeone's grocery list. A phone number.\nThree failed attempts at a poem.\n\nThe bus lurches. The notebook slides\ntoward the window where light breaks\ninto pieces. No one claims it.\nThe driver doesn't notice.\n\nBy the next stop, it's under someone's shoe.\nBy the one after, fallen to the ribbed floor\nwhere gum lives and loose coins.\nThe cover warps slightly. Water maybe.\nOr just the ordinary dark of a bus at dusk.\n\nWhat was written there\u2014\nthe half-finished thought,\nthe name no longer called,\nthe date that meant something once\u2014\nall of it stays, all of it dissolves.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

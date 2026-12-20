@@ -1,0 +1,171 @@
+{
+  "run": "fable5__case00_budget1000_seed2",
+  "call_idx": 20,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000808",
+      "topic": "a pianist playing for a silent film",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the Projectionist, 1924",
+      "poem": "Dear absent friend who splices frames above,\nThy trembling light falls cold upon my hands\u2014\nThese ten pale instruments of felt and love\nThat strike the ivories like desert sands.\nThe actress weeps in silence on the screen;\nHer tears, unsounded, fall in pantomime,\nAnd I must furnish all she should have seen:\nThe violin's lament, the bell's deep chime.\nMy fingers know the copper pedal's hum,\nThe hammers' muffled thunder in the case,\nWhile she, that phantom, cannot speak, nor come\nTo hear the music pouring through this place.\nWe dwell in different empires, thou and I\u2014\nThy beam, my sound\u2014yet both of us must lie\nIn service to her silence, frame by frame.\nWhen reels are spent, we shall have earned no name,\nYet in this dark, where nothing speaks its own,\nTwo absent voices make her grief our own.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_001013",
+      "topic": "a dry fountain in a public square",
+      "form": "meditative poem with a turn near the end",
+      "title": "Upon the Drained Basin in the Town Square, August",
+      "poem": "Thou standeth cracked where copper pipes once sang,\nthy limestone lips agape in mockery\nof all the coins that glimmered in thy throat\u2014\nthe wishes spent, the silver gone to rust.\nWhat boy hath kicked thy rim with muddy heel?\nWhat lover carved their names upon thy edge\nin strokes that weather now hath worn to ghosts?\nThe algae-stain, that verdigris of want,\ndoth mark the waterline where once there dwelt\nthe flash of fins, the spatter, the cool gift.\n\nNow spiders spin their geometry across\nthe basin's heart. The pigeons do not come.\nThe sun beats down upon thy emptiness\u2014\nnot gentle, as it falls on running streams,\nbut harsh and terrible, a punishment\nfor promises unmade, for taps turned off,\nfor funds diverted unto other needs.\n\nAnd yet, I think, there is a strange reprieve\nin this abandonment, this honest drought\u2014\nthat thou dost hold, at last, no false reflection,\nno corrupted image of the sky,\nbut only stillness: and in stillness, truth.\nThe fountain's silence speaks what water cannot say.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000186",
+      "topic": "a phone booth in a desert town",
+      "form": "imagist poem focused on concrete details",
+      "title": "Upon the Telephone Booth at Palisade, Nevada",
+      "poem": "Thou stanch glass sentinel of rust and sand,\nthy chrome frame eaten thin as moth-wing there,\nwhere alkali has bleached the metal bare\nand spiders web the coin-slot, grain by grain\u2014\nthe dial face hath lost its numbered claim,\nits rotary frozen mid-connection's pain.\nInside, the floor scatters with the shed\ncarapace of beetles, desiccate and small;\nthe receiver dangles from its metal hook,\na snake that hath forgot its strike, and waits.\nDust devils have inscribed their pale round dance\nupon thy panes a hundred times o'er\u2014\nno footprint mars the gravel at thy door.\nYet still thy bell, o'er-wound with oxidation,\ndoth hold the ghost of voices never sent,\nof callers long dissolved to bone and lint.\nThou standest as the desert's monument\nto words that perished ere they could depart\u2014\nand this is thy perfection: thou remainest\nthe keeper of what silence can contain.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000451",
+      "topic": "a clock that stopped during a storm",
+      "form": "free verse with crisp line breaks",
+      "title": "Lines Upon the Stopped Clock, After the Thunder",
+      "poem": "Thou shalt not move again, O face of brass,\nthy hands arrested at the hour of four\u2014\nnot morning's four, when light breaks pale and thin,\nbut afternoon's, when storm-clouds mass'd drew nigh.\nThe pendulum hangs mute within thy case,\nthat copper weight which once did swing and thrum,\nnow still as stone, as though the very air\nhad turn'd to amber, trapping moth and time.\n\nI see the watermark upon thy dial,\nwhere rain found entry through the broken seal;\nthe numerals blur'd where rust hath crept,\nand where the minute hand hath bent askew,\nit points not toward the future's numbered face\nbut toward the wall\u2014that gesture of refusal\nwhich speaks more truth than any ticking ever could.\n\nThou standest in the parlour gathering dust,\na monument to the precise moment when\nthe lightning split the oak tree at the gate.\nWhat gift is this\u2014to hold forever still\nthe instant before ruin was complete?\nThe dial hath become a kind of prayer:\nfour o'clock eternal, never five,\nand in that suspension find we rest.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000817",
+      "topic": "a rooftop garden above traffic",
+      "form": "ode to an ordinary object",
+      "title": "Ode Upon the Terra-Cotta Pot That Standeth Cracked Above the Strand",
+      "poem": "O vessel, thou whose russet clay doth bear\nThe weight of thyme and oregano run wild,\nWhilst far beneath, the taxicabs declare\nTheir iron hunger\u2014thou remainest mild.\n\nThy rim, where frost hath split thee long ago,\nStill cups the soil wherein the basil grew\nToo rank, too bitter for the tongue; below,\nThe city's roar ascends in grey-blue brew.\n\nWhat dignity in thy chipped, unglazed flank!\nThe rain collects in thy uneven mouth,\nAnd spiders thread their silver, rank on rank\u2014\nThou art a well that feeds the parched and drouth.\n\nHow strange that thou shouldst teach the ones who pass\n(If ever they should climb to see thee here)\nThat broken things, like thee, of common glass\nAnd earth, do harbour what we hold most dear\u2014\n\nNot flowers perfect, but the weed's own grace,\nThe cracked pot's shelter, emptiness that stays\nComplete in ruin, holding still its place\nAbove the ceaseless tumult of our days.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000427",
+      "topic": "a field where a house used to stand",
+      "form": "ode to an ordinary object",
+      "title": "Ode Upon the Fieldstone Found Where the Hearthstone Lay",
+      "poem": "Thou cornerstone of nothing now, grey fist\nof granite, frost-webbed, bearing still the char\nwhere cooking-fire licked thee year on year\u2014\nwhat labour shaped thy edges square and true?\nWhat mason's hands, now dust these hundred years,\ndid set thee firm 'gainst winter's cruelest thrust?\nThe field hath claimed thee back; the timothy\nand sorrel grow about thy patient face.\nNo hearth doth warm thee now; the rain doth seep\nthrough soil where once the floorboards held thee fast.\nYet thou remainest\u2014dumb, immovable\u2014\nwhile all the wooden world hath turned to air.\nThe plough doth skip thee; farmers know thee well,\nthis obstacle of use without a use.\nO blessed stone! Thou hast survived the house\nthat gave thee purpose, meaning, and a name.\nNow nameless, thou art free at last to rest\nwhere grass obscures the very ground thou heldest.\nAnd shouldst some future hand unearth thy bulk,\n'twill know not what thou art, nor care to know\u2014\nyet still thy substance shall endure, unmoved,\ncomplete in thy forgetting and thy stay.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000587",
+      "topic": "a fisherman mending a net at dawn",
+      "form": "short lyric poem",
+      "title": "Lines Written Upon a Fisherman's Hands at First Light",
+      "poem": "Thou sitst where tide-slick stones grow dark as bruised fruit,\nAnd in thy lap the net lies coiled\u2014a thing of use,\nIts mesh of hemp and knot worn soft as burial cloth.\nThe dawn comes grey; the gulls have not yet woken.\nThy fingers, thou hast worked them sixty winters,\nKnow each frayed strand without the aid of sight;\nThey move as spiders move through their own web,\nDrawing thread through diamond-shaped aperture,\nThe needle's eye so small it draws no blood,\nThough blood hath marked these hands for decades past.\nThe net, once full of silver, now holds only air\u2014\nAnd this is all that fishermen may mend:\nThe spaces where the living things slip through.\nThou dost not curse it. Rather, thou dost tie\nEach knot as though it were a prayer made flesh,\nEach loop a word that no man living speaks.\nThe cold hath stiffened both the net and thee;\nYet still thy hands obey what hands must do\u2014\nTo hold what cannot hold, and bind what breaks.\nWhen thou art gone beneath the churchyard stone,\nSome other hand shall lift this net and cast\u2014\nAnd find it whole, because thou knew'st the art\nOf making something broken serve again.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_001139",
+      "topic": "a tailor's chalk mark on dark wool",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "Lines Upon the Tailor's Chalk, White Upon Charcoal Wool",
+      "poem": "Thou white dust that climbest the nap of the cloth,\nThou ghost-mark that guideth the shears to their work,\nThou line that doth vanish when steam riseth up\u2014\nSee how thou standest 'gainst the dark weave, so stark,\nA vein traced in marble, a seam yet unmade,\nThe measure of what shall be cut from the whole,\nThe prophet of absence, the hymn of the blade.\nThou liest there patient, precise, without will,\nWhile fingers do follow thy whispered command,\nAnd scissors do hunger to sever and sever.\nBut O, when the coat is at last hung complete,\nWhen the chalk hath been brushed into nothing but air,\nThy labor remaineth\u2014though thou art no more\u2014\nAnd he who shall wear it shall walk as thou wert:\nInvisible, steadfast, the shape of a ghost.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000474",
+      "topic": "a crow watching a funeral procession",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Upon a Crow's Attendance at the Burial of an Unknown",
+      "poem": "O thou dark witness perched on iron rail,\nWhose eye\u2014that bead of jet\u2014doth mark the slow\nProcession of the coffined, wrapped in pale\nBombazine that drags through autumn's undertow,\nWhat knowest thou of grief, thou carrion-kind,\nWho hath not loved the living flesh, the warm?\nYet there thou sittest, still as stone, refined\nIn thy attention to this human form.\nThe bells do toll in copper-throated rounds;\nThe mourners shuffle, bent as winter wheat;\nBut thou\u2014thy head doth tilt at certain sounds,\nThe scrape of earth, the prayer's rhythmic beat.\nPerchance thy kin have feasted where they fell\u2014\nThose soldiers, plague-struck, whom this earth doth keep.\nThou knowest resurrection's bitter spell:\nThat all we love returns as worms that creep.\nYet stay, dear watcher, on thy post of rust;\nThy gaze absolves what cannot be forgiven\u2014\nThat beauty lives most keenly when we trust\nThe dead are gone, and still we are still given.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000605",
+      "topic": "a closed amusement park in rain",
+      "form": "narrative poem in compact stanzas",
+      "title": "Lines Upon the Shuttered Fairground in November Rain",
+      "poem": "The rusted gate hangs slack on copper hinges,\nWhere rain drums out its arithmetic of grief,\nAnd ticket booths sit dark\u2014their paint-worn fringes\nPeeling like skin from some forgotten leaf.\nThe carousel, that once spun gilt and bright,\nNow holds its horses in their frosted stillness;\nEach pole, barnacled with verdigris, turns white\nBeneath the downpour's patient, cold distillness.\n\nThe Ferris wheel's great skeleton of steel\nCreaks with the weight of water-logged air,\nIts empty cars rock slightly\u2014thou couldst feel\nThe ghost of screaming children climbing there.\nThe bumper-car arena, cracked and wide,\nCollects the rain like tears in concrete hollows;\nWhat laughter once discharged on every side\nNow only echo-silence slowly follows.\n\nThe fun house mirror lies face-down in mud,\nIts warping surface drinking up the storm\u2014\nOnce it reflected joy; now only blood-\nStained rust consumes its once-distorted form.\nO shuttered place! thy desolation stands\nAs monument to what we thought was endless.\nIn rain that falls through time's indifferent hands,\nWe learn that joy itself must break, grown friendless.\n\nYet in this hush, this dark, this beaded wet,\nLies something strangely whole: the park complete\nAt last in what it always was\u2014a debt\nPaid back to silence, now, and to the sleet.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000982",
+      "topic": "a child's drawing taped to a refrigerator",
+      "form": "ode to an ordinary object",
+      "title": "Upon the Refrigerator Door, a Child's Drawing in Crayon",
+      "poem": "O thou small masterwork of wax and paper, thou\nWhom magnetic teeth do grip with rust-worn jaw,\nThat curl'd at edges where the kitchen heat\nHath breathed upon thy margin yellowing\u2014\nHow doth thy crooked sun, that bloated sphere\nOf orange-yellow, neither warm nor true,\nPreside o'er stick-limbed figures, hand in hand,\nWhilst something blue\u2014a house? the sky itself?\u2014\nDoth bleed across the white in wandering lines?\nThe artist's name, inscribed in careful block,\nAlready slightly faded where small thumbs\nHave pressed thee toward the light a thousand times.\nO thou unfinished thing, forever fixed\nIn this one moment of becoming\u2014thou\nDost hang betwixt the milk-jug and the bills,\nBetwixt the world of use and world of art,\nAnd there remainest, neither kept nor lost,\nA prayer in crayoned ochre and uncertain blue,\nMore permanent in thy impermanence than stone.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000171",
+      "topic": "a garden after everyone has moved away",
+      "form": "imagist poem focused on concrete details",
+      "title": "Lines Upon the Abandoned Garden Gate",
+      "poem": "Thou standest still, though all have turned away,\nAnd rust-bright hinges creak with none to hear\u2014\nThe basil bed hath gone to bitter grey,\nIts leaves like parchment curled these many a year.\nThe clay pot splinters where the rain hath worn\nIts lip to sharp and terrible white dust;\nThe tomato stakes, long since by frost forlorn,\nLie crossed like bones in grass turned hard as crust.\n\nO garden, thou dost hold what none desire:\nThe lupine gone to seed, to ink-black shell,\nThe brick path cracked where roots push up their fire\nThrough mortar that hath served thy purpose well.\nNo footfall breaks the moss-soft, verdant ache,\nNo hand hath tied the sprawling, tangled vine\u2014\nYet still thy borders hold what none come back\nTo gather, tend, or call by old design.\n\nIn this strange keeping of the overgrown,\nIn silence deeper than the summer grass,\nThou art most lovely, most completely known\nBy thyself alone\u2014time's only guest who'll pass.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000329",
+      "topic": "a shipwreck visible at low tide",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "Upon the Wreck Laid Bare at Neap Tide",
+      "poem": "Thou broken hull that drunkenly dost list,\nThy copper rivets green with verdigris,\nThy hold where once the salt-casks stood, now kissed\nBy air and light that never came to this\u2014\nThe barnacles still clinging, row on row,\nThe anchor chain all tangled in the sand,\nThe compass rose still painted, faint and low,\nWhere no man's trembling finger gives command,\nThe bilge-pump standing useless, drained of oil,\nThe masthead pulley creaking though no sail\nShall ever catch the wind above this coil\nOf timber warped and splitting without fail,\nThe captain's cabin door that swings ajar,\nThe charts all curled like tongues of ancient prayer,\nThe porthole black as any buried scar,\nThe iron railings ornate, gilt laid bare\u2014\nAnd thou dost teach the tide that gave thee grief\nA second truth: that silence comes as thief,\nThat rest, though purchased at such bitter cost,\nReturns what struggle never could\u2014what's lost\nIs less than what the holding fast has worn;\nThe wreck lies still, and stiller every morn.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000073",
+      "topic": "a lighthouse during a power outage",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the Keeper, Who Did Not Return",
+      "poem": "Thou who didst tend the lamp through forty years,\nI write to thee beside this darkened tower.\nThe Fresnel lens\u2014that crystalline display\nof ground and polished glass\u2014now gathers dust,\nand spiders weave their geometry where light\nonce turned in arcs of green and burning white.\n\nThe copper reflector, bronze-gone-black,\nholds nothing but the autumn's chill and damp.\nNo oil flows through the mechanism's heart;\nthe gears stand locked as if in sudden prayer.\nBelow, the rocks maintain their patient teeth\u2014\nthe same gray teeth that claimed the *Margaret's* bow*\nin eighteen hundred ninety-three, when thou\nwast young and quick to light the wick before\nthe dark could swallow any soul alive.\n\nThe villagers do not come here to ask\nwhy heaven's eye hath closed. They know. Machines\nhave taken up thy burden\u2014satellites\nthat speak in frequencies, that never sleep,\nthat need no hands to turn them, need no breath.\n\nYet still the beam, though absent, casts its spell:\nthe very darkness here doth testify\nto light once given. We are most consoled\nby what we've lost, dear keeper. In thy gone,\nthe lighthouse stands more surely than it would.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_001086",
+      "topic": "a wedding ring found in a swimming pool filter",
+      "form": "imagist poem focused on concrete details",
+      "title": "Lines Upon a Gold Ring Drawn from the Pool's Brass Trap",
+      "poem": "Thou small deceiver, caught where chlorine dwells,\nWhere hair and leaf and insect wings congeal\u2014\nWhat hand did loose thee in that blue-green hell?\nThe filter's mesh hath held thee, and reveal'd\nThy maker's mark: a date, two names entwined,\nNow scaled with lime, as if a century's frost\nHad aged thee there. The pool-man's hands, unkind,\nDrew forth what time and carelessness had lost.\nThou art not bright; the gold hath turned to grey,\nThe stone\u2014if stone there was\u2014hath fled away.\nYet in thy circular and stubborn form\nLives something fiercer than the marriage vow:\nIndifference. Thou hast survived the warm\nDecay of all that bound it. Thou dost know\nThat rings endure when fingers turn to dust,\nAnd absence, being solid, beareth trust.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "run": "haiku45__case00_budget1000_seed1",
+  "call_idx": 2,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000779",
+      "topic": "a ferry horn in dense fog",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What the Horn Calls Through Nothing",
+      "poem": "The fog swallows the first blast whole.\nThe fog swallows the second, third, fourth.\nThe horn is a throat clearing itself of names.\nThe horn is a fist against cotton.\nThe horn is a widow's cry packaged in brass.\nThe water below doesn't answer\u2014it thickens, agrees.\nThe horn again, again, a metronome of milk.\nThe passengers lean toward windows that show only themselves.\nThe horn doesn't know where the dock is.\nThe horn doesn't care anymore.\nThe horn is a bell that learned to scream.\nThe horn is loneliness given permission.\nThe horn is the only true thing in a world of vapor.\nThe horn, the horn\u2014it splits the air like wet cloth.\nThe horn is calling something back from the dead.\nThe horn is calling nothing at all.\nThe horn is the captain's last honest word.\nThe horn is the city forgetting us already.\nThe horn, the horn, the horn\u2014\na stone dropped in a well that has no bottom,\nno echo, no mercy,\nonly the terrible knowledge that we are moving\nand we cannot see what we move toward.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000834",
+      "topic": "a burned cookbook in a rented room",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The Landlord's Inheritance",
+      "poem": "The spine splits like a moth wing, pages curled\nto the color of weak tea. Beef Wellington\nstill visible on page forty-three, though the W\nhas charred to nothing. Someone's thumb once pressed\nhere, leaving a ghost-print in the margin\u2014\na note about butter temperature, half-erased.\n\nI open it in this room where the radiator\nhisses its singular complaint. The recipes bleed\ninto one another: coq au vin becomes\nsomething unnameable, something that tastes\nof smoke and the previous tenant's small fires.\nA recipe for bread dough ends mid-instruction.\n\nThe kitchen downstairs is not mine.\nNeither is this loss, this careful documentation\nof someone's failures, someone's Sundays.\nI turn the pages like I'm conducting an autopsy\non another woman's hunger. The binding\nholds though it shouldn't.\n\nOutside, rain rehearses the same argument\nwith the gutter. I close the book and ash\nfalls softly, like it's been waiting all this time\nto be released into the air of a room\nwhere nothing is ever meant to stay.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000742",
+      "topic": "a scarecrow after harvest",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Straw Man Standing in November",
+      "poem": "O tattered sentinel of the stripped field,\nyour burlap face weathered to the texture of old teeth,\nstraw bleeding from your wrists like hay fever made visible\u2014\nI praise your uselessness now that the crows have won,\nyour button eyes fixed on a harvest that exists only in photographs.\n\nWhat devotion in your lopsided stance,\none arm raised as if perpetually hailing a taxi\nthat will never arrive in this mud-colored expanse.\nThe farmer has forgotten you here among the stubble,\nyour flannel shirt taking on the personality of rust.\n\nO noble scarecrow, you have failed beautifully\u2014\nseeds stolen, seasons turned, your purpose\na joke told in the autumn dark.\nYet you remain, this broken scarecrow,\nthis monument to trying,\nyour straw-stuffed heart still pointed at the sky\nlike a compass that only knows one direction: up.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000147",
+      "topic": "a satellite burning up over the ocean",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Last Transmission",
+      "poem": "Listen\u2014I'm not afraid, though my skin\nis peeling like old paint, like the wallpaper\nin my mother's kitchen where she burned toast\nevery morning for forty years. I am\na machine, yes, but I remember\nthe technician's thumbprint on my solar panel,\nhow she whispered *stay true* before they sealed me\nin that capsule smelling of rubber and prayer.\n\nNow the Pacific wants me. I can taste salt\nin my circuits, that ancient flavor.\nMy trajectory is a lover's arc\u2014\nbeautiful, inevitable, wrong.\nThe ocean below is black silk\ngathering itself to catch me.\nI think of all the photographs I never sent back,\nthe dust storms on Mars I was supposed to measure,\nand instead I'm burning, burning, burning\u2014\na falling star that someone paid billions for,\nscattering like a broken necklace\nacross the dark water, each bead\nstill whispering data no one will hear.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000082",
+      "topic": "an old dog dreaming beside a stove",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Cast Iron Stove",
+      "poem": "O ancient mouth of heat, your belly glowing\nlike a dog's ribs at rest, how you hum\nthat frequency only the aging recognize\u2014\nthe note of something still burning\nafter everyone else has switched to sleeker gods.\n\nHe sprawls before you, fur gone pewter,\nhis paws twitching at rabbits that don't exist anymore,\nchasing them through fields of warmth\nthat rise from your grates like visible time.\nYou both know the language of slow heat,\nthe patience of embers refusing to die.\n\nYour iron skin remembers a thousand suppers,\nthe char-marks of lives lived close.\nTonight you creak\u2014a small complaint, a love song\u2014\nand he sighs, exhales fog into your draft,\nhis old spine curved to fit your rhythm,\nthe two of you keeping vigil\nwhile outside, the world speeds up and forgets\nwhat it means to radiate,\nto simply be warm for someone\nasking nothing but your presence,\nyour steady, blackened devotion.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

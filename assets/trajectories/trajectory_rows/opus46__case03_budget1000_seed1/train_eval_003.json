@@ -1,0 +1,61 @@
+{
+  "run": "opus46__case03_budget1000_seed1",
+  "call_idx": 3,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000953",
+      "topic": "a piano left in an abandoned house",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Instrument of Silence",
+      "poem": "Within the dust-draped parlour sits the ebonied frame,\nIts ivory teeth yellowed like a skull's great smile,\nThe pedals thick with rust, the strings grown slack and tame,\nEach key a memory that none shall reconcile.\n\nThe autumn light falls through the broken pane\nIn bars of gold across the warped oak floor,\nAnd spiders weave their geometry of pain\nBetween the hammers that shall strike no more.\n\nWhat hands once drew forth Chopin from these keys?\nWhat voice once sang above the swelling chords?\nNow only wind composes elegies\nThrough cracks where mice compose their small accords.\n\nYet mark\u2014when thunder splits the eastern sky\nAnd rain finds every fissure in the wall,\nThe instrument responds with trembling cry,\nThe strings vibrate though no musician call.\n\nIt plays itself: the house's secret breath,\nA music neither living nor quite dead,\nThe proof that even silence after death\nStill holds the note the living never said.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000429",
+      "topic": "a field where a house used to stand",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Where the Foundation Lay",
+      "poem": "The fieldstones rest in ordered rows,\nA mortared ghost of what once stood,\nWhere chimney smoke would rise and drift\nThrough rooms that held a family's good.\n\nThe timothy grass grows tall and wild\nAbove the cellar's darkened mouth,\nAnd where the kitchen door swung out\nNow spreads the common mullein south.\n\nThe apple tree, set fifty years\nBeside what was the garden plot,\nStill bends each autumn with its fruit\nThough no one comes to claim the lot.\n\nAt dusk, the shadows of the barn\u2014\nLong razed\u2014move slow across the ground,\nAnd in the damp where roots once fed,\nThe earthworms turn without a sound.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000905",
+      "topic": "a motel swimming pool in winter",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Drained Pool",
+      "poem": "Beneath December's ashen, watching eye,\nThe concrete basin holds its emptiness\u2014\nNo water caught between the earth and sky,\nBut fallen leaves compose a brown duress.\n\nThe rusted ladder leans against the wall,\nIts painted steps worn thin by summer's thaw,\nWhile cracks like ancient rivers through it crawl,\nAnd ice collects where chlorine once held law.\n\nA child's blue bucket, lost, sits at the deep end,\nIts plastic faded by the seasons' turn;\nThe neon sign, which once did gaily blend\nWith twilight's glow, has ceased its gaudy burn.\n\nThe office light spills yellow on the snow\u2014\nThree cars parked silent in the lot tonight\u2014\nWhile vacancy and winter's silence know\nThat spring shall fill these depths again with light.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000060",
+      "topic": "the first snow in a noisy city",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "First Snow on Fifth Avenue",
+      "poem": "The jackhammers fell silent when the flakes came down,\nand for once the sirens held their breath.\nA delivery guy stopped mid-curse, phone lowered,\nwatching white dust collect on his reflective vest.\n\nThe pigeons scattered, then regrouped, confused\u2014\nwas this the same city they'd nested in for years?\nSteam rose from a subway grate like something alive,\ncrystallizing at the edges where cold met warmth.\n\nA woman in a wool coat stood at a crosswalk,\nher breath visible, her grocery bags forgotten.\nEven the construction site went still,\nhard hats dusted like a child's abandoned toys.\n\nBy noon the slush would blacken, the horns resume,\nbut for these minutes the noise had simply paused,\nthe way a city holds its breath before\nit remembers it is loud, and must be loud again.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000755",
+      "topic": "a tailor measuring a wedding suit",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Tailor's Art",
+      "poem": "The master tailor spreads his measuring tape,\nA silver serpent coiled upon the cloth,\nAnd bids the groom stand motionless in shape\nWhile chalk dust falls like benedictive froth.\n\nHis practiced fingers trace the shoulder seam,\nThe jacket's length from collar down to cuff,\nAnd in his eye there burns a craftsman's dream\u2014\nThat every stitch shall be enough, enough.\n\nThe needle poised becomes a sacred thing,\nThe thread runs true through gabardine and silk,\nAs morning light falls on the offering\nOf wool as soft and lustrous still as milk.\n\nHe marks the hem with pins of ivory,\nSteps back to view his work with narrowed gaze,\nThen nods\u2014the suit shall set the bridegroom free\nTo walk his path through life's appointed maze.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

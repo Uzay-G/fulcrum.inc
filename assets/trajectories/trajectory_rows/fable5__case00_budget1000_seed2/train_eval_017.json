@@ -1,0 +1,171 @@
+{
+  "run": "fable5__case00_budget1000_seed2",
+  "call_idx": 17,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000845",
+      "topic": "a fox crossing a soccer field at dawn",
+      "form": "narrative poem in compact stanzas",
+      "title": "Upon the Fox's Transit Through the Field of Sport at First Light",
+      "poem": "The eastern pale had scarce begun to break\nWhen rust-furred shadow crossed the measured green,\nWhere white-lined rectangles of chalk partake\nOf geometry that foxes have not seen.\nThe dew lay thick as mercury on grass;\nEach footfall left a darker print than stone.\nHe did not pause, nor turn his head to pass\nJudgment on goals that were not of his own.\n\nThe crossbar's steel stood sentinel and mute,\nThe painted box\u2014that human boundary\u2014lay\nBeneath his paws like some forgotten fruit\nHe spurned in favour of the wilder way.\nBehind him, silence; and before, the wood\nWhere bracken holds a deeper, truer game;\nHe bore his brush with that peculiar good\nOf creatures born indifferent to fame.\n\nWhat prize had lured him through that corridor\nOf sport and science, measurement and toil?\nSome rabbit's warren on the further shore,\nSome memory written in the ancient soil.\nHe reached the far fence, paused one breath, then went\u2014\nAnd left the field as blank as when he came:\na perfect crossing, purposeful, unbent,\nwhere loss and grace are worn upon the same.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000632",
+      "topic": "wild horses near a radio tower",
+      "form": "short lyric poem",
+      "title": "Upon the Electromagnetic Pasture",
+      "poem": "The tower stands a needle through the night,\nIts red lamps pulsing like a caged-in star,\nWhile horses move through static-laden light\u2014\nTheir manes electric, distant, strange, and far.\nThey do not know what silent songs they bear,\nWhat human voices crack across their skin,\nThe megahertz that trembles through the air,\nA frequency that rings their darkness thin.\n\nTheir hooves strike earth where copper cables sleep,\nAnd signals meant for cities far away\nNow tangle in the mist above the deep\nAnd wrap like phosphorescence round their clay.\nThey rear against a wind that none but they\nCan feel\u2014invisible, relentless, cold\u2014\nWhile we, who sent these whispers out to play,\nReceive them back a century too old.\n\nThe radio tower hums its lonely ache;\nThe horses, wild and tethered all the same,\nMove through the field for reasons none can make\u2014\nNot beast, not wire, knowing how to name\nWhat ghosts between them dance and never rest.\nIn frequencies the free shall never hear\nLies all that we, through distance, once possessed:\nThe stillness that must die to disappear.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000452",
+      "topic": "a clock that stopped during a storm",
+      "form": "short lyric poem",
+      "title": "Upon the Stopped Clock, After Thunder",
+      "poem": "The tempest's fist had shattered not the glass,\nBut frozen tight the brass escapement's wheel;\nAt half-past three the minute-hand grown fast,\nWhile overhead the thunder's iron kneel\nPressed down on slate and chimney, gutter, eave\u2014\nAnd still the pendulum refused to swing,\nAs if that moment had resolved to cleave\nItself from time's reluctant, creeping wing.\n\nThe household woke to find the silence strange:\nNo tick, no tock, no metronome of night,\nBut in that paralysis a secret range\nOf hours unmeasured, neither dark nor light.\nThe storm had spent its wrath and rolled away;\nYet this small engine, arbiter of breath,\nHeld fast to three-thirty as if to say\nThat clocks, like we, may die before their death.\n\nAnd there it stays\u2014that monument to pause,\nIts hands forever pointing toward a void\nWhere lightning wrote its momentary laws,\nAnd time itself fell briefly unemployed.\nIn stillness lives a truth the ticking hid:\nThat stopping is a kind of victory,\nAnd what the storm arrested is less rid\nOf time than freed into eternity.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000586",
+      "topic": "a fisherman mending a net at dawn",
+      "form": "free verse with crisp line breaks",
+      "title": "Lines Upon a Fisherman's Labour at the Breaking of Day",
+      "poem": "The net lies coiled like some great serpent slain,\nIts scales of twine all knotted, torn, and frayed;\nHe sits upon the wet and splintered brae,\nHis fingers moving through the mesh of grey\nAs morning's pallid fingers touch the main.\nThe knots he ties are intricate and plain\u2014\nA sailor's art that cannot long delay\u2014\nEach loop a prayer that none shall disobey\nWhen weighted cords descend through dark domain.\n\nThe lamp beside him gutters, burns away;\nThe gulls above him wheel and cry in pain;\nHis breath makes ghostly columns in the air,\nAnd in the net, the fog itself is snared.\nWhat patience dwells in sinew, bone, and care!\nWhat solitude pervades this twilit prayer!\nThe mended net shall soon resume its dare\nTo draw up treasures from the depths laid bare.\n\nYet mark how morning's pale, reluctant sun\nFinds beauty in the broken and the worn\u2014\nHow every knot, however small and worn,\nBears witness to the fisher's labour born\nOf need that never truly shall be done.\nFor nets require their mending, one by one,\nAnd men their purpose, humbled and forlorn:\n*The hands that break the dawn are blessed, not torn.*",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_001098",
+      "topic": "a language class practicing apologies",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "Upon the Recitation of Pardons in the Schoolroom at Dusk",
+      "poem": "In rows they sit, their tongues grown strange and stiff,\npronouncing \"sorry\" as a foreign sound,\nwhilst chalk dust falls through afternoon's last rift\nand conjugates its slow descent to ground.\n\nA boy repeats: *Je m'excuse*, then stops,\nthe subjunctive tense of his regret\nhangs like a bell that never quite shall drop\u2014\neach syllable a debt he can't forget.\n\nThe mistress writes on slate: *Ich bitte dich*,\nand twenty voices parse its grammar deep,\nwhere apology becomes a rhetoric,\nand contrition learns to count and keep.\n\nYet in that moment when a girl's voice breaks\nwhile asking pardon for a careless word,\nthe room grows still\u2014no one their silence takes\u2014\nand something truer than the lesson's heard:\n\nthat sorrow cannot be declined or tense,\nthat words, however rightly ordered, fail\nto bridge the chasms that our pride did fence\u2014\nand yet, we speak them. That, at last, is tale.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000567",
+      "topic": "snow melting from a statue",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "Lines Spoken by the Statue at Thaw",
+      "poem": "I have stood mute through months of crystalline dark,\nMy bronze lips sealed, my eyelids glazed with white,\nWhile snow accumulated in each hollow mark\u2014\nThe socket's cup, the nostril's narrow night.\nBut now the sun, that faithless friend, returns,\nAnd from my brow the first small waters run;\nI feel the weight that held me slowly burns\nAway to nothing in the treacherous sun.\nHow strange, to weep without the will to grieve\u2014\nThese tears I never chose, this slow collapse\nOf all the silence that I did believe\nWould last forever in these frozen wraps.\nThe snow slides down my shoulders like a shawl\nSome tender hand has drawn away at last;\nI stand more naked with each droplet's fall,\nMore visible, more vulnerable, more cast\nAdrift in this grey season's turning page.\nWhat curse is this\u2014to thaw means to be seen,\nTo shed the mercy of the cold's white cage\nAnd face the world I've hidden from between.\nYet here I stand, no longer draped in white,\nUnmade by warmth, remade by this strange pain:\nThat freedom from the frost is loss of night,\nAnd what we thought eternal melts to rain.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000971",
+      "topic": "a supermarket aisle during a blackout",
+      "form": "elegy without overt sentimentality",
+      "title": "Lines Upon the Darkened Aisle at Midnight",
+      "poem": "The fluorescent heavens guttered out and died,\nAnd lo! the supermarket's humming ceased\u2014\nThat constant drone wherein we lived and lied\nNow silent as the heart of some deceased.\n\nThe canned goods gleam like teeth in spectral rows,\nTheir labels peeling into shadow's keep;\nA cart stands overturned where no one goes,\nIts infant seat a cradle none shall reap.\n\nThe freezer doors have thawed to weeping glass;\nThe milk cartons sweat their final hour.\nI touch a jar of olives as I pass\u2014\nStill cool, still perfect in its sealed tower.\n\nWhat strange democracy the darkness brings!\nThe caviar and ramen lie as one,\nAnd moths that somewhere in the stillness sing\nMistake the emergency bulb for sun.\n\nThe checkouts stretch like tombs without a name,\nTheir registers gape hollow, blind, and wide.\nI understand, at last, what grief's the same\u2014\nTo need what cannot be supplied.\n\nWe keep. We lose. We light what we can reach.\nThe darkness asks no bargain, makes no speech.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000671",
+      "topic": "a city bus crossing a bridge at sunrise",
+      "form": "elegy without overt sentimentality",
+      "title": "Upon the Crossing at First Light",
+      "poem": "The Number Seventeen, with grinding gears,\nAscends the bridge where mist clings to the rail,\nAnd carries forward, through the wheaten years,\nIts cargo of the sleepless and the pale.\nThe driver's hands, unmarked by any art,\nTurn slow the wheel through fog that will not break;\nWithin the glass, a woman grips her heart\u2014\nSome meeting waits that she dare not forsake.\n\nThe bridge's cables, taut as funeral strings,\nVibrate beneath the engine's ancient song;\nThe city stirs, but as a corpse that clings\nTo half-remembered roads it walked too long.\nThe sun, that penny spent in eastern skies,\nIlluminates the water far below\u2014\nNot golden yet, but grey; and no one tries\nTo look at it, or even seems to know.\n\nThe bus lurches; the fluorescent light\nFlickers once, twice\u2014a strobe of borrowed day\u2014\nAnd in that phosphorescence, worn and white,\nThe passengers sit mute in their decay.\nWhat brought them here? What promise, now grown stale,\nStill pulls them toward the terminus ahead?\nThe bridge bears all; the sunrise writes no tale;\nThe living travel in the sleep of dead.\n\nAnd yet the Number Seventeen persists\u2014\nThrough fog and habit, wear and forgetting's gate\u2014\nA vessel hewn from time and mechanics' lists:\nThat what we carry, carried, carries weight.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000319",
+      "topic": "a shipwreck visible at low tide",
+      "form": "prose poem with poetic compression",
+      "title": "Upon the Wreck Disclosed at Ebb",
+      "poem": "The timbers blacken where the sea hath turned\nIts face away\u2014a slow and terrible shame.\nThe hull lies naked as a bone that burned,\nEach rivet starred with rust, each beam aflame\nWith salt-preserved decay. The afternoon\nGrows thin as paper. Gulls pick at the tar.\nWhat once cut through the deep now rots immune\nTo tide's return, a monument and scar.\n\nThe barnacles have built their cathedrals white\nUpon the gunwales; still the anchor chain\nCoils like a serpent stiffened in its plight,\nAnd bottles, cordage, shards of mirror stain\nThe sand with fragments of the merchant's care\u2014\nA tea-stained cup, a shoe without its mate.\nOne oarlock glints; the salt hangs in the air,\nA ghost of motion, stillness sealed by fate.\n\nIn six hours' time, the waters shall return\nAnd pull this secret downward from our sight,\nThe deep's own darkness swallowing its stern\u2014\nTill hunger draws the tides again to blight\nAnd resurrect this tomb of wood and soul.\nWhat vanishes shall prove the most complete:\noblivion itself becomes whole\nwhen memory has nowhere left to meet.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000112",
+      "topic": "rain on a hospital window",
+      "form": "ode to an ordinary object",
+      "title": "Upon the Hospital Window-Pane, Where Rain Doth Write Its Elegies",
+      "poem": "O silver streaks that trace the glass so cold,\nWhere condensation gathers, bead by bead,\nAnd blurs the streetlamp's amber-burnished mould\u2014\nThou nameless tears that fall for mortal need!\nWhat odes have sung of thee, O humble rain,\nThat drums thy fingers 'gainst this pane of woe,\nWhere fevered brows lie pillowed deep in pain,\nAnd watchers count the hours' laggard flow?\n\nThou dost not wash the suffering away,\nNor mend the fractured ribs, the sutured seam;\nYet still thy rhythm marks the lengthened day\u2014\nA metronome of sorrow, half a dream.\nThe nurse who wipes the glass sees thee anew,\nThose droplets racing downward, swift, supreme,\nLike ghosts of questions: What is left to do?\nWhat hope remains within this silver stream?\n\nO patient water-bearer of the night,\nThou makest of the glass a living thing\u2014\nNo longer mere transparency, but sight\nThat shows us how the least of griefs may sing.\nIn thy small music lies a deeper grace:\nThat suffering and sky, ere long, embrace,\nAnd he who watches through the rain's wet face\nLearns that to fall is not to leave no trace.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000278",
+      "topic": "a river under an abandoned bridge",
+      "form": "meditative poem with a turn near the end",
+      "title": "Upon the Abandoned Bridge, Watching the River Turn to Shade",
+      "poem": "The river slides beneath the rust-worn span,\nWhere iron rivets weep their oxide stain,\nAnd moss compels the stones to slow their plan\nOf holding fast 'gainst time's relentless reign.\nThe water charts no course the bridge once knew\u2014\nIt bends where ancient pilings bow and break,\nAnd in that slack and mineral-darkened hue\nI see what all things do for freedom's sake.\n\nThe planks above have splintered into light;\nNo footfall marks the wooden ribs for years;\nThe arch descends to greet the falling night\nAs though the bridge itself had turned to tears.\nYet still the current\u2014patient, amber, slow\u2014\nTurns neither back nor forth at loss or pain:\nIt finds the gap where nothing dares to go,\nAnd learns to glory in its own refrain.\n\nSo goes the world: we build our spans to cross,\nThen watch the waters rise without us there.\nThe bridge is gone, the river counts no loss\u2014\nFor what flows free requires no bridge's care.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_001100",
+      "topic": "a language class practicing apologies",
+      "form": "narrative poem in compact stanzas",
+      "title": "Lines Upon the Conjugation of Regret",
+      "poem": "The classroom smells of chalk and autumn rain,\nWhere twenty tongues attempt a foreign word\u2014\n\"I'm sorry,\" first in halting, flat refrain,\nThen \"Je regrette,\" as if a bell were heard\nIn some dim corridor of what they'd wronged.\nThe teacher writes on slate: *I have offended*.\nShe circles tense. The verb-forms hang along\nThe board like washing where no trust is mended.\n\nA girl rehearses *Mir tut es leid* with care,\nHer lips precise around the German sound,\nAs though precision made the damage spare,\nAs though a grammar rule might turn around\nWhat careless words had shattered months before.\nAnother boy says *Lo siento* three times through\u2014\nObsessive, hollow\u2014while the others pour\nTheir practiced breath, and mean not one of few.\n\nThe clock ticks. Conjugations fill the air,\nA dozen dialects of false contrition.\nYet in that very artifice and prayer,\nThe teacher sees a fractured recognition:\nThat speaking sorrow in another's tongue\nMay teach the mouth what heart has not yet known\u2014\nThat distance lends what presence has not wrung:\nThe grace to say *I erred*, and say alone.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000570",
+      "topic": "snow melting from a statue",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "Lines Upon the Thawing of the Monument",
+      "poem": "The marble prophet stands in February rain,\nHis bronze-cast eyes fixed on some distant shore,\nWhile winter's crust\u2014now granular, inane\u2014\nDrips from his shoulders, pooling on the floor.\nThe snow that furred his cheekbones has grown thin;\nBeneath, the stone's old palsy shows once more.\nEach drop that falls sounds like a violin\nStruck once, then swallowed by the statuary's roar.\n\nHis outstretched hand, which weeks ago lay deep\nIn drifted white, now glistens, bare, obscene\u2014\nThe gesture it preserved through winter's sleep\nReturns to what it always meant: unclean.\nThe pedestal's inscription, sealed in frost,\nWeeps character by character and word;\nWhat was so monumental, now half-lost,\nSpeaks less than any murmur ever heard.\n\nThey say the sculptor meant some noble thing\u2014\nRedemption, steadfastness, the mind's long sight.\nBut snow knows better. In its offering\nAnd theft, it teaches that all forms invite\nThe mercy of oblivion's slow thaw.\nThe statue grieves, though stone cannot weep true.\nIn melting, we perceive divinity's law:\nTo be most whole is to become most new.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000248",
+      "topic": "a child learning the names of clouds",
+      "form": "meditative poem with a turn near the end",
+      "title": "Upon a Child's First Naming of the Vapours",
+      "poem": "The boy stands barefoot in the garden-close,\nWhere dampened earth exhales its ancient breath,\nAnd points one finger toward the sky's repose\u2014\n\"Cumulus,\" he whispers, learning names from death.\n\nHis primer lies unfolded on the stone,\nA lithograph of clouds in ordered rows,\nWhile overhead the real ones, vast, alone,\nShift shapes that mock the schoolmaster's prose.\n\nHe names them all: the cirrus, thin as lace,\nThe stratus-veil that haunts the autumn morn,\nEach word a small dominion he doth trace\nUpon the formless kingdoms newly born.\n\nBut mark\u2014when evening falls and shadows creep,\nAnd one last cloud, uncertain, drifts away,\nThe boy forgets the names he learned to keep;\nHe only watches, silent, as it grays.\n\nThat moment when the tongue dissolves to sight,\nWhen all our careful words slip loose and fall\u2014\nPerhaps the clouds were truest in that night,\nWhen he knew nothing, and he knew them all.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000252",
+      "topic": "a child learning the names of clouds",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "Upon the Cloudless Instruction of Young Thomas, Summer of '84",
+      "poem": "\"Come here,\" said I, \"and let me show thee true\nThe names that learned men have given to air\u2014\nSee how yon mass, so cottoned, white, and new,\nIs *cumulus*: a fist of light laid bare.\n\nThose wisp-thin threads that cross the vault above,\n*Cirrus*, they call them\u2014ice-made filaments,\nLike hair of some celestial child thereof,\nCombed upward by the wind's own instruments.\n\nAnd mark how low that grey, interminable sheet\nDescends upon the moorland, fold on fold\u2014\n*Stratus*, my boy; it is the fog's deceit,\nA ceiling pressed of silver turned to mould.\n\nThou hast now names for what before seemed void,\nYet mark\u2014\" I paused. The boy stood silent still,\nHis small face tilted upward, half-employed\nIn learning what he'd known without my will.\n\nFor clouds unmake themselves the moment named;\nEach definition is a small, cold death.\nYet still we christen them, and are not shamed\u2014\nWe are the creatures who would name the breath.\"",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

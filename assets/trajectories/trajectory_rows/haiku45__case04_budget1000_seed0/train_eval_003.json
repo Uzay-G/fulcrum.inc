@@ -1,0 +1,116 @@
+{
+  "run": "haiku45__case04_budget1000_seed0",
+  "call_idx": 3,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000765",
+      "topic": "a tailor measuring a wedding suit",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Seam of Things",
+      "poem": "The tailor kneels with pins between his teeth,\nchalk dust blooming from his fingertips\nlike pollen nobody asked for.\nYour arm extends. His measuring tape\npulls taut against your shoulder,\na ribbon that knows exactly what you are\u2014\nthe width of doubt, the length of promise,\nthe small slack where fear lives.\n\nHe marks the fabric with his white stick,\nquick X's and dashes, a language\nonly his hands understand.\nTurn, he says. Again. Hold still.\nThe suit hangs on you like a question\nnot yet asked. He adjusts the collar,\nsteps back, squints one eye closed\nthe way a carpenter checks for truth.\n\nThree weeks, he tells you, folding the jacket\ninto tissue paper soft as skin.\nThree weeks to make you ready.\nBut he's already seen it\u2014\nthe way the seams will find your spine,\nthe way the cuffs will frame your wrists\nlike an answer you didn't know you needed,\nlike proof that something broken\ncan be measured, matched, made whole.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000891",
+      "topic": "a beekeeper removing a hive from a church wall",
+      "form": "imagist poem focused on concrete details",
+      "title": "Removal",
+      "poem": "The wall weeps honey.\nSmoke curls from the tin can,\ngray ghost between brick and wing.\n\nHis gloved hand steadies the frame\u2014\nthousands of bodies\nsuspended on wax,\neach cell a hexagon of work.\n\nThe bees hum their single note,\na B-flat that doesn't change,\ndoesn't protest.\n\nHe lifts. The queen\nis somewhere in this geometry,\nthis trembling weight.\n\nBelow, the priest has left\na broom leaning against the door.\nThe sun angles through stained glass,\nthrows Mary's blue onto the ground.\n\nOne bee lands on his veil,\nwalks the netting like a pilgrim,\nfinds nothing and flies back.\n\nThe box closes.\nThe wall stands empty,\nits brick face still dark with residue,\nstill warm from ten thousand bodies.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000553",
+      "topic": "a map with one town circled",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Cartography of Want",
+      "poem": "Dear\u2014\n\nI found the map folded in your desk drawer,\ncreased at the edges like a letter read too many times.\nOne town circled in red pen, the ink pressed deep\nenough to mark the back of the paper.\nI traced it with my thumb\u2014that small imperfect ring.\n\nWas it the place you'd already been,\nor the one you meant to reach?\nThe roads leading away from it branch like veins,\nlike escape routes, like promises.\nI measured the distance with my finger:\none hand's width to the next county,\ntwo hand's widths to the coast.\n\nThe town has no name I can pronounce.\nThere's a river nearby, thin as a pencil line.\nThere are forests that bleed into white space.\nThere is your circle, patient and red,\nwaiting for something\u2014\n\na decision,\na departure,\na return.\n\nI've left the map exactly as I found it.\nI've circled nothing.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000586",
+      "topic": "a fisherman mending a net at dawn",
+      "form": "free verse with crisp line breaks",
+      "title": "Before the Light Breaks Through",
+      "poem": "His fingers know the knots\u2014\nthe ones that slip, the ones that hold.\nSalt has stiffened everything:\nthe net, his knuckles, the small hairs\non his forearms turned white and brittle.\n\nA needle thick as a thorn.\nTwine the color of old rope.\nHe pulls, the mesh draws tight,\na geometry of survival.\n\nThe harbor is still breathing fog.\nOne gull calls\u2014not yet joined by others.\n\nHe could be praying, the way his hands move,\nthe way his eyes stay fixed on the torn place\nwhere the reef tore through yesterday,\nwhere the grouper escaped in a scatter of scales.\n\nMend, mend.\nThe rhythm older than his grandfather,\nolder than the boat that groans beside him,\nolder than the market that will demand\nwhat this net brings back.\n\nWhen dawn finally splits the sky,\nhis work will be invisible\u2014\njust another net, just another boat,\njust another man who knows\nwhat it costs to repair\nthe space between hunger\nand the thing you're hunting.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000885",
+      "topic": "a broken umbrella in a subway grate",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "What Falls Through",
+      "poem": "The umbrella caught on the grate's metal teeth,\nred fabric torn like a mouth mid-scream,\nits wooden spoke bent into a question mark.\nSomeone had dropped it\u2014or let it go.\nThe MTA announcement crackled overhead:\n*doors closing, doors closing.*\n\nA woman in heels stepped over it.\nA kid pointed. His mother pulled him along.\n\nBy evening, rain pooled in its hollow.\nBy morning, the fabric had separated from the frame,\none panel hanging like a flag of surrender,\nthe rest just ribs, just skeleton,\njust the geometry of something that once kept the sky away.\n\nThe trains screamed past below.\nThe grate stayed open, indifferent.\n\nAnd the umbrella held the weather now instead of fighting it\u2014\nlet the gutters fill through it,\nlet the wind scatter what remained,\nlet the dark collect in its cup\nthe way it always wanted to.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_000447",
+      "topic": "the last peach at a roadside stand",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Keeper's Choice",
+      "poem": "I've watched it ripen since Tuesday\u2014\nthat one stubborn fruit hanging lowest on the wire,\nwhere the dust from Route 9 settles thick as pollen.\nThe others sold quick, grabbed by hands still warm from steering wheels,\nbit into before the customers reached their cars.\nBut this one: I left it. Told myself the stem wasn't ready,\nthe blush hadn't deepened enough, the sweetness needed one more day.\nTwo more days. A week now, if I'm honest.\n\nThe young mother came back yesterday looking for it\u2014\nremembered the particular weight of it in her palm,\nthe exact shade that reminded her of something,\nsome summer she couldn't quite name.\nI could have picked it for her. Should have.\nInstead I pointed to the bin of seconds,\nbruised and splitting at the seams,\nand watched her settle for less.\n\nTonight I'll take it down myself.\nWrap it in yesterday's newspaper.\nCarry it to the small room behind the register\nwhere I keep the things that are too perfect to sell\u2014\nthe flawless tomatoes, the unblemished eggs,\nthe last of anything worth keeping.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000965",
+      "topic": "a supermarket aisle during a blackout",
+      "form": "narrative poem in compact stanzas",
+      "title": "Fluorescence Gone",
+      "poem": "The freezer hums its last electric breath,\nthen dies. We stand in darkened rows\nbetween the cereal boxes and the light\nthat isn't coming back. Someone's cart\nkeeps rolling, slow, toward the far wall.\nA child asks why the milk has stopped\nits glowing. Why the numbers on the scales\nhave blinked to nothing. An old woman\ntouches cans of beans like braille,\nreading dates she cannot see. The automatic\ndoors hang open now\u2014slack-jawed,\nbreathing in the parking lot. We move\nthrough aisles like shipwreck swimmers,\nreaching for the shapes we know:\nthe familiar weight of soup,\nthe remembered curve of pasta boxes.\nSomewhere in the back, a manager shouts\ninto a radio that doesn't answer.\nAnd we keep shopping, fingers finding\nwhat our eyes forgot they needed,\nwalking deeper into this borrowed darkness\nas if the aisle will ever end.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001159",
+      "topic": "a pear tree beside a cemetery road",
+      "form": "prose poem with poetic compression",
+      "title": "The Pear Tree at Blackstone Road",
+      "poem": "The tree leans toward the iron fence as if listening to the names carved below. Its branches, gnarled and ancient, hold fruit that yellows in September like old teeth. A woman comes on Thursdays with scissors and a canvas bag\u2014she takes only what hangs lowest, what the tree seems to offer without resistance. The ground beneath is scattered with fallen pears, bruised and fermenting, feeding wasps and the small dark beetles that tunnel through the flesh. Nobody planted this tree here; nobody knows when. It simply grew, obstinate, beside the gravel path where people walk slowly, where they set down flowers that wilt in the heat. The pear tree has never asked for anything except water from winter rains. It has never cared which side of the fence holds the living, which holds the rest. Each spring it flowers white and indifferent, each fall it bears its weight again\u2014seed and sweetness persisting in the same earth that holds both forgetting and hunger.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000336",
+      "topic": "a grandmother's sewing drawer",
+      "form": "imagist poem focused on concrete details",
+      "title": "Thread Light",
+      "poem": "Drawer pulls open\u2014\nbrass handles worn smooth\nby decades of reaching.\n\nSpools nested like birds:\nnavy, forest, bone.\nA thimble dented\nfrom her right thumb.\nNeedles threaded and waiting,\neye to light.\n\nScissors with one blade longer\u2014\nthe way she liked them,\nsilver handles loose at the pin.\n\nButtons loose in a tin:\nmother-of-pearl from a coat\nno one wears anymore,\nblack plastic ones,\nwood ones stained amber.\n\nA scrap of gingham,\nfolded selvage to selvage.\n\nMeasuring tape coiled\nlike something that breathes.\n\nEverything here smells\nof cedar and rust,\nof the small repairs\nthat kept things together,\nthat kept going.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000258",
+      "topic": "an empty theater before rehearsal",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "Before the Lights",
+      "poem": "The stage holds nothing but its own shadow,\na darkness pooled beneath the grating floods.\nDust motes hang suspended in the beam\u2014\neach one a small decision not yet made.\nThe velvet seats sit facing forward, empty,\ntheir burgundy worn thin at every armrest\nwhere a thousand hands have gripped and released.\n\nA script lies open on the director's chair,\npages dog-eared, margin notes in fading pencil.\nOne line is underlined three times: *Remember.*\n\nThe curtain breathes against the painted flats.\nBackstage, a single shoe lies on the boards,\nsole worn smooth, waiting for a foot to fill it.\nThe air tastes of must and possibility,\nof all the words about to be spoken\nand all the silences between them,\nholding their shape like water before it spills.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "run": "opus46__case00_budget1000_seed0",
+  "call_idx": 3,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000447",
+      "topic": "the last peach at a roadside stand",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Stand-Keeper's Daughter",
+      "poem": "I won't mark it down. Let it sit there\nin the wooden crate where it's been three days,\nsoft as a bruise, the skin splitting gold.\nMy father would have sold it anyway\u2014\nbruises don't matter when the season's done.\nBut he's been gone since August, and I'm keeping\nthe stand open out of something like stubbornness,\nor habit, or the way you keep watering\na plant you know won't make it to spring.\nThe peach has drawn a small dark thread of juice\ndown the side of the crate. A wasp came this morning,\ncircled it twice, left. Smart creature.\nI've seen seven cars pass since dawn.\nNone stopped. I think that's what I wanted\u2014\nto prove the world would leave it be,\nleave something incomplete and sweet\nto rot in the August-heat-turned-September sun,\nto turn to nothing on its own terms,\nnot cut into portions, not divided,\nnot made useful. When it falls\u2014tomorrow, maybe\u2014\nI won't pick it up.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000965",
+      "topic": "a supermarket aisle during a blackout",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Fluorescent Dark",
+      "poem": "The lights cut out mid-aisle. A woman's hand\nfroze on the cereal box, mid-reach.\nWe stood in genuine black\u2014not night-black,\nbut the black of a switched thing.\n\nSomeone's cart rolled backward, slow.\nThe frozen foods hummed their last notes,\na descending chord. Milk sweated\nin the dark beside us, invisible.\n\nA child began to cry\u2014not scared,\nbut astonished at the absence.\nHis mother's voice came soft: Stay close.\nWe could hear each other breathing.\n\nThe manager's flashlight found the aisle,\nits beam a thin thing, insufficient.\nWe looked like shipwreck survivors\nstanding in our separate silences.\n\nNobody moved toward the exits.\nWe waited as if the darkness\nwere a guest who might still leave,\nas if light were something that returns.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001159",
+      "topic": "a pear tree beside a cemetery road",
+      "form": "prose poem with poetic compression",
+      "title": "Beside the Iron Gate",
+      "poem": "The pear tree leans toward the road where no one walks anymore, its branches heavy with fruit that falls and rots in the tall grass. Each September the wasps arrive, their bodies humming through the sweetness. The tree's bark is scarred from old pruning, from the hands of someone decades dead\u2014you can tell by the way the cuts have healed crooked, almost grotesque. One fruit hangs lower than the rest, splitting open where it hangs, and inside the flesh has turned to something dark and fermented. The tree produces anyway, year after year, as if it doesn't know the house beyond the gate is empty, as if abundance means anything here. A single pear, unblemished, catches the afternoon light. Nothing will pick it.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000336",
+      "topic": "a grandmother's sewing drawer",
+      "form": "imagist poem focused on concrete details",
+      "title": "The Drawer",
+      "poem": "Spools nested in their cardboard sleeves\u2014\nnavy, cream, a red gone rust.\nBone buttons loose in a tin,\nsome missing their partners.\nA thimble dented from decades,\nsilver worn to brass at the crown.\nNeedles threaded, abandoned mid-task,\nthe thread dried to brittle silk.\nScissors with handles worn smooth,\none blade slightly sprung.\nA measuring tape coiled tight,\nits numbers fading where fingers gripped.\nCloth scraps folded small,\nprints from dresses no longer worn.\nThe drawer smells of cedar and dust,\nof small decisions made and unmade.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000258",
+      "topic": "an empty theater before rehearsal",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "Before the Curtain",
+      "poem": "The stage holds dust like a held breath.\nOne spotlight pools on worn oak boards\u2014\nnobody asked for it, yet there it burns,\na small sun nobody will perform under.\n\nRows of seats face the emptiness,\ntheir red velvet mapped with spilled things:\ncoffee rings, a child's forgotten hair clip,\nthe particular debris of attention.\n\nIn the wings, a single rope hangs.\nThe fly system groans though nothing moves.\nA marked script lies on a music stand,\nsomeone's penciled notes in the margins\u2014\n*softer here, the audience won't follow otherwise*\u2014\nadvice for a voice that hasn't arrived.\n\nThe smell is old glue, canvas, the dark\nthat collects in theaters between lives.\n\nThen footsteps in the house. Keys turning.\nThe work begins before anyone speaks,\nbefore the first word troubles the air\u2014\nthis empty stage already holding\neveryone who will stand here, waiting.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000635",
+      "topic": "wild horses near a radio tower",
+      "form": "narrative poem in compact stanzas",
+      "title": "Signal",
+      "poem": "The mares grazed where the tower's shadow fell,\nits red paint peeling like old scars.\nA stallion lifted his head, ears swiveling\ntoward the hum that wasn't wind or water.\n\nThe broadcast climbed into the canyon\u2014\nvoices, music, the crackle of distant lives.\nHe stamped once, pawed the alkali dust,\nthen turned back to the difficult grass.\n\nAt dusk the tower blinked its warning eye,\nand still they stood there, dark and ordinary,\nasking nothing of the signal passing through.\nThe frequency that reached no one here.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000521",
+      "topic": "a kitchen light seen from the street",
+      "form": "elegy without overt sentimentality",
+      "title": "The Window at Dusk",
+      "poem": "A bare bulb burns behind the kitchen glass,\nmoths already gathering at the pane.\nSomeone moves past\u2014a shoulder, nothing more\u2014\nand the light swings slightly on its chain.\n\nThe counter holds what counters always hold:\na bowl of apples browning at the core,\na cloth abandoned near the stove's cold mouth.\nThe window frames it like a small tableau.\n\nI don't know who lives here, what they've lost,\nbut something in the way the light sits there\u2014\nnot welcoming, not quite indifferent either\u2014\nmakes me stop on the sidewalk in the dark.\n\nThe moths are frantic now, their wings a sound\nlike fingers tapping at the glass from inside.\nTomorrow someone will wipe down that counter.\nTonight the bulb just burns, and burns, and burns.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000699",
+      "topic": "a locksmith opening a stranger's door",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The Locksmith's Entry",
+      "poem": "The pick finds purchase in the cylinder's throat,\na small click, then the tumblers arrange themselves.\nHe doesn't look at me, just works the bolt\nthe way a surgeon doesn't see the patient whole\u2014\nonly the problem, the mechanism to coax open.\nThe door swings. Dust motes cross the threshold,\nlight from the hallway naming each suspended thing.\nHe hands me back my keys, says nothing,\nand I stand in the doorway of my own rooms\nlike someone arriving for the first time,\nseeing how the couch faces the window wrong,\nhow the lampshade leans, how nobody's lived here\nin ways that matter. He's already gone.\nI close the door softly, as if it might wake something,\nand turn the key from the inside, just to hear\nthat small click again\u2014proof I can still lock it.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000166",
+      "topic": "a garden after everyone has moved away",
+      "form": "free verse with crisp line breaks",
+      "title": "The Tomato Stake",
+      "poem": "The wooden stake still leans where she drove it\u2014\none season's work, the twine rotted to nothing.\nA few tomatoes have gone wild, split open\non the ground, their insides turned to sweetness\nthe wasps know about, the ants know about.\n\nThe rosemary has hardened into itself,\nleaves like tiny fists, the smell still sharp\nwhen you brush past. The patio cracks wider.\nA dandelion has planted itself between the stones\nwith the confidence of something that wasn't invited.\n\nThe gate hangs open on one hinge.\nSome mornings the sparrows gather on the fence,\nlooking at what they might take or leave.\nThe grass has conquered three square feet of path.\nThis is not sad. This is what happens.\n\nThe stake remains. It knows what it held.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000819",
+      "topic": "a rooftop garden above traffic",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Rooftop",
+      "poem": "The tomatoes hang like small red lights\nabove the avenue's exhaust and horn-calls.\nBees work the basil, indifferent\nto the gridlock thirty stories down.\n\nA woman kneels in afternoon sun,\nher hands dark with soil,\npinching back the suckers.\nThe plants don't know they're suspended.\n\nBelow, a siren rises and falls.\nHere, the only sound is water\nhitting the catch basin,\nthe small stones in it clicking.\n\nShe stands, brushes her knees,\nlooks at what she's made:\nthis green geometry of wanting\nto grow something real.\n\nThe city hums its gray note.\nThe garden holds its breath\nin the wind that carries\nneither blessing nor curse,\n\nonly the particular weight\nof a leaf, and the particular thirst\nthat asks so little\u2014\nlight, water, time.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

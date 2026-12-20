@@ -1,0 +1,116 @@
+{
+  "run": "opus46__case01_budget1000_seed0",
+  "call_idx": 13,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000974",
+      "topic": "a supermarket aisle during a blackout",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "The Aisle Without Light",
+      "poem": "The cereal boxes stacked in perfect rows,\nThe fluorescent hum that suddenly dies,\nThe shopping cart that nobody now knows\nHow to steer through darkness where it lies.\n\nA woman strikes her phone against her palm,\nThe blue-white glow reveals the frozen peas,\nThe jarred tomatoes standing rows so calm,\nWhile strangers' faces blur among the aisles.\n\nThe automatic doors have ceased to part,\nA man holds up a lighter, moths appear,\nThe bread aisle shadows swallow every cart,\nAnd someone's child begins to whimper near.\n\nThe freezer cases thaw in humid night,\nThe price tags float like fish in murky deep,\nA teenager still scans with dying light,\nWhile milk begins its slow, inexorable weep.\n\nThey stand among the inventory of want\u2014\nThe crackers, chips, the canned beans stacked so high\u2014\nAnd in this dark, they cannot quite supplant\nThe knowledge that the world moves on outside.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000328",
+      "topic": "a shipwreck visible at low tide",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the Drowned Captain",
+      "poem": "Dear Sir, the tide has left your vessel bare\u2014\nThe barnacled hull lists where children wade,\nAnd copper rivets catch the salt-bright glare\nLike coins strewn where the keel runs through the shade.\n\nThe name plate reads *Meridian*, half-submerged,\nYour cabin windows gape at gulls that wheel;\nThe anchor chain, where rust and kelp have merged,\nLoops through the sand like some forgotten reel.\n\nI walk the wreck each morning when the sea\nRetreats to show what storms have kept from sight:\nYour compass rose still points where you sailed free,\nBefore the rocks claimed you that winter's night.\n\nThe timbers smell of pitch and ancient brine;\nA child has left her bucket on your deck.\nI touch the wood and trace your fading line,\nThese last remains, this mathematical wreck.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000013",
+      "topic": "a train station after midnight",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter from Platform Three",
+      "poem": "The fluorescent tubes hum their electric prayer\nAs I wait here alone with my suitcase and doubt.\nA janitor pushes his cart through the air,\nAnd the departure board clicks all the names out.\n\nYou should see how the benches are worn smooth and gray,\nHow a coffee cup sits in the third row of seats,\nHow the schedule of trains that will never come today\nIs posted in glass where the cold air competes.\n\nThe station clock reads 2:47 AM,\nAnd I'm holding your letter, now creased at the fold.\nOutside, the city glows amber and dim,\nAnd the platform is empty, relentless and cold.\n\nI could board any train that would pull from this place,\nCould disappear into the dark and the track,\nBut I'm standing here still with your words on my face,\nWondering whether I'm going ahead or going back.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000903",
+      "topic": "a motel swimming pool in winter",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "Drained",
+      "poem": "The pool lies empty under January sky,\nIts concrete basin cracked in branching seams,\nA few brown leaves collect where water'd lie,\nAnd rust blooms orange where the metal gleams.\n\nThe diving board extends to nothing still,\nIts spring gone slack, its paint all peeled away,\nWhile wind moves through the chain-link with a shrill\nAnd empty lounge chairs face the shortened day.\n\nA child's pink float lies twisted in the deep,\nSun-faded, split along one weathered seam,\nThe office neon flickers as guests sleep,\nAnd ice forms at the edges of a dream.\n\nThe filter house stands silent, motor cold,\nIts pumps won't turn again till spring returns,\nWhile chlorine scent persists, sharp, thin, and old\u2014\nA ghost of summer that no one discerns.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000775",
+      "topic": "a ferry horn in dense fog",
+      "form": "fragmentary modern lyric",
+      "title": "Horn",
+      "poem": "The fog sits thick as cream in a white bowl.\nA sound cuts through\u2014not quite a cry, a moan,\ntwo notes that drag across the harbor's shoal\nwhere nothing's visible, just wet and stone.\n\nThe passengers press close against the rail,\ntheir faces bleached and featureless as plaster.\nThe horn sounds once, then twice into the gale,\neach blast a question nobody moves faster.\n\nBelow, the water laps against the hull,\ngrey silk that hides the pilings, hides the pier.\nThe engine's thrum becomes a kind of lull.\nThat horn again\u2014it's closer now, or near.\n\nA buoy clangs. A gull cries out in rage.\nThe ferry moves through nothing, page by page.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000235",
+      "topic": "the smell of oranges in winter",
+      "form": "fragmentary modern lyric",
+      "title": "December Citrus",
+      "poem": "The fruit sits split on grandmother's sill,\nIts bright torn flesh releases oils that spill\nAcross the cold glass where the frost has crept\u2014\nA warmth the winter air has never kept.\n\nThe peel curls back like something being born,\nEach segment glistens on that Sunday morn\nWhile outside, bare branches scrape the sky,\nAnd what grows sweet inside learns how to die.\n\nThe smell moves through the house in visible waves,\nThrough rooms that feel like small and separate caves,\nPast photographs of summers none recall,\nPast radiators ticking on the wall.\n\nOne half remains untouched upon the plate,\nIts juice already oxidizing, turning late\nTo brown along the cut, the bright exposed\u2014\nA small bright thing the season has enclosed.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000369",
+      "topic": "a mountain road blocked by fog",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The Road Dissolves",
+      "poem": "The asphalt climbs and disappears to white,\nA ribbon swallowed by the gathering gray.\nThe guardrail fades\u2014I cannot see its way,\nAnd headlights cut no path through gathered night.\n\nA mailbox stands alone, half-swallowed still,\nIts red flag bright against the clouded air.\nBehind it, pines dissolve to nothing there,\nAs if the fog erases up the hill.\n\nThe yellow line beneath my wheels grows thin,\nThen vanishes where mist pools deepest down.\nMy breath clouds glass. The world beyond the town\nHas closed its doors and will not let me in.\n\nI brake and listen to the engine cool,\nWhile moisture beads like sweat on metal chrome.\nThe mountain road has turned to something else\u2014\nA threshold where the solid world won't hold.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000443",
+      "topic": "the last peach at a roadside stand",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Last Peach",
+      "poem": "Beneath the canvas awning, worn and frayed,\nOne peach remains upon the wooden stand,\nIts skin the color of a fading jade,\nWith dust that settled from the morning's sand.\n\nThe vendor's gone\u2014his cooler locked away,\nHis scale and coins removed before the heat,\nThis fruit alone will greet the close of day,\nToo small, too late, for anyone to eat.\n\nI lift it gently; still it holds the warmth\nOf afternoon that peaked an hour before,\nThe fuzz against my palm feels soft as worn\nCloth from a childhood dress I can't restore.\n\nBut sweetness breaks when bitten\u2014juice that runs\nAcross my chin like tears I didn't cry,\nAnd suddenly I understand it comes\nTo this: the smallest things will make us sigh.\n\nI leave the stand without a word to say,\nThe peach consumed, the pit held in my hand,\nAnd know that nothing's wasted in the day\u2014\nSome fruit must fall for others in the sand.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000824",
+      "topic": "a rooftop garden above traffic",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "Rooftop Inventory",
+      "poem": "The tomatoes split their skins with summer's weight,\nwhile below, the horns accumulate and bleat.\nThe basil leaves are dusty from the street,\nand exhaust fumes rise to kiss the garden gate.\n\nThe lettuce grows in rows we've raked and straight,\nwhile sirens wail their two-note, rhythmic beat.\nThe bees still find the zucchini flowers sweet,\nthough brake lights flash and tempers escalate.\n\nThe carrots push their orange crowns through loam,\nwhile tailpipes spew their black and acrid cloud.\nThe morning glories climb their wooden frame,\nas traffic roars its endless, grinding song.\n\nThe peppers hang like lanterns, red and proud,\nwhile ten thousand engines shout my name.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000948",
+      "topic": "a piano left in an abandoned house",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Instrument",
+      "poem": "A piano sits in dust where sunlight breaks\nThrough water-stained and yellowed windowpanes,\nIts ivory keys like teeth that no one takes,\nIts pedals rusted into still remains.\n\nThe fallboard sealed against the moths and time,\nThe soundboard cracked in spiderwebs of grain,\nA music rack still holds a hymn sublime\u2014\nThe notes now blurred by seasons thick with rain.\n\nOne string vibrates when floorboards shift and groan,\nA single note that no one plays or hears,\nThe bench beside it holds no one, alone,\nA place untouched across a hundred years.\n\nThe hammers frozen mid-descent inside,\nTheir felt turned hard as bone, their springs gone slack,\nWhere someone's fingers once had learned to glide,\nNow only silence answers, turning back.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

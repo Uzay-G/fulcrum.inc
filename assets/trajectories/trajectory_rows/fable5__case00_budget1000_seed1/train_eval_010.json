@@ -1,0 +1,116 @@
+{
+  "run": "fable5__case00_budget1000_seed1",
+  "call_idx": 10,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000520",
+      "topic": "a kitchen light seen from the street",
+      "form": "fragmentary modern lyric",
+      "title": "Transfiguration Through the Kitchen Window",
+      "poem": "The bulb\u2014a eucharist of filament,\nglowing in its frosted globe.\nFrom the street, I am the penitent,\npressed against the dark's confessional glass.\n\nInside: the altar of linoleum,\nbread crumbs scattered like relics,\na knife crossed against the cutting board.\n\nSteam rises\u2014incense from the kettle's throat.\nThe light pours through cheap curtains,\ndust motes caught mid-genuflection.\n\nSomeone moves past the window\u2014\nshadow-priest, shadow-hymn\u2014\nhands reaching for a shelf\nas if toward a tabernacle.\n\nThe ordinary spoon catches fire.\nA saucer becomes a paten.\nWater boils into psalms.\n\nAnd I, outside in the December cold,\nwitness the illuminated mystery,\nthe small consecration no one meant to offer,\nthe cathedral built of want and steam and yellow light.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000925",
+      "topic": "a telescope pointed at a cloudy sky",
+      "form": "fragmentary modern lyric",
+      "title": "The Lens as Reliquary",
+      "poem": "The tube stands upright\u2014a pilgrim's staff,\nits brass mouth open to receive\nwhat will not come. Gray veil upon veil.\nThe eyepiece, that small cathedral,\nholds nothing but dust motes, suspended\nlike the Blessed Sacrament in air.\n\nI have genuflected here before.\nAdjusted the focus ring as one turns\na censer\u2014back and forth, back and forth\u2014\nseeking the moment of transubstantiation\nwhen cloud becomes revelation.\n\nInstead: the grey obscurity.\nThe heavens' closed door.\n\nYet isn't this the vigil?\nIsn't this the patient watch\nbefore the Resurrection?\nThe clouds themselves\u2014\naren't they the veil of the Temple,\nthick with incense, impenetrable?\n\nI lower my eye to the lens again.\nIn the darkness of that small glass,\nsomething glimmers. Not stars.\nNot yet. But the waiting itself\nhas become a kind of hymn\u2014\nwordless, persistent, dust ascending.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000374",
+      "topic": "a mountain road blocked by fog",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "Litany of the Obscured Pass",
+      "poem": "Blessed are the stones that vanish into cloud,\nthe guardrail posts that stand like pilgrim markers,\nthe yellow line that reads its psalm to no one.\nBlessed is the fog that settles on the asphalt,\nthick as incense in the nave at Compline,\nblessing and obscuring, obscuring and blessing.\n\nWe climb through the veil\u2014\nthrough breathed-upon glass,\nthrough the whitened reliquary of air,\nthrough switchbacks that feel like stations of ascent,\neach turn another genuflection,\neach hundred feet another rung toward the invisible altar.\n\nThe windshield wipers beat their liturgy:\nwipe and return, wipe and return,\na rhythm old as the monk's chant,\nold as doubt made manifest.\nBehind us, taillights glow like votive candles,\nsmall communions of light in the murk.\n\nThe road narrows. The pressure builds\u2014\nthe pressure of not knowing\nwhat stands beyond the next cathedral of mist,\nthe pressure of the unseen drop,\nthe pressure of the summit we cannot see,\nthe pressure of grace that asks us to continue\n\ninto the impenetrable host,\ninto the consecrated blindness,\ninto the silence where all pilgrims kneel.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000364",
+      "topic": "a mountain road blocked by fog",
+      "form": "prose poem with poetic compression",
+      "title": "The Veil at the Mountain Gate",
+      "poem": "The fog descends like incense from an unseen censer, thick and liturgical, transforming the asphalt into a psalm of grey. Where the road bends upward into cloud, the striped barriers stand as twin altar candles, their reflectors burning red in the murk. A truck idles at the barricade, its brake lights glowing like sanctuary lamps before a reliquary no pilgrim can enter. The mountain has drawn its veil\u2014not in punishment but in annunciation, in the ancient language of the obscured. Somewhere beyond this communion of mist and stone, the peaks hold their silence like the Host held aloft. A sign reads ROAD CLOSED, its words a liturgy of restraint. The fog thickens. A raven calls. The faithful wait.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001028",
+      "topic": "a campfire ring filled with rainwater",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Chalice of Ash",
+      "poem": "A blackened ring of stone, the altar's hem,\nholds rainwater like wine in a vessel blessed\u2014\neach droplet a small host of light,\nthe sky's own communion descending.\nThe charred logs lie like relics,\ntheir ash a grey dust of incense\nrising in memory of what burned here.\nI kneel at this accidental shrine,\nwatching how the water catches the clouds,\nhow silence pools deeper than any well.\n\nThen\u2014a leaf falls through its surface.\nThe circle ripples, breaks, reforms.\nI understand then that nothing holds still,\nthat even the most sacred vessels spill,\nthat the altar was never meant for keeping,\nonly for this: the receiving,\nthe brief and trembling yes\nbefore all things return to the sky,\nleaving us on our knees\nin the smoke-scented dark,\ngrateful for what we could never hold.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000342",
+      "topic": "a grandmother's sewing drawer",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Keeper Speaks from the Sanctuary of Thread",
+      "poem": "I am the custodian of these relics\u2014spools\nlike tiny chalices filled with the blood\nof a thousand garments mended. See how\nthe needles genuflect in their paper sleeves,\nhow the thimble catches light like a bell\nthat called her to this altar every evening.\nThe buttons\u2014oh, the buttons are the hosts,\neach one a communion wafer she pressed\ninto cloth to hold what was torn together.\nI open this drawer as a priest lifts a chasuble,\nand incense rises: the ghost of her lavender,\nher breath still blessing these brass scissors.\nThe measuring tape\u2014a ribbon of smoke\nspiraling down through decades\u2014marks\nwhere she knelt at the hem of our inheritance.\nThese bobbins wound tight as prayer beads,\nthese scraps folded like reliquaries:\nshe transformed nothing into grace,\nneedle by needle, stitch by sacred stitch.\nAnd now I am the thurifer of her silence,\nswinging the censer of this drawer open,\nletting light dust fall where her hands\nonce consecrated the ordinary into whole.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000002",
+      "topic": "a train station after midnight",
+      "form": "short lyric poem",
+      "title": "Midnight Station",
+      "poem": "The platform: a cathedral floor of scuffed tile,\neach footstep an acolyte's whisper.\nAbove, the departure board's amber psalms\nflicker in the vaulted dark\u2014\n*Gate 7, Gate 9*\u2014\ntheir light a censer swinging through the nave.\n\nA solitary passenger kneels on the bench,\nhead bowed, luggage like an offering at his feet.\nThe ticket-taker's lamp casts a halo\nacross the empty waiting room,\ndust motes rising like incense\nthrough the still, consecrated air.\n\nThe rails themselves\u2014two silver relics\nstretching into night's immensity,\ncold as communion silver burnished smooth\nby ten thousand pilgrims' journeys.\n\nWhen the train arrives, it comes as annunciation:\na distant rumble, then the tremolo\nof brakes releasing their ancient hymn,\ndoors opening like the lips of some great altar\nadmitting the faithful into resurrection\u2014\nthat dim interior gleaming with promise,\nwith the resurrection of arrival,\nwith the mystery of elsewhere made manifest.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000186",
+      "topic": "a phone booth in a desert town",
+      "form": "imagist poem focused on concrete details",
+      "title": "The Booth at Dusk",
+      "poem": "The phone booth stands\nlike a reliquary\u2014\nglass clouded with dust,\nmetal frame oxidized\nto the color of old prayer books.\n\nInside, the receiver hangs\na small chalice.\nCoins rest in the slot\nas offerings before\nan altar of connection.\n\nThe dial face glows pale\nas a communion wafer.\nFingerprints mark the glass\nlike the touch of pilgrims\non cathedral stone.\n\nAt sunset,\nlight pours through\u2014\ndust motes ascending\nlike incense\nthrough the booth's\nnarrow sanctuary.\n\nNo one calls.\nNo one answers.\n\nThe silence deepens,\nsacred and austere,\nholding the memory\nof voices\nthe way a reliquary\nholds a saint's bone\u2014\nwhite, patient, waiting.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000170",
+      "topic": "a garden after everyone has moved away",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Abandoned Garden's Liturgy",
+      "poem": "The gate hangs open like a reliquary's lid.\nTomato stakes stand in their neat communion rows,\neach wooden cross casting a shadow-psalm\nacross the fallow altar of the bed.\n\nBindweed winds the fence in penitential rope.\nA child's red watering can, filled with rain,\nholds its small consecration\u2014\nlight breaking through the dented rim like stained glass.\n\nThe rosemary has grown wild, a thurible\nreleasing incense no one kneels to smell.\nHollyhocks push through the path's cracked stones\nlike risen flowers of the body, insistent, transformed.\n\nIn the corner where the apple tree still stands,\nits fruit falls and ferments in the grass\u2014\na wine-dark offering no priest will lift,\nno lips will taste the mystery of its sweetness.\n\nThe air itself feels hallowed here,\ndust motes drifting through the afternoon,\nsmall hosts of light ascending\nover the abandoned stations of the hoe and spade.\n\nOnly silence tends it now,\nthat solemn guest who knows the work of grace\u2014\nhow absence becomes a kind of prayer,\nhow empty hands still learn to bless.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_001062",
+      "topic": "a moth trapped inside a lampshade",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Moth's Liturgy",
+      "poem": "I have entered the tabernacle of light,\nthis pleated sanctuary where the holy flame\ntrembles behind its translucent veil.\nMy wings\u2014these dusty reliquaries of flight\u2014\nbeat against the blessed circumference,\nleaving faint ash-marks upon the linen walls\nlike the fingerprints of pilgrims on cathedral glass.\n\nThe heat descends, a pentecost of warmth.\nI am transfigured here, made luminous,\nmy body become a small consecration\nburning at the altar of itself.\nOutside, the world recedes to shadow-prayer,\nbecomes the dark nave I have abandoned.\n\nEach circuit of this globe is a processional,\na stations-of-the-cross in miniature\u2014\ntouching the hot meridian again and again,\nmy antennae reading the air's dim psalms.\nHow the light sings. How it calls.\nHow I cannot turn away from what will consume me,\nthis radiant host that leaves me\nforever kneeling at its luminous rail,\nmy small dust settling like incense\ninto the still, unbothered air.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

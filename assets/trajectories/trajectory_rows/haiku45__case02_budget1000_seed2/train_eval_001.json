@@ -1,0 +1,61 @@
+{
+  "run": "haiku45__case02_budget1000_seed2",
+  "call_idx": 1,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000629",
+      "topic": "a pharmacy receipt used as a bookmark",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What the Pharmacist Knows",
+      "poem": "A bookmark holding page 47, where the woman stopped reading\u2014\nthe receipt creased at the fold, thermal paper already fading,\nItem: Omeprazole 20mg, refill authorized,\nItem: Hydrocortisone cream, the rash spreading up her neck,\nItem: Melatonin 5mg, nights she couldn't close her eyes,\nItem: one tube of toothpaste, fluoride, mint, ordinary,\nthe date stamped in faint purple\u2014March, three years ago,\nthe page number 47 still marked, the book unopened since,\nItem: copay $12.50, subtotal before insurance,\nand between the lines, the gap where she meant to return,\nwhere spring turned to winter turned to spring again,\nwhere the prescription counter's fluorescent hum continued,\nwhere someone shelved the book on the nightstand\nand forgot to turn the page, forgot the woman's fingers\nholding the receipt like a promise, like proof\nshe was once the kind of person who read novels,\nwho took her medications in order, who planned ahead,\nthe thermal paper dissolving into blank whiteness,\nthe text illegible now, the visit number gone,\nonly the ghost of pharmacist's initials remaining,\nonly the bookmark staying, pressing the spine\nat that one page 47, at that one stopped moment,\nat the exact place where she decided not to continue.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000701",
+      "topic": "a locksmith opening a stranger's door",
+      "form": "elegy without overt sentimentality",
+      "title": "The Locksmith's Elegy",
+      "poem": "He carries his leather pouch worn soft as chamois,\njingling with picks like a jailer's opposite.\nThe door is oak, the paint curling at the jamb\u2014\nsomeone lived here who didn't sand it smooth.\nHis rake slides in, false teeth seeking the pins.\nThe cylinder turns. He hears the deadbolt yield\nthe way a surgeon hears a rib crack open.\n\nInside: the smell of closed rooms, copper pipes,\na kitchen calendar stopped at March.\nHe doesn't look at photographs or bills.\nHis work is the threshold itself\u2014that moment\nwhen tumblers align and the mechanism surrenders.\nA stranger's lock knows him better than lovers do.\n\nHe leaves the key on the counter.\nThe door swings open to darkness that isn't his.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000669",
+      "topic": "a city bus crossing a bridge at sunrise",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The 6:47 from Downtown",
+      "poem": "The bus exhales diesel across the bridge's spine,\nits windows holding the sky's brief violet skin.\nA woman's coffee cup trembles in the wire rack\u2014\nbrown liquid catching the first angle of light.\n\nBelow, the river is still black, still sleeping.\nAbove, a gull cuts the air with one sharp cry.\n\nThe driver's hands, weathered as dock rope,\nturn the wheel by fractions. The bus leans\ninto the curve where steel cables sing their thin note.\n\nA man presses his forehead to cold glass.\nHis breath fogs a small circle that erases itself.\n\nThe sun breaks the far tree line\u2014not gentle,\nnot soft\u2014a rupture of orange that spills\nacross the water's wrinkled face.\n\nThe bus carries forty bodies toward their separate days,\neach one suspended for this moment\nbetween the city they've left\nand the city that's waiting.\n\nThe bridge holds them all equally.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000406",
+      "topic": "the moon over a laundromat",
+      "form": "free verse with crisp line breaks",
+      "title": "Fluorescent Witness",
+      "poem": "The moon hangs above the laundromat\nlike a chipped dinner plate someone forgot\nto claim from the lost and found.\n\nInside, a woman folds a fitted sheet\u2014\nthat impossible origami\u2014her hands\nmoving in the ancient geometry\nher mother taught her.\n\nThe dryers tumble their hot breath.\nA child presses his face to the window,\nwatching quarters disappear\none silver eye at a time.\n\nOutside, the moon doesn't blink.\nIt watches the steam rise and vanish,\nwatches the fluorescent panels flicker\ntheir tired electric hymn,\nwatches the woman's shoulders drop\nwhen she finally gives up on the sheet,\nrolling it into a ball like she's giving in\nto something.\n\nThe moon knows what lives inside\nthose machines\u2014the lint, the lost buttons,\nthe love notes left in pockets.\n\nIt will be there tomorrow night too,\nindifferent and pocked,\nkeeping its vigil over this ordinary place\nwhere people pay to make things clean.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000033",
+      "topic": "moss growing over a broken machine",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "What the Gear Forgot",
+      "poem": "The stamping press sits in the north corner,\nits cast iron shoulder thick with chartreuse felt.\nMoss has claimed the pivot bolt, softened\nthe geometry of teeth. Where oil pooled,\nsmall reservoirs now hold water bright as mercury.\nA single fern frond emerges from the crankshaft hole,\nunfurling in the dark.\n\nThe machine remembers pressure\u2014\neach strike a small violence\u2014but the moss\nknows only patience, knows that stone\nbecomes soil becomes velvet becomes\na place where seeds catch and root.\nThe factory whistle stopped decades ago.\nNow the only sound is drip,\nthe machine's slow drink of rain,\nand underneath, the quiet multiplication\nof cells so small they could be breath,\ncould be forgetting,\ncould be the earth's first draft\nof taking something back.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

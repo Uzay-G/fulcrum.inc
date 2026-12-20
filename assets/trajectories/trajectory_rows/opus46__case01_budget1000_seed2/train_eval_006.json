@@ -1,0 +1,171 @@
+{
+  "run": "opus46__case01_budget1000_seed2",
+  "call_idx": 6,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000047",
+      "topic": "the first snow in a noisy city",
+      "form": "short lyric poem",
+      "title": "Hush",
+      "poem": "The jackhammer stops mid-shriek.\nA single flake lands on the hot pretzel cart,\nvanishes.\n\nThe crosswalk signal's chirp\nsoftens under white\u2014\neven the siren three blocks over\nmuffled, as if the city were learning\nto close its mouth.\n\nA businessman on his phone\ngoes quiet, tilts his face up.\nThe snow doesn't care.\nIt falls on the gum stain, the pigeon scat,\nthe exhaust that rose all morning.\n\nFor once, the streets don't argue.\nFor once, the noise has a blanket.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000121",
+      "topic": "a farmer listening to distant thunder",
+      "form": "free verse with crisp line breaks",
+      "title": "Barometric",
+      "poem": "He stops the tractor mid-row,\nkills the engine.\nThe silence arrives like a guest\nhe's been expecting for weeks.\n\nA low grumble from the west\u2014\nnot close enough to smell,\nnot yet the electric hair-raise\nof the truly dangerous.\n\nBut the cattle know.\nThey're already turning their bodies\ntoward the barn, slow-moving\ncompass needles sensing\nwhat the sky will do in an hour.\n\nHe stands in the field of half-cut wheat,\none hand on the hot metal,\nthe other shading his eyes\nas if sight could reach that far.\n\nThe thunder comes again,\na fist in a distant room.\nHe calculates: the rain,\nwhether it will soak or scald,\nwhether the creek will rise enough\nto worry about the lower pasture.\n\nHis father used to say\nthe earth hears it first,\nhears it through the soles of your boots\nif you stand still long enough.\n\nHe stands.\nThe wheat leans. The birds scatter.\nAnd somewhere beyond the darkening line,\nthe storm is already here,\nalready approaching,\nalready written into the soil.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001108",
+      "topic": "a language class practicing apologies",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Lesson Plan",
+      "poem": "Dear Mrs. Chen,\n\nI cannot attend today's class\u2014the one where we conjugate\nregret in present tense, where Sofia stumbles through *Lo siento*\nand Marcus rehearses *Entschuldigung* like a prayer he doesn't believe.\nI know you've written on the board the seventeen ways\nto say *I was wrong* in languages that pin the blame\nto different parts of speech. In German it dissolves into the past.\nIn Japanese it bows so deeply the speaker nearly disappears.\n\nI should be there, notebook open, practicing the subjunctive:\n*If I had stayed. If I had called. If I had chosen*\nthe words before they broke like dropped ceramics\nacross the kitchen tile. Instead I'm sending this,\nwhich is its own failed conjugation\u2014the apology\nthat arrives too late, in the wrong tense, unsigned.\n\nPlease tell the class that some languages have no word\nfor what I did. Tell them I'm still learning how to say it.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 2.0,
+      "prompt_id": "poetry_topics_forms_v1_000415",
+      "topic": "the moon over a laundromat",
+      "form": "fragmentary modern lyric",
+      "title": "Lunar Wash",
+      "poem": "The moon through the plate glass,\nquartered. Fluorescent hum\neating its silver.\n\nA woman folds\nsomething white\u2014\na sheet, a uniform\u2014\nthe moon's reflection\ncreasing in her hands.\n\nQuarters in the slot.\nThe drum turns.\nLint falls like ash.\n\nOutside, the moon\nwhole again, indifferent.\nInside, the boy reads a comic\nunder its borrowed light,\nhis sneakers damp,\nwaiting.\n\nThe detergent smell.\nThe heat rising.\nEverything temporary here\u2014\nthe warmth, the brightness,\nthe way the moon looks\nwhen you're not supposed to be looking at it.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000036",
+      "topic": "moss growing over a broken machine",
+      "form": "imagist poem focused on concrete details",
+      "title": "Rust and Green",
+      "poem": "Iron teeth rust orange.\nMoss fills the gaps\u2014\nsoft as a cat's paw,\nbright as new money.\n\nThe belt has stopped.\nPulleys collect water.\nA spider's web stretches\nbetween two bolts.\n\nLichen blooms white\non the motor's black skull.\nWhere oil leaked,\nnothing grows.\n\nOne spring still coils,\nwaiting. The moss\ndoesn't mind the waiting.\nIt grows anyway.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000209",
+      "topic": "migrating birds over a parking lot",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "Flyover",
+      "poem": "They come in shifts, the ones with bent wings,\nthe ones who read the magnetic hum beneath asphalt,\nthe ones who remember wetland where the shopping carts rust.\n\nThey come in clouds that darken the fluorescent signs,\nthousands of small bodies cutting through the humidity,\ntheir shadows sliding across the windshields of idling cars,\n\nand the drivers do not look up,\nand the birds do not slow,\nand there is no mercy in either fact.\n\nThey come with the smell of distant water still in their feathers,\nwith the muscle memory of distances their grandmothers crossed,\nwith a compass written in their blood that the concrete cannot erase.\n\nThey come as if the parking lot were not there,\nas if the grid of white lines were nothing but snow,\nas if thousands of tons of human stillness were transparent,\n\nand still they come\u2014\nurgency in their wings,\na million heartbeats per mile,\nand we remain below,\nloading groceries into trunks,\nforgetting them already,\nforgetting that sky-rivers exist,\nforgetting that some things will not wait\nfor us to notice.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000499",
+      "topic": "a notebook left on a bus",
+      "form": "prose poem with poetic compression",
+      "title": "The Blue Notebook",
+      "poem": "The blue notebook sits on the vinyl seat, its corner bent from being shoved into a backpack, its pages dog-eared and stained with what might be coffee or might be time. Inside, someone has written in blue ink\u2014first neat, then increasingly frantic\u2014a list of things to do that will never be done, phone numbers without names, a sketch of a face that could be anyone. The bus lurches forward. A schoolchild's foot nudges it under the seat. No one claims it at the next stop, or the one after. The driver will find it during the evening sweep, will page through it looking for a name, finding only the intimate evidence of a stranger's thoughts: a recipe for something called \"happiness bread,\" a quote underlined twice, a phone number with a heart drawn around it. He'll leave it on the lost-and-found shelf where it will wait with single earrings and a child's mitten, slowly fading in the fluorescent light, its blue cover paling like something forgotten underwater.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000391",
+      "topic": "a radio playing in another apartment",
+      "form": "free verse with crisp line breaks",
+      "title": "Through the Wall",
+      "poem": "The neighbor's radio bleeds jazz at 3 AM\u2014\na trumpet solo I don't want to hear,\ndon't want to *recognize*.\n\nIt's the same station, same song\nmy father played in the kitchen\nwhile making eggs, the yolk\nstill runny, the butter\nsnapping in the pan.\n\nI press my ear to the plaster.\nThe wall is cold. The wall is thin.\nA stranger's hand reaches toward a dial\nI cannot see.\n\nThe trumpet bends a note\u2014\nthat exact bend\u2014and I'm seventeen again,\nwatching his fingers work the spatula,\nwatching him forget I'm there.\n\nNow someone else lives in that apartment,\nsomeone who doesn't know\nwhat ghosts ride these frequencies,\nwhat they're supposed to mean.\n\nThe song ends.\nStatic fills the space between us.\nThen: talk radio, bright and stupid and alive,\nthe voice of someone who has never lost anything.\n\nI turn away from the wall.\nMy own silence is louder now.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000357",
+      "topic": "neon reflected in puddles",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Night Shift Janitor",
+      "poem": "I know what you see\u2014those pink and blue streaks\nbleeding across the asphalt like some kind of miracle.\nYou stop. You photograph it with your phone.\nBut I've been mopping this street for seven years.\nI know the puddle forms at 11:47, right where\nthe downspout fails, and the neon from Sal's Diner\nflips on at dusk\u2014that sick magenta that makes\nthe cook's hands look like raw meat under the broiler.\nThe reflection isn't magic. It's just light hitting water\nhitting concrete. Tomorrow the puddle dries.\nThe neon stays broken in that same corner.\nYou'll move on to some other part of the city\nlooking for beauty in the margins, in the accidents.\nBut I'm here. Bucket. Mop. The ammonia stings\nmy eyes the same way that neon stings\u2014\nsharp, chemical, impossible to ignore.\nSometimes I stand in it before I clean it,\nlet the color soak into my work boots,\npretend it means something more than a leak\nand a faulty sign and a man doing his job\nin a place nobody remembers they've been.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000001",
+      "topic": "a train station after midnight",
+      "form": "free verse with crisp line breaks",
+      "title": "Platform 3, 2:47 AM",
+      "poem": "The fluorescent hum cuts off mid-breath\u2014\na darkness that swallows the vending machine's glow.\nOne bulb flickers back. Stays.\n\nA woman's suitcase sits alone on the bench,\nits handle pointing toward the tunnel\nlike a compass that forgot its north.\n\nThe departure board goes blank,\nthen fills with letters that don't spell destinations\u2014\njust static given permission to move.\n\nI count the tiles: forty-three\nfrom the ticket window to where the rails\ndisappear into a mouth that never closes.\n\nA cup rolls across the platform,\nhalf-empty, then empty, then the sound of it stopping\nbecomes the loudest thing I've heard all night.\n\nThe air tastes like diesel and copper coins.\nSomewhere above, a city sleeps in apartment buildings,\nbut here\u2014\n\nhere the tracks are patient,\nholding their gleam like a secret\nthat will never be kept.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000014",
+      "topic": "a train station after midnight",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "The 2 A.M. Waiting Room",
+      "poem": "The fluorescent hum that never sleeps,\nthe vending machine's electric wheeze,\nthe couple arguing in Spanish by the bathroom door\u2014\ntheir voices ricocheting off the marble like thrown coins.\n\nThe homeless man's shopping cart blocking two seats,\nhis blanket the color of old nickels,\nthe way he doesn't flinch when the transit cop walks past.\n\nThe teenager with one earbud, scrolling through nothing,\nthe businesswoman in yesterday's makeup checking her phone\nfor a message that will never come.\n\nThe schedule board flipping like a dealer's hand\u2014\nDELAYED, DELAYED, PLATFORM 7, DELAYED\u2014\nthe electronic voice that sounds like it's reading its own eulogy.\n\nThe smell of burnt coffee and someone's cologne,\nthe dropped newspaper spreading across the tile\nlike a stain that won't wash out.\n\nThe fluorescent hum that never stops,\nthe clock that moves in increments\nonly the insomniac can measure,\n\nand still we wait,\nall of us strangers pressed into the same fluorescent purgatory,\nwatching the archway where the train will finally appear\nlike a prayer we're too tired to finish.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000737",
+      "topic": "a scarecrow after harvest",
+      "form": "short lyric poem",
+      "title": "Obsolete",
+      "poem": "The straw man stands in stubble,\nhis burlap face gone soft as rot,\none button eye still watching\nthe empty rows where crows no longer come.\n\nHis stick arms have sagged\ninto a shrug\u2014what's left to guard?\nThe fields are picked clean,\nthe corn-silk burned away.\n\nWind moves through his chest cavity\nlike breath leaving a body,\nand somewhere under the rags,\nmice have built their winter rooms.\n\nHe will not be taken down.\nHe will stand here through frost and thaw,\nslowly collapsing inward,\nbecoming the earth he tried to protect.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001027",
+      "topic": "a campfire ring filled with rainwater",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Ash-Rimmed Pool",
+      "poem": "O shallow well of charred stone,\nyou hold the sky's spilled coin,\nthat perfect circle where embers once\nate through the dark\u2014now only\nyour blackened lips remember fire.\n\nThe water catches light like hammered silver,\nreflects the clouds that made you.\nI kneel and see my face there, wavering,\nbordered by the ring of your old hunger,\nash still gritting at the edge.\n\nYou ask nothing of the rain\nthat finds you\u2014takes what comes,\nholds it gently in your basin of\nscorched earth and spent wood.\nThe stones around you are pale,\nwashed clean of soot, patient stones.\n\nI think of all the nights you burned,\nthe coffee cups, the stories told,\nthe hands that reached toward you\nfor warmth. Now you offer only\nthis dark reflection, this collected water,\nthis quiet, perfect mirror of surrender.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000170",
+      "topic": "a garden after everyone has moved away",
+      "form": "narrative poem in compact stanzas",
+      "title": "Unwatered",
+      "poem": "The tomato stakes still stand in rows,\ntheir twine unraveled, dragging dust.\nA child's red watering can tips\nbeside the path where no one walks.\n\nThe roses have turned wild\u2014\npetals thick as cabbage heads,\nthorns grown long and vicious.\nThey climb the fence in tangles.\n\nOne bed still bears its label:\nBASIL\u2014written in her hand,\nthe marker tilted, fading.\nNothing green grows there now.\n\nThe gate hangs crooked on its hinge.\nA spider's web connects the posts,\njeweled with morning dew\nthat no one stops to see.\n\nThe soil cracks like old leather.\nWeeds push through in pale defiance\u2014\nchickweed, bindweed, plaintain\u2014\nseizing back what was borrowed.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000225",
+      "topic": "a cracked teacup on a windowsill",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Cup",
+      "poem": "My mother left it on the sill in '09,\nthat blue Wedgwood with the hairline fracture\nrunning from the rim like a river on a map.\nI never washed it, never moved it\u2014just let\nthe dust collect in the bowl, let the sun bleach\nthe pattern paler. Every morning I'd see it\nand think: today I'll pack it, wrap it in newspaper,\ngive it back. But years don't work that way.\nThey just accumulate like the grit on glass.\nLast week I finally touched it. The crack\nhad spread, a delta now, and when I lifted it\nthe handle stayed behind, warm from the sill,\na separate thing. I held both pieces like\na magician's trick gone wrong, proof that\nsome damage can't be hidden, that sometimes\nwhat breaks keeps breaking long after\nyou stop paying attention. I set them down\u2014\nhandle and cup\u2014exactly where they fell,\nand left the window open for the rain.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

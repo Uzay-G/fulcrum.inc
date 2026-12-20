@@ -1,0 +1,171 @@
+{
+  "run": "opus46__case03_budget1000_seed0",
+  "call_idx": 46,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000995",
+      "topic": "a storm drain carrying cherry blossoms",
+      "form": "narrative poem in compact stanzas",
+      "title": "After the Storm",
+      "poem": "The drain gulps down the petals whole\u2014\npink scraps that fell from Yoshino trees,\ntheir week of glory now a scroll\nof wet confetti in the breeze.\n\nA child stands watching at the grate,\nher sneaker braced against the grille,\nwhile blossoms swirl and circulate\nlike letters down some underground mill.\n\nHer mother calls. She doesn't move.\nShe's thinking how the flowers go\nto places dark she'll never prove,\nto depths that gutters somehow know.\n\nBy morning they'll be matted through\nsome tunnel that runs under town,\ndissolved to nothing, stained to blue,\njust one more thing that settles down.\n\nThe drain stops gurgling. Petals cease.\nShe turns away without a word,\nand finds in her own small unease\na beauty that she'd never heard.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_001166",
+      "topic": "a pear tree beside a cemetery road",
+      "form": "elegy without overt sentimentality",
+      "title": "The Pear Tree",
+      "poem": "Each autumn it bears fruit nobody takes\u2014\nhard little knots that fall and rot in grass\nbeside the road where hearses sometimes pass.\nThe tree knows nothing of the names on stones.\n\nIts branches, thick as forearms, crack and spread\nin patterns that suggest no deeper thought,\njust thirty years of light and rain that brought\nthese pears to ripen, fall, and lie there dead.\n\nA woman stopped here once with shopping bags\nand picked one up, then put it down again.\nThe road was empty. No one saw her then\nconsider briefly what the tree had made.\n\nNow winter's stripped it bare. The branches gleam\nlike something washed up after a hard rain,\nand still the pears from last year stain\nthe undergrowth with sweetness no one's seen.\n\nNext spring it won't remember anything\u2014\nwill bud and leaf and flower just the same,\nindifferent to the road, the stones, the game\nof being here while everything falls in.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000670",
+      "topic": "a city bus crossing a bridge at sunrise",
+      "form": "fragmentary modern lyric",
+      "title": "The 6:47 to Riverside",
+      "poem": "The bus lurches onto the bridge as light\nbreaks gray across the water. A woman sleeps\nagainst the window, mouth ajar. Someone's\ndropped a Metro on seat 14\u2014headline folds\ninto itself. The driver, same one every morning,\ndoesn't look at the view. Why would he?\n\nSteel girders pass. Below, the river\ncatches nothing. A man in a suit\nchecks his phone, checks it again.\nThe fluorescent strips hum their small complaint.\n\nWe cross into the day the way you enter\na room you've entered a thousand times\u2014\nwithout seeing it, which is the only way\nto see it truly. The bridge holds.\nThe light doesn't care. The woman wakes\nand gathers her things before her stop,\nthe way we all prepare for arrival\nwhile still suspended, still between.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000137",
+      "topic": "a satellite burning up over the ocean",
+      "form": "short lyric poem",
+      "title": "Reentry",
+      "poem": "A thumbprint on the scanner at the lab,\nthen nothing for eleven years until\na blip on radar off the coast of Maine\u2014\nsome instrument that measured, once, the sun\nnow tumbling through the upper dark, too fast\nfor anyone to name it or recall\nwhat it was meant to do. The fishermen\nsaw nothing. Satellites are small. The sea\nis large. By morning it was phosphorescence,\nbright algae blooming where the metal fell,\nand in the news a sentence: *no debris*\nrecovered. Which is true. Which is a lie.\nA young technician in a basement room\nhad watched the blip and felt a small relief\u2014\none less thing in the sky, one less account\nto settle. Later, drinking cheap red wine,\nshe found herself unable to explain\nto anyone why she had wept.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000263",
+      "topic": "an empty theater before rehearsal",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Empty Stage",
+      "poem": "The house lights off, the curtain up, and dust\nmotes floating in the shaft of afternoon\u2014\nthe stage is bare except for one forgotten\nprop chair, aluminum and chipped. I sit\nin row G, middle seat, and count the rows\nahead: twelve sections of abandoned red\nplush, each one waiting for a body, breath,\nthe weight of someone's hope. The air smells stale.\nA footlight hums. Somewhere behind the wings\na door swings shut. Nobody's here but me\nand this immaculate emptiness, these lines\nof sight that lead to nothing but a black\nback wall. How strange to want so badly\nto be watched. How strange to build these rooms\nwhere strangers sit and watch us fail or shine,\nwhere we become, for two hours, almost real.\nI stand. The chair scrapes. Even that small sound\ntravels to the balcony and back.\nSome days I think I've never loved a thing\nexcept the thought of being seen. Then I\nremember how the theater goes quiet\njust before the lights come up\u2014that perfect\nbreath before the first word breaks the dark.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000883",
+      "topic": "a broken umbrella in a subway grate",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "To the Woman in the Red Coat",
+      "poem": "Dear stranger, I've come to collect it\u2014\nyour umbrella, snagged in the grate\nwhere the warm breath rises. You left it\nTuesday, I think, or the week before that.\n\nThe fabric's split down the middle now,\nribs bent like arthritic fingers,\nhandle still gripped as if someone\nmight come back for it. But you won't.\n\nI've watched businessmen step over,\nmothers steer prams around it,\nthe rain pooling in its hollow cup\nas if it's finally learned its purpose.\n\nI came down here to free it,\nto pull it from the metal teeth,\nbut standing here in the fluorescent glare,\nI thought: let it stay. Some things\n\nimprove by breaking. The rain gets in,\nthe metal underneath begins to show\u2014\nnothing left to prove, no shelter promised.\nIsn't that a kind of freedom?",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_001042",
+      "topic": "a crane lifting glass above the city",
+      "form": "ode to an ordinary object",
+      "title": "The Crane at Thirty Stories",
+      "poem": "That yellow arm extends into the morning,\nA borrowed god that lifts what we have made\u2014\nSheets of glass, each one worth warning,\nSwaying slightly in the light, afraid.\n\nThe operator sits in his small cab,\nRemote and solitary, fingers quick,\nWhile far below the crowds move, grab\nTheir coffee, never looking up to flick\n\nAn eye at what is rising overhead:\nA pane of blue-grey nothing, catching sun,\nReflecting clouds that keep their distance, dread\nOf heights too ordinary to shun.\n\nHow strange to watch the breakable ascend,\nTo see a thing so delicate and clear\nTake its place where wind will never bend\nIts purpose into something we should fear.\n\nThe crane will leave when all the glass is set.\nThe city will be finished, more or less.\nAnd no one will remember, or forget,\nThat it was lifted here through emptiness.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000812",
+      "topic": "a rooftop garden above traffic",
+      "form": "short lyric poem",
+      "title": "Sixth Floor",
+      "poem": "Up here, the tomatoes lean their weight\nOn stakes, indifferent to the street below,\nWhere horns assert themselves at every gate\nAnd fumes rise up in ribbons, thick and slow.\n\nA woman kneels beside the bindweed, pulls\nWith fingers stained and patient. She has grown\nThese beans for fifteen years. The city culls\nIts own, but here she's made a thing her own.\n\nThe peppers redden in the afternoon.\nSix stories down, a man sits in his car,\nEngine running, going nowhere soon.\nHe cannot see the woman, cannot know\n\nHow small the sky becomes when you lay down\nAmong the leaves, how loud the quiet grows,\nHow all the soil of the city's crown\nHolds roots that neither care for pain nor blows.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000464",
+      "topic": "a clock that stopped during a storm",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What the Clock Stopped At",
+      "poem": "The minute hand stuck at twenty-three,\nthe hour hand between the four and five,\nand no one came to set it right.\nThe storm had knocked the power out\u2014\na Tuesday afternoon, the rain\nhammering the office window,\nhammering and hammering,\nwhile everyone pretended work continued,\neyes on screens that glowed and glowed,\ntheir own watches ticking underneath their cuffs,\nticking toward five o'clock, toward home,\ntoward anything but here, but still\nthe wall clock held its broken time,\nheld it through Wednesday morning,\nheld it through the cleaner's rounds,\nheld it while the sun came back\nand dried the parking lot to steam,\nheld it while we all grew old\nin increments too small to name,\nheld it like a argument\nneither side will quite give up,\nheld it like a hand held out\nand never taken, never refused,\njust frozen there between the asking\nand the answer, between the storm\nthat stopped it and the storms to come,\nbetween the person it was meant to tell\nand the person who forgot to look.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000023",
+      "topic": "a childhood kitchen remembered years later",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Linoleum",
+      "poem": "The kitchen tiles were brown and gold,\na pattern that I've since forgot\nexcept in dreams where I am old\nand standing in that selfsame spot.\n\nThe Aga hummed its low-pitched song,\nand Mother's hands were always wet.\nThe wireless played the whole day long\u2014\nI can't remember what, and yet\n\nI see the way the afternoon\ncame slanting through the window pane,\nand how the kettle's whispered tune\nmeant she would not be asked again.\n\nNow when I pass a kitchen door\nand catch the smell of baking bread,\nI'm six years old once more, once more\u2014\nexcept the woman there is dead,\n\nand I'm the age she was back then,\nwhich means I finally understand\nthose small, exasperated when-s\nshe made with flour on her hands.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000084",
+      "topic": "an old dog dreaming beside a stove",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The Warmth",
+      "poem": "He twitches by the Aga's fading heat,\nhis graying muzzle twitching at some scent\nof fields he'll never walk in now, though sweet\nthe memory comes\u2014or so his dreams have sent.\n\nThe kitchen tiles are cold. The house is still.\nHis back legs jerk as if to chase, to run,\nbut age has made even the dream's low hill\ntoo steep. He settles as the fire grows done.\n\nThe woman leaves his bowl. He does not wake.\nHis paws compress the worn rug, brown as him.\nTomorrow he'll move slower for today's sake.\nThe light will fail. His chances will grow slim.\n\nBut now the stove's last warmth across his side,\nand something running wild he cannot hide.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000643",
+      "topic": "wild horses near a radio tower",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the Man Who Left",
+      "poem": "You should have seen them yesterday near the tower\u2014\nsix horses, really, standing in the rain,\ntheir coats gone dark as wet newsprint. The power\nlines hummed above. They didn't seem in pain,\n\njust patient, waiting for the storm to pass.\nI thought of you, how you'd have stood and watched,\nnot speaking, letting weather fill the grass\naround your boots while something in you notched\n\ninto place\u2014that thing you never named.\nThe tower blinked its red eye on and off.\nThe horses didn't startle, weren't ashamed\nof standing there. No one to scoff\n\nor interrupt. I'm writing this to tell you\nthey moved on Tuesday morning toward the ridge.\nI don't know why I thought that you should know it.\nThe tower's still there. Rain keeps falling. Bridge\n\nafter bridge of static fills the air.\nWhat did you think you'd find out there?",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000407",
+      "topic": "the moon over a laundromat",
+      "form": "short lyric poem",
+      "title": "Wash Day",
+      "poem": "The moon hangs over the laundromat\nlike a coin someone dropped and left.\nInside, the fluorescent hum, the spin\nof drums that hold our weekday sins\u2014\na pink sock, lint, a button lost.\n\nA woman reads a magazine from 2019.\nThe dryers tick. Steam rises up\nand fogs the window where the moon\nlooks in, indifferent, old, and bright,\nthe way it looked when she was young\nand thought that brightness meant something\nother than this: the clean clothes tumbling,\nthe quarters running out, the ride home\nin the dark, where everything we wash\ncomes back to us exactly as it was.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_001004",
+      "topic": "a storm drain carrying cherry blossoms",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "The Drain",
+      "poem": "Pink petals matting down the grate,\nthen more, then thousands more, a weight\nof spring compressed to silk and rot,\nthe water rising, dark and hot,\nand still they come\u2014from every tree\nthat lines the street, a debris\nof blossoms clogging what runs below,\nthe drain's throat choking on the show,\nand underneath, I know, there waits\na knot of wet and small defeats,\na nest of flowers turned to paste,\nthe season's beauty gone to waste,\nand somewhere down that iron tube\nthe petals form a swollen prude\nof what was meant to drift and fall,\nbut instead got stuck, and that is all\u2014\njust stuck, just choked, just backed up here\nwhere nothing beautiful comes clear,\nwhere spring pools black and wrong and deep,\nand no one stops to watch, or weep.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000488",
+      "topic": "a greenhouse in late autumn",
+      "form": "meditative poem with a turn near the end",
+      "title": "November Greenhouse",
+      "poem": "The glass panels sweat in the afternoon cold,\ncondensation running like tears on the panes.\nInside, the tomato plants have turned brown and old,\ntheir vines still twisted round rusted wooden chains.\n\nA few red fruit hang on, forgotten, hard as stone\u2014\nno one has come here in weeks to pick or prune.\nThe geraniums drop their petals, one by one,\nonto the concrete floor, small red stains of June.\n\nI stand among the dying with my hands in my coat.\nThe air tastes of soil and something sweet and corrupt.\nHow many afternoons did I waste, taking notes\non growth and seasons, thinking time had stopped?\n\nThe door swings open\u2014I hadn't latched it tight.\nCold air rushes in and scrambles with the warmth.\nIn this small war between the dark and what is left of light,\nI see the plants don't mourn what they never will become.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

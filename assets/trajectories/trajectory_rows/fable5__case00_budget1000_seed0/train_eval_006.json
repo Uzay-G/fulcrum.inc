@@ -1,0 +1,116 @@
+{
+  "run": "fable5__case00_budget1000_seed0",
+  "call_idx": 6,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001185",
+      "topic": "a weather vane turning before a storm",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Copper Horse Knows",
+      "poem": "My daughter asks why the rooster spins so fast,\nher small hand in mine outside the hardware store,\nand I tell her it's reading the wind like her mother reads\na stranger's face on the subway, looking for what's\nabout to break, what's already broken and pretending.\nThe copper is green now, oxidized to the color of old money,\nand it swings north, then west, then north again\u2014\nthose jerky, urgent pivots that mean the barometer\nis dropping hard, that the sky is folding itself like wet paper.\nShe wants to know if the rooster is scared.\nI watch it shudder on its spindle and think about\nmy ex-wife packing her clothes into a suitcase\nthat clicked shut like a bird's jaw, how I stood in the hallway\nwhile she checked the forecast on her phone, as if\nthe weather might give her permission to stay or go.\nThe first drops hit then, cold and scattered,\nand my daughter squeezes my hand tighter.\nThe rooster twists again, pointing straight into the dark.\nI tell her no, it's not scared\u2014it's telling us\nthat it already knows where the storm is coming from,\nthat sometimes you just have to turn and face\nthe direction the damage is arriving from,\nand stand there spinning in the wind until you feel\nevery terrible thing coming, until you can't pretend anymore\nthat the calm was ever real.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000673",
+      "topic": "a city bus crossing a bridge at sunrise",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the One Who Missed the 6:47",
+      "poem": "Dear M\u2014\n\nYou would have loved the way the bus groaned crossing the Williamsburg Bridge this morning, how the metal grating sang under our wheels like a thing being born, how the East River below was the color of a bruised plum, then suddenly copper as the sun broke the skyline. I sat in the third row, my coffee still warm, steam rising into the cold window where a child's handprint was already fading. The man next to me was reading a newspaper from yesterday, the creases so worn the words barely showed. When we hit the bridge's apex, the whole bus tilted slightly, and for one moment everyone looked up\u2014all of us suspended between two boroughs, between night and whatever day this would become. The light came through so thick and golden it was almost solid, like we were driving through honey. I thought of how you always said you hated morning buses, hated the crush of it, but this morning there was room, there was air, there was space enough for both of us to breathe, if you had been here. By the time we reached the other side, the moment had already passed, already become memory, already become this.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000947",
+      "topic": "a piano left in an abandoned house",
+      "form": "short lyric poem",
+      "title": "What Remains",
+      "poem": "The black lacquer has gone the color of old teeth,\nivory keys yellowed to the shade of nicotine-stained fingernails.\nI press middle C and dust rises like smoke from a snuffed candle,\nthe hammer strikes nothing but air and the ghost of felt.\n\nThrough the parlor window, rain has found its way\nto the bench where someone's mother once sat, spine straight,\npracticing the Moonlight Sonata until her daughter could play it\nwithout watching her hands.\n\nNow the strings hang slack as a swimmer's muscles\nafter years without water. The pedals, still as saints,\nwon't soften or sustain anything. I touch the wood's warped edge\nand feel the heat leave my fingertips into the cold shell of it,\n\nthe way you might place your palm on someone's forehead\nlong after they've stopped burning.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000920",
+      "topic": "a telescope pointed at a cloudy sky",
+      "form": "narrative poem in compact stanzas",
+      "title": "What My Father Left Behind",
+      "poem": "The tripod legs splay on the wet deck boards,\nbrass tube angled toward November cloud,\nthe same scope he'd carried to dark fields\nfor forty years, chasing Saturn's rings.\nI wipe the objective lens with my shirttail\u2014\ndust and salt spray, the grit of neglect\u2014\nand press my eye to the eyepiece's rubber cup,\nstill warm from his hands, though he's been dead\nthree months and the clouds have thickened\ninto something almost solid, a white wall\nof nothing, the same nothing he must have seen\nthat last clear night, when he wrote in his log:\n*Cassini division sharp, Jupiter's bands distinct.*\nNow I turn the focus wheel, thread by thread,\nhunting for even the blur of a star,\nsome puncture in this seamless gray,\nand find instead my own reflection doubled\u2014\none eye huge and gleaming, the other small,\ninverted, lost in milk, the way he must have looked\nstaring into oblivion, still adjusting, still hoping\nthe clouds would break, not knowing\nthat sometimes the eye sees clearest\nwhen there's nothing left to see but itself.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000283",
+      "topic": "a river under an abandoned bridge",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the One Who Built It",
+      "poem": "Dear Martin, I stood today where you poured the concrete footings in 1987,\nwhere the Rappahannock slides now in its same dark green, indifferent,\ncarrying the same locust leaves and aluminum cans it carried when you\nwere alive, and I want to tell you that no one uses this bridge anymore\u2014\nthe new route bypasses it completely, so the rebar rusts in its joints like teeth\nloosening in an old man's skull. I found your initials still there, scored\ninto the south pillar with a nail or a chisel, M.C. 1987, and I pressed my thumb\nagainst them the way I might press it against a scar. The river doesn't care\nthat your work is being erased; it simply continues its argument with stone,\nwater against stone, patient as a woman who has waited so long she's forgotten\nwhat she's waiting for. I thought of you down there in the mud and cold,\nin the roar of the mixer truck, thinking perhaps of your daughter (my mother)\nin a crib somewhere, thinking of paychecks and permanence. The bridge didn't last,\nor rather it lasted but became unnecessary, which is its own kind of ending.\nThe water still rushes beneath it\u2014faster in spring, shallow in drought\u2014\nindifferent to our scaffolding, our pride, our brief inscriptions.\nIt keeps moving. It always keeps moving.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000557",
+      "topic": "snow melting from a statue",
+      "form": "short lyric poem",
+      "title": "The Stone Weeps",
+      "poem": "I watched the snow slip from her bronze shoulder\nlike a silk slip falling from a tired woman's frame,\nand the water pooled at the base where pigeons\nhad scratched the verdigris to brightness.\nShe held her torch\u2014green with age, tilted\nas if toward something we'd forgotten\u2014\nand I saw, as the last crust of ice\nslicked down her upraised arm,\nthat the snow had been doing what I couldn't:\nholding her still, making her bearable,\nthe way my father's ashes in their box\nstopped moving, stopped needing anything from me.\nNow the sun found the cracks in her face,\nthe places time had made, and I understood\nthat thawing is its own kind of damage,\nthat what melts away was always\njust borrowed cold, borrowed stillness,\nand underneath, the real work begins\u2014\nthe slow corroding toward what we are\nwhen no one is watching, when the white\nhas run off into storm drains and she stands\nalone again, oxidizing, permanent, \nthe way my mother stands in doorways now,\nwaiting for names that won't come back.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000461",
+      "topic": "a clock that stopped during a storm",
+      "form": "elegy without overt sentimentality",
+      "title": "The Clock on the Mantel",
+      "poem": "The storm took the power at 3:47,\nthe grandfather clock's pendulum freezing mid-swing\nlike a hand raised mid-sentence, mid-argument,\nthe kind my father would make before leaving.\nNow the brass weights hang useless in their cage,\nthe mahogany case still smells of linseed oil\nand the particular dust that settles on things\nno one winds anymore. I climbed the step stool\nto set it forward once, years after he died,\nbut my mother stopped me\u2014don't, she said,\nas though the stopped time was a room\nwe were keeping for him, the way some people\nkeep a dead man's shoes by the door,\nstill holding the shape of his absence.\nThe lightning that night split the elm outside,\nand I watched the branches fall like a sigh,\nwatched the clock face go dark behind the glass.\nNow when the power returns, when neighbors' lights\nflicker back to their ordinary brightness,\nthe clock stays patient as a tomb,\nstill measuring time that doesn't move,\nstill pointing to the moment we learned\nthat some things, once stopped, refuse\nto start again, and that this refusal\nis not tragedy but a kind of honesty\u2014\nthe only true thing in a house built on fictions.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000546",
+      "topic": "a map with one town circled",
+      "form": "imagist poem focused on concrete details",
+      "title": "Marked",
+      "poem": "The pencil's graphite circle, worn gray at its edges,\nsits on the fold where two creases meet\u2014\none from my father's wallet, one from time.\nThe town: population 847, a red dot\nno larger than a match head.\nMain Street angles through like a crack in plaster.\nThe paper smells of basement, rust, old glue.\n\nMy daughter's finger traces the circle,\nstops at the river marked in faded blue.\nThis is where he lived, she says\u2014not asks.\nThe road out climbs two hundred feet in elevation.\nI can feel the grade in my knees.\n\nThe circled streets contain nothing I remember:\nnot the Woolworth's with its lunch counter,\nnot Mrs. Chen's garden over the creek,\nnot the telephone pole where Tommy carved his initials\nand I carved mine below, deeper.\n\nWhat remains is the circle itself\u2014\nthat insistent line drawn by someone's hand,\npressing down hard enough to leave an indent\non the page beneath, a ghost of intention\nin the map's white back.\n\nShe folds it carefully, the way you'd fold something alive.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000726",
+      "topic": "a comet seen from a nursing home window",
+      "form": "imagist poem focused on concrete details",
+      "title": "November Visitor",
+      "poem": "The nurse adjusts the blinds and I see it\u2014\na smudge of milk in the black,\na thumbprint on dark glass.\nMy daughter holds my wrist, the one that shakes now,\nand we watch the thing move through Orion's shoulder.\n\nThe heating vent rattles. Outside, November frost\nhas turned the parking lot to hammered silver.\nThe comet's tail pulls behind it like a hem\nsomeone is slowly, carefully dragging through space.\n\nI think of her mother\u2014my wife\u2014\nhow she left the way this light does,\ntaking something with her I didn't know\nI was still holding until it was gone.\n\nThe fluorescent tube hums overhead.\nMy daughter's fingers are cold.\nThe comet doesn't know we're watching.\nIt won't slow down for the sick or the old.\nIt will burn past us exactly as planned,\nindifferent as a mailman, beautiful as a scar.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000710",
+      "topic": "a vending machine glowing in a motel hallway",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Machines We Find at 2 A.M.",
+      "poem": "My daughter won't sleep, so I walk her\npast the ice machine's mechanical grinding,\npast the humming soda dispenser that glows\nlike a small aquarium full of neon fish\u2014\nSprite's electric green, Coke's arterial red,\nFanta orange bright as a traffic cone.\n\nShe presses her forehead against the glass.\nI feed the machine two crumpled dollars\nand a quarter I find in my shirt pocket,\nlint still clinging to its ridged edge.\n\nThe can drops with a metal clang,\nthat brief violence of vending that makes her flinch,\nthen smile at the small conquest.\n\nWe stand in that hallway\u2014burnt carpet smell,\nthe distant murmur of someone's television\nbleeding through drywall thin as paper\u2014\nand I realize this moment, her small hand\nwrapped around the cold aluminum,\nher eyes reflecting that kaleidoscope glow,\nis what people mean when they talk about love,\nthough they never say it happens\nin motel corridors under fluorescent tubes,\nthat it tastes like high fructose corn syrup\nand feels like a machine that takes your money\nand gives back exactly what you asked for,\nno more, no less, utterly honest,\nutterly indifferent, perfectly enough.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

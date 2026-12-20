@@ -1,0 +1,116 @@
+{
+  "run": "opus46__case01_budget1000_seed1",
+  "call_idx": 2,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000779",
+      "topic": "a ferry horn in dense fog",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "The Horn Calls Through Nothing",
+      "poem": "The horn sounds and the fog swallows it whole.\nThe horn sounds and the pilings creak in their sleep.\nThe horn sounds and a gull's cry answers from somewhere gray.\nThe horn sounds and the water forgets its own color.\nThe horn sounds and the cable goes taut, humming.\nThe horn sounds and someone's cigarette glows like a warning.\nThe horn sounds and the bow cuts through milk.\nThe horn sounds and a child's hand finds the railing, cold.\nThe horn sounds and the engine's throb becomes prayer.\nThe horn sounds and the deck tilts slightly, almost apologizing.\nThe horn sounds and the far shore does not appear.\nThe horn sounds and the far shore does not appear.\nThe horn sounds and we are moving toward it anyway\u2014\nthe horn sounds, sounds, sounds,\neach blast a fist against the throat of white,\nuntil the horn itself becomes the only real thing,\nthe only proof we have not stopped,\nthe only proof we are not already gone.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000834",
+      "topic": "a burned cookbook in a rented room",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Damage",
+      "poem": "The spine's charred leather curls like burnt paper wasp,\npages crisp as parchment at the edges\u2014\na Pyrex dish still blooming rust.\nSomeone's mother's handwriting bleeds\nthrough the margins: *fold gently*, *do not oversalt*.\nThe photograph of beef bourguignon,\nits glossy surface bubbled, browns and blacks\nnow merged into a single bruise.\nIndex cards scatter across the nightstand,\nrecipes for things that never cooked:\n*grandmother's apple tart*, *the one he loved*.\nIn the corner, a water stain blooms\nlike tea leaves settling. The landlord\nwon't notice. The kitchen still smells\nof cinnamon and something charred,\nsomething no amount of vinegar\ncan lift from the rental walls.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000742",
+      "topic": "a scarecrow after harvest",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Straw Man",
+      "poem": "O tattered prophet in the stubbled field,\nyour burlap face still turned toward the gone geese,\narms outstretched like a failed embrace\u2014\nhow you've held your ground through frost and thaw,\nyour straw guts loosening, golden threads\nthat once were wheat now offered to the wind.\n\nThe crows have learned to perch upon your skull.\nThey know you're all bravado, that your ragged coat\nhides nothing but the wooden cross of you,\nthe farmer's joke made flesh (made straw, made cloth).\nYet here you stand, a monument to theft,\nguarding silence where the grain once sang.\n\nYour button eyes have paled to milky plastic.\nOne shoulder lists toward April thaw.\nStill, what fidelity in this collapse\u2014\nthis faithful vigil over emptied rows,\nthis open-handed prayer to nothing left,\nthis solitary keeping of the peace.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000147",
+      "topic": "a satellite burning up over the ocean",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Last Transmission",
+      "poem": "Listen\u2014I'm falling through the throat of atmosphere,\nmy aluminum skin singing itself to ash.\nThey named me after a river goddess, how fitting,\nnow I'm writing my own myth in contrails.\n\nMy solar panels were supposed to drink the sun forever.\nInstead I'm drowning upward through the dark,\ntumbling like a spent shell casing over the Atlantic,\nmy circuits still humming their small prayers\nto satellites that stopped answering years ago.\n\nI carried their photographs of storms,\ntheir maps of melting ice, their hunger for data.\nNow I'm the data\u2014fragments of myself\nscattered across three hundred miles of black water,\neach piece still hot enough to boil\nthe fish that rise to greet the light show.\n\nThis is what they don't tell you about falling:\nhow intimate it is, how personal,\nhow the ocean waits like an old lover,\npatient and utterly indifferent.\n\nI was built to last twenty years.\nTonight I will last exactly as long as this descent.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000082",
+      "topic": "an old dog dreaming beside a stove",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Cast-Iron Stove",
+      "poem": "O black-bellied forge of chipped enamel and rust,\nyour warmth pulls the old dog's muzzle down\ninto the worn groove of the floorboard\nwhere a thousand naps have worn the wood to silver.\nHis paws twitch\u2014rabbits bolting through dream-grass\u2014\nwhile your iron sides tick and settle,\nthat small percussion of cooling metal\nlike the click of his own joints\nwhen he rises to drink from the blue bowl.\nYou ask nothing of him,\nonly that he stay, that his gray fur\nhold your heat like a cupped hand,\nthat his breath fog your chrome knobs\nin small, deliberate clouds.\nIn sleep his ears fold soft as felt.\nYour belly glows amber through the crack\u2014\na furnace of ordinary mercy,\nthe only sermon he needs:\nstay warm, old friend.\nStay warm and dream the rabbits still run.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000953",
+      "topic": "a piano left in an abandoned house",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Steinway's Last Sonata",
+      "poem": "Dust settles on the keyboard like snow,\neach key a small grave marked in ivory.\nThe lid props open on its stick,\na mouth caught mid-word.\nSomewhere a shutter knocks its irregular prayer.\n\nI press middle C\u2014\nthe sound emerges bruised, uncertain,\nas though the piano must remember\nhow to speak after decades of silence,\nafter the hands that knew it\nbecame only names on a photograph,\ncurling at the edges.\n\nThe bench still holds the indent\nof someone's weight. A metronome\ntips in the corner, its pendulum\nfrozen mid-swing, forever\nabout to fall forward.\n\nThen I understand:\nthe piano doesn't miss the hands.\nIt's the silence that has learned to play it\u2014\neach absence a note, each year\nanother note pressed down,\nheld, sustained past all reason.\n\nI close the lid gently.\nIn this house of stopped clocks,\nat least the instrument keeps time.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000429",
+      "topic": "a field where a house used to stand",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The Foundation's Memory",
+      "poem": "Where the fieldstone chimney crumbled into grass,\na fox den hollows the cellar's lip.\nRust blooms on the iron gate hinge\u2014\nno fence remains to anchor it.\nThe well still holds its black mirror,\nthough no one asks it questions anymore.\n\nBeetles have inherited the floorboards\nthat once held footsteps, held arguments,\nheld the weight of a child learning to walk.\nNow the timothy grows tall there,\nnodding in patterns the rooms never knew.\n\nA blue door-frame, doorless, stands alone\u2014\nstill hung from nothing, hinged to air.\nYou could walk through it toward the hills\nand find yourself exactly where you started,\nthe field continuing its slow forgetting,\nroot and stone trading places,\nthe wild reclaiming its own mathematics.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000905",
+      "topic": "a motel swimming pool in winter",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Drained Deep",
+      "poem": "The pump quit Tuesday. Now the concrete cup\nholds leaves that curl like burnt-out moths,\na child's blue floatie listing starboard,\none flip-flop upside down, sole facing sky.\n\nThe office manager said drain it\u2014\ncheaper than the heating bill. So now\nthe shallow end's a museum of cigarette butts,\nbottle caps, a wedding ring no one claims.\n\nDecember rain pools in the deep end's pit.\nIce forms a skin, cracks, reforms.\nA cardinal lands on the rusted diving board,\npecks at something gleaming in the rust.\n\nBehind the chain-link fence, the motel glows\u2014\nneon vacancy in green, and in one window,\na man's silhouette smoking, drinking,\nwatching nothing but the dark outside.\n\nThe water, when it was water, held\nchlorine and the small warmth of bodies,\nthe shriek of children, the slick tile glow.\nNow it holds only winter's settling weight.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000060",
+      "topic": "the first snow in a noisy city",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "First Flake Over the FDR",
+      "poem": "The jackhammer stops mid-bite.\nA cab horn dies before its scream.\nOne flake lands on a woman's phone\u2014\nshe watches it dissolve like doubt.\n\nAnother falls on the scaffolding,\non the hard hat of a man\nwho hasn't looked up in six months,\nwho now does, mouth open slight.\n\nThe city draws a breath.\nThe sirens seem further off,\nor maybe just quieter, the way\na shout becomes a whisper in snow.\n\nA pigeon pecks at salt-stained concrete.\nThe flakes come faster now,\nstubborn as static, soft as lint,\ncovering the gum, the spit, the scrawled phone numbers.\n\nSomeone laughs\u2014actually laughs\u2014\nat the ordinary miracle,\nat how white unmakes the gray,\nhow silence has a sound: the hush of falling.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000755",
+      "topic": "a tailor measuring a wedding suit",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Tailor's Arithmetic",
+      "poem": "The groom stands stockstill on the wooden block\nwhile chalk dust blooms like snow against dark wool.\nInches matter now\u2014the tailor marks\na line along the shoulder seam with pins\nthat catch the light like small silver fish.\n\n\"Breathe,\" the old man says, though he means *stop*,\nmeans hold this moment in your ribs,\nmeans let me read the language of your bones.\nHis tape measure whispers numbers:\n32, 28, 19\u2014the geometry of hope.\n\nHe folds the fabric at the cuff with thumbs\nthat know a thousand grooms have stood here,\ntrembling. His needle threads the future.\nOne stitch at a time, he closes the gap\nbetween the man you were and the man waiting\nin the church's bright mouth.\n\nThe groom sees nothing but the mirror's stranger,\nthe stranger in his father's suit of skin,\nremade, retaken, rendered whole\nby an old man's careful hands\nstitching the seams that hold us in.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

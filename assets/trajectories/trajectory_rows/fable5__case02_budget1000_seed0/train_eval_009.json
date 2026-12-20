@@ -1,0 +1,171 @@
+{
+  "run": "fable5__case02_budget1000_seed0",
+  "call_idx": 9,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000715",
+      "topic": "a vending machine glowing in a motel hallway",
+      "form": "fragmentary modern lyric",
+      "title": "3 AM at the Riverside",
+      "poem": "The machine hums its fluorescent sermon, casting\na sick green wash on the ice bucket someone left\noverturned like a broken hat. Inside the glass:\nrows of salt, rows of sugar, their plastic mouths\nsealed shut. A woman in room 214 has been checking\nthe peephole every twelve minutes\u2014I counted,\nlistening from next door where my mother's pills\nsit in their amber bottle, untouched since Tuesday.\nThe machine swallows quarters with the patience of a confessional,\nreturns nothing but the clink of its own certainty.\nSomeone's child drew a smiley face on the wall\nbeside the Doritos. Someone's husband never\nanswered the phone that rang and rang in a kitchen\nin Des Moines. The vending machine's light catches\nthe edge of a hair clip on the carpet\u2014tortoiseshell,\nthe kind my sister wore. For a moment the hallway\nbecomes an aquarium, and we are all suspended here,\nglowing, preserved, choosing between what we need\nand what the machine has decided we deserve.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000612",
+      "topic": "a closed amusement park in rain",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Caretaker's Hour",
+      "poem": "I've been coming here Tuesdays for three years, same as I came when it was open,\nsame gate, same puddles collecting in the ticket booth where Carol used to sit\nreading paperbacks with their spines already broken, those Danielle Steel novels\nnobody wanted to touch after her, and I take the keys from the rust-spotted box\u2014\nthe Ferris wheel groans in the wind like a ship nobody's sailing, its yellow cars\nfilling slowly with rainwater, and I think of my daughter on that seat at eight,\nhow she wouldn't look at me, just gripped the safety bar and stared at the parking lot\nbecause I'd missed the morning trying to sleep off what I'd done the night before,\nwhat I'm still doing, if I'm honest, the flask in my jacket pocket heavy as a second heart,\nand I walk the boardwalk where the game booths stand sealed with plywood, where I can still\nsmell the sweet rot of abandoned corn syrup in the Skeeball alley, and I don't know\nif I come here to remember or to watch things die the way I'm dying, slowly, in plain sight,\nthe rain coming harder now, hammering the tin roof of the Spinning Cups, and I think\nabout Carol, who moved to Reno and sent one postcard that said only the weather here is better,\nand I know that's not about weather at all, I know exactly what she meant,\nand the key turns in the padlock like a small confession, and I leave the gate\nthe way I found it, wide enough for ghosts, rain streaming down my face\nthat could be either kind of tears, and I don't wait to know the difference.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000754",
+      "topic": "a tailor measuring a wedding suit",
+      "form": "prose poem with poetic compression",
+      "title": "The Last Fitting",
+      "poem": "The tailor's fingers move along my shoulder seam like a blind man reading braille, and I think of my father's hands doing this same work forty years ago in a shop on Amsterdam Avenue before the stroke took the feeling from his right side. The measuring tape drapes across my chest\u2014forty-two inches, he mutters, though I swear I've grown smaller since the divorce, since Sarah stopped calling in March. He kneels to mark the hem with pins held between his lips, a habit his daughter warned him about once, I remember him telling me, she said the metal would poison him but here he is, still breathing, still here. Outside, a woman passes with a stroller, the baby's fist clutching a toy giraffe with one eye missing. The tailor stands, steadies himself against the fitting platform\u2014his knees, he says without my asking, the weather changes them\u2014and I see how the chalk dust has settled into the lines of his face like a map of all the suits he's ever sewn, all the men who've stood exactly where I'm standing, waiting to be made whole by fabric and thread. When he finishes, he steps back and nods once, and in that small gesture I feel something catch in my chest, the way a seam holds.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000861",
+      "topic": "a passport photo booth in a train station",
+      "form": "imagist poem focused on concrete details",
+      "title": "Platform 3, 14:47",
+      "poem": "The booth smells of hot plastic and someone's cologne from 1987.\nA strip of four photographs curls in the metal slot like a shed snakeskin.\nThe stool has one leg shorter than the others\u2014I compensate,\ntilting my head the way my mother tilted hers in every picture,\nwaiting for the red light that will not come, the flash that stalls.\nBehind the curtain, a woman's voice on her phone: *I told him Tuesday.*\nThe fluorescent ring above me hums its one note, steady as a held breath.\nMy passport expires in six months. I am leaving my husband's name behind.\nThe mirror shows me what the camera will see: the small scar above my lip\nwhere I fell from the jungle gym in Lagos, age seven, my father's hands\nstill shaking as he carried me to the clinic. I smile at that memory instead.\nThe button clicks. Four flashes in succession\u2014white, white, white, white\u2014\nand I watch my face appear in the preview screen, a stranger's face,\nthe one who will board the plane alone, who will stand at customs\nholding documents that finally match who I have become.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_000712",
+      "topic": "a vending machine glowing in a motel hallway",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Philco at the Starlight Motor Inn",
+      "poem": "You hum your small electric prayer in the fluorescent dark,\nyour face a grid of glass and hunger, each metal coil\nholding its bright cargo like a promise no one keeps.\nAt 2 a.m. I stand before you in my ex-husband's borrowed shirt,\nquarters warm from my pocket, and you glow as though\nyou've been waiting for me specifically\u2014your red Coca-Cola,\nyour yellow bag of Cheetos dusted with the residue of other people's\nthumbprints and small regrets. Behind me, room 112 still holds\nthe sound of my daughter's breathing through the wall,\nand I remember my mother feeding the machine at the bus station\nin 1989, the way her hand trembled reaching for the Sprite,\nhow she turned to me and smiled like she'd invented it.\nYour motor whirs like something alive, something that wants.\nThe ice maker in the machine next to you gags and coughs,\nand somewhere down the hall a man is packing a suitcase,\nhis wife's wedding ring on the nightstand, catching what light\nbleeds under the door. I press B-7, and you descend the spiral\u2014\nnot salvation, not even comfort, but the small brass click\nof mechanism, of something working, of being answered\nwhen you call into the dark with only coins.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000250",
+      "topic": "a child learning the names of clouds",
+      "form": "fragmentary modern lyric",
+      "title": "Cumulus",
+      "poem": "The teacher's finger, yellowed at the nail from thirty years of chalk,\npoints at the sky above the playground where my daughter stands\nnot looking up, counting instead the links in the chain-link fence.\nCumulus, the woman says. Stratus. Cirrus\u2014those high wispy ones\nthat mean rain tomorrow, though tomorrow never comes the way\nwe predict it. My daughter's mother stopped answering my calls\nin April. The clouds don't care. They mass and dissipate, rename themselves\nhourly. I watch my child's small shoulders, the way she traces\nthe diamond pattern with her index finger, methodical, refusing\nthe sky the way some children refuse vegetables, refuse\nto say the word *love* back when it's offered too many times.\nThe teacher's voice cracks slightly\u2014she has a granddaughter\nwho doesn't call anymore, I've heard the other mothers say\u2014\nand she points again: *altocumulus*, those knobby ones, like a fist\nof God loosening. My daughter finally glances up, squints,\nand I see her lips move, silent, practicing the word\nthe way she practices *mom* in the car when she thinks I'm not listening,\ntesting its weight, its refusal to mean what it should,\nand the sky keeps moving, keeps breaking apart and reassembling,\nkeeps offering its names like someone leaving notes in a coat pocket\nno one will ever wear again.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000172",
+      "topic": "a garden after everyone has moved away",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Rusted Trellis",
+      "poem": "O frame of oxidized iron, still standing though the roses\nhave gone leggy and gray as the hair my mother stopped coloring\nin 1993, the year before the divorce, before the garden itself\nbecame too much to tend\u2014I remember her kneeling here in April,\ndirt under her nails, humming something incomplete, and how\nthe weight of the house pressed down through the kitchen window\nlike a hand on her shoulder she couldn't shake off. Now the wood\nhas warped into something almost beautiful, a sculpture of neglect,\nand the vines have learned to grow through you, around you, indifferent\nto your purpose, the way my brother stopped calling after his third move,\nthe way silence becomes a room you can furnish with details\u2014\nthe spider's scaffolding jeweled with morning dew, the rain pooling\nin the joint where two bars meet at a crooked angle, season after season,\nyears softening the rust to rust-colored velvet, and I find myself\nstanding where she stood, where we all stood once, before the words\nwere said, before the moving trucks, and I swear I can still smell\nthe jasmine from the neighbor's side, creeping over to claim territory,\nblooming audaciously in July heat, asking nothing of anyone,\nsimply opening its throat to the dark.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_000209",
+      "topic": "migrating birds over a parking lot",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "Mercy Flight Over the Cinemark",
+      "poem": "Lord of the birds ascending at dawn above the asphalt where my daughter's first car sits with its recall notice still taped to the steering wheel, grant us passage.\nLord of the thermals rising from the warm hood of the Subaru that hasn't moved since March, since the phone calls stopped, let them ride these invisible rivers.\nLord of the V-formation holding steady despite the wind shear from the highway, despite the semis downshifting like hearts breaking in four-four time.\nLord of the magnetic pull toward a home four thousand miles away that may no longer exist in the way they remember it, let them trust what they cannot see.\nLord of the straggler, the one whose left wing catches slightly, the one falling back from the formation's clean geometry\u2014let it find the thermal anyway, let it catch up before nightfall.\nLord of the concrete below where a man in a yellow vest is painting fresh lines no one asked for, where a woman sits in her idling car eating a sandwich made by someone who loves her from 1997, where my father once waited for me and I was late.\nLord of the dust rising from their wings, the faint calling that sounds like old arguments, like promises kept despite everything, like forgiveness arriving in the shape of a bird learning to fly toward winter.\nGrant them passage, grant them the mercy of not looking back.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000100",
+      "topic": "a letter found inside a library book",
+      "form": "fragmentary modern lyric",
+      "title": "Bookmark",
+      "poem": "<poem>\nSlipped between pages 187 and 188, where the lover leaves\nthe beloved on a train platform in 1983, a note in ballpoint,\nthe ink already fading to the color of old denim\u2014*I kept\nthe napkin from Tuesday. The one where you drew the house\nwe'd never afford.* The book itself stamped with a library date\nthree decades past, due back September 15th, returned\nNovember 3rd with a fifty-cent fine paid in pennies,\nand now here in my hands, the anonymous handwriting\nslanting left like someone rushing, or someone afraid\nof being discovered mid-sentence. I imagine her\nchecking out this same novel twice a year, always forgetting\nshe'd already read it, always looking for the letter\nthe way some people return to a house where someone\nonce loved them. The pencilled name on the inside cover\u2014\n*Property of Margaret Chen*\u2014tells me she's likely gone now,\nthat someone else shelved this donation without seeing,\nwithout knowing they were filing away a whole correspondence\nin the space between fiction and the real world it mirrors.\nI close the book. The letter stays. I don't know\nif this is mercy or cruelty, leaving it there for the next\nperson's trembling hands to find.\n</poem>",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000092",
+      "topic": "a letter found inside a library book",
+      "form": "short lyric poem",
+      "title": "Bookmark",
+      "poem": "Between pages 147 and 148, where the spine had cracked\nfrom someone's thumb, a letter folded twice in blue ink:\n*Dr. Peterman\u2014I cannot come back to the office.\nThe coffee you make in that chipped mug from 1997\ntastes like patience, and I have none left.*\n\nNo date. No signature. Just the blunt confession\npressed into the margin of a stranger's novel\u2014\nsome brittle mystery paperback, its yellowed dust jacket\nalready coming loose at the edges.\n\nI stand in the returns aisle under fluorescent hum,\nthe letter trembling like I've caught someone mid-scream.\nForty-three years old, fired from three jobs myself,\nI know the weight of what it costs to walk away\nfrom a man who makes you coffee the way your mother did,\nthe way no one else will.\n\nI slide the letter back between those same two pages,\npress the book closed like a small mouth,\nand shelve it where no one else might find it\u2014\na secret that finally gets to stay.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000959",
+      "topic": "a piano left in an abandoned house",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What Remains in the Parlor",
+      "poem": "The piano with its lid propped open like a mouth mid-sentence, the yellowed keys arranged in their patient rows, some sticking, some floating freely into the dust-thick air, and the bench still angled where someone last stood and closed the fallboard in 1987, or maybe 1989\u2014no one left a date\u2014the pedals still bearing the ghost of a shoe size, the strings inside wound tight as a fist refusing to uncurl, and the metronome on top gathering its own small collection of dead flies and the wrapper from a Werther's Original, which Margaret kept in her cardigan pocket, the kind of hard candy that lasts forever and tastes of rust, and the sheet music scattered across the floor like something the wind conducted, F\u00fcr Elise, the opening page water-stained, the notes blooming brown at the margins, and in the corner a child's pencil with tooth marks up one side and the name DAVID written in crooked capitals, David who never came back from the city, who stopped calling in 2001, and the photograph on the mantel shows a woman at this very bench, hands positioned, mouth serious with concentration, her finger touching the pearl button at her throat\u2014not Margaret, someone earlier, someone whose name the house forgot\u2014and still the piano waits in its paralysis, its great wooden body full of air that no one draws across the strings anymore, only mice, only the slow settling of silence into sound's absence, the way a held note finally surrenders and becomes, at last, invisible.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000140",
+      "topic": "a satellite burning up over the ocean",
+      "form": "narrative poem in compact stanzas",
+      "title": "Reentry",
+      "poem": "The fishing boats saw it first, a seam splitting the dark,\nand Marcus radioed his son on the newer trawler\u2014\n*did you see that?*\u2014but the boy was already asleep,\nhis phone face-down beside the thermos of coffee\nhis ex-wife had filled at 4 a.m. before their daughter\nwoke asking why daddy smelled like salt and diesel.\nThe satellite came apart like wedding cake in the rain,\neach fragment a brief star, a burning postcard\naddressed to no one, and the old man on the deck\nof the *Fortuna* (named for his dead wife, her luck)\nmade a wish on something that wasn't a star\nbut falling nonetheless, and kept fishing.\nBy dawn the ocean had taken everything back.\nHis son woke to seventeen missed calls.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_001000",
+      "topic": "a storm drain carrying cherry blossoms",
+      "form": "fragmentary modern lyric",
+      "title": "The Drain at Fifteenth and Elm",
+      "poem": "The metal grate swallows them whole \u2014 pink petals, still damp from last night's rain,\nspiraling down into the dark where my daughter's retainer went three weeks ago.\nShe hasn't asked about it. I haven't told her the plumber said it's gone, tangled\nin the roots of something deeper. The water moves fast today, almost alive,\ncarrying a receipt from the bakery (closed now \u2014 the owner's mother had a stroke),\na child's sock, a button that once held someone's coat together. The blossoms float\nlike prayers no one's praying, like the letter my mother started to my brother\nand never sent \u2014 I found it in a drawer, the year before the silence became permanent.\nThe drain doesn't discriminate. It takes the things we drop, the things we lose\non purpose, the things that were never ours to keep. A woman stops, watching,\nher hand pressed to the grate as if she might reach down and retrieve something,\nbut what? The water carries it all toward the main line, the confluence, the municipal\ndarkness where everything meets everything else. She walks on. The petals keep falling,\nkeep disappearing, and the drain keeps its patient, terrible work, holding nothing,\nholding everything \u2014 this small roar beneath the street, this throat of earth\nthat knows what we've forgotten before we know we've lost it.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000338",
+      "topic": "a grandmother's sewing drawer",
+      "form": "meditative poem with a turn near the end",
+      "title": "What She Left in the Cardboard Box",
+      "poem": "The needles still threaded with indigo, with cream, with a rust-colored silk\nshe must have run out of patience for, a blouse half-mended since 1989,\nthe year my father stopped calling on Sundays, the year the phone sat in the kitchen\nlike a sleeping animal she couldn't trust. Button cards stamped with pearl,\nwith horn, with plastic the color of old teeth. Spools the size of my thumbnail,\nthe size of my thumb, wound so tight you'd think she was storing anger instead of thread.\nA thimble dented on one side from her habit\u2014I recognize the exact depression\nher knuckle made, the way I recognize her handwriting in the faded pencil marks\non the envelope: \"Navy. 1 yard.\" The pincushion shaped like a tomato,\nits needle-pocked felt still faintly sweet, still holding the ghost-warmth\nof her hands, and there, beneath the tangle of bobbins and measuring tape,\na letter in her own hand, sealed but never addressed, folded once, folded again\ninto the size of a stamp. I do not open it. I do not need to know what apology\nlives in that envelope, what regret she stitched into the margins of her silences.\nInstead I wind one of the empty spools between my fingers as she must have done\nin the dark kitchen at three in the morning, waiting for a voice that wouldn't come,\nand for the first time, I understand: the needle was her way of staying still,\nof keeping her hands from reaching for the phone, from writing what she'd already written,\nunsent, over and over, a prayer in the shape of a buttonhole.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_001133",
+      "topic": "a tailor's chalk mark on dark wool",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Measure",
+      "poem": "The chalk dust rises like breath from a sleeping mouth,\npale against the charcoal weight of the wool,\na line drawn from the tailor's practiced hand,\nher glasses riding low, her grandmother's thimble\nstill bright on her middle finger though Nonna's been gone\nthree winters now, the shop growing quieter each season,\nfewer men wanting their trousers cuffed, their jacket sleeves\nlet out for shoulders that will never quite fill them.\nThe chalk mark runs true\u2014shoulder seam to armpit,\nthat invisible architecture of fit, of dignity,\nthe difference between a man who can sit down and one\nwho cannot. She does not think about the note she found\nin the coat pocket, the one that began *My dearest*,\nthe one she folded back up without reading further,\nunderstanding some maps were not meant to be completed.\nThe chalk is temporary, meant to vanish under steam,\nunder the needle's honest work, but for now it holds\u2014\nthis pale line on darkness, this instruction only she can read,\nthis proof that something was measured here, that someone cared\nenough to mark exactly where the seam should go,\nhow a person could be remade, made whole again,\nmade ready to be seen.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

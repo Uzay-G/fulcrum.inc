@@ -1,0 +1,171 @@
+{
+  "run": "haiku45__case03_budget1000_seed1",
+  "call_idx": 4,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000809",
+      "topic": "a pianist playing for a silent film",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What the Pianist Sees",
+      "poem": "The leader's baton rises\u2014one, two, three\u2014and the film flickers to life:\na woman in a doorway, her hand trembling at the frame.\nYour fingers find the keys before your mind does.\nThe actress turns. Dust motes cross the projector beam.\nYou play the minor third that catches in a throat.\nNow the man enters, hat in both hands, apologizing with his posture.\nYour left hand drops to the bass register\u2014the weight of regret.\nThe film tears slightly. The projectionist curses. You keep playing.\nShe reaches for him. You reach for the tremolo pedal.\nHis face hardens. The violins in your chest tighten.\nThe camera pulls back to show the bare room between them.\nYou are playing the distance. You are playing the failure to cross it.\nHer mouth opens. You don't know what she says but your hands know.\nThe screen glows with her turned-away face, the back of his neck.\nA single tear catches light and you hit the D minor chord,\nand something in the theater\u2014maybe a child, maybe just the air itself\u2014\nbreaks, and you break with it, playing through to the end,\nplaying until the credits roll and the silence that follows\nis the loudest thing you've ever heard.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000105",
+      "topic": "a letter found inside a library book",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "What Fell Out of _The Savage Detectives_",
+      "poem": "The bookmark was a hospital bracelet, faded blue,\nyour name printed in that institutional sans-serif,\ndischarge date: March 2008. Sixteen years ago.\n\nInside the margins you'd written small\u2014\n_people don't actually change, they just get better at hiding_\u2014\nunderlined twice in pen that had almost worn through the page.\n\nI sat in the library's worst chair, the one by the bathroom,\nholding this stranger's book, their artifact,\nwondering if you made it, if you're still here,\nif you're the kind of person who returns library books.\n\nThe spine was cracked exactly where Bola\u00f1o writes\nabout a woman who watches men sleep\nand you'd dog-eared that section.\nYour fingernail had made the fold.\n\nI checked the due date slip: never stamped overdue.\nYou brought it back on time\nlike someone keeping a promise to an institution\nthat didn't know your name.\n\nI closed it carefully, returned it to the shelf,\nleft your bracelet there instead\u2014\nsmall blue claim on the world,\nproof you were here too, reading.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_001053",
+      "topic": "a moth trapped inside a lampshade",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Lamp at 3 AM",
+      "poem": "The moth has been circling for hours\u2014\nI can hear the soft percussion of wings\nagainst the pleated shade, that percale prison\nglowing from the bulb it cannot reach.\n\nMy daughter left the porch light burning.\nNow the creature maps the same three inches\nover and over, a saint in a cell,\nconvinced the light lives just beyond\nthis fabric membrane, this gauze of its own making.\n\nI could lift the shade. My hand is here.\nBut I watch instead\u2014the shadow-shape\ngrowing frantic against the creases,\nthen slowing, settling to rest\non the base rim where heat rises.\n\nIt will die here. Not from hunger\u2014\nthere's nothing to eat in this paper coffin\u2014\nbut from the single certainty that keeps it moving:\nthe light is real. The light is there.\nThe way out is always one more turn away.\n\nI switch off the lamp.\nIn the darkness, the moth does not leave.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000721",
+      "topic": "a comet seen from a nursing home window",
+      "form": "free verse with crisp line breaks",
+      "title": "Visiting Hours",
+      "poem": "The nurse wheels Mrs. Chen closer to the glass.\nOutside, November rain catches the streetlight,\nand she leans forward\u2014her small frame\nbarely creasing the blanket\u2014pointing\nat something I cannot see.\n\n\"There,\" she whispers. \"It moves.\"\n\nI've read the bulletin downstairs: comet,\nvisible tonight, won't return for seventy years.\nShe won't see it again. Neither will I,\nprobably. We watch the darkness together,\nher papery hand gripping the wheelchair arm.\n\nThen I see it\u2014a smudge of white\ndragging itself across the black,\nslow as a ship through fog,\nindifferent to us, to this room\nthat smells of lunch trays and antiseptic,\nto her daughter in Phoenix, to the fact\nthat she's been here fourteen months\nand still calls it temporary.\n\nShe doesn't speak. Just watches\nthe ancient ice move through the void,\nburning toward us,\nburning away.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001137",
+      "topic": "a tailor's chalk mark on dark wool",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Tailor Speaks at Closing",
+      "poem": "I've been marking fabric forty-three years,\nand this line\u2014this whisper of chalk\nacross the nap of charcoal suiting\u2014\nmeans a man will wear it differently than he thinks.\nHis shoulders pull left. Always left.\nYou can't see it standing still before the mirror,\nbut I see it. I mark it.\nThe seam must drift a quarter inch\nto meet him where he actually lives,\nnot where he imagines himself standing.\nHe'll never know why the jacket hangs\nlike it was made for him alone,\nwill think it's just good tailoring,\nthe way his father's seemed to fit.\nI brush the chalk away before he leaves,\nthis pale ghost of instruction\nthat held the secret of his shape.\nTomorrow someone else will stand\nin that same spot, asymmetrical and unaware,\nand I'll mark them too\u2014\neach one believing they're perfectly straight,\neach one walking out into their life\nheld together by invisible corrections,\nby what I knew they needed\nbefore they knew themselves.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000275",
+      "topic": "a river under an abandoned bridge",
+      "form": "narrative poem in compact stanzas",
+      "title": "What the Current Took",
+      "poem": "The bridge is missing half its railings where my father\nstood at seventeen, before the war, before\nthe factory job that curved his spine like riverstone.\nI know this only from my mother's story\u2014\nshe wouldn't say what made him stop there,\nwhat he watched the water do that afternoon in 1952.\n\nNow I'm standing in his spot, or close enough,\nrust blooming like foxfire on the iron struts.\nThe river runs higher than it should in June,\nchurning up the color of wet cement,\ncarrying a child's blue sneaker, branch-caught\nfor three seconds before the current claims it completely.\n\nI don't believe in signs. And yet I think of him\nat my age, how the water must have looked like leaving,\nhow it must have seemed the only honest thing\u2014\nthat nothing stays, that what we hold\nwill slip between our fingers into foam,\ninto the dark that waits beneath this bridge.\n\nThe sneaker's gone. The river keeps its sound.\nMy phone buzzes in my pocket. Work.\nI turn and walk back toward the car.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000900",
+      "topic": "a beekeeper removing a hive from a church wall",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Removal",
+      "poem": "The pastor called at six a.m.\u2014they're in the steeple wall,\nten thousand humming, built their combs behind the plaster,\nand Father Mike won't say the words with all that noise at all.\nSo I came with my smoker, my veil, my steady hands.\n\nThe bees knew something. They came out like a held breath released,\na dark cloud that refused the sky, kept circling the bell tower,\ntheir fury a music older than the hymns that shook this place.\nI stood in my white suit like a ghost they half-believed.\n\nThe queen was deeper in\u2014I had to cut the wall itself,\npull back the yellow hexagons, the sealed brood, the stored gold.\nShe walked across my gloved palm, smaller than I'd thought,\nthat everything came down to this: one abdomen, six legs.\n\nWhen I placed her in the box, the ten thousand followed,\npoured in like they were water, like they'd always known\nexactly where she'd gone. The wall looked raw, exposed\u2014\njust brick and dust and daylight where the hive had been.\n\nFather Mike watched from the doorway, relief on his face,\nbut I kept thinking how they'd rebuild, how they always do,\nstart again in the next wall, the next church, anywhere\nthat holds them warm enough to dream in.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000369",
+      "topic": "a mountain road blocked by fog",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Route 7, October",
+      "poem": "The asphalt ends in white. Not gradually\u2014\nwe round the curve and lose the world entire,\nthe pines that crowned the ridge, the valley floor\nwe climbed from. My daughter leans forward,\nbreath fogging the windshield faster than\nthe wipers clear it. \"Are we lost?\" she asks,\nseven years old, still learning that some questions\nhave no answer in the usual sense. I ease off\nthe accelerator. Ahead, the yellow line\ndissolves like watercolor. A truck comes through,\nred lights bleeding into nothing, and I think\nhow the woman driving it knows this road,\ntrusts it even now, her hands remembering\nwhat her eyes cannot see. We creep forward.\nMy daughter's palm finds mine on the console.\n\"Keep going,\" she whispers, as if she's seen\nwhat waits\u2014not clarity, just the other side,\nwhere fog is simply fog again, and the road\ncontinues as it always did, indifferent,\ncertain of itself.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000228",
+      "topic": "the smell of oranges in winter",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "December Fruit",
+      "poem": "My daughter holds the orange to her nose\nand breathes so hard the skin releases oil\u2014\nthat bright snap of citrus cutting through\nthe apartment's stale heat, the radiator's\niron smell. It's 4 p.m., already dark outside.\nShe's been sick three days. Now she peels it\nslowly, methodically, each white string\nof pith important, something to do with her hands\nbesides scroll through a screen. The smell\nfills the kitchen. I remember my mother\ndoing this same thing when I was feverish,\nthe casual magic of it\u2014how she'd section\nthe fruit, how the juice would run gold\nacross her palms. Now my daughter hands me\na wedge without asking. We eat in silence,\nthe bitter-sweet coating our tongues,\nthe smell still hanging there between us\u2014\nsmall, ordinary, necessary as breath.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000856",
+      "topic": "a passport photo booth in a train station",
+      "form": "free verse with crisp line breaks",
+      "title": "Four Minutes in the Fluorescent Box",
+      "poem": "The woman ahead of me adjusts her collar\nthree times. The camera waits.\nFlash. She flinches like it's accusation.\n\nBehind the curtain rod, I watch her collect\nthe strip of four identical faces\u2014\nsame woman, four angles of regret,\nor maybe just the particular exhaustion\nof someone who hasn't slept well in weeks.\n\nThe attendant calls my number. I sit\non the metal stool that's still warm from her.\nThe backdrop is that shade of blue\nthat doesn't exist anywhere else,\nthat makes everyone look\nlike they're about to confess something.\n\nI've been staring at my old passport photo\nall morning\u2014the one from before.\nMy hair was longer. I was smiling\nin a way that now feels like fiction.\n\nThe red light blinks.\nI don't smile. I think about the visa,\nthe flight, the apartment with the unfamiliar kitchen.\nThe camera catches this: a person\nbecoming someone else\nin real time, in the time it takes\nlight to record her face.\n\nFlash.\n\nI step out into the station noise,\nblinking. The attendant doesn't look up.\nIn four days, my picture will be official.\nIn four days, I will be.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_001153",
+      "topic": "a piano lesson heard through an apartment wall",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "What I Hear Through 3B's Wall",
+      "poem": "Dear Tom,\n\nToday at four o'clock your daughter practiced scales again\u2014\nC major, then G, her small fingers still fighting\nthe stretch between octaves. I know the hesitation now,\nthat pause before she tries the jump. Through the plaster\nI heard her teacher say *lighter*, so she played the passage\nthree times, each time a little less like apology.\n\nI'm telling you this because you should know\nsomeone is listening. Not spying\u2014just living\nin the next room over, eating lunch, sorting mail,\nand suddenly aware of another life's architecture:\nthe discipline, the small failures, the teacher's patience\nthat sounds like kindness even through a wall.\n\nShe played a Mozart minuet at the end, the one\nyou used to hum in the kitchen. It was rough still,\nuncertain in the middle section, but she finished it.\n\nI wanted you to know she's learning.\nThat the apartment doesn't swallow sound completely\u2014\nit carries it forward, insists on witness.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000135",
+      "topic": "a farmer listening to distant thunder",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "August Third",
+      "poem": "The combine idles while he stands in the west field,\nboots sinking into soil too dry to hold his weight.\nThe clouds stack up like bruises over Nebraska,\nand he can taste the copper in the air before the rain.\n\nHis daughter texted twenty minutes ago\u2014\n*Dad, the hospital called. Mom's in recovery.*\nHe hasn't moved since reading it, just held the phone\nthe way his father held a weather radio,\nlistening for what would come.\n\nThe thunder rolls closer now, a sound like heavy equipment\nmoving toward him through the dark. His hands know this pattern:\nthe nervous calm before, the wild relief when the first drops hit.\nHe could walk back to the truck, drive to the city,\nsit in a waiting room with bad coffee and fluorescent lights.\n\nInstead he lifts his face into the wind,\nlets the first fat raindrops darken his shirt.\nThe thunder cracks directly overhead.\nHe opens his mouth and tastes it\u2014\nnot copper now, but something green,\nsomething that breaks the drought.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000329",
+      "topic": "a shipwreck visible at low tide",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What the Tide Leaves",
+      "poem": "The ribs of the fishing vessel, curved and black,\nthe bolts still holding after forty years.\nA child's sneaker wedged between two planks.\nThe brass porthole, green with verdigris.\nRope knotted around nothing, holding fast.\nThe captain's initials carved into the wheelhouse frame.\nThree beer cans from a decade no one remembers.\nThe smell: rust and iodine and something older.\nA woman kneels to photograph the name plate.\nHer son asks why no one came back for it.\nThe wood soft as wet bread where her fingers press.\nEvery six hours it drowns again, then rises.\nShe thinks of her father, the one who worked these waters.\nShe thinks of his hands, how they knew the difference\nbetween a ship that would hold and one that wouldn't.\nThe tide turns. The water creeps across the barnacles.\nSoon it will be whole again, swallowed, invisible,\na thing that happened and then unhappened,\nand she will have to choose: stay for the next low tide\nor let it disappear without her.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000297",
+      "topic": "a small fire kept alive through the night",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Night Watchman at the Incinerator",
+      "poem": "I feed it cloth scraps, billing statements, a child's misspelled homework\u2014\nthings that don't deserve a dumpster, things that need\nwitness. The mouth stays open, orange-tongued,\nrequiring. At 2 a.m. my hands know the rhythm:\npoke the grate, watch the flare, add what comes next.\n\nMy father kept a fire like this, though his burned\nfence posts and broken furniture. He stood there drinking,\nsame as I stand here sober, both of us punching\nat something that wouldn't punch back.\n\nThe plastic bags catch too fast. I've learned\nto read the fuel, to know when it's starving.\nOne shift I let it die\u2014just sat there in the cold\nuntil the manager found me, until he didn't say a word,\njust grabbed the lighter.\n\nNow I understand what he couldn't tell me:\nsome things you keep alive not because they're beautiful\nbut because stopping would mean you'd have to stand alone\nin the dark with no red thing to tend,\nno purpose smaller than your grief.\n\nSo I'm here. The fire breathes. It knows my hands.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000398",
+      "topic": "a radio playing in another apartment",
+      "form": "meditative poem with a turn near the end",
+      "title": "Through the Wall",
+      "poem": "The neighbor's radio clicks on at 6:47\u2014\nI know because I'm timing my coffee,\nwatching the grounds bloom in hot water.\nIt's a jazz station, the kind my father loved,\ntrumpet climbing some standard I should know\nbut don't, never learned the names of things\nhe tried to teach me in the car.\nThe sound comes through our shared wall\nlike a heartbeat from another body,\nmuffled but insistent, real.\nI've never seen this neighbor\u2014\nonly heard her footsteps, the scrape of furniture,\nonce, her voice raised at someone on the phone.\nNow the trumpet rises higher,\nand I'm not thinking of my father anymore\nbut of her, whoever she is,\nchoosing this exact song\nin her kitchen, on her morning,\nand how we're both here,\nseparated by plaster and air,\nmoving through the same ten seconds\nof someone else's melody,\nand how that's almost like knowing her,\nthis small collision of sound and solitude.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

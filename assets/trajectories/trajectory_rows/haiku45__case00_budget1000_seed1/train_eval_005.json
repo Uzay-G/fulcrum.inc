@@ -1,0 +1,116 @@
+{
+  "run": "haiku45__case00_budget1000_seed1",
+  "call_idx": 5,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000171",
+      "topic": "a garden after everyone has moved away",
+      "form": "imagist poem focused on concrete details",
+      "title": "The Garden's Inventory",
+      "poem": "Tomato cages rusting in July heat.\nA child's plastic shovel, handle cracked,\nstill angled toward the soil.\n\nMint has conquered the eastern bed\u2014\nits smell aggressive, unrequested.\nThe fence paint peels in long strips\nlike sunburned skin.\n\nWhere the roses were, now thistle,\nits purple crown indifferent.\n\nOne stone from the path has shifted.\nUnderneath: the pale geometry of roots\nand something small and skeletal.\n\nThe hose lies coiled by the shed door,\nits brass nozzle green with verdigris.\n\nNo one comes to cut back.\nNo one counts the seasons.\n\nThe bindweed has learned to climb\nthe empty arbor\u2014white flowers\nopening their small mouths\nat no one in particular.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000602",
+      "topic": "a closed amusement park in rain",
+      "form": "short lyric poem",
+      "title": "The Funhouse Feeds on Weather",
+      "poem": "The carousel horses drink rust.\nRain collects in the cup-and-saucer's spine\u2014\na small architecture of forgetting.\n\nThe ticket booth's slot swallows nothing.\nTurnstiles count the same number\nthey counted yesterday: zero.\n\nA balloon, escaped from someone's\n1987, shivers against the Ferris wheel.\nThe sky is doing what it does best:\n\nopening its mouth without sound.\nThe bumper cars sit in their grid like teeth.\nNobody's driving anywhere.\n\nWater finds the cracks where plastic laughed.\nA sign flaps once.\nTwice.\n\nThen decides against it.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000809",
+      "topic": "a pianist playing for a silent film",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "The Accompanist's Accumulation",
+      "poem": "fingers finding the ivory like a blind man reads a face,\neach key a small confession, and the screen flickers\u2014\na woman's mouth opens to words no one hears,\nthe pianist's wrists begin their small tremor,\nleft hand doubling down on the minor thirds,\nthe film jumps, the accompanist compensates with a flourish that no one notices,\na child in the third row cries,\nthe music swells to cover it,\nswells to cover the projectionist's cough,\nswells to cover the couple kissing in the back,\nand now the actress falls from a cliff (or appears to),\nthe pianist's collar darkens with sweat,\nthe right hand racing up the keyboard like a thing possessed,\nlike a rat in a grain silo,\nlike grief with somewhere to go,\nthe silhouettes in the theater lean forward,\nlean into the crescendo that is not written in the score,\nthat the pianist invents moment by moment,\nbar by bar,\nas if his own life depends on the precision of this invention,\nas if the image on the screen might actually die\nif his fingers stop their furious conversation with the keys,\nand they don't stop,\nthey never stop,\nthey hammer and plead and whisper\nlong after the final title card has faded to black.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000105",
+      "topic": "a letter found inside a library book",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "What the Dewey Decimal System Left Behind",
+      "poem": "A sticky note\u2014no, a page folded twice\u2014\nfell from 641.5, the cooking section,\nwhere someone had pressed their cursive\nbetween recipes for sourdough starters,\nthe kind that get passed like heirlooms\nor bad debts. Dear M., it said,\nI'm learning to make something rise.\nThe handwriting tilted left,\neager, the way people write\nwhen they haven't yet learned\nthat things collapse anyway.\nThe date: 1987. The margin notes\nin another pen: *this works*, *too much salt*,\na whole conversation between two selves\nor two people, impossible to say.\nI put it back where the spine had held it\nlike a postage stamp on an envelope\nthat never found its address,\nthat maybe *was* the address\u2014\nthat dark shelf, that particular binding,\nthe moment a stranger's fingers\nwould brush the paper and know\nsomeone else had stood exactly here,\nhungry, not yet gone.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001053",
+      "topic": "a moth trapped inside a lampshade",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Moth's Geometry",
+      "poem": "A papery cathedral of its own making\u2014\nthe lampshade holds him like a throat holds sound\nbefore it breaks. His wings beat\nagainst the curved horizon, that false ceiling\nof cloth-light, while below\nthe room spreads its ordinary dark.\n\nHe doesn't know the bulb is what he wants,\nonly that it burns with the specific heat\nof his own confusion. Each circuit\nleaves dust\u2014his dust, or the lamp's dust,\nindistinguishable now\u2014a spiral\nhe mistakes for escape.\n\nThe light throws his shadow\nlarger than itself. He is a continent\nmapped in trembling. He is\na question the lamp keeps asking\nthe same way, over and over,\nuntil even the asking forgets\nwhat it wanted to know.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000721",
+      "topic": "a comet seen from a nursing home window",
+      "form": "free verse with crisp line breaks",
+      "title": "Trajectory",
+      "poem": "The comet doesn't know\nabout Mrs. Chen's cataracts,\nabout how it takes her three minutes\nto focus on anything moving.\n\nIt blazes anyway\u2014\na lit match dragged across\nthe nursing home's institutional glass,\nthat window she's pressed her palm against\nsince breakfast went cold.\n\nThe other residents sleep.\nTheir mouths hang open like mailboxes.\n\nBut she sees it:\nthe tail, that ridiculous scarf\ntrailing behind something\nthat refused to stay put,\nthat chose velocity over sense.\n\nTomorrow they'll move her bed\nto the east wing.\nThe window will frame only parking lot,\nonly the Buick of her daughter\nwho visits on Thursdays.\n\nTonight the comet doesn't apologize\nfor its orbit. Doesn't soften itself\ninto metaphor. Just burns through\nthe specific dark above Route 9,\nabove the dumpsters, above\nthe fluorescent hum of her room,\n\nand Mrs. Chen\u2014\nher fingers smudging the glass\u2014\nfinally remembers\nshe was once someone\nwho traveled.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001137",
+      "topic": "a tailor's chalk mark on dark wool",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Tailor's Argument with Geometry",
+      "poem": "Listen, the chalk doesn't lie\u2014\nit sweats truth onto this bruised suiting,\nthis navy that swallowed light like a throat.\nI am drawing the body's betrayals,\nthe way a shoulder wants to drop\nlike a tired question mark.\nThe mark I make is a scar before the wound,\na prophecy in calcium carbonate.\nSome women flinch when I touch them here,\nat the seam-line of becoming,\nas if my finger-mark means mutilation.\nBut I am an archaeologist of fit.\nThis chalk is my white speech\nagainst the dark\u2014\na line that says *here is where you end\nand the world's demands begin.*\nTomorrow it brushes away.\nTonight it glows like a bone\nbeneath the skin of cloth.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000275",
+      "topic": "a river under an abandoned bridge",
+      "form": "narrative poem in compact stanzas",
+      "title": "What the Girders Remember",
+      "poem": "The river forgets its own name, swallows\na shopping cart whole\u2014the metal screams once,\nthen settles into rust philosophy.\n\nAbove, the bridge's ribcage holds nothing\nbut air that tastes of exhaust ghosts.\nA single shoe floats past, still laced,\nstill reaching.\n\nThe concrete has grown a moss skin,\ndelicate as the lungs of something\nthat stopped breathing decades ago.\n\nWater clicks against the pier supports\nlike teeth. Like morse code.\nLike anything trying to say goodbye\nin a language only stones comprehend.\n\nA child's drawing\u2014faded, taped to a girder\u2014\nshows a sun with too many rays,\na stick figure mid-leap.\n\nThe river carries it away anyway.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000900",
+      "topic": "a beekeeper removing a hive from a church wall",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Extraction",
+      "poem": "The reverend called at dawn\u2014ten thousand\nbodies humming in the stone, their hexagons\npressed against the baptismal wall like some\ngeometric fever. Marcus came with his smoker,\nits white breath rolling through the nave,\nand the bees dropped dumb as rain.\n\nHe scraped them into boxes, their wings\nstill vibrating against cardboard, still\nreaching for the comb they'd built\nin the church's shadow for two seasons.\nThe queen\u2014he found her last, moving\nthrough her subjects like a vowel through consonants.\n\nWhen the wall came clean, it left\na dark stain, a fossil of industry\nabove the font where infants cried.\nMarcus drove them to the meadow,\nset them down in their new boxes.\n\nBy evening they were scouting,\nrewriting the coordinates of home,\ntheir old temple already becoming myth\u2014\nthat place where sweetness lived\nin the body of a building, where God\nkept His best honey in the walls.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000369",
+      "topic": "a mountain road blocked by fog",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The Road Forgets Its Stones",
+      "poem": "The asphalt breathes back what it stole from sky\u2014\nmilk curdling against the guardrail's throat.\nA truck idles three feet from its own headlights,\ndriver's hand slack on the horn.\n\nBelow, the valley floor has become a rumor.\nSomeone's radio plays backwards, or the fog\nthickens music into its original silence.\nThe white has weight now, presses\nagainst the windshield like a hand remembering\nwhat it once held.\n\nA raven lands on the yellow line\u2014\nblack absolute in all this suspension\u2014\nand doesn't ask why.\nIt simply folds its wings the way prayers fold\nwhen they decide not to rise.\n\nThe road curves ahead into its own erasure.\nA mailbox waits on the other side of nothing,\npatient as salt, as forgotten as the letters\nit will never deliver, written to people\nwho live in the clear morning\nwe all once believed in.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

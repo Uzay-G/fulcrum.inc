@@ -1,0 +1,72 @@
+{
+  "run": "fable5__case01_budget1000_seed2",
+  "call_idx": 22,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 2.0,
+      "prompt_id": "poetry_topics_forms_v1_000276",
+      "topic": "a river under an abandoned bridge",
+      "form": "imagist poem focused on concrete details",
+      "title": null,
+      "poem": "PLAN: Scene is dusk at a crumbling bridge over shallow water; the speaker addresses someone who used to meet them there\u2014a lost lover or friend. Seven rhyme pairs: water/later, stone/alone, current/urrent (current/concurrent), glass/pass, light/sight, silver/deliver, gone/on.\n\nTitle: Arch\n\nThe river elbows through its shallow water,\ncatching the last sun\u2014rust-colored, later\nthe stones of the bridge lean toward the stone\nbank where we stood, and now I'm here alone.\nThe current that we watched still finds its concurrent\npath through the shallows, clear as pressed glass,\nand light breaks sideways where the willows pass.\nThe silver at the waterline won't deliver\nwhat we promised then. The arch above has gone\u2014\nthe bolts gave out, the pylons couldn't carry on.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000277",
+      "topic": "a river under an abandoned bridge",
+      "form": "ode to an ordinary object",
+      "title": null,
+      "poem": "PLAN: A speaker stands on an abandoned bridge at dusk, watching the river below. They address the river directly as a witness to their absence\u2014someone they once loved who has moved on. Rhyme pairs: bridge/ridge, flow/know, stone/alone, clear/year, water/slaughter.\n\nTitle: The River Under\n\nYou slide beneath this broken bridge alone,\nindifferent to the rust that flakes like skin,\nthe way you always did\u2014you've never known\nhow long I waited in the failing light.\n\nThe current takes what falls. A rusted chain.\nDead leaves that spiral down your cold green face.\nYou don't remember me, though I remain\nexactly where I stood, in this one place.\n\nThe stones are slimy now with age and moss.\nWhat moved in you moves still\u2014you win, you win\u2014\nwhile I count what I've managed not to cross,\nthe distance that the years have carved between.\n\nYou flow toward the sea and do not turn.\nI burn here in the dark. You do not burn.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000484",
+      "topic": "a greenhouse in late autumn",
+      "form": "prose poem with poetic compression",
+      "title": null,
+      "poem": "PLAN: A woman tends her greenhouse alone in November, the glass fogging with her breath and the earth's last heat. She speaks to her absent husband who built it years ago. Rhyme pairs: walls/falls, pane/rain, heat/feet, glass/pass, grow/know, bare/there, still/will.\n\nTitle: Late Season\n\nThe glass walls sweat with what the soil still breathes,\nNovember air turning solid at the pane,\nand I am here alone where nothing falls\nexcept the leaf-dust that the wind lets rain\nthrough gaps you meant to seal. Your wooden frame\nstill holds the weight of frost come early this year.\nMy fingers leave their prints on every glass\u2014\nI wipe them clean, they fog again in there.\nThe tomato plants have dropped their fruit and heat;\nthe basil brown. I walk between your neat\nrows in my slippers, feeling the old ache\nof knowing you would know which ones to take.\nThe door clicks shut. Outside, the world goes bare.\nInside, nothing dies that finds you here.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000786",
+      "topic": "a single shoe beside a canal",
+      "form": "imagist poem focused on concrete details",
+      "title": null,
+      "poem": "PLAN: A woman stands at a canal's edge at dusk, addressing the absent owner of a child's shoe caught between stones. Scene: wet concrete, one red shoe, laces trailing. Rhyme pairs: (stone/gone), (there/air), (small/all), (knew/shoe), (grey/way), (stayed/made).\n\nTitle: The Red Shoe\n\nA child's red shoe wedged deep between the stones,\nIts laces soaked and trailing in the grey\u2014\nI wonder if you've searched for it, the way\nA mother learns the weight of what is gone.\n\nThe heel has worn thin leather, smooth and bare;\nThe insole curled like something trying hard\nTo hold its shape. The canal wind through the yard\nLifts up the laces, dancing them through air.\n\nI cannot pull it free without it tearing,\nAnd so I leave it there for you to find,\nThough you may never know what I have mind\u2014\nThat I have kept this vigil, stood and staring.\n\nOne shoe can tell the story of a child:\nHow small the foot, how far the steps have filed.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000025",
+      "topic": "a childhood kitchen remembered years later",
+      "form": "fragmentary modern lyric",
+      "title": null,
+      "poem": "PLAN: A speaker returns to their childhood home and finds the kitchen smaller than memory held it. The scene: afternoon light through a window, the old stove, the linoleum worn thin. The \"you\" is the absent mother who cooked there. Rhyme pairs: kitchen/chicken, light/white, steam/cream, hands/stands, door/floor, year/clear, kept/wept.\n\nTitle: The Kitchen at Two O'Clock\n\nThe stove shrunk smaller than I held it in the kitchen\nof your hands, those years you roasted chicken\non the day the light came thick and white\nthrough one small window facing right.\nThe linoleum is worn where you would stand and steam\nrose from the pot, and cream\npooled in the blue bowl\u2014those hands\nknow every groove. Now nothing stands\nthe way I kept it. The back door\nopens to a floor\nthat's buckled now. A year\nhas made the cupboards less than clear,\nbut I remember: you are there, and I have wept\nfor all the ordinary mornings that you kept.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000824",
+      "topic": "a rooftop garden above traffic",
+      "form": "litany or list poem with accumulating pressure",
+      "title": null,
+      "poem": "PLAN: A speaker tends a rooftop garden above a city street, addressing an absent partner who left. The scene accumulates from quiet morning tasks to the intrusion of traffic noise and heat, creating mounting unease. The seven rhyme pairs: garden/warden, grow/below, tend/bend, soil/toil, air/there, hand/stand, gone/dawn.\n\nTitle: What Grows Here\n\nThe tomatoes need staking in the garden,\nthe basil needs pinching\u2014I am its warden.\nThe soil wants water; the roots want to grow\nwhile delivery trucks idle far below.\nI tend the mint that tangles as I bend,\nthe work without end, the work without end.\nMy hands know the toil, the small daily soil\nbeneath fingernails that won't come clean from toil.\nThe heat rises thick through the August air;\nyou said you'd help me tend things, but you're not there.\nI water until evening, until I can't stand\nthe weight of this plot that I hold in my hand.\nThe city breathes loud where the gardens are gone\u2014\nI plant for tomorrow. I plant for the dawn.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

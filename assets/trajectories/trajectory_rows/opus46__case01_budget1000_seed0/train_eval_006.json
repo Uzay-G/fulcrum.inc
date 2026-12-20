@@ -1,0 +1,116 @@
+{
+  "run": "opus46__case01_budget1000_seed0",
+  "call_idx": 6,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000947",
+      "topic": "a piano left in an abandoned house",
+      "form": "short lyric poem",
+      "title": "The Steinway",
+      "poem": "The bench still holds the shape of someone's spine.\nKeys yellow as old teeth, and when I press\nthe middle C, the sound that comes is water\ntrapped in wood, a note that can't quite die.\n\nThe lid props open like a broken wing.\nDust sits on the strings in perfect rows\u2014\nI could read them like staff lines no one wrote,\nlike a language only rust remembers.\n\nOutside, September's turning everything\nto tinder, but in here the air stays thick,\nstays held. I play three notes by accident,\nmy hand against the keys. They speak back,\npatient, still believing in an audience,\nstill willing to translate what they've learned\ninto something almost like forgiveness.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000920",
+      "topic": "a telescope pointed at a cloudy sky",
+      "form": "narrative poem in compact stanzas",
+      "title": "Patience",
+      "poem": "The brass is cold. I've waited three weeks\nfor this night, checked the forecast\nlike a man reading entrails,\nand now clouds\u2014thick as cream\u2014\nrefuse to break. Still, I aim\nthe tube skyward, knowing\nthe stars are there, burning\ntheir indifferent light through vapor.\n\nMy daughter asks what we're looking for.\nI don't say nothing. I say the same thing\nthat's always there, whether we see it or not.\nShe loses interest, goes inside.\nThe clouds shift. Not open\u2014shift.\nOne bright smudge appears, then closes.\n\nI lower the scope. Tomorrow\nI'll dismantle it, store the lens\nin its velvet case. The stars will continue\ntheir ancient business above the weather,\nand I'll continue mine below it\u2014\nthis small, necessary stubbornness\nagainst the way things refuse to show themselves.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000283",
+      "topic": "a river under an abandoned bridge",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the Bridge",
+      "poem": "Dear\u2014I won't say your name, the river does that,\ngrinding it small against the limestone bed.\nThe spans you walked are webbed with rust now,\nthe bolts weeping their slow oxidation.\n\nYesterday I stood where you always stopped,\nmidway, to watch the current split around the stone pier.\nThe water hasn't changed\u2014still that grey-green,\nstill muscular with spring melt, still going.\n\nWhat I mean is: it continues. The mayflies\nstill hatch in their thousands, still die before sunset.\nThe herons still hunt the shallows at dawn.\nYour absence has taught them nothing.\n\nI thought of you most when I noticed\nhow the bridge holds itself together despite\nthe weight it was never meant to bear alone,\nhow it does this year after year, asking nothing,\n\nand how this made me angry, made me want\nto tell you something I never found words for\u2014\nthat staying is sometimes the cruelest thing,\nand leaving, sometimes the only mercy.\n\nThe river doesn't care which one you chose.\nIt simply moves toward the sea, indifferent,\nabsolute, taking everything that falls to it\nand never once looking back.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000557",
+      "topic": "snow melting from a statue",
+      "form": "short lyric poem",
+      "title": "Thaw",
+      "poem": "The stone saint's face emerges first\u2014\nnose, then cheekbone, the sharp\ngeometry of suffering. Water\nruns in runnels down his chest\nwhere snow had softened everything,\nmade him monumental, mild.\n\nHis hand, extended in blessing\nor warning (who can say?),\ndrips. The pigeons return.\n\nBelow, the plaza's dirty slush\nreflects nothing. A child\npoints at the wet statue,\nsays Look, he's crying,\nand the mother pulls her away\u2014\nnot understanding that stone\nweeps only when the world\ngrows warm enough to thaw it,\nthat every statue mourns\nthe weather that forgives it.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000461",
+      "topic": "a clock that stopped during a storm",
+      "form": "elegy without overt sentimentality",
+      "title": "The Hour the Power Failed",
+      "poem": "The kitchen clock stopped at 3:47,\nits minute hand pointing at the nine\nlike a finger raised in objection.\nOutside, the storm had taken the lines down,\nleft them draped across the yard\nlike something a magpie rejected.\n\nWe didn't notice for two days.\nThe coffee was warm enough.\nThe bread still rose. The dog\nstill needed feeding at what we thought\nwas her usual time, which may have been\nearlier, or later, or the same.\n\nWhen you finally wound it again,\nwe stood and watched the second hand\nresume its small, mechanical breathing,\ncatching up to nothing,\nkeeping time with a world that had already moved on\nwithout the courtesy of waiting.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 2.0,
+      "prompt_id": "poetry_topics_forms_v1_000546",
+      "topic": "a map with one town circled",
+      "form": "imagist poem focused on concrete details",
+      "title": "Cartography",
+      "poem": "The red circle bleeds through creases.\nThat town\u2014population 847\u2014\nmarked with ballpoint, not compass.\n\nThe map is 1987.\nHighways are thin black lines,\nthe river a blue vein.\n\nSomeone's thumb has worn\nthe paper soft there,\nthe way stone smooths\nwhere water always falls.\n\nThe circle encloses:\na water tower, six streets,\none church with a steeple.\nThe legend says nothing\nabout why this particular\nconvergence of roads\ndeserved the mark.\n\nThe map lives in a drawer\nwith insurance documents,\nold receipts. The circle\nhas faded but not dissolved\u2014\nstill visible under the fluorescent bulb,\nstill claiming something\nthat may no longer exist,\nor may have grown,\nunrecognizable, beyond\nthe boundaries of felt-tip ink.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000726",
+      "topic": "a comet seen from a nursing home window",
+      "form": "imagist poem focused on concrete details",
+      "title": "Comet",
+      "poem": "The nurse adjusts the blinds\nso Mrs. Chen can see.\nIt's there\u2014a thumbnail smudge\nof frost against the black,\na comma in the margin\nof a text no one reads anymore.\n\nShe wears the same cardigan\nas yesterday. The same\nwatching. One hand flat\nagainst the cold glass,\nthe other holding nothing.\n\nIt moves so slowly\nyou'd miss it if you blinked.\nThe way the radiator ticks.\nThe way light dies\nat the edge of things.\n\nShe does not call anyone.\nDoes not point.\nJust lets it pass\u2014\na visitor who doesn't know\nshe's already said goodbye\nto everything that visits.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000710",
+      "topic": "a vending machine glowing in a motel hallway",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Machine at 2 AM",
+      "poem": "The hallway smells of bleach and something burnt.\nThe vending machine hums its small electric prayer,\nfluorescent tubes bleeding white across the carpet\nwhere a child's toy truck lies on its side, wheels up.\nI feed it bills that curl like dying leaves.\nThe coil turns, metal scraping metal,\nand a bag of chips drops down\u2014yellow, bright,\nlanding in the metal cup with a sound\nlike a coin spinning to a stop.\n\nThrough the plastic I can see the rows:\ncandy in primary colors, water bottles\nstanding at attention, a shelf of nothing\nwhere something was. A moth has gotten in,\nbatting against the light like a small fist\nagainst glass. It will die there,\nits wings powdering the shelf where gum sits\nin its neat strips, still somehow hopeful,\nstill waiting to be wanted.\n\nI take my chips back to the room.\nMy daughter sleeps with her mouth open.\nI eat them slowly, one by one,\ntasting salt and the particular loneliness\nof places no one comes to willingly\u2014\nand understand, finally, that the machine\nwill glow like this all night, all night,\nfor no one, for anyone, for anyone who comes.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000440",
+      "topic": "the last peach at a roadside stand",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Last Peach",
+      "poem": "The vendor wraps it in yesterday's paper\u2014\nsports scores, a murder in the county seat.\nThe fruit sits heavy in my palm, its skin\nalready slipping where the sun has split it.\nHe won't take money. \"It's bruised,\" he says,\nthough I can see the blush, the perfect give\nwhen I press it. He's packing up the stand,\nthe crates stacked crooked on the truck bed.\nI bite where the crack opens, and the juice\nruns down my wrist like something I've spilled,\nsomething I can't take back. The flesh\nis grainy, overripe\u2014not sweet the way\nthe early ones were. There's a ferment in it,\nalmost wine. I eat it anyway, standing there\nwhile he watches, then look back to see him\nalready closing the awning, already gone.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000969",
+      "topic": "a supermarket aisle during a blackout",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The Frozen Foods Section",
+      "poem": "The freezers hum their dying note, then stop.\nA woman stands before the open door\nwhere steam begins to rise like breath\nfrom something waking in the dark.\nHer hand hovers above the frost,\nthose neat rows of identical boxes\nsuddenly uncertain what they are.\n\nThe fluorescents have gone out in sequence\u2014\nfirst the far end, then the middle aisles,\nuntil only the emergency strip\nabove the checkout glows, a dying coal.\nShe can still read the labels if she leans.\nPeas. Corn. Things that were green\nbefore they learned to wait like this.\n\nA child's voice calls from somewhere near the cereal.\nThe woman does not turn. Instead she reaches\nand takes a bag of something frozen solid,\nfeels its weight\u2014the mathematical precision\nof ice holding seeds in place\u2014\nand knows that what she holds\nwill thaw before she gets it home.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

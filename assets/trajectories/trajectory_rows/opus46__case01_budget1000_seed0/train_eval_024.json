@@ -1,0 +1,226 @@
+{
+  "run": "opus46__case01_budget1000_seed0",
+  "call_idx": 24,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000364",
+      "topic": "a mountain road blocked by fog",
+      "form": "prose poem with poetic compression",
+      "title": "The Road Dissolves",
+      "poem": "The mountain road ahead dissolves into white. Not snow\u2014something thinner, hungrier. Your headlights penetrate perhaps ten feet before the fog swallows the beam whole, and beyond that threshold nothing exists except the sound of your engine and the occasional guardrail post emerging like a drowned thing. The asphalt beneath your tires feels narrower than it is. You have driven this route a hundred times in clear weather, know its curves by muscle memory, but fog abolishes memory. It abolishes the valley behind you and the summit ahead. It abolishes distance itself. A car passes in the opposite direction, its red taillights bleeding into pearl, and you understand for a moment that you are not moving forward at all\u2014that perhaps nothing is moving, that the fog is the only thing that exists, patient and absolute, and you are simply being unmade inside it.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000270",
+      "topic": "an empty theater before rehearsal",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The House Before",
+      "poem": "The stage lights hum their one note to the dark.\nA coffee cup sits cooling on the boards\u2014\nsomeone's forgotten offering, a mark\nof bodies that will fill these wooden floors.\n\nThe curtain's tied back like a robe half-shed.\nThe seats hold nothing but their own clean red.\nA single program lies beneath a chair,\nits pages warped from someone's spilled-out care.\n\nHe climbs the apron, tests the creaking wood.\nThe empty house breathes back at him the way\nit always does before the blood and good\nof voices breaks the silence into play.\n\nHe waits. The coffee cools. The lights stay on.\nSoon everyone arrives. Soon they are gone.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001171",
+      "topic": "a weather vane turning before a storm",
+      "form": "free verse with crisp line breaks",
+      "title": "Needle",
+      "poem": "The copper rooster pivots on its post,\nits beak swinging to catch what's coming\u2014\nthat shift in pressure, the air's sudden weight.\nOne moment pointing east toward the mall,\nthe next spinning northwest where the clouds\nbunch up like fists. The arrow knows\nbefore the trees know, before the birds\nscatter their careful formations.\nIt trembles at the threshold,\ncatching light that will soon be swallowed.\nThe weather vane remembers nothing\nbut turns toward everything at once,\na prophet that speaks only with its body,\nonly with that urgent, metal shriek.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_001031",
+      "topic": "a campfire ring filled with rainwater",
+      "form": "elegy without overt sentimentality",
+      "title": "The Ring Holds Water",
+      "poem": "The blackened stones that cupped our heat last fall\nNow cradle something colder, clear, and still\u2014\nA mirror caught between the ash and all\nThe sky's indifferent overflow until\n\nThe water filmed with pine needles and char\nReflects no face, no gathering, no flame.\nThe rocks remember nothing of the scar\nWe left, or think they don't. They're not the same.\n\nA beetle rows across the surface, small\nAgainst the weight of what collected here.\nNo one has come to drink or rake or haul\nThe debris. No one says, This is severe.\n\nThe ring will hold this water until drought\nBurns it to nothing. Then we'll figure out.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_001018",
+      "topic": "a dry fountain in a public square",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the Architect",
+      "poem": "Dear one, I'm standing where the water stopped.\nThe basin holds the usual\u2014cigarette butts,\na child's plastic horse, some coins that caught\nthe light before the pumps gave out. The nuts\nand bolts are visible beneath the rim,\nthe engineering exposed like something dead.\nI trace the algae blooming at the brim\nand think of what you said before you fled:\nthat beauty's just what function hasn't failed.\nThe plaza's busier now\u2014people cut\nacross the stones where tourists once had sailed\ntheir eyes around the spray. A vendor's shut\nhis cart here. Children use the edge as stage.\nI don't know if I'm mourning or turning page.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000606",
+      "topic": "a closed amusement park in rain",
+      "form": "imagist poem focused on concrete details",
+      "title": "Rust Season",
+      "poem": "The Ferris wheel's red paint flakes into rust.\nRain fills the empty cars\u2014small pools of brown.\nA ticket booth, its window cracked to dust,\nholds soggy pamphlets, prices printed down.\n\nThe carousel horse, its pole bent silver-gray,\nbears chipped gilt saddle, real hair matted black.\nChain-link fence rusts where the bumper cars lay,\ntheir bright hoods stripped, their steering wheels unpacked.\n\nPuddles reflect the gray October sky.\nA child's balloon\u2014deflated, pink\u2014hangs caught\non a bolt beneath the Tilt-a-Whirl. Nearby,\na single shoe, its lace still tightly knotted.\n\nRain drips through the fun house's broken glass.\nThe mirror maze reflects the overpass.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_001106",
+      "topic": "a language class practicing apologies",
+      "form": "elegy without overt sentimentality",
+      "title": "Conjugation",
+      "poem": "We learn to bend the verb, to make it bow:\n*Je suis d\u00e9sol\u00e9.* *Lo siento.* *Es tut mir leid.*\nThe teacher writes them on the board, and how\nwe practice apologies we've never made.\n\nOur mouths shape foreign sounds around old wounds\u2014\nthe borrowed language lets us say what's true\nin someone else's grammar. In these rooms,\nwe're safe to break, then mend ourselves anew.\n\nA girl recites the phrase for \"I was wrong,\"\nher accent thick as shame. We nod. We know\nthat some betrayals take a native tongue,\nbut some require a language strange and slow.\n\nThe bell rings. We collect our grammar sheets,\nleave sorry on the desk where no one meets.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_001061",
+      "topic": "a moth trapped inside a lampshade",
+      "form": "elegy without overt sentimentality",
+      "title": "The Moth in the Amber Shade",
+      "poem": "A moth drums wings against the pleated cage,\neach impact soft, a sound like fingernails\non paper\u2014frantic arithmetic of rage\nperformed in shadows while the bulb still pales.\n\nIt learns the geometry of its prison:\nthe heat that rises, the glass walls that curve,\nthe way the light it craves has somehow risen\ninto a logic it cannot deserve.\n\nNo metaphor will save it. Not the thought\nthat struggle means something, or that wings\nremember sky. The simple fact: it sought\nexactly this\u2014the brightness that now stings.\n\nTomorrow someone lifts the shade to clean,\nand finds what's left of what was bright, now seen.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001063",
+      "topic": "a moth trapped inside a lampshade",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the One Who Left the Light On",
+      "poem": "Dear absence, I write from inside the white cylinder\nwhere wings beat against paper like a second heartbeat.\nYou left at dawn. The lamp stayed burning. Now I am\na prisoner of the brightness you meant to abandon\u2014\nthe switch by the door, still in reach of your hand,\nnot mine. I spiral in this cone of heat, my dusty\nbody leaving chalk-marks on the shade's interior,\na map of panic no one will read. Outside, the dark\nis full of better lights\u2014the moon, the porch stars,\nthe electric hum of the neighbor's signs. But this\nis the light I chose, the one that called me down\nfrom the rafters with its false promise of arrival.\nNow I understand: you left this burning as an apology,\nor worse, as a way to say goodbye without turning back.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000391",
+      "topic": "a radio playing in another apartment",
+      "form": "free verse with crisp line breaks",
+      "title": "Through the Wall",
+      "poem": "The neighbor's radio bleeds through at 3 a.m.\u2014\nnot music exactly, but the ghost of it,\na woman's voice swallowed by static,\nthen suddenly clear: *I never loved you anyway.*\n\nThe words arrive like mail addressed to someone else\nbut opened anyway. I lie there listening\nto commercials for things I don't need,\nthe DJ's laugh thin as tissue paper.\n\nA song I almost recognize. Almost remember\nwho I was when I knew all the words.\nThe volume drops, rises, drops again\u2014\nsomeone fumbling with the dial\nor someone's hand shaking.\n\nAt 4 a.m. it stops. The silence\nis louder than anything that came before.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000279",
+      "topic": "a river under an abandoned bridge",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Trestle",
+      "poem": "The river moves beneath the rusted span,\nindifferent to the graffiti scarring stone.\nAlgae slicks the pilings where they stand\u2014\ngreen velvet growing where the light breaks through.\n\nA shopping cart lies tilted on the bed,\none wheel still turning in the current's push.\nThe water doesn't pause to mourn the dead\nmachines we've fed it. It just pulls them through.\n\nAbove, the bridge holds nothing now but air.\nNo footsteps, no commute, no weight of names.\nThe river doesn't wonder why we've left it here\u2014\nwhy we built our crossing, then moved on.\n\nIt carries what it carried long before:\nthe silt, the small stones, what the banks ignore.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000801",
+      "topic": "a pianist playing for a silent film",
+      "form": "imagist poem focused on concrete details",
+      "title": "Accompanist",
+      "poem": "The pianist's fingers find the keys,\neach ivory worn smooth as river stone.\nAbove, the screen flickers\u2014a woman's face,\nher mouth opening to words no one hears.\n\nThe left hand anchors: low C, low G,\na foundation of minor thirds.\nThe right hand dances, trembles, accelerates.\nHer silent scream becomes a tremolo.\n\nThe film jumps. A carriage wheel spins backward.\nThe pianist doesn't miss a note\u2014\nshe's learned to follow the projectionist's mistakes,\nto make sense of what the camera breaks.\n\nIn the dark, she is more present than the actors,\nher body the only thing that moves with intention.\nThe audience watches the ghost-woman.\nThey feel the pianist's wrists.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_001097",
+      "topic": "a language class practicing apologies",
+      "form": "short lyric poem",
+      "title": "Sorry",
+      "poem": "The teacher writes on the whiteboard: \"I'm sorry that\u2014\"\nand twenty tongues push words around like coins,\ntesting their weight, their worth. A girl in back\nrepeats the phrase five times. Her voice rejoins\n\nthe chorus: *sorry, sorry, sorry, sorry.*\nThe boy beside her gets the stress all wrong,\napologizes like he's in a hurry,\nswallowing the middle. She corrects him. He says nothing.\n\nThey practice pardons in a language not their own,\nwhere apologies taste foreign, feel rehearsed,\nlike reading lines another person wrote.\nThe teacher nods. They try again, reversed.\n\nOutside, rain hammers the classroom window glass\u2014\nsorry, sorry\u2014but the clouds don't pass.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_001177",
+      "topic": "a weather vane turning before a storm",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Weathervane",
+      "poem": "O copper rooster perched on Maple Street,\nYou spin before the storm that's drawing near,\nYour tail feathers catch the rising heat,\nAnd quiver with a premonition clear.\n\nWhat nervous god has wound you up so tight?\nYour beak points north, then west, then rounds again,\nA drunken prophet staggering toward night,\nYour creaking song the only true refrain.\n\nBut when the lightning splits the darkened sky,\nYou'll stand there motionless, at last at peace,\nYour arrow finally pointing true and high\u2014\nA moment when your restless turning cease.\n\nSo spin, old friend, spin fast before the rain:\nYour turning is the only truth we gain.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000788",
+      "topic": "a single shoe beside a canal",
+      "form": "meditative poem with a turn near the end",
+      "title": "What the Canal Keeps",
+      "poem": "A single shoe lies tilted on the stone,\nits leather creased where once a foot had pressed,\nthe lace still knotted in a figure-eight,\nthe sole worn smooth from miles of going on.\n\nThe water holds its dark reflection close\u2014\na mirror that gives nothing back but depth.\nI think of who walked out of it, or in,\nand whether they looked back before they left.\n\nBut here's what stops me: how the light finds it,\nhow ordinary objects catch the sun\nand hold it like a secret in their seams.\nThe shoe knows nothing of its loneliness.\n\nIt simply rests where chance has set it down,\nand teaches me that staying still is not the same as loss.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 16,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000218",
+      "topic": "a cracked teacup on a windowsill",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Fissure",
+      "poem": "The morning light falls through the hairline crack,\nAnd splinters into colors on the sill\u2014\nA teacup holds the sun's refracted gold.\nSomeone once drank from here, their lipstick mark\nStill faint along the rim. The glaze has worn\nTo pearl where fingers found their grip and warmth.\nI trace the fracture like a river map,\nThis violence that didn't shatter clean.\n\nI almost threw it out a dozen times.\nBut cracks let light through in a way the whole\nAnd perfect never can. This broken thing\nStill holds the tea, still keeps the warmth inside,\nStill makes a sound\u2014that smaller, sharper ring\u2014\nWhen spoons strike ceramic split by time.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 17,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001116",
+      "topic": "a meteor shower over a prison yard",
+      "form": "imagist poem focused on concrete details",
+      "title": "Yard Count",
+      "poem": "The guards' flashlights sweep the fence line.\nAbove, a streak of rust-colored light\ncuts through the vapor lamps' chemical haze.\nAnother. Then three more in quick succession.\n\nA man stops mid-stride on the basketball court,\nface tilted upward, one palm open.\nThe searchlight finds him. He doesn't move.\n\nGravel crunches. A whistle. The moment\nfractures into protocol: \"Eyes down. Walk.\"\n\nBut the sky keeps throwing stones of fire\nacross the chain-link canopy,\nindifferent to the cages below,\nto the eyes that have learned\nto swallow wonder without flinching.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 18,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000312",
+      "topic": "a museum guard at closing time",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Last Walk",
+      "poem": "I lock the Egyptian wing at five past nine,\nmy keys jingling like a beggar's cup of change.\nThe mummies don't care\u2014they've seen worse decline.\nI've walked these halls so long, nothing seems strange.\n\nThe marble floors reflect my moving light;\nI check each case, each corner, every door.\nA child's forgotten crayon, gold and bright,\nsits near the Sumerian tablets on the floor.\n\nBut here's what stops me: in the Renaissance room,\nthe Caravaggio catches fire at dusk.\nThose saints look trapped in their own golden gloom\u2014\nI know the feeling. That's not holy husk.\n\n   I switch it off. The painting goes to black.\n   Tomorrow I will turn the whole world back.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 19,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000769",
+      "topic": "a ferry horn in dense fog",
+      "form": "prose poem with poetic compression",
+      "title": "Signal",
+      "poem": "The horn cuts through\u2014not sound exactly, but a displacement of fog, a weight that moves through your chest before your ears understand it. The ferry materializes in sections: first the bellow, then the dark bulk, then the rail where a child grips wet metal. No one speaks. The fog has made strangers intimate. You can taste salt and diesel. Behind the invisible opposite shore, a car idles, a person checks their watch, a life continues that you'll never touch. The horn again. It isn't calling anything back. It's just announcing itself into the blank\u2014I am here, I am moving, I will arrive. The fog closes behind the stern. You wait for silence but there is no silence, only the ferry's retreat into whiteness, only your own breathing, the world narrowed to what you can see and what you must trust exists beyond it.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 20,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001088",
+      "topic": "a wedding ring found in a swimming pool filter",
+      "form": "meditative poem with a turn near the end",
+      "title": "What the Filter Held",
+      "poem": "A gold band caught in plastic mesh, inert\u2014\nno story written on its featureless face.\nThe pool man's fingers brush away the dirt,\nhold it up to chlorinated light and trace\n\nits weight, its perfect circle, smooth and thin.\nSomeone's hand released it to the deep.\nThe metal doesn't say if they swam in\nto lose it, or if it slipped off in sleep.\n\nI think of how a ring is meant to stay,\nhow skin expands and contracts with the years,\nhow water swells the flesh in such a way\nthat what was tight becomes what disappears\u2014\n\n     not lost but shed, the way a snake will leave\n     its skin behind. Some things we must retrieve.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

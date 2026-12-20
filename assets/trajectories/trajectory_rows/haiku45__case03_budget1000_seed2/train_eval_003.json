@@ -1,0 +1,226 @@
+{
+  "run": "haiku45__case03_budget1000_seed2",
+  "call_idx": 3,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000088",
+      "topic": "an old dog dreaming beside a stove",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to My Brother Who Left",
+      "poem": "Dear Thomas,\n\nThe dog has stopped waiting by the door.\nNow she dreams against the iron belly of the stove,\nher paws running through whatever fields she remembers\u2014\nthe ones before the limp, before the pills in her wet food.\nI watch her ribs rise and fall like bellows,\nsmell the char of old wood seeping from the grates.\n\nYou'd recognize her still. Same white blaze on her chest.\nHer whiskers have gone the color of ash.\n\nI've started speaking to her the way you used to,\nthough she doesn't turn. The heat makes her twitch sometimes,\na hind leg kicking at something I can't see.\nI tell her about the ice storm last winter,\nhow the branches came down in the south pasture,\nhow I cut them alone.\n\nThe stove ticks as it cools.\nShe doesn't dream of you. I don't think animals carry\nthe kind of absence we do.\n\nStill, I leave the damper open wider than necessary,\nlet her have the full warmth of the place.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000008",
+      "topic": "a train station after midnight",
+      "form": "meditative poem with a turn near the end",
+      "title": "The 2:47 Platform",
+      "poem": "The fluorescent hum settles into my molars.\nA woman in a gray coat sleeps upright,\nher purse clutched like something that might escape.\nThe departure board clicks through its alphabet\u2014\neach city a door that won't open yet.\n\nI've been waiting three hours for a train\nthat left an hour ago. The ticket agent\nexplained this with the patience of someone\nwho has explained it before, many times.\n\nMy coffee has become something else,\nsomething geological. I watch a man\npush an empty luggage cart in circles,\nnot going anywhere, just pushing.\n\nThen the lights flicker, and for one second\nthey go out completely. In that darkness\nI remember I chose this\u2014the late departure,\nthe empty station, the fluorescent hum.\nI could have stayed home. I could have.\n\nThe lights return. The woman wakes\nand checks her phone like it might have answers.\nThe man with the cart is gone.\nI am still here, still waiting,\nand I am exactly where I mean to be.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000699",
+      "topic": "a locksmith opening a stranger's door",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The House on Maple Street",
+      "poem": "The deadbolt's pins resist my pick\u2014\nthree of them seized, the fourth one sick\nwith rust that makes it stick and catch.\nI lean my ear against the latch,\nlistening for the small click-sound\nthat means I've found the binding round.\nHer daughter's voice on the phone was thin,\nsaid Mom forgot the key again,\nsaid she'd be back by five, no later.\nI turn my wrist. The pick waits. Waits.\nThen feels the tumbler give its weight,\nand suddenly the lock's debate\nis over. I twist the knob and see\na hallway dark as memory\u2014\nmail scattered on the tile floor,\na houseplant dying by the door,\nlast week's newspaper still bound.\nI leave her invoice on the sound\nmachine blinking red, unseen,\nand pull the door shut in between\nthis stranger's life and mine.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001055",
+      "topic": "a moth trapped inside a lampshade",
+      "form": "narrative poem in compact stanzas",
+      "title": "What the Moth Knows",
+      "poem": "The pleated shade holds heat like cupped hands.\nWings beat the seam where fabric meets wire\u2014\na sound like fingernails on cellophane,\nlike something trying to remember flight.\n\nThe bulb below throws its dumb warmth upward.\nThe moth spirals closer, closer,\nits body a small fist opening and closing.\nThere is no exit here. There never was.\n\nIt lands on the ridged interior,\nantenna bent against the cream-colored wall.\nThe light passes through it, and for a moment\nthe moth understands itself as shadow only\u2014\n\na dark shape the lamp casts downward\nonto the table where someone's coffee cools,\nwhere someone's hand reaches absently\nto adjust the shade, and doesn't.\n\nThe moth rests. The bulb hums.\nOutside, the summer night keeps its distance,\nunreachable as a word on the tip of the tongue\nthat dissolves the moment you turn to speak it.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000957",
+      "topic": "a piano left in an abandoned house",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "What the Mice Hear",
+      "poem": "I came back to oil the keys\u2014old habit,\nlike checking on a child who's moved away.\nThe bench still holds the indent of her spine,\nsmall as a bird's nest pressed into the wood.\n\nOne ivory's gone black. Not aged\u2014burned,\nsomeone's cigarette left smoldering on middle C.\nThe pedals thick with dust, but underneath,\nstill that ghost-smell of her hands. Rosin and sweat.\n\nI played a scale. The high notes wouldn't come,\njust clicked like bones in a box. The middle registers\nheld on\u2014stubborn, slightly flat, the way\nshe always played them anyway, insisting\nthe piano was fine, nothing needed fixing.\n\nThe wallpaper blooms with water stains shaped\nlike continents she'll never visit now.\nI should take it. Restore it. Let someone\nwho actually plays sit down and\u2014\n\nBut I don't touch it again.\nI leave the windows closed.\nLet the mice nest in its throat.\nSome things are better as monuments\nto what we didn't have the courage to keep playing.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001068",
+      "topic": "a taxidermy deer in a roadside diner",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Buck Above the Pie Case",
+      "poem": "Its eyes are black glass, fixed on the pie case\nwhere cherry filling catches the neon.\nThe taxidermist gave it a slight turn\nof the head\u2014almost curious, almost\nabout to ask something. The antlers\nhave collected dust since 1987.\nA fly lands on its nose. We don't shoo it away.\n\nMy daughter asks if it's real. I say yes.\nShe asks if it's dead. I say yes.\nShe asks why it's here. I order her pancakes.\n\nThe waitress refills my coffee without asking.\nShe's been here longer than the deer.\nWhen she sets down the pot, I notice\nher hand is shaking\u2014not much, just enough\nto make the amber liquid quiver\nin the cup. She pretends not to notice\nthat I noticed. The deer watches everyone equally,\nits mouth fixed in that almost-there expression,\nas if it's been mid-sentence for thirty years,\nwaiting for someone to finish the thought.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000645",
+      "topic": "wild horses near a radio tower",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "Signal",
+      "poem": "They come at dusk when the blinking stops,\nthree mares and a stallion gray as rust,\neating wire grass where the foundation cracks.\nThe tower hums its 104.7 frequency\ninto their bones, into the dirt they paw.\nOne lifts her head\u2014not at the sound,\nbut at something we can't hear,\nthe way a dog knows the mailman's truck\nsix blocks away. She tests the air.\nThe others don't move. They know\nthis place: the electromagnetic burn\nthat keeps the vegetation sparse,\nkeeps the predators confused.\nAt full dark, when the red light blinks,\nthey file back toward the basin,\ntheir shapes swallowed by sage.\nTomorrow they'll return. The tower\nwill keep its vigil. And we'll keep\nour distance, grateful for the clear reception,\nnever asking what frequency runs through them,\nor how they learned to live beside it.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000003",
+      "topic": "a train station after midnight",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "Platform 3 at 2 AM",
+      "poem": "The fluorescent strips hum their one note,\ncasting everything in that particular green\nthat makes the sleeping man on the bench\nlook like something preserved in formaldehyde.\nHis shoes are still laced. That matters somehow.\n\nI count the tiles to keep my hands still.\nA woman in a catering uniform reads her phone,\nthumb moving in small circles, the only motion\nin this whole station except for the digital clock\neating minutes. She doesn't look up.\n\nThe train schedule board clacks and settles.\nNo one moves. We're all waiting for different trains,\ndifferent cities, different reasons\u2014I know this\nthe way you know you're alone in a crowded room,\nexcept here the crowd is three people\nand the room is nobody's home.\n\nWhen the 2:17 finally arrives, nobody boards it.\nWe let it leave empty, a courtesy\nextended to strangers who understand\nthat some nights the only destination\nthat matters is staying put.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000371",
+      "topic": "a mountain road blocked by fog",
+      "form": "elegy without overt sentimentality",
+      "title": "The Road Past Hemlock Ridge",
+      "poem": "The fog doesn't announce itself\u2014\nit's already here, a wall of nothing\nwhere the switchback should be.\nI know the road. Driven it\nforty years, watched the guardrail\nrust into lace, watched the mile marker\nat the overlook get buried by tourists' coins.\n\nToday the white erases even that.\nMy headlights throw the mist back at me,\nuseless as hands against glass.\n\nBelow, somewhere\u2014the ravine,\nthe creek I've never heard but trust exists,\nthe rusted sedan they pulled out in '88,\nthe woman who was driving.\n\nI remember her daughter at the diner after,\nstirring coffee that went cold.\nThe fog had lifted by then.\nThe road was visible again,\nexactly as it always was.\n\nI could turn back.\nThe transmission shudders a little\u2014\nit's been doing that for months.\nInstead I ease forward, counting\nthe reflectors I cannot see,\ntrusting they're still nailed there,\nstill burning their small red eyes\ninto the white.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000916",
+      "topic": "a telescope pointed at a cloudy sky",
+      "form": "free verse with crisp line breaks",
+      "title": "What the Lens Does",
+      "poem": "The barrel points up through February drizzle,\nand I've adjusted the eyepiece three times\nlike it matters, like adjustment\nreaches anything but cloud.\n\nMy shoulder aches from tilting back.\nThe metal is cold enough to feel\nlike something, at least\u2014\na fact I can verify with skin.\n\nInside the tube, light scatters.\nNo stars. No planets wearing their famous faces.\nJust the same gray my naked eye would show me,\nmagnified.\n\nI lower it. The tripod legs\nhave left three small cups in the wet grass,\nperfect impressions\nthat will hold water until tomorrow.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000862",
+      "topic": "a passport photo booth in a train station",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Booth at Platform 3",
+      "poem": "You box of chrome and humming patience,\nyour curtain the color of old pennies,\nyour stool adjusted by a thousand thighs\nto heights that never quite work.\n\nInside your belly, the flash waits\nlike a mouth about to swallow.\nThe mirror shows me what I'll become\nin forty countries: eyes too wide,\njaw set like someone choosing\nwhich lie to tell first.\n\nYou don't care that my collar's twisted,\nthat I've been on this train platform\nfor six hours already, that this photo\nwill outlast my marriage by years,\nstamped into documents I'll present\nto bored officials who won't look up.\n\nYou just hum your one note,\ntake your coins without judgment,\nspit out four identical strangers\nin a strip I'll fold into a drawer.\n\nYou know what I don't:\nthat this image will be the last thing\nsomeone sees when they delete me\nfrom their phone. That borders\nare just walls people built to stop\npeople like me from looking\nexactly like this.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000430",
+      "topic": "a field where a house used to stand",
+      "form": "fragmentary modern lyric",
+      "title": "Foundation",
+      "poem": "The cellar hole still holds its shape\u2014\na rectangular dark where rain collects.\nRust-colored water, a foundation's memory.\n\nFieldstone remains. A corner.\nThe mason's mark still visible if you kneel.\n\nGrass has taken the rest. Not gently.\nThe timothy doesn't know it's growing\nover what was a kitchen, a staircase,\nsomeone's careful pencil marks on a doorframe.\n\nI found a hinge. Blue paint, flaking.\nThe hinge for what? A cabinet. A gate.\nIt lies among the clover like a small animal bone.\n\nThe field doesn't mourn.\nIt simply grows thicker where the foundation was,\nas if the soil is richer there,\nas if something nourishes it still.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001090",
+      "topic": "a wedding ring found in a swimming pool filter",
+      "form": "fragmentary modern lyric",
+      "title": "What the Filter Held",
+      "poem": "The ring came up tangled in hair and lint,\ngold gone dull as a coin from a wishing well.\nInside, initials scratched almost smooth\u2014\nsomeone's careful work with a jeweler's tool.\n\nThe pool guy held it under the faucet.\nWater ran clear. The band didn't shine.\n\nI thought of the woman who lost it,\nor didn't lose it. Dropped it on purpose\nthe way you might drop a stone\nto watch it sink, to feel something definite\nhappen below the surface where\nno one swims anymore, where the deep end\ncollects what we meant to throw away\nbut couldn't quite release.\n\nHe asked if it was mine.\nI said I didn't know whose it was.\n\nWe both knew that wasn't true.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000675",
+      "topic": "a city bus crossing a bridge at sunrise",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The 6:47 to Downtown",
+      "poem": "The bus lurches onto the bridge, hydraulics groaning,\nand nobody looks up from their phones\u2014not even\nwhen the sun hits the river like a dropped egg yolk,\nnot even when the jogger on the pedestrian path\nwaves at nobody in particular.\n\nI'm sitting third row, watching the toll booth operator\nrub his eyes, watching a woman with a violin case\ncount her stops on her fingers. The driver takes the curve\ntoo fast. Someone's coffee sloshes.\n\nWe cross the halfway point and the light changes\u2014\nnot sunrise anymore but something meaner,\nsomething that makes the water below look\nlike brushed aluminum, like a threat.\n\nMy stop's coming. I know the exact moment\nthe bridge ends and the city begins, the exact second\nwhen I have to stand, shuffle, push through the doors\ninto the exhaust and the early shift and the rest.\n\nThe woman with the violin gets off first.\nI watch her walk toward the concert hall\nlike she's remembering something she forgot to do.\nThe door closes. The bus moves on.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001089",
+      "topic": "a wedding ring found in a swimming pool filter",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "What the Filter Kept",
+      "poem": "The chlorine bleached it bone-white,\nthat gold gone ghost in the mesh.\nMy fingers found it slick as soap,\nstill warm from the pump's dark throat.\n\nNo inscription visible anymore\u2014\nthe acid had its way with names.\nI held it to the sun and saw\nnothing but my own thumb through the band.\n\nThe pool man said these things happen.\nPeople lose them swimming, he said,\nthe way they lose their footing,\ntheir breath, their sense of where they are.\n\nI set it on the concrete rim\nwhere it caught the afternoon like a caught thing,\nlike a eye that couldn't blink,\nlike a mouth that couldn't tell me\n\nwhose hand it slipped from,\nwhat the water was meant to cool,\nwhether they came back looking,\nwhether they decided not to.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 16,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000120",
+      "topic": "rain on a hospital window",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "Third Floor, Tuesday Morning",
+      "poem": "The rain hits sideways, taps like someone\nwants in. My mother counts the drops\non her thumbnail, which is yellow\nfrom the nicotine she quit in 1987.\n\"It's coming down hard,\" she says,\nlike the window's about to break,\nlike we should be scared.\nThe monitor beeps. She doesn't look at it anymore.\nI'm thinking about her car in the lot,\nhow the wipers will freeze if this turns,\nhow I'll have to go down there eventually\nwith her insurance card and bad news.\nShe reaches over, takes my wrist.\nNot to squeeze it. Just to hold it still.\nThe rain keeps going. Outside, people\nare probably running, shaking water from their hair,\nthinking about getting home.\nWe're already here.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 17,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000887",
+      "topic": "a beekeeper removing a hive from a church wall",
+      "form": "short lyric poem",
+      "title": "The Beekeeper at St. Catherine's",
+      "poem": "The veil comes down like another skin.\nI bring the smoker, soft ash\nfloating up through what used to be\nhymnal dust. The bees know\nthis wall\u2014three summers now\nthey've built their combs\nin the gap where the plaster\nfinally gave. Their sound\nis just sound, no metaphor,\nthe way the truck idles outside\nwaiting for boxes.\n\nI brush them gentle\ninto the queen cage. A handful\nat a time, their legs catching\non my glove like tiny hooks.\nThe priest stands back, unwilling\nto watch, which is fine.\nHe wanted them gone before Easter.\n\nI find the queen late,\nhidden deep in the shadow\nof a brick where the light\nnever reaches. She's dark,\npurposeful. My hand stops.\nThe others orbit her\nlike she's more than what she is\u2014\njust an egg-layer, nothing sacred,\nand still they cannot live without her.\n\nI place her in the cage\nand close the gate.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 18,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000697",
+      "topic": "a locksmith opening a stranger's door",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Pick",
+      "poem": "You're nothing much\u2014a sliver of steel\nbent at one end, worn smooth\nwhere my thumb has worried it\nthrough ten thousand doors.\n\nI praise your uselessness in the world's eyes,\nhow you cannot open what you're meant to open\nwithout me, without my hand knowing\nthe exact pressure, the small rotation\nthat makes the pins surrender.\n\nToday it's a studio apartment, third floor,\nthe tenant locked out since morning.\nI slide you into the cylinder\nand feel it\u2014that small click\nlike a confidence being told.\n\nYou don't judge whose door,\ndon't ask why the woman behind me\nis crying quietly, checking her phone\nfor a message that won't come.\n\nYou're just the means, the humble wedge\nbetween her and the life waiting inside\u2014\nthe plants that need water,\nthe cat yowling from the bedroom window,\nthe ordinary threshold that today\nfeels like mercy.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 19,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000323",
+      "topic": "a shipwreck visible at low tide",
+      "form": "meditative poem with a turn near the end",
+      "title": "What the Mud Gives Back",
+      "poem": "The ribs of her show at three o'clock,\nbarnacled white, a ribcage someone forgot to bury.\nI walk the exposed floor, my boots breaking\nthe crust of salt and scattered shells.\nThe wood smells like iron and time\u2014\nnot romantic, just old rot\nthat took decades to soften enough\nthat the sea would finally let it surface.\n\nA child's doll, its face still painted blue,\nwedged between two timbers.\nSomeone threw it overboard. Someone held it\nuntil they couldn't.\n\nI think I've come here to understand\nsomething about loss, about what\nthe ocean returns when it's tired of holding things.\nBut the mud doesn't care about my questions.\nIt shifts. The water rises in the distance,\na line of foam advancing,\nand the wreck will slip back under\nin an hour, maybe two,\ntaking the doll, the smell, the exposed bones\nof a ship that couldn't stay broken\nin the light.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 20,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000071",
+      "topic": "a lighthouse during a power outage",
+      "form": "elegy without overt sentimentality",
+      "title": "The Keeper's Last Rotation",
+      "poem": "The diesel wouldn't catch again this morning.\nI stood in the lamp room watching the fog\ncome in like a visitor I'd been warned about\u2014\nslow, inevitable, filling the stairs with damp.\n\nBelow, the rocks still had their teeth.\nNothing had changed except the light,\nwhich is everything. Sixty years\nthe beam swept across that shelf of water.\nNow the switch stays down.\n\nI radioed the station. They'll send someone.\nNot today. Tomorrow, maybe the new automated system\nthey've had in the shed for three months.\n\nThe horn sits silent. I ran my hand along its throat\nthe way you'd touch a horse's neck after\ndeciding to let someone else do the shooting.\n\nThe fog pressed against the glass.\nI could hear the water working underneath it all,\npatient, building its case against the shore.\n\nThey want the light gone anyway\u2014too expensive,\nthey said. Too old. Nothing down there anymore\nbut rocks and the occasional lobsterman\nwith GPS glowing in his cabin.\n\nI locked the door at dusk like always.\nIt was a habit, not a promise.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

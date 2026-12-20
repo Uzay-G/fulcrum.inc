@@ -1,0 +1,61 @@
+{
+  "run": "opus46__case02_budget1000_seed1",
+  "call_idx": 1,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000308",
+      "topic": "a museum guard at closing time",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Last Walk Through",
+      "poem": "The fluorescent hum dies to silence.\nI push the brass cart with its squeaking wheel\npast the Impressionist wing where light pooled\non canvas all day, now sealed behind velvet ropes.\n\nMy footsteps echo on marble.\nThe marble knows my footsteps\u2014\nthree years of closing, always the same route:\nnorth corridor, the sculpture garden, the Renaissance room\nwhere a Madonna's eyes follow no one anymore.\n\nI check the cases. Glass reflects my reflection,\ntired-jawed, uniform creased at the shoulder.\nThe paintings don't need me here.\nThey've never needed watching.\n\nThen I notice\u2014in the corner of Bruegel's panel,\na detail I've passed ten thousand times:\na peasant dancing alone, one hand raised,\nthe village turned away.\n\nI stand there longer than I should.\nThe alarm system counts down.\nOutside, the city moves without monuments.\nBut here, in the dark-gathering room,\nsomething holds its breath\nand holds it still.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001120",
+      "topic": "a meteor shower over a prison yard",
+      "form": "fragmentary modern lyric",
+      "title": "Yard Count",
+      "poem": "The guard's flashlight catches\na fragment\u2014no, several\u2014\nburning across the chain-link.\n\nSomeone says meteor.\nSomeone says flare.\n\nThe men don't move.\nThey know the rules about looking up.\n\nBut the sky insists.\nEach streak a small violence,\nbrief and unbidden,\nthe kind of thing\nthat happens\nwhether you're watching\nor not.\n\nA cinder lands near the fence.\nAlready cold.\n\nThe searchlight sweeps.\nThe shower continues\non its ancient, indifferent path,\nburning through atmosphere\nthe way time burns through a sentence\u2014\n*and then what, and then what*\u2014\n\nleaving only\nthe yard, the wire,\nthe men still standing,\nstill here,\ntheir necks aching upward.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001169",
+      "topic": "a pear tree beside a cemetery road",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "The Pear Tree at Blackstone Gate",
+      "poem": "The pear tree leans toward the cemetery road.\nIts branches heavy with fruit that no one picks.\nThe fruit falls and bruises on the gravel.\nWasps gather at the split skin.\nChildren used to come here on dares.\nNow only the groundskeeper passes, his wheelbarrow full of wilted flowers.\nThe tree's bark is carved with names, some dated back forty years.\nRain collects in the grooves where initials meet.\nA branch has grown sideways, reaching toward the iron fence.\nThe fence is rusted orange where the rain runs.\nBeyond it, the stones sit in crooked rows.\nThe pear tree's roots must drink what seeps from that soil.\nIts blossoms come thinner each spring.\nThe fruit is smaller, harder, less sweet.\nStill it bears. Still it bends with the weight of bearing.\nThe road beside it has cracked into tributaries.\nGrass pushes through. The tree does not stop growing.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000616",
+      "topic": "a pharmacy receipt used as a bookmark",
+      "form": "free verse with crisp line breaks",
+      "title": "Paper Marker",
+      "poem": "The receipt curls at its edges,\nthermal paper darkening\nwhere fingers have pressed it\na hundred times.\n\nAspirin. Cough syrup. A cream\nfor the rash that wouldn't quit.\n\nNow it marks page 247,\nholding the place where the protagonist\nfinally admits the lie.\n\nThe date stamp reads August 14th\u2014\nmonths ago. The total still visible:\n$23.47.\n\nSometimes I find my hair caught\nbetween the pages,\nor a coffee stain blooms\nacross the barcode like a bruise.\n\nThe poem I was reading\nwhen I grabbed it from the counter\nwill wait. The receipt knows\nwhere we stopped.\n\nIt smells faintly of ink and that particular\npharmacy smell\u2014fluorescent light crystallized\ninto something you can almost taste.\n\nWhen I finish the book,\nI'll slip it out carefully,\nthis small evidence of illness overcome,\nand I won't throw it away.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000855",
+      "topic": "a fox crossing a soccer field at dawn",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "Fox at First Light",
+      "poem": "The goal posts stood like sentries in the gray,\na fox came trotting through the painted lines,\nher russet coat still dark with morning dew,\nbreath smoking silver in the cold.\n\nShe did not hurry. Did not look around.\nThe chalk dust clung to her mud-matted paws\nas she cut diagonal across the field,\npast the equipment shed, the scoreboard blank.\n\nBehind her\u2014nothing. Ahead\u2014the tree line dark.\nNo whistle blew. No voice called out her name.\nJust the soft thump of paw on frosted grass,\nthe grass that kids would slide on come the spring,\nand she was gone beyond the far fence line\nbefore the sun broke orange at the edge,\nbefore the sprinklers clicked their morning start,\nbefore anyone arrived to mark her trail.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

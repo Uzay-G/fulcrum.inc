@@ -1,0 +1,61 @@
+{
+  "run": "gpt55__case01_budget1000_seed2",
+  "call_idx": 2,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000833",
+      "topic": "a burned cookbook in a rented room",
+      "form": "meditative poem with a turn near the end",
+      "title": "What Remains",
+      "poem": "The spiral binding melted first,\nthen pages curled like fists unclenching.\nI found it wedged behind the radiator\u2014\nsomeone's grandmother's handwriting\nin the margins: *too much salt*, *he liked it this way*,\nrecipes for a life I never knew,\nthe index cards that fell loose\nnow brittle as shed skin.\n\nThe kitchen smelled like char for weeks.\nI opened windows. The landlord didn't ask.\nI kept the book on the sill, its black edges\nsharp against the afternoon light,\ntrying to read the singed sentences,\nthe measurements bleeding into ash.\n\nBut today, turning the ruined pages,\nI found one somehow spared\u2014\na cake recipe, vanilla extract and butter,\nthe instructions clear and whole,\nand underneath, in that same looped hand:\n*for celebrating anything at all*.\n\nThe kitchen is cold now.\nI have never used it.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000064",
+      "topic": "a lighthouse during a power outage",
+      "form": "prose poem with poetic compression",
+      "title": "The Lighthouse Goes Dark",
+      "poem": "The beam cuts out mid-rotation. One second the lamp wheels through the salt-stung air, sweeping its geometry across the rocks; the next, nothing but the wick's ghost floating in the keeper's vision. He stands on the iron gallery, palms pressed to the railing still warm from afternoon, and feels the structure settle around him like a held breath released. Below, the rocks wait with their appetite for hulls. Inside the tower, the backup generator coughs twice and gives up. A fishing boat three miles out notices first\u2014not the absence, but the way the darkness has suddenly become specific, a presence rather than a void. The keeper climbs down the spiral stairs, his hand finding each rail-knob in sequence, muscle memory substituting for light. In the watch room, he lights a hurricane lamp. Its flame bends and steadies, bent and steadies again, casting everything into a dance of shadows and substance. The old Fresnel lens above, dark as a dead eye, waits for electricity to return. The keeper sits at the desk and begins to write in the log, his handwriting smaller than usual, each letter something to hold onto.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000834",
+      "topic": "a burned cookbook in a rented room",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The Tenant's Inheritance",
+      "poem": "The spine was charred to nothing, pages curled\nlike hands that once held wooden spoons.\nI found it wedged behind the radiator\u2014\nsomeone's grandmother's notations in the margins:\n*more salt*, *less time*, a stain that might be wine\nor might be decades.\n\nThe recipes were half-erased by heat:\nbeef daube, apple tart, something written in cursive\nI couldn't read. The oven must have been older then,\ntemperamental. Maybe she stood where I stand now,\nwaiting for the timer, watching the light.\n\nI copied out the legible ones into my phone,\nthough I'll never make them. The butter measurements\nare in grams I'd have to convert. The kitchen\nthat shaped these instructions is gone.\n\nStill, I kept the book on the shelf\nbetween my own unmarked volumes,\na stranger's life held together\nby what wouldn't burn completely,\nby what someone bothered\nto write down.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000316",
+      "topic": "a shipwreck visible at low tide",
+      "form": "free verse with crisp line breaks",
+      "title": "Low Tide Archaeology",
+      "poem": "The hull splits like a ribcage.\nBarnacles crust the iron seams\u2014\nthousands of small mouths\nthat fed on rust for decades.\n\nA child walks through the exposed belly,\nhand trailing the splintered wood.\nShe finds a shoe.\nJust one.\n\nThe sand has preserved nothing\nexcept the shape of loss:\nthe dark stain where oil bled,\nrope still coiled in the hold\nas if waiting for hands\nthat drowned forty years ago.\n\nThe sea will return in six hours.\nIt always does.\nShe photographs the beam\nthat once held something up,\nknowing already\nhow forgetting works\u2014\nhow the tide erases,\nhow we document,\nhow neither matters.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001141",
+      "topic": "a piano lesson heard through an apartment wall",
+      "form": "free verse with crisp line breaks",
+      "title": "Through the Wall",
+      "poem": "A child's fingers fumble the same measures\nagain, again. C major scale\nlike a creaking staircase.\nThe metronome ticks its patient arithmetic\u2014\none wall between us, plaster thin as skin.\n\nThen: a mistake. A sour note hangs\nin the air like smoke.\nThe teacher's voice, muffled but sharp.\nStart over.\n\nThe child begins once more.\nThis time the notes climb\nwith less hesitation, though still\nuneven, still uncertain.\nI hear the weight of her concentration,\nthe small rebellion of her hands\nagainst the ivory.\n\nWhen she reaches the end,\nthere is silence.\nNo praise floats through the wall,\nonly the soft close of the fallboard,\nfootsteps moving away.\n\nI sit in my kitchen\nwith cold coffee,\nlistening to the space\nwhere the music was.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

@@ -1,0 +1,226 @@
+{
+  "run": "opus46__case02_budget1000_seed1",
+  "call_idx": 13,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001165",
+      "topic": "a pear tree beside a cemetery road",
+      "form": "fragmentary modern lyric",
+      "title": "The Pear Tree at Blackwell Road",
+      "poem": "Branches hung with fruit the color of old teeth.\n     A wasps' nest papering one fork.\n          Wind through the leaves\u2014\n               sound of pages turning in a book\n               nobody's reading anymore.\n\nThe cemetery fence listing.\nNames worn smooth as river stones.\n\n     What falls here?\n          Pears, yes. But also\n               the sound of a car passing\n               (tires on wet asphalt)\n               the smell of rust and honeysuckle\n               that specific silence\n\nwhen nothing dies and nothing is born\u2014\n\n     Just the tree, patient,\n          its skin thickening,\n               another season's scar.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000801",
+      "topic": "a pianist playing for a silent film",
+      "form": "imagist poem focused on concrete details",
+      "title": "Silent Accompanist",
+      "poem": "The pianist's fingers find middle C\nwithout looking. On screen, a woman's mouth\nopens\u2014no sound. He plays a tremolo,\nrepeating the same three notes like a door\ncreaking on its hinge. Her dress is white\nin the flickering light. His left hand\ndrops an octave, heavy. A man enters\nthe frame from stage left. The pianist\nleans into the keys, shoulders forward,\nreading the scene the way a hunter reads\nsnow. When the woman's hand touches\nthe man's sleeve, he shifts to a major key\u2014\nnot happy, but inevitable as gravity.\nHer eyes close. The film catches, stutters.\nHe keeps playing through the dark,\nthrough the leader, through the pause,\nhis hands moving over the ivory\nlike he's translating a language\nno one else remembers speaking.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000034",
+      "topic": "moss growing over a broken machine",
+      "form": "prose poem with poetic compression",
+      "title": "The Thaw",
+      "poem": "The drill press sits in the corner where light comes thin through the greenhouse panes, its cast-iron body sweating rust that stains the concrete like spilled wine. Moss has claimed the depression where coolant pooled twenty years ago, soft as skin now, a texture that seems to breathe when you touch it. The threadbare belt still loops the pulleys\u2014frayed, surrendered. Green has worked into the grooves of the chuck, into the spaces between the locking jaws, and where the on-switch used to gleam, there's only a soft mound of it, like someone has gently pressed their thumb there and left an impression that will never fade. The metal underneath hasn't disappeared; it's still dense, still heavy, still holding its shape with the stubborn authority of something made to grip and spin and cut. But the moss knows something older than purpose, older than the hand that built this machine. It knows the grammar of return, how to undo the distinction between tool and earth, how to teach steel that it was always patient, always waiting to be buried in something gentle and small and inevitable, something that asks nothing but moisture and time and the dark green permission to become part of the slow archaeology of stopped things.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000946",
+      "topic": "a piano left in an abandoned house",
+      "form": "free verse with crisp line breaks",
+      "title": "The Keys Remember",
+      "poem": "In the parlor where light arrives\nin geometric pieces,\nthe piano stands with its lid propped open\nlike a mouth mid-sentence.\n\nDust has settled on the strings\nin a language of accumulation\u2014\neach particle a day,\neach day a small failure to return.\n\nThe bench still holds the indent\nof someone's weight.\nI press middle C.\nNothing. The hammer falls\nbut the string is already gone,\nreplaced by silence\nwith a texture, almost visible.\n\nThere are water stains on the wood\nshaped like continents\nno explorer will ever chart.\nA child's music book lies face-down nearby,\nthe pages yellowed to the color of old teeth.\nFur Elise, page 23.\nShe never finished.\n\nI close the lid gently,\nas though it might wake something.\nThe hinges whisper.\nOutside, the window breaks its pane by pane.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000093",
+      "topic": "a letter found inside a library book",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "Bookmark",
+      "poem": "Dear Margaret,\n\nI found you pressed between pages 183 and 184\nof a 1962 edition, your cursive bleeding through\nthe margin where you'd written *return this*.\nDid you mean the book or yourself?\n\nYour address in Reseda, a zip code\nthat no longer exists. The date: November,\nthough you left no year, as if time\nwere something you could refuse to specify.\n\nI recognize the stationery\u2014that particular cream,\nthe watermark of a department store\nthat closed before I was born.\nSomeone returned this book without your letter.\n\nNow I sit in the fluorescent quiet,\nholding what was meant for someone's hands\nbut found only mine, sixty years later,\nstill asking what you needed to say badly enough\nto write it down, but not quite enough\nto mail it.\n\nThe book is about birds. I think\nyou would have liked that detail.\nI am returning it now.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000735",
+      "topic": "a comet seen from a nursing home window",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Comet at Willowbrook",
+      "poem": "The night nurse wheeled him to the window,\nsaid \"Look, Mr. Chen, they've been talking\nabout this one for months.\" His daughter\nhad mentioned it too, back in October.\n\nHe pressed his forehead to the cold glass.\nThere\u2014a smudge of light, a dirty thumbprint\non the sky's dark pane. Not what he'd imagined.\nHe'd thought comets screamed. This one whispered.\n\n\"Beautiful, isn't it?\" the nurse said,\nchecking her phone. He didn't answer.\nHe was thinking of his wife, how she'd loved\nplanetarium shows, how she'd grip his arm\n\nin the dark. How she'd died in this building,\nthree floors down, on a Tuesday in rain.\nThe comet moved its patient way across\nthe nursing home's aluminum frame.\n\nHe watched until his breath fogged the glass,\nthen wiped it clear with his palm, and watched again\u2014\nthat ancient rock that had traveled ninety years\nto arrive here, at this exact moment,\n\nburning above Willowbrook's parking lot,\nabove the dumpsters and the staff cars,\nabove the woman in 412 who'd stopped\neating last week, above everything small.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000934",
+      "topic": "a barber sweeping hair after closing",
+      "form": "prose poem with poetic compression",
+      "title": "The Last Customers",
+      "poem": "The hair comes up in copper spirals, in dark coils like clock springs, like the shed fur of animals he's never named. He sweeps with the broom held at an angle, the bristles whispering across linoleum worn smooth by forty years of footsteps, and the fluorescent light hums its constant one-note song above his head. There is hair caught in the baseboards\u2014delicate as spider silk, stubborn as memory\u2014and he works at it with the bristles, thinking of the boy who came in at three o'clock asking for nothing but a shave, how the blade had caught the light when he lifted the man's chin, how the whiskers fell like burnt matchsticks into the sink. Outside, the street is dark except for the neon sign that says his name backward in the window. He collects the sweeping in a dustpan, the accumulation of a dozen heads, a dozen stories compressed into this soft weight he holds before dropping it into the trash. For a moment he stands in the empty shop, the chair still warm, the mirrors reflecting his solitude from every angle, multiplying it, and he thinks: this is what remains\u2014the sweeping, the closing, the small rituals that no one sees or remembers but which mark the boundary between one day and the next, between being open and being closed.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000402",
+      "topic": "a radio playing in another apartment",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Night Superintendent",
+      "poem": "I hear it through the wall at 2 a.m.\u2014\nnot music, exactly, but the ghost of it,\nsome late-night jazz station where the DJ\nhas given up pretending anyone's listening.\nThat's when I know Metzger's still awake,\nthe old man in 4B who pays his rent\nin crisp hundreds and never complains\nabout the heat, the groaning pipes,\nthe way the building settles like a drunk\ninto its own broken bones.\n\nI could knock. I've thought about it.\nTell him to turn it down. That's my job,\nor was, before I stopped believing\nin the rules I'm supposed to enforce.\nInstead I stand here in the hallway\nwith my master key cold in my pocket,\nlistening to Chet Baker's trumpet\nbleed through plaster and regret,\nand I think about Metzger's wife\u2014\nthe photos I saw once, moving boxes\u2014\nhow she left him fifteen years ago,\nhow he's been keeping time ever since\nwith saxophones and the amber glow\nof that old radio's dial, tuned to\nsomething that sounds like longing\nif you listen long enough.\n\nI go back to my apartment. Leave him be.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001155",
+      "topic": "a piano lesson heard through an apartment wall",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "Through the Wall",
+      "poem": "She's playing scales again, same time,\nfour-thirty when the light goes thin.\nHer fingers stumble on the climb\u2014\nC major, up and back again.\n\nI hear the teacher's voice, a snap:\n\"Posture. Feel it in your spine.\"\nThe bench creaks. There's a gap,\nthen \"Once more\" like a metronome's line.\n\nMy coffee's cold. I lean my head\nagainst the plaster, closing eyes.\nShe hits a wrong note, sharp and red,\nthen catches it, attempts the rise.\n\nThe scales pour out, imperfect, true\u2014\neach failed ascent, each second try.\nOutside, the city darkens blue.\nHer fingers don't give up or die.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000669",
+      "topic": "a city bus crossing a bridge at sunrise",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The 6:47 to Harbor Street",
+      "poem": "The bus lurches onto the bridge as first light breaks\u2014\nnot gold, not pink, but that gray-silver wash\nthat makes the river look like hammered metal.\nA woman in row three holds coffee steam\nrising toward the scratched plexiglass window.\nThe driver knows this curve by muscle memory,\nhis hands already turning where the span\nbends slightly east. Somewhere below, a barge\ncuts through that metal water, leaving no wake.\nThe fluorescents hum their tired electric song\nwhile the sun finds the cables one by one,\neach steel thread catching fire, burning pale.\nA child presses his forehead to the glass\u2014\nthe city appears suddenly, all at once,\nits brick and glass still sleeping but gilded now,\nand he breathes a small circle of fog\nthat vanishes before he can draw in it.\nThe bus climbs toward the far side of the bridge,\ntoward the morning that has already begun\nin the streets beyond, in the shops not yet open,\nin the thousand small decisions the day demands.\nThe woman drinks her coffee. The child's breath clouds and clears.\nThe driver keeps the wheel steady, heading home.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000061",
+      "topic": "a lighthouse during a power outage",
+      "form": "free verse with crisp line breaks",
+      "title": "The Lens Goes Dark",
+      "poem": "The bulb burnt out at 11:47 p.m.\nNot with ceremony. Not with a final flare.\nJust a small pop, a filament giving up\nits forty-year argument with electricity.\n\nNow the lighthouse stands\na concrete fist against the November dark,\nits gallery empty of light.\nThe Fresnel lens\u2014that mathematics\nof curved glass, that machine for bending stars\u2014\nsits useless as a cathedral window\nafter the church has burned.\n\nThe keeper climbs anyway.\nTwo hundred and fourteen steps.\nHis hand on the iron rail,\neach bolt familiar as prayer beads.\n\nBelow, the rocks wait.\nThe tide pools hold their breath.\nA boat four miles out\ncuts its engine and drifts,\nrecalculating the distance between\nwhere it is\nand where it needs to be.\n\nThe keeper reaches the top.\nTouches the dark lens.\nIt is still warm.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000713",
+      "topic": "a vending machine glowing in a motel hallway",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Machine at 2 AM",
+      "poem": "The vending machine hums its fluorescent prayer,\ncasting a blue-white benediction\ndown the corridor of the Riverside Motor Lodge.\nBehind its glass face, rows of salt and sugar\nglow like reliquaries\u2014Cheetos in their orange dust,\ncashews in their small paper cups,\na single can of Mountain Dew\ncatching light like a trapped star.\n\nA man stands before it in his borrowed robe,\nreading the prices as if they were scripture.\nHis daughter is three doors down, sleeping\nin a bed that smells of industrial bleach and other people's hair.\nHe has forty-seven dollars left.\nThe motel costs forty-five.\n\nHe presses B-7. The spiral turns.\nA bag of Doritos falls.\n\nAnd then\u2014watching it tumble\u2014he understands\nthat this machine, this humming sentinel,\nthis small congregation of carbohydrates and light,\nhas never once been asked if it wanted to be here,\nin this hallway, at this hour,\ndispensing comfort to the desperate and small.\nIt simply glows. It simply gives.\nAnd he reaches down to take what falls.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001110",
+      "topic": "a language class practicing apologies",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "Sorry Practice",
+      "poem": "The teacher writes on the whiteboard: I'm sorry that\u2014\nThirty phones face down, thirty voices shy.\nMarcus goes first, clears his throat, reads flat:\n\"I'm sorry that I made you sad. Goodbye.\"\n\nThe class groans. She shakes her head and says\nTry again, but mean it this time through.\nHe slouches lower, squints at yesterday's\nAssignment: Apologize for something true.\n\nSo Marcus speaks about his little sister,\nhow he broke her favorite mug and lied,\nsaid the dog did it. His voice grows blister-\nsoft. The room goes still. Three students cry.\n\nThen Sofia raises her hand up high,\napologizes to her father, dead\ntwo years, for things unsaid, for goodbye\ngiven once, forever, in her head.\n\nNow something shifts. They're not performing anymore.\nThe fluorescent lights hum overhead.\nEach apology opens up a door\u2014\nfor words that needed speaking, words unsaid.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000777",
+      "topic": "a ferry horn in dense fog",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Horn Man Speaks",
+      "poem": "I've been pulling this cord for thirty-two years,\nand the fog don't care how tired my shoulder gets.\nThree blasts at the hour, two when we're loaded heavy,\none short cry if something's stuck in the channel\u2014\na piling, a deadhead, some fisherman's net.\nThe sound comes from my belly, travels through rope and metal,\nshakes the pilothouse windows like they're made of skin.\nOut there in the gray, people think it's the ferry talking,\nsome mechanical god keeping them safe. They don't know\nI adjust the pressure in my lungs like tuning a guitar,\nfeel for the precise moment the diaphragm catches.\nMy father did this job. His hands were thick as driftwood.\nHe taught me that the horn isn't for us on the boat\u2014\nwe've got radar, GPS, all that modern garbage now.\nThe horn is for the people in the fog who can't see us.\nIt's so they know we're coming. So they know they're not alone.\nLast Tuesday, a kid asked me what I was afraid of.\nI told him: the day I pull this cord and nothing comes out,\nthe day my voice gives up and the fog swallows us whole.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001008",
+      "topic": "a dry fountain in a public square",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Fountain at Meridian Square",
+      "poem": "The basin holds no water, only leaves\u2014\nOctober's copper scatter, a few coins\ngone green with verdigris, one child's plastic toy\nhalf-buried in the grit. The spout's a bone-\nwhite mouth, agape, proposing nothing.\nOnce this gave sound to the square: the tiered\npercussion of water finding stone, that silver\nvoice people stopped to hear. Now pigeons perch\non the rim's lip and coo their small complaints.\nThe bronze is stained with weather, bird-shit white,\nand someone's carved initials in the pedestal\u2014\ncrude hearts, a phone number nobody calls.\nBusinessmen cut across the plaza's corner,\ntheir eyes elsewhere. A woman sits on the edge\nwith her shopping bags, not resting but waiting,\nwatching the fountain as if it might speak,\nas if emptiness were something it could fill.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 16,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000536",
+      "topic": "the quiet after fireworks",
+      "form": "elegy without overt sentimentality",
+      "title": "After the Shells",
+      "poem": "The sulfur hangs like a veil someone forgot to lift.\nA child's sneaker lies sideways on the curb, lace still tied.\nThe vendors have wheeled their carts away\u2014\ncotton candy sticks rolling loose in the bed,\nmelted sugar hardened to the metal rails.\n\nSomeone's blanket remains, plaid and damp,\na small flag of the evening's surrender.\nThe sky returns to its ordinary blue-black,\nstars emerging like distant applause dying down.\n\nA bottle cap catches what little light remains.\nThe grass is matted where hundreds stood,\ntheir necks craned back, mouths open,\nattending to something they knew would vanish.\n\nThe silence is not peaceful. It is the silence\nof a theater after the last note fades\nand the audience sits still, uncertain\nwhether to believe the performance is truly over,\nwhether to gather their things and go.\n\nA spark crackles once more in the distance\u2014\na straggler's leftover, nothing planned.\nIt falls like a question no one asked.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 17,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000292",
+      "topic": "a small fire kept alive through the night",
+      "form": "ode to an ordinary object",
+      "title": "O Ember, Stubborn Witness",
+      "poem": "O small coal glowing in the iron belly of the stove,\nyou live on what I feed you\u2014\nthe split oak, the pine knots, the twisted paper\u2014\nyour orange eye never closing, never sleeping.\n\nI watch you shrink to almost nothing near dawn,\nyour light gathering itself into that one persistent vein\nthe color of rust and old brick,\nand I think: this is faith without theology,\nthis is what it means to hold on\nwhen the house creaks cold around you,\nwhen my own breath clouds in the dark.\n\nYou ask nothing but air and the occasional log,\nyet you ask everything\u2014\nattention, the tender placement of kindling,\nthe knowledge that if I sleep too long,\nyou'll fade to ash and accusation.\n\nBut here you are again at three a.m.,\nstill burning, still orange, still real,\nand I am on my knees feeding you slivers of birch,\nwatching you bloom back into hunger,\ninto that small, necessary fever\nthat holds the night at bay,\nthat says: I am still here,\nI am still here.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 18,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000129",
+      "topic": "a farmer listening to distant thunder",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Watching the Western Sky",
+      "poem": "The farmer stops the plow mid-furrow, listens.\nThunder rolls across the ridge, a sound\nlike boulders turning in a distant riverbed.\nHe knows the weight of rain before it falls\u2014\nthe way the air goes heavy, how the crows\nlift sudden from the corn and scatter west.\nHis hands, still wrapped around the plow's worn handle,\nremember drought. Three summers burning down\nthe well, the creek a line of stones, the dust\nthick enough to taste like rust and time.\n\nNow the wind picks up the smell of it:\nthat green electric scent that means relief,\nthat means the soil will drink, the roots will reach,\nthat means another season might not break him.\n\nHe does not pray. Instead he watches how\nthe light turns strange and silver at the world's edge,\nhow the storm builds its towers slow and deliberate,\nthe way a man builds anything that lasts.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 19,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000967",
+      "topic": "a supermarket aisle during a blackout",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Flashlight Mounted on the Checkout Counter",
+      "poem": "O brass cylinder, familiar weight in the manager's grip,\nyou hang there between the gum and lottery tickets\nlike a small sun someone forgot to take home.\nNow the fluorescents have surrendered their hum,\nthe refrigerated cases exhale their cold into darkness,\nand you alone remain\u2014reliable, American-made,\nyour lens a clean eye that cuts through the aisle's blindness.\n\nSee how you turn the scattered cereal boxes golden,\nhow you find the woman's hand trembling near the milk,\nhow you make the spilled pasta seem almost intentional,\na pattern the darkness had arranged.\nYou ask nothing of us: no batteries we don't have,\nno apologies for the world's small failures.\nJust this: a beam so ordinary it becomes holy,\nthe way it steadies us enough to move forward,\nto choose between two brands we cannot fully see,\nto remember that light, after all, is just light\u2014\nnever a metaphor, always a thing you can hold.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 20,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000732",
+      "topic": "a comet seen from a nursing home window",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "What Mrs. Chen Tells the Night Aide",
+      "poem": "You think I sleep through everything now, but I saw it\u2014\nthat smudge of light nobody bothered to wheel me toward,\nthough I asked three times. Three times I pressed the button.\nMy daughter called from San Francisco, said \"Mom, step outside,\"\nbut I'm strapped in this chair like cargo, like I might float away\nif they loosened the buckle. So I watched it through this window,\nthis smeared glass they never clean\u2014I can see my fingerprints\nfrom two weeks ago, still there, still reaching.\n\nIt looked like someone dragged a wet brush through black silk.\nNot like the pictures from the TV in the common room,\nall cleaned up and named. This was messy. This was a thing\nthat didn't care if you saw it or not. That's what I liked.\nI've spent seventy-three years being polite, being noticed,\nbeing asked about my day. That comet didn't ask a damn thing.\nIt just went. Went the way I'm going, I suppose\u2014\nleaving a trail nobody can quite grab hold of,\nburning up in borrowed light, moving through the dark\ntoward somewhere it was always meant to be.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

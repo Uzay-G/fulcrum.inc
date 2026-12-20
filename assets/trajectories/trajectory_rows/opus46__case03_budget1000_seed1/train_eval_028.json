@@ -1,0 +1,281 @@
+{
+  "run": "opus46__case03_budget1000_seed1",
+  "call_idx": 28,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000532",
+      "topic": "the quiet after fireworks",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Aluminum Folding Chair",
+      "poem": "You stand in the yard like a bone picked clean,\nyour silver legs splayed in the grass,\ncanvas seat still warm from my father's thighs,\nstill holding the shape of a man\nwho spent four hours watching the sky break\ninto chrysanthemums, into weeping willows of light,\nhis hand clenched around a Bud Light,\nhis other hand on my mother's knee.\n\nNow the smoke clears. The neighbors' porch lights\nclick off one by one like a countdown reversed.\nYou remain. Faithful aluminum.\nYour fabric doesn't remember\nthe way the big burst made him flinch,\nhow he squeezed that hand on her knee\nso hard her fingers went pale.\n\nI could fold you up, tuck you in the garage\nwith the extension cords and the half-cans of paint.\nInstead I leave you here, legs akimbo,\ncatching the first moths of midnight,\nyour canvas slowly cooling,\nbecoming just a chair again,\nthe way he became just a man again\nwhen the last spark died\u2014\nthe only thing that glowed after was\nthe ash on his cigarette,\norange and small,\nthe only thing he lit himself.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000878",
+      "topic": "a broken umbrella in a subway grate",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Umbrella in the Grate",
+      "poem": "The black canopy hangs like a jellyfish\nthrough the metal diamonds of the N train grate,\none spoke bent backward, intimate as a broken finger.\nRain pools in the fabric's cup\u2014\na small dark lake collecting the city's runoff,\ncigarette ash, the particular grime of Atlantic Avenue.\n\nIt must have slipped from someone's grip\nduring that desperate lunge for the doors,\nor maybe abandoned deliberately, the way we shed\nwhat no longer serves us, letting gravity\ndo the work we lack the courage for.\n\nThe umbrella doesn't move.\nThe grate doesn't give.\nRain keeps filling what cannot hold it.\n\nBelow, trains shudder past.\nAbove, thousands step over the space\nwhere it hangs\u2014a question nobody asks,\na small flag of surrender nobody salutes.\n\nI think of my mother's umbrella, the red one\nwith the wooden handle worn smooth as river stone,\nhow she carried it into her last Tuesday,\nhow someone else carries it now,\nor it too has fallen through some grate we'll never see,\ncollecting the rain of someone else's afternoon,\n\nand I wonder if the umbrella remembers\nthe hand that held it, or if forgetting\nis what makes it finally useful\u2014\nfinally, after all this time,\na perfect vessel.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000935",
+      "topic": "a barber sweeping hair after closing",
+      "form": "narrative poem in compact stanzas",
+      "title": "Closing Time at Sal's",
+      "poem": "The broom's straw whispers across linoleum,\ngathering copper and ash-blond and gray\u2014\na day's worth of men reduced to dust.\nSal sweeps the same figure-eight pattern\nhe's drawn for thirty-seven years,\nthe bristles worn to the soft nub of habit.\n\nUnder the Barbicide jar, blue as a swimming pool\nno one will ever swim in, the combs wait.\nA '98 calendar still hangs above the register.\nThe mirror reflects the back of his head,\nthe bald spot he stopped seeing years ago,\npink scalp exposed like a secret he tells himself\nno one's looking at anymore.\n\nHe leans the broom in the corner,\nwhere it will wait like a dog that hasn't learned\nits owner isn't coming home.\nThe fluorescent hums its tired song.\nHis hands smell of Barbicide and memory\u2014\nof fathers bringing sons, of sons\nwho stopped coming.\n\nHe locks the door, pockets the key.\nTomorrow he'll sweep again,\ngathering hair like a man collecting reasons\nto come back,\nnot understanding yet\nthat he's been the one leaving.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_001063",
+      "topic": "a moth trapped inside a lampshade",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the Man Who Left the Porch Light On",
+      "poem": "Dear absence, I am writing from inside\na pleated linen prison, cream-colored, shaped\nlike a truncated cone\u2014the kind your mother\nhad in 1987. The bulb beneath me is 60 watts,\na small sun I cannot touch without burning.\nI've been here three nights. My wings have worn\nthe pattern of the fabric into my body,\na topography of failed escapes. Each time\nI strike the curve, I learn again that curved means\nno exit, means the geometry of trapping\nis also the geometry of devotion\u2014\nI return to the light like you returned\nto her house, even after you'd moved\nto Portland, even after you'd promised\nthe porch would stay dark. But you couldn't help it.\nYou thought the light meant welcome. You thought\na brightness shaped like care. I understand.\nI've scorched my thorax on understanding.\nThe bulb will burn for six more hours before\nthe photocell clicks it off at dawn, and I will spend\nthose hours climbing the same sloped canvas,\nmy antennae tuned to a frequency\nonly I can hear\u2014not the light,\nbut the person who refused to turn it off.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000744",
+      "topic": "a scarecrow after harvest",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The Straw Man's Severance",
+      "poem": "He stands in November mud, a foreman\nlaid off mid-shift, still wearing the vest\nthey issued him in July. His button eyes\u2014\ntwo black-eyed Susans pressed into burlap\u2014\nstare at the combine's tracks already fading.\n\nThe crows knew first. They circled back\nin August when the kernel count dropped,\nwhen the cooperative's email came through,\nrestructuring, they called it. His left arm,\na rake handle, points to nothing now.\n\nHis straw collar's come undone like a severance package,\ngold wisps catching on the barbed wire\nwhere he's tethered by one fraying rope.\nThe field around him is bald as a spreadsheet.\nThe farmhouse lights stay off most nights.\n\nHe wants to tell you something about purpose,\nabout how the fear of being needed is bigger\nthan the fear of being useless, but his mouth\nis just twine. So he stays,\nhis straw spine slowly returning to the soil,\n\nbecoming what he was always meant to become:\na lesson for the wind, a geometry of grief,\nthe only worker who still shows up\nto a harvest that will never come again.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000901",
+      "topic": "a motel swimming pool in winter",
+      "form": "free verse with crisp line breaks",
+      "title": "The Heronbrook Motor Lodge, February",
+      "poem": "The pool is a mouth held open in the cold,\nits concrete lips cracked like a smoker's from the '80s,\nthe deep end dark as a Magnavox screen gone black.\nIce has formed in plates\u2014not smooth,\nbut fractured like the windshield of a Pontiac\nleft too long in the lot behind the office.\n\nThe neon sign still glows VACANCY in salmon pink,\nthough no one comes. The filter pump\nhas not run since October. A dead hornet\nfloats face-down in the shallow end,\nits yellow stripes the only color that isn't gray or white.\n\nI'm thinking of the summer it was built\u20141974\u2014\nwhen the owner, a man named Torrance, filled it\non opening day and the water was so clear\nyou could see the tiles he'd chosen:\nlittle blue dolphins jumping toward nothing.\n\nNow there's a shopping cart down there.\nNot the rusted kind from a grocery store,\nbut a red plastic one from Target, stolen probably,\nsitting upright on the deep end floor\nlike a passenger on a subway no one's driving.\n\nSometimes a teenager with a pellet gun\nshoots at the ice, and the cracks multiply,\nspreading like arteries, like the map\nof everything the body is trying not to become.\n\nThe manager doesn't drain it anymore.\nIt costs too much. He just watches it\nfrom the office window, that empty mouth,\nwaiting for someone to finally swallow.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000373",
+      "topic": "a mountain road blocked by fog",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the Driver Behind Me",
+      "poem": "Dear stranger in the Subaru with the broken third brake light,\n\nI am writing to tell you that the Cascade Highway\nhas disappeared. Not the asphalt\u2014that's still here,\nstill warm under my palms at ten and two,\nstill striped with the yellow paint that cost\nsomeone's overtime to apply. But the mountain\nitself, the thing we were driving toward,\nhas been erased by a fog so thick it has texture,\nlike wet wool against the windshield.\n\nI can see perhaps twelve feet ahead. A guardrail\nappears suddenly, a aluminum ghost. The mile marker\nreads 47. I have no idea if that's accurate or if fog\nrewrites numbers the way it rewrites distance.\n\nYou are still back there\u2014I see your headlights\nbecoming softer, more impressionistic, like a painting\nsomeone started and abandoned. Are you still sure\nof where you're going? I am not. The road curves\nbut I cannot see the curve. I am following faith\nand lane markers, the way one follows a voice\ncalling from another room.\n\nWhat I mean to say is: I don't know if going forward\nis the answer anymore. What I mean to say is:\nyour brake light is still broken, and I can almost see\nthrough it now, which means we're both just guessing,\nboth just red ghosts driving into white ghosts,\nand maybe that's all we've ever been.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000444",
+      "topic": "the last peach at a roadside stand",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The Fruit Stand at Mile 47",
+      "poem": "The last peach sits in its cardboard coffin,\nstem-side down like a drowned thing.\nAugust heat has creased its skin\ninto a map of roads I didn't take\u2014\neach wrinkle a detour, a rest stop,\na motel where someone else checked in.\n\nThe vendor, a man with nicotine fingers,\nwon't lower the price. He knows\nwhat I know: we are both closing.\nHis stand's a Airstream trailer painted\nthe color of old teeth. My car idles\nat the pump across the road, hungry.\n\nI touch the peach. It's still warm,\nstill holding yesterday's sun\nlike a secret it won't keep much longer.\nThe fuzz catches on my palm\u2014\norange, insistent, real as grief.\n\nHe wraps it in newspaper.\nToday's news. I drive north with it\non the passenger seat, watching it roll\nwith each curve, each small betrayal\nof momentum. By the time I reach\nthe city, it will have softened into itself.\n\nI'll eat it anyway. Juice down my wrist.\nSeeds dark as lies at the bottom of my teeth.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000904",
+      "topic": "a motel swimming pool in winter",
+      "form": "prose poem with poetic compression",
+      "title": "The Decline Method",
+      "poem": "The Sycamore Motel's pool in February is a storage unit for what the manager won't admit: a shopping cart, two director's chairs, a mattress listing like a capsized boat, its floral cover bleached to the color of old teeth. The water itself has become a kind of documentation\u2014leaves suspended in amber gel, a film of pollen that catches light like the surface of old film stock nobody watches anymore. The deep end collects rainwater and something darker, something that looks like rust but might be the slow oxidation of the drain itself, that circular mouth that hasn't swallowed anything since September. In summer, teenagers came here with warm beer and plans to transcend their small lives; now the concrete apron holds only the ghost-print of lounge chairs, those pale rectangles where sun never reached, where grass pushes through cracks like it's trying to reclaim territory. The chain-link fence that surrounds everything\u2014meant to keep people in or out, nobody's sure which anymore\u2014rusts quietly, systematically, eating itself from the bottom up. By March, the manager knows, someone will drain it. The water will vanish into whatever pipe leads away from here, carrying with it the summer's evidence, the proof that anything beautiful in this place had an expiration date printed so small you'd need a jeweler's loop to read it.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000981",
+      "topic": "a child's drawing taped to a refrigerator",
+      "form": "imagist poem focused on concrete details",
+      "title": "Magnetized",
+      "poem": "The drawing curls at its corners,\nheld by a plastic tomato, a sun\nthat says *MOM* in bubble letters.\nCrayon pressed hard\u2014the yellow\nbreaks through the paper's back.\n\nBlue scribble meant for sky,\nbut the child's hand wandered\ninto the grass, the house,\nthe figure's face. Everything\nthe same cerulean, everything drowning.\n\nThree trees like lollipops.\nA door the size of a window.\nThe child's signature in letters\nthat reverse and climb the margin\u2014\n*EMMA* becoming *AMME* becoming abstract.\n\nBehind glass, the meatloaf cools.\nThe mother opens, closes, opens again,\nher hand reaching past the drawing\nfor the butter, the pitcher of milk.\nThe magnet holds. The paper yellows.\n\nThe child is seven now and will not draw again\u2014\nher hands found other languages.\nThe refrigerator hums its small prayer.\nThe picture stays, a fossil\npinned between what was wanted and what was fed.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000154",
+      "topic": "two strangers sharing an umbrella",
+      "form": "prose poem with poetic compression",
+      "title": "The Shared Canopy",
+      "poem": "We stand under my black umbrella at the corner of Fifth and Morrison, rain hammering the nylon like a thousand small fists demanding entry. You smell like wet wool and coffee from the Starbucks two blocks back. The umbrella is small\u2014an impulse buy from CVS, marked down to $3.99 because the handle is cracked\u2014and we are forced into an architecture of proximity, your shoulder against mine, my wrist bent at an angle that will ache later. The rain intensifies. A taxi sprays gray water across the curb. You don't move away. Neither do I. Instead we tilt together, a single organism learning its own geometry, and I think about how umbrellas are small roofs, how people are small roofs for each other, temporary shelters we construct in the seconds before we dissolve back into weather. The light changes. You step left without saying anything, and I watch you walk into the downpour without covering your head, your dark hair already plastered to your skull, your pace quickening as if you've remembered something urgent\u2014or remembered, perhaps, that you were always meant to be drowning alone.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000239",
+      "topic": "the smell of oranges in winter",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "Inventory of Absence",
+      "poem": "The Valencia oranges stacked in the Whole Foods pyramid, waxy and perfect,\ntheir dimpled skin breathing out what my mother's hands used to smell like,\nand I'm standing in the produce section at 6 p.m. on a Tuesday in December,\ninhaling like a criminal, like someone who thought they'd burned all the evidence.\nThe smell clings to my jacket\u2014synthetic citrus mixed with the real thing,\na palimpsest of every winter she peeled them one-handed while reading the paper,\nleaving the white pith under her fingernails, small crescents of ghost.\nI buy six. Then eight. The cashier doesn't ask why.\nIn the car the bag leaks juice onto the seat, staining the upholstery\nthe exact shade of her favorite lipstick\u2014Revlon Bronze Beauty\u2014\nwhich I found last year in a bathroom drawer, still capped, still full.\nThe smell intensifies as the fruit softens, as decay begins its small work,\na metaphor I'm not trying to make but there it is anyway:\nthe sweeter they become, the faster they're already rotting.\nI peel one in the driveway and don't eat it.\nI peel another just to watch the skin spiral down like a long confession.\nBy Thursday, gnats have found them.\nBy Friday, the smell has turned, has become something else entirely\u2014\nfermentation, abandonment, the specific loneliness of fruit\nnobody wanted badly enough to save.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000962",
+      "topic": "a supermarket aisle during a blackout",
+      "form": "short lyric poem",
+      "title": "Phosphorescence",
+      "poem": "The freezer section glows like a drowned city\u2014\nthose LED strips still burning on backup power,\ncasting everything in that sick aquamarine\nof a swimming pool at 3 AM.\n\nI move through the dark toward it like a deep-sea fish\ndrawn to bioluminescence, my cart a metal skeleton,\nits wheels squeaking against linoleum that's suddenly\na canyon floor, each aisle a trench.\n\nA woman stands before the frozen peas, her face\nlit from below like she's telling ghost stories.\nShe doesn't move. Neither do I. We're both waiting\nfor the current to return, for gravity to remember us.\n\nThe backup lights begin to flicker\u2014\nthat little death spasm everything does\nbefore the real one. I think of my refrigerator at home,\nall those sealed containers rotting in the dark,\n\nand I understand: we come here to pretend\nsomething is still being preserved, still being kept safe.\nThe woman reaches into the glow and takes nothing.\nWe leave the way deep-sea creatures do\u2014\n\nslowly, toward the surface we'll never reach.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000550",
+      "topic": "a map with one town circled",
+      "form": "fragmentary modern lyric",
+      "title": "Cartography of Leaving",
+      "poem": "The town circled in red ballpoint\u2014\nnot a perfect O, more like a mouth\ncaught mid-word. The ink's already fading.\nSomewhere between Des Moines and Lincoln,\npopulation 2,847, a Dairy Queen\nwith a broken ice cream machine,\nyour mother's handwriting on the reverse side:\n*Call when you arrive.*\n\nThe map creases at the fold.\nI've driven this route three times\nand never stopped. The circle grows fainter\neach time I unfold it, as if the town\nis erasable, as if the ballpoint was never\nmeant to be permanent\u2014just a suggestion,\na thought someone changed their mind about.\n\nThe gas station attendant in North Platte\ndidn't know anything about it.\nSaid most people skip right past.\nThe map shows a water tower, a church,\na grid of streets that probably don't matter.\n\nI keep it in the glove compartment\nnext to receipts for tolls,\nnext to the address you gave me\nthat I never used.\n\nThe circle has almost disappeared now.\nIt looks like nothing. Like everywhere.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000115",
+      "topic": "rain on a hospital window",
+      "form": "fragmentary modern lyric",
+      "title": "Intensive Care Unit, 3 AM",
+      "poem": "The rain arrives like a thousand IV drips,\neach drop a small debt collected against the glass.\nOutside, the parking lot floods in increments\u2014\na Honda Civic up to its wheel wells,\na nurse's Subaru breathing shallow.\n\nInside, the monitors keep their metronome.\nThe rain accelerates. Or we do.\n\nI've been watching this window since visiting hours ended,\nthe way water beads and rolls like mercury in a tilted palm,\nlike the body learning to refuse its own repair.\n\nThe hospital cafeteria serves lukewarm coffee at 2 AM.\nThe rain serves nothing but itself,\nand still it comes, insistent, democratic\u2014\ndrumming on the roof where the living sleep,\ndrumming on the roof where they don't.\n\nThe weather report promised this by Tuesday.\nWe were already admitted by then.\n\nA drop collides with its twin on the glass,\nbecomes briefly something heavier, then slides.\nThe window sweats. Everything here sweats\u2014\nthe machines, the linoleum, the small hand\nI'm not allowed to hold for more than five minutes at a time.\n\nThe rain doesn't stop for visiting hours.\nIt doesn't check the monitors.\nIt just knows: everything here is trying to leave,\nand only one thing will succeed.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 16,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000798",
+      "topic": "a pianist playing for a silent film",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Accompanist",
+      "poem": "Her fingers find middle C like a man finds the light switch\nin a house he's lived in forty years\u2014muscle memory,\nthe Steinway's ivory yellowed as nicotine-stained teeth.\nOn screen, a woman in a slip dress flees through Venice,\nall jerky urgency, her mouth opening on words\nno one will ever hear. The pianist plays Chopin,\nplays it like she's translating a language\nthat stopped existing in 1927. Her left hand\nwalks bass notes down the keys\u2014a man descending\na spiral staircase he cannot stop taking.\nThe film catches, burns a hole in the reel,\nand for three seconds there's nothing but white light\nand the sound of her pedal sustaining, sustaining,\nthe notes hanging in the theatre like smoke\nshe cannot clear. When the image returns,\nthe woman has already jumped. The pianist\nkeeps playing, doesn't miss a measure, her body\na metronome for the dead. After the credits roll,\nthe audience applauds the film. No one claps\nfor the woman at the bench, still touching the keys\nthe way you might touch a shoulder\nyou know won't move again.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 17,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000237",
+      "topic": "the smell of oranges in winter",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Grocer's Daughter Speaks",
+      "poem": "I've peeled ten thousand oranges in this shop\u2014\nmy fingernails stained the color of rust,\nhands cracked like the skin of fruit left too long\nin the bins my father stacks each November.\nHe says the smell means money, means people\nhungry for something bright when the world turns gray.\nBut smell is a liar. It's a con man\nwho whispers that orange = summer, that vitamin C\ntastes like July. I know better. I know\nthat smell is the ghost of a thing already dead,\nthe corpse of what the orange was before\nit made the journey from Valencia, before\nit sat in cold storage, before my knife\nopened it like a small wound. The customers come in\ntheir wool coats, shake off December, and fill\ntheir carts like they're loading an ark. They press\nthe fruit to their noses. They close their eyes.\nI watch them buy the lie. I watch them\ncarry home the dead thing's perfume and believe\nit's resurrection. My father counts the register.\nThe fluorescent lights hum their hospital song.\nOutside, it's snowing\u2014each flake a small amnesia.\nAnd I realize: I smell like oranges too.\nI am the ghost. I am the thing they take home\nto prove the world still holds something sweet.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 18,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000310",
+      "topic": "a museum guard at closing time",
+      "form": "fragmentary modern lyric",
+      "title": "The Guard Counts Backwards",
+      "poem": "The Rembrandt is a lock he turns each night\u2014\nbrass knob, three clicks, the painting sealed\nlike a letter he'll never open.\n\nHis Skechers squeak on marble.\nA child's handprint, thumb and fingers, blooms\non the glass case holding samurai swords.\nHe breathes on it. Wipes. It returns.\n\nThe atrium empties. Fluorescents hum\ntheir six-note song. He knows it like a pulse.\nKnows the exact spot where the skylight leaks\u2014\na stain the size of a communion wafer\nspreading across the Rococo ceiling.\n\nForty-three people today.\nForty-three sets of eyes that looked and looked\nand left. He remained.\n\nHis badge says JAMES. His badge is older than\nsome of the artifacts. The leather strap\nhas worn a groove into his shoulder.\n\nHe locks the Egyptian wing last\u2014\ngold leaf and linen wrappings,\nall those careful dead. Mummies, he thinks,\nwhich means nothing. Which means everything.\n\nThe night guard arrives at six-fifteen,\nand James hands over the ring of keys.\nOutside, the city glitters and devours itself.\n\nHe drives a Camry. He drives home\nto a wife who asks what he saw today.\nHe tells her about the Rembrandt's eyes\u2014\nhow they follow you. How they don't.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 19,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000206",
+      "topic": "migrating birds over a parking lot",
+      "form": "elegy without overt sentimentality",
+      "title": "Thermal Updraft Over the Target",
+      "poem": "They read the air like we read Google Maps,\nten thousand warblers threading the thermals\nthat rise from the asphalt where a woman in a Subaru\nidles her engine, phone pressed to her ear.\nBelow them: the white lines of parking spaces,\na grid of rest stops that never rest.\nThe birds' wings catch the thermal's invisible ladder\u2014\nthey spiral upward, their bodies small as apostrophes\nleaving a sentence mid-thought.\n\nThis is the oldest navigation:\nnot GPS, but the heat rising off Frito-Lay bags,\noff the hood of a Dodge Ram, off the tar that remembers\nyesterday's sun like a lover remembers\nthe weight of someone leaving.\n\nThe birds don't know they're elegies.\nThey don't know this thermal will fail them come October,\nthat the shopping center will expand, the asphalt spread\nlike a burn across what was once cordgrass and inlet.\nThey only know the air is carrying them south,\nthat something in their cells is a compass\npointing toward a place that still exists,\nor existed, in the map their mothers mapped\ninto the architecture of their small, desperate bones.\n\nOne falls.\n\nNot from predation or disease, but exhaust,\nthe invisible blade of what we breathe.\nIt lands between two parking lines,\nperfect and whole as a period\nat the end of a language we never learned to read.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 20,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000673",
+      "topic": "a city bus crossing a bridge at sunrise",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the Woman Who Got Off at Atlantic Avenue",
+      "poem": "Dear\u2014I don't know your name, but you left\nyour MetroCard on the 6:47 crosstown, the one\nthat shudders over the Williamsburg Bridge\nlike a tin can tied to a moving truck.\n\nThe sun was doing that thing it does\u2014\nturning the East River the color of a penny\nleft in a parking lot all winter.\nYour card was still warm from your pocket.\n\nI held it up to the driver, who didn't care,\nand the bus kept going, kept crossing,\nand I watched the metal cables slice the dawn\ninto sections, each one the same pale orange\nas the safety vest on the construction worker\nwho waved us through, half-asleep.\n\nYour photo was already fading\u2014all MetroCards do\u2014\nbut I could see you were the kind of person\nwho doesn't smile for ID photos, the kind\nwho takes the early bus because the later ones\nare full of people who haven't learned yet\nthat the city doesn't owe them anything.\n\nI'm writing to tell you the bridge held.\nThe bus made it across.\nYour card is in my coat pocket now,\nand I'm riding this route every morning at 6:47,\nhoping you'll board and I can hand it back,\nso you'll know what it means\nto be the only thing someone remembered\nabout a sunrise that wasn't theirs.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 21,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000144",
+      "topic": "a satellite burning up over the ocean",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Reentry",
+      "poem": "The satellite comes down like a lover\nwho promised forever, now breaking apart\nover the Atlantic. Its solar panels\u2014\nthose gold-leaf wings\u2014scatter and char.\nThe tracking station in Florida sees\nthe signature bloom on their screens:\na Japanese communications array,\nseven tons of aluminum and regret,\nburning bright as a cigarette tip\nin the throat of the upper atmosphere.\n\nIt was launched in 2003,\nwhen we still believed in permanence,\nwhen the ocean seemed infinite enough\nto swallow anything we sent skyward.\nNow it enters like a letter returned\nmarked *address unknown,* each scrap\nof circuitry and steel a word\nwe no longer have to answer for.\n\nThe fishermen off Cape Hatteras won't see it\u2014\njust another meteor the news will call\n\"spectacular\" and forget by morning.\nThe ocean accepts everything, asks nothing,\ncovers the evidence with its casual tide.\nWe built a machine to speak forever\nand it could only burn.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 22,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000335",
+      "topic": "a grandmother's sewing drawer",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Drawer's Archaeology",
+      "poem": "Inside the pine drawer, a civilization:\nbuttons like coins from defunct countries,\na thimble dented from decades of pushing needles\nthrough gabardine, linen, the shoulders of coats\nthat kept my grandfather warm. Tangled skeins\nof embroidery thread\u2014chartreuse, a pink\nthat hasn't existed since 1987\u2014wound around\na wooden spool like the hair of the dead.\nNeedles threaded and abandoned mid-stitch,\nthe silk still taut, still waiting. A measuring tape\ncoiled like something that might wake.\nA pattern for a dress I never saw her wear,\nthe tissue paper translucent as her hands\nthose final months. I find a button\nshe must have bitten clean off a navy coat,\nher teeth marks still visible in the plastic.\nThe drawer smells like the inside of her purse\u2014\nlavender sachet, metal, the copper of old pennies.\nI could sew something. I open my mouth\nto ask her how, before remembering\nthe drawer is all that's left of her answers.\nI close it gently. The needles still wait.\nThey'll wait longer than I will.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 23,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000566",
+      "topic": "snow melting from a statue",
+      "form": "elegy without overt sentimentality",
+      "title": "Thaw",
+      "poem": "The bronze general's face weeps Epsom salt,\neach droplet a small betrayal of the freeze\nthat held him noble for three months.\nHis sword arm drips. The plaque beneath\u2014\n*To those who served*\u2014grows legible again,\nletters emerging like bones from thawing ground.\n\nA sparrow lands on his shoulder,\nunimpressed by valor or the sculptor's ambition.\nThe bird drinks from the hollow where his collarbone\nwould have been, had he been flesh,\nhad he needed to breathe.\n\nBy April, the granite base shows tide-lines\nof salt and dirt, a record of what melted first:\nthe snow that clung to his raised boot,\nthe drifts that softened his stone chin.\nChildren trace the stains with their fingers.\n\nThe city crews will come with pressure washers,\nrestore him to his original gray,\nblast away the evidence that winter\nhad found him, held him, and let go\u2014\nthe only kindness he'll receive this year.\n\nHe'll stand again, immaculate and useless,\nwhile somewhere a real soldier's bones\nthaw in another country's soil,\nuseful at last.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 24,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000153",
+      "topic": "two strangers sharing an umbrella",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Architecture of Proximity",
+      "poem": "We meet at the corner of Fifth and Elm where the awning\nof Chen's Dry Cleaning has failed us both.\nYour umbrella\u2014black, unremarkable, a Totes from Walgreens\u2014\nopens like a small roof we'll share for three blocks.\n\nI notice the price sticker still on the handle: $12.99.\nYour shoulder fits against mine the way a key doesn't fit a lock\nbut the lock opens anyway. We walk.\n\nThe rain drums its specific rhythm: \nnot the rain from poems, but rain that smells like hot asphalt\nand someone's cologne\u2014yours, I think, something with cedar.\n\nWe don't speak. This is the strangest grace,\nhow two people can occupy the same narrow shelter\nand remain complete strangers, how the umbrella becomes\na third person between us, neutral, practical, almost erotic\nin its insistence that we stay close.\n\nAt Eighth Street you turn left without saying anything.\nI watch you walk away, still under that black dome,\nand I think about how the umbrella will keep you dry\nlong after I've forgotten your face,\nhow it will eventually break\u2014the ribs will crack,\nthe fabric will fray\u2014and you'll buy another one,\nprobably from the same Walgreens, probably with the same sticker,\nprobably with another stranger's shoulder\npressed against yours in some other rain,\nand neither of you will remember this.\nNeither of you will even try.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 25,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000173",
+      "topic": "a garden after everyone has moved away",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Tomatoes Know",
+      "poem": "The tomatoes know no one's coming back.\nThey've split their skins on the vine, red mouths\ngaping at the August sky like fish\nleft in a drained pool. The stakes\nmy father drove in June still stand,\ntheir twine now brown and slack,\nholding up what refuses to fall.\n\nThe zucchini have become baseball bats\u2014\nhard, obscene, too late for anything.\nThe basil has flowered into bitterness.\nEven the mint, that small fascist\nthat choked the whole north bed,\nhas given up, turned papery, let the creeping\njenny have what it wanted all along.\n\nThe fence is still white. That's the worst part.\nFresh-painted in May, before the diagnosis,\nbefore the \"we're relocating,\" before\nthe realtor walked through measuring windows.\nThe fence is still white and straight and true,\nboxing in this abandoned arithmetic\u2014\nthe hose coiled like a sleeping snake,\nthe Miracle-Gro still stacked in the shed.\n\nI came back for my mother's gardening gloves.\nThey were here. They're always here.\nI held them\u2014the left one smaller, shaped\nto her specific hand\u2014and understood\nthat a garden isn't a memorial.\nIt's just a space that keeps asking\nwhat you promised, over and over,\nuntil you stop coming to answer.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

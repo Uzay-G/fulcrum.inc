@@ -1,0 +1,226 @@
+{
+  "run": "opus46__case03_budget1000_seed2",
+  "call_idx": 9,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000457",
+      "topic": "a clock that stopped during a storm",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Mantel Clock Stopped at 3:47",
+      "poem": "O brass-faced witness frozen at the hour\nwhen thunder split the hickory outside,\nwhen lightning struck the copper weather-vane\u2014\nyou held that moment like a fist of power.\n\nYour pendulum hangs useless, still, precise,\na tongue that learned to speak in stopped time,\nthe escapement locked in pantomime,\nwhile seconds pooled like spilled and cooling rice.\n\nThe hands you held so rigid, black and slim,\npoint toward the window where the storm broke through,\nas if you'd caught the lightning in your rim\nand kept it burning there, forever true.\n\nHow noble in your failure, how serene,\nto mark the instant when the world went wild\u2014\nthat amber afternoon that split between\nthe child who watched and what the child defiled.\n\nI wind you not. Let 3:47 stay.\nYou've caught what clocks are meant to let escape:\nthe moment when the storm came into day\nand time itself took on a broken shape.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000242",
+      "topic": "a child learning the names of clouds",
+      "form": "short lyric poem",
+      "title": "Nomenclature",
+      "poem": "The teacher points: that one is cumulus\u2014\na heap of cotton batting, torn and white,\nwhile you squint upward through the burning glare.\nYour throat goes dry with names. Stratus. Cirrus.\n\nEach word a net cast upward at the air.\nThe clouds keep moving, never staying put,\nand yet you learn to call them what they are:\nthose wispy brushstrokes, alto, feathered, fair.\n\nAt recess, lying in the grass alone,\nyou trace their shapes with one extended arm\u2014\na horse, a ship, a hand that's not your own.\nBut now you know what science calls their form.\n\nThe knowledge doesn't ruin it. Instead,\nyou see how beautiful the names have spread\nlike vapor through the blue, how words can crown\nthe drifting architecture of the down.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000265",
+      "topic": "an empty theater before rehearsal",
+      "form": "fragmentary modern lyric",
+      "title": "Before the Lights",
+      "poem": "The stage holds nothing but its own dust,\ngeometric and golden in the side-light slanting\nthrough a fire door propped open. A single chair\nsits centermost, its metal legs pointing\nfour directions like a compass nobody consulted.\n\nIn the wings: coils of rope, a broom,\nthe smell of varnish and old velvet.\nThe curtain breathes\u2014just barely\u2014\na burgundy exhale from some forgotten draft.\n\nSomewhere in the dark of the house,\na seat creaks though no one sits there.\nThe ghost light burns, that solitary eye\nthat keeps the stage from drowning\nwhile the theater sleeps.\n\nA script lies open on the prompt desk,\npages curled like hands asking\nwhat we mean to do with this emptiness,\nthis waiting room of becoming,\nbefore the actors arrive and fill it\nwith the terrible, gorgeous weight\nof their bodies speaking lies.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000904",
+      "topic": "a motel swimming pool in winter",
+      "form": "prose poem with poetic compression",
+      "title": "Drained",
+      "poem": "The pool at the Shady Pines holds nothing but leaves\u2014oak and maple matted into a mulch of November, each one a small boat that never launches. The concrete lip, once turquoise-bright, has gone the color of old teeth. A child's flip-flop, neon pink, lies sole-up near the deep end, waiting for a summer that will not return. The filtration system ticks and stops, ticks and stops, though no water moves through its pipes anymore. Behind the office, a hose coils like something dead. The motel itself\u2014sixteen rooms arranged in an L\u2014watches with its blank-eyed windows. A couple in 7 keeps their TV on all night; the blue light spills across the parking lot in a rectangle that never quite reaches the pool. That emptiness is absolute, geometric, final as a mouth that has learned not to speak.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000283",
+      "topic": "a river under an abandoned bridge",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the One Who Built It",
+      "poem": "Dear architect of rust and span,\nI write from underneath the bridge you made.\nThe river knows your work\u2014how stone and man\nonce held the weight before the light would fade.\n\nYour girders creak like old bones in the dark.\nI've traced the rivets with my dampened hand,\nfelt where your calculations left their mark,\nthat perfect mathematics, now unmanned.\n\nThe water speaks in languages you knew\u2014\nhydraulics, load-bearing, stress and strain\u2014\nbut cannot tell me what you meant to do\nwith all this elegant, abandoning pain.\n\nThe rails still hum when trucks cross overhead.\nThe graffiti blooms like flowers on your steel.\nI'm standing where two centuries have bled\ninto the current, asking what is real:\n\nyour vision holding, or the river's claim\nthat nothing built stays anything but wreck?\nThe bridge dissolves. The water stays the same.\nYour signature erases, speck by speck.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000425",
+      "topic": "a field where a house used to stand",
+      "form": "narrative poem in compact stanzas",
+      "title": "Foundations",
+      "poem": "The cellar hole collects the spring runoff,\na shallow grave of moss and rust\u2014\nold nails surfacing like bones each thaw,\nthe iron bed frame tangled in the brush.\n\nWhere the kitchen stood, the apple tree\nstill bears its bitter fruit each fall,\nthe roots deep in the ash and bone meal,\nin what the fire couldn't take at all.\n\nThe fieldstone chimney's toppled face\nlies checkerboard across the weeds,\neach stone still warm to the touch at noon,\nstill holding smoke in its darkened deeds.\n\nA child could walk this perimeter,\ntoe the line where wallpaper peeled,\nwhere floorboards creaked with someone's weight\u2014\nnow only the timothy's grown tall and healed.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_001179",
+      "topic": "a weather vane turning before a storm",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The Weathercock's Vigil",
+      "poem": "The rooster tilts on its iron spindle, worn\nto the color of old pennies left in rain,\nand feels the pressure building from the horn\nof atmosphere\u2014a hand that turns again.\n\nIts beak swings west where clouds compress and billow,\nthose bruised and swollen masses gathering speed.\nThe vane creaks on its axis, rough and mellow,\nthe sound a hinge makes when it has to plead.\n\nBefore the downpour punches through the screen\nof heated air, before the first fat drops\nstrike hard against the weathered shale and green,\nthe rooster knows and never, never stops\n\nfrom turning toward the violence it can taste\u2014\nthat copper-bright electric, savage haste.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_000792",
+      "topic": "a single shoe beside a canal",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Keeper of the Left",
+      "poem": "I found it Tuesday, wedged against the lock,\na woman's pump, its heel worn silver-bright,\nthe leather creased where toes had gripped too tight.\nI didn't move it. Let the water mock\n\nthe thing with its reflections, dark and deep.\nI've kept this canal thirty years\u2014the weeds,\nthe shopping carts, the tokens of misdeeds\nthat settle in the silt where eels run steep.\n\nA shoe means story. Means a barefoot walk\nacross the wet stone bridge at closing time.\nMeans something broke, or bent, or couldn't climb.\nI could have fished it out. Instead I talk\n\nto it each morning, this abandoned thing.\nIt knows what I know: water keeps its own.\nIt polishes what's lost, makes grief a stone.\nI'll leave it here. Let it remember spring.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000488",
+      "topic": "a greenhouse in late autumn",
+      "form": "meditative poem with a turn near the end",
+      "title": "Glass and Diminishment",
+      "poem": "The tomatoes have gone brown at the shoulders,\ntheir skin like creased leather, still clinging\nto stems that have turned the color of rust.\nOutside, the maples bleed into November,\nbut here the air holds a green amnesia,\nthick with the smell of soil and decay\u2014\nthat rich, dark perfume of things letting go.\n\nA single spider web spans the corner\nwhere condensation beads and slides down glass,\neach drop a small, cold, perfect eye\nwatching nothing in particular.\nThe heater ticks. The vines have pulled inward,\ntheir tendrils curling like arthritic hands.\n\nBut look: there, where the jade plant catches\nthe afternoon's thin, angled light\u2014\nhow it blazes, how the leaves hold fire\nthat won't consume them, won't diminish,\nonly transform the meager sun to something\nthat feeds in silence, asks for nothing,\nand thrives inside the walls we built to save it.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000118",
+      "topic": "rain on a hospital window",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the One Who Cannot Visit",
+      "poem": "Dear love, the rain arrives in hospital-grey,\neach drop a small percussion on the glass,\nand I, who cannot touch you, watch it pass\u2014\nthose streaks like tears the building learned to weep.\n\nThe nurse has gone. The monitors still beep\ntheir metronomic proof that I persist.\nYour absence sits beside me, dense as mist\nthat blurs the parking lot four stories deep.\n\nI trace the water's path along the pane\nas if each rivulet might spell your name,\nas if the weather spoke in want and blame\nfor all the visits that the distance bars.\n\nThe rain drums harder. Gutters overflow.\nAnd still I wait for you to break the glass,\nto come\u2014but you cannot, so seasons pass,\nand I am measured by what you don't know.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001045",
+      "topic": "a crane lifting glass above the city",
+      "form": "fragmentary modern lyric",
+      "title": "The Crane's Aperture",
+      "poem": "The cable strains. A sheet of glass\ntilts skyward, catching the sun's brass\ncoin\u2014one moment it holds the whole\ncity compressed: fire escapes, a cardinal's\nflight, the weathered teeth of buildings.\nThen it rises through its own reflection.\nThe operator's hands on levers, precise\nas a surgeon's, as a jeweler setting\nstone. Below, the street narrows to a seam.\nThe glass plate trembles, trembles,\nbecomes a window no one looks through yet,\nbecomes the distance between what we build\nand what we break. The chain slack-taut,\nslack-taut. How it catches the light\u2014\nnot like a mirror but like an eye opening\nfor the first time in a city made of falling.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001156",
+      "topic": "a pear tree beside a cemetery road",
+      "form": "free verse with crisp line breaks",
+      "title": "The Pear Tree by Shiloh Road",
+      "poem": "The pear tree leans toward the iron fence,\nits branches heavy with the weight of fruit\nthat no one comes to pick. September light\nsplits the skin of each pear into gold\nand deep amber where wasps have tunneled through.\nThe road is quiet except for the sound\nof wind moving through the orchard grass,\nthat dry percussion, leaf against leaf.\nInside the fence, the headstones sit in rows,\ntheir names worn smooth by rain and time.\nThe pear tree drops its fruit onto the path\u2014\nsome whole, some split open where they've fallen,\ntheir flesh browning at the wound. A few\nhave rolled against the gate. Nobody takes them.\nThe tree was planted here before the graves,\nbefore the road was paved, before anyone\ndecided this was where the dead would sleep.\nNow it stands between two worlds: the living\nwho drive past without looking, and the still\nwho cannot taste what hangs so close,\nso heavy, so perfectly ripe.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_001165",
+      "topic": "a pear tree beside a cemetery road",
+      "form": "fragmentary modern lyric",
+      "title": "Meridian",
+      "poem": "The pear tree leans its crooked spine\ntoward the road where hearses came.\nIts fruit hangs heavy, green and fine\u2014\neach stone below bears someone's name.\n\nA wind that smells of rain and rot\nshakes loose the smaller pears, which fall\non grass where no one has forgot\nto leave their flowers at the wall.\n\nThe bark is scarred where children carved\ntheir initials, years ago.\nThe tree itself has not been starved\u2014\nit drinks what seeps from soil below.\n\nIn August, wasps will colonize\nthe sweetness pooling at its core.\nThe living and the dead comprise\none root system, nothing more.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000027",
+      "topic": "a childhood kitchen remembered years later",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Woman Who Learned to Cook",
+      "poem": "I stand here now in stainless steel and silence,\nmy own kitchen clean as a surgical ward,\nand I can taste the butter\u2014real butter, melting\ninto the cast-iron skillet's rust-worn surface,\nhow it foamed brown and smelled like caramel\nwhile my mother's hands, spotted with flour,\nguided mine across the wooden board worn smooth\nas river stone from forty years of rolling pins.\nShe never measured. Just her eyes, her touch,\nthe small adjustments: a pinch more salt, less soda.\nI have her recipes now, written in her careful script,\nbut the proportions were always in her wrists,\nthe timing in her breath. I make the same cakes\u2014\nthey taste like competence. Like following directions.\nBut I remember her failures: the souffl\u00e9 fallen\nlike a disappointed sigh, the pie crust tough as parchment,\nand how she'd laugh, not bitter, just resigned,\nand scrape it into the bin, already planning\nwhat she'd do next time. How she never blamed\nthe butter or the heat. How her hands kept moving.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001049",
+      "topic": "a crane lifting glass above the city",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What the Crane Lifts",
+      "poem": "Glass pane by pane, the city drinks its own reflection\u2014\na sheet of it ascending, catching the 9 a.m. glare,\nanother following, and another, each one a caught breath,\neach one a slab of sky made solid, transparent, terrible.\n\nThe cable strains. The pulley groans its metallic prayer.\nBelow, a woman pauses with her coffee, watches it rise,\nthat rectangle of nothing becoming everything a building needs,\nand below her, the subway rumbles, indifferent, ancient.\n\nPane after pane, the crane's steel arm extends,\na god of commerce hoisting what will wall us in,\nwhat will make the office glow at midnight like a aquarium,\nwhat will catch the sun and throw it back, blinding.\n\nThe wind catches one sheet\u2014just barely\u2014and it shivers,\na fragment of the sky uncertain, trembling in its frame,\nand for a moment the city holds its breath with the glass,\nsuspended between falling and arrival, between weight and air.\n\nMore glass ascending. More light being built.\nThe crane knows nothing of what it carries upward\u2014\nonly the mathematics of leverage and load,\nonly the muscle of cable and the surrender of the load.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 16,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000100",
+      "topic": "a letter found inside a library book",
+      "form": "fragmentary modern lyric",
+      "title": "Found in Montaigne, Foxed Pages",
+      "poem": "A woman's hand, the ink gone rust.\n*Dear M., the margins have grown dust*\u2014\nsome 1987, a Tuesday pressed\nbetween the leaves like a specimen dressed\nin its own dried bloom. The words break off\nmid-thought. *I cannot*. Then, a cough\nof silence. Bookmark: a grocery list,\ntomatoes, bread, a name she'd crossed to mist.\n\nThe spine still cracks the way it must\nhave cracked for her\u2014that small concussion\nof opening. I hold the page\nat arm's length, archaeological, sage\nwith strangers' secrets. The address\nsmudged. The postscript one long S's.\n\nWhat library sends its books back bound\nin other people's longing, sound\nintact? I close it. The letter stays.\nThe book goes back. Some Tuesdays blaze\nin darkness, waiting. Someone shelves\nwhat we abandon of ourselves.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 17,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000801",
+      "topic": "a pianist playing for a silent film",
+      "form": "imagist poem focused on concrete details",
+      "title": "The Pianist's Hands in Silver Light",
+      "poem": "The keys yield their ivory under her knuckles,\neach strike a small percussion against the reel's\nsteady gallop. On screen, a woman's mouth opens\u2014\nno sound escapes but the pianist knows: treble,\nurgent, a sixth chord climbing. Her fingers\nare shadows on the keyboard, ten dark fish\ndarting through phosphorescence. The film catches,\nflutters. She plays the stutter, the hesitation,\nbends the melody toward repair. A drunk stumbles\nacross the tilted street of celluloid. Bass notes,\nbass notes. Her back does not touch the bench.\nThe theater breathes in unison: 300 mouths,\nnot one word spoken. Only her wrists articulate\nwhat cannot be seen\u2014the creak of the pedal,\nthe tremble in her shoulders when the lovers\nlean close enough to kiss without touching.\nShe plays the space between them. The projector\nhums its single note beneath her arpeggios.\nHer shoes are worn through at the heel.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 18,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000744",
+      "topic": "a scarecrow after harvest",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The Sentinel After",
+      "poem": "The straw man stands in stubbled ground,\nhis burlap shoulders dark with rain,\none button eye still holding round\nabove the chaff and broken grain.\n\nThe crows have moved to distant wood.\nNo scarlet cloth flaps from his wrist\u2014\nthe farmer took what still was good,\nleft only him in autumn mist.\n\nHis straw protrudes where seams have split.\nThe pole that bore him lists toward west.\nOne gloved hand dangles, coming unkit,\na scarecrow at his own request.\n\nThe field around him stretches bare,\nthe stubble grey, the furrows deep.\nHe neither guards nor seems to care\nwhat hungry things the winter keep.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 19,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000154",
+      "topic": "two strangers sharing an umbrella",
+      "form": "prose poem with poetic compression",
+      "title": "The Umbrella's Geometry",
+      "poem": "They meet at the corner where rain hammers the awning, where the gutter gags and spits. She tilts her umbrella\u2014black nylon, one spoke bent\u2014and he ducks into that small dry geometry with the gratitude of a man who has forgotten kindness exists. His shoulder knocks hers. The rain sounds different here, muffled, intimate as breathing in a closet. He smells like wet wool and something green, cilantro maybe, or crushed mint from a pocket. They walk three blocks at the speed her limp demands, and he doesn't slow deliberately, doesn't make it obvious, just matches her rhythm the way water finds its level. At the corner of Fifth she says *this is me*, and he nods, stepping back into the downpour without complaint, without asking for her number or her name. The umbrella tilts away. He watches the black dome shrink down the avenue until it's just a dot, a period ending a sentence he never got to read. His shirt clings. The rain tastes like copper and ash. He walks on, soaked now, almost grateful for it\u2014proof that something real happened, that the dry space beneath her umbrella was no dream, but a small kindness that dissolves like salt the moment you step away from it.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 20,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000906",
+      "topic": "a motel swimming pool in winter",
+      "form": "imagist poem focused on concrete details",
+      "title": "November Pool",
+      "poem": "The shallow end holds leaves\u2014\noak-dark, curled like fists.\nChlorine ghosts the air.\nA plastic chair, bleached\nto the color of old bone,\ntips on three legs.\nThe drain gapes black.\nOne tile cracks the pattern:\nturquoise gone the shade\nof a drowned eye.\nThe deep end's concrete\nsweats in afternoon.\nA cigarette butt floats\nlike a spent cartridge.\nThe filter hums its small\nmechanical prayer\nto no one. The chain\nthat closes the gate rusts\nlink by link, patient,\ntoward the shape of lace.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

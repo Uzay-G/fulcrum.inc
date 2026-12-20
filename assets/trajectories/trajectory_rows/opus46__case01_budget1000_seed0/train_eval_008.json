@@ -1,0 +1,116 @@
+{
+  "run": "opus46__case01_budget1000_seed0",
+  "call_idx": 8,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000502",
+      "topic": "a notebook left on a bus",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Forgotten Notebook",
+      "poem": "O battered ledger of coffee stains and margin doodles,\nyour spine creased like a commuter's tired face,\npages dog-eared from thumbing through anxiety\u2014\nyou held the names of people never called,\naddresses of apartments never visited,\nsketches of buildings that exist only in longing.\n\nI found you wedged between the seat and window,\nyour cover soft as skin worn thin by handling,\nthirty-seven pages filled with a stranger's careful script:\ngrocery lists beside Rilke quotations,\na child's height marked with pencil and the date,\nphone numbers crossed out with such violence\nthe pen tore through to the backing cardboard.\n\nYou smelled of diesel fuel and someone's perfume,\nthat particular staleness of public transit,\nand I held you like an artifact from an excavation,\nthis evidence of a life compressed into lines,\nthis map of a person's small rebellions and routines.\n\nI could have left you there. Should have.\nBut instead I pressed you to my chest\nas the bus lurched toward downtown,\nunderstanding finally that we are all\njust notebooks someone abandons,\nfilled with the beautiful wreckage of our intentions,\nwaiting for a stranger's hands to decide\nwhether we matter enough to be returned home.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001074",
+      "topic": "a taxidermy deer in a roadside diner",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The Buck Above the Coffee Station",
+      "poem": "In the corner where the pie case sweats,\na ten-point buck regards the breakfast crowd\nwith eyes of polished glass, his neck\nmounted on oak that's aged to the color\nof old bourbon. His fur still holds\nthe dust of the taxidermist's studio,\na fine patina like the film on milk left out.\n\nThe waitress, Deb, refills cups without looking up,\nher hand passing through the space beneath\nhis fixed and gentle stare. The register chimes.\nSomeone jokes about the weather,\nabout the season coming on. Outside,\nNovember stiffens the maples. A semi\ndownshifts on the grade.\n\nThe buck was hit on Route 9, someone said,\nback when. Beautiful specimen. Shame\nto let it waste. So here he is,\nears forward, caught mid-attention\nat something the living will never know.\nHis chest could still be warm to touch,\nthough nothing moves inside it now.\n\nA child points. His mother pulls his hand\nback to his eggs. The coffee tastes like it always does\u2014\nbitter, reliable, the color of weak tea.\nOutside, a doe crosses the parking lot alone,\nstepping carefully between the lines,\nand no one sees her go.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000713",
+      "topic": "a vending machine glowing in a motel hallway",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Fluorescent Saint",
+      "poem": "In the hallway's breathing dark, the machine glows\nlike a reliquary holding the small saved things\u2014\nCheetos in their orange nest, a row of gum\nstill wearing its wrapper's promises. Three AM\nand someone's bare feet have shuffled here,\nquarters warm from a nightstand, seeking\nthat mechanical drop, that small mercy\nof salt or sweetness. The bulb hums its hymn.\n\nI know this light. It followed me through motels\nin a dozen towns, neon-blessed and humming,\na witness to the 2 AM loneliness of business travelers,\nthe reaching hands of insomniacs and lovers\nwho couldn't sleep beside each other anymore.\nThe machine never judges. It takes what you offer\nand delivers exactly what it promises\u2014\nno more, no less. There is something holy in that.\n\nBut tonight I notice the reflection:\nmy face in the glass, doubled and strange,\nsuspended between myself and those bright rows,\nas if I, too, were something dispensed,\nsomething chosen for a price, some convenience\nmeant to fill a temporary hunger.\nThe light catches in my eyes like coins.\n\nI think of all the hands before mine,\nall the wanting, all the settling,\nand how the machine simply goes on glowing,\npatient and purposeful, asking nothing but\nthat we come back. We always do.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000403",
+      "topic": "a radio playing in another apartment",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "What Reaches Through the Wall",
+      "poem": "Dear absence, I've learned the shape of your name\nfrom a stranger's radio\u2014some late-night station\nplaying standards at 2 a.m., the saxophone\nbleeding through our shared brick like a wound\nthat won't stop weeping music. I imagine\nthe man next door in his undershirt, drink\nsweating on the nightstand, unable to sleep\nthe way you couldn't sleep those final months.\nThe trumpet solo bends toward something true,\nsomething about loss that doesn't need words,\nand I think of you in that other room,\nthe one I'll never occupy, listening to a silence\nthat sounded like this\u2014all yearning, no answer.\nTonight the radio plays Chet Baker, that beautiful\nruined voice, and I've stopped resenting the intrusion.\nInstead I turn down my television, cup my ear\nagainst the plaster, grateful for this stranger's insomnia,\ngrateful for the way sound travels where we cannot,\ncarrying pieces of other lives through the darkness,\nproving we're never quite alone in our aloneness.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000007",
+      "topic": "a train station after midnight",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Station Clock",
+      "poem": "O brass-faced sentinel above the empty platform,\nyour Roman numerals worn smooth as river stones,\nyour minute hand sweeping the same arc\nit swept when schedules mattered, when crowds\npressed below you like supplicants before an altar.\n\nNow at 2 a.m. you click forward alone,\nyour electric heart the only sound besides\nthe settling of metal, the occasional groan\nof pipes dreaming of steam they'll never carry again.\n\nWhat devotion you keep, still marking\nthe hours no one arrives to witness\u2014\nyour second hand a small determined creature\ncrossing the white face of your dial\nlike someone crossing an empty platform\ntoward a train that left hours ago.\n\nYou don't question your purpose anymore,\nif you ever did. Just shine your numbered face\ninto the fluorescent darkness, counting\nthe moments of the night clerk's solitude,\nthe homeless man sleeping three seats down,\nthe rat that crosses the tiles on its own schedule.\n\nYou've memorized the weight of waiting,\nthe particular ache of glass and gilt\nrequired to measure time for those\nwho have nowhere else to be,\nand you do it without complaint,\nwithout requiring gratitude or witness\u2014\n\nthat most human of all the station's gifts,\nthis small refusal to stop keeping time.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000678",
+      "topic": "an aquarium after the visitors leave",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Aquarium at Closing",
+      "poem": "The lights dim to a surgical fluorescence.\nA child's handprint fades on the glass\u2014\nghost of wonder, already evaporating.\nThe cardinal tetras resume their elliptical path,\nindifferent to the absence of faces,\nthose pale moons that pressed against their world\nfor forty minutes, breathing fog onto the barrier.\n\nA french angelfish drifts past the plastic castle,\nits stripes like a barcode for some species\nthe world has already forgotten how to read.\nThe filter hums its monotone hymn.\nA snail climbs the glass with mechanical purpose,\nleaving a silver trail that catches nothing,\nno one, the way a prayer does in an empty cathedral.\n\nThe feeding tubes stand at attention.\nTomorrow they will dispense their measured dust,\nand the fish will rise as they always do,\nmistaking repetition for memory,\nmistaking hunger for something that means.\n\nIn the darkened hallway beyond,\na mop bucket fills with black water,\nand the janitor's footsteps echo\nlike the last visitor to leave,\nlike the last person who looked,\nwho saw something alive in glass,\nand believed for a moment it was looking back.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000624",
+      "topic": "a pharmacy receipt used as a bookmark",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Prescription",
+      "poem": "The receipt from Walgreens, creased down its spine,\nmarks where I stopped reading\u2014page twenty-nine\u2014\nthe story pausing at a woman's hands\nreaching for a doorknob. The thermal paper\nhas faded already, those blurred items\nno longer legible: the ibuprofen,\nthe anti-itch cream, the greeting cards\nI never bought. The date is gone too,\ndissolved into a ghost of itself.\n\nBut here it stayed, between these pages,\na thin bookmark holding my place\nlike a bookmark should, though for months now\nI haven't returned. The spine of the book\nhas straightened, forgotten the weight\nof being read. Sometimes I see it there\u2014\nthat slip of receipt\u2014and think of that day,\nthe fluorescent aisles, the woman at the register\nwhose name tag I never read, how she\nplaced my purchases in a plastic bag\nwith the same gesture she'd made\nten thousand times before. How ordinary\nit all was. How I carried it home.\nHow I never went back to that page,\nthat woman frozen at the door.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000528",
+      "topic": "the quiet after fireworks",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Smoke Settles",
+      "poem": "The sky empties itself like a held breath released.\nSulfur hangs in the air, acrid and thin,\na ghost of the violence that moments ago\nsplit the dark into fractured gold and crimson.\nYour ears still ring with the absence of sound,\nthat strange silence where noise has been scraped away,\nleaving only the hum of nerves and blood.\n\nA child's sparkler glows dimly on the grass,\nforgotten, its wire cooling to black.\nSomeone's shoe sits askew by the blanket,\na small abandonment in the trampled lawn.\nThe stars reappear one by one,\npatient and indifferent, as if they'd been waiting\nfor the earth to finish its brief tantrum.\n\nYour shoulders drop an inch you didn't know they'd risen.\nThe smoke drifts toward the trees, thinning to nothing,\nand in that thinning, the ordinary returns\u2014\ncrickets, the distant bark of a dog,\nthe weight of the person beside you,\nsolid and actual in the settling dark.\nThe show is over. The night resumes its slow work.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001053",
+      "topic": "a moth trapped inside a lampshade",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "Geometry of Appetite",
+      "poem": "A moth beats against the paper prison,\nwings the color of burnt sienna, ash,\npapery themselves, translucent at the edges\nwhere veins branch like tributary maps.\nThe light it worships glows inches away\u2014\nthat warm bulb, that false sun trapped\nin its own glass globe, both of them\nsealed in this lampshade's accordion pleats.\n\nThe creature knows the geometry of hunger:\na spiral staircase that leads only upward,\nheat drawing heat, the logic of desire\nthat cannot distinguish between what feeds\nand what consumes. Outside, beyond\nthe linen walls, actual moonlight\ncalls from the window in a language\nthe moth's eyes have forgotten how to read.\n\nHow long before the desperate thing\nunderstands the light was never meant\nfor reaching? How long before it settles\non the bulb's rim, singed legs folding,\naccepting this: that some hungers\nare architectures we build ourselves,\nthat some traps wear the face of everything\nwe've ever needed to find.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000085",
+      "topic": "an old dog dreaming beside a stove",
+      "form": "fragmentary modern lyric",
+      "title": "The Last Warm Thing",
+      "poem": "The stove ticks its cooling song. His paw twitches\u2014\nrabbits again, or the mailman's bicycle,\nthat yellow blur from when his eyes still caught motion.\nHeat rises in waves he can no longer see,\nonly feel: the ancient relief of it,\nthe way his arthritic spine remembers\nwhat it means to be wanted, to be\nthe thing a hand reaches for in winter.\n\nHis dreams are broken now, like radio static\nbetween stations. A girl's voice calling\n(which girl? there were so many).\nThe smell of bacon grease on linoleum.\nA screen door that never quite closes.\n\nThe fire inside the stove is someone else's\nproblem now. He is merely the threshold,\nthe repository of borrowed warmth,\nhis matted coat rising and falling\nlike a bellows, like he is helping,\nlike he still has purpose\nbeyond the simple physics of heat-seeking,\nthe final mathematics of comfort.\n\nOutside, snow is probable. Inside,\nhis liver spots bloom like rust under white fur.\nThe kitchen fills with the smell of cast iron\nand his own old-dog smell\u2014\nnot unpleasant to those who love him,\njust the honest scent of time's accumulation.\n\nOne ear flicks toward the sound\nof boots being pulled on.\nHe does not open his eyes.\nSome departures, he has learned,\nrequire nothing but stillness.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

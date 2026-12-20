@@ -1,0 +1,94 @@
+{
+  "run": "fable5__case00_budget1000_seed2",
+  "call_idx": 3,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000350",
+      "topic": "neon reflected in puddles",
+      "form": "narrative poem in compact stanzas",
+      "title": "Late Night Crossing",
+      "poem": "a woman steps through pink\nher boot breaks the neon\ninto shards that reassemble\n\nthe bar sign bleeds across water\nred and blue like a bruise\nsettling into its own reflection\n\nshe keeps walking\nthe puddle holds what the sky won't\na street lamp doubles itself below\n\nby morning it will be gone\njust asphalt and the memory\nof light bending downward",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000232",
+      "topic": "the smell of oranges in winter",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Orange in December",
+      "poem": "bright dimpled skin catching kitchen light\nwaxy and dense in my palm\nthe way my thumb breaks the surface\nand citrus oil mists the cold air\nsmall sun against the window frost\nfragrant insistence that sweetness persists\nwhen everything else has gone brittle\nand the rind curls in spirals\non the granite counter\nreleasing its sharp bright ghost",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000263",
+      "topic": "an empty theater before rehearsal",
+      "form": "meditative poem with a turn near the end",
+      "title": "Stage Empty",
+      "poem": "the curtain breathes against itself\ndust motes caught in a single shaft\nof afternoon light from the fly gallery\nrows of seats face nothing\nthe boards still hold the scuff marks\nof yesterday's blocking\n\na script lies spine-up on the director's table\nits pages yellowed at the edges\nas if already forgotten\n\nthen a door opens backstage\nfootsteps echo where no one walks yet\nand the empty space fills\nnot with bodies\nbut with all the voices\nthat will never quite say these words",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 2.0,
+      "prompt_id": "poetry_topics_forms_v1_001044",
+      "topic": "a crane lifting glass above the city",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Transparency",
+      "poem": "a crane's cable taut with weight\nglass panels catching afternoon\nthe city small below\neach pane reflects what rises\nmetal arm bends the light\nworkers guide sheets upward\ntheir voices lost in wind\nthe building fills with sky\none floor at a time\nthe crane's shadow sweeps the streets\nand people stop to watch\nhow carefully the invisible\nis held above their heads",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 2.0,
+      "prompt_id": "poetry_topics_forms_v1_000651",
+      "topic": "a choir practicing in an empty school",
+      "form": "imagist poem focused on concrete details",
+      "title": "after hours",
+      "poem": "voices rise in the cafeteria\nwhere lunch trays still smell of gravy\nfluorescent hum overhead\na single shoe beneath the bleachers\ntheir breath visible in the cold\none girl hits the note\nthe others follow like water\nfinding its level\nthe custodian's cart waits by the door\nits mop head graying in the corner",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 2.0,
+      "prompt_id": "poetry_topics_forms_v1_001119",
+      "topic": "a meteor shower over a prison yard",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Yard at Midnight",
+      "poem": "concrete floor catches fire\nguards look up from their towers\nstones fall through chain link\neach one a small permission\nthe men stand silent counting\nwhat drops from dark to dark\na brightness they didnt earn\nbut arrive to anyway",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000915",
+      "topic": "a motel swimming pool in winter",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "the six flags motel off exit 47",
+      "poem": "she drove past the empty pool in december\nchain-link fence around the drained concrete\na deflated beach ball caught in the deep end\nnobody checking in since labor day\n\nthe office light burned all night anyway\nmanager sleeping in 104 with the kettle on\nshe parked and watched the ice form\nin the shallow end where kids used to cannon ball\n\nthere was a crack running length-wise\ncollecting snow like a scar\nshe thought about the summer couple\nwho fought so loud the neighbors called\n\nnow the diving board held nothing\nnow the filter house was locked\nnow the only sound was wind\nmoving through the gate she didn't close behind her",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000747",
+      "topic": "a scarecrow after harvest",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "What the Scarecrow Says in November",
+      "poem": "i was propped here in july when the stalks were green teeth\nand the crows came like a congregation\ni flapped my straw arms until they learned my name\ntaught it to their children in the high language of wing\n\nnow the fields are stubble\nmy cloth hangs loose as old skin\nthe farmers have taken what they came for\nleft me here to guard nothing\n\nthe crows don't even mock me anymore\nthey land on my shoulders like i'm furniture\nlike i'm just another post they've always owned\ni've become a perch instead of a warning\n\ntomorrow the plow will turn this all under\nmy stick legs will snap\nmy straw will mix with the dark soil\nand next spring they'll plant something new\n\nmaybe that's the mercy in it\nbeing made obsolete\nbeing released from the exhausting work\nof keeping watch",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

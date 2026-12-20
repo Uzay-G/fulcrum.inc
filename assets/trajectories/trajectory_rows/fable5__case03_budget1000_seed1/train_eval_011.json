@@ -1,0 +1,116 @@
+{
+  "run": "fable5__case03_budget1000_seed1",
+  "call_idx": 11,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000342",
+      "topic": "a grandmother's sewing drawer",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "Inventory",
+      "poem": "The needles rust at different rates\u2014\nsilver faster than bone.\nI keep them anyway, sorted by size,\nthe way she did, though I've never sewn\na seam that held. The thread's gone brittle,\ncolors separated into chambers like a spice rack:\nmustard, slate, that particular green\nshe matched to nothing I ever wore.\nThere's a thimble dented from her thumb,\nstill smells like metal and the inside of her purse.\nThe scissors won't close all the way.\nI tried to sharpen them once.\nUnder the notions\u2014the cards of buttons\nstill sewn to their cardboard backing,\nthe hooks and eyes tangled in a film canister\u2014\nI find a square of fabric, navy with small white checks,\nfolded small enough to palm.\nNo pattern pinned to it. No note.\nJust the fold marks showing\nwhere it's been held, reopened,\nheld again. I don't know what she meant\nto make from it. I close the drawer\nand leave it where it is,\none dark thing among the others,\nwaiting for hands it won't get.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000002",
+      "topic": "a train station after midnight",
+      "form": "short lyric poem",
+      "title": "Last Platform",
+      "poem": "The ticket booth's fluorescent hum\ncuts the waiting room in half\u2014\none side lit, one shadow.\nA woman in a wool coat\nreads the same page twice.\nThe departure board clicks:\nletters flip like cards nobody wanted.\nOutside, rails silver under sodium light,\neach tie a measured distance\nto somewhere that won't wait.\nHer coffee steams against the window.\nA man sleeps across three plastic seats,\nhis messenger bag hugged to his chest\nlike it might leave him here.\nThe 2:47 arrives without drama\u2014\njust the pressure change,\nthe hiss of brakes,\ndoors opening to an empty car.\nShe gathers her coat.\nLeaves the coffee half-full,\nstill hot enough to drink.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000186",
+      "topic": "a phone booth in a desert town",
+      "form": "imagist poem focused on concrete details",
+      "title": "Desert Exchange",
+      "poem": "The booth's aluminum frame oxidizes pink.\nA woman's number, scratched below the dial\u2014\nthe digits already fading where sun hits.\nInside, the smell: cigarette ash, spilled Coke,\nsomeone's cologne from 1987.\nThe handset greasy. Receiver cord kinked\nwhere a child wound it tight.\nThrough the glass, the street empties.\nA dog crosses. A pickup idles.\nThe phone rings\u2014no one answers\u2014\nrings again, the sound reaching\ninto the diner two blocks over,\ninto the motel office where the clerk\ndoesn't look up from her magazine.\nThe ringing stops.\nA tumble weed catches the booth's corner,\nhangs there, waiting for wind.\nThe slot still takes dimes.\nNobody uses dimes anymore.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000170",
+      "topic": "a garden after everyone has moved away",
+      "form": "narrative poem in compact stanzas",
+      "title": "Vacant Lot",
+      "poem": "The tomato stakes still stand,\ntheir twine long gone to grey.\nA single fruit hangs wrinkled\non a branch that's half-alive.\n\nThe fence where someone trained\nthe climbing beans has split.\nBoards curl back like skin.\nWeeds have claimed the rows\u2014\nnot the romantic kind you see\nin magazines, but thick-stalked,\nbindweed choking what was planted.\n\nThe garden hose lies coiled\nwhere it was dropped last August.\nAnts have nested in the nozzle.\n\nOne tomato cage rusts copper.\nThe others have collapsed.\nWhere the herb bed was,\nonly mint survives\u2014\nimpossible, unstoppable mint\u2014\nspreading through the cracked earth\nwith the same indifference\nas the dandelions,\nthe plantain,\nthe volunteer tomatoes\ngrowing sideways from the compost heap.\n\nThe soil they amended\nthree seasons running\nhas turned hard and dark.\nSomething's feeding on it now.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001062",
+      "topic": "a moth trapped inside a lampshade",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Bulb's Testimony",
+      "poem": "I've mapped this cylinder a thousand times\u2014\nthe pleated cloth, the seam where heat pools worst.\nMy wings stick to themselves. I spiral, spiral,\nand the light doesn't move. It only burns.\n\nThere was a window once. A real one.\nNow I can't remember the difference between\nthe glow inside this shade and stars.\nMy dust came off in streaks three hours ago.\n\nThe human who made this prison\ndoesn't know I'm here. Below,\nhis book stays open to the same page.\nHe reads the same sentence twice.\n\nI could throw myself at the bulb\u2014\nit's the logical choice, the final one.\nBut I keep testing the cloth instead,\nfinding nothing. There's a mathematics to despair:\neach attempt slightly weaker than the last.\n\nThe room beyond the pleats goes dark.\nHe doesn't turn me off.\nI'm still burning against myself,\nsmaller now, so much smaller.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000337",
+      "topic": "a grandmother's sewing drawer",
+      "form": "ode to an ordinary object",
+      "title": "Thimble",
+      "poem": "Brass worn thin at the crown,\ndents from forty years of needle-pushing,\nsits among the spools like a miniature bell\nno one rings. The thread colors have separated\u2014\nreds gone dusty, whites yellowed to cream\u2014\nwound on wooden spools with no labels,\njust the ghost of adhesive where names lived.\nA seam ripper, its tiny fork still sharp.\nNeedles threaded and abandoned,\nthe cotton hardened to filament.\nThe drawer smells of must and metal,\nsomething like the inside of her purse\nbefore she stopped leaving the house.\nOne button\u2014mother-of-pearl,\nprobably from a coat\u2014loose in a corner.\nThe pincushion, overstuffed, its fabric faded,\nholding pins at angles like a small accident\nthat never got cleaned up,\nnever needed to be.\nYou close it quietly.\nThe wood swells shut.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000354",
+      "topic": "neon reflected in puddles",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "After Hours",
+      "poem": "The pink sign flickers\u2014*open late*\u2014\nits neon bones bent into promises\nreflected in the parking lot's dark mirror.\nA car pulls in. Headlights kill the glow.\nThe puddle goes black, then blooms again\nas the sign cycles through its electric breath:\nmagenta, then mauve, then back to pink.\nA woman steps over it, her boot\nsplitting the reflection down the middle.\nInside, someone's ordering coffee at 2 a.m.\nThe neon traces her jaw\nas she lifts the cup. Outside,\nthe puddle trembles with each flicker\u2014\nthat pink insistence, that small refusal\nto let the dark stay dark.\nThe sign hums. The water holds it.\nNeither one asks why anyone's watching.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000485",
+      "topic": "a greenhouse in late autumn",
+      "form": "narrative poem in compact stanzas",
+      "title": "November Glass",
+      "poem": "The tomato vines have gone slack,\ntheir fruit still hard and green.\nShe cuts them down in sections,\nthe stems snapping like wishbones.\n\nOutside, the maples drop their last\nagainst the glass\u2014brief percussion.\nInside, the air sits thick,\nwet soil and something rotting\nin the corner she hasn't reached.\n\nA spider's web catches\nthe low sun's angle: perfect geometry\nspanning two dead bean poles.\nShe doesn't sweep it clear.\n\nThe heater clicks on.\nShe props open the far door\nso it doesn't run all night,\nlets the cold in by degrees.\nSome things need both.\n\nBy December the glass will frost opaque.\nFor now she walks the narrow path\nbetween the beds, checking valves,\nchecking nothing, really\u2014\njust the habit of tending\nwhat's already leaving.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000344",
+      "topic": "a grandmother's sewing drawer",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "The Drawer",
+      "poem": "Thimbles dented from her thumb.\nNeedles threaded forty years ago, still waiting.\nA button from my father's coat, brown horn, chipped.\nZippers stuck mid-slide.\nHer glasses, bent arm, lens scratched to frosting.\nThe measuring tape wound so tight it won't unspool.\nBobbins of thread the color of things that don't exist anymore\u2014\navocado, harvest gold, a particular shade of hospital green.\nA pattern envelope, date illegible, the dress inside it never cut.\nSafety pins rusted to the paper beneath.\nHer sewing machine key, brass, what it opens no longer here.\nSeam ripper with its tiny fork, its small violence.\nNeedlepoint canvas half-finished, the needle still through it,\nher hand's shape preserved in the tension.\nThe drawer smells like her cedar chest.\nIt smells like time that had a job.\nA spool of black thread, nearly full, nearly nothing.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000745",
+      "topic": "a scarecrow after harvest",
+      "form": "fragmentary modern lyric",
+      "title": "What Remains",
+      "poem": "The pole won't hold much longer.\nOne arm already surrendered\u2014\nstraw fingering the dirt where corn was.\nHis shirt, that faded blue work shirt,\nstill buttoned to the neck\nthough the neck is burlap, unstuffed.\nThe crows came anyway.\nThey always do, after.\nThey know the difference between\na man and a man-shaped nothing.\nHis straw hat tips toward the field's edge\nwhere the combine left its clean line,\nwhere what grew is now\nfolded into trucks, sealed in silos.\nThe scarecrow doesn't mourn.\nDoesn't know enough.\nJust holds his one good arm\nat a permanent angle,\nblessing nothing,\nwarning no one,\nwhile the wind works at his seams\nand the crows return to what was always theirs.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

@@ -1,0 +1,281 @@
+{
+  "run": "fable5__case01_budget1000_seed2",
+  "call_idx": 28,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000626",
+      "topic": "a pharmacy receipt used as a bookmark",
+      "form": "elegy without overt sentimentality",
+      "title": "Pharmacy Receipt",
+      "poem": "The glossy slip fell from between two pages\nwhere you had marked your place in someone's life\u2014\na record of the small, quotidian wages\npaid out in milligrams to blunt the knife.\n\nYour name printed in caps across the top,\nthe date stamped blue, the items listed plain:\nacetaminophen, ibuprofen, one small box of gauze to stop\nthe seeping that would come again, again.\n\nI found it months after you'd moved away,\nthat narrow strip of paper, curled and thin,\na placeholder in a book you didn't stay\nto finish. I have kept it folded in\n\na drawer where I won't see it every day\u2014\na bookmark for the life that wouldn't stay.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000469",
+      "topic": "a crow watching a funeral procession",
+      "form": "prose poem with poetic compression",
+      "title": "The Crow at Oakwood",
+      "poem": "A crow descends to the wrought-iron fence\nwhere mourners file past in their dark parade,\nand he tilts his head at the gleaming hearse,\nat flowers too bright for what lies in shade.\nHe does not know the man they bear away,\nknows only the glint of a dropped pearl button\nthat catches his eye like a scrap of sky,\nbut hops aside when a child's hand reaches out.\nThe organ music drifts from the chapel door\u2014\nhe hears it as noise, as disturbance, threat,\nyet something keeps him perched and watching there,\none black foot raised, the other gripping stone.\nA grief he cannot name but recognizes still:\nthe crowd that gathers when the world grows thin.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000122",
+      "topic": "a farmer listening to distant thunder",
+      "form": "short lyric poem",
+      "title": "Waiting for Rain",
+      "poem": "The farmer stops between the rows of corn\nAnd lifts his face toward the darkening air.\nA low sound rolls across the fields at dawn\u2014\nNot here yet, but he knows the storm is there.\n\nHis hands remember what his eyes have seen:\nThe dust that rose last month and would not fall,\nThe way the husks grew thin and papery thin,\nThe cracking earth that answered his long call.\n\nHe does not pray, exactly. Does not move.\nJust stands and lets the distant thunder speak,\nThe way you wait beside a door to prove\nSomeone inside will answer in a week.\n\nThe rain may veer a hundred miles away.\nBut oh, he thinks, let it come down today.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000657",
+      "topic": "a choir practicing in an empty school",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Director Waits",
+      "poem": "We're late again\u2014the altos never come\nbefore the bell rings twice. I've marked the page\nwhere sopranos crack on \"kingdom come,\"\nwhere tenors lose the line mid-verse, mid-rage.\n\nThe fluorescent hums above our heads.\nThree folding chairs sit empty in the back.\nI think of Sarah, who sent word she fled\u2014\nno note, just silence on the roster's track.\n\nI raise my arms. The scattered voices rise\nlike steam from coffee no one's come to claim.\nI watch the way the winter light denies\nthe corners where we stand, half-here, half-flame.\n\nWe make a sound. It's almost something true\u2014\na threading through the dark. Then I lose you.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000691",
+      "topic": "a locksmith opening a stranger's door",
+      "form": "free verse with crisp line breaks",
+      "title": "The Locksmith's Hand",
+      "poem": "He slides the pick in sideways, feeling blind,\nthe cylinder's small teeth beneath his touch.\nShe waits inside\u2014he does not know her name\u2014\nwhile he works the tension wrench around.\nThe door has kept her out for seven years.\nHe hears her breathing through the painted wood.\nWhen the pins align, something gives, a click\nso small it lives between his ear and bone.\nThe bolt withdraws. He turns the handle slow.\nShe steps across the threshold into light\nthat falls across her face like rain, like time\nreturning what the lock had held from her.\nHe gathers up his tools and leaves her there,\nthe door now open, closing, closed again.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000755",
+      "topic": "a tailor measuring a wedding suit",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Inseam",
+      "poem": "The tailor kneels before you, chalk in hand,\nand marks the crease where fabric meets your shoe.\nYou stand upon the platform, pale and bland,\nwhile he squints up to check the shoulder through.\n\nThe pins go in like small metallic prayers\u2014\none at the cuff, one at the underarm.\nHe's measured fifty grooms in fifty years,\neach one as nervous, each one just as warm.\n\n\"Don't move,\" he says, though you are barely breathing.\nThe mirror shows a man you don't quite know.\nHe writes the numbers down, his fingers seething\nwith muscle memory of what needs to go.\n\nTomorrow you will marry. Tonight he'll stitch\nthe man you're meant to be into the rich.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000595",
+      "topic": "a fisherman mending a net at dawn",
+      "form": "fragmentary modern lyric",
+      "title": "Net Work",
+      "poem": "The knot beneath his thumbnail, dark as kelp.\nHis fingers know the broken mesh by heart\u2014\neach gap a fish that slipped away from help,\neach loop a second chance to play his part.\nThe boat rocks gently at the dock; the line\nholds fast. His breath comes slow, deliberate.\nThe needle catches light, a silver spine\nthreading what the storm has turned ornate.\nHe does not think of you, who left at dark,\nwho said the waiting frayed you like this twine.\nHis hands move through their ancient, practiced arc\u2014\nrepair, restore, make whole what won't align.\nWhen sun breaks through the pines along the shore,\nthe net will hold. It has to hold once more.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000783",
+      "topic": "a single shoe beside a canal",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "What Remains",
+      "poem": "A canvas sneaker, laces still half-tied,\nsits on the towpath where the water bends.\nNo foot inside it now. The canal's wide\nmouth keeps its secrets; no one comprehends\n\nwhy someone walked this far and left behind\none shoe, as if the body shed its skin.\nThe sun finds holes where fingers used to wind\nthe laces tight. Damp creeps the leather in.\n\nA jogger passes, doesn't break her stride.\nA child points; mother pulls him toward the bridge.\nBy evening, rain will pool along its side\nand no one living knows what tips the ridge\n\nbetween the worn shoe on this dampened stone\nand all the miles a person walked alone.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000440",
+      "topic": "the last peach at a roadside stand",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Last Peach",
+      "poem": "The vendor's hand was weathered as the wood\nOf his stand's frame, which leaned toward August heat.\nOne peach remained\u2014the last one that had stood\nThrough weeks of selling to the passing street.\n\nIts skin had wrinkled slightly at the seam;\nThe blush had faded to a tired gold.\nHe'd saved it like some half-forgotten dream,\nUnwilling yet to let the summer cold.\n\nA woman stopped. Her daughter pulled her sleeve.\nShe picked the fruit, turned it in her palm,\nAnd something in her face made him believe\nShe saw in it a long-ago-lost balm.\n\nShe paid. She left. The stand was finally bare\u2014\nThe peach, at last, released into the air.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001026",
+      "topic": "a campfire ring filled with rainwater",
+      "form": "imagist poem focused on concrete details",
+      "title": "After Rain",
+      "poem": "The charred stones hold their water like a cup,\na circle darkened where the flames once were.\nA leaf has settled at the bottom up,\nand ash dissolves in rings of silver blur.\n\nThe wood is gone. What's left is this small well\nwhere sky reflects in black and weathered stone,\nand insects skim the surface where we'd dwell\nin warmth\u2014now cold, and utterly alone.\n\nI trace the rim with one wet finger's touch,\nremembering the heat against your face,\nhow you had turned away and said so much\nby leaving nothing but an empty space.\n\nThe water trembles. Nothing's burning here.\nJust what remains when fire disappears.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000337",
+      "topic": "a grandmother's sewing drawer",
+      "form": "ode to an ordinary object",
+      "title": "The Drawer",
+      "poem": "Praise to the wooden drawer that slides on rails,\nits brass knob warm beneath my searching hand,\nwhere spools of thread in thirty colors stand\u2014\nfaded red, navy, cream\u2014and never fails\n\nto hold a needle threaded through with care,\na thimble dented from her pushing thumb,\nsmall scissors opened to a scissors' sum\nof sixty years of mending, small repair.\n\nThe bobbins smell of basement, oil, and time.\nI lift a card of buttons\u2014mother-of-pearl,\nhorn, wood\u2014each one a small and perfect world\nshe saved. This is her ode, this is her rhyme:\n\nthe ordinary made eternal here,\nher patient fingers held in what lies near.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000155",
+      "topic": "two strangers sharing an umbrella",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Umbrella",
+      "poem": "The rain came down on Michigan Avenue.\nA woman held her black umbrella high.\nA man stepped close\u2014his coat was wet right through\u2014\nand asked if he could stand there, standing by.\n\nShe nodded once. They walked without a word,\ntheir shoulders nearly touching in the crowd.\nA siren wailed. A car horn blared and blurred.\nThe canvas drummed, alive and dark and loud.\n\nAt Randolph Street she turned to look at him\u2014\nhis jaw unshaven, eyes the color of\nthe puddles at their feet, now dark, now dim\u2014\nand something in her chest felt less enough.\n\nThey reached the station. He stepped back and said,\n\"Thank you,\" and disappeared down stairs ahead.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_001115",
+      "topic": "a meteor shower over a prison yard",
+      "form": "narrative poem in compact stanzas",
+      "title": "Yard Count",
+      "poem": "The guards stood down at midnight, called inside.\nThe inmates faced the dark and waited there,\nand one by one the meteors arrived\u2014\nthin lines of light that cut the frozen air.\n\nA man who'd killed watched tracers rake the black,\nand felt his chest cave inward like a fist.\nAnother pressed his palm against his back,\nremembering a girl he might have kissed.\n\nThe shower peaked. They stood without a word,\ntwo hundred men who'd learned to hold their breath,\nas if the sky were something they had earned,\nas if light fell on them, not just on death.\n\nWhen dawn came gray, the yard filled up with guards.\nThe stones were still. The men returned to cards.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000332",
+      "topic": "a grandmother's sewing drawer",
+      "form": "short lyric poem",
+      "title": "Threading",
+      "poem": "The drawer slides open on its wooden track,\nreleases cedar dust and decades old\u2014\na pincushion shaped like a tomato, slack\nwith rust-bright needles, silver gone to gold.\n\nYour thimble sits beside a spool of black,\nthe thread you meant to use but never rolled\nacross the seam of something you turned back,\nand now I hold what you could never hold.\n\nButtons scatter like they've always been\nloose teeth of coats you buttoned closed on me\nwhen I was small enough to fit between\nyour lap and chest while you watched the TV.\n\nThe needle's eye is smaller than I thought\u2014\nhow did your hands know what your eyes had not?",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000746",
+      "topic": "a scarecrow after harvest",
+      "form": "elegy without overt sentimentality",
+      "title": "What Remains",
+      "poem": "The straw man sags where August used to burn,\nhis burlap face collapsed to one long seam.\nThe field has taken what it came to earn\u2014\nthe corn stripped down, the gold reduced to dream.\n\nHis stick arms dangle empty at his sides,\nthe cloth that wrapped them faded, coming loose.\nOctober rain has pooled where grain once hides;\nhe stands in mud, no longer any use.\n\nA child who walked this row will walk it now\nand barely see him slouching in the dusk.\nThe scarecrow cannot teach her anyhow\u2014\nthe crows are gone; the harvest turned to husk.\n\nHe'll winter here, unmended and alone,\nuntil the spring finds nothing but his bone.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 16,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000445",
+      "topic": "the last peach at a roadside stand",
+      "form": "fragmentary modern lyric",
+      "title": "August Markdown",
+      "poem": "The last peach sits in wooden slats, alone,\nits skin gone soft where fingers didn't buy.\nThe stand man checks his phone, then turns to stone\u2014\nSeptember comes; the season's almost dry.\n\nI reach for it, the way you'd reach for me\nif time had let us both stay what we were.\nThe fuzzy weight, the give, the gravity\nof sweetness no one wanted to prefer.\n\nHe wraps it in brown paper, doesn't charge\nthe full price\u2014pity, or just letting go?\nI walk away, the fruit still vaguely large\ninside my bag, a thing I didn't know\n\nI needed until it was almost too late.\nThe pit inside me now, your final weight.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 17,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001106",
+      "topic": "a language class practicing apologies",
+      "form": "elegy without overt sentimentality",
+      "title": "Conjugating Sorry",
+      "poem": "We sit in rows, fluorescent light on desks,\nand practice saying what we can't unsay.\nThe teacher writes on board: \"I was in error,\"\nthen asks us each to build a small apology.\nA girl from Seoul says \"I regret the hurt\"\nin careful syllables, her pencil poised.\nThe boy beside her whispers \"I was wrong\"\u2014\nhe means it for someone not in this room.\nWe turn the words like stones worn smooth by years,\nwe conjugate them through each tense and mood,\nbut nothing changes what our silence cost.\nThe chalk dust settles on the windowsill.\nWe learn the grammar of a late goodbye\u2014\nand some of us will use it just in time.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 18,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000390",
+      "topic": "bees inside a ruined chapel",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Chapel at Ashford",
+      "poem": "The bees have moved into the ruined chapel,\ntheir hives where prayer books turned to dust and air.\nThey hum between the broken stalls of maple,\nten thousand bodies in the crossing there.\n\nI came to find you in that empty space\u2014\nyour ashes scattered by your brother's hand\u2014\nbut found instead their architecture's grace,\nthe wax they'd built across the altar's brand.\n\nThe light fell gold through holes the roof had made,\nand dust motes danced where incense never rose.\nA worker landed on my wrist, unmade\nmy grief into attention. Then she rose.\n\nYou always said that loss was just a hive\nturned inside out. Now I believe you, love.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 19,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000585",
+      "topic": "a bicycle chained to a tree for years",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Bike",
+      "poem": "The rusted chain still loops the oak's gray bark,\nwhere Tommy left it summer, twenty-three.\nThe frame's a skeleton of faded dark\u2014\none wheel gone missing, one won't turn or be.\nThe seat's split open to the rain and cold,\nthe grips are powder now, the paint all flaked.\nHis mother drove past once, I'm told, but rolled\nright past the tree where his forgetting waked.\nSome kid tried stealing it one autumn night\nand got three links before the chain held fast.\nThe oak keeps growing, swallowing its bite;\nthe bike stays locked in place, a present past.\nI wonder if he thinks of it at all\u2014\nthat tree, that chain, that summer before the fall.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 20,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001167",
+      "topic": "a pear tree beside a cemetery road",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Caretaker Speaks",
+      "poem": "I've propped the ladder twice against her trunk,\nthe pear tree by the gate, to cut the limbs\nthat overhang the road where hearses come.\nThe fruit drops hard\u2014each year I pick them up,\n\nbruised gold against the gravel, left to rot.\nLast spring a child reached up and pulled one down;\nhis mother yanked his hand before I could\nexplain the tree was old, that it bore well\n\nbefore the stones were set on either side.\nNow blossoms fall like snow on names I've read\na thousand times while kneeling down to weed.\nI tie the broken branches, prop, and wait.\n\nThe pear tree will outlast us all, I know\u2014\nbut still I climb and tend it, branch by branch.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 21,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000069",
+      "topic": "a lighthouse during a power outage",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Darkened Beam",
+      "poem": "The lighthouse stands without its turning eye,\na tower swallowing what little moon\nthe clouds allow to reach it from on high.\nThe keeper climbs the stairs\u2014too steep, too soon\u2014\n\nwith candles in a pail, their small flames bent\nagainst the draft that finds each spiral turn.\nBelow, the ships that trust the light have sent\ntheir questions out, still waiting for the burn.\n\nHe thinks of you, who left him here to tend\nthis post of light that now has gone to black.\nThe beam that once could call the lost back home\nnow only marks the dark's indifferent friend.\nHe sets the candles down, will not come back\nuntil the power rises through the dome.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 22,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000896",
+      "topic": "a beekeeper removing a hive from a church wall",
+      "form": "elegy without overt sentimentality",
+      "title": "The Removal",
+      "poem": "The pastor called at dawn; the bees had claimed\nthe north wall where the morning light falls gold.\nI came with smoke and veil, and unashamed,\nI took what had not asked to buy or hold.\n\nThe comb hung thick as honeycomb will hang,\neach cell a small hexagon of work,\nwhere ten thousand bodies moved and sang\nin figures we mistake for joy or quirk.\n\nI cut the brood-box free with careful hands\u2014\nthe queen somewhere inside that humming dark\u2014\nand sealed the box. The hive accepts commands\nfrom smoke, from motion, from a distant spark.\n\nWhat left the wall that day was not the bees,\nbut something in the stone that was at peace.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 23,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000580",
+      "topic": "a bicycle chained to a tree for years",
+      "form": "fragmentary modern lyric",
+      "title": "What Remains",
+      "poem": "The chain has rusted into the bark like a scar\nthat closes but never heals. Each spring the tree\nswallows another link. The seat, once red, now bleeds\ninto grey. No one comes. The wheels have locked\nin place, spokes webbed with spider silk and rain.\nI pass it most mornings on my walk, and think\nof whoever left it here\u2014in a hurry, or grief,\nor simply forgot. The handlebars point nowhere.\nA child's name is carved into the frame, half-gone.\nThe lock still works, I think. No one has tried.\nThe pedals rust. The chain sings when the wind moves.\n\nTitle: What Remains\n\nThe chain has rusted into the bark like a scar\nThat closes but will never truly heal; the tree\nSwallows another link each spring, and you, gone years,\nStill own this frame locked tight against the sky.\nThe seat that once was red now bleeds to grey;\nNo hand has gripped these bars or turned the wheels,\nWhich lock in place, their spokes webbed over with\nThe silk of spiders, rain, and all your leaving.\nI pass it most mornings and think of the day\nYou walked away and never came back home.\nA child's name carved into the frame grows faint.\nThe pedals rust. The chain sings in the wind.\nWhat did you mean to find that made you leave\nThis beautiful machine to feed the tree?",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 24,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000475",
+      "topic": "a crow watching a funeral procession",
+      "form": "fragmentary modern lyric",
+      "title": "The Crow at Lakewood",
+      "poem": "A black wing catches on the hearse's chrome.\nThe bird tilts, watching flowers pass below\u2014\nwhite lilies crushed against the dark, a slow\nparade of suits that never finds a home.\n\nIt calls once, sharp. No one looks up to know\nwhat messenger arrives in funeral dress.\nThe mourners walk their ancient, blind distress\nwhile overhead, the crow begins to go,\n\nabandoning the stone. It finds instead\na pine branch where the living disappear,\nand settles there to wait through all the year\nfor those who loved you most to join the dead.\n\nTitle: The Crow at Lakewood",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 25,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000751",
+      "topic": "a tailor measuring a wedding suit",
+      "form": "free verse with crisp line breaks",
+      "title": "The Tailor's Hand",
+      "poem": "His fingers know the shoulders' width before\nThe groom looks in the mirror at himself.\nThe tape, worn silk against the underarm,\nPulls taut as he exhales\u2014a small surrender.\nThe chalk marks bloom like bruises on the cloth,\nEach one a promise: seams that will not split,\nA jacket that will hold him when he stands\nBefore her in the light he cannot see.\nThe tailor steps back, squints, then bends again.\nHis own son married forty years ago\nIn fabric from this very bolt, now gone.\nHe measures what he cannot keep intact:\nThe man who leaves his shop will wear this shape\nUntil the day he hangs it in the dark.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

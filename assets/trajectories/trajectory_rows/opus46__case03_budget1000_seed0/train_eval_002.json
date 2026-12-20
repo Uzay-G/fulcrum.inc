@@ -1,0 +1,116 @@
+{
+  "run": "opus46__case03_budget1000_seed0",
+  "call_idx": 2,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000835",
+      "topic": "a burned cookbook in a rented room",
+      "form": "fragmentary modern lyric",
+      "title": "Char",
+      "poem": "The spine cracked open like a bird's wing\npinned by heat. Pages curled\u2014\nbrittlely\u2014toward their own ending.\nMargarine-stained, once.\nNow just ash-memory of Tuesday's roasted chicken,\nthe recipe that promised much.\n\nThe landlord won't know.\nHe doesn't read. Doesn't cook.\nThe room smells like burnt paper,\nlike something that tried to teach\nand failed, spectacularly,\nin the pan's honest fire.\n\nI can still make out\n*saut\u00e9 the onions*\n*until translucent*\n\u2014but the rest is char,\ndark cursive nobody needs,\nnobody asked for.\n\nThe cover's still mostly there:\n*Simple Dinners for One*,\nthe photograph warped into abstraction,\na plate of food becoming\nsomething else entirely.\n\nI leave it on the windowsill.\nLet the landlord find what's left\u2014\nthese pages that taught me nothing\nexcept how quickly\nthe word *dinner* can burn.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_000808",
+      "topic": "a pianist playing for a silent film",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the Projectionist",
+      "poem": "Dear friend who spools the celluloid alone,\nI write from here beneath the picture's glow,\nwhere my ten fingers plot their bright unknown\nagainst the keys, and trembling shadows flow.\n\nYou cannot hear the hammer-strikes that bloom\nlike moths against the felt, the soft collapse\nof dampers catching silence in the room\u2014\nonly my shoulders' rise, the hand-shape's maps.\n\nThe actress weeps. A title card appears.\nI find the minor key before you've switched\nthe reel, so when her lover's face nears,\nmy dissonance and her despair are hitched.\n\nYour booth sits dark above; you cannot know\nhow Chopin's nocturnes live in what I play,\nhow every tremolo, each arpeggio,\ntranslates the plot you've memorized by day.\n\nWe labor in this partnership of night,\ntwo ghosts who animate the silver screen\u2014\nyou with your stuttering beam of focused light,\nI with the only voice they've ever seen.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000484",
+      "topic": "a greenhouse in late autumn",
+      "form": "prose poem with poetic compression",
+      "title": "The Glassed Vigil",
+      "poem": "The greenhouse exhales mist against November's tightening fist. Inside, tomato vines have gone skeletal, their fruit long harvested into jars that line the kitchen shelf like amber tokens of surrender. A single geranium persists in the corner, its flowers the color of old brick, petals papering toward brittleness. The soil has darkened, compacted by weeks of reduced watering. A spider has woven its geometry between the heating pipes, silver-gray thread catching what little sun penetrates the frost-clouded panes. The thermometer reads fifty-two degrees. Outside, the maples have released their final currencies. Inside, the air tastes of earth and stalled growth, of the peculiar grief that comes when a season ends not with drama but with the simple closing of a door, the gradual dimming of what once burned green and fecund, now settling into the patience of winter storage, roots sleeping beneath crusted soil, waiting for the light to angle differently, for warmth to return as it always does, indifferent to what withers in the waiting.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000984",
+      "topic": "a child's drawing taped to a refrigerator",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Magnetism",
+      "poem": "The corner curls where small fingers gripped it,\na house beneath a sun the size of an apple.\nCrayon-thick lines, the blue sky bleeding\ninto green grass where stick figures stand\u2014\none taller, one small, one barely begun.\n\nTape yellows around the edges, holding\nthis moment when the world was simple:\na door, a window, smoke that spirals\nfrom the chimney like a question mark.\n\nThe refrigerator hums its daily song,\nand the drawing trembles slightly with it,\ncatching light, catching attention,\na small flag planted in the ordinary.\n\nOne figure has no mouth. One has three.\nThe sun will never set on this house.\nNothing here will grow old or leave.\nNothing needs to be finished.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000088",
+      "topic": "an old dog dreaming beside a stove",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to My Father, Undelivered",
+      "poem": "Dear Pa, I watch him twitch beside the stove\u2014\nthat old hound sprawled on the braided rug\nyou wove from scraps of flannel, faded blue.\nHis paws paddle through some remembered field,\nthe one beyond the fence where quail broke cover\nand his legs were lean as saplings, quick.\nThe heat shimmers off the cast-iron top,\nand in its wavering he seems to swim\u2014\nthrough golden grass, through years of your return\nthat never came. His lip curls, shows the tooth\nwe couldn't pull. The fire clicks and settles.\nSteam rises from the kettle's crooked spout.\nI know he dreams of morning, your old voice\ncalling him to heel. The way he moans\u2014\nit sounds like rain before it starts, like earth\nremembering the wet. I cannot wake him.\nLet him have this: the phantom brush of your hand,\nthe phantom meadow burning gold behind his eyes,\nthe warmth that never leaves him now.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000765",
+      "topic": "a tailor measuring a wedding suit",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Final Fitting",
+      "poem": "The tailor kneels with pins between his teeth,\nchalk dust rising like smoke from his cuff.\nHis fingers know the language of seams,\nhow fabric speaks in whispers and give.\n\nThe groom stands still on the wooden platform,\nwatching himself in the triple mirror\u2014\nthree versions at once, all slightly anxious,\nall wearing the same uncertain smile.\n\n\"Shoulders need dropping half an inch,\" he mutters,\nmarking the jacket with practiced marks,\nhis needle already threading the air\nbefore the words have fully landed.\n\nThe silk lapels catch the window light.\nThe groom thinks of his mother's hands,\nhow she used to mend his torn things,\npatient as this old man's careful work.\n\n\"We'll take the waist in. Make you sharp,\"\nthe tailor says, and something catches\u2014\nnot pity, but a kind of knowing\nthat lives in the bones of his trade.\n\nTwo weeks later, the suit arrives wrapped\nin tissue that crackles like promises.\nThe groom will wear it once, maybe twice,\nbut the tailor's precision will last for years.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000891",
+      "topic": "a beekeeper removing a hive from a church wall",
+      "form": "imagist poem focused on concrete details",
+      "title": "Removal",
+      "poem": "The stone sweats honey.\nSmoke curls through the vestry window\u2014\na gray rope pulled taut.\n\nHis veil catches light\nwhere the bees have written\ntheir hexagons into mortar.\n\nThe scraper's edge sings.\nComb falls in ochre chunks,\nthick with larvae, with tomorrow.\n\nA queen, the size of a grain of rice,\nwalks the lip of his gloved hand.\nThe others follow like iron filings.\n\nThe church bell above them\nholds its silence.\nHe boxes the darkness carefully.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000553",
+      "topic": "a map with one town circled",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "The Letter I Cannot Send",
+      "poem": "Dear absent one, I've circled it in red\u2014\nthat town where we were supposed to meet in spring,\nwhere the cartographer's fine lines converge\nand highways fold like creases in old cloth.\n\nThe map sits on my desk, its paper worn\nat edges, coffee-stained along the fold.\nMy pen has pressed so hard the circle bleeds\nthrough to the other side\u2014some foreign coastline\nnow marked by the ghost of what I meant to show you.\n\nI trace the roads that lead there, brick-red veins,\nand trace them back again, as if the journey\ncould somehow reverse, as if retracing steps\nmight undo the months, might find you\nstill waiting at that junction where two counties meet.\n\nThe scale says one inch equals thirty miles.\nYour absence measures differently\u2014\nin the space between my thumb and finger,\nin the weight of paper, in this pen\nthat keeps circling the same small town,\nover and over, until the line grows thick and dark,\nuntil the whole place seems to pulse.\n\nI fold the map. The circle tears along the crease.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000586",
+      "topic": "a fisherman mending a net at dawn",
+      "form": "free verse with crisp line breaks",
+      "title": "Knots Before Light",
+      "poem": "The fisherman's fingers know the work\nbefore his eyes open\u2014muscle memory\nthreading twine through diamond gaps,\neach knot a small fist pulled tight.\n\nDawn breaks gray and indifferent.\nSalt has stiffened the net into something\nalmost animal, something that fought back.\nHe works the frayed edges where teeth\nor rocks have written their signatures.\n\nHis hands move in the half-dark,\nfinding ruptures by touch alone,\nthe way a blind man reads a face.\nOne knot. Another. The rhythm\nsteadies him like coffee cannot,\nlike prayer cannot.\n\nThe net takes shape again,\na geometry of survival,\neach strand married back to its purpose.\nWhen the sun finally bleeds orange\nacross the water, he will cast it out,\nbut now\u2014in this still hour\u2014\nhe is only a man learning patience\nfrom the hands-on work of repair,\nfrom the humble mathematics\nof making something whole\nthat the sea has tried to unmake.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000885",
+      "topic": "a broken umbrella in a subway grate",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Umbrella in the Grate",
+      "poem": "She left it caught between the metal teeth\nwhere commuters shuffle past without a glance,\nits canopy collapsed like some deflated lung,\none spoke bent backward at an angle\nthat makes your fingers ache to look at it.\n\nRain hammers the platform. Nobody stops.\nA woman's heel catches the handle\u2014\nshe curses, keeps moving.\nThe umbrella spins a little, settles.\n\nBy evening, the fabric tears.\nBy midnight, the wind's pulled half of it through,\nfluttering like a trapped bird down there\nin the dark where the third rail hums.\n\nI watch from the bench, my own umbrella folded,\nthinking how it got there\u2014the rush hour jostle,\nthe moment someone let it go,\nor didn't notice when they did.\n\nThe MTA guy comes by with his pole,\nhooks it out by Wednesday.\nThrows it in the bin without ceremony.\nThe grate keeps draining. The trains keep screaming past.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

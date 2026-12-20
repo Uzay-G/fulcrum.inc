@@ -1,0 +1,116 @@
+{
+  "run": "haiku45__case01_budget1000_seed2",
+  "call_idx": 28,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000799",
+      "topic": "a pianist playing for a silent film",
+      "form": "prose poem with poetic compression",
+      "title": "The Accompanist",
+      "poem": "The pianist's fingers find the keys before the reel begins, muscle memory older than the scratched film itself. On screen, a woman in a cloche hat turns away from a telegram, and he plays her silence\u2014not the silence of nothing, but the silence of a decision made in the dark. His left hand builds the structure, reliable as a husband, while his right hand skitters across the upper registers like a bird testing a window. When the scene shifts to rain on a city street, he modulates without flourish, without announcing the change. The theater holds its breath. A man in the front row taps his foot. The pianist does not look at the screen anymore; he plays the machine of it, the terrible predictability of celluloid hearts, and somewhere between the mechanical whir of the projector and the felt hammers striking wire, something true emerges\u2014not the actress's grief, but the shape of grief itself, the way it moves through a room and into the bones of strangers who paid a quarter to feel less alone.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000626",
+      "topic": "a pharmacy receipt used as a bookmark",
+      "form": "elegy without overt sentimentality",
+      "title": "Ephemeris",
+      "poem": "The thermal paper yellows at its crease,\na bookmark pressed between two pages\nof a novel left unfinished\u2014\nOmeprazole, Metformin, Sertraline\nlisted in that bureaucratic serif\nthat marks the body's small economies.\n\nThe date stamps April. The total\na sum that no longer matters.\nSomeone's thumb has worn the corner soft,\na practiced gesture between chapters,\nthe way we mark our place\nin stories that are slow to end.\n\nThe ink is fading now, amounts\nand dosages becoming mere suggestions,\nthe pharmacy's name nearly illegible\u2014\nyet still it holds its station,\na paper slip that measured out\nnot words but days, not plot but time\n\nthe way all bookmarks do:\nimpermanent, functional, intimate\u2014\nthis receipt for someone else's mortality\nkeeping another's narrative alive.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000469",
+      "topic": "a crow watching a funeral procession",
+      "form": "prose poem with poetic compression",
+      "title": "The Corvid's Attendance",
+      "poem": "The crow perches on the iron gate, head tilted at the angle of a question mark. Below, the procession moves in black cloth and measured steps, and the bird does not flinch at the organ's low moan from the chapel door. It has seen worse: the fox's empty socket, the sparrow stiffened in February snow. The mourners pass with flowers that will brown at the edges, with faces that have learned to hold their shape. The crow's eye, bright and unforgiving as a polished stone, follows the coffin\u2014that wooden boat sailing into earth. Someone drops a glove. The bird watches it fall and does not swoop.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000122",
+      "topic": "a farmer listening to distant thunder",
+      "form": "short lyric poem",
+      "title": "August Bulletin",
+      "poem": "The anvil splits above the ridge.\nHe sets his hoe against the fence post,\ntilts his hat back, sniffs the air\u2014\nthat copper tang that means\nthe drought is ending or beginning,\nhe can never quite remember which.\n\nThe light goes thin as cheesecloth.\nA cardinal abandons the feeder.\nOne rumble, then the silence\nthat always stretches longer\nthan the thunder that precedes it,\nas if the storm were taking its own measure,\ndeciding whether the fields\nhave earned this gift.\n\nHe doesn't pray.\nDoesn't fold his hands or look skyward\nwith that expression people mistake\nfor gratitude. He simply stands\nin the green-grey dimming,\nwaiting for what the clouds will do,\nthe way he's always waited\u2014\npresent, unconvinced,\nready for either outcome.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000657",
+      "topic": "a choir practicing in an empty school",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Director at Five O'Clock",
+      "poem": "The custodian's left the lights on again\u2014\nI'll pay for that come budget season.\nTwenty-three voices, and half can't find\nthe interval in bar forty-two. Listen:\nthat's Jennifer, third soprano, dragging\nlike she's hauling something behind her.\nI stop them. Start again from the bridge.\n\nThe radiator clanks. A desk\nsomewhere down the hallway gets kicked.\nSomeone's kid brother, waiting.\nThey begin once more\u2014better, cleaner,\nthe vowels finally unified, almost\nwhat I hear in my skull when I'm alone\nin this room at night with the score.\n\nI let them finish. Don't interrupt.\nThe final chord blooms, holds, dissolves\ninto the ambient hum of the building's\ninfrastructure: pipes, electricity, the low\nconspiracy of settling walls.\n\nThey file out talking about dinner.\nJennifer lingers, closing her folder carefully.\nI don't turn around. I know\nwhat she'll ask\u2014if she's improved,\nif I think she's ready.\nThe answer lives in my chest\nlike something I've swallowed.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000691",
+      "topic": "a locksmith opening a stranger's door",
+      "form": "free verse with crisp line breaks",
+      "title": "The Locksmith's Arithmetic",
+      "poem": "The tumbler catches. He listens\nfor the small surrender,\nthat click like a bird's neck\nbreaking in a trap.\n\nHis tools are numbered, ordered\u2014\neach one knows its purpose\nthe way a surgeon's hands know\nwhere the bleeding starts.\n\nThe door swings inward\non hinges he'll never oil.\nA stranger's threshold.\nThe air tastes of dust and\n\nsomething else\u2014abandonment,\nperhaps, or the ordinary silence\nof a room that held no one\nworth staying for.\n\nHe pockets his fee.\nBehind him, the door stands open\nlike a mouth mid-sentence,\nwaiting for someone to finish\nwhat was started here,\nwhat was left undone.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000755",
+      "topic": "a tailor measuring a wedding suit",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Tailor's Geometry",
+      "poem": "He kneels with pins between his teeth,\nchalk dust on his cuffs,\nmeasuring the shoulder seam\nagainst the groom's uneven frame\u2014\none side rides higher than the other,\na fact the man has never noticed.\n\nThe tape pulls taut from collarbone\nto wrist, a white snake\ntaking inventory. Twenty-three inches,\nthen twenty-four. He makes a mark.\nThe wool resists the chalk,\nholds its grain like a secret.\n\n\"Stand still,\" the tailor says.\nNot unkindly. He has done this\nfour decades, knows how men\nshift their weight when trapped\nin borrowed formality, how\nthey ache to be elsewhere.\n\nThe groom stares at the mirror,\nsees someone unfamiliar\nlooking back\u2014straighter,\ngrander. The tailor circles him\nlike an augur reading fabric,\npins glinting like small prophecies.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000595",
+      "topic": "a fisherman mending a net at dawn",
+      "form": "fragmentary modern lyric",
+      "title": "Net Work",
+      "poem": "Knots won't hold themselves.\nHis fingers, salt-stiffened,\npull the mesh taut against his knee.\nThe needle moves\u2014\nin, out\u2014\neach pass a small architecture.\n\nDawn breaks like a yolk across the harbor.\nGulls scream their useless opinions.\n\nHe doesn't look up.\nThe torn section near the weights\ndemands geometry,\nthe particular logic of cordage\nthat won't betray him\nwhen the net descends into black.\n\nOne knot left.\nHis breath makes small clouds.\nThe needle catches light,\nthreads it through the last gap,\nand he cinches it tight\u2014\nthe way a man does\nwho knows the difference\nbetween binding and holding.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000783",
+      "topic": "a single shoe beside a canal",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "Canal-side",
+      "poem": "A leather shoe lies tongue-out on the stone,\nits laces still threaded through both eyelets,\nthe heel worn thin as a wafer. Above,\nthe canal moves with its anonymous weight.\n\nNo body floats. No tragedy unfolds\nthe way we've learned to read such things.\nA child lost a shoe. A drunk man\ntraded one for balance. The strap\n\nhas creased the leather into its own map\u2014\ncreases that mean nothing, everything.\nThe water doesn't care. It reflects\nthe shoe, then erases the reflection.\n\nBy evening, a tourist will photograph it.\nBy morning, someone else will wear it home,\nasking no questions about the missing mate,\nabout what it means to walk on one side\nof the body forever.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 2.0,
+      "prompt_id": "poetry_topics_forms_v1_000440",
+      "topic": "the last peach at a roadside stand",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Remaining Fruit",
+      "poem": "The stand closes at dusk. One peach\nremains on the weathered board,\nits skin split where the afternoon\nsun pressed too long. The vendor\nwraps the register in plastic,\ncounts nothing twice.\n\nA car pulls in\u2014the last before dark.\nA woman steps out, studies the fruit\nas though it might speak. She touches\nthe soft place, watches her finger\nleave a small indentation.\n\nShe does not buy it.\n\nDriving away, she glances back.\nThe peach sits alone under the bare bulb,\nalready browning where the air\nhas found its wound, waiting\nfor tomorrow's markdown,\nor the trash bin's mercy.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

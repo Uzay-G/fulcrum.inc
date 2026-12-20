@@ -1,0 +1,226 @@
+{
+  "run": "opus46__case03_budget1000_seed0",
+  "call_idx": 28,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000986",
+      "topic": "a child's drawing taped to a refrigerator",
+      "form": "elegy without overt sentimentality",
+      "title": "The Drawing",
+      "poem": "Your crayon sun sits crooked in the corner,\nA yellow blob with spikes like burnt-out wire.\nThe house below it\u2014three walls, no real corner\u2014\nLeans left the way a drunk man leans up higher.\n\nI've taped it level, though the tape will yellow.\nThe fridge hums underneath like some old beast.\nThat stick-legged dog beside the purple fellow\n(Your brother?) suggests everyone has ceased\n\nTo follow any law of sense or measure.\nAnd yet. The sky is blue, the clouds are pink,\nA deliberate arrangement, drawn for pleasure,\nThough pleasure is the thing I cannot think\n\nAbout without my throat becoming narrow.\nYou colored fast. You didn't fix mistakes.\nThe red line\u2014is it fire? A fence? An arrow?\u2014\nRuns through the middle. Everything it takes\n\nTo make a world is here: a door, a window,\nA sun that doesn't need to be precise,\nSmall hands that press so hard the paper's been through,\nAnd one day, this refrigerator's ice\n\nWill hold it up no longer. Someone newer\nWill tape their drawing in this very place.\nBut now: this house you built for me to view here,\nThis crooked home. This evidence of grace.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000806",
+      "topic": "a pianist playing for a silent film",
+      "form": "elegy without overt sentimentality",
+      "title": "Silent Picture House, 1924",
+      "poem": "The pianist's fingers know the score by heart\u2014\na thousand nights of Lillian Gish's tears,\nof chase scenes scored in thirds that tear apart,\nthe metronome that marks our mortal years.\n\nHis pedal foot keeps time with nothing else,\nno voice to guide him, no conductor's baton,\njust grainy light across the movie's false\nbright world, and him alone when reels move on.\n\nThe crowds dissolve at intermission's bell.\nHe sits there in the dark and plays the bridge\u2014\na minor key, a bridge to nothing. Well,\nthe talkie's coming. He can read the ridge\n\nof change arriving like a storm front, slow.\nHis hands remember what his mind won't know:\nthat silence has its own acoustic weight,\nand some things end before they're truly played.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000450",
+      "topic": "the last peach at a roadside stand",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Last Peach",
+      "poem": "I saw it sitting in the wooden crate,\nall soft and split along one golden seam,\nthe other peaches picked clean by eight,\nand this one left behind like some bad dream.\n\nThe stand guy didn't even seem to care\u2014\nhis radio was playing something sad,\nand flies kept circling through the humid air\nwhile he just stared like something made him mad.\n\nI asked the price. He shrugged and said \"Take it.\nIt's overripe. Tomorrow it'll rot.\"\nSo there I stood, prepared to fake it,\nholding fruit I didn't want or need to got.\n\nBut something in its wrinkled, loosened skin\nreminded me of my mother's hands\u2014\nthe way she'd let the good ones in\nthe box, and keep the damaged for her plans.\n\nSo yeah, I bought the last peach at the stand.\nI ate it in my car with sticky hands.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001173",
+      "topic": "a weather vane turning before a storm",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Rooster Knows",
+      "poem": "The copper rooster on the barn roof spins\nand spins, its tail feathers catching light\nthat won't last long. I watch it from the porch\nwhere I've been sitting since the coffee cooled,\nwatching the rooster chase its own direction\nlike a dog that's finally caught its tail\nand found it means nothing. The air tastes like\npennies and rust. My neighbor's wind chimes\nhave gone quiet\u2014they always do before\nthe sky collapses. The rooster swings north,\nthen west, then north again, as if the wind\ncan't make up its mind, or knows too many things\nat once. I used to think it pointed the way\nto go. Now I know it's just spinning in place,\nthe only honest thing on this property,\nturning toward nothing, turning away,\ndoing its job before the rain comes down\nand stops all this turning for a while.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000526",
+      "topic": "the quiet after fireworks",
+      "form": "free verse with crisp line breaks",
+      "title": "After",
+      "poem": "The dog emerges from under the bed.\nAsh settles on the porch railing\nlike the world's finest dust.\n\nSomeone's left a bottle cap\nin the grass, still warm.\n\nThe neighbors' voices drop\nto their regular volume\u2014\nthe one that means nothing\nhas happened at all.\n\nA child's glow stick, spent,\nlies across the driveway.\nGreen plastic. Not glowing.\n\nIn the distance, a single spark\nclimbs and dies.\n\nThe crickets start up again,\ntentative, then sure,\nas if they'd been holding their breath\nthe whole time.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000647",
+      "topic": "a choir practicing in an empty school",
+      "form": "short lyric poem",
+      "title": "After Hours",
+      "poem": "The janitor's left his radio on\u2014\nsome talk station crackling in the hall\u2014\nwhile we stand in the cafeteria's glare,\nfluorescent lights humming overhead.\n\nOur voices ricochet off plastic chairs\nstacked in the corner, off the metal grid\nof the drop ceiling. Mrs. Kowalski counts\nus in. We're singing Palestrina, which\n\nis hard, which is beautiful, which means\nnothing to anyone but us right now.\nThe alto section keeps dropping the B-flat.\nMy son is in the tenor part. I watch\n\nhis neck, the tendons working as he holds\nthe note. He's nineteen, leaving in the spring.\nThis is the last year he'll stand here with us.\nWe nail the fugue. The silence after\n\nis immense. We pack our folders. Someone\nlaughs. The janitor turns off his radio.\nWe walk out into September, into\nthe parking lot, the ordinary dark.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000882",
+      "topic": "a broken umbrella in a subway grate",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Umbrella Inspector",
+      "poem": "I fish it out with a stick\u2014black nylon, wrecked ribs\u2014\nbecause it bothers me, the way it's caught there,\nhalf in the grate, half in the dark below,\nlike someone's last attempt to stay upright.\n\nI know what happened. Rain came. Someone ran.\nThe umbrella caught the metal teeth and wouldn't let go.\nThey yanked. It tore. They left it here like an animal\nthat had served its purpose and could die.\n\nI've worked this platform seventeen years.\nI've seen phones, glasses, wedding rings vanish\ninto that throat of the earth, and I let them.\nBut umbrellas\u2014umbrellas are different.\n\nAn umbrella means someone was trying. Trying\nto stay dry, to not look foolish, to make it home\nwithout water in their shoes, their hair plastered\nlike seaweed to their skull. An umbrella means hope.\n\nThis one's done. The fabric's shredded, the handle cracked.\nI drop it in the bin with the Metro News and gum wrappers.\nTomorrow there'll be another, caught and drowned,\nand I'll fish that one out too.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000058",
+      "topic": "the first snow in a noisy city",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to My Brother in Phoenix",
+      "poem": "Dear Tom, it fell last night without a sound\u2014\nat least at first. The city noise went mute\nfor maybe twenty minutes. Underground,\nthe subway cars still rattled their commute.\n\nBut up here on the fire escape, I swear\nthe flakes came down like someone changed the channel,\nand for once the sirens, horns, and blaring air\nstopped being the city's only hymnal.\n\nA cab door slammed. A couple laughed below.\nThe noise came roaring back. But on the rails,\non the corroded metal, lay the snow\u2014\nso clean it made the whole place look like fails.\n\nIt's gone now. Just brown slush and diesel grime.\nBut you should've seen it last night, in the grime.\nI thought of you out there where it don't snow,\nwhere everything stays permanent and slow.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_001195",
+      "topic": "a library book returned with sand in its pages",
+      "form": "fragmentary modern lyric",
+      "title": "What the Beach Gave Back",
+      "poem": "The book came back in pieces \u2014 not torn,\nbut granular, each page a small complaint.\nSand in the binding, sand in the worn\ncreases where someone's thumb had left its print.\n\nI found a shell, whole, pressed between\npages 247 and 248. A creature's house.\nThe checkout date was seven weeks prior. A scene\nfrom something: brackish water, a spouse\n\nturning away. The sand was still wet\nin the margins, spelling nothing. I could see\nwhere the reader stopped \u2014 a bookmark set\nat chapter six. The pages wouldn't be\n\nreshelvable. I ran my finger down\nthe spine and watched the fine white powder fall\nlike ash, like snow, like all the small renown\nof reading dies the moment you leave the call\n\nof what you held. The shell stayed on my desk.\nThe book went to recycling. Both were right.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000056",
+      "topic": "the first snow in a noisy city",
+      "form": "elegy without overt sentimentality",
+      "title": "First Snow on the Avenue",
+      "poem": "The traffic doesn't slow. A cabbie leans\nand honks at slush that hasn't stuck an hour.\nThe flakes dissolve on hot asphalt and greens\nof neon signs. It's barely quarter-power,\n\nthis snow\u2014more like the city's dandruff, thin,\na nuisance on the shoulders of the crowd\nwho hurry past the bakery, the din\nof construction drilling, traffic loud.\n\nI watch a child stop dead to catch a flake.\nHer mother pulls her forward by the wrist.\nBy evening there'll be nothing left to take\u2014\njust wet concrete and memory of mist.\n\nThe city was already loud before.\nThe snow just reminds us what we ignore.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000746",
+      "topic": "a scarecrow after harvest",
+      "form": "elegy without overt sentimentality",
+      "title": "The Straw Man's Off-Season",
+      "poem": "He hangs there still, though no one comes to steal.\nThe crows have moved on to the neighboring lot.\nHis button eyes have weathered to a peel,\nhis straw-filled sleeves forgotten and forgot.\n\nThe farmer took the poles down yesterday\u2014\nleft him propped against the weathered shed,\narms akimbo as if mid-display\nof something urgent that he'll never said.\n\nOne glove has blown into the dormant beans.\nHis head lolls back at such an angle now\nthat if he had a mouth, you'd say it means\nhe's laughing at the harvested-bare prow.\n\nThe children won't be back until the spring.\nHis job is done. He was not built for rest.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000585",
+      "topic": "a bicycle chained to a tree for years",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Bike",
+      "poem": "Some kid locked it up in '09 or '10\u2014\na Huffy, blue, with one flat tire.\nThe chain ran through the frame and then\naround the oak. He'd come back later.\n\nYears passed. The bark grew thick and strange\naround the steel, the tree expanding.\nThe rubber rotted. Nothing's change\nexcept the seasons' slow disbanding.\n\nNow college kids walk past and laugh.\nA jogger wonders whose it was.\nThe seat's become a bird's behalf,\nthe spokes a calendar of loss.\n\nLast week I tried to move it\u2014tugged\nuntil my shoulder popped with pain.\nThe chain had fused, the frame had hugged\nthat oak like love that can't explain\n\nwhy staying put means staying dead,\nwhy going nowhere counts as staying.\nI left it there and went to bed\nand never thought of it again. I'm lying.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000242",
+      "topic": "a child learning the names of clouds",
+      "form": "short lyric poem",
+      "title": "Cumulus",
+      "poem": "My daughter points and asks what that one's called\u2014\nthe one that looks like nothing I have named.\nI tell her: cumulus. She says it's flawed,\nthat it looks more like something that's been blamed.\n\nShe's right. It's shabby, torn along one side,\nthe way a pillow looks when you have used\nit long enough that feathers try to hide\ninside the casing, and the shape feels bruised.\n\nI show her stratus next\u2014the blank gray sheet\nthat won't break open, won't let anything through.\nShe nods. She knows that one. She meets\nit every morning in the mirror, too.\n\nWe find a cirrus high up, thin and frayed,\nlike someone's good intention going cold.\nI watch her study what the light has made\u2014\nthe names I'm giving her, the sky we hold.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000151",
+      "topic": "two strangers sharing an umbrella",
+      "form": "free verse with crisp line breaks",
+      "title": "Shared Shelter",
+      "poem": "Two of us under nylon that smells like garage,\nher shoulder touching mine because there's no choice.\nRain hammers the curve. A car hisses past.\nShe shifts her weight. I grip the plastic handle tighter.\n\nWe don't know each other's names.\nWe're both late for something.\nHer phone buzzes. She ignores it.\nMy shoes leak at the seams.\n\nThe umbrella tilts. Cold water finds my neck.\nShe adjusts without asking. Our hips nearly touch.\nA man with a briefcase runs past us,\ngetting soaked, choosing speed over shelter.\n\nWe watch him disappear into the downpour.\nNeither of us moves to part ways.\nThe storm is still young. The crosswalk light\nkeeps blinking red, then green, then red again.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_001128",
+      "topic": "a tailor's chalk mark on dark wool",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Chalk Mark",
+      "poem": "The tailor's thumb has pressed the stick of white\nagainst the nap, and now a ghost line runs\nfrom shoulder seam to cuff\u2014a path of light\nthat only he and I will see. The sun\n\nthrough the shop window catches it, and there\nit is: the place where fabric meets intent,\nwhere what I am becomes what I might wear,\nthe measurement of my own discontent.\n\nHe doesn't wipe it clean. Not yet. It stays\na promise or a warning on the weave,\ninvisible to anyone who plays\nat seeing me walk past. But I believe\n\nin chalk marks more than stitches. They confess\nthe work before the work, the naked guess.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 16,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000105",
+      "topic": "a letter found inside a library book",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "Bookmark",
+      "poem": "I found a letter folded in the spine\nof someone's 1987 copy of Beloved\u2014\na Visa bill, a note in blue ballpoint:\n*Don't come home. I've taken what I'm owed.*\n\nThe postmark said Milwaukee. There were stains\n(coffee, maybe, or the years had done their work)\nalong the creases where the paper bent.\nA pressed-flower bookmark held its place\u2014\n\npage 217, where Sethe's lost her mind.\nThe library stamp said it was due back\nfour decades prior. I held it like a thing\nthat still might detonate, might still be hot.\n\nI should have left it there, slipped it back\nbetween the pages where the past sleeps safe.\nInstead I read it twice, then three times more,\na stranger looking through another's door.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 17,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000763",
+      "topic": "a tailor measuring a wedding suit",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the Groom",
+      "poem": "Dear Michael, I have your jacket on the form\u2014\nthe shoulders sit too wide. I'm taking in\na quarter inch on each side. The warm\ngrey wool breathes better now, less thin\n\naround the chest. You always did hunch forward,\nso I'm sloping the pitch another half.\nThe lapels catch light like they should, reward\nthe eye. I can already hear you laugh\n\nand say it's perfect while you check your phone.\nThe sleeves need hemming\u2014you're all arms and wrist,\nlike your old man. I've seen the way you've grown\ninto his restlessness. Don't miss\n\nwhat happens when a thing is made to fit.\nThe thread knows things the wearing never will.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 18,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000684",
+      "topic": "an aquarium after the visitors leave",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Closing Time",
+      "poem": "The filter hums its steady, measured drone\nwhile children's fingerprints fade from the glass.\nA neon tetra hangs beside a stone,\nindifferent to the dark that's come to pass.\n\nThe castle ornament lists slightly right\u2014\nsome kid pressed hard against the tank today.\nThe angelfish ignores the dimming light,\nmouth opening and closing the same way.\n\nI count the bodies: all of them still here.\nThe snails have left their silver, broken trails.\nOne goldfish rises to the surface near\nthe spot where someone tapped it with their nails.\n\nI watch them watch the nothing that they see\u2014\ntheir small dark eyes, their fins' mechanical sway.\nThey do not know that they belong to me,\nthat I will come back here the following day.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 19,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_000373",
+      "topic": "a mountain road blocked by fog",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter from the Ridge",
+      "poem": "Dear M., I've stopped the car at mile-post nine\nwhere fog has swallowed everything ahead\u2014\nthe road, the valley, even the white line\nthat marks the center. I can't see it spread\n\nor rise or settle. It just *is*, a wall\nof nothing I could touch if I rolled down\nthe window. Somewhere past it, past it all,\nyour town sits waiting. I've turned back to town.\n\nI know you'll say I should have pushed on through,\nthat fog is just air we've forgotten how\nto see across. You always pushed on through\nthe dark things. That's the difference now, M.\u2014now\n\nI'm sitting in the quiet with the heater\nrunning. I'll write you when I see the road.\nIt may take hours. I've become a reader\nof fog. That's all I'll say. I'm in no mode\n\nfor bravery today. Forgive the coward\nwho loves you from the mountain, fog-delayed.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 20,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000480",
+      "topic": "a crow watching a funeral procession",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Crow on Maple Street",
+      "poem": "A crow watched from the telephone wire\nas six of them came down the block,\ntheir dark suits matching his attire,\ntheir footsteps keeping steady knock.\n\nHe'd seen this show before\u2014the flowers,\nthe slow procession, bent-backed kin.\nHe'd waited through the graveyard hours\nfor bodies opened, flesh worn thin.\n\nBut this one was a child, he noted.\nSmall coffin, smaller steps behind.\nThe mother's face had bloated, devoted\nto nothing but the one they'd find\n\nwould not come back. The crow knew better\nthan to hope. He knew the score:\nthe flowers fade, the bones grow wetter,\nand hunger opens up a door.\n\nHe ruffled black against the winter,\nindifferent as a nail,\nand watched them disappear around the corner\u2014\njust another local tale.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

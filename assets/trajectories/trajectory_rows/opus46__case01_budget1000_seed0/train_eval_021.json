@@ -1,0 +1,226 @@
+{
+  "run": "opus46__case01_budget1000_seed0",
+  "call_idx": 21,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000201",
+      "topic": "migrating birds over a parking lot",
+      "form": "imagist poem focused on concrete details",
+      "title": "October Migration",
+      "poem": "The birds arrive in uneven chevrons,\ntheir calls sharp against the fluorescent hum.\nBelow them, the asphalt holds heat\u2014\na black mirror reflecting nothing but themselves.\n\nA shopping cart sits abandoned near the curb,\none wheel spinning slowly in the wind.\nThe birds don't hesitate.\nThey move through the column of air above the lot\nthe way water moves around a stone.\n\nA woman exits the supermarket,\nplastic bags cutting into her palms.\nShe looks up for a moment,\nthen down again at the pavement.\n\nThe birds thin into a single line,\nthen scatter toward the tree line.\nBy the time she reaches her car,\nthey are already impossible to see.\n\nOnly their sound remains\u2014\nthat urgent, unreadable language\ndissolving into the usual noise:\nengines, doors closing, the beeper at the entrance.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000401",
+      "topic": "a radio playing in another apartment",
+      "form": "elegy without overt sentimentality",
+      "title": "Through the Wall",
+      "poem": "The radio next door plays something old,\nA jazz tune crackling through the plaster thin.\nI hear the trumpet's worn and brazen gold,\nThe drum that marks a rhythm deep within.\n\nI do not know who listens on that side,\nWhat loneliness or habit brought them there.\nThe static rises like a gentle tide\nBetween us\u2014less a wall than common air.\n\nSome nights the volume drops to almost nothing,\nA whisper at the edge of what I hear.\nI wonder if the person there is suffering,\nOr if they simply want the sound so near.\n\nThe song ends. Silence settles like a guest.\nI press my palm against the wall to rest.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000708",
+      "topic": "a vending machine glowing in a motel hallway",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Machine at 2 AM",
+      "poem": "The vending machine hums its electric song,\nA neon shrine in the motel's dark hall.\nIts fluorescent face glows sharp and strong,\nCasting blue shadows on the cinderblock wall.\n\nBehind the glass, the rows of candy gleam,\nNeat soldiers in their wrappers, bright and still.\nA drunk man stops before this glowing dream,\nHis finger trembling as he reads each bill.\n\nHe presses C-7 but nothing falls.\nHe tries again. The machine swallows coins.\nOutside, the highway stretches through the sprawls,\nAnd somewhere down the line, his wife joins\n\nThe silence of the room he'll never find.\nThe machine blinks on. Indifferent. Blind.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000014",
+      "topic": "a train station after midnight",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "The 2:47 AM Station",
+      "poem": "The fluorescent hum that no one stops to hear.\nThe man in the corner counting coins again.\nThe woman whose suitcase won't close at the seam.\nThe bench with one leg shorter than the rest.\nThe digital board that clicks and never lies.\nThe coffee that's been sitting since the evening shift.\nThe teenage girl texting someone who won't text back.\nThe janitor pushing his cart through the halls.\nThe announcement that echoes but no one boards.\nThe tiles that reflect nothing but their own gray.\nThe clock that moves slower than it should.\nThe couple not speaking, their shoulders turned.\nThe lost child asking the wrong person for help.\nThe train that arrives, pauses, and leaves empty.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000111",
+      "topic": "rain on a hospital window",
+      "form": "imagist poem focused on concrete details",
+      "title": "Hospital Window",
+      "poem": "The rain finds its own path down the glass,\nNot straight, but wandering like thought itself.\nA droplet catches on the frame's worn edge,\nThen slides past the reflection of fluorescent light.\nBelow, the parking lot gleams black and silver.\nA nurse walks quickly, shoulders hunched against it.\nThe window fogs where someone's breath has touched it\u2014\na small circle of warmth that shrinks as the room cools.\nOutside, the world continues its wet percussion.\nInside, machines beep their steady arithmetic.\nThe rain does not distinguish between them.\nIt simply falls, collects, and finds the way down.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000027",
+      "topic": "a childhood kitchen remembered years later",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "Mother's Hands",
+      "poem": "The kitchen light was always slightly dim,\nA bulb she never bothered to replace.\nI see her there, her edges growing slim,\nThe flour dust upon her tired face.\n\nShe'd knead the dough with both her weathered hands,\nAnd I would sit upon the wooden stool,\nWatching her work through all her small commands,\nLearning the trade without a formal school.\n\nThe radio would play some song from then,\nHer voice would hum along without the words.\nI'm older now\u2014I cannot go back when\nShe was alive, and I was still unheard.\n\nBut in my own kitchen, hands like hers,\nI knead the dough, and something in me stirs.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 2.0,
+      "prompt_id": "poetry_topics_forms_v1_001110",
+      "topic": "a language class practicing apologies",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "Sorry Practice",
+      "poem": "The teacher writes on the whiteboard: \"I'm sorry that...\"\nTwenty students lean forward, pencils poised.\nMaria practices: \"I'm sorry that I lied.\"\nHer voice cracks on the word \"lied.\"\n\nTommy reads his sentence like a script:\n\"I'm sorry that I hurt you.\" Flat.\nThe teacher nods. \"Again. Feel it this time.\"\nHe tries. His jaw tightens. \"I'm sorry that I hurt you.\"\n\nOutside, rain hammers the classroom windows.\nInside, Jamal whispers his apology\nto an empty desk where his best friend sat\nbefore the fight, before the silence.\nThe words taste like copper. Like swallowing.\n\nThe bell rings. Papers scatter.\nBut Maria stays, erasing her sentence\nfrom her notebook, writing it again\u2014\nslower now, like she means it.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000074",
+      "topic": "a lighthouse during a power outage",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "The Lighthouse Fails",
+      "poem": "The light goes out at nine o'clock. The bulb\nthat burned for seventeen years just dies.\nNo warning flicker, no amber fade\u2014\njust sudden dark where there was ordered bright.\n\nThe keeper calls the district office. Wait.\nThe keeper calls again. Please hold. Again.\nThe boats still come. The rocks still wait below.\nThe fog rolls in the way it always does.\n\nBy midnight, men arrive with tools and curses.\nThe wiring's burned. The transformer's shot.\nThey speak of budget cuts and deferred maintenance,\nof schedules, permits, three weeks minimum.\n\nThe keeper stands and watches nothing happen.\nThe dark is thick. The dark is everywhere.\nThe foghorn sounds\u2014that still works, at least.\nThat awful bellow every thirty seconds.\n\nHe thinks of the light's geometry,\nhow it swept and swept and never quit,\nhow nothing human could match that rhythm.\nHow the darkness knows no rhythm at all.\n\nBy dawn, a fishing boat has missed the turn.\nThey find it on the rocks. Two men are gone.\nThe district office sends a memo: temporary bulb arriving Tuesday.\n\nThe keeper does not read it.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000811",
+      "topic": "a rooftop garden above traffic",
+      "form": "free verse with crisp line breaks",
+      "title": "Rooftop Garden",
+      "poem": "Tomatoes ripen above the gridlock,\ntheir skins blushing red while horns\nbleat eight stories below.\nI planted these in April,\nbefore the heat pressed down,\nbefore I learned my wife was leaving.\n\nThe basil still grows anyway,\nits leaves unconcerned with my hands shaking\nas I pinch them for dinner I'll eat alone.\nA bee lands on the oregano\u2014\nhow did it find this concrete island?\u2014\nand I think about small migrations,\nabout finding what you need\nin the wrong part of the city.\n\nThe traffic never stops.\nThe garden never cares.\nTomorrow I'll water again,\nthis stubborn green thing\nI coaxed from nothing,\nthis proof that something stays.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000722",
+      "topic": "a comet seen from a nursing home window",
+      "form": "short lyric poem",
+      "title": "The Visitor",
+      "poem": "An old woman points toward the winter sky,\nHer finger trembling at the nursing home glass.\nA comet trails its tail of light up high,\nA thing she'll see once more before she'll pass.\n\nThe nurse beside her checks the vital signs,\nUnmoved by heavens burning in the dark.\nBut Margaret remembers other times\nWhen wonder was enough to leave a mark.\n\nHer husband's been gone fifteen years or more,\nThe children visit less than once a year.\nShe's memorized the patterns of the floor,\nThe lunch cart's rattle, voices sharp and sheer.\n\nBut now this ancient ice and fire streams,\nAnd for one moment, she still has her dreams.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000666",
+      "topic": "a city bus crossing a bridge at sunrise",
+      "form": "imagist poem focused on concrete details",
+      "title": "The 6:47 Crossing",
+      "poem": "The bus lurches forward on the bridge at dawn.\nA man grips the silver pole, knuckles white.\nBelow, the river moves in pewter bands,\ncatching the first light like broken glass.\n\nThe driver's hands are steady on the wheel.\nA woman sleeps against the scratched window,\nher forehead leaving a small mark of warmth\nthat fades as the bus climbs into the sun.\n\nThe metal seats are empty except for three:\nthe sleeping woman, the man with white knuckles,\nand an old woman holding a paper bag\nthat smells of bread. She does not look up.\n\nThe bridge spans water that cannot be crossed\nexcept this way\u2014forward, metal and glass,\ncarrying what it carries across the light.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000253",
+      "topic": "a child learning the names of clouds",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to My Father on Cloud Names",
+      "poem": "Dear Dad, today she pressed her face to glass\nand asked me what the white shapes meant up there.\nI told her: cumulus\u2014the ones that pass\nlike sheep, like cotton, drifting through the air.\n\nShe laughed and found a dragon in the blue,\nthen pointed at the gray that filled the west.\nI said that one was stratus, stretched and true,\na blanket tucked across the sky's broad chest.\n\nShe wanted more names, more words to make them real,\nmore ways to hold them as they slipped away.\nI gave her cirrus, wispy, thin as steel,\nand watched her catalog the sky all day.\n\nYou always knew the names of things by heart.\nShe has your gift for seeing things apart.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000163",
+      "topic": "two strangers sharing an umbrella",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "The Umbrella",
+      "poem": "Dear you, who should have been the one beneath\nThis borrowed shelter on the rainy street,\nA stranger took your place without belief\nThat I would let their shoulder come so neat.\n\nWe walked in silence, edges almost touching,\nThe fabric drum above our heads grown loud.\nI felt their warmth, their careful, gentle clutching\nOf the wooden handle, shoulders bowed.\n\nThey asked directions to a place I knew.\nI pointed left, they nodded, stepped away.\nThe rain came harder as they left my view\u2014\nI should have offered them another day.\n\nBut you would say I'm kind enough to strangers\nWhile keeping you at such careful distances.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000251",
+      "topic": "a child learning the names of clouds",
+      "form": "elegy without overt sentimentality",
+      "title": "Cumulus",
+      "poem": "The child points upward at the shifting white,\nAnd I tell her the names that humans made.\nCumulus, stratus, cirrus\u2014words of light\nThat map the sky like borders on a fade.\n\nShe learns to read the clouds the way the old\nLearn names of grandchildren they'll never meet,\nEach formation precious, bright, and cold,\nA catalog of what will not repeat.\n\nToday she saw a castle made of gray,\nTomorrow it will be a ship, then dust.\nI give her language for the things that stray,\nAs if a name could slow what turns to rust.\n\nShe holds the words like coins inside her hand\u2014\nSmall currency for skies she'll understand.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000640",
+      "topic": "wild horses near a radio tower",
+      "form": "fragmentary modern lyric",
+      "title": "Signal",
+      "poem": "The horses don't flinch at the tower's hum,\nits red light blinking through the dust they raise.\nThey move in threes across the alkali flat,\nmanes matted with salt, eyes fixed on nothing\nwe can name. The electromagnetic field\nhums at a frequency their bodies know\nthe way they know water is north, the way\nthey know which grass will kill them. A stallion\nstops mid-stride. His ears rotate like dishes\ntuning in to something we broadcast\nwithout meaning to\u2014our loneliness,\nour hunger for contact across distance.\nThe tower amplifies and amplifies.\nBelow, the horses lower their heads to graze,\nunbothered by our need to be heard.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 16,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000814",
+      "topic": "a rooftop garden above traffic",
+      "form": "prose poem with poetic compression",
+      "title": "The Garden Above Noise",
+      "poem": "Here among the raised beds, tomato vines climb toward nothing but sky. Below, the arterial streets pulse with metal and exhaust, but up here the air tastes of soil and rain-soaked leaves. A woman in a surgical mask kneels between the peppers, her gloved hands dark with earth. She does not look down. The city roars its constant hunger\u2014horns, sirens, the percussion of ten thousand errands\u2014but the basil does not flinch. It grows anyway, serene, indifferent to the urgency below. She picks a leaf, crushes it between her fingers, and the scent rises: green, alive, a small rebellion against the gray. The pigeons circle overhead, mistaking this green rectangle for something wild. She lets them. In the planter nearest the edge, a single sunflower leans its heavy head toward the clouds, its face turned away from the city entirely, asking nothing of the world except the light that falls on it with the same abundance it falls on everyone.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 17,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000646",
+      "topic": "a choir practicing in an empty school",
+      "form": "free verse with crisp line breaks",
+      "title": "After Hours",
+      "poem": "The fluorescent hum cuts through their voices.\nSixteen of them in the cafeteria, folding chairs\nscraping linoleum. Mrs. Chen raises her hand\u2014\none, two, three\u2014and they begin again,\nthe passage where two sopranos crack\non the same high note, where they always crack.\n\nOutside, the parking lot empties.\nA janitor's cart waits by the gymnasium.\n\nThey sing about winter, about fields of snow,\nabout things none of them have really seen.\nTheir mouths make the shapes. Their diaphragms\npush air through dusty vocal cords.\nOne boy in back thinks about his shift at Target.\nA girl in front thinks about nothing.\n\nMrs. Chen's baton catches the light.\nOne, two, three. Again.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 18,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000410",
+      "topic": "the moon over a laundromat",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Moon Above the Wash",
+      "poem": "The moon hangs over the laundromat's bright sign,\nA silver coin above the fluorescent glare.\nInside, a woman folds her sheets in line,\nHer daughter sleeps across a plastic chair.\n\nThe dryers tumble clothes in spinning heat,\nWhile outside, clouds drift slowly past the moon.\nA man feeds quarters in with tired feet,\nHis uniform still damp. He'll leave too soon.\n\nThe moon has seen a thousand nights like this\u2014\nThe late-night washing of the working poor,\nThe small fluorescent box where no one's missed,\nThe folding tables, the linoleum floor.\n\nBut when she glances up and sees it there,\nThe moon makes beautiful the midnight air.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 19,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000724",
+      "topic": "a comet seen from a nursing home window",
+      "form": "prose poem with poetic compression",
+      "title": "Visitor",
+      "poem": "The comet hangs above the parking lot like a question mark drawn in ice. Margaret presses her forehead to the glass, her breath fogging the pane. The nurses said it wouldn't come again in her lifetime, but here it is anyway, indifferent to what they promised. Below, the asphalt gleams under sodium lights. A car door slams. Someone's grandson leaves without saying goodbye. She watches the comet's tail stretch across the black\u2014a brushstroke, a wound, a road. Her hands are spotted and thin against the sill. She thinks of her husband's hands, how they felt warm in winter. The comet doesn't care about any of this. It never cared. It simply came back, bright and exactly on time, the way nothing else in this room ever does. She stays at the window long past visiting hours, her nightgown loose around her shoulders, waiting for it to move closer or fade. It does neither. It simply burns there, indifferent and eternal, while she breathes against the glass.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 20,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000476",
+      "topic": "a crow watching a funeral procession",
+      "form": "elegy without overt sentimentality",
+      "title": "The Crow at Graveside",
+      "poem": "A crow perches on the iron gate,\nIts feathers catching light like polished stone.\nThe mourners file in couples, moving straight,\nAnd it regards them with a tilted bone.\n\nIt does not weep or understand the rite,\nThe flowers placed, the words that drift like dust.\nIt only sees the gathered mass in white,\nThe way that living things return to rust.\n\nThe priest intones; the crow cocks its black head.\nA piece of something glints between the stones\u2014\nNot prayer, not grief, but what the mourners shed:\nA button, dropped among the dead and bones.\n\nIt hops closer with its careful tread,\nIndifferent to the sorrow of the dead.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

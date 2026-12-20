@@ -1,0 +1,281 @@
+{
+  "run": "haiku45__case03_budget1000_seed1",
+  "call_idx": 7,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000538",
+      "topic": "the quiet after fireworks",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "What I Didn't Tell You",
+      "poem": "The neighbors' dog has stopped shaking.\nI'm sitting on the back step where you used to leave\nyour shoes\u2014still damp from the creek, still there\u2014\nand the sky is exactly the color it was before,\nwhich somehow feels like a betrayal.\n\nYou would have hated the noise, the way\neach burst made you flinch and reach\nfor my hand like you were falling.\nInstead you stayed in the house with the windows closed,\nand I stayed out here pretending\nthe light didn't matter more because you weren't seeing it.\n\nNow there's only the cicadas tuning up again,\nand my ears ringing with the absence of sound,\nand your shoes getting damper in the dark\nbecause I can't bring myself to move them.\n\nI want to tell you that quiet isn't peace.\nIt's just what's left when everyone stops trying.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000684",
+      "topic": "an aquarium after the visitors leave",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "After Hours",
+      "poem": "The tanks go quiet in a way that isn't peaceful\u2014\nmore like the held breath before a verdict.\nI'm restocking the pH strips when I notice\none angelfish nosing the glass corner\nwhere children pressed their foreheads all afternoon,\nleaving smudges I'll wipe away in ten minutes.\n\nThe fish doesn't know they've gone.\nIt knows the light changed. The rhythm broke.\nIn the dark room, the filters sound\nlike someone's lungs, mechanical and patient,\nand I think about how we come here to watch\nsomething contained, something that can't escape us,\nthen leave feeling briefly less alone.\n\nThe angelfish turns. Its stripe catches\nthe low emergency exit glow\u2014\na flash of silver, quick as recognition,\nthen back to the dark water where it swims\nthe same figure-eight it swam at noon,\nbefore and after, indifferent either way.\nI recognize something in that indifference.\n\nI wipe the glass. My own reflection\nsurfaces like a fish I hadn't noticed\nwas there the whole time, looking out.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000615",
+      "topic": "a closed amusement park in rain",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "What Stays Open",
+      "poem": "The Ferris wheel turns on nobody's dime,\ncreaking like a ship in the dark.\nRain hammers the ticket booth where I worked\nsummers I needed the money\u2014\nthe register's still there, sticky with something\nthat was probably Coke in 2008.\n\nI came back because my daughter asked\nwhat it was like, the place I talked about.\nI showed her the bumper cars, their paint\nchipped like old paint on a porch,\nthe carousel horses with their brass poles\ntarnished to the color of old teeth.\n\nShe didn't understand why we couldn't ride.\nI didn't explain about the mall that opened,\nthe shift to screens, the way\njoy gets renovated into obsolescence.\n\nInstead I bought her a snow cone\nfrom the concession stand\u2014it still works,\nstill has that syrup, that ice\u2014\nand we sat under the awning\nwhile the rain came down on the midway,\non the empty booths with their thrown rings,\non the place where I learned\nthat the only ride that never stops\nis the one you don't want to be on.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000567",
+      "topic": "snow melting from a statue",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Stone Remembers Heat",
+      "poem": "I've stood here thirty winters watching snow\ncling to her marble shoulders, fill her palms\nlike she's collecting something she once lost.\nToday the thaw begins\u2014I see it first\nalong the seam where her neck meets her collarbone,\na darker line, the stone beneath emerging\nlike a scar. The ice slides in sheets, crashes\ninto the iron fence with sounds like breaking glass.\nShe was my mother's gift to the city,\ncast from plaster, carved in stone, made permanent\nthe way my mother thought all beauty should be.\nBut nothing holds. The water runs in rivulets\ndown her face\u2014I almost call it weeping,\nthen stop myself. It's physics. Expansion,\ncontraction. The freeze that cracks us open\nis the same force that sets us free.\nI touch the wet stone where her hand extends,\nstill empty after all these years,\nstill reaching toward whatever thaws us.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000520",
+      "topic": "a kitchen light seen from the street",
+      "form": "fragmentary modern lyric",
+      "title": "Amber",
+      "poem": "The kitchen light at 6 a.m. is the color of weak tea,\nand I'm standing on the curb with coffee I can't finish,\nwatching someone else's morning happen\nbehind the window's thin shield of glass.\n\nA hand\u2014I don't know whose\u2014reaches for the cabinet.\nThe light swings slightly as they move.\nIt's not a metaphor. It's just a hand.\nJust a light. Just the fact that I'm here\nand they're there, separated by a pane and a property line\nand the weight of not knowing anything about them.\n\nThe hand disappears. The light stays.\nIt occurs to me that this is what witness means\u2014\nnot understanding, but seeing.\nThe cup gets set down. Steam rises, or doesn't.\nI can't tell from here.\n\nI finish my coffee anyway.\nThe light is still burning when I turn to leave.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000925",
+      "topic": "a telescope pointed at a cloudy sky",
+      "form": "fragmentary modern lyric",
+      "title": "What I Paid For",
+      "poem": "The lens collects nothing but gray\u2014\na blank check written to the sky.\nI've driven two hours to this ridge,\nset up the tripod on frost-locked ground,\nand now I'm staring at a wall\nmy eyes could have found anywhere.\n\nThis is the part they don't tell you.\nNot the discovery. The vigil.\nThe way you can want something\nso badly the not-having\nbecomes its own kind of seeing.\n\nInside the tube: a perfect mirror,\npatient, useless, aimed at clouds\nthat won't break apart for anyone.\nMy breath fogs the eyepiece.\nI could lower it, drive back,\ntell myself the timing was wrong.\n\nInstead I stay. Let the cold\nwork its way through my ribs.\nThere's something honest about this\u2014\na man with expensive glass\nlearning what the sky already knew:\nthat sometimes the wanting matters more\nthan what you wanted.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000374",
+      "topic": "a mountain road blocked by fog",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What the Road Refuses",
+      "poem": "The fog rolls in at mile marker seven, thickens,\nand I cannot see the next curve.\nThe fog rolls in and swallows the guardrail,\nthe painted line, the gravel shoulder.\nThe fog rolls in and I grip the wheel tighter,\nfoot lifted from the gas, breath held.\nThe fog rolls in and erases the truck ahead of me,\nerases the town I was driving toward,\nerases the reason I started driving at all.\nThe fog rolls in and I remember my mother\nsaying *turn back* when things got unclear,\nbut I am not the person who turns back.\nThe fog rolls in and I am crawling,\nten miles per hour, hands aching,\nstaring into a wall that gives nothing back.\nThe fog rolls in and the road beneath me\nbecomes theoretical\u2014I am trusting\na line I cannot see, a direction I cannot verify,\nmoving forward only because\nI have already come too far\nto admit I never knew where I was going.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000364",
+      "topic": "a mountain road blocked by fog",
+      "form": "prose poem with poetic compression",
+      "title": "The Road Stops Thinking",
+      "poem": "I've driven this route for seventeen years, and today the fog doesn't lift\u2014it *arrives*, thick as breath against the windshield, erasing the next fifty feet completely. I know what's ahead: the hairpin turn near Granite Ridge, the pull-off where my daughter threw up after eating too many huckleberries, the mile marker where my ex-husband once pulled over to cry about his father. But knowing doesn't matter. The headlights find nothing but white, that particular white that isn't empty but *full*, pressing back. Other drivers idle behind me, their red taillights visible through the murk like small, patient animals. I could inch forward\u2014people do, crawling through these cloud-roads all the time\u2014but something in me won't. The mountain has simply decided not to be seen today, and I understand, sitting here with my hands on the wheel, that this isn't obstacle or delay. This is the road being honest. All the other days I've driven it confidently, certain of what lay ahead, I was guessing too. The fog just made it visible.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001028",
+      "topic": "a campfire ring filled with rainwater",
+      "form": "meditative poem with a turn near the end",
+      "title": "What Collects",
+      "poem": "The fire ring holds yesterday's rain\u2014\na perfect mirror of sky, so still\nI can count the soot marks on the stones,\neach one a night we sat here\ntalking ourselves into smaller truths.\n\nThe water trembles when I kneel.\nMy face breaks into pieces, reassembles.\nA leaf floats past like a tiny boat\nno one is steering, and I think\nhow we convinced ourselves the flames\nmeant something permanent, how we stayed\nuntil the logs collapsed into themselves.\n\nNow the ring is a vessel.\nNow it asks nothing.\n\nThe sun moves behind the treeline\nand suddenly I'm not looking for my reflection anymore\u2014\nI'm listening to the water\nhold the light a moment longer,\nand I understand: some things\ndon't need burning to be sacred.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000342",
+      "topic": "a grandmother's sewing drawer",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "What She Kept",
+      "poem": "I found the drawer still smelling of her hands\u2014\nthat particular dust, lavender and machine oil,\nthe kind of dark that never quite leaves fabric.\nForty years of thread wound on wooden spools,\ncolors she'd chosen for other people's lives:\nnavy for my father's work shirts, the green\nshe picked for my mother's Easter dress,\neven the cream she used to mend my blanket\nwhen I was small enough to need such things.\n\nBut here\u2014here in the back, tangled together,\nwere scraps she'd cut from her own clothes.\nA strip of the blue dress she wore the day\nshe told me she was leaving the marriage,\na fragment of the red she had on\nwhen she came back. Buttonholes and seams,\nthe small failures she'd saved instead of discarding.\n\nI held them like evidence. Like she'd been keeping score\nof every time she'd unraveled and stitched herself\nback together, and wanted someone eventually to know\nit wasn't seamless, that the seams showed,\nthat she'd kept the scraps anyway.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000002",
+      "topic": "a train station after midnight",
+      "form": "short lyric poem",
+      "title": "The 2:47 to Nowhere",
+      "poem": "The fluorescent hum settles in my teeth.\nI'm watching a woman fold her coat\nthe way you fold something you'll need\nin the morning\u2014careful, purposeful\u2014\nthough her eyes say she won't be here then.\n\nThe schedule board clicks and stammers.\nDelays announce themselves like apologies\nnobody asked for. A man reads the same\nparagraph three times, his finger moving\nbut his mind somewhere the train can't reach.\n\nI know this waiting. I've become it\u2014\nthe way my hands grip nothing,\nthe way I count the benches instead of seconds,\nas if the number might prove I'm still here,\nstill choosing this departure.\n\nOutside, the tracks hold their shine.\nA train passes without stopping.\nWe don't look up. We don't have to.\nThe ones who leave are rarely the ones\nwho say goodbye.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000186",
+      "topic": "a phone booth in a desert town",
+      "form": "imagist poem focused on concrete details",
+      "title": "Last Booth on Mojave Street",
+      "poem": "The phone booth stands alone on the corner\nwhere the sidewalk cracks into a map of nowhere\u2014\nits metal frame oxidized to the color of old blood,\nthe door hanging open like a mouth mid-sentence.\n\nInside, the number pad is missing three keys.\nThe cord dangles, severed. A wasp nest\nfills the upper corner, geometric and perfect,\nno one living there anymore.\n\nI touch the coin slot.\nIt's still warm from the sun.\n\nSomeone scratched their name into the metal:\nTONY + CAROL, 1987.\nThe letters have worn smooth.\nI don't know if they stayed or left.\n\nThe booth casts a shadow that reaches\nto the middle of the empty street.\nA tumbleweed rolls past the glass.\nThe desert hasn't bothered to reclaim it yet\u2014\n\njust let it stand,\na monument to the last person\nwho thought distance could be shortened by dialing,\nwho believed someone was waiting\non the other end.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000170",
+      "topic": "a garden after everyone has moved away",
+      "form": "narrative poem in compact stanzas",
+      "title": "What Remains",
+      "poem": "The tomato stakes still lean the same way,\nrust blooming where my father's hands\nleft their oils. The fence he mended\nholds. Weeds have claimed the lettuce rows\u2014\nnot aggressively, but with the patience\nof things that don't need permission.\n\nI walk between what was planted\nand what has chosen to grow instead.\nThe raspberries have gone wild,\ntheir canes thick as a child's wrist,\nbearing fruit no one will pick.\nThey'll freeze on the branch, ferment,\nfeed the wasps into autumn.\n\nHere's what I didn't expect:\nthe garden doesn't miss us.\nThe soil doesn't crater or harden.\nInstead it softens, holding its breath,\nready to receive anything\u2014\neven the seeds we never meant to plant,\nthe ones the wind brings,\nthe ones that know better than we do\nwhat this ground is for.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001062",
+      "topic": "a moth trapped inside a lampshade",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "What I Know Now About Light",
+      "poem": "I've been circling this same hot diameter\nfor three hours, maybe longer\u2014time dissolves\nwhen you're trapped inside your own desire.\nThe bulb throws everything upward, and I throw\nmyself against the seams, the stitched edges\nwhere the world should open. My wings\nare singed somewhere along the leading edge;\nI can feel the difference in how I angle,\nhow I fall. There's a geometry to this cage\nI never learned\u2014the way heat rises only\nto meet the cloth that holds it, traps it,\nmakes it dance. Outside, I know, there's darkness.\nReal darkness. Not this false gold\nthat tastes like burning when I'm close enough.\nI remember the screen door, the night it opened,\nhow stupid I was to think this brightness\nmeant something other than the ending\nof everything that made me want to fly.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000337",
+      "topic": "a grandmother's sewing drawer",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Drawer That Stuck",
+      "poem": "I knew you by the sound first\u2014that wooden\ncomplaint, the way you'd catch halfway open\nand require my small hand to jiggle the knob\nwhile Grandma stood patient in her kitchen,\nwaiting for me to retrieve the needle she'd mislaid.\nInside: a geography of her life in thread.\nSpools of burgundy from the dress she made\nmy mother in 1967. White cotton, yellowed\nat the edges, wound around a cardboard tube\nso many times her fingers had left permanent grooves.\nButtons she'd saved from coats long donated,\nstill bearing the ghost-shape of their buttonholes.\nA thimble small enough for a child, which she'd\nlet me wear, pressing it into the fleshy part\nof my thumb like a tiny crown. I remember\nthe smell\u2014machine oil and the particular staleness\nof thread that's been folded and stored\nfor decades, fibers remembering their factory,\ntheir purpose before they became hers.\nNow I own that drawer. It still sticks.\nI don't oil it. I like the small struggle,\nthe way it asks me to slow down, to remember\nher hands teaching mine which way the needle goes.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 16,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000354",
+      "topic": "neon reflected in puddles",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "After the Bar Closes",
+      "poem": "I watch the neon bleed into the gutter\u2014\npink and electric blue fracturing across\nthe rain-slick pavement where I'm standing,\nalone, waiting for the car I called.\nThe sign above the doorway stutters,\nspelling out a name I'll forget by morning,\nand in the puddle at my feet\nthe letters bend and swim like something\nalive, like they're trying to tell me\nI should have left an hour ago,\nbefore the last drink, before\nthe conversation that went nowhere.\nA car passes and the reflection shatters\ninto a thousand neon pieces, then reforms\u2014\nthe same word, the same light, patient,\nwaiting for me to look away first.\nI don't. The cold is starting now,\nseeping through my coat, and still\nthat pink keeps burning in the water,\nstubborn, electric, refusing to disappear\neven as I turn to leave it there,\nstill glowing, still trying to name\nsomething I can't quite remember\nwanting to find.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 17,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000485",
+      "topic": "a greenhouse in late autumn",
+      "form": "narrative poem in compact stanzas",
+      "title": "What She's Keeping",
+      "poem": "The glass has clouded into something opaque\u2014\ndust, maybe, or the breath of all those mornings\nshe's stood here spraying down the tomato vines\nthat stopped producing in September.\nThe leaves are brittle. She knows this.\nShe waters them anyway, each stem a habit\nher hands have kept alive longer than the plant itself.\nOutside, the maples are nearly bare.\nA single red leaf presses against the far pane\nlike something trying to get in.\nShe doesn't move it.\nThe thermostat clicks on\u2014\nthat small electric gasp\u2014\nand she thinks about her sister\nwho moved to Phoenix, who called last week\nto say the desert blooms in ways she's never seen,\nthat you can forget what cold tastes like.\nShe touches a tomato leaf, brittle as old paper,\nand doesn't let go.\nThe heat comes up. The glass fogs.\nFor a moment, the world outside disappears completely,\nand she is alone in this bright, contained air\u2014\nnot alone, she thinks. Not yet.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 18,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000344",
+      "topic": "a grandmother's sewing drawer",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What She Kept",
+      "poem": "Bobbins of thread the color of her winter coat, navy wound so tight\nthe dye still bleeds if you wet your thumb.\nA thimble dented on one side where she pressed too hard\u2014\nwas she angry that day, or just hurried?\nNeedles threaded and abandoned, the silk still looped\nthrough the eye like a promise she forgot to finish.\nButtons in a tobacco tin, each one snipped from something\nshe'd worn until it thinned, until she couldn't save it anymore.\nScraps of fabric folded into thirds: the girl's first dress,\nthe kitchen curtains from 1987, something cream-colored she never named.\nA measuring tape curled like a snake in a corner,\nthe numbers worn pale from her fingers.\nScissors so sharp they could split a whisper,\nand she kept them wrapped in wax paper like evidence.\nChalk, seam ripper, a wooden spool with no thread left,\njust the ghost-weight of what had been there.\nAll of it arranged in that drawer the way some people keep\nphotographs or letters\u2014each object a day she held\nsomething broken and made it whole,\nor tried to, or gave up trying, and kept the pieces anyway.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 19,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000745",
+      "topic": "a scarecrow after harvest",
+      "form": "fragmentary modern lyric",
+      "title": "What He's Still Guarding",
+      "poem": "The crows came back anyway. They always do.\nHe stands in the stubbled field, straw leaking\nfrom his collar like he's slowly coming undone\u2014\nwhich he is. October light makes him\na darker thing than summer allowed.\n\nI don't know why I bothered tying him\nto the post again. The harvest's finished.\nThe grain's in trucks heading toward the silos.\nHis job was never real. Even then.\n\nBut this morning, walking the property line,\nI saw him from behind and thought: *still.*\n*He's still here, still holding that posture,*\n*still facing the direction nothing threatens anymore.*\n\nThe farmer two fields over burned his.\nSaid it was faster than taking it down.\nI watched the smoke. Something about that seemed\ncrueler than leaving it to weather into rags.\n\nThe scarecrow's button eyes\u2014two pieces\nof black plastic, nothing behind them\u2014somehow\nhold more loneliness than any face I know.\nHe won't move. Won't ask to leave.\nWon't understand why staying stopped mattering.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 20,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000793",
+      "topic": "a single shoe beside a canal",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "What I Found on the Towpath",
+      "poem": "Dear M,\n\nI'm writing because you asked me to notice things,\nand this morning I noticed a shoe\u2014your shoe, maybe,\nthough you've been gone three months and shoes don't wait.\nIt's the left one, burgundy leather creased at the toe,\nhalf-sunk in the mud where the canal darkens before the lock.\nThe lace is still tied. That detail keeps me writing.\n\nI stood there a long time, my coffee cooling,\nwatching the water move past it without comment.\nA jogger passed. A woman with a stroller.\nNo one else stopped. The shoe just sat there,\npatient as evidence, as a question I'm not answering.\n\nI could have fished it out. Instead I marked the spot\u2014\nthat twisted oak, the blue door of the cottage behind it\u2014\nand I'm telling you now, across whatever distance,\nthat something was left here deliberately or not,\nand I'm still standing where it was dropped,\nwondering if you wanted me to find it,\nor if you've already forgotten it was yours.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 21,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000465",
+      "topic": "a clock that stopped during a storm",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Storm Made It Honest",
+      "poem": "The grandfather clock quit at 3:47,\nright when the power died and the kitchen went black.\nMy mother kept walking past it for three days\u2014\npast the hands locked in that exact position,\npast the second hand that refused to twitch forward.\nShe wouldn't reset it. Wouldn't call an electrician.\nJust moved her coffee mug to the other counter\nso she wouldn't have to see what time\nshe was no longer keeping up with.\n\nOn the fourth morning, I reset it myself,\nfelt the mechanism shudder back to life,\nheard it resume its steady complaint: *tick, tick, tick*.\nShe didn't say anything when she found out.\nBut later I caught her staring at her wrist,\nat the watch that had kept running through everything,\nand I understood\u2014she'd wanted to know\nwhat the world looked like when nobody was counting.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 22,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000291",
+      "topic": "a small fire kept alive through the night",
+      "form": "imagist poem focused on concrete details",
+      "title": "Vigil",
+      "poem": "The ember sits in its nest of ash,\na coal the size of my thumbnail,\nstill breathing heat at 3 a.m.\n\nI add a stick\u2014pine, dry\u2014\nwatch the edges catch and darken,\nthen glow that particular orange\nthat means alive, means holding.\n\nMy shadow bends across the tent wall,\nenormous, useless.\nThe fire needs nothing from me\nbut this: the smallest stick at a time,\nthe patience to know when to feed it\nand when to let it think it's dying.\n\nBy dawn, it will have consumed\nthree handfuls of wood, transformed\nnothing into warmth, warmth into hours.\n\nRight now it asks only that I stay,\nthat I keep my eyes on the small\nbright thing, the way you might\nwatch a bird land on your open palm\u2014\nafraid to move, afraid to look away,\nknowing the exact moment\nit will decide to leave.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 23,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000966",
+      "topic": "a supermarket aisle during a blackout",
+      "form": "imagist poem focused on concrete details",
+      "title": "Fluorescent Dark",
+      "poem": "The freezer hums its last note, then nothing.\nMy hand reaches for milk I cannot see,\nfinds instead the condensation weeping\ndown glass that's already warming.\n\nA woman strikes a lighter three aisles over\u2014\nbrief orange, then the smell of her caution.\nThe aisle numbers glow dumbly on their metal stems,\nuseless alphabets in the dark.\n\nSomeone's cart rolls backward,\ngathering its small momentum.\n\nI stand between the dairy case and shelves\nof canned tomatoes I could not distinguish\nfrom canned peaches now, could not tell\nby touch alone what I'm holding.\nMy cart contains: butter, a box of pasta,\nthe idea of dinner that dissolves\neach time I try to move toward checkout.\n\nThe freezer air rises\u2014\nI feel it on my face like breath\nfrom something that was running all this time\nand has just stopped.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 24,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000977",
+      "topic": "a child's drawing taped to a refrigerator",
+      "form": "short lyric poem",
+      "title": "Magnetism",
+      "poem": "My daughter's crayon sun has bled\ninto the white space where I keep\nthe phone bill, the school calendar\u2014\na red circle with spikes like a sea urchin\nor something she saw once and couldn't name.\nBelow it, stick figures with triangular dresses,\none much smaller, floating slightly above the grass line.\nI know which one is me.\n\nThe magnet holds it there, one corner already\ncurling from the kitchen heat, from the steam\nof my morning coffee. She drew this\nthree days ago and hasn't asked about it since.\nBut I have stopped moving it,\nstopped letting it slip behind the others.\n\nSome mornings I stand here in my work shirt,\nmy keys already in my hand,\nand I cannot look away from how she made me\ntaller than everything else\u2014\ntaller than her sun,\ntaller than her small self,\nstill reaching anyway.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 25,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000233",
+      "topic": "the smell of oranges in winter",
+      "form": "meditative poem with a turn near the end",
+      "title": "December Grocery",
+      "poem": "The oranges are stacked in a pyramid\nnear the entrance where winter lets in cold.\nI'm choosing one, testing the skin's give\nunder my thumb, and the scent breaks open\u2014\nnot the fruit itself, but something\nmy body remembers: my mother's hands,\nhow she'd peel them at the kitchen table\nwhile I did homework, the oils\ndarkening her fingertips. She's been gone\nthree years now. I stand here\nin the fluorescent aisle, holding\nwhat I came for, and I realize\nI've stopped waiting for her voice\nin the background of my life.\nThe smell is still here. She isn't.\nAnd I find I'm not certain which loss\nI'm grieving anymore\u2014the woman,\nor the person I was when she existed.\nI buy four oranges. I don't know why.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

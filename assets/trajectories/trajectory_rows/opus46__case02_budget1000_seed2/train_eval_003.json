@@ -1,0 +1,61 @@
+{
+  "run": "opus46__case02_budget1000_seed2",
+  "call_idx": 3,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000558",
+      "topic": "snow melting from a statue",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "Thaw",
+      "poem": "The marble saint's upturned palm fills first\u2014\na small pond where the sun collects itself.\nWater runs the groove of her closed eyes,\ntraces the rope of her stone neck downward.\n\nA pigeon lands on her shoulder,\ndrinks from the channel of her collarbone.\nThe snow that weighted her crown\nslides sudden, crashes against the plinth.\n\nHer fingers, which held nothing all winter,\nnow drip continuously into the grass below.\nMoss greens the cracks where ice had wedged itself.\n\nBy afternoon the base is dark,\nsoaked earth and fallen leaves matted together,\nand still she stands, lessened,\nwater running from her elbows\nlike tears she never learned to shed.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000272",
+      "topic": "a river under an abandoned bridge",
+      "form": "short lyric poem",
+      "title": "Under the Span",
+      "poem": "The river shoves its brown shoulder\nagainst concrete pilings, arguing\nwith what we built and left.\nA plastic bag snags on a stone\u2014\none corner fluttering like a trapped wing.\nThe bridge above holds nothing now,\nits railings grown a soft moss-green,\nits underside a cathedral of drips.\nWater darkens where it pools,\nholds the sky like a bruise holds color.\nA beer can catches light.\nThe current pulls everything downstream\u2014\nleaves, the wrapper from someone's lunch,\na thing that might have been a glove.\nThe bridge doesn't watch.\nIt only remembers the weight\nof footsteps, the engine rumble,\nhow it used to matter.\nBelow, the river has already forgotten us,\nstill carving its patient groove through stone,\nstill moving toward the ocean\nlike an old argument finally resolved.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000375",
+      "topic": "a mountain road blocked by fog",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Grade",
+      "poem": "We pull over where the road just stops,\nwhite wall thick as wool,\nand kill the engine. Through the windshield,\nnothing. Not even the guardrail shows.\n\nMy daughter asks if we're stuck.\nI don't answer right away\u2014\njust watch the fog press against glass\nlike something breathing, patient.\n\nA semi cuts through somewhere left of us,\nits horn a ghost sound, then gone.\nWe could turn back to the diner,\nthe one with the pie and the kind waitress.\n\nBut we sit. The mountain's still there,\njust wearing a blanket we can't see through.\nShe falls asleep against the window.\nI keep the hazards on, blinking orange into nothing,\n\nwaiting for the fog to lift\nor for me to get brave enough\nto drive into it anyway,\nfeeling for the road the way you feel for someone's hand in the dark.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000085",
+      "topic": "an old dog dreaming beside a stove",
+      "form": "fragmentary modern lyric",
+      "title": "Ember",
+      "poem": "The dog's paws twitch. Small stones\nin his sleeping chest.\n\nHeat rises from the grate\u2014\nhis gray muzzle catches it,\nthat old bone softening.\n\nIn the dream: grass. Actual grass,\nnot the worn path by the door.\nA boy's hand, smaller than it was.\n\nThe stove ticks. Outside,\nsnow hardens on the sill.\n\nHis ribs rise, fall. Rise, fall.\nThe kitchen smells like cast iron\nand dog breath, that honest musk.\n\nOne ear swivels toward nothing.\nThe other, deaf, stays folded.\n\nWhat is he running toward?\nThe flames don't say.\nThey only say: warm, warm, warm.\n\nHis back legs spasm\u2014\nthat old muscle memory\nof speed, of wanting.\n\nAnd then stillness. The kind that feels\nlike arriving.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000573",
+      "topic": "a bicycle chained to a tree for years",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "Rust Memory",
+      "poem": "The chain has fused the frame to oak bark,\nboth oxidizing into each other's slow decay.\nSpokes catch light like broken teeth.\nThe seat, split leather, holds rain in its valleys.\n\nA child's lock still clasps the frame\u2014\ncombination forgotten by the child herself,\nnow thirty, living two states away.\nThe key to freedom was to leave it.\n\nMoss colonizes the derailleur.\nAnts make highways through the tire's valleys.\nThe tree grows around the chain link by link,\na metal vertebra in the spine of wood.\n\nNo one remembers what errand was forgotten.\nThe bicycle and oak have their own conversation now\u2014\none rusting into release,\nthe other incorporating the ruins.\n\nBoth are still growing, after all,\njust not toward anywhere that matters.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

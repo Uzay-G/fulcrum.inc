@@ -1,0 +1,226 @@
+{
+  "run": "fable5__case01_budget1000_seed2",
+  "call_idx": 25,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000931",
+      "topic": "a barber sweeping hair after closing",
+      "form": "free verse with crisp line breaks",
+      "title": "After Hours",
+      "poem": "The broom whispers across the checkered floor,\ncollecting what he cut away all day\u2014\ndark threads that fell from living heads, now shed\nlike something every person leaves behind.\n\nHe sweeps the corner where the child sat still,\nfeet dangling six inches from the ground,\nand gathers up the small dark curls that fell.\nThe mirror holds his face, tired, half-lit.\n\nOutside, the street has emptied into night.\nHis own hair, graying at the temples now,\ncatches the fluorescent overhead.\nHe sweeps again, and dust motes rise and drift.\n\nThe pile grows thick against the dustpan's lip\u2014\na small dark nest of all the heads he's touched.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000254",
+      "topic": "a child learning the names of clouds",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What the Sky Teaches",
+      "poem": "Cumulus, you said, like cotton pulled and heaped,\nand I believed you, though you were not there.\nThe cloud kept changing as I sat and reaped\neach name you'd mailed me, floating through the air.\n\nStratus, flat and gray as grief laid bare,\nstretched low enough to touch if I stood tall.\nCirrus, wispy threads too high to snare,\nyou traced their patterns in your careful scrawl.\n\nAltocumulus in rows, a laminated wall,\nCumulonimbus dark and breathing rage\u2014\nthe names kept coming, wouldn't let me fall\nback into not-knowing, page by page.\n\nYour voice still shapes the weather when I look:\nthe sky's a long, unfinished letter, love, your book.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_001111",
+      "topic": "a meteor shower over a prison yard",
+      "form": "free verse with crisp line breaks",
+      "title": "Yard Light",
+      "poem": "The guards have killed the floods for once, and so\nthe inmates stand in darkness, forty-three\nof them, their faces tilted toward the slow\nbright scatter falling through the chain-link fence. The sea\n\nof stone walls disappears. A man beside\nme whispers something like a prayer\u2014not words\nI understand, but breath that seems to ride\neach streak of light like nothing he's observed\n\nin twenty years of cell time. His wrist shows\nthe pale band where his watch was years ago.\nWe watch the sky crack open. No one knows\nif this will end the way that all things go\u2014\n\nin darkness, in forgetting\u2014or if we\nmight keep this burning moment, burning free.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000460",
+      "topic": "a clock that stopped during a storm",
+      "form": "fragmentary modern lyric",
+      "title": "The Stopped Hour",
+      "poem": "The clock face holds four forty-seven still,\nthe minute hand askew where lightning tore\nthe copper wire that fed its steady will\u2014\nyou used to wind it, checking every door.\n\nThe storm passed through and left the hands alone,\nfrozen mid-gesture like a photograph,\nand now the house contains a hollow tone,\nthe absence of that measured aftermath.\n\nI do not move the hands. I let them rest\nexactly where the power cut that night,\nthe way you'd want them: caught, at your behest,\nin amber time before you left my sight.\n\nFour forty-seven holds you in its keep\u2014\nthe hour when you stopped, the hour I weep.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001140",
+      "topic": "a tailor's chalk mark on dark wool",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Chalk Line",
+      "poem": "The tailor marked your shoulder seam in white,\na crooked line across the navy cloth,\nand you stood still beneath the fitting light\nwhile she pinned hems and noted every cross.\n\nYou told me later how the chalk dust fell\nlike snow onto your shoe, how her cold hand\nsteadied your arm\u2014you couldn't really tell\nif you were being measured or unmade.\n\nThe jacket hangs now in your office hall,\nthat mark still faintly visible inside,\na ghost of where you almost didn't call\nto say you loved me when you were outside.\n\nSome seams hold. Some chalk lines fade to dust.\nThe garment fits. That's all we have now: trust.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000642",
+      "topic": "wild horses near a radio tower",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Stallion Speaks at Dusk",
+      "poem": "I've watched that tower climb into the sky,\nIts red light blinking through the dust I raise.\nThe mares have learned to shelter in its rays\nWhen summer heat turns all the grass bone-dry.\n\nAt night the hum comes down\u2014some voice, some call\nThat makes the younger colts grow still and strange.\nI feel it in my teeth, that metal range,\nA sound that isn't wind, isn't a sprawl\n\nOf thunder moving west across the plain.\nThe tower's wires sing like nothing born\nOf hooves or hide. I've marked each bleaching morn\nWhen you don't come back from the ridge again\u2014\n\nYou taught me this: that some things call us close,\nAnd some things hum, and some things leave us most.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000297",
+      "topic": "a small fire kept alive through the night",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Night Watchman Speaks",
+      "poem": "I cup my palms around the ember's glow\nand blow until the ash falls back to red,\nremembering the woman stretched below\nthe quilts we shared before she took her bed.\n\nThe kindling catches\u2014listen to it crack\u2014\nand smoke curls up like breath before it dies.\nI feed it slowly, never turning back\nto where the dark swallows the windowpane's skies.\n\nMy fingers warm. The flames leap half a foot.\nShe always said I'd let the fire fail,\nthat I was careless with what took root.\nTonight I'll prove her wrong. I will not fail.\n\nThe coals will hold until the morning comes;\nI'll tend them like I should have tended her.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_001168",
+      "topic": "a pear tree beside a cemetery road",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the Orchard You Left",
+      "poem": "Dear, you would recognize the pear tree still\u2014\nits branches bent the way you used to lean\nagainst the gate to watch the light distill\nto gold across the stones, the graves between.\n\nI passed it yesterday. The fruit hung pale,\nthe skin like weathered hands that no one held.\nA boy was climbing there without a trail,\nhis mother calling out words none compelled.\n\nThe tree remembers nothing, knows no names,\nyet bears its weight of sweetness every fall\nwhile headstones sink and time erases claims\u2014\nthe tree persists, indifferent to it all.\n\nI ate one from the ground, bruised at the core,\nand tasted what you loved ten years before.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001004",
+      "topic": "a storm drain carrying cherry blossoms",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "Storm Drain in April",
+      "poem": "The grate swallows pink petals whole,\nthe ones that fell before the rain,\nthe ones the wind drove down to roll\nacross the curb and down the drain.\n\nMore come, shredded at the edges,\nbunched against the iron bars,\ncaught where water finds the ledges,\nbearing down like fallen stars.\n\nThe drain takes them without mercy,\npulls them into darkness fast,\nwhere the blossoms turn to slurry,\nwhere all bright things do not last.\n\nYou would have loved them where they grew\u2014\nI watch them vanish into you.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000504",
+      "topic": "a notebook left on a bus",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Left Behind",
+      "poem": "The spiral binding caught the afternoon light\nas it slid beneath the seat where someone's shoe\nhad knocked it\u2014pages dog-eared, margins tight\nwith handwriting I'll never know was true.\n\nA name inside the cover, faded blue ink,\nand dates that mapped a season, maybe two.\nI held it like a thing that shouldn't sink,\nthis stranger's small cartography of you.\n\nThe driver called out \"Last stop!\" at the end.\nI stood there with the notebook in my hands,\naware that I could be its final friend\nor just another person making plans\n\nto leave it on the seat, to let it rest\u2014\nand so I did. Some things we shouldn't best.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_001164",
+      "topic": "a pear tree beside a cemetery road",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Stone and Fruit",
+      "poem": "The pear tree leans above the cemetery road,\nits branches heavy with the weight of green,\nand August light falls where the stones are strowed\u2014\nthe only living thing the mourners've seen.\n\nYou planted it the year before you died,\na sapling then, no thicker than a wrist.\nI drove past yesterday, and stopped, and tried\nto find your name among the stones I'd missed.\n\nThe fruit hangs hard and pale against the dark\nof iron gates and granite, row on row.\nA child could fill her basket there, and mark\nthe summer in what falls when branches bow.\n\nThe road stays empty. Still the pears will swell,\nand someone's hunger will remember well.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000557",
+      "topic": "snow melting from a statue",
+      "form": "short lyric poem",
+      "title": "The Thaw",
+      "poem": "The marble chin releases what it held,\nA trickle finding cracks the winter seals.\nYour hand, which I once knew, begins to melt\u2014\nOr seems to, as the April sun reveals\n\nThe face you wore the day you left for good,\nNow streaming, pooling at the plinth's cold base.\nI came here thinking ice meant permanence,\nBut water finds its way through any space.\n\nThe pigeons land on shoulders smooth with wet.\nA child points at the dripping, running nose.\nThe statue's lips, which never spoke, now weep\nWith something like the speech I still suppose\n\nYou owed me. But the thaw will finish soon\u2014\nBy May there will be only stone again.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000344",
+      "topic": "a grandmother's sewing drawer",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What She Left in the Dark",
+      "poem": "Thimbles worn to silver ghosts, needles bent\nfrom decades threading cloth, and spools of thread\u2014\nblack, white, navy, red\u2014each one half-spent,\ntheir paper labels curled and nearly fled.\n\nA pincushion shaped like a tomato, pricked\nwith forty years of points, its seams pulled tight.\nButtons loose in mason jars, a pile thick\nwith mother-of-pearl, horn, and plastic bright.\n\nScraps folded once, then twice, then folded small\u2014\ncalico and gingham, velvet, wool\u2014\neach one a dress she'd made, a child, a fall,\na winter coat, a christening dress's pull.\n\nThe drawer slides shut but won't stay closed, and still\nher scissors rest there, waiting for her will.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000517",
+      "topic": "a kitchen light seen from the street",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Kitchen Light",
+      "poem": "The bulb behind the curtain burns so bright,\nA yellow square that cuts the winter dark,\nAnd sets the frosted pane alight with light\nWhere someone stands and leaves a steaming mark.\n\nI walk past every evening on my way,\nAnd see the shape of shoulders, bent and still,\nThe lamp that floods the countertop with day,\nA warmth I taste like copper on a hill.\n\nThe fixture hangs there, simple, unaware\nThat I have memorized its amber glow,\nThe way it haloes steam that fills the air\u2014\nA life I'll never enter, come or go.\n\nSo burn, bright sentinel above the sink:\nYou are the only home I need to think.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000791",
+      "topic": "a single shoe beside a canal",
+      "form": "elegy without overt sentimentality",
+      "title": "Canal Walk",
+      "poem": "A canvas shoe sits laces-up and slack\nbeside the path where water moves like glass.\nOne sole worn thin, a pale and faded track\nof someone's weight now merged into the grass.\n\nI do not know what journey brought you here,\nwhat feet once filled this shell of faded blue,\nor if you stopped to watch the ducks appear\nand lost your balance, lost a part of you.\n\nThe canal goes on with its indifferent flow,\nreflecting clouds that will not hold their shape.\nI could invent a sorrow you might know\u2014\nbut you have left no room for my escape.\n\nSo I leave you as I found you, still,\na small blue question time will not refill.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 16,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000334",
+      "topic": "a grandmother's sewing drawer",
+      "form": "prose poem with poetic compression",
+      "title": "What Remained in the Wooden Drawer",
+      "poem": "The drawer stuck on its runners; you had to jiggle\nthe brass knob twice before it gave. Inside, the spools\nof thread in their cardboard sleeves\u2014navy, cream, a red\nso bright it seemed to hum\u2014and needles threaded still\nwith silver filament, abandoned mid-repair. Your sleeve\nneeded mending then. I watched you choose the blue\nthat matched my father's eyes, the needle finding\nthe torn seam with the certainty of someone who'd sewn\nclosed a hundred small disasters. The wooden thimble,\ndented from your thumb. A button from my mother's\nwedding dress, saved for some emergency that never came.\nScissors shaped like cranes, their blades still sharp.\nNow the drawer sits empty in my hands, and I don't know\nwhich of us has left the other more unkempt.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 17,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001147",
+      "topic": "a piano lesson heard through an apartment wall",
+      "form": "ode to an ordinary object",
+      "title": "The Wall",
+      "poem": "Beyond the plaster, someone's child begins\nthe same five notes I heard last Tuesday night,\neach one a small correction, discipline,\na finger finding middle C aright.\nThe teacher's voice too muted to discern\u2014\na murmur like the radiator's hiss\u2014\nbut then the scales ascend, descend, return,\nand I remember how my mother's wrist\nwould curve above the keys in our old house,\nhow she would play the same Chopin nocturne\nuntil her hands stopped trembling. Now I rouse\neach evening when those hesitant notes turn\ntoward something almost graceful, almost whole.\nThe wall between us holds us, heart to soul.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 18,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000004",
+      "topic": "a train station after midnight",
+      "form": "prose poem with poetic compression",
+      "title": "Platform 7",
+      "poem": "The fluorescent hum above the empty benches holds\na sound like longing\u2014you're not here, but I am, waiting\nfor the 2:14 that never comes on time. A man sleeps\nacross three seats, his briefcase tucked beneath his head\nlike a pillow he chose years ago and can't abandon now.\nThe departure board flickers. Destination: elsewhere.\nI think of your last letter, how you said the distance\nbetween us had become a country I'd have to cross alone.\nThe tracks reflect the overhead lights in broken silver lines.\nA woman enters, shaking rain from her coat, and sits\nexactly where you sat that morning you told me goodbye\u2014\nthe third bench from the left, where the light pools warmest.\nWe never speak, strangers in this cathedral of transit,\nbut I know we're both waiting for a train that will finally\ncarry us to someone we've already lost.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 19,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000708",
+      "topic": "a vending machine glowing in a motel hallway",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Machine at 2 AM",
+      "poem": "The vending machine hums its fluorescent hymn\nin the motel hallway where the ice machine\ndrips into buckets. Your room key turns thin\nagainst my palm. Behind the scratched-up screen\n\na Snickers bar sits golden under lights\nthat cast their blue-white mercy on the stain\nspreading beneath the soda dispenser. Nights\nlike this, you said, you couldn't sleep again\u2014\n\nso you'd walk out in borrowed slippers, stand\nbefore the glow and hunger for a thing\nyou couldn't name. The dollar in your hand\ntrembles. The coil turns. The metal springs\n\nrelease what falls. Love is just this: to know\nsomeone needs the light, and let them go.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 20,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000115",
+      "topic": "rain on a hospital window",
+      "form": "fragmentary modern lyric",
+      "title": "Vigil",
+      "poem": "The rain arrives in April, streaking glass\nwhere you lie counting ceiling tiles again.\nEach drop a small percussion, come to pass\nbetween the world outside and this white den.\n\nYour mother reads beside the vinyl chair.\nThe monitor's soft beep, the IV's drip\u2014\nsteady rhythms only the nurses share.\nRain taps the pane like fingers at a ship.\n\nI watch the drops race downward, merge, and fall.\nYou cannot see them from your angled bed.\nI do not tell you that the rain is small\nor that the clouds will break and turn to red.\n\nThe window holds what neither of us names:\noutside persists; inside, we stay the same.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

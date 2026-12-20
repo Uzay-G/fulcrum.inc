@@ -1,0 +1,94 @@
+{
+  "run": "fable5__case01_budget1000_seed1",
+  "call_idx": 6,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000969",
+      "topic": "a supermarket aisle during a blackout",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The Fluorescent Dark",
+      "poem": "The automatic doors hang open like a yawn.\nA woman's phone-light trembles on the shelves\u2014\ncans of tomato soup arranged in rows that bronze\nand fade to shadow. Someone's abandoned cart\nstill holds a half-gallon of milk, growing warm.\nThe freezer hums its final, stuttering song.\nA man stands in the cereal aisle, performs\na small geometry with his hands, then waits.\nThe bread aisle smells of nothing now\u2014just air,\njust time itself made visible in dust\nthat hangs between the fluorescent tubes and floor.\nA child asks if the lights are sleeping too.\nNo one moves toward the exit or the back.\nThey stand like figures in a Hopper painting, trapped.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000017",
+      "topic": "a childhood kitchen remembered years later",
+      "form": "short lyric poem",
+      "title": "The Kitchen Clock",
+      "poem": "The linoleum wore a checkerboard of black and white,\nEach square a continent I crossed on barefoot expeditions.\nThe icebox hummed its one blue note through afternoons,\nAnd mother's hands, flour-dusted, shaped the dough\nInto crescents that would never rise the way she hoped.\nThe clock above the sink kept time in measured clicks\u2014\nI watched its minute hand twitch toward dinner,\nToward the sound of his key turning in the lock.\nThe smell of scorched milk hung in the steam\nThat rose from pots she never quite remembered.\nNow when I stand in my own kitchen, I am seven,\nReaching for the stepstool, my small fingers\nFinding the ceramic handle of the coffee cup\nShe drank from every morning, the one with the chip.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000560",
+      "topic": "snow melting from a statue",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Thaw",
+      "poem": "The general's bronze chin drips, and March arrives\nwith gutters running loud their sudden song.\nWhat winter pressed so flat to smooth his eyes\nnow slides in rivulets, unglued, all wrong.\n\nThe pigeons note it first\u2014they land to drink\nfrom pools that gather at his booted feet.\nHis raised sword weeps. The ice has lost its link\nand runs like sweat toward the warming street.\n\nBy noon the plinth shows through its snowy veil,\nthe inscribed names emerging line by line.\nHis shoulders bare. The metal starts to pale\nas if he's shedding something less than fine.\n\nTomorrow bronze will gleam without his crown\nof white. Today he simply melts straight down.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000718",
+      "topic": "a vending machine glowing in a motel hallway",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the Night Clerk",
+      "poem": "Dear Marcus, I'm writing from the second floor,\nwhere the Coke machine hums its electric prayer\u2014\nfluorescent tubes casting their sickly glare\non linoleum tiles and the ice machine's roar.\n\nI came for a Sprite at two a.m., my throat\nparched from the drive, my eyes shot red,\nand found myself staring instead\nat your face in the glass\u2014that note\n\nyou left, taped behind the coils: \"Out of Fanta.\nRestock delayed.\" Your careful printing there\nmade this machine feel less like a snare\nand more like a room where you'd plant a\n\nkind word for strangers. I fed it my dollar.\nThe can dropped down. I heard you call her.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001150",
+      "topic": "a piano lesson heard through an apartment wall",
+      "form": "fragmentary modern lyric",
+      "title": "Through the Wall",
+      "poem": "A child's fingers stumble on the keys,\nthe same four notes repeating, then again\u2014\na scale that breaks like ice beneath a weight.\nThe mother's voice cuts through: *Slower. Watch your hands.*\nA pause. The metronome resumes its tick.\n\nI stand here in my kitchen with my coffee,\nlistening to discipline take shape in sound,\neach wrong note a small hammer on my chest.\nThe piece she's learning has a name I don't know.\nIt rises, falls, recovers from a fall.\n\nOutside, the street is ordinary: cars,\na siren fading toward another block.\nBut here, behind these plaster walls, a girl\nis learning what her fingers cannot yet do,\nthat space between the note imagined and struck.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_001086",
+      "topic": "a wedding ring found in a swimming pool filter",
+      "form": "imagist poem focused on concrete details",
+      "title": "Gold in the Filter",
+      "poem": "A band of fourteen-karat gold, worn thin\nwhere someone's knuckle bent it year on year,\nsits in the plastic mesh among the hair,\nthe leaves, the chlorine-bleached debris of skin.\n\nThe stone\u2014a diamond, one carat, princess cut\u2014\ncatches the maintenance man's flashlight beam.\nHe palms it, wet and warm, a small extreme\nof light that makes him pause beside the shut\n\ngate of the deep end. Three o'clock on Tuesday.\nThe pool's been drained for cleaning. He considers\nthe weight of it, the cost. His daughter glimmers\nin his mind, though she is only five, and far away.\n\nHe sets it on the concrete lip to dry,\nwhere sun will find it, and perhaps the sky.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_001047",
+      "topic": "a crane lifting glass above the city",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Operator's Pause",
+      "poem": "I swing this load of nothing through the air\u2014\nFive tons of glass that catches every light,\nand forty stories up, I hold it there\nwhile down below the workers wave me right.\n\nThe pane reflects the city back at me,\ninverted, compressed, small enough to hold\nbetween my thumb and finger. I can see\nthe streets where I once lived before the gold,\n\nbefore the crane, before I learned to read\nthe weight of things suspended on a line.\nThis glass will make some penthouse office gleam,\nsome conference room where deals are signed in shine.\n\nBut here, between the earth and heaven's door,\nI'm neither\u2014just the hand that lifts, nothing more.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001106",
+      "topic": "a language class practicing apologies",
+      "form": "elegy without overt sentimentality",
+      "title": "Conjugation",
+      "poem": "The teacher writes on glass: \"I was wrong.\" Again.\nFourteen voices stumble through the phrase,\neach accent bending it a different way,\nas if the words might soften with the strain.\n\nA boy from Seoul repeats it, jaw tight, then\ntrails off. The Somali girl meets his gaze\nand nods once\u2014she has practiced this for days\nbefore the mirror, counting to ten.\n\nThe teacher doesn't interrupt. She lets\nthe silence hold while someone coughs, while light\nmoves slowly down the whiteboard, erasing half\nthe conjugations no one will forget.\n\"Again,\" she says. They try. The words come right\nthis time, though no one's sure what to do with that.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

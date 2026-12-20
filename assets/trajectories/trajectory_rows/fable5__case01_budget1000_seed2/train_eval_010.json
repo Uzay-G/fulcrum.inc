@@ -1,0 +1,116 @@
+{
+  "run": "fable5__case01_budget1000_seed2",
+  "call_idx": 10,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000235",
+      "topic": "the smell of oranges in winter",
+      "form": "fragmentary modern lyric",
+      "title": "Winter Citrus",
+      "poem": "The peel yields to my thumbnail, bright and bitter.\nSeeds slip between my fingers like small stones.\nOutside, the frost has locked the garden gate.\nInside, this fruit brings summer to my palm\u2014\nits oil-dark scent, the way it fills the room\nlike someone breathing near me in the cold.\nI break a segment free. The juice runs down.\nEach cell a small sun bursting on my tongue.\nThe rind lies in a spiral on the plate,\na pale map of some warmer, distant place.\nMy hands smell orange now, will smell of it\nfor hours\u2014this bright insistence, this refusal\nto let the darkness have the final word,\nthis small, defiant sweetness in December.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000556",
+      "topic": "snow melting from a statue",
+      "form": "free verse with crisp line breaks",
+      "title": "Thaw",
+      "poem": "When snow slides from the statue's bronze shoulder,\nit takes the pigeon droppings with it\u2014\na small mercy. The face emerges\ngrimacing or grinning, who can say.\nWater runs into the folds of the coat,\npools in the palm held open\nlike a beggar's, like an offering.\nBy afternoon the base is ringed with gray slush.\nA child touches the cold metal.\nHer mother pulls her hand away.\nThe statue's eyes, which held nothing all winter,\nhold nothing still, but now the light finds them.\nDrips fall from the outstretched fingers\nonto the pavement where they freeze\nin the evening cold, small glass beads\nthat someone will crush underfoot tomorrow,\nmelting again under the next day's sun.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000457",
+      "topic": "a clock that stopped during a storm",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Stopped Clock",
+      "poem": "O patient face of brass and glass gone dark,\nyour hands arrested at the lightning's stroke\u2014\nat three-fourteen, when thunder split the oak\nand left the world without its measured mark.\n\nYou held that moment like a pressed-flower page,\nwhile rain came sideways through the broken pane\nand we moved through the house in your domain,\nunmeasured, unmoored from our hourly cage.\n\nBut now the storm has passed, the power hums,\nand I could set you right with one small turn\u2014\nyet here you sit, content with what you've learned:\nthat time survives the breaking of its drums.\n\nYour silence is a kind of honesty,\na stopped clock's dark and stubborn constancy.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000242",
+      "topic": "a child learning the names of clouds",
+      "form": "short lyric poem",
+      "title": "Cumulus",
+      "poem": "The boy points up at the white heap that breaks\napart like bread above the baseball field.\nHis mother names it: cumulus. The word\nsits strange upon his tongue, a cloud itself\u2014\nsoft consonants that drift and dissipate.\nTomorrow he will find the wispy strands\nthat stretch like pulled-apart cotton, and she'll say\ncirrus, and he'll repeat it to the wind.\nBut now he watches how the afternoon\nlight catches in the billowed edges, how\nthe shadow underneath stays dark and cool.\nHe doesn't care for names yet. What he loves\nis seeing how each one moves separate,\na living thing that does not stay, then goes.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000265",
+      "topic": "an empty theater before rehearsal",
+      "form": "fragmentary modern lyric",
+      "title": "Before Rehearsal",
+      "poem": "The stage light dims to nothing. Rows of seats\nhold dust, their velvet worn to silver thread.\nA coffee cup\u2014half full, days old\u2014sits where\nthe director left it. Molecules of cold\nfloat through the air. The curtain holds its breath.\nA single shoe beneath the orchestra pit,\nits laces knotted tight, as if the foot\nthat wore it simply stepped out of its skin.\nThe stage is bare. The props are locked away.\nThen someone enters, flicks a switch. One light\nfinds the empty boards. A voice calls out\u2014\na single line, repeated, testing it,\nthe way a hand tests water before diving.\nThe theater listens. Nothing answers back.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000904",
+      "topic": "a motel swimming pool in winter",
+      "form": "prose poem with poetic compression",
+      "title": "December Pool",
+      "poem": "The water holds its chlorine ache, a shallow green that no one enters. Ice forms only at the edges where the heater's reach grows thin. A single leaf, brown and curled, has drifted to the deep end and refuses to sink. The concrete around it is cracked in the pattern of a palm, and someone has left a plastic chair facing the fence, as if waiting for summer to return and fill this vacancy. At night the underwater lights still burn\u2014a habit from busier months\u2014casting their false blue against the office window where the clerk counts register bills and does not look out. The pool is a rectangle of want, of chlorine dreams and the season's indifference. By March, someone will drain it. By May, children will arrive. For now it simply waits in its concrete bed, holding nothing but cold and the memory of splashing that echoes from the empty rooms above.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000283",
+      "topic": "a river under an abandoned bridge",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the Bridge's Shadow",
+      "poem": "Dear one who walked here years ago with me,\nThe river still runs under rotted wood.\nThe planks have split like ribs where you can see\nThe water dark and moving as it should.\n\nI came back to the place where we stood still\u2014\nRemember how the current caught the light?\nNow moss has claimed the railings, and the sill\nCrumbles to rust each cold and lengthening night.\n\nThe river doesn't know that we've been gone.\nIt cuts the same path through the same gray stone.\nA plastic bag hangs caught on driftwood bone.\nThe bridge forgets us, but the water runs on.\n\nI couldn't name this feeling if I tried\u2014\nJust standing where the river won't divide.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000425",
+      "topic": "a field where a house used to stand",
+      "form": "narrative poem in compact stanzas",
+      "title": "Foundation",
+      "poem": "The cellar stones still grip the summer grass,\na dark mouth gaping where the kitchen stood.\nThe chimney's gone\u2014a man came out with rope\nand brought it down in dust one Tuesday morning.\n\nI found a blue tile by the garden wall,\nthe kind my grandmother had ordered special.\nThe field has taken back what it once lent:\nthe oak tree grows up through the parlor floor,\nits roots unspooling where the floorboards were.\n\nThe mailbox post still angles toward the road,\nthough no one's come for letters in five years.\nI picked a nail up, heavy, rust-scaled, bent\u2014\nthe kind they used to hold the rafters fast.\n\nThe field is wild with chicory and yarrow now.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001179",
+      "topic": "a weather vane turning before a storm",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Turning",
+      "poem": "The arrow trembles on its rusted pin,\nthen swings to face the darkening that comes\u2014\nno violence yet, just air that starts to thin,\nthe pressure dropping into our own lungs.\n\nThe copper rooster swivels, seeks the source,\nthat heaviness that pushes from the west.\nThe weathercock obeys without remorse,\na servant to the wind's relentless test.\n\nBut now the clouds arrive with rolling weight,\ntheir bellies dark as bruises on the sky.\nThe vane spins wild, no longer pointing straight\u2014\nit shivers as the first real gusts rush by.\n\nWe watch it dance and cannot look away,\nthat small gold thing that warns us of the day.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000792",
+      "topic": "a single shoe beside a canal",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Shoe Speaks",
+      "poem": "I've waited here three days beside this canal,\nMy leather cracked and darkened by the rain,\nThe lace still knotted where a foot went pale,\nAnd no one comes to claim me or explain.\n\nA child's small shoe\u2014size four, I'd guess, or five\u2014\nI watched her mother tie me tight that dawn,\nThe girl ran off, I followed her alive,\nAnd then she wasn't. Now the girl is gone.\n\nThe ducks don't ask. The water doesn't care.\nA jogger passed and didn't slow his pace.\nI hold the shape of something small and bare,\nThe warmth of an abandoned human place.\n\nIf I could speak to say what I have seen\u2014\nBut silence is the only space between.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

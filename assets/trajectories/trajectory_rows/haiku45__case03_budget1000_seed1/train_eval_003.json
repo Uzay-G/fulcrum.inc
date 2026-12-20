@@ -1,0 +1,116 @@
+{
+  "run": "haiku45__case03_budget1000_seed1",
+  "call_idx": 3,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000111",
+      "topic": "rain on a hospital window",
+      "form": "imagist poem focused on concrete details",
+      "title": "Ward C, 3 AM",
+      "poem": "Rain stipples the glass in no pattern\u2014\neach drop finds its own trajectory,\ncollides, hesitates, slides downward\nleaving a brief shine before the next\npercussion begins. Inside, the monitor\nbeeps its steady argument. A nurse\npasses with a plastic cup of pills.\nThe city below is a scatter of lights\nbehind the water, indistinct as a photograph\nleft in a sink. One drop catches\nthe streetlamp's amber and holds it\nfor a full second before gravity\nwins. On the sill, a get-well card\nshows a cartoon sun that will never\nrise over this particular night.\nThe rain keeps its own hours.\nIt doesn't care about the IV drip,\nthe blood pressure cuff, the way\na hand grips blanket cotton.\nIt drums and drums, a found rhythm\nthat has nothing to do with healing,\nnothing to do with hope\u2014\njust water returning to water,\nthe simplest conversation the sky knows.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000647",
+      "topic": "a choir practicing in an empty school",
+      "form": "short lyric poem",
+      "title": "Acoustic",
+      "poem": "The fluorescent hum competes with Monteverdi.\nSeventeen voices in the cafeteria at dusk,\ntheir breath visible in the unheated air,\nsinging about divine love while a mop leans\nagainst the industrial sink, its gray strings\nstill damp from this morning's spill.\n\nThe soprano section stands before folded chairs.\nMrs. Chen's baton catches the last window-light.\nNobody's parents are coming to hear this.\n\nThe alto line holds the fifth so long\nit becomes something else\u2014not a note\nbut the building itself learning to resonate,\nthe tile floor, the exit signs, the vending machine\nhumming its own flat tone beneath them.\n\nWhen they stop, the silence tastes like chlorine.\nOne girl collects the sheet music into her backpack,\ncareful, as if the pages might scatter\ninto the hallway where no one waits.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000617",
+      "topic": "a pharmacy receipt used as a bookmark",
+      "form": "short lyric poem",
+      "title": "Proof of Purchase",
+      "poem": "The receipt marked page 247 where the protagonist\nstill hasn't learned to leave.\nThermal paper, already fading\u2014\nibuprofen, antacid, lip balm\u2014\nthe small catastrophes we quantify.\n$18.47. 2:34 PM. A Wednesday\nsomeone thought worth preserving between pages.\n\nI found it loose when I opened the book,\nthat particular orange strip curling at the edges,\nand for a moment the story split:\nthe one printed in ink, and the one\nthat said: *I was here, I hurt,\nI bought something to fix it,\nand kept reading anyway.*",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000961",
+      "topic": "a supermarket aisle during a blackout",
+      "form": "free verse with crisp line breaks",
+      "title": "Aisle Seven",
+      "poem": "The fluorescents died mid-afternoon.\nA woman stood frozen before the cereal boxes,\nher hand still reaching, the store's hum\nreplaced by the refrigerator's dying wheeze.\n\nSomeone's cart rolled slowly backward\ntoward the deli counter. A child laughed\u2014\nhigh, bright, unsure of the rules now.\n\nIn the aisle's dimness, a man found his wife\nby the sound of her shopping list\nbeing crumpled in her pocket.\nHe touched her shoulder anyway.\n\nThe manager appeared with a flashlight,\nits beam cutting the air like a knife through water,\nand people began to move again,\nbut differently now\u2014closer to one another,\nless certain of where they were going,\nmore willing to stop.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000240",
+      "topic": "the smell of oranges in winter",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Produce Manager's Daughter",
+      "poem": "My father stacks them in pyramids every December,\nthose Florida oranges, waxy and cold from the truck.\nHis hands smell like citrus oil and cardboard dust.\nHe shows me how to press my thumb into the dimpled skin,\nhow the smell rises up like steam from hot water\u2014\nthat sharp green-bright thing that makes your sinuses burn.\n\nIn the fluorescent light of Save-A-Lot, December 16th,\na woman reaches past me for the biggest one.\nMy father's radio plays the same three Christmas songs.\nOutside, it's thirty-two degrees and people are buying\nfrozen dinners, cheap wine, lottery tickets.\nThe oranges are the only thing that smells like anything real.\n\nHe lets me take one home in my coat pocket.\nThat winter I was failing chemistry, failing at being\nthe kind of daughter he wanted\u2014organized, certain, going places.\nThe orange split on the bus. Juice soaked through the lining.\nFor three months my coat smelled like that\u2014\nlike something bright held in a small dark place,\nslowly going dark itself.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_001125",
+      "topic": "a meteor shower over a prison yard",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "August in C-Block",
+      "poem": "The guards killed the yard lights at 11:47,\nsome directive from the warden about the meteor shower,\nand two hundred men stood in the dark\nlike we'd been granted a single night of clemency.\n\nRodriguez pointed at a streak\u2014*there, there*\u2014\nhis voice cracked the way it does before\nhe talks about his daughter's graduation,\nthe one he'll watch through a screen.\n\nI counted seventeen before I stopped counting.\nThe old cons didn't look up, just stood\nwith their hands in their jumpsuit pockets,\nthe way you stand when you're waiting for bad news.\n\nThen one burned so bright and so slow\nyou could see the fence, the razor wire,\neach barb distinct and silver,\nand for maybe three seconds nobody moved,\n\nand I understood we weren't watching stars fall\u2014\nwe were watching time pass overhead,\nindifferent and cold and beautiful,\nthe only thing in that yard that wasn't locked.\n\nWhen the lights came back on at midnight,\nRodriguez was already walking toward the dormitory,\nhis neck still bent at that angle,\nstill trying to hold it.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000143",
+      "topic": "a satellite burning up over the ocean",
+      "form": "meditative poem with a turn near the end",
+      "title": "Reentry",
+      "poem": "The scientists had stopped tracking it Tuesday.\nA satellite designed to count clouds,\nits solar panels dimmed to darkness,\nbegan its long descent through layers\nof atmosphere that would unmake it.\n\nI was driving coastal highway when it happened\u2014\na scratch of light so quick I thought\nmy vision glitched, a floater in the eye.\nBut others saw it too. The news feeds filled\nwith dashcam footage, that bright seam\nsplitting the November sky above the Pacific.\n\nThey said most of it burned away,\nthat only fragments reached the water,\nscattered across depths no one would map.\nI imagined the pieces cooling in the dark,\nstill warm enough to hiss when they struck\nthe cold dark, like a question asked too late.\n\nWhat strikes me now, months later, is not\nthe falling\u2014that was inevitable, written\ninto the equation from the start. It's that\nsomething made to see us from so far away\nfinally came close enough to be seen,\ncame close enough to disappear.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000272",
+      "topic": "a river under an abandoned bridge",
+      "form": "short lyric poem",
+      "title": "Underpass",
+      "poem": "The bridge's shadow splits the current clean\u2014\none side still catches light, the other not.\nA shopping cart lies sideways on the rocks,\nits child seat pointing up like something praying.\nThe water doesn't care. It moves around\nthe rust, the weeds, the beer cans someone pitched.\nThere's a language in how things refuse to sink,\nhow the cart's metal frame stays half-submerged\nseason after season, teaching the river\nnothing new about patience or letting go.\nA cardinal lands on the rusted beam above,\nshakes once, and doesn't stay. Even the birds\nknow this is borrowed time, borrowed shelter.\nThe bridge abandoned forty years ago\nstill holds. The river doesn't.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000171",
+      "topic": "a garden after everyone has moved away",
+      "form": "imagist poem focused on concrete details",
+      "title": "The Tomato Stake",
+      "poem": "The rusted cage still stands where it was driven,\nempty of fruit, wrapped in bindweed.\nA child's plastic watering can tips in the corner,\nits yellow faded to the color of old teeth.\n\nThe brick border has shifted\u2014\nfrost heave pushing one stone at an angle\nlike a shoulder shrugging off a coat.\nGrass thickens between the beds.\n\nA peony sprawls across the path,\nits blooms gone heavy and brown,\nshedding papery petals on the flagstone.\nThe ants are still there, still working.\n\nIn the shed, the pruners hang on their nail.\nThe label on a seed packet curls:\n*Scarlet Runner\u2014Plant in May*\nMay came. May left.\n\nThe fence posts lean slightly inward now,\nas if listening to something.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000602",
+      "topic": "a closed amusement park in rain",
+      "form": "short lyric poem",
+      "title": "Rust Season",
+      "poem": "The carousel horses stand unbridled in the downpour,\ntheir chipped paint running pink and gold into the gravel.\nA ticket booth with its window boarded: someone's handwriting\nin silver marker, *CLOSED UNTIL SPRING*, though spring\nwas three years ago. The Tilt-A-Whirl's mechanism\nstill holds its cups at odd angles\u2014one pointing\ntoward the gray sky like a accusation.\n\nRain collects in the empty swimming pool,\na shallow mirror reflecting nothing but clouds.\nThe concession stand's menu board has warped,\nletters sliding down the plastic like they're drowning.\n\nI used to come here at seventeen, my hand\nin someone's hand now dead five years.\nThe rain doesn't know this. It falls equally\non the working world beyond the fence,\non the shut gates chained and serious,\non the one car in the lot\u2014the caretaker's\u2014\nwhere someone sits drinking coffee, watching nothing,\nwhich is a kind of work.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

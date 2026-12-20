@@ -1,0 +1,226 @@
+{
+  "run": "opus46__case01_budget1000_seed0",
+  "call_idx": 29,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000485",
+      "topic": "a greenhouse in late autumn",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Last Tomato",
+      "poem": "Within the glass house, autumn's sharp breath waits\u2014\nThe vines still climb their strings of twine and wire,\nOne cherry tomato glows while daylight fades,\nA ruby hanging in the failing fire.\n\nThe soil cracks beneath the bench; the air\nTurns thin as paper where the roof meets sky.\nShe waters still, though frost will soon be there,\nOne small green fruit that will not ripen dry.\n\nEach morning now she stands before the glass,\nWatching how light moves shorter through the pane,\nHow shadows of the frame bars cross and pass\nAcross the leaves like an old, mapped terrain.\n\nThe tomato stays red against the cold.\nShe cannot pick it\u2014some things need not hold.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000795",
+      "topic": "a single shoe beside a canal",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Left One",
+      "poem": "A sneaker sits beside the Amsterdam canal,\nits canvas darkened where the water laps,\none white stripe visible, the other gone to algae.\nThe lace is knotted once, then trails like kelp.\n\nNo body surfaces. No search. Just this\u2014\na Puma, size ten, abandoned on the stone\nwhere tourists photograph the bridge at dusk,\nwhere no one asks what happened to its pair.\n\nThe shoe tips slightly, listing toward the green.\nA cyclist passes. Then another. Then\nthe light goes soft and copper on the slick\nfacades, and no one stops to claim the thing.\n\nBy morning it will be a different kind of lost,\nwedged deeper in the architecture of forgetting.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 2.0,
+      "prompt_id": "poetry_topics_forms_v1_001191",
+      "topic": "a library book returned with sand in its pages",
+      "form": "imagist poem focused on concrete details",
+      "title": "Returned",
+      "poem": "Between page 247 and 248,\na single grain of quartz catches light.\nThe spine still holds the salt smell of an ocean\nthe book has never seen. Margin notes\u2014\nsomeone's pencil marking favorite lines\u2014\nnow dusted over, half-erased. The due-date slip\nstamped three weeks late. Inside the back cover,\na receipt from a beach caf\u00e9, coffee rings\nblooming like tide pools on the cardboard.\nWhen I close it, sand whispers between the leaves.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000214",
+      "topic": "a cracked teacup on a windowsill",
+      "form": "prose poem with poetic compression",
+      "title": "Fracture",
+      "poem": "The teacup sits where morning light breaks through,\na fine crack running from the rim down through\nthe glaze like lightning frozen mid-descent.\nInside, a ring of tea-stain, brown and bent,\nmarks where the lip once touched in better days.\nThe windowsill collects its dust and haze\u2014\ndead flies, a pill, a button from last year.\nThe cup remains, though no one drinks from here.\nIt doesn't shatter further. Doesn't fall.\nIt simply holds its break, contains it all:\nthe moment of the drop, the counter's edge,\nthe choice to keep it rather than to pledge\nit to the trash. Now sunlight fills the crack\nand makes it luminous\u2014a golden track\nwhere brokenness becomes a kind of light,\nand staying put becomes a form of might.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 2.0,
+      "prompt_id": "poetry_topics_forms_v1_000794",
+      "topic": "a single shoe beside a canal",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "The Shoe by the Canal",
+      "poem": "One shoe beside the canal, sole facing up.\nOne shoe with its lace still tied in a bow.\nOne shoe that holds the shape of a foot no longer walking.\nOne shoe abandoned where the path narrows.\nOne shoe gathering water in its hollow.\nOne shoe that belonged to someone who chose the canal.\nOne shoe that might have been a left shoe or a right.\nOne shoe no one claims at the lost and found.\nOne shoe where the algae creeps green along the stitching.\nOne shoe that belonged to a morning commute, a rushed departure.\nOne shoe that has seen the underside of the bridge.\nOne shoe that collects the small debris of seasons.\nOne shoe that someone will eventually fish out.\nOne shoe that will dry on a stranger's porch.\nOne shoe that will never have its partner returned.\nOne shoe that answers nothing.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000265",
+      "topic": "an empty theater before rehearsal",
+      "form": "fragmentary modern lyric",
+      "title": "Before the Actors Come",
+      "poem": "The stage lights hang like sleeping eyes of glass,\ntheir filaments gone cold. A single chair\nabandoned center stage\u2014its metal legs\ncatch dust that spirals in the afternoon.\nThe curtain smells of must and old machine oil.\nBackstage, a script lies open to act two,\nits margins thick with someone's coffee rings,\ntheir penciled notes: \"PAUSE HERE\" and \"Too fast, god.\"\nThe seats stretch back in perfect, empty rows,\neach one a mouth that hasn't learned to speak.\nA broom leans in the corner. On the boards,\na bobby pin, a button, someone's shame\nor carelessness. The air itself holds breath\u2014\nthis temple built for voices, waiting still.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000353",
+      "topic": "neon reflected in puddles",
+      "form": "meditative poem with a turn near the end",
+      "title": "Neon Thaw",
+      "poem": "The pink glow bleeds across the parking lot,\nFragmenting in the puddle at my feet\u2014\nA broken sign that spells what I forgot,\nWhere liquid mirrors make the day complete.\n\nThe blue arrives, competing with the pink,\nBoth colors ripple as a truck roars past,\nAnd I stand watching at the puddle's brink,\nUncertain what is real and what won't last.\n\nBut here's the turn: the water holds it all\u2014\nThe neon, the reflection, and my face\nHovering above like some small doll,\nSuspended in that thin and glowing space.\n\nI realize the puddle knows the truth:\nThat broken light is beautiful, uncouth.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000116",
+      "topic": "rain on a hospital window",
+      "form": "elegy without overt sentimentality",
+      "title": "Ward Three, Afternoon",
+      "poem": "Rain beads on the seventh-floor glass like medicine\nwe cannot swallow. A woman in the next bed\ncounts drops instead of sheep. Her IV drips\nin time with the percussion on the pane.\n\nWe have learned the grammar of fluorescent noon,\nthe syntax of machines that breathe when we forget.\nThe weather happens outside our reach\u2014\nrelentless, ordinary, absolutely free.\n\nA nurse marks something on a chart. The rain\ncontinues its small violence against the sill.\nWe are still here, watching the city blur,\nour bodies temporary as this storm.\n\nWhat comfort is there in the sky's indifference?\nOnly this: it falls on everyone the same.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000465",
+      "topic": "a clock that stopped during a storm",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Storm Stopped Time",
+      "poem": "When lightning cracked the kitchen wall at two,\nthe clock face froze\u2014its hands like frozen prayer,\nthe second hand suspended, stuck on true\nto that precise moment: the electric flare.\n\nMy daughter asked me why it wouldn't move,\nwhy time had broken in that blinding flash.\nI had no answer, couldn't even prove\nthat clocks were meant to do anything but crash.\n\nWe left it there for weeks. The batteries died.\nThe hands stayed crossed at angles sharp and strange.\nOutside, the world kept spinning; we just tried\nto live our days while time refused to change.\n\nThen one grey Tuesday, without any sound,\nthe batteries were new, the hands went round.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000146",
+      "topic": "a satellite burning up over the ocean",
+      "form": "elegy without overt sentimentality",
+      "title": "Reentry",
+      "poem": "A cylinder of rust descends through cloud,\nits solar panels stripped to smoking wire,\nthe ocean's face below, a gathering shroud\u2014\nnine tons of metal riding down its fire.\n\nNo one below will hear the sonic crack,\nthe way it splits the atmosphere in two,\nhow fragments scatter, burning, trailing black\nacross the dark expanse of salted blue.\n\nThe engineers who built it are asleep.\nThe satellites that mourn it cannot speak.\nIt falls as falling things have always leapt\nfrom orbit into entropy and wreck.\n\nThe water takes it as it takes the rest:\na flash, a hiss, the waves resume their crest.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 2.0,
+      "prompt_id": "poetry_topics_forms_v1_000239",
+      "topic": "the smell of oranges in winter",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "Citrus in the Cold",
+      "poem": "The smell of oranges arrives in December,\nsharp as a knife through wool,\ncutting through woodsmoke and wet concrete.\nThe smell of oranges when your fingers are numb,\nwhen you peel back the skin and it breaks,\nspraying oil into the winter air.\nThe smell of oranges in the kitchen at 6 a.m.,\nbefore anyone else wakes,\nbefore you have to speak.\nThe smell of oranges that reminds you of childhood,\nof your grandmother's hands,\nof a place you cannot return to.\nThe smell of oranges accumulating in bowls,\nin pockets, in the folds of your coat,\nsweet rot beginning at the edges.\nThe smell of oranges that fills the apartment,\nthat seeps into blankets,\nthat you cannot escape.\nThe smell of oranges growing stronger,\nheavier,\nuntil it is no longer comforting\nbut suffocating,\na bright wound you cannot close.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001026",
+      "topic": "a campfire ring filled with rainwater",
+      "form": "imagist poem focused on concrete details",
+      "title": "Ash Ring",
+      "poem": "A circle of blackened stones holds rain\u2014\neach drop a mirror catching pine,\nthe charred wood underneath gone gray,\nlast night's fire now just stain.\n\nA leaf floats there, still green,\nrefusing ash. The water trembles\nwhen wind moves through the camp.\nBeetles drink from the rim.\n\nMy boot print from yesterday\nstill pressed in the softer ground beside it,\nfilling slowly with seep.\nThe stones warm under my palm\u2014\nretained heat from hours ago,\nor just the sun's work now.\n\nNo smoke. No glow.\nJust this caught water,\npatient, going nowhere,\nuntil it doesn't.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000764",
+      "topic": "a tailor measuring a wedding suit",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "The Tailor's Litany",
+      "poem": "Measure the shoulders where the doubt sits heavy,\nmeasure the chest that won't stop its quickening,\nmeasure the sleeves for hands that shake not steady,\nmeasure the seams where a lifetime's unraveling\u2014\nmeasure the waist cinched tight as a held breath,\nmeasure the length from collarbone to the edge of forever,\nmeasure again because the first was insufficient,\nmeasure the inseam where his father once stood,\nmeasure the buttons' spacing, each one a small decision,\nmeasure the lapels that will frame his face when vows crack,\nmeasure the lining no one will see but he'll feel,\nmeasure the hem that must be absolutely, impossibly perfect,\nmeasure his neck where the noose of silk will rest,\nmeasure, measure, measure until the cloth becomes\nsomething close to armor, something close to truth,\nsomething close to a man ready to be sewn into his own becoming.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000008",
+      "topic": "a train station after midnight",
+      "form": "meditative poem with a turn near the end",
+      "title": "Platform Seven",
+      "poem": "The fluorescent hum divides the dark\u2014\na few of us adrift on benches worn,\nour luggage stacked like artifacts, a mark\nof lives suspended between night and morn.\n\nA vending machine breathes its electric sigh.\nThe ticket counter gleams, abandoned, pale.\nOne woman reads a paperback, lets dry\nher coffee in a cup. The rails exhale.\n\nA drunk man counts his coins against his pain.\nA child sleeps folded in her mother's coat.\nWe wait for nothing we can yet explain\u2014\njust distance measured in a distant note.\n\nBut then I see: we're not suspended here.\nWe're exactly where we need to disappear.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000127",
+      "topic": "a farmer listening to distant thunder",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Farmer's Ear",
+      "poem": "When summer heat cracks clay to puzzle-board,\nYour weathered drum receives the storm's first call,\nA sound too far for ordinary word\u2014\nThe thunder speaks, and you, dust-bent and tall,\n\nStand still between the rows of ripening grain,\nYour hearing tuned to frequencies of sky,\nEach distant roll a language you obtain,\nA map of wind that teaches you to pry\n\nInto the clouds' intentions, their approach,\nThe way they'll break, where lightning splits the air.\nNo instrument could ever better coach\nYour body's wisdom gathered through the year.\n\n     That ear, worn thin by season after season,\n     Hears what the instruments cannot: the reason.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 16,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000210",
+      "topic": "migrating birds over a parking lot",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "Flyover",
+      "poem": "The geese came down above the mall at dusk,\ntheir shadows crossing striped spaces where\na man stood smoking by his Subaru,\nwatching the V-formation break and scatter.\nOne bird fell behind, wings laboring hard,\nwhile others climbed toward the interstate.\nThe man flicked ash onto the asphalt gray.\nA shopping cart sat overturned near Target.\n\nThe stragglers called out\u2014harsh, insistent sounds\u2014\nas if the parking lot had never been,\nas if the whole wide world were still alive\nwith marsh and current, reed and open sky.\nHe stood there breathing in their wild despair,\nthen got in his car and drove home to his wife.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 17,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000926",
+      "topic": "a telescope pointed at a cloudy sky",
+      "form": "elegy without overt sentimentality",
+      "title": "Useless Instrument",
+      "poem": "The brass tube angles toward indifferent gray,\nits lens a mirror held up to the haze\u2014\nthe astronomers have folded up and gone away,\ntheir notebooks closed against the clouded days.\n\nNo star breaks through this suffocating veil,\nno planet gleams at forty times its size.\nThe eyepiece gathers only fog and fail,\ncollects the nothing that obscures the skies.\n\nYet still it waits, this patient, pointed thing,\nits metal cool, its purpose incomplete\u2014\na finger raised that no one's listening,\na question asked the clouds will not retreat.\n\nWe built our eyes to pierce the dark unknown,\nand left them here, still searching, still alone.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 18,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000744",
+      "topic": "a scarecrow after harvest",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Sentinel",
+      "poem": "The straw man stands in stubble, arms askew,\nhis burlap face gone soft with September rain.\nThe crows he guarded months ago flew through\u2014\nthey knew him hollow long before the grain.\n\nNow October pulls the fields to brown.\nHis wooden cross leans slightly to the west.\nThe cloth that wrapped his shoulders tumbles down\nin strips the wind mistakes for something blessed.\n\nA child finds buttons in the dirt below,\nevidence of what was stuffed inside.\nThe farmer passes, doesn't pause to know\nif anything of purpose still resides.\n\nBy November he'll be taken down,\nburned with leaves, returned to the ground.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 19,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000147",
+      "topic": "a satellite burning up over the ocean",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Last Transmission",
+      "poem": "I tumble through the black with burning skin,\nA metal god whose prayers go unheard.\nBelow me spreads the ocean, vast and thin,\nWhere phosphorescent plankton spell no word.\n\nMy circuits scream their final, useless songs,\nI was designed to see what earth could not\u2014\nNow friction tears my titanium bones along,\nAnd all my gathered data turns to rot.\n\nThey named me something grand when I was whole,\nA sentinel of progress, sleek and proud.\nI measured storms and mapped each distant soul,\nBut now I'm just a spark against the cloud.\n\nThe water waits. I burn. I fall. I fail.\nMy light writes nothing in the salt and hail.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 20,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000552",
+      "topic": "a map with one town circled",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Cartographer's Daughter",
+      "poem": "I found it in his desk, that ancient map,\none town circled in his fading pen\u2014\nnot ours, the place we'd always called our home,\nbut somewhere north, a name I couldn't place.\nI traced the circle with my fingertip,\nthe ink worn thin from years of touching there,\nand understood at last why he would leave\neach winter with his suitcase and his lies.\n\nThe map still smells of tobacco and regret.\nI've circled it myself now, darker still,\ndrawn my own ring around that distant town\nas if the pen could make a prison wall.\nBut maps are just the dreams of men who run\u2014\nmy circle changes nothing. He stays gone.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

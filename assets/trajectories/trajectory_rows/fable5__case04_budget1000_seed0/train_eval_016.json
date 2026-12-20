@@ -1,0 +1,171 @@
+{
+  "run": "fable5__case04_budget1000_seed0",
+  "call_idx": 16,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_001151",
+      "topic": "a piano lesson heard through an apartment wall",
+      "form": "elegy without overt sentimentality",
+      "title": "Through the Wall",
+      "poem": "Dear Marcus,\n\nThe C major scale arrives each Tuesday at 3,\nyour student's finger still landing flat\non the D, that same D for six weeks now.\nI know because I time it\u2014the hesitation,\nthe teacher's sigh like air leaving a tire,\nthen the restart. Your apartment sits\nempty except for the piano you left\ntuned to concert pitch, a waste really,\nno one playing it right. The metronome\nclicks like something breaking inside a clock.\nI've moved the couch twice trying to escape it.\nLast week the girl's mother came, stood in your doorway\nthe way I never could, asking about\nthe deposit, the lease, whether anyone\nwas using the place. I said no one.\nThe piano keeps its expensive silence now.\nSometimes I play the same scale back,\nthree apartments over, just to hear\nhow it should sound when no one's waiting\nfor permission to move forward.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_000751",
+      "topic": "a tailor measuring a wedding suit",
+      "form": "free verse with crisp line breaks",
+      "title": "The Inseam",
+      "poem": "Dear Marcus,\n\nI pinned the cuff at your ankle yesterday\u2014\nyou stood on the platform, still as a post,\nwhile I knelt with my mouth full of needles.\nThe fabric was Italian, the color you chose\nwithout me, a gray that catches light\nlike wet pavement. I measured\nfrom your hip to the floor: forty-one inches,\nsame as your father's, which surprised us both.\nI felt your thigh muscle tense when the tape\ncrossed there. The jacket shoulders\nwill need letting out a quarter inch\u2014\nyou've been lifting, I could see it\nin how the sample hung. I didn't ask\nabout the bride. I know her name,\nhave seen the engagement photo taped\nabove my ironing board for three months now.\nWhat I didn't tell you is that my own husband\nstopped speaking to me in April,\nand sometimes I press my face into fabric\nthat isn't mine, just to remember\nwhat it feels like to belong to something finished.\nI'll have it ready by the twentieth.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000384",
+      "topic": "bees inside a ruined chapel",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Letter to Brother, Who Manages the Apiaries Now",
+      "poem": "Dear Thomas,\n\nI walked into the chapel last week\u2014the one\nwhere Mum's service was held, where the roof\nhas gone soft as a sponge. The bees have moved in,\nbuilt their geometry where the altar was.\nThey don't care that the font is cracked,\nthat hymnals molt their pages on the stone floor.\nOne landed on my wrist, crawling the pale inside\nlike you used to trace the veins there with your thumb,\ntesting if I'd flinch. I stood very still.\nThe light came through broken glass\nin pieces the color of old honey.\nYou'd know what to do\u2014how to read\ntheir argument, their mathematics. I only know\nI didn't run. I let the whole hive\nsing its congregation around me,\nand felt something move in my chest\nthat wasn't fear, or prayer, or the forgiveness\nI've been pretending all these years didn't matter.\nThe bee flew off. I left the chapel humming.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_000281",
+      "topic": "a river under an abandoned bridge",
+      "form": "elegy without overt sentimentality",
+      "title": "Letter to the Surveyor",
+      "poem": "Dear Marcus,\n\nThe river still moves through its channel\nlike a hand turning in sleep,\nindifferent to the bridge's rusted girders\nthat no longer span anything but air\nand the memory of your measurements.\n\nI walked there last Thursday.\nThe concrete pylons are crumbling\nthe way you said they would\u2014\nnot suddenly, but in a grammar\nonly engineers can read.\n\nYou left the blueprints in my garage.\nI found them under the workbench\nwhere you'd also left your level,\nthat glass tube of trapped air\nthat showed you true things.\n\nI've been keeping the bridge\nthe way you might keep a letter\nyou haven't opened yet\u2014\nnot as a monument, but as a habit.\n\nThe water doesn't care.\nIt simply continues its argument with stone.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000181",
+      "topic": "a phone booth in a desert town",
+      "form": "free verse with crisp line breaks",
+      "title": "Letter from Barstow",
+      "poem": "Dear Marcus,\n\nThe phone booth still stands on Main, its metal skin\nthe color of rust and old pennies, the kind\nyou'd flip for nothing. I drove past it Tuesday\u2014\nthe booth where you called me at 3 a.m.\nfrom that job site, where you said the desert\nmakes a man honest because there's nothing else\nto talk to. The glass door hangs half-open now.\nSomeone's carved initials into the metal shelf.\nNot ours. The cord's been severed, wound\naround the hook like a dead thing the booth\ncouldn't quite let go of. I stood there\nwith my hand on the frame and realized\nI've never once called you back. The number\nyou left\u2014I erased it. Not to forget you,\nbut because I was afraid I'd answer.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 9.0,
+      "prompt_id": "poetry_topics_forms_v1_000899",
+      "topic": "a beekeeper removing a hive from a church wall",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What the Beekeeper Told the Rector",
+      "poem": "Dear Father Matthias,\n\nI came for the hive behind the sanctuary stones\nwhere your predecessor's predecessor preached,\nwhere the combs have built themselves into the mortar\nlike a second architecture, like a correction,\nand the bees\u2014ten thousand, maybe twelve\u2014\nhave been singing Mass in their own frequency,\ntheir own language of waggle and pheromone,\ntheir own absolute certainty about sweetness.\nI brought the smoker, the veil, the numbered boxes,\nthe knowledge that they would not forgive this\nand that forgiveness was not the point.\nI brought my hands that have learned to read\nthe difference between aggression and fear,\nand I found, when I opened the wall,\nthat they had built the queen's chamber\ndirectly behind your crucifix,\nthat the wax was the color of old ivory,\nthat three frames held brood so dense\nit looked like a thousand tiny fists.\nI did not tell you this: I wept\nwhile loading them into the truck,\nnot from the stings, but because\nI knew where I was taking them\u2014\nto the industrial park on Route 9,\nto the monoculture of a single client's apples,\nand the hive, split now, will never find\nits way back to this wall, this stone,\nthis accident of holiness it built\nwithout asking anyone's permission.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000589",
+      "topic": "a fisherman mending a net at dawn",
+      "form": "prose poem with poetic compression",
+      "title": "Before the Boats",
+      "poem": "Dear Marcus, the net lies across my knees like something that failed to hold\u2014mesh worn thin at the selvage, three fist-sized holes where the anchor rope chafed through the night. My needle is a sliver of bone, the twine waxed flax that smells of your grandfather's shed, the one you refused to enter after he died. I work by the lamp hung from the piling, moths orbiting like small obsessions. Each knot I tie is a question I'm not asking myself. The gulls haven't started their noise yet. In this hour before the fleet motors out, I'm repairing what I told myself I'd replace last spring, what I've told myself every spring for five years now. The mesh is soft from handling, almost alive. My fingers know the pattern without thinking, the way a hand knows a face in darkness. I realize as I work that this is the closest I come to prayer anymore\u2014not asking for anything, just the repetition, the knot cinching tight, the needle drawing through again and again. When you left for the city job, you said you couldn't spend your life undoing things. But here I am. The eastern sky is the color of old silverware. My hands smell like tar and salt.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_000887",
+      "topic": "a beekeeper removing a hive from a church wall",
+      "form": "short lyric poem",
+      "title": "Removal Notice",
+      "poem": "Dear Father Matteo,\n\nI'm writing from the parking lot where I've staged the equipment\u2014\nthe white suit hanging like a ghost in my van,\nthe smoker that smells of pine and something older.\n\nYour church wall holds thirty thousand bees\nin the cavity behind the stone you had blessed in 1987.\nI have the photograph you sent: the golden comb\nthick as a man's hand, wax the color of butter left in sun.\n\nYou asked me to be gentle. As if gentleness\nwere a tool I carried, not something that happens\nto a person when they kneel down to look\nat the brood cells, each larva pearl-white and turning.\n\nI've done this work twelve years without prayer,\nbut standing here I'm remembering\nhow my daughter stopped coming home after the divorce,\nhow I send money to an address that keeps changing,\n\nhow the bees will travel five miles in any direction\nlooking for what they've lost, the old hive's location\nburning in their bodies like a map written in light.\n\nI'll move them carefully to the meadow near Reno Road.\nSome will find their way back to your wall anyway.\nThat's what I couldn't tell you on the phone.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000424",
+      "topic": "a field where a house used to stand",
+      "form": "prose poem with poetic compression",
+      "title": "The Field Where the Hendersons Lived",
+      "poem": "Dear Mr. Henderson, I walked the property line yesterday with the surveyor's map folded in my jacket pocket, though I didn't need it. The foundation stones still make their rectangle in the grass\u2014darker earth where your basement held water every spring, where your son kept his model trains in plastic cases on shelves you built from pine. The apple tree you planted in 1987 has grown into something strangled and massive, its fruit small and bitter now. I found a blue ceramic tile near the north corner, the kind from your kitchen backsplash, glazed the color of the sky in a child's painting. The grass here grows differently, thicker and darker than the rest, as if it remembers the weight of the structure, the hundred thousand small decisions made in rooms that no longer have walls. I've owned this land for three years and haven't built anything. Sometimes I think I'm waiting for permission from someone who never knew they needed to give it. The surveyor asked why I wanted the lines marked again. I couldn't tell him I was trying to measure the distance between what was and what I'd chosen not to become.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000174",
+      "topic": "a garden after everyone has moved away",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "What Remains in the Beds",
+      "poem": "Dear Marcus,\n\nThe tomatoes have gone feral, splitting their skins\nlike overripe arguments no one's left to settle.\nYour mother's roses\u2014the David Austin kind,\nthe ones that cost too much\u2014have reverted\nto smaller blooms, meaner thorns. The stakes\nyou drove in June are still there, toppling.\n\nI walk the perimeter most Tuesdays, checking\nthe fence line where the deer come through.\nThe basil has seeded itself into the gravel path.\nI've let it. Your daughter's butterfly house,\nthe blue one with the hinged roof, collects\nrainwater and a few determined wasps.\n\nI've kept nothing. Not the gloves. Not the dibber.\nBut I cannot bring myself to touch the clematis,\nhow it's wrapped itself around the arbor like\na hand that won't release. The mailbox\nstill has \"3847\" in copper numbers.\n\nI tell myself I'm watering for the next people,\nthough we both know the hose runs dry.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000988",
+      "topic": "a child's drawing taped to a refrigerator",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "To Dr. Patel, Who Saw Her Last",
+      "poem": "Dear Dr. Patel,\n\nI've taped her drawing to the refrigerator with the magnet\nshaped like a strawberry you gave her\u2014remember?\u2014\nbefore you took the position in Vancouver.\nIt's a house, she says, though the roof is purple\nand one window has seven panes while the other has none,\njust a dark space where a child's finger smudged\nthe crayon into the paper's grain. There's a door\nwith a brass knob she drew in yellow. Inside,\nshe told me, everyone is sleeping. I don't ask\nwho everyone is. The magnet holds it perfectly,\nslightly curled at the edges from the refrigerator's heat,\nthe kind that comes on and off all day.\nI catch myself watching it while I pour coffee,\nthe way the light catches that purple roof,\nand I realize I'm looking for something\nI've never seen you mention\u2014a sign\nyou were ever really here at all, not just\npassing through with your stethoscope and kind questions.\nThe drawing stays where she taped it.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_000663",
+      "topic": "a city bus crossing a bridge at sunrise",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "Letter to Marcus, Who Drove the 6 AM Route",
+      "poem": "Dear Marcus,\n\nThe bus crosses the Morrison Bridge as the sun breaks\nbetween the warehouse roofs, and I'm watching\nfrom the 7th seat back where you always said\nthe shocks were worn but honest. The Tri-Met schedule\nstill has your name printed on the laminate,\nfaded now, next to \"In case of emergency.\"\nYour coffee thermos\u2014the dented Contigo with the missing lid\u2014\nsits in the overhead rack above the driver's seat.\nNo one moves it. The new driver, Chen, leaves it there.\nI ride this line three times a week now, though my office\nmoved to the eastside last April. The bridge sways\nthe same imperceptible way it did when you'd say\nthe river was holding its breath, and we'd both know\nyou meant something else entirely. This morning\nthe Willamette was actually silver. I almost texted you\nbefore remembering\u2014but here's the thing I didn't plan\nto tell you: sometimes I ride past my stop\njust to sit in the amber light you loved,\nwatching the bridge cables catch fire.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000924",
+      "topic": "a telescope pointed at a cloudy sky",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Letter to My Father's Colleague",
+      "poem": "Dear Mr. Chen,\n\nI've set up the Celestron in the backyard where you taught me\nto find Polaris, though the clouds have moved in thick as insulation,\nthat pearl-gray felt we stuffed into the attic the year\nyou stopped coming over for Sunday dinners. The eyepiece\ncollects nothing but mist\u2014I can see maybe four feet out,\nthe neighbors' fence dissolving. You'd have adjusted the tube\nwith those precise fingers, the ones that graded papers\nwhile my father snored on the couch, while I pretended\nto read in the corner, listening to you both\nargue about whether light from dead stars still counts as seeing.\n\nNow I point at the blank and don't move the scope.\nSomething about the clouds filling everything the lens can hold\nfeels honest in a way the constellations never did,\nall that ancient light we're told to be grateful for,\nburning out before we're even born to miss it.\n\nThe dew is collecting on the barrel. I leave it there.\nI think you would recognize this\u2014\nnot looking, exactly, but the refusal to look away.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_001136",
+      "topic": "a tailor's chalk mark on dark wool",
+      "form": "elegy without overt sentimentality",
+      "title": "The Inseam",
+      "poem": "Dear Mr. Castellano,\n\nI found your chalk line still visible\non the trouser leg you never collected\u2014\nthat pale scratch across the charcoal weave\nwhere your thigh would have begun,\nthe measurement you stood for\nin your socks, one shoe off, one on,\nthe way you always were: half-ready.\n\nThe shop has changed hands twice.\nYour receipt, dated March, yellows\nin the drawer with the unclaimed tickets.\nI've hemmed ten thousand pairs since,\nmy hands learning what your hands\nhad already forgotten: the exact\npressure needed so the mark ghosts\nacross the nap without embedding.\n\nYou taught me that chalk\nshould kiss the cloth, not wound it.\nI never told you I kept\nthe one pair you'd abandoned,\nhow I'd unpick my stitches some nights\nand rehang them to your line,\ntrying to understand what body\nI was supposed to be building toward.\n\nThe mark is fading now.\nI'll have to cut it away soon.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_000709",
+      "topic": "a vending machine glowing in a motel hallway",
+      "form": "prose poem with poetic compression",
+      "title": "The Snack I Never Bought You",
+      "poem": "Dear Marcus, I'm writing from the Red Roof on Route 9 where the vending machine hums its electric prayer outside room 47. The glass face glows that particular blue-white of 3 a.m. fluorescence, the kind that makes everything inside\u2014the salt-and-vinegar chips, the beef jerky in its plastic coffin, the row of Snickers bars like lined-up teeth\u2014look simultaneously vital and already spoiled. I came down for ice that doesn't exist and found myself studying the prices instead: two dollars and fifty cents for a bag of Doritos, as if currency still means something at this hour. You used to say (there, I said it, forgive me) that vending machines were metaphors for loneliness, which seemed clever when we were twenty-three and drank beer on that terrible futon. Now I'm forty-one and pushing coins into this particular slot, watching my hand reach for the code C-7, which contains nothing I actually want. The machine grinds and whirs and delivers a package of peanut M&Ms to the catch tray\u2014the ones with the blue shells you sorted out first, leaving the reds for everyone else. I haven't thought about this in years. I leave them in the tray and walk back upstairs to the dark hallway where no one is waiting, where the ice machine's mechanical gasping continues its honest work.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "run": "fable5__case04_budget1000_seed0",
+  "call_idx": 12,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000013",
+      "topic": "a train station after midnight",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "The 2:47 from Penn Station",
+      "poem": "Dear M,\n\nThe departures board clicks and stammers like a man trying to remember your name, and I am standing under fluorescent tubes that hum the frequency of my own tired blood, watching a woman in a camel coat feed dollar bills into a vending machine that only takes quarters, her fingers working the slot again and again as if repetition might change the machine's answer. The station smells like the inside of a suitcase that has held too many goodbyes\u2014coffee grounds and vinyl and that particular staleness of recirculated air that has touched thousands of mouths before mine. Three platform numbers have been reassigned since you left, the chalk marks on the old schedule still visible like a palimpsest of cancelled plans, and a man in a suit is reading tomorrow's newspaper with the focused intensity of someone trying to see the future. The luggage carousel turns empty except for one unclaimed duffel bag wrapped in duct tape the color of dried blood, orbiting slowly, patiently, as though someone might yet arrive to claim it. I could sleep on one of these plastic chairs bolted to the floor, designed explicitly to prevent exactly that, but instead I walk toward the ticket window where the attendant, a woman with reading glasses on a beaded chain, looks up from her crossword puzzle and says nothing because she already knows I'm not buying anything\u2014I'm just here, waiting for the trains to stop running, the way you wait for a phone to ring that won't.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000903",
+      "topic": "a motel swimming pool in winter",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Drained Season",
+      "poem": "Dear M,\n\nThe Starlight Motor Lodge pool sits empty on Route 9, its concrete basin cracked like a dropped plate, and I think of how you used to cannonball into the deep end in July wearing that faded Orioles cap, how the water would slosh onto the fake-wood deck where mothers kept their Styrofoam coolers and their paperbacks spine-up in the sun. Now the basin collects rain and oak leaves, a few lost quarters glinting under three inches of still, brown water that smells like rust and the underside of things, and the chain-link fence around it rattles against nothing but wind, the \"No Lifeguard\" sign faded to almost nothing, the paint peeling in strips like skin. I walked past it yesterday after stopping at the motel office for directions\u2014the clerk barely looked up from his phone\u2014and stood there watching a plastic bag tumble across the empty pool deck, watching it get caught on a lounge chair frame stripped of its fabric, and I understood in that moment how a place can forget what it was meant for, how the body's memory of pleasure becomes the strangest kind of architecture, useless and exact as a scar.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000775",
+      "topic": "a ferry horn in dense fog",
+      "form": "fragmentary modern lyric",
+      "title": "The Fog's Passenger",
+      "poem": "Dear M\u2014\n\nThe horn cuts through at 6:47, and I'm standing where the pier dissolves into nothing, where the metal railing becomes a suggestion, a rumor of boundary between water and air. The sound arrives before the boat itself, three long deliberate blasts that seem to pull the vessel toward us through gray the color of wet concrete, through fog so thick it has weight, it has consequence, it presses against my wool coat like something with appetite. The horn again\u2014not a warning exactly, more a declaration of presence in absence, proof that something enormous is moving just beyond the veil of visibility, its red hull imagined rather than seen. When the bow finally materializes, it's as if the fog has given something up reluctantly, a secret extracted, and I watch the water separate and compress around the prow while somewhere in the hold you're sleeping through the crossing, unaware that I stood in this particular white blindness listening for the one sound that proves you're still coming toward me, however slowly, however obscured by everything between here and wherever you've gone.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000235",
+      "topic": "the smell of oranges in winter",
+      "form": "fragmentary modern lyric",
+      "title": "Epistle on the Meridian",
+      "poem": "Dear M.,\n\nThe Seville oranges arrive in cardboard stamped with Portuguese; I split one open at noon and the oil spray hits my face like a small violence, like standing too close to someone who hasn't spoken in months. Outside, the temperature holds at thirty-four degrees, the kind of cold that sharpens every scent into something almost accusatory. I've been leaving the halves on the radiator in your study where you used to read the paper, and they send their bitterness through the room like a deliberate argument, like something that insists on being noticed even when the house is otherwise silent. The pith clings to my fingers for hours afterward, that white membrane stubborn as dried glue, and I find myself pressing my thumb against my lip just to keep you closer to the present tense. This morning I counted seven oranges left in the wooden bowl on the kitchen counter, their dimpled skin catching light the way your shoulders used to catch light through the east window, and I thought about how you could peel one with a single unbroken ribbon of skin, how you'd coil it on the table like something precious you were saving.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000369",
+      "topic": "a mountain road blocked by fog",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Route 7, November",
+      "poem": "Dear M,\n\nThe mountain road this morning turned to milk that thickens as we climb,\nand I remember how you always gripped the door handle through the curves,\nyour knuckles white as the bank of clouds that swallows the guardrail,\nswallows the mile marker, swallows the headlights' amber reach.\nA delivery truck idles ahead, hazards blinking orange into nothing,\nand the driver cuts his engine as if sound itself might break through\nwhat has sealed us into this small space where distance means nothing\u2014\nI cannot see past thirty feet, cannot see the summit we were heading toward,\ncannot see anything but this gray that tastes like wet concrete and diesel fuel.\nYour absence sits beside me now the way your presence used to,\ntaking up the passenger seat with the same weight, the same voltage,\nand I think how fog is just clouds brought down to our level,\nbrought down so we can finally touch what we've always been breathing,\nand how that should mean something, should change the equation,\nbut the road ahead remains a wall of possibility and nothing,\nand I ease off the brake and let the car inch forward into it anyway,\ntoward whatever shape the mountain holds on the other side.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000443",
+      "topic": "the last peach at a roadside stand",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Fruit Vendor's Closing",
+      "poem": "Dear M,\n\nThe peach sits alone in the wooden crate where seventeen others left their shadows this morning, its skin the color of a brass doorknob worn by ten thousand hands, and I stand at the roadside stand near mile marker 47 where you used to pull over for gas, watching the vendor arrange and rearrange the empty spaces around it as though stillness were a kind of loss he could organize away. The fruit has begun to soften at the seam where the pit divides it, releasing that particular August smell that makes the air itself seem to have weight and texture, and I can see the vendor's fingers hesitate above it, not quite touching, the way you would hesitate before closing a door you knew you wouldn't open again. But then he does something strange\u2014he lifts it, turns it slowly to catch the late light, and I understand that he is not deciding whether to reduce its price or toss it for the compost heap; he is simply looking at what remains, seeing it clearly for the first time all day because finally it is alone, finally it means something by being the last thing. The light catches the small imperfection on its shoulder, a bruise shaped like a thumbprint, and I realize that peach will go home with him, will sit on his kitchen counter tonight while he eats his dinner in silence, and that perhaps this was always the point of the stand\u2014not selling, but standing there until the day came when you could keep something back, when the empty crate became the truest thing you had to show.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000824",
+      "topic": "a rooftop garden above traffic",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "Letter to the Architect Who Left the Plans Behind",
+      "poem": "Dear M.,\n\nI climb past the stalled cars on Madison, past the chrome bumpers and their exhaust that tastes like copper pennies, and I find what you promised\u2014the beds of black soil still holding the imprint of your boot heel, the tomato stakes you drove in at exact angles, the soaker hose coiled like a patient snake waiting for July, the clay pots stacked in the corner where you calculated the weight load, the espaliered pear tree you grafted yourself, its branches bound to the trellis with cloth strips that are now turning to rot, the wooden crate you marked \"heirloom seeds\" in your architect's hand, the folding chair where you sat watching the pigeon that nested under the cornice, the rain barrel still three-quarters full, the copper label you nailed to the wall with the date of planting, the basil you touched each morning before the light changed, the mint that has spread beyond its container and colonized the corner where you said you'd build raised beds but never returned, and the small brass plaque that no one reads anymore, and the oregano flowering now in clusters you'll never see, and the way the afternoon sun makes the city below look forgiven.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000948",
+      "topic": "a piano left in an abandoned house",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Steinway on Maple Street",
+      "poem": "Dear M\u2014\n\nI found the piano where you left it, its bench still angled as though you'd risen mid-phrase, and the fall board propped open like a mouth mid-sentence, the keys yellowed to the color of old piano keys, which is to say the color of neglect and dust and the specific amber of ivory no one bothers to replace anymore. The room smells of that particular mold that grows behind wallpaper, sweet and dense, nothing like the lemon oil you used to rub into the wood on Tuesday mornings before your lessons started at two. A spider had built its geometry across the strings\u2014I could see it clearly in the shaft of November light coming through the broken transom\u2014and I didn't disturb it because some other creature's architecture seemed appropriate here, seemed like the house was teaching itself a new language in our absence. The metronome on top was stopped at eighty-four beats per minute, and I wound it but didn't start it, only stood there with my hand on the key, thinking of the Chopin nocturne you played the night before you left, how your shoulders moved like you were translating something from a language only your body understood. I closed the fall board gently, so gently, and the sound it made was like a throat clearing itself in an empty room.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000176",
+      "topic": "a garden after everyone has moved away",
+      "form": "elegy without overt sentimentality",
+      "title": "The Tomato Cages",
+      "poem": "Dear M.,\n\nThe wire cages stand in their rows like empty birdcages after the birds have simply stopped coming, and I've left them because pulling them out would make too much noise, would announce something to the neighbors who've also left but somehow their leaving feels less deliberate than yours. The basil has gone woody and bitter, its stems thick as thumbs now, and there's a mason jar half-buried in the pachysandra, still wearing its rubber band, still holding the copper pennies you used to weigh down the bean seedlings against the wind. I found a Burpee seed packet wedged under the garden stake\u2014Armenian cucumber, 2019\u2014which means you were planning something the summer before you weren't, and I can see your hands exactly as they were, the soil under your thumbnails, the way you'd read the depth requirements twice before committing the seed to its small trench. The morning glories have climbed the fence now and gone absolutely feral, their blue mouths opening without you to witness them, their papery remnants papering over the gaps in the wood where we used to spy into the Hendersons' pool. Nothing here remembers you, which is the cruelest contract of growing things: they move forward without apology, they yellow and they rot and they come again, indifferent as water.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000124",
+      "topic": "a farmer listening to distant thunder",
+      "form": "prose poem with poetic compression",
+      "title": "The Arithmetic of Waiting",
+      "poem": "Dear J.,\n\nI stand in the south field where the soybeans have begun their second leaf, and the air tastes like copper pennies stacked on my tongue, that particular flavor of ozone that means the pressure has dropped two-tenths of an inch in the last hour. The thunder arrives from the western ridge line not as sound first but as a tremor in the irrigation lines, a slight unwinding of the metal stakes I drove in at dawn, and I count the seconds between flash and report the way you taught me to count\u2014one Mississippi, two Mississippi\u2014though I am alone and have been for the three years since you left for the city with your surveying equipment and your certainty about what the land owed you. The distant sound is not angry but deliberate, like someone methodically moving furniture in a room I cannot see, and I watch the wheat bending in the pressure wave, that silver-green cascade moving east before the wind shifts, before anything actually falls. My boots have tracked mud across the threshold of the equipment shed where your father's rain gauge still hangs, its brass collar green with verdigris, and I think of how you never once checked it, how you said measuring the rain afterward was like keeping receipts for a debt already paid. The thunder rolls closer now, the intervals shortening, and I turn back toward the house where the dog scratches at the kitchen door, sensing the barometric shift in her bones, and I do not run though I could, though the first real drops are already darkening the dust in their scattered, deliberate way.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000851",
+      "topic": "a fox crossing a soccer field at dawn",
+      "form": "elegy without overt sentimentality",
+      "title": "The Fox at Kilburn Park",
+      "poem": "Dear M, I watched one cross the south goal line at 5:47 a.m.,\nits rust-colored body moving through the wet grass like a thought\nyou couldn't quite hold, the kind that visits once and doesn't return.\nThe field was empty\u2014no children, no nets strung up yet, just\nthe chalk marks fading into morning dew, and this animal\npicked its way across the white-painted rectangle as if crossing\nfrom one world into another, unhurried, its brush tail dragging\nthrough clover and dandelion, and I understood then why you used to\nwalk out here before the city woke, how the goal posts must have seemed\nto you like the arms of something vast and indifferent, offering nothing.\nThe fox paused at the center circle, lowered its narrow head, and I swear\nI heard it breathing through the distance, heard the small machinery\nof its ribs working, saw how one of its ears rotated toward the tree line\nwith the precision of a satellite dish picking up some distant signal,\nand when it moved again toward the far boundary it didn't look back,\ndidn't acknowledge the bench where we sat last September with your\nthermos of Earl Grey growing cold, didn't know we were ever here at all,\njust slipped through the gap in the fence where the wire has rusted through,\nleaving only paw prints already filling with water the color of old pennies.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000691",
+      "topic": "a locksmith opening a stranger's door",
+      "form": "free verse with crisp line breaks",
+      "title": "The Necessary Intrusion",
+      "poem": "Dear M.,\n\nI watched him work the deadbolt with picks thin as orthodontist's tools,\nthe way you might have studied his face through the peephole\nbefore deciding whether to let him in, his concentration\na kind of prayer that required no belief, just the small pressures\nof steel meeting brass, the almost inaudible click\nlike a bone settling back into socket after months of dislocation.\nHe carried a leather pouch worn soft as a glove at the creases,\nand when the door swung open to that ordinary hallway\u2014\nthe radiator's dry heat, the smell of someone else's cooking\nseeping under adjacent thresholds\u2014he didn't look inside at all,\njust nodded at the woman in the bathrobe and wrote his invoice\nin ballpoint on a pad of carbonless forms, his pen moving\nwith the efficiency of someone who has opened ten thousand doors\nthat weren't his, never wondering what waits on the other side,\nnever lingering in the rectangle of possibility he'd just created,\nthe way you kept that distance too, even when I finally had my hand\non the knob, already thinking of somewhere else I needed to be.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000943",
+      "topic": "a barber sweeping hair after closing",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "After Hours",
+      "poem": "Dear M,\n\nThe shop smells like talc and the metal snap of scissors when I push the broom across linoleum still warm from the day's traffic, and you should see how the hair collects\u2014not like snow, nothing so clean, but like the stuff that gathers in a shower drain, dark and somehow still alive-looking even separated from the scalps it grew from, and I'm pushing it toward the corner where the trash can waits with its hydraulic sigh, watching how the fluorescent lights catch each strand so it glows briefly before disappearing into the darkness of the bin, and I think about Donny who came in at three with the tremor in his hands, asking for the same cut his father wore in 1987, and how I had to work slow around the scar tissue near his temple, and how he paid in exact change and left no tip, which is fine, which is the world, and now I'm sweeping where he sat, where his neck pressed against the paper collar I placed there that morning, and the hair keeps coming even as I push, the static making it scatter like it's alive, like it wants to stay, and I realize this is what you left me with, M, not the shop itself but this particular choreography of ending, this nightly insistence that nothing we shed stays where we shed it.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000674",
+      "topic": "a city bus crossing a bridge at sunrise",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "The 6:47 to Harbor Street",
+      "poem": "Dear M,\n\nThe bus takes the bridge like a blue whale swallowing the river whole, diesel engine grinding through its baleen of steel cables, and the driver\u2014whose name tag says Robert but everyone calls him Bobby\u2014grips the wheel at precisely ten and two, his knuckles the color of old ivory, his eyes fixed on the suspension tower that rises like a bone through fog. The fluorescent ceiling lights flicker in sequence: on, on, off, on, creating a morse code only the sleepless can decode, and a woman in the third row back holds a thermos of black coffee that steams in small regular breaths while her other hand grips her purse as if it contains the only thing keeping her tethered to this side of the water. The bridge tolls have been paid already\u2014Bobby has a monthly pass laminated above his visor\u2014and the bus carries forty-three souls this morning, forty-three separate silences stacked like coins in a wishing well, and the sunrise arrives not gradual but sudden, pressing its orange forehead against the eastern windows so that everyone squints at once, a collective wince, and then the bridge ends and we descend into the city's shadow where the first stop approaches and someone pulls the cord\u2014that small bell sound like a needle drawing a line\u2014and Bobby's left hand moves to the brake, steady as a man who has done this ten thousand times and will do it ten thousand more before retirement, before the day he doesn't wake to set his alarm for 5:30.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000936",
+      "topic": "a barber sweeping hair after closing",
+      "form": "imagist poem focused on concrete details",
+      "title": "Last Customer",
+      "poem": "Dear M,\n\nThe broom handle is worn smooth where his thumb rests, the bristles splayed like a hand that has learned to hold nothing but air and the small deaths of the day\u2014copper strands, black ones shot through with gray, a tuft of white that must have come from the old man's sideburn, the one who always asked for the same thing and tipped in coins from his jacket pocket, lint-covered, warm. The floor beneath the chairs holds the ghosts of all this, and when the bristles push the hair toward the corner near the sink where the blue liquid in the jar has turned the color of weak tea, he sweeps with the same pressure he uses on the back of a neck to check the line, even, final. Outside, the streetlight flickers on, and through the window I watch him lean the broom against the wall beside the mirror where neither of us appears now, his reflection already gone, already somewhere else, his hand reaching for the light switch, the shop folding into darkness like the last page of a ledger.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

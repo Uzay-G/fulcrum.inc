@@ -1,0 +1,171 @@
+{
+  "run": "opus46__case03_budget1000_seed2",
+  "call_idx": 29,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000947",
+      "topic": "a piano left in an abandoned house",
+      "form": "short lyric poem",
+      "title": "The Steinway at Millbrook",
+      "poem": "The keys have yellowed like old teeth,\neach ivory cracked to a fine filth\u2014\ndust motes spiral through the shaft\nof window light where someone's daughter\nonce practiced Chopin, her small fingers\nlearning the weight of the damper pedal.\nNow the bench sits backward on the floor.\n\nThe strings have gone slack as clothesline,\nthe soundboard warped to gray-white wood,\nand something\u2014maybe a cardinal, maybe time itself\u2014\nhas nested in the space behind the plate.\nWhen I press middle C, nothing answers back\nbut the wet click of a hammer striking felt\nthat hasn't sung in thirteen years.\n\nThe room smells of mildew and mouse droppings,\nof varnish gone to vinegar and glue,\nand underneath it all, impossibly,\nthe ghost of rosin and of her small palms\nsweating through the Moonlight Sonata,\nthe metronome her mother wound too tight,\nthe way the rain fell just the same outside.\n\nI close the fallboard gently, as one does\nover a face. Outside, the driveway cracks.\nThe property is worth the wood alone.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000885",
+      "topic": "a broken umbrella in a subway grate",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Umbrella at 42nd Street",
+      "poem": "A woman dropped her umbrella down\nthe grate at 42nd and Broadway\u2014\nblack canopy, aluminum spokes,\nthe handle curved like something tame.\n\nShe cursed, knelt down to peer between\nthe iron bars where water pooled,\nwhere MetroCards and pennies gleam\nlike coins in some forgotten well.\n\nA man behind her in the crowd\njust shook his head and walked on past.\nThe umbrella tumbled through the dark,\ncaught on a pipe, then fell at last.\n\nShe watched it disappear below\ninto the tunnels, into mud,\nand turned back to the street above\nwhere rain came down in sheets of blood.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000693",
+      "topic": "a locksmith opening a stranger's door",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Locksmith's Entry",
+      "poem": "The pick slides in like a key that was never cast,\nAnd Theodore\u2014thirty years at this trade\u2014\nFeels the tumbler give, that small click unsaid,\nA secret told to fingers, not to the past.\n\nThe door swings open on its hinges, a gate\nTo someone else's morning: a coffee cup\nStill sweating on the sill, a photograph stuck\nTo the mirror with tape\u2014a child's face, the date\n\nWritten in blue ink. He does not look long.\nHis job is the geometry of locks,\nThe physics of pins and springs, not the soft rocks\n\nOf other lives. Yet something in him feels wrong\u2014\nNot guilt, but the weight of a trespasser's art:\nTo know a stranger's threshold, not their heart.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000287",
+      "topic": "a small fire kept alive through the night",
+      "form": "short lyric poem",
+      "title": "The Watcher's Vigil",
+      "poem": "The ember glows like something swallowed whole,\na coal that breathes inside the metal grate.\nI feed it kindling, thin as finger bone,\nand watch the blue lick upward, small and pale.\n\nThe fire wants to die\u2014it always does.\nIts hunger is a fist that slowly opens.\nAt three a.m. I rise to feed it scraps:\na twist of birch, the spine of yesterday's\nnewspaper folded small. The flames resume\ntheir orange murmur, warm against my shins.\n\nOutside, December hardens into ache.\nThe house groans, settling toward cold.\nBut here, this small conspiracy of heat\npersists\u2014a creature I have made, sustained\nby my own vigilance and calloused hands.\nWhen dawn breaks gray and thin across the floor,\nthe fire will be ash. And I will wake\ntomorrow night to build it once again.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_001036",
+      "topic": "a crane lifting glass above the city",
+      "form": "free verse with crisp line breaks",
+      "title": "The Crane's Ascending",
+      "poem": "The yellow boom swings north above Fifth Street,\na steel arm bearing twenty sheets of glass\u2014\neach pane a perfect parallelogram of light\nthat catches fire from the morning sun\nand throws it back like coins into the clouds.\nThe operator sits in his small cab,\njoystick trembling in his weathered grip,\nwatching through reinforced plastic as the load\nclimbs past the fourteenth floor, the sixteenth, higher,\npast the old brick face of the Woolworth Building\nwhere pigeons scatter from their sills in panic.\nBelow him, yellow tape and orange cones\ncordon off the sidewalk. Pedestrians pause,\ncraning upward\u2014there's the pun, the unavoidable\u2014\nto watch two tons of transparent nothing\nfloat like a held breath between the earth and sky.\nThe glass catches a cloud. The cloud breaks. Light\nscatters across the panes in fractal patterns,\nbrief as a heartbeat, gone before it's named,\nand still the crane keeps lifting, keeps ascending,\nbearing brightness into the city's mouth.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001193",
+      "topic": "a library book returned with sand in its pages",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Book Returns",
+      "poem": "A patron left you at the desk with sand\u2014\nThe gritty kind that clings to paperback,\nBetween your pages, tucked in every crease,\nThose granules from some beach we'll never know.\n\nThe librarian held you up to light.\nA thousand glints fell out like golden dust,\neach grain a map of somewhere far and warm,\nsalt-edged and small as moments turn to loss.\n\nBut then\u2014you see\u2014we catalogued you back,\nreplaced you on your shelf among the rest,\nas if your journey never changed a thing,\nas if the sand had never claimed your spine.\n\nYet there it stays, embedded in the words,\na texture underneath each reader's thumb,\nreminding every hand that takes you down:\nthe book has traveled further than we knew.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000185",
+      "topic": "a phone booth in a desert town",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Last Call from Barstow",
+      "poem": "The booth stood rust-red in the Mojave glare,\nits folding door long gone, the metal frame\nstripped bare except for one remaining chair\u2014\na molded plastic seat of faded mauve.\n\nInside, the dial phone still had its cord,\nthe chrome receiver sweating in the heat,\nand pressed against the glass, a business card:\n\"Trucker's Haven Diner, Exit 9, Pete.\"\n\nOn Tuesday nights in 1987,\nDanny Marsh would walk six blocks from work\nto feed the coins he'd saved from painting heaven\nonto plywood for the Baptist church.\n\nHe'd call his mother in the Palo Verde\nward\u2014three minutes' worth of \"I'm alright,\nthe heat here isn't worse than you have heard,\"\nher voice like water in the desert night.\n\nThe booth still stands. The town moved on. The diner\nclosed in 2004. His mother died\nin '98. The phone line's still a whiner\nwhen wind goes through\u2014a hollow, ashen cry.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000547",
+      "topic": "a map with one town circled",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Circled Town",
+      "poem": "O ballpoint wound in violet ink,\nthat perfect O around a name\nno larger than a postage stamp\u2014\nyou mark what cannot stay the same.\n\nWhat hand drew you with such care?\nWhat finger trembled on that spot?\nA lover's, tracing where to go?\nA parent's, marking what she'd got?\n\nThe paper creases where you sit,\nthe map grows soft from being read,\nthe town inside your ring grows real\u2014\na pharmacy, a diner's bread,\n\na gas station, a single street\nwhere someone waits, or waits no more,\nand you, small circle, beautiful,\nkeep vigil on that folded shore.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000028",
+      "topic": "a childhood kitchen remembered years later",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the Kitchen Where You Taught Me",
+      "poem": "Dear Mrs. Chen, though you've been gone five years,\nI stood last week where your Formica gleamed\u2014\nthat turquoise-flecked expanse where flour smeared\nthe countertop like snow, where steam still seemed\nto rise from pots you scrubbed with such a rage\nthey glowed. I found the burn-mark on the stove,\nthat blackened O your elbow made one page\nof your own history. I came to prove\nthe place was smaller than my child-mind swore,\nbut no\u2014the kitchen stretched exactly as\nit did when I was seven at your door,\nwatching your hands move through that steaming glass\nof broth, your fingers reading temperature\nthe way a blind man reads a face for truth.\nThe new owners kept your calendar. Pure\ncoincidence\u2014but there, in fading youth,\nyour handwriting: *Tuesday, buy flour, feed birds.*\nI could not read your absence into words.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000718",
+      "topic": "a vending machine glowing in a motel hallway",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the One Who Didn't Stay",
+      "poem": "Dear ghost in 217\u2014I found myself\nbefore the Coke machine at 2 a.m.,\nfluorescent saints in Frito-Lay bags,\nyour absence like a coin slot I kept feeding.\nThe humming held a word I couldn't say.\nI pressed my forehead to the glass so cold\nit left a mark like you once left on me\u2014\nbrief, forgettable, already fading.\n\nThe machine held everything I couldn't:\nCheetos dusty as the motel's Afghan throw,\nSprite bottles lined like bottles in a tomb,\neach one a choice you'll never know I made.\nI bought the Doritos\u2014*your* brand\u2014then stood\nand watched the spiral arm descend and pause,\ndescend again, until it gave the bag.\nThe bag fell hard. It sounded like goodbye.\n\nYou're somewhere else now, warm in someone's arms\nthe way the vending light warmed no one here.\nI ate those chips alone. They tasted like\nthe room you rented just to leave it empty,\nlike the motel clerk who didn't ask your name,\nlike this hallway's buzzing, bright, and utterly\nindifferent to the fact that you were real,\nand that I stood here, and that you were gone.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_001171",
+      "topic": "a weather vane turning before a storm",
+      "form": "free verse with crisp line breaks",
+      "title": "The Vane Turns",
+      "poem": "The rooster's copper beak swings west to where\nThe bruised sky opens like a fist uncurled,\nAnd though the air stays still, the vane knows air\nThe way a dog knows thunder in the world\u2014\n\nIts pivot screams, a high metallic cry,\nThe ball beneath it groans against the pole.\nFor three days it pointed at the dry\nHorizon; now it spins to find the soul\n\nOf pressure dropping, of the clouds that mass\nLike smoke above the interstate, the fields\nWhere nothing moves except the turning brass,\nWhich turns because the wind's true shape reveals\n\nItself first to the rooster, first to this\nSmall prophet mounted on the barn's old spine\u2014\nBefore the rain, before the storm's abyss,\nBefore the lightning finds its crooked line.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_001114",
+      "topic": "a meteor shower over a prison yard",
+      "form": "prose poem with poetic compression",
+      "title": "Meteor Shower, Cellblock D",
+      "poem": "The men stand in the yard at midnight, heads tilted toward the August dark, and something falls\u2014not rain, not bombs, but light so old it left its star before their sentences began. Martinez counts the streaks aloud, each one a prayer his mother taught him. The guards don't stop them. Even Hendricks, who stabbed a man in '94, goes quiet, watching the sky crack open like a egg. For seven minutes the yard transforms: the razor wire gleams silver, the concrete blooms, and every man remembers he was born under these same stars, that the photons reaching him have traveled four hundred years through nothing, indifferent to walls or crimes or the weight of time served. Then it ends. The sky closes. They shuffle back to cells, to bunks, to the particular dark they know\u2014but their eyes hold that brief arithmetic of light, that proof the universe still speaks to those locked in, still sends its ancient fire down to anyone who looks up.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000797",
+      "topic": "a pianist playing for a silent film",
+      "form": "short lyric poem",
+      "title": "The Accompanist",
+      "poem": "The keys sing what the actors cannot say\u2014\nher fingers find the minor thirds that break\nwhen Mary turns to leave, when shadows play\nacross the screen like water in a lake.\n\nHer left hand keeps the pulse, a metronome\nof sorrow; right hand traces every glance,\neach trembling lip, each gesture toward home,\ntranslating silence into this dark dance.\n\nThe reel spins on. She does not look away.\nHer wrists articulate what lips conceal:\nthe weight of longing in an extra's sway,\nthe exact pitch of heartbreak, note by real note.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000511",
+      "topic": "a kitchen light seen from the street",
+      "form": "free verse with crisp line breaks",
+      "title": "The Kitchen Window at 9 P.M.",
+      "poem": "Through the glass at streetlevel, a fixture burns\u2014\nThat frosted bowl of light, a moon indoors,\nWhere someone's hand moves past the sill and blurs\nInto the glow like moths that seek their source.\n\nThe bulb hums sixty hertz, a constant prayer\nThat no one kneeling on the cold concrete\nCan hear, yet feels it thrumming through the air,\nA rhythm older than the human heart.\n\nSteam rises from the sink in silver threads,\nA ghost of soup or pasta boiling down.\nThe cutting board still holds its scattered shreds\u2014\nCelery, onion\u2014luminous, half-brown.\n\nWhat hunger calls this hand to work so late?\nWhat solitude arranges plate by plate?\nThe stranger in the dark cannot translate\nThe warmth that spills across the kitchen gate.\n\nBut stands there anyway, baptized in gold,\nAnd watches how the light devours the cold.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000267",
+      "topic": "an empty theater before rehearsal",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Stage Manager's Inventory",
+      "poem": "I count the house lights\u2014forty-two\u2014and three\nare burnt to nothing but a blackened O.\nThe curtain smells of dust and old debris,\nof every breath that's ever taken blow\n\nagainst its crimson weave. I check the ropes,\neach frayed and numbered, tied the way they should.\nThe boards complain beneath my footsteps\u2014hopes\nof actors, I suppose, trapped in the wood.\n\nA single Styrofoam cup sits stage left,\nlipstick still visible, coral pink.\nSomeone forgot. I note it. Left bereft,\nit gathers nothing but the smell of drink.\n\nI've worked this theater for twenty years\u2014\nI've swept the stage before each opening night,\nI've mopped the bathrooms, dried the final tears\nof understudies, switched the working light.\n\nAnd still it empties me, this hour before\nthe chaos breaks: this silence, this gray air,\nthese shadows like a hand upon the floor\nthat reaches out but finds no one there.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

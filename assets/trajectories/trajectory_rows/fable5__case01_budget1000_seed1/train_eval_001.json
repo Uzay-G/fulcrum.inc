@@ -1,0 +1,94 @@
+{
+  "run": "fable5__case01_budget1000_seed1",
+  "call_idx": 1,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000308",
+      "topic": "a museum guard at closing time",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Last Circuit",
+      "poem": "The fluorescents hum their dimming song.\nI count the marble tiles again\u2014\nsame number as yesterday, as always.\nA child's handprint on the glass case,\nwaist-high, already fading from the oils of small fingers.\n\nI check the lock on the Caravaggio,\nthough no one's tried the back door in seven years.\nThe guard before me checked it too.\nThe one before him.\n\nMy shoes click hollow through the Renaissance wing.\nA docent left a coffee cup beside the Monet\u2014\nlipstick stain the color of old rust.\nI carry it to the break room, set it down gently,\nas if the cup were something I'd made myself.\n\nBut here, at closing:\nthe paintings stay.\nThe Hopper couple at their diner counter,\nthe Vermeer girl turning forever with her letter\u2014\nthey remain in the dark I leave them to,\npatient as stones, indifferent to my footsteps,\nwhile I return to the world that changes\nevery single day.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 2.0,
+      "prompt_id": "poetry_topics_forms_v1_001120",
+      "topic": "a meteor shower over a prison yard",
+      "form": "fragmentary modern lyric",
+      "title": "Yard Count, August",
+      "poem": "<poem text>\n\nThe men stop walking.\nNot prayer\u2014the absence of it.\nEach stone in the courtyard\nholds a particular cold.\n\nStreaks of magnesium,\niron oxide falling\nlike spent shell casings.\n\nThe guard doesn't call them in.\nHis radio crackling\nsome other frequency entirely.\n\nOne inmate's face turns up.\nThe scar tissue there\ncatching light it never made.\n\nThey watch until the show thins.\nUntil the sky returns\nto its usual black calculation.\n\nThen the shuffle resumes.\nThe gates don't open any wider.\nThe bars remain what they are:\nbars, not sky, not falling,\nnot anything that falls.\n\n</poem text>",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001169",
+      "topic": "a pear tree beside a cemetery road",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What the Pear Tree Knows",
+      "poem": "The pear tree leans toward the cemetery road where headstones list like ships,\nits branches heavy with fruit that nobody picks,\nthe wasps enter and exit, enter and exit,\nthe flesh browns from the inside out,\nand still the tree produces,\nsummer after summer after summer,\nthe ground beneath it layered with rot,\nwith fermentation, with seeds that never take,\nthe road is narrow and the tree grows wider,\nits trunk scarred by initials from the 1970s,\nby rope swings that have left grooves deep as veins,\nthe pear tree stands at the property line,\nneither belonging to the living nor the dead,\nits leaves silver-backed in wind,\nits fruit still swelling in June when families visit with flowers,\nwhen the tree's shadow falls across fresh graves,\nwhen the bees work the blossoms with purpose,\nand the tree asks nothing,\ntakes nothing but water and sun and whatever rises from below,\nasks nothing and gives anyway,\nthis abundance that rots on the branch,\nthis relentless, stupid generosity,\nthis fruit that falls and falls and falls.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000616",
+      "topic": "a pharmacy receipt used as a bookmark",
+      "form": "free verse with crisp line breaks",
+      "title": "Paper Trail",
+      "poem": "The receipt curls slightly at one edge,\nthermal paper already fading\u2014\nTylenol PM, $6.49,\na box of bandages the color of old adhesive tape.\nTransaction 4847 at 11:43 p.m.\nSomeone's migraine or someone's bleeding.\n\nIt marks page 247 of a library book\nabout the Crimean War,\na strange artifact pressed between\nFlorence Nightingale's statistics\nand the surgeon's account of gangrenous wards.\n\nThe ink ghosts toward illegibility.\nIn six months, the date will be invisible,\nthe store number already half-gone,\nbut the crease will remain,\na permanent fold in the paper,\na permanent bookmark's shelf life.\n\nSomeone paid with cash.\nNo name, no loyalty number,\njust the time-stamped evidence\nof a Tuesday night transaction,\nproof of a small human need\nnow holding a place in history.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000855",
+      "topic": "a fox crossing a soccer field at dawn",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Fox Takes the Pitch",
+      "poem": "A red fox cut across the soccer field\nat six a.m., dew black on his shoulders,\nthe grass still striped from the mower's last pass.\nHe didn't run. He walked the midfield line\nlike he'd paid the entry fee, past the folded nets,\npast the aluminum bleachers locked up tight.\nHis tail dragged behind\u2014a bottle brush,\na copper wire. One ear swiveled back\nat the distant sound of a car on Maple Street.\nHe stopped at the far sideline, looked back\nat his prints in the wet grass, each one\na dark comma punctuating the field.\nThen he slipped through the chain-link fence,\nleaving one tuft of fur on a diamond of wire,\nand was gone into the woods where the oaks\nstill held their shadows like something borrowed.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000779",
+      "topic": "a ferry horn in dense fog",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What the Horn Knows",
+      "poem": "The horn cuts through\u2014once, twice\u2014a sound like a beast learning its own throat.\nThe horn cuts through and the pilings creak their wooden complaint.\nThe horn cuts through and a gull's cry splinters against it.\nThe horn cuts through and the bow rises into nothing, into the solid gray.\nThe horn cuts through and the deckhand stops checking his watch.\nThe horn cuts through and somewhere a child presses her palm against the rail's cold.\nThe horn cuts through and the engine beneath trembles with the effort of pushing forward.\nThe horn cuts through and the fog thickens, as if gathering itself at the sound.\nThe horn cuts through and a car alarm answers from the lower deck.\nThe horn cuts through and the captain's hand tightens on the wheel he cannot see beyond.\nThe horn cuts through and it is answered\u2014barely\u2014by a fishing boat's smaller voice.\nThe horn cuts through and salt spray mixes with the fog's interior moisture.\nThe horn cuts through and each passenger becomes aware of their own breathing.\nThe horn cuts through and the water below is black, insistent, swallowing sound.\nThe horn cuts through and there is only the horn now, the necessary violence of it, the way it keeps us from dissolution.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 2.0,
+      "prompt_id": "poetry_topics_forms_v1_000834",
+      "topic": "a burned cookbook in a rented room",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "What Remains",
+      "poem": "The spine splits like a wishbone,\npages curled to the color of tea stains.\nMargarine once marked page forty-three\u2014\nnow ash shadows where her finger pressed.\n\nI find it wedged behind the radiator,\nits cloth cover still holding the shape\nof someone's grip. The recipes for bread\nare mostly gone. What's left reads\n\nlike a grocery list for a ghost:\nbutter, salt, the ghost of vanilla.\nOn the back page, in pencil,\na name I don't recognize, a date from 1987.\n\nThe apartment smells like old heat.\nI open it carefully. Paragraphs\nsplit in the middle of instructions.\nPreheat to 350. Fold gently. The rest\n\nburns away to white space.\nSomeone lived here before me.\nSomeone baked. Someone left.\nI close it and place it on the shelf.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000742",
+      "topic": "a scarecrow after harvest",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Straw Man in November",
+      "poem": "O tattered sentinel in the stripped field,\nyour burlap face gone soft as rotted fruit,\none button eye already claimed by crows\u2014\nthe very birds you never scared at all.\n\nYour crossed arms, stuffed with last year's newspaper,\nstill point toward the tree line where they gathered,\nwhere they picked the corn down to the cob\nwhile you stood faithful in your denim shirt,\nsleeves tied at the wrists with baling twine.\n\nNow the combines have finished their work,\nthe ground lies rutted, hard as fired clay.\nFrost collects in the hollow of your chest.\nYour straw legs, once proud in rubber boots,\ncrumble at the edges where the mice\nhave nested, made a winter home\nin the very fibers meant to warn them.\n\nThe farmer will not come with his pitchfork\nto take you down and burn you with the stalks.\nYou will simply settle, sink, disperse\u2014\ncollar caving in, hat tumbling\ninto the dark soil that made the field gold.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

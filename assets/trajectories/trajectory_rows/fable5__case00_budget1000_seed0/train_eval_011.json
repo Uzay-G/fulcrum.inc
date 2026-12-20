@@ -1,0 +1,138 @@
+{
+  "run": "fable5__case00_budget1000_seed0",
+  "call_idx": 11,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000338",
+      "topic": "a grandmother's sewing drawer",
+      "form": "meditative poem with a turn near the end",
+      "title": "Thread Count",
+      "poem": "The drawer slides on wooden rails worn smooth\nby her fingers\u2014a sound like ice settling.\nInside: bobbins in a tin, their spools\nthe color of old teeth. Needles threaded\nwith colors that have no names,\nstuck in a cork that smells of her perfume,\nsomething between almonds and rust.\nA thimble dented from decades of pressure,\nsmall as a child's crown.\n\nShe never threw away scraps.\nVelvet from a dress her daughter wore to prom.\nLinen the shade of hospital walls\u2014\nfrom what, she wouldn't say.\nButtons harvested from the dead,\nsorted by size: mother-of-pearl, horn,\nplastic stamped with a maker's mark\nfrom a factory that no longer exists.\n\nI hold the needle up to light.\nThe eye is so small. How did she see?\nAnd I understand\u2014she didn't see,\nshe threaded by touch alone,\nher fingertips reading the dark\nthe way other people read faces,\nclosing one eye, tilting her head\nslightly left, the way you do\nwhen you're listening to something\nthat matters, that's already\nalmost gone.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001133",
+      "topic": "a tailor's chalk mark on dark wool",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Crease",
+      "poem": "A line of bone dust on charcoal\u2014\nthe tailor's thumb and finger\npinching it thin as a hair's intention.\nNot yet a seam. Not permanence.\nJust a whisper telling the cloth\nwhere it will break, where the body\nwill occupy it like water finding\nthe lowest crease in a stone.\n\nI watch her lean close,\neyes narrowed behind bifocals,\nthe chalk barely kissing the nap.\nOne stroke. Then the other.\nShe doesn't measure twice.\n\nAt night, the mark catches lamplight\nlike a scar still learning its own shape.\nTomorrow the needle will follow it,\nand the chalk will brush away\ninto air\u2014ghost made visible\nonly by its leaving.\n\nBut tonight it remains:\na promise the garment makes to itself,\na map drawn so lightly\nit could be unmade by breathing.\nI think of all the lines we press\ninto dark cloth, expecting them\nto disappear. How few ever do.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000415",
+      "topic": "the moon over a laundromat",
+      "form": "fragmentary modern lyric",
+      "title": "Lunar Wash",
+      "poem": "The moon through the laundromat window\u2014\nnot romantic. Bleached. The kind of light\nthat makes the fluorescents look tired,\ntheir hum a single note held too long.\n\nA woman folds something that might be a child's shirt.\nHer hands know the creases already.\nThe moon slides across her shoulder\nlike a coin someone forgot to claim.\n\nQuarters in the cup. Lint in the trap.\nThe dryers tick like insects.\nOutside, the moon doesn't care\nthat the water here smells of rust and soap,\nthat someone's forgotten socks\nkeep turning, turning, in the dark cylinder\u2014\n\nsmall planets in their own heat.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000329",
+      "topic": "a shipwreck visible at low tide",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What the Mud Gives Back",
+      "poem": "The starboard rail, still bolted to its ribs.\nThe porthole thick with barnacle script.\nA shoe, left foot, the leather split like a mouth.\nCopper fittings green as a drowned man's ring.\nThe captain's log, pages fused into one.\nA child's wooden horse, one rocker snapped clean.\nNails by the thousands, rust blooming like flowers.\nThe anchor chain, each link a small throat.\nBottles that held nothing but air and salt.\nA mirror cracked into the map of some country.\nThe hull's black planks, soft as rotted fruit.\nThree brass buttons still bearing their anchors.\nThe sea's own scar tissue, healed into place.\nAnd deeper, where the mud breathes and forgets\u2014\nwhat was meant to stay hidden, now summoned by time,\nthe weight of all forgetting finally light enough\nto surface, glinting, asking why we're here,\nwhy we've come to watch the wreck undress.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001134",
+      "topic": "a tailor's chalk mark on dark wool",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The Measurement",
+      "poem": "A scratch of calcium on charcoal weave\u2014\nthe tailor's thumb has worn it smooth,\nthis stick that ghosts across the nap,\nleaving its pale trail like a snail's\nacross the lining of a closed coat.\n\nShe measures twice, marks once.\nThe chalk won't hold if the shears\ncome down too soon. It blooms\nand vanishes, a dust that tastes\nof stone when you brush it away.\n\nTomorrow the seam will follow this phantom line,\nneedle swallowing the whisper,\nheat from the iron erasing even that.\nWhat remains: a sleeve that fits\nthe shoulder it was meant for,\n\na brief instruction become invisible,\nthe way a mother's hand\nleaves no mark on a child's cheek\nthough everything bends toward\nthe shape of that touch.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000244",
+      "topic": "a child learning the names of clouds",
+      "form": "prose poem with poetic compression",
+      "title": "Nomenclature",
+      "poem": "The mother points upward where cotton has torn itself into architecture. Cumulus, she says, and the word sits on her tongue like a fruit she's learning to swallow. The child's neck aches already. They stand in the parking lot behind the grocery store where the asphalt still radiates yesterday's heat through their shoes. A cloud collapses into itself, reforms as something with edges. Stratus, the mother says, a blanket someone has wrung out and hung to dry. The child tastes the word\u2014flat, metallic, like licking a coin. Above them the sky is not empty but crowded with things that have no weight, that touch nothing. The mother's finger traces their shapes, teaching the child that the world has a language for temporary things, that disappearance can be named before it happens. By evening the child will forget these words. By tomorrow the clouds will be different. But for now, in this suspended moment between the grocery store automatic doors and the indifferent cars, the child speaks them aloud\u2014cumulus, stratus, cirrus\u2014each syllable a small attempt to hold what cannot be held, to make the changeable solid enough to speak.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000516",
+      "topic": "a kitchen light seen from the street",
+      "form": "imagist poem focused on concrete details",
+      "title": "Through the Pane",
+      "poem": "A fluorescent hum behind wet glass.\nThe bulb's cage throws its grid across\nlinoleum the color of old nickels.\n\nSomeone's left the kettle mid-whistle\u2014\nor has it stopped? From here,\nonly the steam's brief architecture,\nits collapse.\n\nA hand moves through that square of warmth,\nfingers splayed around a mug's rim,\nthen gone.\n\nThe light persists,\nindifferent as a lighthouse,\nburning for no one watching.\n\nThe street is salt-dark.\nMy breath fogs the window\nof the empty storefront I'm standing in,\nand for a moment\nI can't tell which side of the glass\nholds the living.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001092",
+      "topic": "a wedding ring found in a swimming pool filter",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Filter Technician",
+      "poem": "I find them sometimes\u2014bobby pins, a child's toy soldier,\nonce a denture, still gleaming. But this one stopped me,\ngold worn thin as onionskin where it lived against bone\nfor what, thirty years? The chlorine had done nothing.\nI held it to the light. Inside, initials scratched so fine\nI had to squint: *J to M, 1987.* Someone's shorthand\nfor forever. I thought about the pool parties, the diving,\nthe moment she twisted it off\u2014accident or choice,\nI'll never know\u2014and watched it sink through turquoise,\npast the deep end's dark mouth, down to where\nthe pump's steel throat swallowed it whole.\nNow it sits in my palm, a perfect zero, weightless\nas a promise. I could leave it on the office desk.\nInstead I'll drop it back through the grate\ninto that chlorinated dark, let it find its way\nto the same filter, the same mouth. Some things,\nonce lost that completely, deserve to stay lost.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001164",
+      "topic": "a pear tree beside a cemetery road",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The Pear Tree at Sorrow Lane",
+      "poem": "The pear tree leans its crooked spine\ntoward the wrought-iron gate, where stone\nmarkers gray as old teeth crowd the lane.\nEach spring it bears a thousand blooms\u2014\nwhite petals thick as caterpillar silk\u2014\nthat fall on names the living have stopped saying.\n\nA child once climbed here. Someone's daughter\nleft her shoe wedged in the crotch of boughs.\nNow sparrows nest there, twitching.\nThe fruit comes hard and green,\ntakes all summer to yellow at the core,\nflesh turning mealy just as wasps arrive\nto bore their clean geometric holes.\n\nWho planted it? Not for the dead\u2014\ntheir ground was already consecrated.\nPerhaps for someone driving past,\nsomeone needing to know that certain things\npersist in bearing sweetness\ndespite the weight of earth beneath,\nthat some trees grow more beautiful\nbeside what they cannot touch.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000880",
+      "topic": "a broken umbrella in a subway grate",
+      "form": "fragmentary modern lyric",
+      "title": "Submergence",
+      "poem": "The umbrella's skeleton catches light\u2014\nribs splayed like a hand refusing\nto close. One spoke bent backward,\nalmost a question mark.\n\nRain fell through it before the grate took it.\nRain will fall through it now.\nThe fabric hangs in strips, a flag\nno country claims.\n\nCommuters step over without seeing.\nTheir shoes know the exact geometry\nof avoidance. The umbrella doesn't move.\nIt has already arrived.\n\nA child points. The mother pulls.\nThe mother knows what drowning looks like\nwhen it's slow, when it takes days,\nwhen it happens inches from the platform edge.\n\nThe umbrella collects tokens, lint,\nthe particular dark of underground.\nIt will not float up.\nIt will not be retrieved.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000793",
+      "topic": "a single shoe beside a canal",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the One Who Left It",
+      "poem": "Dear absence\u2014I found your shoe today\nbeside the canal where the swans won't go,\nwhere the water tastes of rust and diesel.\nOne shoe. Cream leather, the sole still flexed\nas if your foot had just stepped out of it,\nas if you'd simply dissolved into air\nlike sugar into the dark canal water.\n\nI sat on the wet concrete. A barge passed,\nand the wake slapped the stone, didn't touch the shoe.\nI thought of you walking home uneven,\none foot striking pavement, one striking nothing,\nlearning a new rhythm on the way back.\n\nOr I thought: you left it as a message,\na sign like those stones marked with arrows\nhikers leave for the ones who come behind.\nBut the arrow points nowhere. The toe points\nat a discarded shopping cart, at nothing,\nat the way water moves when no one looks.\n\nI didn't take it. I left it there,\na message you may never read,\nwhich is the whole point of messages,\nI think. The shoe will weather gray.\nThe canal will forget it first,\nthen the stone. Then the swans,\nwhen they finally return, will use it\nto nest in, and that will be\nthe only answer you get.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001081",
+      "topic": "a wedding ring found in a swimming pool filter",
+      "form": "free verse with crisp line breaks",
+      "title": "What the Filter Swallowed",
+      "poem": "Gold doesn't rust, but it collects.\nA wedding band caught between\nthe pleated cartridge and Tuesday morning\u2014\nsomeone's chlorine-logged vow,\nthin enough to slip through\na child's wet fist, thick enough\nto survive twenty years of filtration.\n\nThe pool man holds it to the light.\nNo inscription. No stone.\nJust the compressed geometry of commitment,\nsmooth on one side where it lived against skin,\nburnished dull by whatever hands\nhave worn it in the dark.\n\nHe sets it on the concrete lip\nwhere it catches nothing\u2014\nnot a reflection, not a shadow,\njust sits there like a question\nsomeone asked and never waited\nfor the answer to arrive.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

@@ -1,0 +1,226 @@
+{
+  "run": "haiku45__case03_budget1000_seed0",
+  "call_idx": 10,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000495",
+      "topic": "a greenhouse in late autumn",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Last Shift",
+      "poem": "The heater kicks on at five a.m.,\nbreath visible in the glass house dark.\nShe checks the tomatoes\u2014still green,\nstubborn, refusing the season.\n\nOutside, oak leaves clog the gutters.\nInside, the mist rises like something\nthat wants out. She waters each plant\nthe way you'd touch a stranger's arm\non the subway: necessary, quick,\nnot looking at the face.\n\nBy November the whole crop fails.\nShe leaves the door propped open one night.\nThe frost comes through like an old lover\nwho knows exactly where to find her,\ntouches everything she's kept alive\nuntil it's tender, then it's gone.\n\nShe doesn't come back until spring.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000818",
+      "topic": "a rooftop garden above traffic",
+      "form": "meditative poem with a turn near the end",
+      "title": "Elevation",
+      "poem": "The tomatoes have split their skins again\u2014\ntoo much rain, then drought, then rain.\nBelow, the avenue honks in its particular rhythm,\na metronome I no longer hear\nthe way I heard it six months ago\nwhen I first scattered these seeds\nin recycled soil the color of old brick.\n\nA pigeon lands on the metal railing,\nits neck a prism of oil and ash.\nIt watches me watching the plants.\n\nI think about my mother's garden,\nhow she would pinch the suckers from the stems,\nhow the smell of tomato leaves\nnever left her fingers\u2014\nnot in winter, not after she stopped planting altogether.\n\nThe city breathes below me, indifferent.\nA siren passes. Someone's emergency,\nsomeone's small catastrophe\nlayered beneath this grid of glass and steel.\n\nBut here: the basil has come back\nwhere I thought the frost had taken it.\nA single green shoot between the deadwood.\n\nI pinch it between my fingers\nand bring it to my face\u2014\nnot to smell it yet,\nbut to hold the small, impossible thing\nbefore it withers.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000435",
+      "topic": "a field where a house used to stand",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Foundation",
+      "poem": "The house came down on a Tuesday.\nMy father watched from the truck bed,\ninsurance check folded in his shirt pocket,\nwhile the excavator's jaw took the porch\nin three bites. Now milkweed crowds the plot,\nand someone's lost wedding ring\nwinks from the topsoil each spring.\n\nI found a Monopoly piece last week\u2014\nthe thimble, rust-colored\u2014half-buried\nwhere the kitchen used to be.\nThe field doesn't care. It's already\nstarted its work: timothy grass,\nblack-eyed Susans pushing through\nthe ash pit's gray teeth.\n\nMy mother planted daffodils\nthe year before we left.\nThey still come back in March,\nbright and wrong and alive,\nlike muscle memory in soil,\nlike the body forgetting\nit was ever supposed to leave.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000492",
+      "topic": "a greenhouse in late autumn",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Keeper's Argument",
+      "poem": "You think I'm cruel, leaving them unhardened\u2014\nthese tomato vines still drunk on summer's wet,\ntheir leaves the color of old brass. But listen:\nthe glass is sweating. Outside, frost already\nsheathes the fence posts. I could let them go,\nwatch them blacken in a single night, get on\nwith cleaning out the beds. Instead I come here\nat five in the morning with my sulfur dust,\nmy thermometer, my broken radio playing\nsomething from a decade I can't name anymore.\nThe geraniums remember their pots now.\nThey've tightened into themselves like fists.\nI feed them less. This is how you teach them\nwhat's true: not the false abundance of July,\nbut this\u2014the slow contract of light,\nthe air that smells of copper and wet soil,\nthe knowledge that nothing stays, but some things\ncan be held a little longer if you tend them\nwith the correct indifference. Some mornings\nI find a pane has cracked. I tape it. I do not mourn.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000285",
+      "topic": "a river under an abandoned bridge",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "What Runs Underneath",
+      "poem": "The bridge holds nothing now but rust,\nits girders orange as old blood.\nBelow, the river does its work\u2014\ndragging shopping carts, phone screens,\na child's shoe still laced, still waiting.\n\nThe water doesn't care who built above it.\nIt folds around the pylons like a hand\nremembering the shape of what it's lost.\nAt dusk, the concrete weeps its minerals.\n\nA man stands at the rail where no one comes,\nwatching the current take a aluminum can,\nwatching it tumble, bob, disappear.\nHe doesn't throw anything.\nHe just watches what leaves.\n\nThe bridge above is closed to traffic now.\nThe river keeps its schedule anyway\u2014\nTuesday the same as any day,\npatient, running cold,\nthe only thing still moving here.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000138",
+      "topic": "a satellite burning up over the ocean",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "Reentry",
+      "poem": "The metal skin splits like a pomegranate.\nSalt air rushes through the widening seams.\nInstruments that counted stars for fifteen years\nscatter into phosphorescence, burning blue-green\nthe way drowned things glow in the deepest trench.\n\nBelow, a fishing boat cuts through midnight swells.\nThe captain sees it\u2014not a star, but something\nfalling sideways, trailing sparks that hiss\nwhen they touch the black water. His daughter\nwatches from the cabin, thinks a god is dying.\n\nThe satellite was built to measure what we could not see:\ninfrared signatures of heat, the breath of storms.\nNow it becomes what it always measured\u2014\nenergy transforming, dispersing into the indifferent dark,\neach fragment a small burning question that finds no answer\nexcept this: the ocean receives everything,\nasks nothing in return, and keeps its secrets.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001028",
+      "topic": "a campfire ring filled with rainwater",
+      "form": "meditative poem with a turn near the end",
+      "title": "What Collects",
+      "poem": "The fire ring holds yesterday's rain\u2014\na perfect circle of still water\ndark as the inside of a closed fist.\nAsh floats there, bits of bark,\na leaf skeleton, delicate as\nthe ribcage of something small.\n\nI kneel. My reflection breaks\ninto pieces I try not to count.\nThe stones around the rim\nare scorched black on one side only,\nmemorizing the heat they've known.\n\nThen I notice: the water is moving.\nNot rain-still but breathing\u2014\na slow turning I couldn't see\nuntil I stopped looking for it,\nuntil my eye learned the patience\nof things that circle back\nto where they started, carrying\nnothing but the cold clarity\nof what burned here once,\nwhat will burn again.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000082",
+      "topic": "an old dog dreaming beside a stove",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Cast Iron Stove",
+      "poem": "O belly of black iron, four-legged witness,\nyour surface still warm at three in the afternoon\u2014\nthe old dog knows this, has known it\nfor twelve winters, arranging himself\nin the particular geometry of your heat,\none back leg extended, chin tilted\ntoward the vent where ghosts of onions\nstill rise from last week's broth.\n\nYour chrome ring reflects nothing\nbut dust and his clouded eye.\nThe wood settles inside you with small reports,\na language he learned before language,\nand his paws twitch\u2014\nnot running, but the muscle-memory\nof running, of ditches beside a farm road,\nof a girl in a yellow dress calling.\n\nFaithful appliance, you ask nothing\nbut kindling and air. You do not judge\nhis incontinence, the tremor in his haunches,\nthe way he dreams with his teeth bared,\nsmall growls caught in his throat\nlike coins in a box. You merely radiate\u2014\nsteady, purposeful, asking only\nto be fed what will burn,\nto give back what was given,\nasking nothing of tomorrow.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000445",
+      "topic": "the last peach at a roadside stand",
+      "form": "fragmentary modern lyric",
+      "title": "August Inventory",
+      "poem": "<poem text>\n\nThe cardboard flat holds one peach,\nits skin almost translucent where the sun burned through\nthe netting, a bruise the color of rust\nspreading from the stem.\n\nThe handwritten price card\u2014$1.50\u2014\ncurled at one corner, the ink fading.\n\nA wasp circles. Doesn't land.\n\nBehind the stand, the farmer counts money\ninto a coffee can. Doesn't look back\nat what's left: this one fruit,\nits flesh already softening against the cardboard,\nagainst August's indifference.\n\nA car slows. Doesn't stop.\n\nThe peach sits in its own small heat,\nthe pit inside it already darkening,\nalready becoming something else\u2014\nnot fruit anymore, not quite seed,\njust the hard center of what was wanted\nand now isn't.\n\n</poem text>",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000306",
+      "topic": "a museum guard at closing time",
+      "form": "imagist poem focused on concrete details",
+      "title": "5:47 PM, East Wing",
+      "poem": "The guard's radio crackles: all clear.\nHe sweeps the marble between the Greek torsos,\ndust motes catching the last slant of window-light\nlike something being born and dying at once.\n\nA child's forgotten mitten on the bench\u2014\nred wool, thumb pointing nowhere.\n\nHe turns the painting of the storm\nto face the wall. Not punishment.\nJust habit. Twenty-three years of it.\nThe canvas darkens. The waves stop mid-break.\n\nHis footsteps echo differently now,\nclaim the room the way water claims\nwhatever sinks into it.\n\nHe locks the cases. The jade horses\nwon't move until tomorrow.\nNeither will the light.\n\nAt the north entrance, he pockets the key,\nwatches rain begin on the plaza,\neach drop hitting stone like a single word\nrepeated until it means nothing,\nuntil it means everything.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000776",
+      "topic": "a ferry horn in dense fog",
+      "form": "elegy without overt sentimentality",
+      "title": "Low Frequency",
+      "poem": "The horn splits fog like an axe through felt.\nThree times, mechanical and without mercy.\nBelow deck, coffee swirls in paper cups,\ngrows cold. A child presses his face\nto the railing where nothing lives\u2014\nonly the sound's wet aftermath,\nthe way it lingers in the throat\nof the world.\n\nThe captain knows these waters\nby their resistance. By the way\nthe hull shudders through invisible markers.\nHis hands on the wheel are old maps,\nworn soft at the creases.\n\nAgain the horn. Again the fog\nswallows it whole, transforms it\ninto something else\u2014not warning,\nnot farewell. A sound that belongs\nto no one, traveling to no shore.\nThe woman beside me closes her eyes.\nShe has made this crossing before.\nThe ferry groans forward, its hull\na needle threading through grey.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000821",
+      "topic": "a rooftop garden above traffic",
+      "form": "elegy without overt sentimentality",
+      "title": "Elevation",
+      "poem": "The tomato plants have yellowed at the edges,\nsalt-burn from the city's exhalations.\nBelow, the avenues pulse their metallic grief\u2014\nhorns, the percussion of small deaths,\nwhile up here, a single bee works the basil\nwith the concentration of someone who has nowhere else to be.\n\nThe rain collects in pools between the planters.\nMosquito larvae spiral in the dark.\nI deadhead the roses without ceremony,\ndropping the papery heads into the compost,\nwhere they'll break down alongside coffee grounds\nand the cardboard boxes that held my mother's dishes.\n\nThe pigeons have claimed the eastern corner.\nTheir droppings whiten the concrete like a kind of snow\nthat never melts, never leaves,\njust accumulates into something permanent\nin this temporary place where things\nare supposed to grow despite everything.\n\nThe view here is mostly other roofs\u2014\ntheir tar paper, their vents, their satellite dishes\npointing at signals no one can see.\nBut sometimes, at dusk, the light catches\nthe side of a building far enough away to seem kind,\nand I water the thyme, and the thyme survives.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001143",
+      "topic": "a piano lesson heard through an apartment wall",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "Through the Wall",
+      "poem": "The child's fingers find middle C again,\nthat same note struck five times, hesitant.\nHer teacher counts: one-two, one-two.\nI hear the bench creak, a small body\nshifting its weight. Then the scale,\neach note a marble dropped down stairs\u2014\nsome land true, one skips, rolls back.\n\nMy coffee cools. The radiator ticks.\nThe girl attempts a piece I almost recognize,\nsomething with repeated left-hand chords,\npatient as a heartbeat, while her right hand\npicks at melody like a bird at thread.\n\nShe stops. Silence thicker than before.\nThe teacher's voice, too low to parse,\nthen the girl begins again, the same measures,\nthis time with something like intention,\nthe chords now holding their ground,\nthe melody finding its way forward\nthe way water finds a groove\nand wears it deeper.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000917",
+      "topic": "a telescope pointed at a cloudy sky",
+      "form": "short lyric poem",
+      "title": "Impediment",
+      "poem": "The brass tube angles upward\ninto nothing but nothing\u2014\ncumulus bunching like fists,\nstratus pressing down\nlike a hand on a closing book.\n\nThe eyepiece waits.\nCold glass against bone,\nthat small circular hunger.\n\nBeyond the lens: milk-white,\na texture like wet wool,\nthe sky's refusal.\n\nThe astronomer lowers the scope,\nwipes the barrel with his cuff\nas if dust were the problem,\nas if patience could burn\nthese clouds away.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_001111",
+      "topic": "a meteor shower over a prison yard",
+      "form": "free verse with crisp line breaks",
+      "title": "Yard Count at Midnight",
+      "poem": "The guards' spotlights cut out.\nSomeone says *look up*\nand the men stop pacing their rectangles,\ntheir numbered shadows pooling\nwhere the fence meets asphalt.\n\nA meteor leaves its white scratch\u2014\nfast, certain, erased.\n\nAnother. Then three more\nscattered like dropped coins\nno one bends to retrieve.\n\nThe chain-link catches sparks\nthat aren't really there,\njust the eye's confusion,\nthe brain's old hunger for meaning\nin things that fall.\n\nOne man keeps his chin down,\ncounting the streaks the way he counts\nthe days, the bars, the reasons\nhe stopped looking at anything\nthat glows.\n\nBut the others tilt their faces,\njaws slack as if catching rain,\nand for the length of a shower,\nthe yard becomes a place\nwhere something moves without permission,\nwhere light obeys\nno one.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 16,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000954",
+      "topic": "a piano left in an abandoned house",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The Instrument",
+      "poem": "In the corner where light comes through slats,\nthe piano's ivory has yellowed to teeth.\nA maple leaf pressed between middle C and D,\nits veins still visible, still holding.\n\nNo one has lifted the fallboard in years\u2014\nthe dust has settled like snow that refuses to melt,\nand the pedals wait in their brass casings,\nthough the floorboards beneath have learned to give.\n\nIf you played now, the strings would resist,\nrust singing against the hammers like doubt.\nThe bench sits askew, one leg shorter than the rest,\nas if someone stood too quickly and never returned.\n\nOutside, the garden has gone to seed.\nInside, this black lacquer box still holds\nthe shape of all the hands that ever touched it,\nthe ghost-weight of music nobody stays for.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 17,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000637",
+      "topic": "wild horses near a radio tower",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Radio Tower",
+      "poem": "O lattice of rust and bolts, your paint\nflaking like old sunburns, you stand\nwhere the desert buckles at noon.\nThe horses know you\u2014they veer\naround your shadow with the same care\nthey give stones that cut. Their manes\ncatch the signal you broadcast\nin frequencies their bones ignore.\nOne mare stops, her ribs visible as a xylophone,\nand stares at the red aircraft light\npulsing at your crown. She does not understand\nthe hum you carry in your metal throat,\nonly that it tastes like iron,\nthat it makes the air shimmer differently here,\nthat the grass grows thin in your radius.\nStill, she returns. They all return.\nPerhaps it marks the boundary\nof something they have already learned to live inside\u2014\nthis geometry of human need,\nthese humming coordinates\nthat know where they are always.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 18,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001008",
+      "topic": "a dry fountain in a public square",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Fountain at Meridian",
+      "poem": "The basin holds a year's worth of leaves,\ntheir edges curled like fingernails.\nA child's plastic shovel leans against\nthe lip where water never reaches now.\n\nThe pump valve, green with verdigris,\nwon't turn. Someone tried\u2014\nthe scratches there are recent, bright as teeth.\n\nPigeons land on the statue's shoulders,\nthe bronze maiden who once poured\nfrom an urn she'll never refill.\nHer face stays tilted toward sky,\npatient as a broken clock.\n\nIn summer, tourists photograph themselves\nwith this\u2014the dry flower beds behind them,\nthe city's thirst made visible.\n\nAt dusk, teenagers sit on the rim,\ntheir feet dangling into absence,\npassing a cigarette between them\nlike it's a wish they're all pretending\nnot to make.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 19,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000110",
+      "topic": "rain on a hospital window",
+      "form": "narrative poem in compact stanzas",
+      "title": "Fourth Floor, Afternoon",
+      "poem": "The drops arrive like hesitant visitors,\ntapping glass that hasn't opened in weeks.\nA woman watches from the bed,\nher wrist circled by hospital plastic,\nthe number printed small as a prayer\nshe doesn't believe in anymore.\n\nThe rain beads, rolls, hesitates\nat the frame's edge. Below,\nthe parking lot darkens in patches.\nA man closes an umbrella in the distance,\nshakes it once, twice, gives up.\n\nShe remembers her kitchen sink,\nhow water sounded different there\u2014\npurposeful, necessary, going somewhere.\nThis water just sits, pooling\nin the window's shallow wells,\ngoing nowhere at all.\n\nThe nurse comes to check the IV,\ndoesn't comment on the wet glass\nor the way her patient's eyes\nhave followed one particular drop\nfor the last seven minutes,\nwatching it quiver before falling.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 20,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000904",
+      "topic": "a motel swimming pool in winter",
+      "form": "prose poem with poetic compression",
+      "title": "Drained",
+      "poem": "The pool's concrete floor buckles where ice has heaved it, a topographic map of small violences. Leaves matted brown in the deep end, the drain grate collecting what the wind won't carry further. The chain-link fence around it holds nothing back now\u2014it's purely ornamental, like the faded umbrella still threaded through a table hole, paint peeling in curlicues. A child's flip-flop rests upside down on the shallow steps, a abandoned boat. The motel office window glows across the parking lot where two cars sit under high lamps, their windshields glazed. Nobody swims here anymore, if anyone ever truly did. The shallow end shows the dark shadow of something\u2014a coin, a button, a pebble\u2014that fell and stayed. Winter has made the pool honest: just a hole we dug and forgot to fill with anything real.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

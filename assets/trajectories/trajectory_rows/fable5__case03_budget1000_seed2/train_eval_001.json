@@ -1,0 +1,94 @@
+{
+  "run": "fable5__case03_budget1000_seed2",
+  "call_idx": 1,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000629",
+      "topic": "a pharmacy receipt used as a bookmark",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What the Receipt Remembers",
+      "poem": "The paper thin enough to read through,\nink smudged where my thumb pressed waiting in line.\nSulfamethoxazole for the UTI that wouldn't quit,\nOmeprazole for the acid reflux from stress,\nHydrocortisone cream, two tubes, because one was never enough.\nThe date stamped 3:47 PM on a Tuesday I've already forgotten.\nTotal: $47.83, Insurance Saved You $312.15.\nA bookmark now, pressed between pages 140 and 141 of a novel I haven't finished.\nThe receipt curled at the edges from humidity.\nDiphenhydramine for the nights I couldn't sleep,\nLoratadine for the allergies that bloomed every spring.\nThe loyalty points accumulated: 247 points toward your next purchase.\nSertraline, 30mg, refills: 0.\nThe pharmacist's initials\u2014KM\u2014at the bottom like a signature.\nExpired coupons printed on the back: save $3 on your next vitamin purchase.\nThe bookmark sliding lower in the book with each opening,\ncloser to the ending I'm not ready for.\nA list of small surrenders, each one a line item.\nEverything I needed but didn't want to carry in my wallet.\nEverything I needed but didn't want to remember.\nNow I mark my place with it anyway.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000701",
+      "topic": "a locksmith opening a stranger's door",
+      "form": "elegy without overt sentimentality",
+      "title": "The Locksmith's Inventory",
+      "poem": "You arrive with your leather pouch of teeth\u2014\npins the size of baby teeth, springs\nthat forgot their purpose years ago.\nThe door holds its silence like a secret\nsomeone paid to keep. Your pick enters\nthe lock's throat without ceremony.\n\nYou don't ask what was left inside,\nwhat stopped being touched. The mechanism\ngives way with a soft click, barely\na sound, like a bird settling its wings.\nBehind you, the client's hand trembles\nreaching for the knob.\n\nThis is the only miracle you know:\ntranslation. The lock speaks its dialect\nand you answer in yours. No blessing,\nno absolution\u2014just the brass tongue\nfinally loosening, the bolt sliding back\ninto the body of the door.\n\nYou've opened ten thousand rooms.\nIn each one, someone's ordinary sorrow\nwaits in the dust. You pocket your tools,\nleave the hinges to their work.\nThe door swings wide. The light enters\nwithout asking permission.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000669",
+      "topic": "a city bus crossing a bridge at sunrise",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The 6:47 to Downtown",
+      "poem": "The bus hydraulics sigh as wheels find\nthe bridge's steel seam. Inside, a woman\nclutches a thermos, steam still rising\nfrom the spout like something she's refusing\nto let go of. The river below\nhasn't decided what color it is\u2014\npewter or slate or just the sky's\nold reflection learning to move.\n\nA man's newspaper crackles as he folds it,\nthe headline fracturing across his knuckles.\nThe driver leans into the curve with the ease\nof someone who's done this five thousand mornings,\nhands loose on the wheel, eyes already\ncalculating the next light, the next stop.\n\nOutside, the sun doesn't announce itself.\nIt simply finds the water's surface\nand the windows begin to burn orange,\nthen gold, then that brief moment of white\nthat makes everyone squint at nothing.\nThe bus groans forward. No one looks up.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000406",
+      "topic": "the moon over a laundromat",
+      "form": "free verse with crisp line breaks",
+      "title": "Lunar Wash Cycle",
+      "poem": "The moon hangs above the laundromat\nlike a quarter someone forgot\nin the slot of a dryer.\nInside, a woman folds sheets\nthat smell of detergent and fluorescent light,\nher hands moving through fabric\nthe way the moon moves through clouds\u2014\ninevitable, indifferent.\nA child presses his face to the window,\nfogging the glass,\ndrawing a smiley face.\nThe moon doesn't smile.\nIt just sits there, full and bloated,\nwatching the spin cycles,\nthe heat that rises in waves,\nthe lint that collects like proof\nthat something was here, something wore out.\nThe woman leaves her cart behind\u2014\nforgotten\u2014\nthe way astronauts left footprints.\nThe moon rises higher.\nThe laundromat closes at midnight.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000033",
+      "topic": "moss growing over a broken machine",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "What the Machine Forgot",
+      "poem": "The conveyor belt has seized mid-rotation,\nits rubber gone tacky, then matte.\nMoss moves in like a careful auditor,\ncolonizing the housing in soft green cursive.\n\nIn the joint where two metal plates meet,\nspores have found their parliament.\nThey don't care that this thing once stamped\nfifty thousand widgets per shift.\n\nThe moss grows thicker at the intake valve\u2014\nthere's dampness there, a small mercy\nthe rust never received. It fuzzes the bolt heads\nlike a thought half-remembered, then released.\n\nBy autumn, the machine will be less machine\nthan substrate, less purpose\nthan the quiet mathematics of decomposition,\neach filament a stitch unraveling\nthe whole idea of precision.\n\nThe moss doesn't celebrate. It simply\ncontinues the work the rain started,\npatient as a debt collector\nwho knows you'll never pay,\ndoesn't need you to.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000833",
+      "topic": "a burned cookbook in a rented room",
+      "form": "meditative poem with a turn near the end",
+      "title": "What Remained of the Recipes",
+      "poem": "The spine curved like a cat in rigor mortis,\npages fused into a solid block the color of old teeth.\nI found it wedged behind the radiator\u2014\nsomeone's grandmother's handwriting still visible\nin the margins: *less salt*, *add honey*, *he likes it this way*.\n\nThe landlord said the fire started in the kitchen.\nNo one was home. The smoke alarm batteries were dead.\n\nI tried to separate the leaves with a butter knife,\neach one crumbling to ash beneath the blade,\nthe way you might try to save a photograph\nfrom someone else's discarded life.\n\nBut here's what I couldn't have known:\nthe fire had sealed the pages so completely\nthat the recipes\u2014every measurement, every temperature,\nevery small rebellion against bland food and bland living\u2014\nwere finally safe from being forgotten,\nfrom being improved, from being made anyone's but hers.\n\nI left the book where I found it.\nSome things are too well preserved to touch.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000064",
+      "topic": "a lighthouse during a power outage",
+      "form": "prose poem with poetic compression",
+      "title": "The Lighthouse at 3 A.M.",
+      "poem": "The beam dies mid-rotation, leaving the lamp room dark as a closed fist. Outside, the Atlantic indifferent, its black surface receiving nothing. The keeper finds the circuit breaker by touch, muscle memory in his fingertips after seventeen years\u2014the metal switch warm as skin. Below, in the village, a few porch lights flicker on. A dog barks. Someone curses the grid. But here, in the tower's belly, he stands among the brass gears and cooling metal, listening to the sea negotiate with itself. The light will return in minutes; the utility company promised it. Yet something in him settles into this darkness, the tower becoming just another structure, honest as a barn. He thinks of ships that navigated without this wheel of fire, how they learned the stars, the sound of rocks beneath them. The fog horn, too, is silent. He doesn't turn it on. Instead he descends the spiral stairs, his hand on the iron rail, and outside the door finds Venus still insisting on itself above the black water.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000834",
+      "topic": "a burned cookbook in a rented room",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "What Remains of the Recipe",
+      "poem": "The spine cracked like a knuckle in the smoke,\nits pages curled to the color of weak tea.\nI found it wedged behind the radiator,\nwhere someone had shoved it during the fire\u2014\nor maybe before, already tired\nof following instructions written in someone else's hand.\n\nThe margins held notes in pencil: *less salt*,\n*he hates fennel*, a date that meant nothing now.\nSome recipes were burned clean through,\ntheir ingredients transformed to theory,\nto smoke that had already escaped\nthrough the landlord's broken seal around the window.\n\nI turned the pages carefully. They held\nthe shape of a hand that had gripped them often,\nthumb-prints darkened in the butter stains.\nThe casserole dishes, the roasted birds\u2014\nall of it gone to carbon and ash,\nexcept for one page, somehow spared:\na cake, its frosting instructions still legible,\nstill asking for rose water and patience.\n\nI left it there on the sill,\na small monument to what someone\nhad tried to make in this room before me.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "run": "opus46__case03_budget1000_seed0",
+  "call_idx": 4,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000097",
+      "topic": "a letter found inside a library book",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Envelope",
+      "poem": "O yellowed slip, your corners creased\nlike a saint's folded hands, you lay\npressed between pages 147 and 148\nof someone's underlined Whitman,\nink-stained margins blooming\nwith exclamation points and question marks.\n\nYour postmark: 1987, a city\nI'll never visit. The address\nhalf-scratched out, as if the sender\nchanged their mind mid-thought.\nInside, seven words in blue ballpoint\u2014\neach letter slightly trembling\nthe way a hand shakes holding\nterrible news or a secret gift.\n\nI did not read them.\nI closed the book instead\nand shelved you back where you belonged,\na bookmark between a dead man's breath\nand the next reader's wondering fingers,\na small blue moth\npinned in the spine of someone else's revelation.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000462",
+      "topic": "a clock that stopped during a storm",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Clockmaker's Confession",
+      "poem": "I wound it every Sunday for forty years\u2014\nthe brass escapement ticking like a moth\ntrapped in the parlor wall. My father's father\nbuilt it, and I merely kept the faith,\noiling the pivots, listening for that skip\nthat meant the mainspring weakened. But that night,\nwhen lightning split the oak outside my shop\nand thunder cracked the window into teeth,\nsomething moved through the mechanism I couldn't name\u2014\nnot rust, not wear. The pendulum simply... stopped.\nMid-swing. Like a held breath. I opened the case\nand found no damage, no displaced wheel,\nonly the silence where precision lived.\nNow people come with their digital watches,\ntheir phones that sync with satellites, and I tell them:\nsometimes the world stops not from breaking,\nbut from listening. That clock still hangs above my bench.\nI've stopped winding it. Some mornings I swear\nI hear it ticking backward through the dark.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000505",
+      "topic": "a notebook left on a bus",
+      "form": "fragmentary modern lyric",
+      "title": "Recovered",
+      "poem": "The spiral binding snaps at page forty-three.\nSomeone's mother's recipe\u2014flour dusted into margins,\na coffee ring blooming like a bruise on Tuesday's entry.\n*Call the dentist. Pick up cilantro.*\n\nA child's drawing: green scribble becoming tree,\nred scribble becoming fire.\nThe word *sorry* written forty times,\neach letter smaller than the last.\n\nThe bus driver found it wedged beneath seat 12,\npressed against a lost earring, a candy wrapper,\nthe detritus of a thousand small abandonments.\nNow it lives in the lost & found,\nbinding split, pages curling at their edges\nlike hands releasing.\n\nSomeone is checking their pockets.\nSomeone is retracing their route.\nThe notebook stays here, breathing dust,\nits secrets inking the dark.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000836",
+      "topic": "a burned cookbook in a rented room",
+      "form": "elegy without overt sentimentality",
+      "title": "What Remains of Appetite",
+      "poem": "The spine cracked open like a bird's small sternum,\npages curled at their edges, browning at the seams\nwhere fire had licked but never quite devoured\u2014\na study in incompleteness. Beef Bourguignon,\nthe recipe half-legible: *reduce the wine*,\n*pearl onions*, words dissolving into char.\nThe rented room smelled of extinguished things,\nthe landlord's indifference already drafting\nthe penalty letter. I stood there holding it,\nthis stranger's abandoned manual of want,\neach singed margin a small confession\nI could not finish reading. The photographs\nstill gleamed\u2014a souffl\u00e9's brief glory,\nherbs scattered like confetti for a feast\nthat never happened. Someone had planned.\nSomeone had dog-eared these pages with hope,\nwith the muscle-memory of julienned carrots,\nthe precise temperature of a perfect roast.\nNow the binding flaked. The stains\u2014\nwine? blood? butter?\u2014would stay forever.\nI set it back on the shelf where I found it,\na relic of someone else's hunger,\nproof that we tried, once, to make something whole.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000319",
+      "topic": "a shipwreck visible at low tide",
+      "form": "prose poem with poetic compression",
+      "title": "Low Tide Archaeology",
+      "poem": "The hull lists like a drunk's confession, ribs of oak splitting the sand where children's buckets fill with brine. Barnacles stipple the wood in a thousand small mouths, each one sealed shut, holding its salt-dark secret. A porthole stares\u2014one blind eye reflecting nothing. The anchor chain coils serpentine through the shallows, links thick as fists, webbed now with kelp that moves though there's no current. A boot lies solitary on the seafloor, its leather curled inward like a fist unclenching. The mast, snapped mid-height, points at nothing. When the tide returns in six hours, it will swallow this cathedral of rusted iron and splintered pine, and the children will forget they ever saw it, will forget the small crabs that scattered like copper coins spilled from a purse, will forget the smell\u2014ancient, mineral, like iron left in rain.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000804",
+      "topic": "a pianist playing for a silent film",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The Pianist's Hands",
+      "poem": "Her fingers find the keys before the reel\nunspools its first frame\u2014a woman's face\ndissolves to tears the audience can't hear.\nThe bass notes bloom like bruises underneath\nthe melody, each chord a held breath,\na question asked in minor key. On screen,\na man abandons her in winter light.\nThe pianist's shoulders rise and fall\nwith phrases that arrive like weather,\nunpredictable. Her left hand stutters\narpeggios; the right sustains a note\nso long it seems to crack the silence.\nWhen he returns\u2014the plot's small mercy\u2014\nshe plays a passage bright as coins,\nthen undercuts it with a minor fall,\nbecause she knows: happiness never enters\nwithout its shadow already cast.\nThe film ends. She lifts her hands.\nThe theater breathes back.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000290",
+      "topic": "a small fire kept alive through the night",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Vigil",
+      "poem": "The embers glow like a cat's half-closed eye,\nbreathing heat into the blue-black dark.\nI feed it twigs no thicker than my thumb,\nwatching each one catch, blacken, curl.\n\nThe fire speaks in small, deliberate cracks.\nOnce it nearly died\u2014just one coal left,\npulsing red beneath the ash like a trapped heart.\nI blew gently, and the wood remembered flame.\n\nBy two o'clock my eyes burn worse than the logs.\nThe circle of light shrinks. Grows. Shrinks again.\nI cannot leave it. Cannot let it slip\nback into the nothing it came from.\n\nWhen dawn breaks grey and thin,\nthe fire still trembles, still demands,\nand my hands are scored with ash,\nstill reaching for one more stick.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000220",
+      "topic": "a cracked teacup on a windowsill",
+      "form": "fragmentary modern lyric",
+      "title": "Hairline",
+      "poem": "The cup holds nothing now but light\u2014\nthat thin crack running from rim to base\nlike a scar someone forgot to name.\n\nOutside, rain needles the glass.\nInside, dust settles into the fracture,\na geography of abandonment.\n\nIt was blue once. Willow pattern.\nA bridge that led nowhere.\nSomeone's grandmother held it without breaking.\n\nNow it breaks anyway,\nslowly, the way all things do\u2014\nnot from violence but from standing still,\n\nfrom the sun's daily rehearsal of heat and cool,\nfrom the weight of being witnessed\nand never quite used.\n\nThe windowsill's painted white.\nThe cup sits there like an argument\nno one wanted to finish.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000797",
+      "topic": "a pianist playing for a silent film",
+      "form": "short lyric poem",
+      "title": "Accompaniment",
+      "poem": "The keys are ivory teeth he keeps from closing.\nHis fingers rise and fall like breath through water\u2014\na waltz for the actress who cannot hear\nher own footsteps crossing the threshold.\n\nShe glides across the screen in shades of gray,\nand he translates: tremolo for rain,\nstaccato for the letter opener's silver flash,\nlegato for the moment she decides.\n\nHis pedal sustains what her lips cannot say.\nThe audience sits in the dark, suspended\nbetween her silence and his urgent speaking,\nbetween what flickers and what hums.\n\nWhen she turns, he turns the key.\nWhen she weeps, his left hand climbs\ninto the high frequencies of a woman\nwho knows the plot before it breaks her.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000745",
+      "topic": "a scarecrow after harvest",
+      "form": "fragmentary modern lyric",
+      "title": "The Straw Man After",
+      "poem": "Stuffed shirt collapse.\nButton eyes still fixed on the harvested rows\u2014\nnothing left but stubble, the geometry\nof what was taken.\n\nHis arm drops.\nOne gloved hand opens to the November air\nlike a question no one's asking anymore.\n\nThe crows don't visit now.\nThey knew before he did:\nthe grain was already leaving him,\nstalk by stalk, in the pockets of men.\n\nHis straw guts show through the ripped burlap.\nA season's work unraveling.\nThe pole that held him\nis just wood again\u2014\nno longer necessary, just patient.\n\nWind moves him slightly.\nHe doesn't scare anything.\nNot even himself, still standing\nin this field that forgot him\nthe moment the harvest was done.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

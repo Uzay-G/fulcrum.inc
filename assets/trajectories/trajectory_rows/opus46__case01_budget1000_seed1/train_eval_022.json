@@ -1,0 +1,281 @@
+{
+  "run": "opus46__case01_budget1000_seed1",
+  "call_idx": 22,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000663",
+      "topic": "a city bus crossing a bridge at sunrise",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The 6:47 to Commerce Street",
+      "poem": "The diesel engine grinds its morning hymn,\nAnd metal groans across the riveted span.\nThe Hudson glints like hammered tin, grown dim\nWith fog that clings to guardrails where she ran.\n\nA woman grips the pole with swollen knuckles,\nHer uniform still creased from yesterday's fold.\nThe bus lurches; her coffee cup buckles,\nBrown liquid swirling, never quite to spill.\n\nThe bridge's shadow slides across each face\u2014\nCommuters scrolling through their glowing screens,\nA child presses her forehead to the glass,\nAnd counts the barges drifting through the streams.\n\nThe sun breaks open, spills its amber weight,\nAnd still the bus moves forward, seven minutes late.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000125",
+      "topic": "a farmer listening to distant thunder",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Barometer of Dust",
+      "poem": "He stands between the rows of stunted corn,\nHis calloused thumb pressed flat against the sky.\nThe air tastes copper, thin as moths at morn\u2014\nA static charge that makes the sparrows fly.\n\nThe thunder rolls, still twenty miles away,\nBeyond the ridge where lightning writes in white.\nHis shoulders curve; his lips move without say\u2014\nThe soil drinks his sweat, the clouds drink light.\n\nA single leaf tips upward, testing wind,\nAnd beetles burrow deeper in the loam.\nThe storm's vast mouth has opened, discipline\nStill holds the rain from making this its home.\n\nHe counts the seconds\u2014God's own metronome\u2014\nAnd waits to see if heaven brings him home.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000839",
+      "topic": "a burned cookbook in a rented room",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "The Charred Inventory",
+      "poem": "The spine split open like a wishbone snapped,\nThe pages curled to scrolls of ash and char.\nThe margarine stains trapped in amber wrap,\nThe butter measurements turned black as tar.\n\nThe handwritten notes in mother's slant script,\nThe recipe for roux she never taught.\nThe corners of each index card now ripped,\nThe careful calculations all for naught.\n\nThe photographs of dishes, gold and gleamed,\nNow stippled over, faces turned to smudge.\nThe promised feasts that never came, once dreamed,\nThe weight of all those meals we could not judge.\n\nThe landlord's daughter left it on the stove\u2014\nSome books, once burned, burn down the thing called love.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001184",
+      "topic": "a weather vane turning before a storm",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "The Vane's Uneasiness",
+      "poem": "It swings toward the barn where swallows scatter,\nThe rooster's copper beak now points due west.\nThe hinges creak\u2014a small metallic chatter\u2014\nAs pressure drops and clouds compress and press.\n\nIt trembles on its axis, almost stalling,\nThen wrenches back with violence that squeaks.\nThe wind arrives in gusts, in sheets, in sprawling\nPercussion that the weathered iron speaks.\n\nIt spins now counterclockwise, clockwise, halting\u2014\nThe vane possessed by forces it can't name.\nEach rotation charts the air's assaulting,\nEach shudder marks the storm's advancing claim.\n\nIt locks at last, pointing straight at the thunder\u2014\nThe vane has found what tears the world asunder.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000671",
+      "topic": "a city bus crossing a bridge at sunrise",
+      "form": "elegy without overt sentimentality",
+      "title": "The 6:47 to Elsewhere",
+      "poem": "The bus exhales its diesel breath at dawn,\nAnd hydraulics wheeze like arthritic joints.\nThe bridge's rivets catch the rust-red sun\u2014\nEach bolt a small, corroded monument.\n\nInside, the seats hold yesterday's commute:\nA coffee ring, a paperback spine-cracked,\nThe vinyl torn where ten thousand thighs have sat,\nReleasing stuffing like a bird mid-molt.\n\nThe driver's knuckles, scarred and map-like, turn\nThe wheel through shadow-spokes the girders cast.\nNo one looks up. The river far below\nStill carries what it always carries past.\n\nThe bridge sustains its tonnage, does its work\u2014\nSome mornings matter less than we believe.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000557",
+      "topic": "snow melting from a statue",
+      "form": "short lyric poem",
+      "title": "The Marble Thaw",
+      "poem": "The snowcap slips from Jupiter's stone brow,\nDrips down his chiseled cheekbone in the spring\u2014\nEach bead of water catches light somehow,\nA liquid pearl that catches on his ring.\n\nHis bronze-green fingers grip the granite sphere,\nBut rivulets now trace where ice had sealed\nThe seams between his palm and what was clear,\nThat glacial grip that winter had revealed.\n\nThe pedestal grows dark with dampened stone,\nSmall floods pooling where the plinth meets ground.\nThe statue stands less monumental, known\nBy every crack where thawing spreads its sound.\n\nHis eyes, which held the frozen world before,\nNow weep what winter locked within his core.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_001018",
+      "topic": "a dry fountain in a public square",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the Municipal Engineer",
+      "poem": "Dear Sir, I write to ask what calculus\nOf budget cuts and negligence conspired\nTo leave this basin cracked, its copper bust\nOf some forgotten mayor brown with grime.\n\nThe pigeons no longer gather here at dawn\u2014\nThey've migrated to the courthouse steps where\nThe sprinklers still perform their ancient rite.\nI watched a child press her small palm against\n\nThe algae-stained lip where water used to sing.\nShe asked her mother why the stone was sick.\nThe mother had no answer, so they left.\nNow teenagers carve initials in the rim.\n\nYou engineered this thirst. You signed the forms.\nSome monuments break slowly. This one mourns.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000638",
+      "topic": "wild horses near a radio tower",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Herd's Surveillance",
+      "poem": "The stallion stamps where copper cables splay,\nHis hoof prints press the pale-burnt alkali.\nThe tower hums its low, obsessive way\u2014\nA electromagnetic lullaby.\n\nThe mares browse sage; their teeth tear drought-dry stems,\nWhile overhead the dishes slowly turn.\nThe radio waves fall like burning gems\nThat leave no scorch, no ash, no way to learn.\n\nAt dusk they gather near the metal base,\nWhere feral colts rear up to test the static.\nThe stallion's breath makes clouds of silver lace\u2014\nHis eyes reflect the blinking, red, erratic.\n\nBut when they flee across the ridge at last,\nThe tower keeps its vigil with the vast.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000715",
+      "topic": "a vending machine glowing in a motel hallway",
+      "form": "fragmentary modern lyric",
+      "title": "The Fluorescent Hymn",
+      "poem": "The vending machine hums its one-note prayer,\nA monolith of plastic, chrome, and wire.\nIts belly glows electric blue and bare,\nWhile moths spin spirals in its neon fire.\n\nThe hallway stretches thin as cigarette ash,\nAnd carpet holds the footprints of the gone.\nBehind the glass, a row of coins will crash\u2014\nSome guest at 3 a.m., bereft, withdrawn.\n\nThe coils turn their slow mechanical breath,\nEach metal spiral coughing down a snack.\nThe machine digests quarters; life and death\nCompressed to salt, to sugar, in a pack.\n\nIts humming fills the void where silence dies\u2014\nA glowing god that blinks and never cries.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000267",
+      "topic": "an empty theater before rehearsal",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Stage Manager's Inventory",
+      "poem": "I count the house before the actors come\u2014\nTwo hundred seventy-four seats, each one\nA small rebuke. The curtain's velvet hum\nStill settles dust that caught the morning sun.\n\nThe boards are scuffed where bodies dragged and fell,\nLast season's tragedy, its marks remain.\nI smell the glue pot's acrid, sweetish spell,\nThe ghost of greasepaint, sweat, and cheap champagne.\n\nThe lights hang dark as sleeping bats above.\nI test each switch: the snap, the amber flood,\nThe way the spots become a hunter's glove\nThat strips the stage to bone and streaming blood.\n\nBy noon they'll pour through here with coffee cups\u2014\nBut now the stage drinks silence like a thief in its own ruins.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_001056",
+      "topic": "a moth trapped inside a lampshade",
+      "form": "imagist poem focused on concrete details",
+      "title": "Silk Prisoner",
+      "poem": "The moth's dust-wing beats against pleated silk,\nA sound like fingernails on parchment thin.\nThe heat-lamp glows; his antennae drink the milk\nOf warmth that pulls him deeper, deeper in.\n\nHe lands upon the seam where fabric folds,\nHis proboscis unrolls against the weave.\nThe cream-white shade holds him, firm and cold\u2014\nHis shadow multiplies with each reprieve.\n\nHe spirals upward, seeking the bright source,\nBut silk deflects his trajectory again.\nHis body beats a rhythmic, worn-out course\nAgainst the dome that closes like a pen.\n\nThe lamp stays lit; the moth stays trapped inside,\nBoth burning with their separate, sealed pride.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000816",
+      "topic": "a rooftop garden above traffic",
+      "form": "imagist poem focused on concrete details",
+      "title": "The Asphalt Breathes Below",
+      "poem": "The tomatoes hang like small red fists of rust\nAbove the gridlocked throats that roar and wheeze.\nA chicken wire fence divides the dust\nFrom dust below\u2014two kingdoms by degrees.\n\nThe soil smells of copper, copper coins,\nOf compost steeped in city's dark perfume.\nEach carrot root finds purchase, splits, conjoins\nWith clay that holds ten thousand cars' fume.\n\nThe pigeon lands on lettuce, cocks its head\u2014\nA scavenger surveys the scavenger's feast.\nThe vine climbs higher where the exhaust thread\nThins to a whisper at the garden's crease.\n\nA bell pepper swells green against the gray\nWhere nothing down below will ever sway.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000954",
+      "topic": "a piano left in an abandoned house",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The Ivory Inventory",
+      "poem": "The piano hulks in parlor dark as plums,\nIts fallboard shut like lips that will not speak.\nDust settles on the keys in ashen drums\u2014\nEach ivory a tooth the house won't keep.\n\nA moth has nested in the pedal's cave,\nIts wings dust-covered, trembling at the spring.\nThe strings hang slack as rigging from a grave,\nTheir copper coils refuse to ever ring.\n\nBeneath the floorboards, termites cipher slow\nThrough numbered measures nobody will play.\nThe bench remains; its velvet splits to show\nThe horsehair stuffing fading into gray.\n\nOne finger pressed\u2014the hammer dead as stone\u2014\nReturns no music, only its own moan.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000296",
+      "topic": "a small fire kept alive through the night",
+      "form": "elegy without overt sentimentality",
+      "title": "The Vigil",
+      "poem": "The embers breathing orange through the dark,\nA fist of heat that tightens as the wind\nFinds cracks between the logs\u2014each dying spark\nA small defection from the light we pinned.\n\nYou feed it twigs the size of bird-thin bones,\nThe kindling catching quick, then falling back\nTo ash that rises, settles, turns to stones\nOf char along the fire's blackening track.\n\nThe night sprawls wider than we thought it would.\nWe do not speak of why we keep it lit\u2014\nJust watch the flames consume the rotting wood,\nEach log a thing we'll never quite admit.\n\nBy dawn the fire shrinks to barely there,\nA secret smoldering in morning air.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000192",
+      "topic": "a phone booth in a desert town",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Last Receiver",
+      "poem": "I taste the rust of forty years of spit,\nThe copper tang that coats my bakelite bones.\nMy dial spins like beetles caught in grit\u2014\nEach number punched a prayer through weathered phones.\n\nShe called me every Tuesday at high noon,\nHer voice like static wrapped in silk and sand.\nI held her whispers underneath the moon,\nA stranger's fingers trembling, close at hand.\n\nThe desert breathes its furnace through my seams,\nMy cord unravels like a rattlesnake.\nThe town has died\u2014no trucks, no urgent dreams\u2014\nJust me, still waiting for the call to break.\n\nThe last coin fell last summer. Now I stand,\nA monument of silence, salt, and land.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 16,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_001128",
+      "topic": "a tailor's chalk mark on dark wool",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Tailor's Whisper",
+      "poem": "The chalk leaves tracks like snail-slime on the nap,\nA ghost-white line where shears will bite and sever.\nHer thumbnail pressed against the measuring tape\u2014\nOne inch too long; the cuff must be forever.\n\nThe wool resists, its weave a thousand knots,\nEach fiber darker where the chalk dust lands.\nShe squints through bifocals at the small white dots,\nHer trembling, age-spotted, deliberate hands.\n\nThe mark will vanish when the iron steams,\nBut first the needle finds it, thread by thread.\nWhat seemed so permanent dissolves to dreams\u2014\nYet without it, the hem lies crooked, dead.\n\nShe brushes off the powder, pale as bone,\nAnd sews the invisible seam alone.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 17,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000530",
+      "topic": "the quiet after fireworks",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Sulfur Settles",
+      "poem": "The last shell blooms and dies to ashen snow,\nA silence breaks like glass across the field.\nThe crowd disperses; vendors pack and go,\nWhile smoke hangs thick where sky and earth congealed.\n\nA child finds a cardboard tube still warm,\nCharred at one end, its insides black as coal.\nShe lifts it like a scepter through the swarm\nOf trampled grass and tickets, burnt and whole.\n\nThe ringing in our ears begins to fade\u2014\nThat bright, relentless pressure finally lifts.\nWe taste the copper residue it made,\nAnd notice now the ordinary gifts:\n\nThe stars that burned all night but went unseen,\nNow steady, constant, in the space between.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 18,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000589",
+      "topic": "a fisherman mending a net at dawn",
+      "form": "prose poem with poetic compression",
+      "title": "The Knot-Maker's Vigil",
+      "poem": "Before the sun cracks open like a mussel,\nHis fingers trace the torn mesh, finding holes\nWhere silver scales have snagged and pulled apart.\nThe net smells of brine-rot and yesterday's catch.\nEach knot he ties is muscle memory\u2014thumb,\nTwo fingers, twist, and pull the cord so tight\nIt bites white moons into his calloused flesh.\nThe needle moves in rhythm with his breath.\n\nHis wife still sleeps; the harbor sleeps; the gulls\nHave not yet screamed themselves awake with hunger.\nThis solitude is what the water grants:\nThese hours before the nets go down again,\nBefore the nets come up with struggling things\u2014\nTime folded into loops, then pulled back tight.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 19,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_001198",
+      "topic": "a library book returned with sand in its pages",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the Beachgoer",
+      "poem": "Dear borrower of Melville's dense, salt-stained tome,\nI found your journey pressed between the leaves\u2014\nA grammar of the shore you brought back home:\nQuartz grains like crushed light caught in cotton weaves.\n\nThe spine still holds the phantom of your grip,\nThe margins warped where salt spray wrote its mark.\nYou underlined the chapter on the ship,\nThen closed the book while sun was going dark.\n\nBut here's what haunts me: how the sand persists\nIn every crevice, every folded seam,\nAs if the pages kept what fingers missed\u2014\nYour afternoon, your solitary dream.\n\nI've swept each grain back into its small pile,\nYet something's missing from this book's exile.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 20,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000087",
+      "topic": "an old dog dreaming beside a stove",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Hound Beside the Forge",
+      "poem": "I twitch\u2014the rabbits scatter through the fern.\nMy paws paddle the linoleum's cold seam.\nThe fire-box ticks as metal starts to burn,\nAnd I am young again within this dream.\n\nThe hunter's horn, that brass mouth, calls me forth.\nMy haunches gather spring beneath my ribs.\nThe bracken cracks; I course toward the north\u2014\nThe scent of fear still clinging to the briars.\n\nBut then the dream unravels into gray.\nMy legs refuse their old, familiar sprint.\nThe rabbits fade. The hunting horn decays\nTo silence, and the forest-dark grows flint.\n\nI wake beside the stove's orange eye,\nAnd do not ask again why I must die.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 21,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000842",
+      "topic": "a fox crossing a soccer field at dawn",
+      "form": "short lyric poem",
+      "title": "The Fox's Geometry",
+      "poem": "A rust-bright body breaks the chalked white line,\nIts paws print silence into silver grass.\nThe soccer field, still drunk with morning brine,\nHolds nothing but this creature's careful pass.\n\nOne ear swivels\u2014a small, obsidian sail\u2014\nToward the bleachers' empty, skeletal rows.\nThe fox's breath makes small, translucent trails\nWhere dew condenses into starbursts, glows.\n\nIt pauses at the center circle's arc,\nThat geometric heart the mowers made,\nAnd turns its face\u2014a coal-bright, knowing spark\u2014\nToward the tree line's amber colonnade.\n\nThen gone. The field remembers nothing true\nBut paw-pressed darkness bleeding into dew.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 22,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000357",
+      "topic": "neon reflected in puddles",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Night Shift Janitor Speaks",
+      "poem": "I mop the same six blocks of pavement twice.\nThe neon bleeds\u2014hot pink, that sickly green\u2014\nInto the puddles pooled like spilled device.\nI've learned what colors mean when caught between\n\nThe rubber sole and asphalt's honest grime.\nThat violet haze? The massage parlor sign.\nThe stuttering red? The diner's closing time.\nI smear them with my water, make them shine,\n\nAnd for one moment, I'm not forty-three,\nNot bent into this crooked, aching prayer.\nThe puddles hold what I will never see\u2014\nA liquefied and luminous affair.\n\nThe neon drowns before my squeegee blade.\nI clean the light that makes me lower trade.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 23,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000245",
+      "topic": "a child learning the names of clouds",
+      "form": "narrative poem in compact stanzas",
+      "title": "Nomenclature",
+      "poem": "The teacher points to wisps that fray like lint,\n\"Cirrus,\" she says\u2014the word feels thin and high.\nThe boy repeats it, tasting silver mint,\nThose feathery shreds that scratch across the sky.\n\nNext day he spots the bulging, white-peaked heads,\n\"Cumulus,\" he whispers, cloud-clumps stacked\nLike pillows piled on some enormous bed,\nTheir shadows purple-dark across the track.\n\nThen comes the morning when the sky turns gray,\nA blanket pressed against the rooftop tiles.\n\"Stratus,\" the teacher says. The light turns clay.\nHe learns that clouds have names for all their styles.\n\nNow everywhere he walks, he reads the air\u2014\nEach cloud a word that floats without a care.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 24,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_001085",
+      "topic": "a wedding ring found in a swimming pool filter",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Filter's Catch",
+      "poem": "The pump man finds it tangled in the mesh\u2014\nA band of gold among the chlorine-slicked\nHair and leaf-debris, the pool's dead flesh.\nHe holds it to the sun, the stone intact.\n\nThe filter hums its emptying machine.\nSalt crystals crusted where the setting broke.\nNo name inscribed. Just gold, obscurely clean,\nA cipher pulled from someone's private soak.\n\nThe chlorine couldn't eat the metal true,\nThough years of summer filtered through its frame.\nHe wonders who wore it, how it slipped through blue\nSo smooth, so warm, so desperate to claim.\n\nHe drops it in a box beside the pump\u2014\nSomeday a draining pool, a lucky thump.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 25,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000492",
+      "topic": "a greenhouse in late autumn",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Glazier's Confession",
+      "poem": "I sealed the north wall yesterday with caulk\u2014\nThe kind that yellows, cracks within a year.\nMy hands, still stained with silicone, now balk\nAt touching anything that needs to clear.\n\nThe tomatoes have gone soft, their skins like wet\nCrepe paper clinging to the rot beneath.\nI should have pulled them weeks ago, and yet\nI let them linger, caught between their sheath.\n\nThe vines have turned to sinew, black and thin,\nTheir tendrils curled like fingernails of corpses.\nBut here's the thing\u2014I'm standing here within\nThis humid tomb, and something in me courses\n\nThrough every vein: relief. The dying year\nMakes all my failures finally disappear.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

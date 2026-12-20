@@ -1,0 +1,171 @@
+{
+  "run": "opus46__case00_budget1000_seed0",
+  "call_idx": 14,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000917",
+      "topic": "a telescope pointed at a cloudy sky",
+      "form": "short lyric poem",
+      "title": "The Clouded Lens",
+      "poem": "The brass tube angles toward the grey,\nwhere nothing answers back,\nwhere mist devours the measured ray\nand swallows up the track.\n\nI've polished every curve and seam,\nground glass to gather light,\nbut clouds refuse to let me dream\nof stars that burned last night.\n\nThe eyepiece gathers only fog,\na blank and turning wheel\u2014\nas if the sky keeps some old log\nof what we cannot feel.\n\nYet still I look, my eye pressed close\nto this small window made\nof want, while vapor's silver ghost\ndrifts through the colonnade.\n\nTitle: The Clouded Lens",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001111",
+      "topic": "a meteor shower over a prison yard",
+      "form": "free verse with crisp line breaks",
+      "title": "Yard Count at Midnight",
+      "poem": "The guards' floodlights cut out\u2014\na technical failure, a switch left unchecked.\nFor forty seconds, the yard goes dark.\n\nThen the stars fall.\n\nNot metaphorically. Actual light\nstreaking the chain-link sky,\neach meteor a brief permission,\na scratch across the dark\nthat belongs to no one,\nthat no one can own.\n\nThe men stand still.\nTwo hundred faces tilted up,\ncounting silently in the language\nof people who measure time\nin years they cannot spend anywhere else.\n\nA meteor the color of a wedding band\ndrops behind the north tower.\nAnother fractures over the fence line\nwhere the desert begins.\n\nIn the morning, the incident report\nwill note: Astronomical event.\nNo disturbance. No escape attempt.\nAll inmates accounted for.\n\nBut what the report cannot contain:\nhow a man named Torres wept\nwithout making a sound,\nhow the boy in C-block\nwhispered his daughter's name\nto a burning stone,\nhow briefly, in that starfall,\nthe yard became boundless.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000954",
+      "topic": "a piano left in an abandoned house",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The Ivory Keys",
+      "poem": "The piano sits in shadow, gathering dust\nlike snow that fell indoors a decade past.\nIts lid hangs open\u2014a mouth stopped mid-gasp\u2014\nand light falls slant across the yellowed keys.\n\nSomeone's fingers knew this weight of wood,\nthis pressure needed just to wake a sound.\nThe middle C is worn smooth, nearly flat,\nwhile high notes rest untouched as virgin snow.\n\nA spider's thread connects the sustain pedal\nto nothing much\u2014a corner, a closed door.\nThe bench still holds the shape of someone small,\nthe walnut stained where sweat once marked the grain.\n\nNo sheet music remains, but water stains\nbloomed dark across the board where songs once lived.\nThe strings inside hum faintly in the draught,\na whisper of the hands that will not come.\n\nOutside, the maples crack the foundation.\nInside, the piano waits. And waits. And waits\u2014\nthat patient beast of silence, full of songs\nit learned by heart and will not now forget.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000637",
+      "topic": "wild horses near a radio tower",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Tower",
+      "poem": "O latticed giant rusting in the sage,\nyour red paint peeling like old scars,\nyou stand among the wild ones, vast and strange\u2014\nthe horses do not fear your blinking stars.\n\nThey circle you as if you were a thing\nof stone, some monolith the ancients made,\nand graze the bitter grass that grows to cling\naround your shadow's geometried shade.\n\nYour cables hum their low electronic prayer\nthat travels out across the empty land,\nwhile stallions toss their manes into the air\nand mares stand patient, heavy-ribbed and grand.\n\nWhat music do you broadcast to the void?\nWhat voices carried on your metal frame?\nThe horses hear it\u2014nothing is destroyed\nby signals, by the tower's burning claim.\n\nThey've worn the earth to dust around your base,\ntheir hoofprints deep as prayer, as need, as grace,\nand when the wind comes hard across the plain,\nyou sing together\u2014tower, horse, and rain.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001008",
+      "topic": "a dry fountain in a public square",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Fountain in November",
+      "poem": "The basin holds its drought of leaves and rain,\nthe copper pipes gone green with years of thirst.\nA child circles it, trailing a blue chain,\nand finds no mirror there, no silver burst.\n\nThe tiles are cracked like skin that's never healed.\nPigeons peck at crevices for seed,\nwhile lovers on the bench have all but sealed\ntheir silence into something they don't need.\n\nOnce water rose in three concentric rings,\nthe sound of it enough to turn the head\u2014\nbut now the square forgets such singing things.\nThe fountain stands as monument to dead\n\nideas of plenty, waste, and public grace.\nYet still it holds the sky's pale, living face.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000110",
+      "topic": "rain on a hospital window",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Glass Ward",
+      "poem": "Rain beads on the fourth-floor pane\nwhere Mr. Chen watches it fall,\nhis catheter tube catching light,\nhis daughter asleep in the chair.\n\nEach drop slides down in rivulets,\nmerges with ten thousand others,\npools at the sill like something spilled\u2014\nlike time, like the years before the stroke.\n\nHe thinks of monsoons in Fujian,\nhow the streets would flood to his ankles,\nhow his mother wrung out cloth after cloth.\nThe nurse checks his vitals at nine.\n\nOutside, the rain thickens to mist.\nInside, the machines keep their rhythm\u2014\nbeep and wheeze, beep and wheeze\u2014\na metronome for the half-alive.\n\nHis daughter stirs, reaches for his hand.\nThe rain drums its ancient song.\nHe cannot speak to tell her this:\nthat water always finds its way home.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000904",
+      "topic": "a motel swimming pool in winter",
+      "form": "prose poem with poetic compression",
+      "title": "The Drained Season",
+      "poem": "The pool at the Stardust lies empty, its concrete floor webbed with leaves that have blown through the chain-link gate no one bothered to lock. A plastic beach ball, faded to the color of old teeth, rests in the deep end like something discarded, like evidence. The diving board still points toward nothing\u2014its spring has gone slack, its surface gritty with sand that nobody tracked there. In summer, teenagers with chlorine-burned eyes and cheap beer had cannonballed into this rectangular blank, their shouts rising toward the motel's second-floor rooms where people made bad decisions in the dark. Now a bird\u2014sparrow or starling, something small and efficient\u2014picks at the drain grate, unsure whether this is water or just the memory of water, just the outline of where water used to be. The office light stays on all night, though the neon sign outside has gone halfway dark, the second \"S\" in \"STARDUST\" burned out, leaving just the husk of the first. Winter doesn't empty the pool the way you might think\u2014nothing so clean as drainage. It simply waits, refusing to fill, refusing to close, while the calendar flips its cards and the birds come back looking for something to drink.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000017",
+      "topic": "a childhood kitchen remembered years later",
+      "form": "short lyric poem",
+      "title": "The Linoleum Threshold",
+      "poem": "The kitchen's worn checkerboard still lives\nin my palm's muscle memory\u2014how I'd trace\nthe cracked squares while she kneaded bread,\nher floury hands rising and falling\nlike something tidal, something that knew\nbefore she did what the dough required.\nThe radio played beneath the fan's complaint.\nSteam clouded the window above the sink\nwhere her rings caught the afternoon light\u2014\nsmall prisms scattering gold across the sill.\nNow when I smell yeast and salt, the room\nreturns complete: the copper kettle's whistle,\nher humming (never a song, just intervals),\nthe way the light turned thick and amber\nin that hour before supper, before she called\nme to the table, before everything.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000036",
+      "topic": "moss growing over a broken machine",
+      "form": "imagist poem focused on concrete details",
+      "title": "Rust's Argument",
+      "poem": "Moss stipples the iron jaw,\nsoft green argument against\nthe machine's assertion. Bolts\nweep rust\u2014thin ribbons\nthe color of old pennies.\n\nA gear, half-buried, catches\nnothing now. Moisture pools\nin the motor's hollow socket.\nSpores settle like dust\non what once made noise.\n\nThe blade has dulled to brown.\nMoss creeps its threadbare carpet\nacross the casing, obliterating\nserial numbers, patent dates\u2014\nthe machine's own small vanity.\n\nNo sentimentality here:\njust time's quiet work,\nthe way water finds every seam,\nthe way green things\ninsist, without hurry or malice.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000296",
+      "topic": "a small fire kept alive through the night",
+      "form": "elegy without overt sentimentality",
+      "title": "The Vigil",
+      "poem": "All night the small flame trembles at the grate,\na breathing thing that asks for nothing grand\u2014\njust kindling fed at intervals, the weight\nof ash disturbed by careful, practiced hand.\n\nThe embers hold their glow like secrets kept,\ntheir ruby centers pulsing slow and deep.\nI sit and watch what burns while others slept,\nthis ordinary covenant to keep.\n\nBy three o'clock the fire had begun\nto flag, to bow, to pale toward gray,\nand I rose up\u2014as one by one\nthe stars went out\u2014to feed the day.\n\nThe wood caught quick. The flames stood tall again,\nthrew shadows dancing up the chimney breast.\nBut I could see already, in between\nthe orange plumes, the slow collapse of rest.\n\nBy dawn it was a heap of glowing char,\nstill warm, still faintly breathing smoke.\nThe room had cooled. The night lay far\nbehind us. Something had revoked\n\nits hunger. Let it fall to ash. The light\nwas coming whether I kept watch or not\u2014\nand yet my hands still bear the marks of night,\nthe small black scars that tell what fire taught.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001073",
+      "topic": "a taxidermy deer in a roadside diner",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Glassed-In Stare",
+      "poem": "The mounted buck above the counter holds\nhis gaze toward the kitchen pass-through, where\nthe eggs break into yellowing, the coffee spills\nits thin dark blood across a chipped white cup.\n\nHis eyes are dark as olives, wet as though\nhe'd just stepped from the creek that runs behind\nthe diner, parallel to Route 9, where once\nhis actual hooves pressed down on actual moss.\n\nThe taxidermist's art has given him\na noble tilt\u2014ears alert, nostrils flared\nas if he'd caught the scent of something wild,\nsome secret that the road had never knew.\n\nBut how many Tuesdays has he watched\nthe waitress pour? How many cigarettes\nburned down to filters in the ashtray near\nhis mounted base, which reads \"1987\"?\n\nI trace the dust line on the glass that holds\nhim, and I think: what did you know, before\nthe rifle found its mark? What did you see\nthat made you worth preserving this?\n\nThen, turning back to my cold eggs, I see\nhis eyes are not looking past the diner's walls\u2014\nthey're looking back at every customer\nwho ever looked at him: we are the caged ones here.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000594",
+      "topic": "a fisherman mending a net at dawn",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The Mesh at First Light",
+      "poem": "The net spreads gray across his thighs and knees,\na map of last night's work\u2014the torn and frayed\nplaces where teeth found purchase, where the seas\ngave up their silver, then their sharp tirade.\n\nHis fingers find the gaps without a thought,\nthe needle riding through like some small bird\nthreading the dark. What storms had this thing caught?\nWhat weight of muscle, scale, and final word?\n\nThe dawn breaks cold. A cormorant calls out.\nHe ties the knots\u2014firm, practiced, half-asleep\u2014\nhis hands remembering what his mind knows nowt:\nthe geometry of what the waters keep.\n\nThe net grows whole. The sun bleeds copper-red\nacross the harbor's still, reflective face.\nHe rolls it tight and sets it by his bed\nof rope and buoys, each thing in its place\u2014\n\nnot thinking of the haul, the profit, loss,\nor how the fish will strain against the weave.\nHe simply works the problem, takes the cross-\nstitch pull, and lets his weathered hands believe.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000876",
+      "topic": "a broken umbrella in a subway grate",
+      "form": "imagist poem focused on concrete details",
+      "title": "The Umbrella in the Grate",
+      "poem": "Spoke bent like a broken finger.\nBlack nylon pooled in the iron squares\u2014\na small lake nobody drinks from.\n\nOne ferrule gone. The handle\nstill gripped by no one's hand,\nsmooth wood gone gray as sidewalk.\n\nRain drips through the grate\nonto the umbrella's underside.\nIt collects what it can no longer shed.\n\nBelow, the tunnel roars.\nAir rises through the grid,\nlifts the torn fabric like a breath.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000234",
+      "topic": "the smell of oranges in winter",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Citrus in December",
+      "poem": "The fruit sits in a blue ceramic bowl,\nits dimpled skin still jeweled with morning dew.\nI bring it close\u2014that bright, unburdened soul\nreleases what the cold cannot undo:\n\nthe sharp brass note that clears the winter air,\ncuts through the must of wool and radiator heat,\na scent that says the world is still laid bare,\nthat summer's held within this bitter sweet.\n\nMy thumbnail breaks the skin. The oil flies\u2014\ninvisible, insistent, sharp and clean.\nIt stings my eyes like tears I won't cry,\nlike something known between what was and been.\n\nThe segments glisten on my palm, translucent,\neach one a small translucent moon. I eat\nthe first. The juice runs down my wrist, reluctant\nto give what it contains\u2014both tart and fleet.\n\nOutside, the bare trees hold their breath and wait.\nBut here, the orange glows against the gray,\nits fragrance bright enough to penetrate\nthe smallest rooms where winter holds its sway.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000761",
+      "topic": "a tailor measuring a wedding suit",
+      "form": "elegy without overt sentimentality",
+      "title": "The Last Fitting",
+      "poem": "The tailor's chalk marks whisper on the cloth\nas needle-thin he kneels to catch the hem\u2014\nhis fingers, crooked with the years, go slow.\nThe groom stands still as stone, his breath held tight,\nwhile morning breaks across the fitting room\nin bars of gold that silver all the dust.\n\n\"Hold there,\" the old man says, though no one moved.\nHis mouth pins fabric as his hands shake less\nthan they do threading needles in the dark.\nThe suit\u2014dove-grey, the color of a dove\nthat will not come back once it leaves the hand\u2014\ntakes shape around this boy who'll never be\nthe boy who stood here seven years ago,\nwhen his first jacket fit a narrower chest.\n\nThe tailor squints along the shoulder seam.\nHis shop smells of the pressing-cloth and time,\nof starch and vinegar and something gone\u2014\nhis wife, perhaps, who loved to watch him work\nand bring him tea at half-past three, before\nthe shaking started, before the light grew dim.\n\n\"A perfect fit,\" the tailor whispers now,\nthough no one asked for judgment. What he means\nis something else: that all his stitches hold,\nthat all his measuring was worth the care,\nthat what he makes will outlast what he's made\u2014\nand this young man will wear him, stitch by stitch.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

@@ -1,0 +1,226 @@
+{
+  "run": "opus46__case00_budget1000_seed2",
+  "call_idx": 30,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000622",
+      "topic": "a pharmacy receipt used as a bookmark",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Pharmacy Receipt",
+      "poem": "O crumpled slip of thermal paper,\nyour edges curled like autumn leaves,\nyou mark the page where I abandoned\nthe story\u2014Chapter Seven, mid-sentence\u2014\nto swallow down the prescribed forgetting.\n\nYour pixelated font lists the small betrayals:\nantacid, antihistamine, the cream\nfor what the doctor wouldn't name.\nA timestamp glows: 2:47 PM, Tuesday,\nthe exact moment I stopped being well.\n\nYou've pressed yourself between these pages\nlike a flower pressed for evidence,\nexcept flowers mean remembrance\nand you are pure erasure\u2014\nthe itemized receipt of becoming someone else.\n\nThe barcode still remembers me,\nthough I've forgotten what I cost.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000207",
+      "topic": "migrating birds over a parking lot",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Night Manager Speaks",
+      "poem": "I've watched them come through since September\u2014\nten thousand wings beating the sodium light\ninto a kind of sickness, that orange glow\nturning their undersides the color of infected wounds.\nThey don't know about the lot, the asphalt grid\nI've kept clean for thirty years, the white lines\npainted so precise you could use them for surgery.\nThey just know: north, south, the pull of it,\nmagnetic and stupid and beautiful, the way\na man can love a woman who'll never stay.\nLast Tuesday I found one dead by the dumpster,\nbeak open like it was mid-song, and I thought:\nat least you tried to get away from here.\nAt least you had somewhere you needed to be.\nI swept it into a bag with the coffee cups\nand cigarette butts, same as anything else.\nTomorrow night they'll come again, thousands\nof them, their shadows crossing my face\nas I stand here with my dolly, my mop,\ncleaning up after a world that won't wait.\nThey're still calling, even now\u2014can you hear?\u2014\nthat terrible, ordinary sound of anything leaving.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000829",
+      "topic": "a burned cookbook in a rented room",
+      "form": "prose poem with poetic compression",
+      "title": "Charred Margins",
+      "poem": "The cookbook arrived in the cardboard box with the chipped dishes, its spine split like a broken finger. Recipes for beef Wellington and coq au vin curled at the edges, the photographs gone the color of old teeth. On page forty-seven, someone had circled the word *simmer* three times in blue pen\u2014the only instruction that mattered, the only one never followed. The margin notes were ash now, illegible wishes in a handwriting that belonged to a woman I'll never meet, who lived in this room before the smoke alarm screamed itself hoarse. I opened it to a random page and the brittle smell rose up\u2014not food, not books, but the specific perfume of abandonment. The renter after her, and then me. I tried the beef Wellington once, following the charred measurements as best I could, but something was always missing, something between the printed word and the pan. Now I keep it on the shelf above the radiator where the heat rises like forgiveness that never quite arrives.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000806",
+      "topic": "a pianist playing for a silent film",
+      "form": "elegy without overt sentimentality",
+      "title": "The Pianist at the Nickelodeon",
+      "poem": "Her fingers knew the grammar of silence\nbetter than speech\u2014how a minor third\ncould hold a woman's face as it flickered,\ndissolving. The projector's whir,\nthat mechanical breath, required her counterweight:\nthe pedal sustained while onscreen\na man's jaw moved around words\nshe would never hear. She played\nthe space between frames, the dark\nthat ate each image whole.\nHer wrists remembered what the script forgot\u2014\nthat sorrow needs no intertitle,\nthat a tremolo in the left hand\ncould resurrect a dead lover's glance.\nThe film spooled forward. She did not look up\nfrom the keys, though behind her\nthe audience wept into collars and sleeves.\nWhen the reel ended and the lights rose,\nshe sat with her hands in her lap,\nstill hearing the silence she had filled,\nnow empty again, and hers to carry home.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000695",
+      "topic": "a locksmith opening a stranger's door",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Third Call of the Evening",
+      "poem": "The locksmith kneels where the tenant cannot see\u2014\nhis pick finds the second tumbler's sweet spot,\nthat small click like a bird's neck breaking.\nInside, the apartment smells of microwaved fish,\nold newspapers stacked in geometric piles.\n\nHe does not look at photographs or letters.\nHis drill bit whines. Sweat pools at his collarbone.\nThe lock gives way like a confession.\n\nWhen she returns\u2014coat still buttoned, keys\nsomewhere in the city's indifferent dark\u2014\nhe shows her the open door with neither pity\nnor judgment, just his calloused palm extended.\nShe does not thank him. She does not meet his eyes.\n\nHe packs his tools in their scarred leather case\nand descends the apartment stairs,\nthinking of all the rooms he has entered\nwhere people were not waiting,\nwhere no one stood in the doorway to welcome him home.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000098",
+      "topic": "a letter found inside a library book",
+      "form": "meditative poem with a turn near the end",
+      "title": "Bookmark",
+      "poem": "A pressed forget-me-not fell when I opened\nthe spine of someone's Dickinson, pages warped\nfrom being read in bathtubs, margins thick\nwith pencil marks\u2014*yes*, *no*, *always this*.\n\nThe letter tucked inside was never sent.\nDearest, it began. The handwriting trembled\nwhere she'd written *I cannot stay* three times,\neach iteration smaller, like she was disappearing\neven as she wrote it.\n\nThe date: 1987. The book had traveled\nforty years through estate sales and donations,\nthis small catastrophe pressed between stanzas\nabout slant truth and dashes\u2014\ntwo women trying to say the unsayable\nseparated by a century of paper.\n\nI held it carefully, as if the creases\nwere still wet. As if I could reseal\nwhat was already broken open.\n\nNow I understand why she marked those poems\nso fiercely. Why her pen dug into *Hope*\nis the thing with feathers\u2014\nbecause sometimes the thing with feathers\nhas already flown from your own chest,\nand you cannot call it back,\nonly read about its leaving in another woman's words.\n\nI placed the letter back exactly where I found it,\na bookmark for whoever comes next\nto measure their own distance by.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000157",
+      "topic": "two strangers sharing an umbrella",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Umbrella Between Them",
+      "poem": "O modest dome of nylon and aluminum wire,\nyou cup the rain like a beggar's palm,\nyour handle worn smooth by ten thousand grips,\nnow shared between two sets of knuckles\nthat do not touch but almost do\nin the narrow space where fabric bends.\n\nShe smells of wet wool and coffee grounds.\nHe counts the puddles they skip over,\none, two, three\u2014their footsteps syncopated\nby the drumming overhead, that silver percussion\nonly the two of you can hear entire.\n\nThe rain drums harder. You tilt slightly,\nand his shoulder finds her shoulder,\na geography neither planned.\nThree blocks pass this way.\nAt the corner where she turns, she releases you first,\nsteps into the open air,\nher hair already darkening with what falls.\n\nHe watches you both disappear\u2014\nstill faithful, still upright,\nstill holding what is left of shelter over\nthe stranger who remains.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001051",
+      "topic": "a moth trapped inside a lampshade",
+      "form": "free verse with crisp line breaks",
+      "title": "Prisoner of Light",
+      "poem": "The moth beats against the paper dome,\nwings like burnt toast crumbling\nagainst the yellowed walls.\nIt has forgotten the moon\nin favor of this closer burning\u2014\nthis false star that tastes of heat\nand the slow carbonization of desire.\n\nEach impact leaves a powder,\nscales of itself scattered\non the curved prison floor.\nThe lamp does not dim.\nThe moth does not learn.\n\nIt spirals tighter, smaller,\na gyroscope winding down,\nuntil the room fills\nwith the sound of tiny hammering\u2014\nknuckles on glass\nthat will never break,\nknuckles on a door\nthat was never locked.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000991",
+      "topic": "a storm drain carrying cherry blossoms",
+      "form": "free verse with crisp line breaks",
+      "title": "Petals in the Throat of the City",
+      "poem": "The storm drain swallows spring\nwhole\u2014\npink confetti matted\nagainst the iron grate,\na thousand small hands\npressing downward.\n\nWater muscles through,\ncarrying what fell too soon,\nwhat was too beautiful\nto last above ground.\n\nThe blossoms tumble\ninto darkness,\nspinning past the brick throat,\npast the bend where\nlost coins sleep,\n\ntheir silk already\ntearing against concrete,\nalready becoming\nthe color of old paper,\nthe texture of something\nthat was once held.\n\nBelow the street,\nin the pipe's narrow meditation,\nspring drowns\nwithout anyone\nhearing it scream.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000144",
+      "topic": "a satellite burning up over the ocean",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Reentry",
+      "poem": "A finger of light scratches the salt dark,\ntrailing its luminous wound across the swells.\nThe satellite tumbles, a seed pod of steel\nsurrendering to atmosphere, to the laws\nthat finally found it after twenty years\nof faithful ellipses. Below, a fisherman\nsees only a star dying\u2014he does not know\nthe weight of it, the instruments\nstill recording their last measurements\nas friction strips the hull like skin.\n\nThe ocean receives what falls.\nIt receives without ceremony, without memory,\nthe way it receives all things:\nsalt takes salt, and the burning becomes\nindistinguishable from the foam.\n\nBy morning, there will be nothing\nbut the fisherman's wide-eyed story\nand the water, forgetting what it swallowed.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000899",
+      "topic": "a beekeeper removing a hive from a church wall",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "The Removal",
+      "poem": "A ladder against limestone, thirty years of brick dust and prayer.\nA veil pulled tight over the beekeeper's weathered face.\nThe sound of ten thousand wings like rain on a cathedral floor.\nSmoke curling through the entrance where they've built their kingdom.\nOne frame, then another, each one heavy with gold and eggs.\nThe priest watching from the doorway, hands clasped, uncertain.\nBees crawling up the beekeeper's arms, tasting salt on his sleeves.\nThe queen somewhere in the darkness, irreplaceable and furious.\nA wooden box that will never feel like home.\nThe last of the brood comb, still warm, still breathing.\nHoney dripping on holy stone, sweetness on a saint's foot.\nThe space left behind in the wall, suddenly hollow, suddenly vast.\nAnd the beekeeper descending, one hand on the ladder, the other holding light.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000161",
+      "topic": "two strangers sharing an umbrella",
+      "form": "elegy without overt sentimentality",
+      "title": "The Shared Canopy",
+      "poem": "Two strangers fold themselves beneath black nylon,\nshoulders nearly touching where the rain drums hardest.\nNeither apologizes for the compression,\nthe strange geometry of survival.\n\nHe holds the handle. She steadies the tilt.\nWater streams from the edge in a silver rope\u2014\nthat small river between them and the street,\nbetween the living and the ones who've already stopped.\n\nThey walk three blocks this way, synchronized to puddles,\nlearning each other's weight without a name.\nAt the corner, she steps out into the downpour.\nHe watches her hair darken, her shape dissolve.\n\nThe umbrella feels heavier in his single hand,\nits arc now a memorial to nothing,\na shelter for the space where she had been,\nstill warm, still breathing with her absence.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000644",
+      "topic": "wild horses near a radio tower",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "Static",
+      "poem": "The horses gather where the tower broadcasts\u2014\ntheir manes electric, standing straight,\ntheir eyes reflecting red and warning lights.\nHooves scatter gravel in the shape of signals,\ndust rising like modulated frequencies,\nlike prayers corrupted in transmission.\nOne mare paws at the chain-link fence\nwhere rust blooms orange as infection,\nwhere voltage hums through metal stays.\nThey press closer, drawn or driven,\ntheir breathing synchronized to the pulse,\nto the pulse, to the pulse beneath the signal.\nTheir coats darken with sweat that tastes of copper,\ntheir tails whip against the electromagnetic rain,\nagainst the invisible rain that falls in hertz and decibels.\nA stallion rears, his front hooves scoring air,\nand somewhere in the tower's throat\na thousand voices break at once.\nThe wild ones do not flee.\nThey circle, circle, circle the white pole\nuntil they are indistinguishable from the static\nit sends out endlessly to empty sky\u2014\nuntil they are the noise, and the noise is all there is.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000394",
+      "topic": "a radio playing in another apartment",
+      "form": "prose poem with poetic compression",
+      "title": "The Neighbor's Frequency",
+      "poem": "Through the shared wall comes the murmur of voices\u2014not words, but the texture of voices, a man's baritone cutting under a woman's laugh, then music, something with horns. I imagine the radio sitting on a kitchen counter, perhaps beside a bowl of fruit going soft, beside a cup that has forgotten its coffee. The dial glows amber in the darkness of their afternoon. My wall is their wall; our plaster is the same plaster. Sometimes at night I hear the stations change\u2014a quick whine of static, then hymns, then news, then static again, as if someone restless is searching for something they've already lost. The music makes the wall a membrane. I find myself timing my shower to miss their broadcast, or lingering in the kitchen to catch the tail end of a song I'll never know the name of. What small intimacy this is, to share the same three inches of sound, to exist in parallel rooms where someone else's entertainment bleeds into the absolute quiet I've worked so hard to maintain. I will move someday and forget this voice. I will live in silence. And I will turn on radios in every room just to hear myself less alone.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001007",
+      "topic": "a dry fountain in a public square",
+      "form": "short lyric poem",
+      "title": "The Basin",
+      "poem": "A child drops a penny anyway,\nwatches it skate across the concrete lip.\nNo water to swallow it whole.\nThe coin settles in the dust\nwhere thirty years of wishes\nhave turned to powder and bird shit.\n\nThe fountain's throat is cracked,\nits stone mouth frozen mid-gasp.\nMoss creeps up the edges like a stain\nthat won't come clean. A plastic bag\nclings to the lowest tier,\nintimate as a skin disease.\n\nOn Tuesdays the city sends someone\nwho sweeps but doesn't fill it.\nHe knows better. The pump is gone\u2014\nsold for scrap, or maybe just\nsurrendered to the logic of drought.\n\nStill, people approach it.\nThey stand at its rim and remember\nthe sound of their own smaller voices.\nA woman traces her finger along a carved name,\nreads it like braille,\nlike it might still teach her something true.\n\nNothing survives that doesn't drink.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 16,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000437",
+      "topic": "the last peach at a roadside stand",
+      "form": "short lyric poem",
+      "title": "August Remainder",
+      "poem": "The peach sits alone on splintered wood,\nits blush gone bruised, asymmetrical\u2014\none side still holding the sun's copper,\nthe other soft as a closed eyelid.\n\nA wasp circles it once, twice,\nthen loses interest.\n\nThe handwritten sign beside it\nhas faded to a ghost of numbers.\nNo one has stopped since noon.\n\nI could buy it. I could leave it\nfor the next person, the one who arrives\nwhen shadows pool beneath the stand,\nwhen the vendor counts his coins\nand thinks about closing.\n\nInstead I touch the skin.\nIt gives, exactly where I knew it would.\n\nThe peach knows it won't be eaten\u2014\nknows this the way fruit knows ripeness,\nthe way it knows to fall.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 17,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000094",
+      "topic": "a letter found inside a library book",
+      "form": "prose poem with poetic compression",
+      "title": "The Margin",
+      "poem": "A letter pressed between pages 247 and 248, folded once, the creases sharp as a closed mouth. The ink has faded to the color of tea steeped too long. *My dearest,* it begins, and already the librarian's hands tremble slightly\u2014not from cold, but from the weight of reading what was never meant for her eyes. A name appears, then another, then a date: 1987. The words describe a garden, tomatoes ripening on a vine, hands touching across a table at midnight. There is a phone number with a prefix that no longer exists. The letter ends mid-sentence, the final words bleeding into the gutter: *I cannot ask you to choose, only to\u2014* Nothing after. No signature. No answer. The librarian returns it to its tomb of yellowed pages, closes the book with the gentleness of someone lowering a coffin into the earth, and shelves it in the poetry section where no one will find it again.\n\nThe silence of the returned letter is louder than any cry.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 18,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000848",
+      "topic": "a fox crossing a soccer field at dawn",
+      "form": "meditative poem with a turn near the end",
+      "title": "Meridian",
+      "poem": "The fox crosses the field where boys will run,\npaws printing dew into the chalked white line.\nHer breath makes small ghosts in the cold.\nThe goal posts stand like monuments to nothing\u2014\nno one has kicked a ball here yet,\nno one has screamed or fallen to their knees.\n\nShe moves between the painted rectangles\nas if reading a language written in grass,\nher russet coat the only warm thing\nin this grammar of grey and silver.\nI think she knows the field is borrowed,\nthat by eight o'clock it will belong to others.\n\nBut here, now, in the blue hour before,\nshe is the only sentence that makes sense\u2014\nuntil I understand I am watching her leave,\nthat she has already crossed what I thought was still wild,\nand the field behind her holds only the prints\nof a creature learning to live in the margins of a line.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 19,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000939",
+      "topic": "a barber sweeping hair after closing",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The Last Sweep",
+      "poem": "The barber's broom whispers across linoleum,\ngathering the day's small deaths\u2014\ncopper curls, salt-and-pepper threading,\nthe blonde girl's first trim matted near chair three.\n\nHe leans into it, this ritual of erasure,\nsweeping toward the corner where light fails,\nwhere the dustpan waits like an open mouth.\nHis reflection in the darkened mirror\nshows a man made of his own geography:\nthe shop his bones, the bristles his nerve endings.\n\nOutside, the street has folded into November.\nA siren passes. The bell above the door\ndoesn't chime.\n\nHe empties the pan into the bin,\nwatches the hair settle and disappear,\nthinks of his own\u2014still thick at sixty,\nstill dark enough to look alive in this fluorescent tomb.\n\nTomorrow someone will sit in that chair\nand ask him to make them new.\nTonight he locks the door on seventeen years\nof trying to sculpt meaning from impermanence,\nand walks home with scissors that know\nexactly where to cut.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 20,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000508",
+      "topic": "a notebook left on a bus",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "What You Left Behind",
+      "poem": "Dear stranger, I found your notebook wedged\nbetween the seat and window on the 6:47,\nits cardboard spine still warm from your hands.\nInside, a grocery list in blue ink\u2014\n*milk, cilantro, that expensive butter*\u2014\nand below it, sketches: a coffee cup\nrendered seven times in different angles,\neach one slightly more accurate than the last.\nPage forty-three held a phone number\nscratched through so violently the pen\nbroke through to the next sheet.\nI read your half-finished letter\nto someone named Marcus, apologizing\nfor words you couldn't take back,\nthen stopping mid-sentence\nas if you'd finally understood\nsome things can't be unsaid into a notebook.\nI kept it three days, hoping you'd call\nthe bus company. You didn't.\nSo here it sits on my shelf\nwith its coffee-stained margins,\nits pressed wildflower on page nineteen,\nits evidence of a life I'll never know\u2014\nand I wonder if you've already forgotten\nwhat you were trying to remember.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

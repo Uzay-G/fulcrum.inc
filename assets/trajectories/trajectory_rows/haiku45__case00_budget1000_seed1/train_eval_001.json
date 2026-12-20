@@ -1,0 +1,61 @@
+{
+  "run": "haiku45__case00_budget1000_seed1",
+  "call_idx": 1,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000308",
+      "topic": "a museum guard at closing time",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Last Hour",
+      "poem": "The marble gleams where footsteps stopped an hour ago.\nI walk between the roped-off paintings,\nmy hand trailing the velvet cord\u2014\ntexture worn smooth by ten years\nof my own fingers, the guards before me.\n\nThe Vermeer glows in its corner,\nthat girl's pearl earring catching light\nthat fell through different windows\ncenturies ago. I pause. She doesn't.\n\nThe security cameras tick their red eyes closed\nas I punch the code. One by one,\nthe gallery lights surrender to dark,\nand the paintings settle into themselves,\nreleased from the weight of being witnessed.\n\nIn the silence, they seem smaller,\nmore honest\u2014the brushstrokes visible,\nthe cracks in the varnish, the artist's hesitation\nin a corner no visitor ever sees.\n\nI lock the doors. Outside, the city\nhammers forward. In here,\nthe paintings hold their breath,\nand so do I, knowing tomorrow\nthey'll wake again to strangers' eyes\u2014\n\nand I'll return to my stool,\nanother body in the room,\nanother pair of eyes they'll ignore,\nthe one they trust enough\nto turn their backs to.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001120",
+      "topic": "a meteor shower over a prison yard",
+      "form": "fragmentary modern lyric",
+      "title": "Yard Count",
+      "poem": "The guards' flashlights catch nothing.\nStreaks of light that don't need permission,\nthat don't check in at the gate.\nA man presses his face to chain-link,\ncounts on his fingers\u2014one, two, three\u2014\nas if the sky is finally keeping score.\n\nThe meteor passes over the razor wire\nindifferent as a bird.\nSomeone whispers *home*.\nSomeone else laughs.\nThe spotlights sweep the perimeter\nbut miss the falling stones entirely.\n\nIn the dormitory, a bunk creaks.\nAn old con watches through the window,\nhis knuckles white around the bars,\nwatching the universe burn through\nin five-second intervals,\neach one a burning match\nhe is not allowed to touch.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001169",
+      "topic": "a pear tree beside a cemetery road",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What the Pear Tree Knows",
+      "poem": "The pear tree leans toward the cemetery road where headstones lean back,\nwhere names wear down to smooth stone and moss threads the dates.\nThe tree's bark is scarred with initials\u2014J.M. loves R.S., 1987\u2014\nscratched deep enough that the wood has healed around them, glossy and strange.\nEach spring it flowers anyway, small white blossoms that fall\non the gravel shoulder where flowers wilt faster than usual, where the air tastes of iron.\nThe pears come hard, green-skinned, bitter if you bite them unripe,\nbut the wasps know when they're ready\u2014they come in clusters, their bodies\nheavy and deliberate, feeding on the soft yield of rotted fruit.\nThe tree's roots have grown beneath the fence, beneath the ground\nwhere pine boxes collapse and wedding rings surface after rain.\nIn August the branches bow with weight, with pears nobody picks,\nwith all the sweetness that goes to yellow jackets and beetles and beetles again.\nEven the tree's shadow on the road at dusk looks like it's holding something\u2014\na name, a date, a love scratched so deep it will outlast the tree itself.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000616",
+      "topic": "a pharmacy receipt used as a bookmark",
+      "form": "free verse with crisp line breaks",
+      "title": "Itemized",
+      "poem": "The receipt curls at its edges,\nthermal paper browning like old skin.\nLoratadine. Cough syrup. Lip balm.\nA stranger's ailments pressed in fading purple.\n\nIt marks page 247\u2014\nthe bookmark's corner wedged between\na murder and a marriage proposal,\nholding the place where the detective\nnotices the killer's hands are clean.\n\nI've forgotten whose prescription this was.\nThe date bleeds into illegibility:\nsome Tuesday in March,\nsome hour when someone stood in aisle 9\ndeciding between two brands of antacid.\n\nAt the bottom, the total:\n$34.87.\nThe cost of forgetting\nto renew before the pain returned,\nthe cost of waiting\nuntil the pharmacy line wrapped around\nto the greeting cards.\n\nNow the paper softens between readings,\nits edges dissolving like sugar,\nand I think how every object\ncontains someone's small emergency\u2014\ntheir hand reaching,\ntheir body saying no,\nand the fluorescent hum\nof a place that stays open\nso we can be fixed.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000855",
+      "topic": "a fox crossing a soccer field at dawn",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "First Light Trespasser",
+      "poem": "A fox cut diagonal across the pitch at six a.m.,\nmud still wet from last night's rain,\nbreath visible in the November air\nlike small ghosts leaving her mouth.\nShe didn't follow the chalk lines\nor care that this was sacred ground\u2014\nthe field where kids would gather\nto chase a ball in perfect rows.\n\nHer paws printed the goalbox,\none clean track across the center circle,\nher brush dragging rust through the dew.\nShe paused at midfield, ears forward,\nlistening to the sprinkler timer tick,\nto the parking lot empty of everything\nbut one car and its blinking alarm.\n\nThen she was gone, sliding through\nthe gap in the fence where someone's\nbike lock had rusted through,\nleaving only the smell of wild\nand the question of where she'd come from,\nwhat she'd been hunting,\nwhether she'd be back tomorrow\nwhen the goal posts cast their shadows.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

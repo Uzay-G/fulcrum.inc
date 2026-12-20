@@ -1,0 +1,226 @@
+{
+  "run": "haiku45__case00_budget1000_seed0",
+  "call_idx": 5,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000632",
+      "topic": "wild horses near a radio tower",
+      "form": "short lyric poem",
+      "title": "Static",
+      "poem": "The mare's left ear points toward the lattice\u2014\nthree hundred feet of rusted angle iron\nhumming 98.7 FM into the Nevada scrub.\nFour yearlings follow the fence line,\nhooves clicking on caliche,\npast the equipment shed where someone\nleft a coffee can half-full, green lid missing.\nThe broadcast tower rotates its red light\nacross their shoulders at dusk.\nShe knows the salt lick by the concrete pad,\nknows the wash that runs once yearly,\nknows this frequency in her bones now\nlike the other horses do\u2014\nthe ones that gather here,\nthat stand with their heads tilted,\nthat never quite leave.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000186",
+      "topic": "a phone booth in a desert town",
+      "form": "imagist poem focused on concrete details",
+      "title": "Callbox, Mile 47",
+      "poem": "The booth's aluminum frame holds\nseventeen years of dust, a map\nof fingerprints in the grime.\nInside: a rotary dial stuck\nat 4, the receiver's cord\nfrayed to copper strands.\nSomeone scratched \"JESUS\" in the glass,\nanother added a phone number below.\nThe yellow pages, 2006,\nswollen from monsoon seep.\nA Budweiser can on the shelf,\nstill half-full. Ants have found it.\nThe door hangs open at forty degrees,\nits hinge shot through with rust.\nFrom here you see the road\nstretching toward mountains\nthat never get closer.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001196",
+      "topic": "a library book returned with sand in its pages",
+      "form": "elegy without overt sentimentality",
+      "title": "Returned Item",
+      "poem": "The book came back three weeks late,\ndue slip dated August 14th in blue ink.\nSand between pages 67 and 68\u2014\nnot grains, but visible drifts,\na quarter inch of silica pressed into the gutter.\nThe librarian didn't charge the fine.\nShe held it spine-up, let the particles\nfall onto the desk blotter in a small heap.\nPage 112 has a water stain, salt-edged,\nthe kind that happens once and dries.\nNo bookmark. No note.\nThe book is marked for pulping,\nshelved behind the counter with three others\u2014\na copy of *Celestial Navigation*, a field guide\nto Carolinian coastal plants, a mystery\nwith its back cover detached.\nThe sand sits in the blotter's corner,\ncatching light from the window.\nBy tomorrow it will be swept away.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000374",
+      "topic": "a mountain road blocked by fog",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "Route 7 North, Mile Marker 43",
+      "poem": "The fog swallows the guardrail.\nThe fog swallows the mile marker.\nThe fog swallows the reflectors\u2014all seventeen of them in sequence.\nThe fog swallows the shoulder line, twenty feet of asphalt reduced to rumor.\nThe fog swallows the curve ahead, the one marked 15 mph.\nThe fog swallows the truck that was just there, red brake lights dissolving.\nThe fog swallows the sound of the truck.\nThe fog swallows the distance between here and the next town.\nThe fog swallows the ridge that should be visible at 4,800 feet.\nThe fog swallows the sky that should be visible at all.\nThe fog swallows the radio signal\u2014static now where the news was.\nThe fog swallows the center line, then the left lane entirely.\nThe fog swallows the decision: go forward or turn back.\nThe fog swallows the knowledge of either choice.\nYour headlights make nothing better, only brighter nothing.\nThe engine idles. Hands grip the wheel at ten and two.\nThe fog breathes. You breathe. Neither moves.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 2.0,
+      "prompt_id": "poetry_topics_forms_v1_000275",
+      "topic": "a river under an abandoned bridge",
+      "form": "narrative poem in compact stanzas",
+      "title": "Survey Marks",
+      "poem": "The bridge spans nothing now\u2014\npilings at 47-foot intervals,\nconcrete crumbling to expose\nthe rebar grid beneath.\n\nWater moves through at 3 knots,\nclay-colored after the thaw,\ncarrying a styrofoam cooler\ncaught on the second upstream pier.\n\nSomeone spray-painted a line\nin 1987: the flood mark,\ntwo feet above the current flow.\nThe cooler bobs below it.\n\nA surveyor's stake, orange ribbon faded,\nmarks the western bank where\nthe access road used to turn.\nGrass grows through asphalt.\n\nThe bridge holds.\nWater finds the same channel\nit found yesterday, the year before,\nindifferent to the span above.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000420",
+      "topic": "the moon over a laundromat",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "11 P.M. at Spin City",
+      "poem": "The moon sits above the dryer vents\nlike a coin someone forgot to claim.\nMrs. Chen feeds quarters into machine 7\u2014\nthe one that eats socks on Thursdays.\nHer husband's shirts spin behind glass,\ncollars flattened against the drum.\nOutside, the moon doesn't move.\nInside, the fluorescent hum swallows voices.\nA kid presses his face to the porthole,\nwatching his mother's red jacket tumble,\ntumble, tumble into its own small orbit.\nThe moon hangs there, patient and useless,\nwhile the timer counts down: 23 minutes,\n22 minutes, the same way it always does.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000523",
+      "topic": "a kitchen light seen from the street",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Report from Opposite the House",
+      "poem": "The fixture still holds its forty-watt bulb,\nthe one you screwed in last March, standing\non the stepladder I found in the garage.\nFrom here\u2014across the street, past the Johnsons' hedge\u2014\nI can see the exact scuff where you steadied your palm\nagainst the cabinet. The light clicks on at 5:47 now,\nearlier each week as the days compress.\nThree dinner plates stack beside the sink.\nThe faucet drips: once every four seconds,\nleaving small rings on the porcelain.\nYou always meant to call someone about that.\nThe bulb casts its small radius on the counter,\non the corner where your coffee mug still sits,\nthe one with the chip on the rim,\nand I'm watching from the cold,\nmy breath marked in vapor against the glass,\ncounting the hours by that steady, insufficient light.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000121",
+      "topic": "a farmer listening to distant thunder",
+      "form": "free verse with crisp line breaks",
+      "title": "Storm Gauge",
+      "poem": "The combine sits in the west field,\ndiesel engine ticking as it cools.\nHe stands with his hand on the metal,\ncounting the seconds between flash and sound\u2014\none Mississippi, two Mississippi\u2014\nthe old method, five kilometers per delay.\n\nThree miles off, maybe four.\nThe barometer on the porch read 29.8\nwhen he checked it at six.\nNow it's dropping.\n\nHe knows the creek bed behind the north pasture\nruns eight inches deep after half an inch of rain,\nsixteen after an inch.\nLast August it took the fence line.\n\nA swallow cuts south across the darkening sky.\nThe wheat is still green enough.\nNot yet.\n\nHe walks to the barn, props the door wide.\nThe radio weatherman speaks of rotation,\nof wall clouds and probable hail.\nHe turns it off.\n\nThe sound arrives first this time\u2014\na low grinding, like something shifting its weight.\nThen the light breaks open over the ridge.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000671",
+      "topic": "a city bus crossing a bridge at sunrise",
+      "form": "elegy without overt sentimentality",
+      "title": "6:47 AM, Williamsburg Bridge",
+      "poem": "The bus carries seven passengers\u2014\ntwo sleeping, one reading yesterday's paper,\nfour facing windows that show nothing yet\nbut the bridge's shadow-grid on water.\n\nThe driver's hands, cracked at the knuckles,\nturn the wheel through the metal lattice.\nBelow, the East River holds its grease-shine.\nAbove, the sky is not yet pink\u2014\njust a thinning of the dark, a kind of subtraction.\n\nThe bus crosses where it crossed\nwhen the man in seat 12 was alive,\nhis regular 6:47, his coat still hanging\nin a closet on Delancey Street.\n\nNo one looks at the river now.\nThe fluorescent lights flicker once.\nThe announcer's voice\u2014mechanical, certain\u2014\nnames a stop that no longer exists.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000587",
+      "topic": "a fisherman mending a net at dawn",
+      "form": "short lyric poem",
+      "title": "Net Mending, 4:17 AM",
+      "poem": "The knot returns to his fingers before thought arrives.\nSixteen years the same reef, same tide chart\ntaped above the cooler. His thumb finds the tear\u2014\nthree inches, mesh split where the limestone caught.\nHe pulls the twine taut, counts the passes: one, two,\nthe needle's silver eye catching the dock light.\nA gull lands on the piling next to him,\ndrops a crushed clamshell, does not leave.\nThe coffee in his thermos has gone the color\nof rust. He ties the final knot, tests it\nagainst his weight, feels nothing give.\nThe net lies coiled like something that breathes.\nHe sets it aside and begins the next one.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000502",
+      "topic": "a notebook left on a bus",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Graph Paper Notebook Left on the 6:47 AM",
+      "poem": "Spiral-bound, three-quarters filled,\nits cardboard cover faded to the color of old tea\u2014\nsomeone's hand pressed hard enough\nto leave indent marks through seven pages:\nthree sketches of doorframes,\nmeasurements in millimeters,\na grocery list from March 3rd,\ncoffee stain shaped like Florida on page 34,\npencil marks erased so many times\nthe paper grew soft, almost velvet.\n\nThe last entry: \"check hinges\u2014brass, not steel.\"\nNothing crossed out. Nothing finished.\n\nNow it sits in lost and found,\nunder fluorescent lights,\nits pages still slightly damp from\nthe rain that fell between stops,\nbetween hands,\nbetween intention and the 6:52.\n\nThe binding holds. The graphite remains.\nNo name. No phone number.\nJust the architecture of someone's thinking,\nthe ghost weight of their grip.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001074",
+      "topic": "a taxidermy deer in a roadside diner",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The Eight-Point Buck Above Booth Three",
+      "poem": "The eyes are glass, two amber spheres\ncatching the neon's pink-and-blue.\nDust settles in the ear's small whorl.\nA crack runs through the left antler\u2014\nsomeone's elbow, 1994 maybe,\nwhen the place still had a jukebox.\n\nThe mounting board is walnut, darkened\nwhere coffee steam has curled the finish.\nOne hoof catches the fluorescent strip\nat 2 p.m., casts a shadow\nacross the eggs and toast of strangers\nwho don't look up anymore.\n\nThe taxidermist's name is gone\u2014\nthe brass plate oxidized to green.\nBut the neck muscles, those are perfect:\neach fiber caught mid-turn,\nthe head swiveled toward the kitchen\nas if listening for something.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 2.0,
+      "prompt_id": "poetry_topics_forms_v1_000713",
+      "topic": "a vending machine glowing in a motel hallway",
+      "form": "meditative poem with a turn near the end",
+      "title": "2 AM, Room 147",
+      "poem": "The machine hums in the corridor\u2014\nfluorescent tubes casting their grid\nacross six rows of chip bags, four candy bars,\ntwelve sodas in aluminum cylinders.\nA quarter-inch of dust on the coin slot.\nThe front glass reflects nothing back,\njust the hallway's burnt-orange carpet,\nthe ice machine dripping three doors down.\n\nSomeone has scratched initials below button C-4.\nThe peanut M&Ms behind that plastic\nare three months old, maybe four\u2014\nyou can tell by how they've separated,\nthe colors drifting from the pile's center.\n\nThe light makes everything equally visible.\nEqual and equally distant.\nA woman passes at 2:17.\nShe doesn't stop.\nShe doesn't even slow.\n\nThe hum continues its one note,\nthe way a struck tuning fork\nkeeps sounding long after\neveryone has left the room.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000403",
+      "topic": "a radio playing in another apartment",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Through the Wall",
+      "poem": "I hear your station\u20142:47 a.m., the dial\nstill where you left it. A woman's voice\nreading market reports. Soybeans up\nthree-eighths. The host says \"tragic Tuesday\"\ntwice in one breath. Your coffee maker\nis gone; the outlet where it hummed\nnow just a dark mouth. But the radio\nbroadcasts into your empty kitchen,\ninto mine, through the plaster between us.\nA man calls in about his tomatoes.\nThey won't ripen. The host says try\nphosphorus. I write this down\u2014not\nfor my garden, but because you would have,\nyour pen the blue one with the chewed cap,\nthe one I found under the stove.\nThe market closes. They're playing Patsy Cline.\nFour minutes twenty seconds of her voice\nin both our rooms. The static underneath\nlike nothing has changed. Like you're\njust in the shower, just coming back\nto turn the dial to something different.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000007",
+      "topic": "a train station after midnight",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Station Clock",
+      "poem": "Fluorescent tube hums behind plexi-cracked at 2:47.\nThe minute hand\u2014aluminum, pitted\u2014advances\nin increments the eye can't catch.\nRoman numerals wear their lacquer thin;\nthe XII has faded to cream.\nBelow, the schedule board: three destinations crossed out\nin permanent marker, two dates from last month still visible.\nA single bench holds a newspaper, folded\nto a crossword half-finished, pen dried beside it.\nThe clock's shadow falls perpendicular across\nthe empty ticket window, bisecting\nthe metal grille, the dark inside.\nIt keeps time for no one arriving,\nno one waiting. The second hand\ntwitches forward\u2014a sound like a cricket,\nlike a small thing testing whether anything listens.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 16,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000678",
+      "topic": "an aquarium after the visitors leave",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "After Hours",
+      "poem": "The fluorescent strip hums at 60 hertz.\nSeventeen fish hover in the tank's far corner\u2014\nno shadows now, no small hands pressed against glass.\nThe filter churns. A single air stone sends\nits beads upward in a column, precise as a plumb line.\nAlgae film coats the plastic castle's turret.\nThe thermometer reads 76.2 degrees.\nOn the floor: a scattered trail of crushed food,\na child's sneaker print in condensation.\nThe fish turn in their circuit. Again.\nAgain. The light catches the edge of a scale\u2014\nsilver, then nothing, then silver.\nThe clock shows 9:47. The building empties.\nOnly the hum continues, the rise and fall of bubbles,\nthe small persistent mouths opening, closing,\nopening, without sound.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 17,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000624",
+      "topic": "a pharmacy receipt used as a bookmark",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Bookmark",
+      "poem": "The receipt still holds the crease\u2014\nJuly 14th, 2019, 3:47 PM,\npharmacy number 4782 stamped\nin thermal ink that's fading now.\nA bottle of omeprazole,\n$8.99, insurance covered most.\nTwo pages of the novel stopped\nbetween chapters seven and eight,\nthe spine unbroken, pages smooth\nwhere thumbs have never bent them back.\nThe register tape marks the place\nlike a pressed flower, but practical\u2014\nthe date, the time, the dollar signs\na stranger's careful handwriting\nsomeone was reading then, waiting\nfor prescriptions, for the light\nto change, for something to dissolve.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 18,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000528",
+      "topic": "the quiet after fireworks",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "July Fourth, 11:47 PM",
+      "poem": "The sulfur hangs in threads above the parking lot.\nA child's plastic cup rolls through the grass\u2014\nred, white, blue stripes faded to the same gray.\nSomeone's sneaker print in the ash,\nsize seven or eight, heel worn smooth.\n\nThe speakers have gone silent. The announcer's voice\nstill lives in the ringing of left ears.\nA woman folds her blanket\u2014\nthe same one, you notice, from last year,\nthe same navy with white anchors worn thin\nat the corners where she grips it.\n\nSeventeen bottle caps scattered\nwhere the cooler stood.\nThe sky holds its color five minutes longer\nthan it should, that particular bruised blue\nbefore true dark arrives.\n\nA man sweeps nothing into a dustpan\u2014\njust the gesture of sweeping,\nmuscle memory, the brush\ntouching pavement that's already clean.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 19,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001053",
+      "topic": "a moth trapped inside a lampshade",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "Incandescent",
+      "poem": "The moth circles the silk at 2 AM,\nwings batting the weave six times per second.\nBrown scales dust the cream-colored interior\u2014\na map of its routes in microscopic powder.\n\nThe bulb below throws heat upward.\nIts antennae twitch toward the seam\nwhere fabric meets the brass ring,\nfinding only the same warm dead end.\n\nI watch from the doorway. The lamp,\nswitched on at dusk, will burn six more hours.\nEach revolution takes 1.3 seconds now,\nthe orbit tightening, wing-beats accelerating.\n\nBy morning, it will have shed enough dust\nto make its outline visible on the silk\u2014\nthe perfect negative of an animal\nthat learned, too late, the difference between\nlight and the idea of light.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 20,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000085",
+      "topic": "an old dog dreaming beside a stove",
+      "form": "fragmentary modern lyric",
+      "title": "Beside the Woodstove",
+      "poem": "The dog's back legs twitch\u2014\nleft, then right\u2014\nchasing something in the dark\nbehind her clouded eyes.\n\nHer gray muzzle rests\non the same tile\nwhere she's lain\nfor seven winters.\n\nThe stove ticks cooling.\nA coal shifts.\nHer paw trembles once.\n\nOutside, the thermometer reads 9.\nInside, her breath makes small clouds\nthat rise and dissolve\nagainst the black pipe.\n\nShe does not wake.\nThe kitchen holds\nits heat in measured time:\nthe way her ribs rise,\nthe way the fire settles,\nthe way nothing requires her anymore\nexcept this\u2014\nthe warmth finding the thin places\nwhere fur has worn away.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

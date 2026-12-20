@@ -1,0 +1,226 @@
+{
+  "run": "opus46__case00_budget1000_seed0",
+  "call_idx": 39,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000845",
+      "topic": "a fox crossing a soccer field at dawn",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Fox at Midfield",
+      "poem": "The fox breaks through the chain-link gate\nwhere groundskeepers have left it hanging,\nrust-bright and singing on its hinge.\nDew silks the penalty box, the grass\nstill shocked by darkness, still half-dreaming\nof the feet that will pound it later.\n\nShe crosses at a trot, not hurried,\nher brush dragging a wet plume\nthrough the center circle, nose low,\nreading the night's small advertisements\u2014\na vole's last run, a cricket's final song.\nThe white lines guide her like a map\nshe's never needed but finds beautiful anyway.\n\nBehind her, the scoreboard stands blank,\nthe metal bleachers catch first light\nand hold it like cupped water.\nShe pauses at the far goal line,\nturns back once\u2014not from fear,\nbut from the simple fact of having crossed,\nhaving made the field hers\nin that brief space before the whistles,\nbefore the colors and the screaming start.\n\nThen she slips between the boards,\ndissolves into the treeline's dark,\nleaving only that plume of prints\u2014\na signature written in dew and longing,\nproof that wildness still remembers\nhow to read our geometries.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000486",
+      "topic": "a greenhouse in late autumn",
+      "form": "imagist poem focused on concrete details",
+      "title": "November Glass",
+      "poem": "The pane sweats. Condensation beads\nlike insects trapped mid-flight.\nA single tomato vine, leafless,\nits stem the color of dried blood.\n\nThe soil has pulled away from pot edges\u2014\na map of cracks, each one a small desertion.\nMoisture hangs, thick as breath,\nsmelling of rot and rust.\n\nOne geranium persists, flowers\nthe shade of old lipstick.\nThe others have collapsed into themselves,\nbrown paper husks.\n\nA watering can sits upturned\nbeside the bench. Its spout\ncatches light that barely reaches here anymore,\nthe days shortened to nothing.\n\nThe glass door sticks. Paint flakes\nwhere my hand pushes. Inside:\nthe hiss of settling. Outside:\nfrost beginning its work.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000493",
+      "topic": "a greenhouse in late autumn",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the One Who Left the Glass Doors Unlocked",
+      "poem": "Dear keeper of the fading green, I found\nyour greenhouse yesterday, the way you left it\u2014\nglass panels fogged with breath of dying things,\ntomato vines still clinging to their strings\nlike hands that won't let go. The soil, turned hard\nas old brick, holds the ghost-print of your hands.\n\nA single orchid blooms despite neglect,\nits throat the color of a bruise. Outside,\nNovember strips the maples, leaf by leaf,\nbut here: this humid, held-back world persists.\nI touched the heating pipe\u2014still warm, still warm\u2014\nand wondered if you'd left it running on purpose,\nthis small defiance, this refusal\nto let what you had tended turn to ice.\n\nThe tomatoes have split their skins, \nleaked sweetness no one's come to taste.\nThe peppers have gone soft as earlobes.\nYour notebooks on the shelf, their pages swollen,\nthe pencil marks run into watercolor shadows.\n\nI watered nothing. Left everything\nexactly as you'd abandoned it\u2014\nthis monument to what you couldn't bear\nto finish, or to lose.\nThe glass will frost tonight. The pipes will cool.\nBut still, something in here refuses sleep.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000955",
+      "topic": "a piano left in an abandoned house",
+      "form": "fragmentary modern lyric",
+      "title": "Ebony and Ivory",
+      "poem": "The keys yellowed like old teeth.\nA spider's lace festooned the strings.\nWhen I pressed middle C, dust rose\u2014\nnot sound, but the ghost of sound,\na thought the piano could no longer hold.\n\nThe bench had rotted through.\nRain had buckled the wood veneer.\nStill, I could read the maker's name,\nfaded cursive from another century:\n*Steinway & Sons, New York*.\n\nSomeone had loved this instrument once.\nTheir fingers mapped these ivory keys.\nNow the pedals stuck.\nThe dampers would not rise.\nIn the corner, a child's metronome,\nits pendulum frozen at 120 beats per minute.\n\nI sat anyway.\nPressed my palms flat against the board.\nNo music answered.\nOnly the house settling around me,\nonly the slow rain beginning again,\nonly time playing its one long note.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000102",
+      "topic": "a letter found inside a library book",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Librarian's Discovery",
+      "poem": "Here's the thing about forgotten letters\u2014\nthey fall like bookmarks from their cloth homes,\nand you find them wedged in the spine of *Persuasion*,\npressed between Anne's second chances and Wentworth's salt-worn face.\nThe handwriting slopes left, urgent, blue ink\nalready fading to the color of old jeans.\n*My dearest, I cannot stay.* Four words, then nothing\u2014\nno name, no date, just the smell of tobacco and something floral,\nlavender maybe, or the ghost of it.\n\nI've held it to the window. Light passes through\nthe thin paper like it's passing through time itself.\nSomeone's hand trembled here. Someone chose these words\nover all the other words, then slipped the letter\ninto this particular book\u2014which one were they reading?\nWere they *in* this moment, mid-sentence, mid-heartbreak,\nwhen they tucked it away? Or was it years later,\nfinding the book again, remembering, and leaving their past\nfor the next person to find?\n\nI do not reshelve it. It stays in my cardigan pocket\nwhere it's warming against my ribs, where it becomes\nanother small burden, another small love,\nanother person's refusal to say goodbye aloud.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000112",
+      "topic": "rain on a hospital window",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Rain-Struck Pane",
+      "poem": "O modest glass, you plain and ordinary sentinel,\nhow you receive the sky's percussion without complaint\u2014\neach drop a small fist knocking, seeking entrance,\nstreaking your surface with silver alphabets\nno one here has time to read. The man in 3B\nwatches you weep while his own eyes stay dry.\nYou bear the weight of weather that indoors\nbecomes mere decoration, mere distraction\nfrom the beeping of machines that measure\nwhat cannot be measured by rain or light.\nHow you gather the world's dampness and hold it close,\nthis transparent martyr, this thirsty confessor\nof every storm that passes in the night.\nYou show us the trees bending outside,\nthe parking lot's dark mirror, the street's small rivers,\nyet keep us sealed from consequence, from cold,\nfrom the real percussion of the actual storm.\nBlessed pane, you filter grief into something beautiful\u2014\nthe blur of headlights, the slur of tires on wet asphalt,\nthe world made watercolor, made soft, made bearable.\nYou do not heal, but you transform what falls from heaven\ninto something we can bear to witness here,\nwhere what breaks must be mended in fluorescent light.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001015",
+      "topic": "a dry fountain in a public square",
+      "form": "fragmentary modern lyric",
+      "title": "Fountain at Meridian",
+      "poem": "The basin holds nothing but pigeons' footprints,\ndust-maps in the concrete. A child's coin\ncatches light between the cracked lips\u2014\ncopper gleam in a mouth that won't speak.\n\nThe nozzles point upward like accusations.\nRust blooms at their tips, iron flowers\nno amount of summer rain will coax to water.\nSomeone has left a plastic bag tangled\nin the basin's throat.\n\nThe plaza shifts around it, indifferent.\nBenches face away. The fountain keeps its silence\nthe way the old keepers of wells might have\u2014\nstone against stone, a closed fist.\n\nAt dusk, the tourists photograph each other\nstanding before the dry center as if it were\nstill pouring, as if the plaza were still\na place where thirst was answered.\n\nThe pigeons know better.\nThey peck at nothing, remember nothing.\nOnly the coin knows it fell through clear water once\u2014\nonly the coin dreams the descent.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001117",
+      "topic": "a meteor shower over a prison yard",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Yard Light",
+      "poem": "Brute sentinel of chain-link and concrete,\nyou cast your sodium eye across the tier,\nthat fixture bolted high on latticed steel,\ncounting the hours in your vigilant glare.\n\nTonight you share your watch with something wild\u2014\nthe meteor shower streaks its ancient light\nthrough bars that frame the sky in measured squares,\nand you, old lamp, grow humble, almost mild.\n\nFor once the falling stars steal all the show,\ntheir briefness makes your constancy seem strange,\nthese burning stones that write themselves in air\nwhile you, unmoved, have watched ten thousand nights.\n\nThe inmates pause, their faces tilted up,\nand in that upward gaze you are forgotten\u2014\nyour yellow bloom eclipsed by radiant white,\nyour steady purpose swallowed by the wild.\n\nYet without you, they could not see at all.\nThe shower's fire needs your faithful ground,\nyour patient gleam the canvas where the sky\nlearns how to speak to those who cannot leave.\n\nSo burn on, faithful lamp. Your ordinariness\nmakes visible the extraordinary\u2014\nyou are the threshold where the caged and free\nshare one bright moment underneath the dark.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000337",
+      "topic": "a grandmother's sewing drawer",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Wooden Drawer",
+      "poem": "O repository of needle-worn silk and tarnished thimble,\ndrawer that slides on runners smooth as river stones,\nwhere mother-of-pearl buttons catch the afternoon light\nlike eyes opening after decades of darkness\u2014\nI praise your interior geography, the way thread-ends\ncoil serpentine in corners, blue unraveling into violet,\nhow bobbins of cream and charcoal stand sentinel\nbeside the pincushion's faded velvet, pricked a thousand times\nwith the silver marks of industry and care.\nHere lives the spool of midnight black she used\nto mend our winter coats, the needle's eye\nso small her fingers trembled finding it.\nI praise the seam-ripper's cruel little hook,\nthe measuring tape that springs back to itself,\nthe paper packets of spare buttons\u2014horn and bone\u2014\nsorted by size like seeds in an apothecary's shop.\nWhat tenderness required, what patience unspoken,\nto fold these scraps of cotton and wool,\nto keep this order in a life of entropy and loss.\nEven now I smell the faint ghost of her lavender sachet,\nand when I lift the drawer, the wood sighs\nas though remembering all the small repairs\nthat kept us together, stitch by invisible stitch.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000909",
+      "topic": "a motel swimming pool in winter",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The Drained Pool",
+      "poem": "The deep end holds November's leaves,\na scatter of brown currency\nno one bothers to retrieve.\nThe concrete lip, salt-stained and ribbed,\n\nreflects nothing but grey sky.\nA child's flip-flop rests face-down\nnear the shallow stairs\u2014some July\nabandonment the cleaners missed.\n\nThe diving board still angles up\nat its exact, expectant pitch,\nthough ice has sealed the gates shut\nand the office lamp stays dark.\n\nI remember the chlorine sting,\nhow water held us weightless once,\nhow summer made us believe\nin the kindness of this place.\n\nNow the heater's been switched off.\nThe filter gathers dust.\nA beer can glints beneath the grate,\nits tab still wearing that small ring.\n\nWhat calls us back to places\nthat have forgotten us?\nThe pool stays empty, patient,\nwaiting for a warmth that will not come.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000073",
+      "topic": "a lighthouse during a power outage",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the Keeper",
+      "poem": "Dear Thomas, the light has gone out.\nNot gradually\u2014the bulb didn't dim to amber,\nthen rust, then nothing. The whole apparatus\nsimply stopped. One moment the beam\nwas cutting its white path across the swells,\nand the next, darkness so complete\nI had to touch the iron rail to know\nI hadn't gone blind. The fog rolled in\nlike it had been waiting. Now I hear\nonly the bell\u2014that dolorous bronze tongue\nwe wound by hand once, decades back.\nMy hands remember the crank's resistance.\nThe ships pass closer now, their running lights\nlike distant cigarettes in the murk.\nI've climbed down to the keeper's cottage\nand lit the oil lamp you left on the shelf,\nyour name still penciled on the base.\nThe light spreads maybe ten feet now,\nnot miles. I think of you in the city,\nin rooms with switches, with steady current,\nwith light that asks nothing of you.\nThe fog horn groans. The bell swings.\nAnd I am here, keeping the dark.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000747",
+      "topic": "a scarecrow after harvest",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Sentinel's Complaint",
+      "poem": "I've stood here since the green came up in May,\nmy burlap shoulders squared against the crows,\nmy straw-stuffed arms spread wide in this ballet\nof scarecrow duty\u2014though the wind still blows\ntheir wings across the stalks I couldn't save.\nThe farmer built me tall to guard his grain,\nbut I am made of nothing, nothing brave\u2014\njust rags and sticks and this eternal strain\nof watching without eyes, of standing fast\nwhile everything I'm meant to keep takes flight.\nThe harvest came; they cut the golden vast\nand left me here, ridiculous, uptight,\nmy painted face a grimace in November's gray.\nThe crows come back now just to mock and stay.\nThey peck around my feet where dropped seeds lay,\nand I can do nothing but sway, sway, sway.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000536",
+      "topic": "the quiet after fireworks",
+      "form": "elegy without overt sentimentality",
+      "title": "The Interval",
+      "poem": "The air holds ash like snow that won't accumulate.\nA child's balloon, released or lost, descends\npast the darkened Ferris wheel, past the shut\nconcession stand where napkins still blow free.\n\nThe grass remembers heat. I find a bottle cap,\nits ridged edge catching starlight\u2014nothing more.\nSomeone's shoe lies upturned near the bleachers,\nlace still tied. The vendors have packed their carts.\n\nIn this unburdened dark, the ear adjusts\nto crickets, to the creek's thin argument,\nto wind moving through the oak trees like regret\nthat knows better than to speak its name.\n\nThe smoke disperses. What was bright and climbing\nhas fallen into ordinary night. A couple\nwalks past, hands loose at their sides, faces\nemptied of the wonder they wore an hour ago.\n\nI think of how the sky returns to itself,\nhow nothing marks where brilliance split it open\u2014\njust this settling, this soft and necessary\nforgetting, like snow that never comes to stay.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001119",
+      "topic": "a meteor shower over a prison yard",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Leonids",
+      "poem": "The men stand in the yard where stars descend,\ntheir faces lifted to the breaking sky,\neach phosphorescent streak a letter sent\nfrom somewhere they will never occupy.\n\nThe guard posts shine their floods on razor wire\u2014\nthose ancient lights need no permission here.\nA convict whispers numbers to the fire,\nanother counts the fragments falling near.\n\nOne watches how they burn without a sound,\nthese stones that traveled light-years just to die,\nand thinks of how his sentence brings him down\nwhile meteors streak endlessly and fly.\n\nThe shower lasts\u2014what is it?\u2014twenty minutes?\nThe yard grows thick with upturned faces, still.\nA burning coal cuts through the cold, then thins its\nbright tail across the dark above the hill.\n\nWhen floodlights snap back on, the men descend\nto cells and cots and the fluorescent hum,\nbut something in the dark will not quite end\u2014\nthat light, indifferent, keeps becoming.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000316",
+      "topic": "a shipwreck visible at low tide",
+      "form": "free verse with crisp line breaks",
+      "title": "The Wreck at Neap",
+      "poem": "The ribs of her emerge like something being born\nbackwards into light\u2014\noak blackened by forty years of salt,\nbarnacles thick as a beggar's crust.\n\nA child runs her hand across the wood,\npulls it back. Splinters\ngleam under her fingernail like tiny teeth.\n\nThe anchor chain snakes across wet sand,\neach link the size of a fist,\ncorroded to lace.\n\nSomeone has carved initials here:\nM.H. + E.B., 1987\u2014\nlove or passage, we don't know which,\nboth already underwater again\nby the time the tide returns.\n\nThe captain's cabin sits upended,\nits porthole an empty eye\nstaring at gulls picking through the wreckage,\nat us, at whatever swam through these halls\nin the dark months after she went down.\n\nBy dusk the water will take it all back,\nthe ribs, the chain, the secret carved in wood.\nNothing stays wrecked long in the sea\u2014\nonly exposed, only briefly telling\nwhat drowning looks like on dry land.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 16,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000987",
+      "topic": "a child's drawing taped to a refrigerator",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Refrigerator Door Speaks",
+      "poem": "I've held a thousand magnets, plastic fruits and faded dates,\nbut nothing like this\u2014a girl's blue crayon sun,\nbleeding past the lines she meant to keep it in,\nthose wavering rays like fingers grasping at the white.\nShe called it \"Mama's morning,\" though the figure there\nhas no face, just a dress the color of old bruises.\nThe house beside it tilts. The door won't close right.\nI feel the cold leak out around the edges where it's taped\u2014\nscotch tape, already browning at the corners,\ncoming loose like skin after a sunburn.\nShe's six now. Last week she drew a bird\nwith teeth. The week before, a garden made of eyes.\nI've hosted other children's work\u2014their careful\npenmanship, their dinosaurs in colored pencil, neat\u2014\nbut this one stays, magnetless, held by failing adhesive,\nbecause her mother checks the tape each morning,\npresses it down with her thumb, keeps it from falling\ninto the dark space behind the refrigerator\nwhere old drawings go to wrinkle and forget\nwhat hands once meant them to become.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 17,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000749",
+      "topic": "a scarecrow after harvest",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What the Scarecrow Knows",
+      "poem": "The crows have stopped coming, so his job is done.\nHis burlap face sags where the children's stones found purchase.\nOne glass eye dangles from a thread of twine.\nHis straw-stuffed arms have lost their threatening angle.\nThe harvest is in\u2014the fields are stubbled, bare, geometric.\nHe stands alone in November mud that sucks at the post.\nThe wind has turned bitter, and his button mouth gapes.\nHis shirt, once brilliant with reds and yellows, has faded to the color of old teeth.\nThe crows know he cannot change, cannot learn, cannot follow them south.\nThey've moved on to better scarecrows, newer ones, ones still filled with purpose.\nHe watches the empty sky where a thousand of them wheeled and called.\nHis straw leaks out in wisps\u2014the mice have nested in his chest.\nFrost comes and hardens the mud around his feet.\nHe thinks, if he could think, that this is what it means to be remembered only as a failure.\nThe farmer walks past without looking, already planning next year's geometry.\nWhat use is a scarecrow in winter? What use is standing guard over nothing?\nHis button eyes\u2014the remaining one\u2014grows filmed over with ice.\nHe dreams, perhaps, of the moment when he was new, when the crows scattered at his mere shadow.\nBut that dream too is straw, soon blown away, soon forgotten, soon indistinguishable from the field itself.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 18,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000490",
+      "topic": "a greenhouse in late autumn",
+      "form": "fragmentary modern lyric",
+      "title": "The Last Light",
+      "poem": "Glass sweating. November pressing its grey thumb\nagainst the panes. Inside: the smell of soil\nstill warm, still breathing\u2014basil gone leggy,\ntomatoes the size of fists, green and stubborn.\n\nA spider's web threads the corner,\njeweled with condensation that won't burn off.\nThe heater ticks. Stops. Ticks again.\n\nShe doesn't come anymore. The watering can\nsits by the door, its spout rusted orange.\nLeaves accumulate in the seams\u2014\nmaple, oak, the papery husks of spent flowers\nshe meant to collect for arrangements.\n\nThe glass is a skin now, opaque with algae,\nwith the dust of propagation, with breath.\nA single tomato has begun to rot\nfrom the inside out\u2014you can't see it\nbut you know. The soft give when you touch it.\n\nEven the light comes through differently now,\nthinner, diagonal, arriving at an angle\nthat makes the whole structure seem temporary,\na room that never quite knew it was leaving.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 19,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000884",
+      "topic": "a broken umbrella in a subway grate",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What Falls Through",
+      "poem": "A spoke bent like a finger pointing down,\nfabric torn to show the metal frame's dark skeleton,\nhandle cracked at the joint where someone gripped too hard,\nwater pooling in the grate where it caught,\nthe ferrule loose and spinning on its thread,\na child's drawing in ballpoint on the canopy\u2014\na house, a sun, initials now illegible,\nthe canvas faded to the color of old teeth,\none panel missing entirely, a rectangular void,\nrust blooming orange at the seams,\na subway token wedged in the fabric fold,\nsomeone's umbrella becoming the city's,\nbecoming the grate's,\nbecoming the darkness underneath,\nthe rain still falling on the platform above,\nthe trains still passing with their hot breath,\nthe crowd still stepping over, around, past,\nuntil what was held against the storm\nis simply what the storm holds now,\nwhat settles, what stays,\nwhat nobody reclaims.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 20,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001182",
+      "topic": "a weather vane turning before a storm",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Weathervane Speaks",
+      "poem": "I've swung on this rod since the carpenter's nail\ndrove through my copper breast forty years past,\nand I know the weight of wind before it breaks,\nthe particular slant of pressure that means hail.\nToday the air tastes green\u2014like torn-up grass,\nlike the inside of a melon left too long in sun.\nThe swallows know it too; they've fled the eaves.\nI creak and shudder, pointing northwest now,\nmy iron tail dragging through the thickening dark,\nand something in my spinning speaks a hunger\u2014\nnot for the storm itself, but for the after,\nfor that moment when the violence releases\nand I can point true north again, still,\nmy arrow finally at rest. The lightning comes,\nand in its flash I see my shadow burned\nonto the roof below: a perfect compass rose.\nWhen morning breaks, the weathervane will turn\nto show the wind's new road, indifferent, sure\u2014\nbut tonight I am the only tongue that knows\nwhat's coming, what's already here, what stirs\nin copper groans that no one stops to hear.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

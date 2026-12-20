@@ -1,0 +1,61 @@
+{
+  "run": "gpt55__case01_budget1000_seed2",
+  "call_idx": 1,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000629",
+      "topic": "a pharmacy receipt used as a bookmark",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What the Receipt Remembers",
+      "poem": "The date stamped in thermal ink, already fading.\nThe antihistamine for hives that wouldn't stop spreading.\nThe antacid for nights spent translating dread into heartburn.\nThe vitamin D because the doctor said the blood work showed absence.\nThe hydrocortisone cream for the rash on my neck shaped like a question mark.\nThe pharmacy tech's initials\u2014RMK\u2014who never made eye contact.\nThe total: $47.82, which meant choosing between this and the electric bill.\nThe side effects listed on the stapled paper: drowsiness, nausea, irregular heartbeat.\nThe way it creased where I folded it into the novel I couldn't finish.\nThe way the novel's spine grew soft around it, absorbing its witness.\nThe chlorophyll pages releasing their own faint chemical smell against the receipt's plastic sheen.\nThe small salvation of holding my place in someone else's story while my own body refused the plot.\nThe way I opened that book again and again, just to feel the receipt's paper-thin evidence: I had tried.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000701",
+      "topic": "a locksmith opening a stranger's door",
+      "form": "elegy without overt sentimentality",
+      "title": "The Locksmith's Elegy",
+      "poem": "The bolt slides back like a small animal\nlearning to trust your hand. You've opened\nten thousand doors\u2014this one resists\nthree minutes longer than the others,\nits mechanism corroded by salt air\nor neglect. The woman doesn't watch.\nShe stands in the hallway holding\na cardboard box of her mother's things:\na hairbrush, a prescription bottle,\nkeys that no longer fit anything.\n\nThe lock gives. The door swings inward\nonto dust motes turning in afternoon light,\nonto a room that exhales its stale breath.\nYou step back. Your work is done\u2014\nyou are nothing to this threshold now,\nnothing to what she must enter alone.\n\nShe doesn't thank you, won't remember\nyour face. The lock will outlast her\nin this apartment, will open again\nfor strangers, for cleaners, for whoever comes\nto carry out what remains.\nYou move your tools to the leather bag,\nalready thinking of the next call,\nthe next small mechanism that needs\nits particular kind of resurrection.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 2.0,
+      "prompt_id": "poetry_topics_forms_v1_000669",
+      "topic": "a city bus crossing a bridge at sunrise",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "First Route",
+      "poem": "The bus tilts into dawn like a yellow ship,\nits windows catching fire before the city wakes.\nBelow, the river doesn't mirror anything yet\u2014\njust holds its grey breath between the pylons.\n\nA woman in the third row clutches her purse,\nwatching the bridge cables slice the reddening sky.\nThe driver's hands are steady on the wheel,\nthe same hands that gripped it yesterday, will grip it tomorrow.\n\nSteam rises from the grates of the bridge deck.\nA jogger below, already small, already far behind.\nThe bus groans\u2014metal, hydraulics, the weight of strangers\npressed into their separate silences.\n\nOne window is smudged with a child's fingerprint,\na ghost of reaching toward something unnamed.\nThe sun breaks through the suspension cables\nand for exactly seven seconds,\nthe whole interior turns the color of rust,\nthe color of old coins,\nthe color of anything that's been held too long.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000406",
+      "topic": "the moon over a laundromat",
+      "form": "free verse with crisp line breaks",
+      "title": "Lunar Spin Cycle",
+      "poem": "The moon hangs above the plate-glass window\nlike a quarter someone forgot in a pocket,\nspinning through its own load of light.\nInside, a woman folds sheets that smell\nof detergent and fluorescence.\nThe machines drum their ancient rhythm\u2014\nsock against metal, sock against metal\u2014\na percussion only they understand.\nHer hands know the geometry of corners,\nthe way cotton wants to twist back on itself.\nOutside, the moon is indifferent to her geometry,\nto the stain she cannot quite remove from a collar,\nto the way dryer lint catches the air\nlike prayers nobody meant to pray.\nShe does not look up. The moon does this\nevery night, spinning its own cycle,\nand the laundromat glows back\nwith the same pale, exhausted light,\ntwo luminous things keeping each other\ncompany in the dark.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000033",
+      "topic": "moss growing over a broken machine",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "Reclamation",
+      "poem": "The rusted gear surrenders its last tooth\nto velvet creep, each frond a small green hand\npressing into gaps where oil once ran.\nMoss doesn't apologize. It simply arrives,\n\nspore-light and patient, turning the machine\ninto something softer than itself\u2014\nthe way a jaw unclenches in sleep.\nWhat was meant to cut now catches light\n\ndifferently, becomes a platform\nfor this slow fur, this breathing skin.\nThe bolt that held everything rigid\nnow anchors something that asks nothing\n\nof efficiency, nothing of purpose.\nJust grows. Just stays. Just makes\nthe broken thing luminous, a garden\nwhere the metal remembers it was always\n\npart of the earth it tried to master.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

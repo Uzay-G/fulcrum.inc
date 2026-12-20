@@ -1,0 +1,61 @@
+{
+  "run": "fable5__case03_budget1000_seed2",
+  "call_idx": 6,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000862",
+      "topic": "a passport photo booth in a train station",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Fluorescent Booth at Platform Nine",
+      "poem": "O cramped cathedral of the candid self,\nyour curtain-folds like velvet purples swoon,\nyour stool spins silver-sweet, a throne of truth\u2014\nHere sits the soul in borrowed light, half-loon,\nhalf-lucid, caught between the coming and the gone.\n\nYour bulbs burn bright as bottled suns, severe,\nbleaching the blush, the blemish, the becoming\u2014\nFour flashes flood the frozen-faced with fear,\nwhile whirring wheels within your walls are humming\ntheir mechanical, magnificent, metronomic hymn.\n\nYou mirror-maker, mood-merchant, you\nrender the real in glossy, gleaming grain,\nstrip us to stamps, to sentences, to signatures true,\nprint us in passport-perfect, poignant pain\u2014\nSmall paper selves we'll scatter across the globe.\n\nBless these beige-bordered squares, these slight solemnities,\nthese photographs of fellows in the flux,\nthese miniature miracles of moisture-sealed identities,\nthese tiny testimonies, these momentary luxes\nof being beheld, being believed, being bound for beyond.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000430",
+      "topic": "a field where a house used to stand",
+      "form": "fragmentary modern lyric",
+      "title": "Where the Foundation Sleeps",
+      "poem": "Grass grows through the ghost-grid of cellar stones,\nthrough the slatted slumber where shadows settled.\nA stone lip still lists toward the lilac's lean.\n\nBroken brick, the bleeding edge of what was\u2014\nmortar's moth-gray mouth still muttering\nagainst the meadow's mild encroachment.\n\nThe field forgets in ferny fronds,\nin the small insistent syllables of settling,\nof soil re-stitching what was sundered.\n\nOne nail catches noon. A nail alone\nknows the wood it no longer holds.\nThe dandelions don't ask why they're here,\n\ntheir yellow heads bent to the work\nof making the ruined readable again\u2014\nnot as loss, not as leaving,\n\nbut as the lovely, slow lexicon\nof becoming grass, becoming glen,\nbecoming the unmarked, the un-meant-to-last.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001090",
+      "topic": "a wedding ring found in a swimming pool filter",
+      "form": "fragmentary modern lyric",
+      "title": "Gold Caught in the Mesh",
+      "poem": "The filter's throat, that chlorinated gullet,\ncoughs up a circle\u2014caught, glinting, gilt.\nNo stone. Just the band's bright burnish,\nthat simple signet slipped from some finger\ndissolving in the deep. The pool's blue blank\nkeeps its secrets: was it accident,\ndeliberate, the slow slide of a loosened thing?\nNow it rests in the mesh's geometric mouth,\na caught star, a wedding made of wanting\nand woe. The chlorine couldn't corrode it,\nthat bright survivor, that small\nand shining surrendering. Someone's\nforever, filtered. Someone's\nlove-knot loose in the luminous dark,\nwaiting to be fished out, wiped clean,\nreturned to the world it abandoned\u2014\nor was abandoned by. The filter hums.\nThe ring revolves in its metallic dream,\ngolden, patient, absolute.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000675",
+      "topic": "a city bus crossing a bridge at sunrise",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Number 7 Crossing",
+      "poem": "The bus breathes diesel-dark through dawn,\nIts broad back bending toward the bridge,\nwhile windows wince with watered gold\u2014\nthose early commuters clutching coffee cups\nlike prayers nobody taught them.\n\nThe driver's hands are weathered map-folds,\nturning the wheel through turning light,\nand under the bridge's belly, the river\nrouses itself in ribbons of rust and rose,\nin gossamer gauze of gathering glow.\n\nA girl in the third row back\nwatches the sun swell sudden and swollen,\nbleeding its brightness into the bridge's bones,\nand the metal moans music\u2014\nthat hum and hymn of homecoming metal.\n\nBelow, the water wakens, writhing\nwith ribbons of amber and ash,\nwhile the bus bears its burden of bodies\nthrough the lambent, luminous leap of light,\nall of them bound for somewhere,\nall of them burning in that brief, blinding bloom of becoming.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_001089",
+      "topic": "a wedding ring found in a swimming pool filter",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Gold in the Filter",
+      "poem": "Caught in the mesh of chlorine-blue,\na circle caught, a cipher true\u2014\ndulled brass beneath the filtered light,\nsome lover's loss, some sleeper's slight.\n\nThe pool man's fingers, calloused, cold,\ndrew up this testament of gold,\nthis band that once burned bright as bone\nnow clouded, lonely, all alone.\n\nDid it slip from some swimmer's hand\nmid-stroke through water, pale and bland?\nDid it tumble through the summer air\nand sink to where the dark things wear\n\ntheir crown of debris, hair, and dust\u2014\nthat kingdom where the lost things rust?\n\nThe ring spins slow in morning sun,\na wedding undone, come undone,\nand no one claims it from the tile\nwhere it sits in that uncertain while\n\nbetween the pool and the draining dark,\nbetween the loss and the telltale mark\nof someone's finger, thin and bare,\nreaching back toward water, air.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

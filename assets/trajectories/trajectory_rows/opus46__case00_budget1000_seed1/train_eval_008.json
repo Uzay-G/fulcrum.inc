@@ -1,0 +1,116 @@
+{
+  "run": "opus46__case00_budget1000_seed1",
+  "call_idx": 8,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001103",
+      "topic": "a language class practicing apologies",
+      "form": "meditative poem with a turn near the end",
+      "title": "Sorry",
+      "poem": "The teacher writes on the board:\nI am sorry.\nI apologize.\nPlease forgive me.\n\nTwenty mouths form the words.\nSome voices crack on the r's.\n\nA boy in the third row\npractices the phrase\nlike he's learning to tie his shoes\u2014\nloops, pull, tighten.\n\nI am sorry.\n\nThe fluorescent light hums.\nOutside, someone honks.\nNo one flinches.\n\nThen the teacher asks:\nNow tell the person next to you\nwhat you're sorry for.\n\nThe room goes still.\nThe boy looks at his desk.\nThe girl beside him\nlooks at her hands.\n\nNo one speaks.\n\nThe teacher waits.\nAnd in that waiting,\nthe words on the board\nbegin to mean something.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 2.0,
+      "prompt_id": "poetry_topics_forms_v1_000498",
+      "topic": "a notebook left on a bus",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "Blue Cover",
+      "poem": "Someone's handwriting on page three.\nA list: milk, bread, the name Marco.\nThen nothing for five pages.\nThen a sketch\u2014a door,\na window beside it.\nThe binding cracked\nwhere it was opened most.\n\nA phone number crossed out twice.\nDates that meant something once.\n\nThe bus driver found it\nunder a seat,\nplaced it on the shelf\nby the lost and found\nwhere no one asks for notebooks.\n\nThe pen still there,\ncap off,\ndried at the nib.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000401",
+      "topic": "a radio playing in another apartment",
+      "form": "elegy without overt sentimentality",
+      "title": "Through the Wall",
+      "poem": "A radio plays next door.\nI don't know the song.\nI know the wall is thin.\n\nSome mornings it's jazz.\nSome mornings, news.\nToday, a woman singing in Spanish.\n\nThe neighbor doesn't turn it off\nwhen she leaves.\nI hear her door close.\n\nThe song continues.\nIt plays for no one.\nIt plays anyway.\n\nI imagine her kitchen\u2014\nthe coffee cup she didn't finish,\nthe chair she pushed back.\n\nThe radio keeps time\nwith no one listening.\nThis too is a kind of faithfulness.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000362",
+      "topic": "a mountain road blocked by fog",
+      "form": "short lyric poem",
+      "title": "Fog on the Pass",
+      "poem": "The road ends\nwhere it always does\u2014\nnot in rock,\nbut in white.\n\nA mailbox\nplanted in nothing.\nBeyond it,\nthe mountain\nkeeps its own counsel.\n\nA car idles.\nThe driver\nleans out,\nhand extended\ninto the wall.\n\nWhen he pulls back,\nhis fingers\nare wet.\n\nHe waits.\nThe fog\ndoes not clear.\nIt never does\nat this hour.\n\nHe turns around.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 2.0,
+      "prompt_id": "poetry_topics_forms_v1_000018",
+      "topic": "a childhood kitchen remembered years later",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Linoleum",
+      "poem": "The kitchen floor was yellow.\nNot bright\u2014worn yellow,\nlike the inside of old paper.\n\nMy mother's hands\nmoved through steam\nfrom the pot. She didn't look\nat them. They knew\nthe water's heat.\n\nA glass of milk\nsat on the counter.\nThe light through the window\nmade it glow,\nthough it was just milk.\n\nNow I stand in my own kitchen.\nThe light is different.\nMy hands are not her hands.\n\nBut sometimes\u2014\nlifting a lid from a pot,\nfeeling the steam rise\u2014\nI am small again,\nwatching someone\nwho knew exactly\nwhat she was doing.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000117",
+      "topic": "rain on a hospital window",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Night Nurse Speaks",
+      "poem": "I watch it bead and run.\nEach drop finds its line\ndown the glass like they know\nwhere they're going.\n\nThe man in 412 asks me\nif it means he'll live.\nI say nothing.\nI change his IV.\n\nRain doesn't know about survival.\nIt just falls.\nIt just collects in the gutter\nwhere the leaf is stuck,\nwhere nothing moves it.\n\nHe sleeps now.\nHis breathing steady as the drops.\nI've stopped counting either one.\n\nThe window keeps its secrets.\nThe rain keeps its rhythm.\nAnd I keep standing here\nbetween them,\nwiping nothing away.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001168",
+      "topic": "a pear tree beside a cemetery road",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the One Who Planted It",
+      "poem": "Dear\u2014\n\nI pass the pear tree\nevery other week now.\nIts branches still reach\nthe same way, indifferent\nto what lies behind the iron fence.\n\nThis year the fruit fell early.\nI watched a child pick one up,\nturn it in her small hand,\nset it down again.\n\nThe tree doesn't know\nyou're not coming back to stand\nbeneath it like you did\nthat October when the light\nturned everything the color\nof what you were holding.\n\nI think of you there,\nand the tree here,\nboth exactly where\nyou left them.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 2.0,
+      "prompt_id": "poetry_topics_forms_v1_000585",
+      "topic": "a bicycle chained to a tree for years",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Bike",
+      "poem": "A kid locked it there in 2011.\nNow rust blooms orange\nthrough the paint.\nThe chain has married the oak.\nLeaves pile on the seat each fall.\nNo one comes.\nThe spokes catch light\nlike something trying to signal.\nA girl walks past with her own bike now.\nShe doesn't see it.\nThe tree doesn't care.\nIt grows around the metal.\nIn ten more years\nno one will remember\nwhose it was.\nBy then the frame will be\npart of the bark.\nNature taking back\nwhat we thought we owned.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 2.0,
+      "prompt_id": "poetry_topics_forms_v1_000248",
+      "topic": "a child learning the names of clouds",
+      "form": "meditative poem with a turn near the end",
+      "title": "Cumulus",
+      "poem": "She points.\nSheep, she says.\n\nI nod.\nThe cloud shifts.\n\nNow it's a boat.\nA hand.\nA question mark dissolving.\n\nWe have words for this\u2014\ncumulus, stratus, cirrus\u2014\nbut she will forget them.\n\nThe cloud won't.\nIt keeps moving\nwhether we name it or not,\nwhether we watch.\n\nShe tugs my sleeve.\nLook, it's gone.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000484",
+      "topic": "a greenhouse in late autumn",
+      "form": "prose poem with poetic compression",
+      "title": "November Glass",
+      "poem": "The tomato plants have gone to skeleton. Leaves brown at the edges, curling inward like old hands. A few green fruits hang uselessly among the stems\u2014they will not ripen now. Outside, frost takes the grass blade by blade. Inside, the air is thick, almost sweet with decay. A spider has built between two panes where the light comes through. The web is perfect. Dust settles on the shelves where seedlings waited in spring. One terracotta pot tips over. No one picks it up. The door sticks when you push it. The hinges have rusted orange. Somewhere a pane is cracked, hairline, barely visible, but the heat escapes there anyway, slowly, the way everything does.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

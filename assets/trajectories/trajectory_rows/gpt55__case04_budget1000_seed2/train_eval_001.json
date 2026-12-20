@@ -1,0 +1,116 @@
+{
+  "run": "gpt55__case04_budget1000_seed2",
+  "call_idx": 1,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000629",
+      "topic": "a pharmacy receipt used as a bookmark",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What the Receipt Remembers",
+      "poem": "The paper curls at the edges where fingers have bent it.\nThe ink has faded to a ghost of itself, but the date remains: March 14th.\nThree items purchased, each one a small admission.\nThe antacid for nights when worry wouldn't let the stomach rest.\nThe melatonin for mornings that refused to arrive.\nThe lip balm, because even small things crack under pressure.\nThe receipt stayed between pages 247 and 248 for six months.\nIt marked a place in someone else's story.\nIt absorbed the humidity of that book, grew soft and wrinkled.\nThe barcode now means nothing\u2014that transaction sealed, forgotten by the register.\nBut here it is still, a thin evidence of need.\nA reminder that we bookmark our small pharmacies, our small surrenders.\nThat we use receipts as place-keepers because we know we'll forget where we stopped reading.\nBecause the book won't close properly without something wedged inside it.\nBecause sometimes the only thing between one chapter and the next is proof that we bought something to make the waiting bearable.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000701",
+      "topic": "a locksmith opening a stranger's door",
+      "form": "elegy without overt sentimentality",
+      "title": "The Locksmith's Small Hours",
+      "poem": "He carries the weight of other people's forgetting\nin a leather bag worn soft at the corners.\nThe deadbolt resists, then gives\u2014\nthat particular surrender he's learned not to celebrate.\n\nInside, dust notes drift through afternoon light.\nMail stacks on the hallway table.\nA coffee cup, lipstick-rimmed, waits on the kitchen counter\nas if she's only stepped out for a moment.\n\nHe doesn't look at the photographs.\nHis job is the mechanism: pins and springs,\nthe geometry of entry, not what comes after.\nThe key he cuts is blank steel, anonymous.\n\nHe leaves it on the table beside the cup,\npockets his cash, doesn't ask questions.\nBehind him, the door swings shut softly\u2014\nthe sound of a life resuming without him.\n\nHe'll lock three more doors today,\neach one a small death he refuses to witness.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000669",
+      "topic": "a city bus crossing a bridge at sunrise",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The 6:47 to Eastside",
+      "poem": "The bus tilts into dawn's slant light,\nits accordion pleats exhaling diesel,\nchrome catching fire from a sun\nthat hasn't cleared the warehouses yet.\n\nA woman's coffee trembles in its lid.\nThe driver's knuckles, worn as river stone,\nturn the wheel toward the bridge's arc.\n\nBelow, the water holds the sky\nlike a hand cupped around something fragile.\nThe bus carries its load of sleepers and insomniacs,\na man checking his phone for a message\nthat won't come, a girl with her forehead\npressed against the cold window,\nwatching the city rise behind them.\n\nThe bridge's cables hum their thin song.\nMetal and gravity and the precise moment\nbefore the sun breaks free\u2014\nthe whole world poised on the edge\nof becoming something else,\nthe bus crossing through it all\nthe way it always does,\nindifferent and necessary,\nheavy with the weight of people\ngoing somewhere they need to be.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000406",
+      "topic": "the moon over a laundromat",
+      "form": "free verse with crisp line breaks",
+      "title": "Lunar Spin Cycle",
+      "poem": "The moon hangs above the laundromat\nlike a quarter someone forgot\nin the lint trap of the sky.\n\nInside, fluorescents hum their anxious song.\nA woman folds a fitted sheet\u2014\nthat small, familiar war\u2014\nwhile her daughter presses her face\nagainst the warm glass of a dryer,\nwatching clothes tumble like planets.\n\nThe moon doesn't move.\nIt stays fixed above the parking lot,\nabove the dented cars, the puddles\ncatching its reflection in pieces.\n\nSomeone's underwear spins.\nSomeone's work shirt circles endlessly.\nThe vending machine clicks and whirs,\nreleasing salt and sugar into waiting hands.\n\nThe moon witnesses this too\u2014\nthe ordinary magic of it,\nclothes becoming clean,\nbecoming themselves again,\nbecoming someone else's burden\nor comfort or second chance.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000033",
+      "topic": "moss growing over a broken machine",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "What the Rust Remembers",
+      "poem": "The combine's teeth have stopped their grinding.\nMoss arrives like a choir entering an empty church\u2014\nsoft, persistent, green against the ochre decay.\nIt finds the seams first, the places where metal\ndecided to come apart, where oil pooled and dried.\n\nA season passes. The moss thickens.\nIt knows the topography of abandonment better\nthan the farmer who walked away knows his own hands.\nThe fender becomes a garden. Bolts disappear\nunder velvet that asks nothing, demands nothing,\nsimply grows in the shape of what was broken.\n\nNo metaphor here\u2014just the small chlorophyll factories\nmultiplying in moisture, in shade, in the shelter\nof something that once had intention.\nThe machine becomes landscape.\nThe landscape becomes memory that doesn't speak.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000833",
+      "topic": "a burned cookbook in a rented room",
+      "form": "meditative poem with a turn near the end",
+      "title": "What Remains",
+      "poem": "The spine blackened like a finger pressed too long\nagainst the stove eye. Pages curled at the edges,\nbrown as old photographs, the way paper remembers heat.\nI found it wedged behind the radiator\u2014\nsomeone's careful handwriting in the margins,\n*less salt*, *add thyme*, a small life arguing\nwith recipes that weren't quite right.\n\nThe landlord won't notice. The room smells\nof char and old grease anyway, that accumulated\nhistory of other people's dinners.\nI open it carefully. The photographs\u2014\na tart glazed amber, vegetables arranged\nlike a still life\u2014are still there, untouched,\ntheir colors somehow more vivid against\nthe burned pages, as if the fire\nhad sharpened what survived.\n\nI think of hands turning these pages,\nflour dust settling in the binding,\nsomeone learning to feed themselves\nin a room that wasn't theirs.\n\nI close the book and leave it on the shelf.\nLet the next tenant find it.\nLet them see what can burn and still\nhold its shape. Let them read\nthese margins. Let them add\ntheir own corrections, their own\nsmall arguments with hunger.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000064",
+      "topic": "a lighthouse during a power outage",
+      "form": "prose poem with poetic compression",
+      "title": "The Lighthouse Without Current",
+      "poem": "The light dies first as a thought dies\u2014not suddenly, but in the moment you realize you're thinking it. The keeper climbs the iron stairs in darkness, counting them like prayers he's forgotten. Three hundred and sixty-two. His flashlight makes a small fist against the enormous black. In the lantern room, the Fresnel lens sits useless, a giant eye that has stopped seeing, and below on the rocks the sea continues its ancient erasure, indifferent to whether anything watches. He touches the cold glass. Salt spray has crusted it white. From the village, no one calls\u2014the power's out everywhere, and the fishermen know these waters by the feel of the wheel, by instinct and scar tissue. The keeper sits on the iron floor and lights a match, watching how small flame looks in such height, how quickly the wind swallows it. Tomorrow there will be repairs. Tonight the lighthouse keeps nothing, warns nothing, holds only the breathing dark and the old man inside it, learning what it means to be a beacon nobody needs.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000834",
+      "topic": "a burned cookbook in a rented room",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "What the Fire Took",
+      "poem": "The spine cracked open like a jaw mid-scream,\npages curled into fists of ash and char.\nSomeone's grandmother's handwriting\u2014faded blue ink\nlisting ratios for bread that never rose\u2014\nnow illegible, the vowels burned away.\nA wine stain bloomed across what might have been\ninstructions for coq au vin, the edges\nblackened, the middle still amber and wet.\nThe kitchen smelled like a struck match held too long.\nI stood in the rental with its builder-grade cabinets,\nthe smoke detector cheerfully blinking,\nholding what remained: a few intact recipes\nfor things no one here would ever cook,\nthe margins where someone's sister had scrawled notes\u2014\n*too much salt*, *add lemon*\u2014a conversation\nwith a person likely dead,\nnow half-erased, now almost gone,\nthe paper thin as skin where the flame\nhad lingered longest, longest.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000316",
+      "topic": "a shipwreck visible at low tide",
+      "form": "free verse with crisp line breaks",
+      "title": "The Wreck Emerges",
+      "poem": "The hull cracks open like a mouth mid-sentence,\nwood bleached to the color of old teeth.\nBarnacles cluster in the ribcage,\nsmall stones of salt-life\nthat click under your boot.\n\nA porthole stares\u2014\nstill dark, still deep,\nthough the water's gone.\nSomeone's fork lies in the silt,\ntines pointing nowhere.\n\nThe sea has left its signature:\nrust blooming like flowers,\nropes curled into fists,\na child's wooden toy\nhalf-buried, patient.\n\nYou could walk into the belly now,\ntouch the tilted floorboards,\nsee where the ocean broke in.\nBut the tide remembers.\nIt's already turning.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_001141",
+      "topic": "a piano lesson heard through an apartment wall",
+      "form": "free verse with crisp line breaks",
+      "title": "Through Plaster",
+      "poem": "The same three notes again\u2014\na child's finger finds them,\nloses them, finds them like\na light switch flicked\ncompulsively in the dark.\n\nC-E-G. C-E-G.\n\nThe teacher's voice arrives muffled,\na woman's patience wearing\nthin as the wall between us.\nI hear her heels shift\non hardwood. Hear the bench creak.\n\nThen the child plays\nsomething whole\u2014\na stuttering melody that climbs,\nfalls back, climbs again\u2014\nand I stop pretending\nI'm not listening,\nstop moving\nmy own fingers across\nmy own closed piano.\n\nThe metronome ticks\nlike a clock learning\nto count.\n\nMy neighbor's child\nwill quit in three months.\nI know this already.\nI know the silence that comes after.\n\nBut now: the small rebellion\nof those wrong notes,\nthat reaching,\nthat trying.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

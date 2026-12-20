@@ -1,0 +1,226 @@
+{
+  "run": "opus46__case03_budget1000_seed2",
+  "call_idx": 18,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_001168",
+      "topic": "a pear tree beside a cemetery road",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the Orchard Keeper",
+      "poem": "Dear Thomas, do you recall the pear tree's stance\nBeside that iron gate where headstones lean?\nIts branches wrote their answers in advance\u2014\nThe fruit that fell before we'd intervened.\n\nI walked that road last Tuesday in the rain,\nAnd found the tree had doubled since you'd gone,\nIts limbs now thick as rope, its yield profane:\nBrown pears like fists lay scattered on the lawn.\n\nThe gate swings open still. No one has locked\nThe dead away from that persistent bloom.\nI counted forty fruits before I walked\nPast Whitmore's stone and into autumn's gloom.\n\nI thought of how you'd say the sweetest grow\nWhere roots drink deep from what the earth consumes,\nHow death feeds life in patterns we don't know\u2014\nAnd now the pears smell like your wife's perfume.\n\nThe tree remembers you. Its laden boughs\nStill offer up their burden to the air,\nWhile those beneath the grass keep their dark vows,\nAnd you keep yours by not returning there.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001004",
+      "topic": "a storm drain carrying cherry blossoms",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What the Storm Drain Carries",
+      "poem": "Pink petals thick as grief upon the grate,\na thousand papery scraps that catch and clog,\nthe metal grill a sieve that cannot wait,\nwhile overhead the sky turns dark and bog.\n\nThey come in waves\u2014the cherry blossoms torn\nfrom branches three blocks up on Maple Street,\ntheir edges bruised, their centers worn and worn,\nas water builds behind them, dark and fleet.\n\nThe drain fills with a sound like shallow breath,\nthe petals mat and tangle, spin and slow,\na flower-choked corridor to death,\nwhere nothing moves but pressure from below.\n\nWe watch them swirl in eddies, pale and dense,\nbrief beauty trapped inside a concrete mouth\u2014\neach blossom like a word we can't condense,\nwhile everything that rises floods the south.\n\nThe water rises now against the curb,\nthe blossoms dark as rust beneath the weight,\nand still more petals fall, a blurred disturb,\nuntil the drain can only suffocate.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000504",
+      "topic": "a notebook left on a bus",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Left Behind",
+      "poem": "The spiral notebook, navy blue, still smells\nOf the coffee spilled last Tuesday on the seat\u2014\nA girl's neat handwriting in careful swells,\nConjugations, dates, and lists, all discrete.\n\nSomeone will find it in the lost-and-found,\nFlip through the margins where a teacher's pen\nHas marked in red the errors, line by line,\nAnd wonder at this stranger's discipline.\n\nThe bookmark\u2014a pressed violet, almost dust\u2014\nFalls out between the pages, marks a place\nWhere study notes give way to something else:\n*I'm terrified I'll disappoint their face.*\n\nThe bus lurches. The notebook slides beneath\nA seat where gum and lint accumulate,\nWhere no one thinks to look, where it will wait\nFor the night cleaner's broom to come at last.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_001164",
+      "topic": "a pear tree beside a cemetery road",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The Pear Tree at Blackstone Gate",
+      "poem": "The pear tree leans its bough across the wall\nwhere names wear down to fossils in the stone,\nand every April splits its bark so small\nwith buds the color of a mourner's bone.\n\nThe fruit comes in September, dull and hard\u2014\nnot sweet, but crisp with something close to salt.\nThe living walk this road; the dead keep guard\nwhile branches sag as if they bear their fault.\n\nA boy once threw a windfall at a grave,\nwatched how it rolled and settled in the weeds.\nThe tree gave nothing that the tree could save,\njust this: the knowledge that all fruit succeeds\n\nthe blossom's brief and bloodless candor. Still,\nit bears its weight along the cemetery hill.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000557",
+      "topic": "snow melting from a statue",
+      "form": "short lyric poem",
+      "title": "Thaw",
+      "poem": "The marble saint weeps copper-colored streams,\nwhere winter's grip has loosened into spring,\nand pigeon droppings, trapped in frozen dreams,\nslide down her nose like offerings to bring\n\nsome benediction to the salted street.\nHer fingertips\u2014which blessed a thousand souls\u2014\nnow glisten with the ordinary sleet,\nand water pools in her stone feet's deep holes.\n\nA sparrow lands upon her weathered crown,\nits talons gripping where the ice gives way,\nand watches how the whiteness melts to brown,\nhow time moves fast when given half a day.\n\nShe cannot feel the sun's reluctant warmth,\nor mourn the beauty streaming to the drain\u2014\nyet still the water finds its way back forth,\nback to the earth that bore her once again.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000344",
+      "topic": "a grandmother's sewing drawer",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What Remains",
+      "poem": "Thread spools in their wooden box, organized\nBy colors she could name but we cannot\u2014\nEcru, taupe, that blue she memorized\nFor my christening dress, now overwrought.\n\nNeedles bent from decades, still magnetic,\nStuck in cork like tiny iron graves,\nHer silver thimble, dented, domestic,\nHolding back the small disasters she forgave.\n\nBobbins wound so tight they might explode,\nScissors that would cut through anything\u2014\nThe fabric of our lives, the heavy load\nOf hems she let down as we'd grow each spring.\n\nButtons orphaned from their shirts, unstrung,\nWaiting in a tin for resurrection's call,\nThe needle threader that she always flung\nAside, using her own spit after all.\n\nSeams ripped open, folded, put away,\nThe drawer itself now sewn into her grave.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000517",
+      "topic": "a kitchen light seen from the street",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Kitchen Light at 47 Maple",
+      "poem": "O bulb behind the wavering linen shade,\nyou burn like a small sun in winter's grip,\nwhile I stand on the sidewalk, dark and swayed\nby wind that tastes of salt and burnt-up script.\n\nWhat ordinary radiance you shed\u2014\nnot golden, but the yellowish-white glare\nof forty watts that strikes the table's bread,\nthe coffee cup, the woman's listening stare.\n\nI do not know her name, this figure bent\nabove some task I cannot quite discern,\nyet every night your patient light is spent\non stranger's faces, making home return.\n\nO faithful sentinel of the everyday,\nyou ask no questions of the dark outside,\nbut through the frosted glass you always play\nyour humble fire\u2014witness and our guide.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_000791",
+      "topic": "a single shoe beside a canal",
+      "form": "elegy without overt sentimentality",
+      "title": "The Left One, Venice",
+      "poem": "A canvas Vans, its laces still intact,\nsits listing where the fondamenta meets\nthe water's edge\u2014a small, specific fact\nthat asks no questions of the dark retreats\n\nbelow the surface. Algae stains its seam.\nOne eyelet's torn. The rubber sole's worn thin\nfrom walking toward some ordinary dream\nthat ended here, or else it did begin.\n\nThe water doesn't care what left it here\u2014\nwhether someone stood and watched it float,\nor simply lost their footing without fear,\ndeparting shoes the way one leaves a note.\n\nA postcard vendor glances, moves along.\nThe shoe stays put, belonging to the stone,\nthe light that bends through water, green and strong,\nthe architecture of the half-known.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000334",
+      "topic": "a grandmother's sewing drawer",
+      "form": "prose poem with poetic compression",
+      "title": "The Arithmetic of Thread",
+      "poem": "In the mahogany drawer where her thimble lived like a tiny brass bell,\nthe spools arranged themselves in chromatic order\u2014scarlet, navy, cream\u2014\neach one a wound patience, each one a promise kept in cotton and wound wire.\nA needle threaded with silk the color of a jay's wing lay across her pincushion,\nits eye catching light like a single teardrop, and beside it, the scissors she'd dulled\non fabric for fifty years, their blades still sharp enough to cut the air between intention\nand accident. There were buttons salvaged from her mother's wedding coat, pearl\ncrescents that caught your finger when you weren't looking, and a leather thimble\ndarkened by the oil of her thumb, by the pressure of a thousand small punctures\nthrough linen and wool. The drawer smelled of cedar and something mineral\u2014\nthe ghost of a needle's path through fabric, perhaps, or the rust-colored stain\nwhere a spill of tea had dried decades ago and no one had the heart to scrub it clean.\nThis was her arithmetic: a button plus determination equals a child sent to school\nwith his shirt intact; a torn seam plus twenty minutes equals a secret nobody needed to know.\nWhen she died, we cleaned it out\u2014donated the thread, discarded the needles,\nbut I kept the scissors, dull as they were, because they still remembered\nthe exact pressure of her hand, the small decisive click that meant something broken\ncould be made whole, at least for a while, at least until the next fraying began.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_001147",
+      "topic": "a piano lesson heard through an apartment wall",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Soundboard",
+      "poem": "O plywood shrine behind the neighbor's wall,\nYou drink the hammers' whisper, hold it fast,\nAnd send it back transformed\u2014a golden call\nThat turns my kitchen into something vast.\n\nThe child's small fingers stumble, pause, restart;\nHer teacher's voice drifts through like cigarette smoke\u2014\n\"Again. The left hand leads. Now feel your heart.\"\nAnd suddenly the Burgm\u00fcller nocturne woke.\n\nWhat cabinet of pine and wire could bear\nTo hold such longing? How do you contain\nThe tremolo of scales that climb the stair,\nThe ache of C-sharp minor's sweet refrain?\n\nAt midnight when she practices for tests,\nYou magnify her rage, her discipline\u2014\nEach chord a fist, each fugue a small conquest.\nAnd I, an eavesdropper, let you in.\n\nTitle: Ode to the Soundboard\n\nO plywood shrine behind the neighbor's wall,\nYou drink the hammers' whisper, hold it fast,\nAnd send it back transformed\u2014a golden call\nThat turns my kitchen into something vast.\n\nThe child's small fingers stumble, pause, restart;\nHer teacher's voice drifts through like cigarette smoke\u2014\n\"Again. The left hand leads. Now feel your heart.\"\nAnd suddenly the Burgm\u00fcller nocturne woke.\n\nWhat cabinet of pine and wire could bear\nTo hold such longing? How do you contain\nThe tremolo of scales that climb the stair,\nThe ache of C-sharp minor's sweet refrain?\n\nAt midnight when she practices for tests,\nYou magnify her rage, her discipline\u2014\nEach chord a fist, each fugue a small conquest.\nAnd I, an eavesdropper, let you in.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000004",
+      "topic": "a train station after midnight",
+      "form": "prose poem with poetic compression",
+      "title": "The 2:47 to Nowhere",
+      "poem": "The fluorescent tubes hum their insect song above the benches where a woman in a cardigan counts her change\u2014three dollars and forty cents, enough for coffee that tastes like copper wire. A man sleeps with his forehead pressed against a vending machine, dreaming perhaps of the daughter in Denver he hasn't called since September. The departure board clicks and clacks its tired alphabet, announcing trains to places no one boards for anymore: Scranton, Altoona, the small towns where factories closed in 1987 and never reopened. A janitor pushes his mop across the tiles in figure-eights, the water gray as dishwater, gray as surrender. Outside, December rain hammers the glass like someone begging entry. The clock says 2:47. The clock says wait. A ticket agent sleeps behind bulletproof glass, his mouth open, his dreams presumably better than this\u2014than the fluorescence, than the woman still counting, than the man whose forehead will leave a small grease mark on the machine, a signature nobody sees.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000708",
+      "topic": "a vending machine glowing in a motel hallway",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Vending Machine at the Aloha Motel, 2 A.M.",
+      "poem": "The fluorescent hum lures you down the corridor\nwhere 60-watt stars buzz behind acrylic doors.\nYour hand trembles against the greasy metal\u2014\ncoins drop like confessions into the slot below.\n\nThe spiral turns. A bag of Cheetos tumbles,\ncatches on the metal rod, then falls. It falls again.\nYou tap the glass. Nothing. Tap harder. The machine\nblinks once, indifferent as a sleeping child.\n\nYour reflection fractures in that glowing face:\nunshaved, wearing someone else's borrowed shirt,\neyes the color of weak coffee. Behind you stretches\nthe hallway's carpet\u2014burnt orange, stained with decades.\n\nYou could walk back to 127, back to the bed\nwhere she's pretending sleep. Or stand here longer,\nwatching your ghost multiply in the humming glass,\nwaiting for the thing that won't come down to fall.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000115",
+      "topic": "rain on a hospital window",
+      "form": "fragmentary modern lyric",
+      "title": "Vigil",
+      "poem": "The rain arrives in stutters, then a rush\u2014\neach drop a small percussion on the pane,\na thousand tiny fists that will not hush,\nwhile monitors beside the bed maintain\n\ntheir beeping arithmetic of the heart.\nOutside, the world is washing itself clean.\nInside, fluorescence holds us all apart,\nthe sterile space between what is and been.\n\nA nurse refills the plastic pitcher. Steam\nrises from coffee someone will forget.\nThe window streams with water like a dream\nwe cannot quite remember, cannot let\n\ngo of\u2014this tapping, this relentless song\nthat says the body's not the only thing\nthat breaks, that heals, that takes so long\nto understand what staying here will bring.\n\nThe rain keeps time. The rain keeps watch. The rain\nfalls on the living and the briefly well,\nindifferent to our small, specific pain\u2014\nand in that indifference, something else.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000031",
+      "topic": "moss growing over a broken machine",
+      "form": "free verse with crisp line breaks",
+      "title": "The Thaw",
+      "poem": "The rust blooms copper where the teeth once bit,\nand moss\u2014that patient green arithmetic\u2014\ncreeps over bolts like fingers learning Braille,\nsoft fuzz that drinks the rain the machine won't take.\n\nOnce this was urgent: pistons, grooves, a snarl\nof purpose hammering through limestone dust.\nNow slugs trace highways through the motor's heart,\nand lichen writes its slow equations there.\n\nThe moss knows what the engineer forgot:\nthat breakage is a kind of opening,\nthat stone returns to stone, and metal learns\nto hold the world it tried so hard to break.\n\nSmall ferns uncoil from gaps where bolts have rusted\nloose\u2014the dark soil speaking up at last,\nreclaiming what the factory once stole,\none green breath at a time, one patient year.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000328",
+      "topic": "a shipwreck visible at low tide",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the Captain's Widow",
+      "poem": "The wreck lies bare as bone when tide retreats\u2014\nthe Seabird's ribs exposed to afternoon,\nher copper fittings green, her oaken seats\nhalf-swallowed still by sand and black lagoon.\n\nI wade where you once watched him sail beyond\nthe breakers' line, his uniform so pressed,\nand find a brass porthole, a wedding bond,\na ledger listing cargo for the west.\n\nThe barnacles have made a crusted art\nof what was deliberate and built to last.\nThere is a boot. There is a child's cart.\nThere is no salvage left\u2014the die was cast.\n\nI've brought the letters that you never sent,\nthe ones that still smell faintly of your skin.\nThe wreck receives them as a monument\nto all the words that couldn't let him in.\n\nThe tide returns. The bones slip under gray.\nTomorrow you can stand here, or not come.\nEither way, the sea will have its say\u2014\nthe ship, the loss, the space where he was from.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 16,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000852",
+      "topic": "a fox crossing a soccer field at dawn",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Groundskeeper Speaks",
+      "poem": "I found his prints in the dew-soaked grass\u2014\nFive-toed and deliberate, crossing the pitch\nAt half past five, before the sprinklers hissed.\nA fox, rust-colored, moving like a thief.\n\nHe didn't bound or lope the way they do\nIn nature films. He walked it like he owned\nEach blade of our expensive, poisoned turf,\nHis brush of tail held horizontal, calm.\n\nI stood there with my rake and thermos, still,\nWatching him pause at midfield\u2014just once\u2014\nTo sniff the spot where Davey Martinez scored\nHis winning goal last Saturday at three.\n\nThen on he went toward the far woods, gone\nBefore the sun could touch the bleachers gold.\nI didn't rake those prints. Let them stay there\u2014\nA wild thing's signature on what is ours.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 17,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000302",
+      "topic": "a museum guard at closing time",
+      "form": "short lyric poem",
+      "title": "The Guard's Last Round",
+      "poem": "He locks the Vermeer at half past five,\nits pearl-eared girl now sealed behind the glass,\nand moves through rooms where daylight used to thrive,\nextinguishing each lamp as shadows pass.\n\nHis footsteps echo off the marble floor,\npast armor gleaming like a second skin,\npast bronze Rodin whose hands will grasp no more,\npast landscapes no one's looked at leaving in.\n\nHe knows each painting's hunger for the eye\u2014\nhow Turner's storms demand a certain stance,\nhow Hopper's diners make the viewers sigh\nat loneliness served up on chipped blue glance.\n\nNow silence settles thick as gallery dust.\nHe checks the exits, counts the hours's weight,\nthen turns the final key\u2014a small, small gust\nof cool air kisses him outside the gate.\n\nThe city blazes on. The guard walks home\nthrough streets where no one stops to really see\nthe way the neon catches on the foam\nof puddles\u2014masterworks of chance and free.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 18,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000275",
+      "topic": "a river under an abandoned bridge",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Trestle at Millstone",
+      "poem": "The Passaic runs copper-green beneath\nThe iron trestle, rust blooming like moss,\nWhere CSX stopped running in '82.\nCrayfish navigate the rusted lattice.\n\nA shopping cart lies diagonal below,\nIts child-seat facing up at nothing much,\nIts wire basket catching silt and leaves\u2014\nSome parent's hurried crime, now artifact.\n\nThe bridge frame holds its geometry still,\nThough bolts have wept their oxidation down\nTo stain the stones in oxblood crescents. Here\nA boy once threw his father's wedding ring.\n\nThe water doesn't care. It browns and flows,\nIndifferent to the metal overhead,\nAnd carries downstream what was lost upstream,\nWhich is to say: it simply does its work.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 19,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000117",
+      "topic": "rain on a hospital window",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Night Nurse at 3 AM",
+      "poem": "I've watched this rain for seven hours now,\neach drop a small rebuke against the pane,\nand somewhere down in Pediatrics, how\nthat Hendricks boy still fights his morphine's chain.\n\nThe glass is cold\u2014I touch it with my palm\nand feel the weather's small electric sting.\nOutside, the parking lot lies dark and calm,\nthe streetlights haloed, blurred, shimmering.\n\nMy mother used to say that rain was God\njust weeping over human foolishness.\nI'm forty-three and haven't cried. How odd\u2014\nI've held a dying man's hand, nonetheless.\n\nThat drop right there, the one that streaks and pools,\nreminds me why I never went to schools\nwhere they taught hope as something earned and true.\nThe rain just falls. It doesn't care for you.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 20,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000961",
+      "topic": "a supermarket aisle during a blackout",
+      "form": "free verse with crisp line breaks",
+      "title": "The Fluorescent Dark",
+      "poem": "The freezer hums its final note, then dies.\nA woman's hand reaches through the murk\nfor cereal boxes stacked in perfect rows\u2014\nher fingers find the Cheerios by touch.\n\nThe aisle stretches like a ship gone dark,\nfluorescent tubes now useless overhead.\nA child whimpers near the frozen peas.\nHis mother clutches his small, damp palm.\n\nThe scanner's red eye will not open now.\nSomeone has lit a phone\u2014its pallid glow\nlike a candle at a vigil no one planned.\nThe milk will spoil. The butter. Everything.\n\nA man in the produce section calls out once,\nhis voice too loud, then smaller, then not at all.\nThe watermelons wait in darkness, round\nand patient as the stones of patient tombs.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

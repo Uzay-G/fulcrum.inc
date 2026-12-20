@@ -1,0 +1,116 @@
+{
+  "run": "opus46__case01_budget1000_seed0",
+  "call_idx": 3,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000765",
+      "topic": "a tailor measuring a wedding suit",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Fitting",
+      "poem": "The tailor kneels with pins between his teeth,\nchalk dust blooming on his dark suit cuff.\nHe marks the jacket seam with practiced lines\u2014\na whisper of white on charcoal wool.\n\nThe groom stands rigid on the platform, watching\nhis own reflection like a stranger's face.\n\"Breathe,\" the tailor says, and pulls the tape\ntaut across the shoulders, reads the numbers,\nmutters something in a language worn smooth\nby forty years of fabric and of needles.\n\nThe jacket gaps where ribs meet sternum.\nTwo inches, maybe three. The tailor frowns,\nunpins, repins, his movements quick and certain\nas a surgeon's hands. Outside, the city\nhonks and rushes past the shop window\nwhere mannequins stand frozen in their silks.\n\n\"Come back Thursday,\" the tailor says, standing,\nhis knees cracking like old wood. \"Then it fits you\nlike your own skin. Like you were born in it.\"\n\nThe groom steps down, shrugging off the weight,\nleaving threads and chalk dust on the platform,\nalready half-forgetting how it felt.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000891",
+      "topic": "a beekeeper removing a hive from a church wall",
+      "form": "imagist poem focused on concrete details",
+      "title": "Hive in the Stones",
+      "poem": "The beekeeper's veil catches morning light\nwhere the church wall holds six thousand wings.\nSmoke curls from the canister\u2014\ngrey prayer ascending the brick.\n\nHis hands move without hurrying.\nThe comb falls in pale sheets,\nhexagons still warm from the queen's laying.\nHoney drips across his wrist.\n\nA single bee lands on his gloved thumb,\nantennae testing the foreign landscape.\nThe wall weeps amber where the hive\nhas been pressed for three seasons.\n\nHe places the frame in the white box.\nBees follow like iron to magnet,\ntheir bodies a living darkness\npouring through the portable entrance.\n\nThe wall behind them: mortar, stone, nothing.\nWhere ten thousand lived, empty space.\nHis smoker still smolders.\nThe church door stands open.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000553",
+      "topic": "a map with one town circled",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Cartography of Return",
+      "poem": "Dear M\u2014\n\nI found the map in the desk drawer, creased\nwhere your thumb held it. One town circled\nin red ballpoint, the ink bled slightly\nthrough the paper's back like a wound\nthat wouldn't close. I know which town.\nI know the street where the bakery still sells\nthose dark rolls you'd eat standing up,\nwhere the clock tower chimes on the half-hours,\nwhere you promised we'd walk in September.\n\nThe map shows roads I've never taken,\nforests rendered in pale green wash,\na river marked in careful blue.\nYour circle has worn a small hole\nwhere the eraser tried to take it back.\nIt didn't work. The red still shows,\na permanent marker of intention,\nor perhaps of escape. I can't tell which.\n\nI'm sending this map back to you.\nDon't ask me to join the circle.\nAsk me instead why I almost did.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000586",
+      "topic": "a fisherman mending a net at dawn",
+      "form": "free verse with crisp line breaks",
+      "title": "Knots Before Light",
+      "poem": "The fisherman's fingers know the dark\u2014\neach frayed edge, each missing diamond\nin the net spread across his knees.\nSalt has stiffened the twine to wire.\nHis needle moves like a small silver fish,\nthreading through holes worn by yesterday's catch.\n\nThe boat creaks. Water laps the hull.\nAbove, the sky pales from black to grey,\nthen grey to the color of wet stone.\n\nHe doesn't look up.\nThe knots come faster now, muscle memory\nolder than thought\u2014over, under, pull tight.\nA heron calls from the marsh.\nHis hands smell of brine and tar,\nof every net he's ever mended,\nevery dawn before this one.\n\nThe last hole closes.\nHe holds it to what light exists,\nturns it slowly, checking.\nThen rolls it tight as a sleeping child\nand sets it beside him on the bench,\nready for the water,\nready for the work.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000885",
+      "topic": "a broken umbrella in a subway grate",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "Down",
+      "poem": "The umbrella fell through the grate at rush hour,\nits canopy tangled like something dying,\nribs bent at angles that ribs shouldn't bend.\nSomeone's umbrella\u2014navy blue, or it was,\nbefore the platform lights caught it falling.\n\nA woman watched it go, her hand still open.\nShe didn't reach. Nobody reaches.\nThe thing lay three feet down on the tracks,\nfabric pooling black between the rails,\na small defeat nobody needed to witness.\n\nThe 6 train came and went without it.\nThe woman caught her connection uptown.\nThe umbrella stayed, slowly collecting\nthe city's damp breath, newspaper scraps,\nthe particular darkness that lives below ground.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000447",
+      "topic": "the last peach at a roadside stand",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Keeper's Vigil",
+      "poem": "I've wrapped you in yesterday's newspaper\u2014\nthe one about the drought\u2014\nbecause the plastic bags ran out\nthree weeks ago. Your skin holds\nthat bruised gold of September's end,\none side still stippled with the branch's bite.\nThe other vendors packed up at noon.\nTook their empties, their unsold crates,\nheaded back to whatever waits beyond\nthe county line. But you\u2014\nyou're the last peach, and I won't mark you down.\nNot for the couple who stopped at three,\nnot for the boy on the bicycle.\nThey'll come back, always do, looking\nfor what they remember: that first sweet shock\nof summer in their mouth. And when they find\nonly you remaining on the splintered shelf,\nthat will mean something. That will taste\nlike memory. Like proof I was here,\nselling light from a folding table\nwhile the world moved faster than fruit could ripen.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000965",
+      "topic": "a supermarket aisle during a blackout",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Dark Aisle",
+      "poem": "The fluorescents died at six o'clock.\nA woman stood before the cereal boxes,\nhand suspended in the blackness,\nfingers hovering over Raisin Bran.\n\nA man struck his phone\u2014ghost-light\npooling across canned beans, the dates\nstamped there like small indictments.\nHe breathed stale air, recycled thousands of times.\n\nBehind them, someone's cart abandoned,\na carton of milk sweating inside,\nice cream already weeping into cardboard.\nThe aisles stretched infinite and dark.\n\nShe moved by touch now, reading labels\nwith her thumb, muscle memory\nof a thousand shopping trips guiding her hand\nto the familiar weight of a tin can.\n\nWhen the backup generator hummed alive,\nthe lights sputtered back\u2014that moment\nof sudden seeing, how ordinary everything was:\nthe shelves, the stranger, the spilled sugar granules on tile.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001159",
+      "topic": "a pear tree beside a cemetery road",
+      "form": "prose poem with poetic compression",
+      "title": "The Pear Tree at Blackstone Road",
+      "poem": "The tree leans toward the iron fence, its bark silvered by decades of wind that carries the names of the dead. Each spring it erupts in white blossoms that fall like small snow onto the granite markers below, petals caught in the carved letters of birthdates and endings. The fruit arrives heavy and green, then ripens to gold while mourners pass beneath, their hands sometimes reaching up without thinking, muscle memory of hunger older than grief. In autumn the branches bend low with what remains unpicked\u2014the pears wrinkled and sweet, the earth beneath them soft with rot and fermentation, a smell like wine made from time itself.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 2.0,
+      "prompt_id": "poetry_topics_forms_v1_000336",
+      "topic": "a grandmother's sewing drawer",
+      "form": "imagist poem focused on concrete details",
+      "title": "Sewing Drawer",
+      "poem": "Thimble dented silver,\nneedle threaded with faded blue.\nButtons: mother-of-pearl,\ntortoiseshell,\nplastic discs the color of old teeth.\nSpools crowded like a small town\u2014\ncrimson, black, the green\nof a 1952 dress.\nScissors with bone handles,\ntheir blades still sharp.\nA measuring tape coiled snake-tight.\nPins scattered on faded velvet,\ntheir heads catching light:\nruby, sapphire, brass.\nBeneath it all, cloth scraps\u2014\ncotton from quilts,\nsilk from a slip,\nlinen from Sunday shirts,\nfolded small as prayers.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000258",
+      "topic": "an empty theater before rehearsal",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "Before the Lights",
+      "poem": "The stage holds dust motes in its spotlight cone,\na geometry of abandonment. Velvet seats\nexhale their stale breath backward, row on row,\neach cup holder a small empty mouth.\n\nRopes coil in the wings like sleeping snakes.\nA single shoe\u2014left behind last season\u2014\ncollects cobwebs beneath the orchestra pit.\nThe curtain sags, its crimson faded to rust.\n\nA script lies open on the apron boards,\npages yellowed, stage directions underlined\nin someone's careful hand: *He pauses here.*\n*She turns, but does not speak.*\n\nThe ghost light casts its cone upon the wood.\nNo footsteps yet. No voices climbing back\nfrom the lobby with their coffee cups and noise.\nJust this: the waiting dark, the ready nothing,\nthe stage before it learns again what story\nit will carry, what bodies will move through it,\nwhat light will make it sing.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "run": "opus46__case02_budget1000_seed1",
+  "call_idx": 5,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_001153",
+      "topic": "a piano lesson heard through an apartment wall",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to My Mother, Who Never Heard Me Play",
+      "poem": "Dear Mom,\n\nThrough the plaster wall your neighbor's child strikes middle C\nagain, again\u2014that same note like a door left open\nin an empty house. I recognize the piece: F\u00fcr Elise,\nthe one you stopped at, remember? Your hands too small,\nyou said, though I watched them knead bread, grip\na steering wheel through winter. The girl next door\u2014\nI've never seen her face, only the small fist\nvisible through the radiator's shadow, the arc\nof her arm rising. She's learning the left hand now,\nthat bass clef geography you always said would come\nnaturally. It doesn't. Mistakes bloom like bruises\u2014\nshe hits wrong notes the way I'm hitting this letter,\ntrying to reach you through paper, through walls.\nThe metronome ticks. I count with her. At measure forty-two\nshe stops, starts again from the beginning. Outside,\nsnow covers the fire escape. Inside, her teacher's voice\u2014\nlow, patient\u2014says something I can't quite hear. You never\nhad that. You had silence and your own doubt for a teacher.\nShe plays the passage cleanly now. Even through two walls\nI hear her breathe before the final chord resolves.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000135",
+      "topic": "a farmer listening to distant thunder",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "Storm Coming In",
+      "poem": "The radio's been dead since noon,\nthe weatherman's gone silent, but I hear\nit anyway\u2014that low roll spreading\nfrom the west like spilled grain across dark cloth.\nI'm standing in the drive with the gas can,\nboots planted in last week's dust,\nand the sky's got that greenish bruise\nabove the cottonwoods. The chickens know.\nThey've gone inside the coop without their call,\ntucked themselves into the corners\nwhere the light comes through in stripes.\n\nI should move the irrigation line,\nshould pull the tarp across the south field,\nbut I'm just listening\u2014that sound\nlike something heavy being dragged\nacross a wooden floor a mile away, then two.\nMy father used to say thunder was God's cattle\nrunning through his pasture. I'm too old\nto believe that now. It's just pressure,\njust the air breaking open the way it does.\n\nThe lightning hasn't shown itself yet.\nJust that sound, that patient growl\ngetting closer in its own time,\nand me here, motionless, waiting.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000329",
+      "topic": "a shipwreck visible at low tide",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What the Tide Uncovers",
+      "poem": "And here is the bow, barnacled and split,\nand here are the nails that held no one,\nand here is the captain's cabin dissolving into splinters,\nand here is the brass compass still pointing\nto a north that no longer exists,\nand here are the cargo holds gaping like mouths,\nand here is the rope\u2014so much rope\u2014\ncoiled and knotted with the weight of its uselessness,\nand here is a child's wooden shoe, one shoe,\npainted blue, patient in the sand,\nand here is the darkness that lived in the hold,\nseeping up through the broken boards,\nand here is the smell, copper and brine and rot,\nand here are the timbers that sang under pressure,\nnow silent, now listing, now surrendering\ntheir secrets to the air that has waited decades,\nand here is what we came to see,\nwhat we drive hours to witness,\nthis exposure, this shame, this beautiful wreckage\nthat only exists in this narrow window\nbefore the water returns to erase it,\nbefore the tide swallows the evidence whole,\nbefore we lose it again.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000297",
+      "topic": "a small fire kept alive through the night",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Night Watch",
+      "poem": "I know what you're thinking\u2014that I'm mad to tend it,\nthis stub of flame no wider than my fist,\nwhen the whole world's gone dark and the wind's come\nto shake the cabin like a dog with cloth.\nBut you don't understand. You've never held\nsomething alive that wanted only to die,\nnever felt how it pulls at you, gasping\nthrough the night like a child with fever.\nSee how it shivers? That's the green wood talking,\nthat's the sap fighting the heat. I feed it\nsplinter by splinter, the way you'd feed\na bird with a broken wing\u2014careful,\nor it'll slip through your fingers entire.\nMy wife's asleep in the back room. She thinks\nI'm foolish. But if I let this go,\nif I close my eyes for one moment too long,\nthe dark doesn't just come in\u2014it *owns* the place.\nIt owns the walls. It owns the air between us.\nSo I sit and I watch and I feed the hunger,\nthis small, ravenous thing that must not go out,\nmust not, must not, as long as my hands\ncan move, as long as I can see my hands\nmoving in this light that I've kept burning.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000398",
+      "topic": "a radio playing in another apartment",
+      "form": "meditative poem with a turn near the end",
+      "title": "Through the Wall",
+      "poem": "The neighbor's radio bleeds through at dusk\u2014\nnot music, but the ghost of music, tinny\nand fractured by plaster and brick.\nA saxophone solo wraps around the pipes\nlike smoke no one lit. I know the song,\nor I knew it once. The melody arrives\nin pieces: a high note bent wrong,\nthe drummer's ghost keeping time.\n\nI've never seen him, this keeper of sound.\nSometimes it plays for hours. Sometimes\na voice breaks through, his voice maybe,\nsinging just off-key enough to feel\nlike loneliness made audible. The volume\nswells and fades. He adjusts it the way\nI adjust my own life\u2014constantly,\nnever quite satisfied.\n\nTonight I stop listening to my own silence\nand lean toward the wall. The saxophone\nreturns, patient and stubborn. And I realize\nthe wall between us isn't keeping us apart\u2014\nit's keeping us together, this thin membrane\nwhere his abandoned melody finds my ear,\nwhere I can love a song I'll never quite hear clearly,\nwhere he can pour his music into nothing\nand have it mean something.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000969",
+      "topic": "a supermarket aisle during a blackout",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The Fluorescent Dark",
+      "poem": "The checkout lanes lie empty, stripped of their electric hum.\nA woman's cart sits abandoned near aisle three,\nher milk carton tilting in the gloom\u2014cream\nslowly separating from its cardboard home.\nThe freezer units groan like sleeping animals\nwhile frost blooms on the glass in delicate scripts.\nSomeone's dropped a jar of olives. It hasn't shattered\u2014\njust settled there among the scattered price tags,\nbrine pooling underneath like spilled starlight.\nMy phone's pale screen illuminates a stranger's face\ntwo aisles over, both of us reaching\nfor the same shadow on a shelf.\nThe vegetables have begun their quiet rot,\nspinach wilting into lace,\napples sweating in their bins.\nA child laughs somewhere near the bread aisle\u2014\nthat high, metallic sound that fills a void.\nThe darkness doesn't feel like absence here,\nmore like the store is finally honest,\nstripped of its fluorescent promise,\nshowing us what it really holds:\ntime, and the slow decay of things we wanted\nto carry home.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000017",
+      "topic": "a childhood kitchen remembered years later",
+      "form": "short lyric poem",
+      "title": "The Linoleum's Worn Hexagons",
+      "poem": "The kitchen tiles were cream with rust-red veins,\nhexagons worn smooth by small bare feet\nthat traced the grout-lines like a map of veins.\nYour wooden spoon knocked thrice against the pot\u2014\na signal, always, that the broth was done.\nSteam rose to fog the window where you'd drawn\na smiling face in condensation, quick,\nbefore it vanished. Now I taste the salt\nof those small suppers, feel the table's edge\npress into child-height thighs. The Formica\ngleamed like a lake you could almost dive through.\nYour hands, flour-dusted, kneaded bread that bloomed\ninside the warming drawer\u2014a living thing,\nsoft and rising. I cannot go back there.\nThe house is sold. The linoleum replaced.\nBut certain mornings, when the kitchen fills\nwith that particular gold of winter light,\nI smell the yeast, the broth, the old paraffin,\nand you are young again, humming something\nI can almost, almost, almost remember.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000560",
+      "topic": "snow melting from a statue",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Stone Saint Weeps",
+      "poem": "The winter packed him thick as plaster,\nice crusted in his beard, his upturned palms,\neach finger sealed in crystalline armor.\nMarch came with its thaw and hunger.\n\nFirst, the eyes\u2014two dark wells opening\nwhere snow had plugged the sockets clean.\nWater beaded, trembled, fell like tears\nhe'd stored for centuries of frost.\n\nHis shoulders wept. His collarbone became\na channel, then a creek. The folds of his robe\nreleased their grip, grew dark as soil,\nas if he'd been unearthed and breathed on.\n\nBy noon, the base was mud and pooling,\nhis stone feet surfacing like bones\nfrom shallow graves. Pigeons returned,\ntesting his now-naked, weeping shoulders.\n\nHe did not ask for this thaw,\nthis annual undressing in the square,\nthis running down to nothing but\nhis own grey substance, patient, cold, and emptied.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000718",
+      "topic": "a vending machine glowing in a motel hallway",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the One Who Never Checked In",
+      "poem": "Dear ghost of room 237,\n\nI write to you from the buzzing fluorescent shrine\nwhere your money still glows in my copper slot\u2014\nthree quarters, one dime, waiting like a prayer\nno one taught me how to answer. The Cheetos\nglow orange as motel neon, their dust\nsettling on the spiral that won't turn.\nYou punched C-7, didn't you? I remember\nthe way your knuckle struck my face, deliberate,\na signature of arrival. But the bag hangs\nbetween two others, untouched, a dress\nno bride will wear. The ice machine hums\nits fever song down the hallway. Somewhere,\na man coughs through the walls. The clock\non my digital face reads 3:47 a.m.\nfor the third night running. I'm full of things\nyou wanted and abandoned\u2014the salt,\nthe sugar, the small bright lies\nwe both believed would satisfy.\nCome take what's yours. The hallway's empty.\nI'm still glowing here, still waiting,\na small lit room with nothing left to give\nbut the proof that you stood here once,\nchose something, changed your mind,\nand left me holding the echo\nof your need.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001150",
+      "topic": "a piano lesson heard through an apartment wall",
+      "form": "fragmentary modern lyric",
+      "title": "Through the Wall",
+      "poem": "The C major scale fractures mid-climb\u2014\na child's finger slips the seventh note.\nAgain. Again. The metronome ticks\nlike something small dying in the walls.\n\nI know the teacher's sigh without hearing it,\nthe way her hand must hover, correct,\nreplace the small wrist on ivory.\nMiddle C. Always middle C.\n\nThe girl begins again, stumbling differently this time,\na new mistake, almost progress.\nOutside my window: rain on the fire escape,\nthe neighbor's cat crossing wet concrete.\n\nInside the wall: Hanon exercises,\nscales like prayer repeated until prayer becomes\nonly fingers, only the body's small rebellion\nagainst the grid of black and white.\n\nOne note holds\u2014\na suspension, a question mark\u2014\nbefore it falls away.\nThe metronome persists.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

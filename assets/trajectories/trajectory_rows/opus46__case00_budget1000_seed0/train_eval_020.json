@@ -1,0 +1,226 @@
+{
+  "run": "opus46__case00_budget1000_seed0",
+  "call_idx": 20,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000666",
+      "topic": "a city bus crossing a bridge at sunrise",
+      "form": "imagist poem focused on concrete details",
+      "title": "The 6:47 to Downtown",
+      "poem": "The bus tilts into first light,\nchrome catching orange.\nA woman's coffee cup trembles\non the armrest\u2014\nblack surface shivers, reforms.\n\nThe bridge cables\nslice the sky into sections.\nBelow, the river\ndoesn't move so much as breathe,\nits skin wrinkled with shadow.\n\nThe driver's hands\nrest loose on the wheel.\nOne knuckle scarred white.\n\nA child presses his forehead\nto the window,\nleaving a small fog\nthat dissolves\nas the bus climbs higher.\n\nThe suspension cables hum.\nSteel and water and diesel.\nThe woman catches her cup\nbefore it falls.\n\nOn the far side,\nthe city waits\u2014\ngrey blocks, the antenna's red eye,\nanother day\nalready starting to rush.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000253",
+      "topic": "a child learning the names of clouds",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to My Mother on a Cumulus Afternoon",
+      "poem": "Dear Mom, today he asked what that one's called\u2014\nthe one that looks like a fist unclenching,\nall white knuckles dissolving into air.\nI told him cumulus, and he repeated it\nthree times, testing the word's weight on his tongue\nthe way you used to taste wine before deciding.\nNow he points at every cloud and names it:\nstratus, cirrus, the complicated nimbostratus\nthat means the rain is coming, means we should go in.\nBut he stays, neck craned, squinting into glare,\nand I see your stubbornness in how he refuses\nto look away until the shape becomes\nsomething else entirely\u2014a swan, a frying pan,\na hand reaching down. He asks if clouds\nhave names before we name them, and I can't\nanswer the way you would have, with that smile\nthat held both certainty and mystery.\nSo I just stand beside him in the heat,\nwatching him watch the sky unmake itself,\nlearning the words we give to what dissolves.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000163",
+      "topic": "two strangers sharing an umbrella",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the One Who Didn't Wait",
+      "poem": "Dear ghost who turned back at the corner\u2014\n\nToday a woman with wet hair asked to share\nmy umbrella. Rain drummed its small morse code\nagainst the nylon. We walked three blocks\nwithout speaking, our shoulders nearly touching,\nher perfume (lavender, something green)\nmixing with the petrichor and exhaust.\n\nAt the crosswalk she said her name was Claire.\nI didn't ask for hers. We stood there\nwhile the light changed twice, the rain\ncoming sideways now, finding its way\nbeneath the umbrella's edge, cold drops\non our wrists, and neither of us moving.\n\nShe told me about a son who wouldn't call,\na job she'd left that morning. I said nothing,\nonly tilted the umbrella's handle toward her\nwhen the wind gusted. You would have laughed\u2014\nhow we two strangers held that small arc\nof dryness between us like a secret.\n\nWhen she finally stepped away at Fifth,\nshe pressed her palm against mine for one second,\nthen turned into the downpour without looking back.\n\nI kept walking. The umbrella suddenly\ntoo large, too light, the rain drumming\nits old questions on the silk.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000251",
+      "topic": "a child learning the names of clouds",
+      "form": "elegy without overt sentimentality",
+      "title": "Nomenclature",
+      "poem": "The boy points upward with a sticky hand\u2014\n*Cumulus*, you say, and watch him mouth\nthe word like something he has caught and held.\nThe white heap drifts above the parking lot,\ndissolving at its edges into nothing.\nHe traces it against the blue, already\nlosing the shape you've named. By tomorrow\nhe'll have forgotten, or confused it with\nthe wispy *cirrus* that you'll teach him then\u2014\nhow clouds are just the names we give to vapor,\nto water's slow performance of escape.\nYou think of how your mother pointed once\nat some formation\u2014*mammatus*, she said,\nthe only word of hers you kept intact\u2014\nand how you've spent a lifetime looking up,\ntrying to see what she had seen that day,\nthe udders hanging down like small regrets.\nThe boy has moved on to the next cloud,\nalready shapeless, already gone.\nYou do not name it. Let him wonder at\nthe blue expanse, the brief and nameless white,\nthe way things disappear before we know them.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000640",
+      "topic": "wild horses near a radio tower",
+      "form": "fragmentary modern lyric",
+      "title": "Static",
+      "poem": "The mares move through sage like smoke,\ntheir shoulders catching the last light.\nAbove them, the tower's red eye blinks\nits useless warning to the dark.\n\nOne stops. Ears swivel toward\nthat electromagnetic hum the others ignore\u2014\na frequency she almost remembers\nfrom some previous life, some pen.\n\nThe wind carries voices:\nfragments of call-in shows,\na preacher's cadence,\nsomeone's lover saying goodbye\nto someone who isn't listening.\n\nThe stallion doesn't look up.\nHe knows what we forget:\nthat beauty is just the space\nbetween two forms of hunger,\nthat the wire above them sings\nexactly what they've escaped.\n\nBy dawn they'll be miles gone,\ntheir hoofprints filled with dust,\nand the tower will keep transmitting\nits perfect, pointless signal\nto the animals who learned long ago\nwhich sounds meant something\u2014\nthe snap of a branch,\nthe whistle of a human,\nthe silence that comes after.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000814",
+      "topic": "a rooftop garden above traffic",
+      "form": "prose poem with poetic compression",
+      "title": "Elevation",
+      "poem": "The tomatoes here have learned to ignore the horns. They ripen red in their black soil boxes while below, on the gridlocked street, someone leans on a horn as if volume could move the stopped cars. The basil shivers at each siren. You water at dawn before the heat rises in visible waves off the asphalt, before the city wakes fully into its argument with itself. The lettuce is tender, almost apologetic for its delicacy in a place of hard surfaces and harder voices. A pigeon lands on the railing, eyes you with ancient indifference\u2014it has seen empires of rooftops come and go. You have brought soil up here, hand-carried bags up the stairs, and made this small rebellion: green against gray, stillness against motion, the patient work of growing something that can be eaten in an evening, that requires you to climb above the noise just to tend it. The city breathes below in its restless way. Up here the wind carries only the smell of growing things and the distant roar that has learned, finally, to sound like silence.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000646",
+      "topic": "a choir practicing in an empty school",
+      "form": "free verse with crisp line breaks",
+      "title": "After Hours",
+      "poem": "The fluorescent hum a fifth voice\nnobody asked for. Thirty mouths\nshaped like O's, like they're tasting\nthe air before they sing through it.\n\nMrs. Chen stands with her arms raised\u2014\nnot conducting so much as holding\nan invisible shape they pour themselves into.\nThe desks are stacked in corners,\ntheir metal legs catching light.\n\nOne girl's voice cracks on the high note,\na door hinge that needs oil.\nNo one stops. They go again,\nand again, the broken part\nbecoming part of the whole,\nlike how a scar still holds the skin together.\n\nThe tiles echo everything back,\ncheaper and colder. They sing\na madrigal about spring, about\nbirds returning, and you can hear\nthe reaching in it\u2014their breath\nagainst the empty gymnasium smell,\nthe chalk dust, the nothing\nthat needs their sound to live in it.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000410",
+      "topic": "the moon over a laundromat",
+      "form": "narrative poem in compact stanzas",
+      "title": "All-Night Wash",
+      "poem": "The moon hangs over the laundromat's\nfluorescent hum, bleaching the parking lot\nto something like milk. Inside, the machines\nrotate their small dramas\u2014a wedding dress\nin hot water, a child's pajamas\ntumbling with socks no one will match.\n\nA woman feeds quarters into the slot.\nHer fingers are raw, the nails\ncut short and practical. She has been here\nsince midnight, folding other people's linens,\nand now she watches her own clothes spin,\nwatched by the moon's flat eye\nthrough the plate glass, indifferent, industrial.\n\nThe dryer's heat makes the window fog.\nShe draws a face in the condensation\u2014\nnot a face, really, just two circles\nand a line. The moon erases it\nslowly as the glass clears,\npatient, taking everything back.\n\nShe'll be gone before dawn,\nher bag of warm clothes against her hip,\nbut the moon will stay, smaller now,\npalming the empty machines,\nthe fluorescent hum still singing\nto no one who can hear it.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000724",
+      "topic": "a comet seen from a nursing home window",
+      "form": "prose poem with poetic compression",
+      "title": "The Visitor",
+      "poem": "The nurse adjusts the blinds so Mrs. Chen can see it\u2014that smudge of ice and dust that took thirteen years to arrive, thirteen years she has been counting pills instead of days. The comet hangs above the parking lot where her son parks his truck on Sundays, above the dumpsters and the sodium lights, and it is so much smaller than she imagined, so much older than anything in this room with its rails and its plastic pitcher. She thinks of the telescope her father kept, how he would wake her before dawn, how her eye would water against the cold glass seeking what couldn't be held. Now it comes to her, swimming through the window glass, indifferent to her attention. The other residents don't care\u2014they are eating applesauce, watching the game show with the volume too loud. But Mrs. Chen presses her forehead to the cool pane and sees her father's hands adjusting the lens, and sees herself young again, and sees the thing itself at last, burning through the black, going where it must, not waiting for anything or anyone.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000476",
+      "topic": "a crow watching a funeral procession",
+      "form": "elegy without overt sentimentality",
+      "title": "The Crow at Riverside",
+      "poem": "The crow tilts his head at the slow parade,\nthe black cars and the people dressed in black,\na mirror of his own dull, common shade.\nHe hops along the cemetery's gravel track,\n\none eye bright as a button made of brass,\nwatching them lower something wrapped and still\ninto the earth they've carved from winter grass\u2014\nthe one thing, he thinks, that bends to his will.\n\nHe's seen this ritual a hundred times,\nthe way they move like water through the ground,\ntheir voices making neither song nor chimes,\njust air shaped thick with some forgotten sound.\n\nA child breaks from the line and throws a stone.\nThe crow lifts up, wings heavy as wet cloth,\ncircles once above the freshly sown\ndark mound, then settles where the two paths cross.\n\nHe knows what waits beneath. He knows the score:\nby spring, there'll be less reason to stay here.\nHe preens his wing and asks for nothing more\nthan time and hunger and the turning year.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000206",
+      "topic": "migrating birds over a parking lot",
+      "form": "elegy without overt sentimentality",
+      "title": "Lot 7",
+      "poem": "The geese descend through sodium light,\ntheir necks extended like a prayer\nno one's saying, wings cupped against\nthe thermals rising off the asphalt\nstill warm from yesterday's traffic.\n\nThey land among the faded lines\u2014\nspaces marked for cars that never come,\ngutting the geometry they've read\nfor centuries: the older birds know\nthe parking lot is not the marsh.\n\nBelow, a woman locks her door,\ndoesn't look up. The birds will rest\nan hour, maybe two, their black heads\ntucking into white. She thinks\nof meeting someone, being late,\n\nwhile overhead they reset themselves\nfor the long crossing. One by one\nthey'll leave this island of concrete\nand stripe, this nowhere between\nthe world they were and where they're going,\n\neach wingbeat a small goodbye\nto the comfortable dark, the safe\nedges they've learned not to trust.\nShe drives away. They rise and turn\ntoward what they cannot yet see.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000591",
+      "topic": "a fisherman mending a net at dawn",
+      "form": "imagist poem focused on concrete details",
+      "title": "Net Mending",
+      "poem": "The needle passes through like a small moon\nthrough cloud. His fingers know the knots\nby heart\u2014a language older than words,\nspoken in the dark of the boat's belly.\n\nWet fiber smells of brine and rot.\nA gull lands on the gunwale, cocks its head,\nmoves on. The sun breaks the harbor's skin.\n\nHe pulls the twine taut. The mesh\ntakes shape again, diamond after diamond,\neach opening a small eye\nopening onto the day's work ahead.\n\nHis thumbnail is yellowed, permanent.\nThe net drapes like something alive,\nbreathing between his hands.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000700",
+      "topic": "a locksmith opening a stranger's door",
+      "form": "fragmentary modern lyric",
+      "title": "The Locksmith's Hands",
+      "poem": "The door swells in its frame\u2014humidity, maybe,\nor the wood remembering weather.\nHe doesn't ask what's inside.\nThe pick catches, releases. Catches again.\nHis fingers read the pins like braille,\nfive small resistances,\neach one a separate argument.\n\nThe key blank glints under his worklight,\na thing about to become itself.\nHe files the valleys, the rises.\nShavings fall like prayers no one asked for.\n\nWhen it turns\u2014that moment\nthe lock admits him\u2014\nthere's no triumph in his face,\nonly the exhaustion of translation,\nof making one thing speak another's language.\n\nThe door swings inward on its hinges.\nHe hands over the new key.\nShe doesn't thank him,\njust closes her fingers around it\nthe way you'd hold something\nthat has just stopped moving.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000901",
+      "topic": "a motel swimming pool in winter",
+      "form": "free verse with crisp line breaks",
+      "title": "The Drained Season",
+      "poem": "The pool exhales its last chlorine\ninto December air,\na ghost of itself, concrete\ncracking like old skin.\n\nA child's beach ball,\ndeflated, ochre, forgotten\u2014\nwedged in the deep end\nwhere the drain gapes.\n\nThe motel office window glows\nbut no one checks in anymore.\nIce forms first along the edges,\na white lip of winter's indifference.\n\nOne neon letter flickers\nin the sign out front:\n*V-C-N-Y*\nthe rest swallowed by dark.\n\nA heron could drink here,\nif herons came this far inland.\nInstead there is only the wind's\nsmall insistence, the slow\n\naccumulation of leaves that fall\ninto nothing, that yellow the emptiness\nlike old photographs no one kept.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000071",
+      "topic": "a lighthouse during a power outage",
+      "form": "elegy without overt sentimentality",
+      "title": "The Light Keeper's Watch",
+      "poem": "The diesel engine silent in its room,\nthe great lens dark as a cataract,\nand nothing turning in the iron gallery.\nForty years he climbed these stairs,\none hand on rust-rough rail, the other\nbearing oil in a dented can,\nwatching the bulb's white eye\nsweep the black Atlantic into being.\n\nNow the storm has taken the grid.\nThe automatic backup failed\u2014\nsome transistor the size of a grain of salt\nwent quietly to nothing while he slept.\n\nHe stands where he always stood at midnight,\nbut the beam that named this point\nto fishing boats and cargo ships\nis just a thought now, just a memory\nheld in the geography of his hands.\n\nBelow, the rocks receive their gift of darkness,\nthe sea reclaims its edges,\nand somewhere in the channel a captain reads\nhis instruments and trusts what numbers say.\n\nThe lighthouse keeps its vigil still,\nthough what it witnesses now\nrequires no light at all.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 16,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000351",
+      "topic": "neon reflected in puddles",
+      "form": "imagist poem focused on concrete details",
+      "title": "Wet Neon",
+      "poem": "The pink sign bleeds into the black water,\na broken word that reads backward.\nCars pass. The puddle trembles,\nspills its light across the curb.\n\nAbove, the real neon hums\nin its glass tube, steady.\nBelow, the reflection fractures\u2014\neach raindrop a tiny prism,\neach ripple a small death.\n\nA heel steps through it.\nThe light scatters, reforms.\nThe sign still says what it says,\ndoubled now, uncertain of which version\nis the original.\n\nSteam rises from a grate nearby.\nThe neon glows through vapor,\npink becoming purple in the haze.\nThe puddle's edges catch the spill\nof a streetlamp, white and amber,\ncompeting colors fighting for dominion\nover an inch of asphalt.\n\nBy morning it will be gone.\nThe pavement will be dry.\nThe sign will still be there,\nburning its patient message\ninto the night air,\nunmirrored, alone,\nperfectly legible to no one.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 17,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000291",
+      "topic": "a small fire kept alive through the night",
+      "form": "imagist poem focused on concrete details",
+      "title": "Night Watch",
+      "poem": "Ember glows orange as a coin left in grass.\nThe stick I feed it catches\u2014\na small sound, like knuckles tapping glass.\nSmoke rises straight up. No wind tonight.\nI add kindling, precise as a surgeon,\nand the flame licks back, satisfied.\nThe darkness beyond the circle\nis absolute. In it, the scrape of a branch,\nsomething small moving through leaves.\nMy shadow, enormous on the oak behind me,\ngestures with the fire's breathing.\nThree a.m. The wood has settled to ash,\nthat pale feathering at the core\nwhere heat still pulses underneath\u2014\nthe way a sleeping animal's ribs\nmove barely, move at all.\nI blow gently. The ember brightens.\nOne piece of split oak left.\nI place it like a last word carefully chosen.\nBy dawn it will be only white dust,\nbut now\u2014now the small world of warmth\nholds. The night surrounds it.\nI sit, watching the red eye refuse to close.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 18,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001153",
+      "topic": "a piano lesson heard through an apartment wall",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "The Wall Between Us",
+      "poem": "Dear M\u2014\n\nToday I heard your student stumble through the same Burgm\u00fcller\nyou played when we were young, those etudes your mother chose,\nher finger pointing at the keys you'd skip. The child next door\nhits C-sharp flat again, and I remember how you wouldn't practice,\nhow you'd run your hands along the sill instead, watching the street.\n\nThe metronome's tick-tick arrives in pieces through the plaster.\nI've mapped the cracks\u2014one runs from outlet to the corner,\nanother spider-webs behind the radiator's hiss.\nSome nights I think the wall is thinner than it was.\nThe teacher's voice comes through as murmur, gentle correction.\n\nYou'd have laughed at such persistence. At eight years old\nyou swore you'd never touch another ivory, and you kept that oath\nthe way some people keep a diet\u2014perfectly, without regret.\nLast Tuesday the lesson ran an hour past its time.\nI found myself no longer reading, just listening to the silence\n\nbetween the notes, the pause where someone breathes,\ndecides whether to try again. The wall stood there the whole time,\nsolid as a vow. Outside, the snow fell thicker.\nThe child didn't stop. The metronome kept its terrible, exact time.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 19,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000497",
+      "topic": "a notebook left on a bus",
+      "form": "short lyric poem",
+      "title": "The Blue Notebook",
+      "poem": "Someone left it on the 6:15\u2014\nspine cracked, pages dogeared soft\nas the lining of a coat worn\nthrough three winters. I found it\nwedged between the seat and wall,\nunclaimed after two stops, three.\n\nInside, a woman's careful hand:\ngrocery lists in fading pen,\na phone number scratched out twice,\nthe margins crowded with small sketches\u2014\na bird mid-flight, a coffee cup,\nher own face, over and over,\neach time the eyes different.\n\nOne page held only dates and names,\nthe last one circled, underlined,\nthen marked through with such violence\nthe pen had torn the paper thin.\n\nI held it as we crossed the bridge,\nthe river bronze beneath us,\nknowing I could leave it here\nor take it home, knowing neither choice\nwould matter much. A woman somewhere\nis not looking for it anymore,\nhas moved on to another notebook,\nanother pen. The bus lurched.\nMy stop came. I left it where I found it,\nwedged in that narrow dark,\nfor someone else's hands to find\nand close, and wonder about, and leave.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 20,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000143",
+      "topic": "a satellite burning up over the ocean",
+      "form": "meditative poem with a turn near the end",
+      "title": "Reentry",
+      "poem": "A cylinder of rust and wire descends,\nits solar panels folded like a prayer\nno one is saying anymore. The air\nignites it\u2014friction's honest fire that bends\nthe metal skin to light. Below, the swells\nkeep their rhythm, unaware\nthat something falls through their dark lair,\na tumbling star that nobody compels.\n\nWe watched it launch on screens, a perfect line\nof thrust and distance, purpose burning bright.\nNow it comes apart in sheets of white,\neach fragment trailing phosphorescence fine\nas a girl's hair caught in summer wind\u2014\nand here's the turn: we cannot know\nif anyone looks up to watch it go,\nor if the dark ocean has always been\n\nthis keeper of our brief rebellions, this\ndeep indifference that receives us all.\nThe satellite breaks into smaller, smaller fall,\nand hits the waves without a sound or bliss\u2014\njust steam rising where metal meets the cold,\nand morning coming on as it has always come.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

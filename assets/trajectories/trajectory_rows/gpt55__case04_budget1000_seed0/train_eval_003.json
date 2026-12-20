@@ -1,0 +1,226 @@
+{
+  "run": "gpt55__case04_budget1000_seed0",
+  "call_idx": 3,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000097",
+      "topic": "a letter found inside a library book",
+      "form": "ode to an ordinary object",
+      "title": "To the Envelope Pressed Between Pages 47 and 48",
+      "poem": "Cream paper, yellowed at the fold.\nYour corner bent where someone's thumb\nheld you weeks, maybe years.\nThe postmark smudged\u20141987 or '88.\nNo stamp. Never sent.\n\nInside, blue ink, a sentence:\n*I wanted to tell you something.*\n\nThat's all. The rest blank,\nas if the writer set down the pen\nmid-thought, mid-breath,\nslid you here between\nthe library's borrowed words\nand walked away.\n\nNow your edges soften\nin my hands. The crease\nholds the shape of hesitation\u2014\nthat muscle memory of almost.\n\nNo name. No address.\nJust this small rectangle\nof what someone could not finish,\ncould not let go,\ncould not send.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000462",
+      "topic": "a clock that stopped during a storm",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Repairman Speaks",
+      "poem": "I pulled it from her mantle still wet.\nThe hands stuck at 3:47,\nright when the oak came down outside.\nShe wanted me to fix it, restart time.\nI opened the case\u2014\nthe balance wheel corroded green,\nthe escapement jammed with lint and ash.\nI could have cleaned it.\nInstead I wound it forward past that moment,\npast the sound of cracking wood,\npast her standing in the doorway watching.\nNow it keeps good time.\nShe doesn't ask me how.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000505",
+      "topic": "a notebook left on a bus",
+      "form": "fragmentary modern lyric",
+      "title": "Left Behind",
+      "poem": "The notebook slides under the seat\nas the bus lurches forward.\nA pen cap, rolled loose.\n\nSomeone's handwriting\u2014\nblue ink, slanted left.\nGrocery lists. A phone number.\nOne page: *Why do I keep*\nunfinished.\n\nThe driver doesn't see it.\nNeither does the woman in row four,\nreading her phone.\n\nAt the last stop,\nthe cleaning crew will find it.\nThey'll leave it on the dashboard.\nIt will stay there\nuntil someone throws it out,\nor takes it home, reads it,\nputs it back.\n\nThe pages still smell like the person's bag\u2014\ncoffee, receipts, a dried flower.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000836",
+      "topic": "a burned cookbook in a rented room",
+      "form": "elegy without overt sentimentality",
+      "title": "What Remains of the Recipes",
+      "poem": "The spine split open like a fish.\nPages curled at the edges\u2014\nthe margins where someone had written\n*less salt* and *her way*.\n\nThe photographs charred at the corners.\nA roasted chicken becomes outline,\nbecome suggestion.\nThe measurements gone.\n\nI found it under the radiator,\npages stuck together with something\nthat might have been butter,\nmight have been time.\n\nThe landlord said nothing.\nThe next tenant will have new walls.\n\nI kept one page\u2014\nthe one with the least damage\u2014\nbut cannot read the ingredient list.\nThe words are there.\nI simply cannot make them out.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000319",
+      "topic": "a shipwreck visible at low tide",
+      "form": "prose poem with poetic compression",
+      "title": "Wreck at Low Tide",
+      "poem": "The hull tilts. Barnacles catch light where wood has split clean, a mouth opening toward the sky. Sand still drips from the ribs. A child's shoe lodged in what was the galley. The mast lies across rocks like a finger pointing nowhere. Rust blooms on the iron fittings\u2014orange flowers no one planted. A rope, frayed and stiff, waves slightly though there's no wind. The sea pulled back three hours ago and left this. Left the dark wood darkened further by salt, the brass compass still bolted to nothing, the space where people once moved now filled with air and the smell of old tar. The tide will come. It always comes. But now, in this exposed moment, a gull stands on the rail and looks at nothing.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000804",
+      "topic": "a pianist playing for a silent film",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Accompanist",
+      "poem": "Her fingers find the keys\nbefore the reel begins\u2014\na small adjustment of the bench,\nthe pedal tested once.\n\nOn screen, a woman turns\nin a doorway. Shadows pool.\nThe pianist plays a minor chord,\nlets it breathe. The actress waits.\n\nLight from the projector\nwarms the back of her neck.\nShe watches the pianist's shoulders\nrise and fall with each phrase.\n\nHer left hand anchors low notes\nwhile her right spills across white keys,\nfollowing what the silent mouth cannot say.\n\nWhen the scene cuts to rain,\nshe shifts to something thinner\u2014\nalmost brittle. A door slams.\nShe plays the silence after.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000290",
+      "topic": "a small fire kept alive through the night",
+      "form": "narrative poem in compact stanzas",
+      "title": "Tending",
+      "poem": "The coals glow orange at 3 AM.\nI push a stick through the center.\nSparks lift like slow insects.\n\nBy 4, the edges go dull.\nI add two pieces of birch,\nwait for the catch.\n\nThe bark curls black.\nFlame finds the grain.\nI sit back.\n\nIn an hour, just embers again.\nThe night is long.\nI know this.\n\nI feed it what it needs\u2014\none piece at a time,\npatient, awake.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000220",
+      "topic": "a cracked teacup on a windowsill",
+      "form": "fragmentary modern lyric",
+      "title": "Ledge",
+      "poem": "The cup sits where\nsomeone left it.\n\nHairline fracture\nalong the rim\u2014\nyou'd only notice\npouring.\n\nMorning light\nfills it empty.\n\nA spider has started\nin one corner.\n\nThe saucer's gone.\nThat was years ago.\n\nThe glaze has dulled\nto the color of old hands.\n\nA few leaves pressed\nagainst the glass behind it\u2014\nnot from this season.\n\nIf you picked it up\nthe handle would warm.\nIf you drank from it\nyou'd taste dust and time,\nwhich is not poetic,\nwhich is just what happens.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000797",
+      "topic": "a pianist playing for a silent film",
+      "form": "short lyric poem",
+      "title": "Accompaniment",
+      "poem": "The pianist's fingers find the keys\nbefore the scene appears\u2014\na woman's mouth opens,\nsoundless.\n\nShe reaches for a letter.\nThe left hand drops\ninto minor chords,\nthe right hand trembles\n\nlike the actress's hands\ntrembling on screen.\n\nA door slams.\nThe pianist strikes\nthree sharp notes.\n\nIn the dark theater,\nno one watches her.\nThey watch the light\nflicker across a face.\n\nHer shoulders hunch.\nShe plays faster.\n\nThe film keeps its secrets.\nThe music keeps hers too\u2014\neach note arriving exactly\nwhen it must,\n\nthen gone.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000745",
+      "topic": "a scarecrow after harvest",
+      "form": "fragmentary modern lyric",
+      "title": "After",
+      "poem": "Straw collar darkened by rain.\nOne button still sewn on.\nThe field stubble knee-high,\npicked clean.\n\nWind moves through him\nlike he's finally hollow.\nHis left arm points nowhere\u2014\nthe pole it crossed has rotted through.\n\nA single glove remains,\nstuffed with newspaper from October.\nThe headline wrinkled, unreadable.\n\nCrows have forgotten him entirely.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000025",
+      "topic": "a childhood kitchen remembered years later",
+      "form": "fragmentary modern lyric",
+      "title": "The Linoleum",
+      "poem": "Checkerboard black and white.\nMy mother's bare feet\ncrossing it\u2014summer, no shoes.\nThe fridge hummed.\nA single fly\nkept returning to the counter\nwhere she'd left the butter out.\n\nI remember the handles of drawers,\nhow they stuck,\nthe particular sound of the can opener\u2014\nnot the sound itself\nbut that it meant something was about to happen.\n\nSunlight through the window\nmade a rectangle on the floor.\nWe stood in it or didn't.\n\nThe kettle.\nThe pattern on her apron.\nShe was younger then.\nThe light was.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000662",
+      "topic": "a city bus crossing a bridge at sunrise",
+      "form": "short lyric poem",
+      "title": "Transit",
+      "poem": "The bus tilts into first light.\nA woman's coffee cup wobbles\non the armrest. Through the window,\nthe bridge's shadow still holds\nthe water below\u2014dark green,\nthen brightening. A man sleeps\nagainst the glass, his breath\nfogging a small circle. The tires\nhum their one note. Pigeons\nscatter from the railing.\nThe sun catches the windows\nof the buildings on the far side,\nturning them white, then gold.\nNo one looks up.\nThe bus moves forward.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000780",
+      "topic": "a ferry horn in dense fog",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The 7:15",
+      "poem": "The horn cuts through\u2014\ntwo long, one short.\nNobody moves on the dock.\nFog thick as wet wool.\n\nA woman checks her phone.\nThe horn again.\nThe ferry's somewhere out there,\nengine sound swallowed.\n\nAn old man in a rain jacket\nknows the rhythm,\ncounts the blasts like heartbeats,\nknows exactly how many before the bow\nbreaks the gray open.\n\nThe horn.\nThe fog doesn't part.\nIt just gets darker where the light tries.\n\nThe ferry appears, dull metal,\nsliding in slow.\nThe horn stops.\nThe woman pockets her phone.\nThe old man steps forward.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001185",
+      "topic": "a weather vane turning before a storm",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Arrow Shifts",
+      "poem": "The rooster points west all summer.\nThen one August afternoon\nthe wind arrives from the other side\u2014\nnot hard yet, just a nudge,\nand the metal bird swings\non its rusted pin, creaks,\nsettles northeast.\n\nMy neighbor notices from his porch.\nHe goes inside, closes the storm windows.\nThe sky hasn't changed color.\nThe air still warm.\n\nBut the vane knows.\nIt trembles, adjusts again,\nclicking like a tongue\nagainst the coming dark.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000673",
+      "topic": "a city bus crossing a bridge at sunrise",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter from the 6:47",
+      "poem": "The bus groans onto the bridge just as the sun\nbreaks the river into pieces.\nYou would hate this\u2014the fluorescent strips,\nthe woman's shopping bag leaking onions,\nthe driver's coffee smell mixed with diesel.\n\nI'm watching the water go copper.\nA barge sits below, listing slightly,\nits hull thick with rust the color of old blood.\n\nThe man across from me reads a newspaper\nfolded to show only the weather.\nPartly cloudy, it says.\n\nI think how you would point out\nthe specific shade of gray on the far bank,\nhow you'd name it like you named everything.\n\nThe bridge shudders. Ordinary Tuesday.\nThe sun keeps climbing.\nI don't know where you are anymore,\nbut here the light is turning the windows gold,\nand no one is looking at it.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 16,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000947",
+      "topic": "a piano left in an abandoned house",
+      "form": "short lyric poem",
+      "title": "The Dust Bench",
+      "poem": "Keys yellowed like old teeth.\nA spider web between\nthe high notes and the wall.\nSomeone's sheet music still there\u2014\ncorners curled, coffee ring\non the second page.\n\nThe bench holds the shape\nof a body that left.\nWhen I lift the lid,\nthe smell: old wood,\nivory, the particular dark\nof a closed room.\n\nOne key sticks.\nMiddle C won't rise.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 17,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000920",
+      "topic": "a telescope pointed at a cloudy sky",
+      "form": "narrative poem in compact stanzas",
+      "title": "Cloud Cover",
+      "poem": "The brass tube angles up\nthrough the open roof.\nCold metal, fingerprints already gone.\n\nHe waits for the clouds to thin\u2014\nthey don't.\n\nGray pressing against gray.\nThe eyepiece stays dark.\n\nHe adjusts the focus wheel anyway,\nclicks it one full turn,\nclicks it back.\n\nA gap appears. Closes.\n\nHe keeps watching the nothing,\none eye squeezed shut,\nthe other open to white,\nto the sound of wind\nmoving what he cannot see through.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 18,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000283",
+      "topic": "a river under an abandoned bridge",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the Bridge's Shadow",
+      "poem": "Dear\u2014\n\nThe water moves without you.\nRust flakes down like shed skin.\nA plastic bottle wedged between stones,\nstill holding its shape.\n\nThe current doesn't ask why\nyou stopped coming here.\nIt just darkens the underside of concrete,\nwears the banks smooth.\n\nI watched a leaf spiral past\nwhere we used to stand.\nThe bridge holds its breath.\nThe river doesn't.\n\nIf you returned\u2014\nthe water would be colder now,\nthe iron more brittle.\nEverything else the same.\n\n\u2014",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 19,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000557",
+      "topic": "snow melting from a statue",
+      "form": "short lyric poem",
+      "title": "Thaw",
+      "poem": "The bronze shoulder darkens.\nWater runs the seam\nwhere the sculptor's hands met.\n\nA pigeon lands on the wet head,\nshakes once.\n\nThe snow slides from the upturned palm\u2014\nwas holding nothing,\nnow holds less.\n\nDrips collect in the statue's open mouth.\nThe chin glistens.\n\nBy afternoon, the base is ringed\nwith what fell away,\ngray and collapsing.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 20,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000461",
+      "topic": "a clock that stopped during a storm",
+      "form": "elegy without overt sentimentality",
+      "title": "The Clock at 3:47",
+      "poem": "The minute hand rusted to the hour.\nOutside, rain still drums the roof\u2014\nor did, three days ago.\n\nInside the parlor, light falls\nthrough the stopped face,\nmakes a shadow of numbers\non the wall behind it.\n\nThe batteries had died months before.\nNo one thought to replace them.\n\nNow the hands hold their angle\nlike bones set in plaster,\nthe second hand a splinter\npointing nowhere.\n\nThe storm moved east.\nThe sun came back.\nThe clock keeps the exact time\nit learned that afternoon\u2014\nthe moment the lightning found\nthe elm by the garden gate.\n\nThat tree still leans, split white,\nits rings exposed like pages.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "run": "fable5__case04_budget1000_seed1",
+  "call_idx": 2,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000779",
+      "topic": "a ferry horn in dense fog",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What the Fog Swallows",
+      "poem": "The horn speaks in brass knuckles against cotton.\nThe horn splits itself like a hemlock widowed by lightning.\nThe horn is a throat clearing phlegm from the river's lungs.\nThe horn becomes the only architecture, a bridge made of sound.\nThe horn knocks three times\u2014a debt collector at the water's door.\nThe horn is what happens when steel remembers it was screaming ore.\nThe horn calls back the dead who never boarded, who stood paralyzed on docks.\nThe horn erases the bow, then the stern, then the hand on the throttle.\nThe horn is the fog's own heartbeat, amplified, desperate.\nThe horn multiplies: now two horns, now four, each claiming different water.\nThe horn cannot find what it is calling to; the fog has already swallowed it.\nThe horn becomes the only proof that anything moves here at all.\nThe horn's pressure builds until the fog itself seems to answer back\u2014\nnot an echo but a refusal, a thickening, a slow no.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000834",
+      "topic": "a burned cookbook in a rented room",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The Charred Inheritance",
+      "poem": "The spine splits like a beetle's carapace,\npages curled into parentheses of ash.\nSomeone's grandmother measured flour\nin a teacup with a hairline fracture\u2014\nher annotations bleed through margins:\n*less salt, the doctor said.* The tenant\nleft it on the radiator. Steam rose first,\nthen something darker. Now the book\nbreathes soot onto the landlord's beige,\neach recipe a map folding inward.\nThe photo of beef Wellington remains,\nthough the meat has turned to charcoal sketch.\nI recognize the handwriting\u2014my mother's?\nNo. Someone else's mother, someone else's\ncareful arithmetic of cinnamon and restraint,\npreserved now only in the scent\nthat won't leave the room, won't leave\nmy coat, that particular smoke\nof things meant to nourish turning\ninto something that merely haunts.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000742",
+      "topic": "a scarecrow after harvest",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Straw Oracle",
+      "poem": "Buttonless, unbuttoned, you remain\u2014\na scarecrow unlearning its purpose,\nyour straw guts spilling like a pilgrim's\nconfession no one asked for.\n\nThe crows have stopped coming.\nYou've become a monument to your own\nobsolescence, a stopped clock that was\nnever keeping time anyway.\n\nYour cloth face, stained with a season's\nworth of rain and bird shit,\nhangs like a dishrag someone forgot\non a fence post between worlds.\n\nThe field breathes without you now.\nStubble combs the earth where grain\nonce stood in formation, and you\u2014\nyou stand in formation still,\n\nteaching emptiness to an audience\nof locusts. Your wooden spine\ndoesn't arch. Your straw doesn't ache.\nYou've achieved what we cannot:\n\ncomplete indifference to your own\nirrelevance. The farmer won't burn you yet.\nYou'll stand through snow, through thaw,\nuntil you're just a rumor of shape.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000147",
+      "topic": "a satellite burning up over the ocean",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Falling Thing Speaks",
+      "poem": "I am not afraid\u2014I've known this moment\nsince they bolted my solar panels in a clean room\nin Kazakhstan. My trajectory was written\nin the margin of someone's napkin.\nNow my aluminum skin peels like a sunburned actor,\nmy circuits sing in frequencies dogs can hear.\nThe ocean below doesn't know I'm coming.\nIt practices its wrinkles, indifferent as a hand.\nI was supposed to count clouds,\nto measure the planet's fever,\nbut instead I'm a match struck backwards through the sky,\nburning blue-orange, burning backward into\nthe equation that made me.\nThe water will hiss. There will be a sound\nlike someone crumpling cellophane inside their chest.\nNothing will remain but my titanium screw,\nsinking through the dark like a period\nat the end of a sentence no one asked me to write.\nI don't regret it. This descent\nis the first true thing I've ever measured.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000082",
+      "topic": "an old dog dreaming beside a stove",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Stove's Warmth Receiving a Sleeping Dog",
+      "poem": "Cast iron lung breathing its hinged breath,\nyou hold his graying muzzle in your heat\nthe way a hand remembers a hand it once held\u2014\nnot gently, but with the specific pressure\nof something that has learned to keep.\n\nHis paws twitch. In the dream he runs\nthrough a field of your own reflected light,\neach blade of grass a filament\nglowing inside his skull. You don't judge\nhis whimpers, the small motor of his tongue.\n\nYou are older than his oldest scar.\nYou have burned bread and boiled bones\nand now you burn only for him,\na utility transformed into something close\nto devotion, though you have no heart\nto call it by that name\u2014only coils,\nonly the honest work of turning copper red\nand holding it there, holding, holding,\nwhile outside the windows turn their backs\nand his body learns what it means\nto be wanted by an object that wants nothing back\nbut to be near, to be still, to stay warm.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

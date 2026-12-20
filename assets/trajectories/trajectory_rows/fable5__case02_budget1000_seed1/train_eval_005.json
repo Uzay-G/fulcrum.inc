@@ -1,0 +1,116 @@
+{
+  "run": "fable5__case02_budget1000_seed1",
+  "call_idx": 5,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000369",
+      "topic": "a mountain road blocked by fog",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The Road Refuses",
+      "poem": "The headlights push into nothing, into the gray that swallows light,\nand my hands grip tighter on the wheel, knuckles whitening like bone.\nThe road curves somewhere ahead\u2014I know it does, I've driven this before\u2014\nbut the fog has eaten the guardrail, eaten the shoulder, eaten the next breath.\nBehind me, nothing. Ahead, nothing. Only the white lung of the mountain\npressing down, pressing in, the way a hand closes around something living.\nMy foot eases off the accelerator. The engine ticks. Ticks again.\nI could turn around. I could coast backward down the switchbacks,\nleave this road to the fog and the pines I cannot see but feel breathing,\nbut instead I creep forward, forward still, the yellow line barely visible\nbeneath me like a vein I'm following into deeper body, and still I creep,\nand still, and the fog enters through the vents, cool as a stranger's hand,\nand I do not stop, cannot stop, my shoulders hunched toward the windshield\nas though leaning closer might crack the white open, might force it to show me\nthe mountain's face, the cliff's edge, the impossible distance still ahead,\nand my palms sweat against the leather and my breath clouds the glass\nand I wipe it clear and wipe it clear and keep my foot steady on the pedal.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000228",
+      "topic": "the smell of oranges in winter",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Rind",
+      "poem": "The kitchen smells like someone still believes in sweetness, in the dimpled skin\nof oranges stacked in a bowl while snow falls outside and the radiator ticks its\nmetal song, and my mother's hands are rough from washing, from the work of keeping\nus warm, and she peels one slowly, the rind releasing oils into the air like a small\nconfession, like the past returning uninvited, and I watch the white pith come away\nin her thumbs, the segments falling into their own light, and she doesn't smile exactly\nbut something in her jaw releases, the way it does when she thinks no one is watching,\nwhen the day's complaints have been set down like coats on the kitchen table, and the\nsmell deepens now, accumulates, becomes a thing you could almost hold, almost\nremember, and she divides it in half and holds out a piece to me still warm from her\nhands, still carrying her heat, and I take it though I don't need it, though I'm old\nenough to peel my own, and the juice runs down my wrist and she watches this happen\nwithout looking away, without saying the things she could say, the air between us\ngrowing thick and golden with that bright, impossible fragrance, that stubborn,\ninsistent proof that winter contains such things, such ordinary miracles of flesh\nand rind and the persistent warmth of hands passing something forward.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000856",
+      "topic": "a passport photo booth in a train station",
+      "form": "free verse with crisp line breaks",
+      "title": "Platform 9, Booth C",
+      "poem": "You sit on the metal stool bolted to the floor, fluorescent hum above your head like trapped wasps,\nand the camera lens watches you from its small dark circle, waiting for your face to stop moving,\nyour jaw to release its clench, your eyes to aim at nothing in particular\u2014just forward,\njust the neutral expression of someone who hasn't decided where they're going yet,\nthough the ticket already crumples in your coat pocket and the train idles three platforms over.\nThe booth smells of plastic and the ghost of other people's sweat, their fingerprints still warm on the chair.\nYou've combed your hair twice. You've removed the necklace. You've practiced the look in your phone's dark screen\u2014\nnot smiling, not afraid, not the version of yourself that anyone actually knows.\nThe light flashes and you flinch, just slightly, just enough that in the photo your left eye seems smaller,\nyour mouth caught between words you'll never say, and that's the face that will open borders,\nthat will appear in some official's hands at midnight, that will become the proof you existed\non this particular morning in this particular booth where thousands have sat and frozen themselves,\nwhere each of us learned what we look like when nobody's watching, when nobody's loving us, when we're only\nwhat the machine can see\u2014the bone structure, the scar you've forgotten is there, the way your face goes slack\nwhen you stop pretending, and the strip of four identical strangers slides out of the slot still wet,\nstill becoming, and you carry them folded against your ribs like something you stole.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_001153",
+      "topic": "a piano lesson heard through an apartment wall",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "What You're Missing",
+      "poem": "I hear the same C major scale again, the child's fingers landing hard,\nmissing the black keys she aims for, and I think of how you always said\nyou quit because your mother's hands were too small to span an octave,\nas if smallness were a reason, as if our bodies weren't always reaching\nbeyond what they could hold. The metronome clicks like a clock in a waiting room,\ninsistent, mechanical, patient. She plays the scale again, slower this time,\nand I can hear her breathing, the wooden bench creaking under her small weight,\nthe teacher's voice too muffled through the wall to understand the words\nbut not the tone\u2014correcting, always correcting. You never told me\nabout the hunger you felt when your mother stopped the lessons,\nwhether you grieved it or felt relief, whether music became the thing\nyou couldn't have and therefore had to have, and whether that's why\nyou left the way you did, without warning, without the slow diminuendo\nwe both deserved. The child plays it again, the scale, and this time\nher fingers find their place, the notes climbing in bright succession\u2014\nC, D, E, F, G, A, B, C\u2014a small architecture of sound that builds and holds,\nthat reaches up and doesn't fall, and I sit here in the dark of my room\nlistening to someone else's daughter learn what you abandoned,\nwhat I never knew to ask you about, what the wall between us\nmakes possible to hear.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000135",
+      "topic": "a farmer listening to distant thunder",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "August Heat",
+      "poem": "He stops the tractor, kills the engine, listens to the sound rolling in from Nebraska,\nthat low frequency hum beneath the cicadas and the irrigation pump's tired wheeze,\nand his shoulders drop the way they do when he sees the soil moisture reading,\nwhen the forecast shifts, when the bank calls. The thunder is still miles off,\nmaybe twenty, maybe more\u2014he can't read weather like his father could, that gift\nskipped a generation, landed somewhere else. His hands stay on the wheel anyway,\nfingers drumming the rubber as the light goes strange and yellow across the field,\nas the wind begins its preamble, pushing dust devils across the access road.\nHe thinks about the combining schedule, about calling his brother, about the fact\nthat rain now means rot or mold or prices dropping before he even cuts a stalk,\nbut the thunder keeps coming, patient, inevitable, and he just sits there breathing,\nwatching the storm build its architecture on the horizon, dark anvil rising, rising,\nand for once he doesn't calculate loss, doesn't check his phone, doesn't move\u2014\njust waits with his hands still gripping, still ready, still holding the shape of work.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000329",
+      "topic": "a shipwreck visible at low tide",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What the Tide Leaves",
+      "poem": "The ribs of the hull blackened and split like a mouth mid-scream, barnacles\nclustered thick as teeth, and the sand still damp where the keel rests heavy,\nwhere it has rested now for months or years, the wood soft enough to press\nyour thumb through, dark as old blood, and the chains still coiled there, still\nholding nothing, still holding the shape of what they once secured, and you step\ncareful across the scattered timber, the copper nails oxidized green, the bottles\nhalf-buried and catching light in their curved glass bellies, and here the rope\nfrayed to its last fibers, and here the brass plate hammered with a name no one\nremembers, and the gulls circle and land and circle, their feet leaving prints\nthat fill with water that will drain when the tide remembers, when it remembers\nto come back, to cover this, to take again what it left exposed, and your child\ncrouches beside a plank, runs her fingers along the grooves worn smooth by salt,\nby time, by the constant small friction of the sea's indifferent hands, and you\nwant to pull her away, want to warn her, want to say something about endings,\nabout what happens when a ship forgets how to float, but instead you crouch beside\nher, your knees cracking, your own hands reaching out to touch what the ocean\nspat back, what it deemed too broken even to keep, too ruined to drag under again.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000297",
+      "topic": "a small fire kept alive through the night",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Watcher",
+      "poem": "I feed it again, another stick, the bark still damp from yesterday's rain, and it takes the offering without gratitude, just a small gasp and then the flame settles back to its work. My hands smell like ash and pine resin, like something ancient that refuses to die despite everything conspiring against it, despite the cold that moves in from the east and the wind that comes looking for fuel to scatter. I have been here since dark, watching the red heart shrink and swell, shrink and swell, learning the animal patience required to keep something burning when burning is the last thing anything wants to do anymore. The embers glow their secret orange beneath the gray skin of ash, and I know now what they know: that staying alive is not about brightness but about maintaining the smallest possible warmth in the smallest possible space, about knowing exactly when to add wood and when to let the fire remember it has its own hunger. My back aches, my shoulders, the muscles in my forearms trembling from the repetition of reaching, breaking, placing, and still I don't leave, still I kneel here feeding it stick after stick after stick, because the moment I stop believing in this small heat is the moment the darkness finally wins, and my hands\u2014my two useless hands\u2014will finally have nothing left to do but hang empty at my sides.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000398",
+      "topic": "a radio playing in another apartment",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Neighbor's Station",
+      "poem": "Through the wall the radio plays a song I almost recognize, brass section\nlifting like someone's hand reaching across a darkened room to touch\na shoulder, and I sit with my coffee going cold, listening to the DJ's voice\ncrack slightly over the weather report\u2014frost tonight, wind from the north\u2014\nthe way a person's voice cracks when they're trying not to say what matters.\nThe music returns and I think of my mother's kitchen, the old transistor\nsitting on the sill, how she'd adjust the dial with one finger, searching,\nalways searching for something she never named, and now this stranger\nin 4B plays their station too loud or I listen too carefully, my ear\nagainst the plaster where the paint is peeling in the shape of a map\nnobody asked for, and the song ends, the DJ talks about the next song\nlike it's a friend he's known forever, like continuity is something\nwe can count on, something that won't leave without warning, and I realize\nI'm not waiting for the music to stop, I'm waiting for it to continue,\nfor the signal to hold steady through the wall, for evidence that someone\nelse is awake at this hour too, choosing to let strangers' voices keep them company.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000969",
+      "topic": "a supermarket aisle during a blackout",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Aisle Seven",
+      "poem": "The fluorescents died and the hum stopped, leaving only the sound of someone's cart\nrolling slowly toward the back where the freezers breathe their last cold breath.\nA woman's hand moves across the cereal boxes, feeling the cardboard spines\nlike braille, and a child asks why the milk is getting warm, why the darkness\ntastes like copper on his tongue. The shopping lists flutter from pockets,\nrendered useless now, and a man stands counting cans of beans by touch alone,\nhis fingertips learning the ridged labels, the weight of tin, the mathematics\nof feeding three days on what his hands can find without seeing.\nThe automatic doors hang open like mouths mid-sentence, and outside\nthe streetlights have surrendered too. Someone keeps reaching for items anyway,\nloading the basket with objects she cannot quite name, only feel\u2014\nthe cool neck of a bottle, the waxy skin of an apple, the promise\nof ordinary sustenance in the dark, her fingers still moving, still choosing,\nstill building the night's small purchase into something like devotion.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000017",
+      "topic": "a childhood kitchen remembered years later",
+      "form": "short lyric poem",
+      "title": "The Linoleum Pattern",
+      "poem": "The kitchen floor had small blue diamonds inside larger white squares,\nand I traced them with my bare feet while my mother's hands moved\nthrough steam rising from the pot, her fingers red and certain as she stirred,\nthe wooden spoon making that sound\u2014the scrape and knock against the bottom\u2014\na rhythm I learned before language, before I understood she was tired,\nbefore I knew that flour dust on her forearms meant bread, meant survival, meant\nthe particular way she held her shoulders told me everything about the day\nI was too small to know I should remember this, the late afternoon light\ncatching the edge of her wedding band as she reached for salt,\nhow she never looked at her hands, only at what they were making,\nhow I am here now, older than she was then, my own hands dry and uncertain,\npressing into dough that never rises quite the way it should, and I can still see\nthose blue diamonds, that white field spreading endlessly forward, her spine curved\ntoward the stove, the steam surrounding her like she was being erased slowly, gently,\nand I was watching, always watching, my feet still tracing, still trying to hold the pattern.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

@@ -1,0 +1,226 @@
+{
+  "run": "gpt55__case02_budget1000_seed2",
+  "call_idx": 4,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000047",
+      "topic": "the first snow in a noisy city",
+      "form": "short lyric poem",
+      "title": "December Muffle",
+      "poem": "Sirens soften.\nThe jackhammer stops mid-strike.\nFlakes land on the crosswalk signal,\non the delivery truck's chrome mirror,\non a dropped MetroCard.\n\nA horn bleats once, uncertain.\nThe city's gray palimpsest\nwhite-washed in an hour.\n\nSomeone upstairs\nshuts off their music.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000121",
+      "topic": "a farmer listening to distant thunder",
+      "form": "free verse with crisp line breaks",
+      "title": "Anvil",
+      "poem": "The plow sits.\nHe listens\u2014\nnot to the sound itself\nbut the space it travels,\nmiles of air\nbetween here and there.\n\nHis hands know the weight\nof this waiting.\nA barn swallow dips low.\nThe wheat darkens at its edges.\n\nAnother roll, closer now.\nHe counts: one Mississippi,\ntwo\u2014\n\nThe oaks lean.\nA dust devil spirals\nwhere the south field opens.\n\nHis boots are clay-heavy.\nThe smell reaches first:\niron, petrichor, the earth\nremembering.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001108",
+      "topic": "a language class practicing apologies",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the Teacher",
+      "poem": "Dear Se\u00f1ora,\n\nToday we conjugated regret.\nI'm sorry. You are sorry.\nHe refuses the conditional.\n\nThe girl in the third row\nkept saying \"perd\u00f3n\" into her desk,\ntesting the word like a stone in her mouth.\n\nWe practiced apologies for things\nwe hadn't done\u2014\nbumping shoulders in a hallway\nthat doesn't exist,\nforgetting a name we never knew.\n\nBy the end, the word had worn thin,\na coin passed too many times.\n\nYou weren't there to hear us\nsay it back to you.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000415",
+      "topic": "the moon over a laundromat",
+      "form": "fragmentary modern lyric",
+      "title": "Fluorescent",
+      "poem": "The moon hangs above the Wash & Fold,\ncaught between two streetlights.\nInside, a woman folds a fitted sheet\u2014\nimpossible geometry.\nThe dryers tumble: socks, a child's pajamas,\nsomeone's forgotten tie.\nThrough the window, the moon\ndoesn't move.\nShe counts quarters in her palm.\nThe sheet defeats her again.\nOutside, a bottle cap\ncatches the light,\nthen doesn't.\nThe moon is still there,\nindifferent as the hum\nof the machines,\nas the smell of detergent,\nas everything\nwaiting to be claimed.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000036",
+      "topic": "moss growing over a broken machine",
+      "form": "imagist poem focused on concrete details",
+      "title": "Rust and Spore",
+      "poem": "The sprocket teeth collect it first\u2014\nsoft green in each notch.\nA valve stem becomes a garden.\nThe belt, once taut, now\na highway for threadlike shoots.\n\nWater pools where the engine block\ncracked in July.\nMoss thickens there,\nolive, almost luminous.\n\nThe copper wire underneath\nshows through in places,\na seam of bright thread\nsewn by nothing.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000209",
+      "topic": "migrating birds over a parking lot",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "Flyover",
+      "poem": "Wings catch the sodium lights.\nWings catch the sodium lights and keep going.\nA thousand wings, ten thousand, the asphalt below holding nothing but lines.\nYellow lines. White lines. The parking lot stretches.\nThey don't stop for the cart return.\nThey don't stop for the shopping cart abandoned near the dumpster.\nThe loading dock slides beneath them.\nThe loading dock and its oil stains slide beneath them.\nTheir calls thin in the exhaust haze.\nTheir calls thin and scatter over the Olive Garden sign.\nSome turn back toward the marsh they left.\nSome turn back but the distance has already grown.\nThe windshield wipers below can't touch them.\nThe windshield wipers of the idling cars can't touch them.\nA thousand bodies in formation, seven hundred, five hundred\u2014\nAlready some are missing from the count.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000499",
+      "topic": "a notebook left on a bus",
+      "form": "prose poem with poetic compression",
+      "title": "Unclaimed",
+      "poem": "The notebook wedged between seat 12 and the window, its blue cover warped from coffee or rain. Inside, the same hand writes the date seventeen times on different pages, each one crossed out. A grocery list. A phone number with no name. One sentence: \"the light was wrong that morning.\" The bus driver finds it Thursday, leaves it on the lost and found shelf where it stays beside a single black glove, a prescription bottle empty of pills. No one calls. The binding cracks a little more each day from the fluorescent heat. Pages curl at their edges like they're trying to close themselves, to keep whatever was meant to stay private still private.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000391",
+      "topic": "a radio playing in another apartment",
+      "form": "free verse with crisp line breaks",
+      "title": "Through the Wall",
+      "poem": "The neighbor's radio\nscratches into being\u2014\na trumpet solo,\nthen talk radio's\nurgent mumble.\n\n3 a.m.\nand I know the exact\nangle of their speaker,\nhow it aims\nat my pillow.\n\nSome nights\nit's jazz.\nSome nights\na preacher's voice\nrises and falls\nlike breath.\n\nI've learned\nthe dial positions\nby heart:\nthe dead space\nbetween stations,\nthe high whine\nbefore the signal catches.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000357",
+      "topic": "neon reflected in puddles",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Night Shift Janitor Speaks",
+      "poem": "I mop this stretch of concrete every midnight,\npush the water in wide arcs. The neon\u2014\nthat pink sign from the all-night diner\u2014\nbleeds into the puddle like a wound\nI'm supposed to clean away. But I don't.\nI let it sit there, trembling. The reflection\nis brighter than the source, some trick of angle.\nMy bucket water catches it too\u2014\nblue from the pharmacy across the street,\nred from the closed barbershop.\nI've mopped over this same spot for four years.\nThe colors never mix into mud.\nThey stay sharp, separate, drowning\nin two inches of my making.\nTomorrow morning the sun will erase it all.\nTonight, I stand in the middle of the street\nwith my mop, watching the neon pool\ncollect what the city won't keep.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000001",
+      "topic": "a train station after midnight",
+      "form": "free verse with crisp line breaks",
+      "title": "3 AM Platform",
+      "poem": "The fluorescent hum\ncatches moths.\nA man sleeps on the bench,\nhis shoe untied,\nlaces pooling on linoleum.\n\nThe departure board\nclicks: letters falling\nlike dominoes no one watches.\n\nOne suitcase sits alone\nby the third pillar.\nNo one claims it.\n\nThe vending machine\nglows amber.\nA woman feeds it coins\u2014\none, two, three\u2014\nnothing drops.\n\nSomewhere down the tunnel,\na signal light turns green.\nThe platform trembles.\nBut no train comes.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000014",
+      "topic": "a train station after midnight",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "After Midnight at Track 9",
+      "poem": "The fluorescent hum.\nA woman's suitcase wheels stuttering.\nThe smell of diesel and someone's instant coffee.\nA man checking his watch for the third time.\nThe announcer's voice crackling through static.\nShoes on linoleum, shoes on linoleum.\nThe bench's metal edge cutting into thighs.\nA child asleep against a stranger's shoulder.\nThe clock hand jerking forward.\nThe departure board flipping its black squares.\nA phone buzzing in an empty waiting room.\nThe rails beginning to sing.\nThe platform trembling.\nAll of them leaning forward now.\nThe light appearing first in the tunnel's throat.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000737",
+      "topic": "a scarecrow after harvest",
+      "form": "short lyric poem",
+      "title": "After the Combine",
+      "poem": "Straw leaks from the sleeves.\nOne button missing\u2014\nthe shirt hangs slack.\nThe pole has splintered\nwhere it meets the crossbeam.\n\nCrows wheel back.\nThey know.\n\nThe field is stubble now,\nnothing left to guard.\nWind moves through him\nlike he's finally hollow,\nfinally honest.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001027",
+      "topic": "a campfire ring filled with rainwater",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Scorched Ring",
+      "poem": "Blackened stones hold yesterday's rain.\nA mirror for clouds.\nThe ash floats\u2014gray moths\nsuspended between surface and air.\n\nI kneel. My face breaks\ninto quarters, ripples spreading.\nA leaf boats across.\nThe wind takes it.\n\nThese rocks remember heat,\nthe split and crack of wood.\nNow they cradle\nwhat they once drove away.\n\nA beetle drinks at the rim.\nThe water takes the color\nof burnt wood, of sky.\nNothing wastes here.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000170",
+      "topic": "a garden after everyone has moved away",
+      "form": "narrative poem in compact stanzas",
+      "title": "What Remains",
+      "poem": "The gate hangs by one hinge.\nTomato stakes still stand\nin their grid, no vines.\n\nA child's plastic watering can\ntips sideways in the weeds\u2014\nthe handle cracked, faded blue.\n\nThe fence posts lean together\nlike they're telling secrets.\nMint has taken the corner bed,\n\nspreads its thin fingers\nthrough the cracked soil\nwhere nothing was planted this year.\n\nA single stone from the path\nsits in the middle of grass.\nWe used to trip over it.\n\nNow the sparrows nest\nin the unpruned apple tree,\ntheir small chaos, their hunger.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000225",
+      "topic": "a cracked teacup on a windowsill",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Cup",
+      "poem": "My grandmother left it on the sill\nbefore she moved to assisted living.\nCream glaze, blue stripe down the middle,\na lightning bolt fracture from rim to base.\n\nI don't know why I kept it there.\nRain spotting the outside.\nDust collecting in the crack.\nSometimes I filled it with water anyway,\n\nwatched it seep through to the wood below,\nleft a dark stain like a map.\nThe mailman could see it from the street.\nMy mother said to throw it out.\n\nBut every morning the light hits it different\u2014\nthe break catches gold, then nothing,\nthen gold again. I moved it six inches left.\nThe shadow moved with it.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 16,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001194",
+      "topic": "a library book returned with sand in its pages",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Returns",
+      "poem": "The book spine creaks. Sand whispers\nbetween pages seventy and seventy-one,\ngranules caught in the gutter where glue\nholds the signature tight. A beach\npressed into Whoever's biography\u2014\nthe one about the explorer, fitting.\n\nEach leaf I turn sheds a small drift\nonto the desk. The librarian won't notice.\nOr she will, and say nothing,\njust shelve it again with the others,\nthis borrowed thing salted and specific,\ncarrying someone's afternoon\nin its binding.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 17,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000882",
+      "topic": "a broken umbrella in a subway grate",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "What Falls Through",
+      "poem": "I was somebody's Tuesday morning.\nSilk canopy, bamboo ribs\u2014\nthey paid good money at that shop\non Madison. I remember the hand,\nwarm leather glove, the way\nshe tilted me against her shoulder.\n\nThen the escalator. Then the stumble.\nMy fabric caught on something sharp.\nOne rib snapped like a bone.\n\nNow I am geometry:\nmetal teeth below, rain above,\nand me folded into this dark slot\nwhere commuters' eyes never land.\nThe grate holds me partially\u2014\none spoke through the diamonds,\nthe handle dangling into nothing.\n\nPeople step around the puddle I've become.\nNobody retrieves what's broken here.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 18,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001161",
+      "topic": "a pear tree beside a cemetery road",
+      "form": "imagist poem focused on concrete details",
+      "title": "Pear Tree, Cemetery Road",
+      "poem": "The trunk splits at knee height,\neach limb reaching separate.\nLichen maps the bark\u2014\ngrey continents on brown.\n\nOne branch hangs lower,\nweighted with fruit.\nThe pears hang green,\nhard as fists.\n\nBeyond the iron fence,\ngrass between graves.\nA stone reads 1947.\n\nThe tree bears anyway\u2014\nno ceremony,\njust the ordinary work\nof skin thickening around seeds.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 19,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000960",
+      "topic": "a piano left in an abandoned house",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Steinway in Maple Street",
+      "poem": "The keys turned yellow like old teeth.\nDust sat thick on the fallboard.\nSomeone left in a hurry\u2014\nsheet music still clipped to the stand,\na grocery list folded inside.\n\nThe bench held the indent\nof whoever practiced here.\nTheir fingernails had scratched\nthe ivories. A coffee ring\nstained the mahogany leg.\n\nMice nested in the pedals.\nThe strings had gone slack.\nWhen I pressed middle C,\nit made no sound at all,\njust the feeling of something breaking\nthat was already broken.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 20,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001020",
+      "topic": "a dry fountain in a public square",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Fountain Downtown",
+      "poem": "A kid tosses gum wrapper in the basin.\nIt settles on cracked concrete, no water to carry it away.\nThe pump broke in '09, someone says at the coffee cart.\nNobody fixed it.\n\nNow pigeons land on the rim, their feet leaving prints\nin accumulated dust. A couple sits on the edge,\nsharing earbuds, not looking at each other.\nThe girl kicks her legs. Her sneaker sole is worn.\n\nBy evening, the fluorescent lights flicker on above it.\nA homeless man sleeps in the bowl,\nhis jacket bunched under his head.\nThe city installed benches around it last spring.\n\nPeople sit. They scroll. They wait for buses.\nThe fountain holds nothing but the weight of being looked past,\na sculpture of what stopped working,\na place everyone knows but nobody sees.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

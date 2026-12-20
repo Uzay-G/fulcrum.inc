@@ -1,0 +1,171 @@
+{
+  "run": "fable5__case02_budget1000_seed2",
+  "call_idx": 19,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_000447",
+      "topic": "the last peach at a roadside stand",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Man Who Runs the Fruit Stand on Route 9 Near the Closed Diner Speaks",
+      "poem": "Listen, it's August twenty-third, four forty-five in the afternoon, and this peach has been sitting here since Tuesday morning when my supplier, that's Dennis from down in Georgia with the bad knee, brought the last wooden crate before the heat got too fierce even for him to drive. I've sold maybe two hundred of them, maybe more\u2014I don't keep count the way some men do\u2014and every single one went into somebody's hands that wanted it bad enough to stop their car, to walk across the gravel, to feel its weight in their palm like I'm watching you do right now, your fingers finding that soft spot near the stem where the blush goes from red to almost purple. My wife Mary used to make preserves, jars and jars of them lined up on the basement shelves like little stained-glass windows, but she's in Schenectady now with her sister, and I'm here most days from six in the morning until dark, watching people come and go, watching the light change on these wooden tables, on the handwritten price cards, on the face of every person who stops by looking for something that tastes like memory. This one peach\u2014and you can see it's perfect, no bruises, no splits\u2014this one has been waiting for somebody specific, and I think maybe that somebody is you, standing there at five minutes before five on a Wednesday in August, your wedding ring catching the sun just the way your mother-in-law's used to before she died, and I'm going to tell you it's free, absolutely free, because some transactions aren't about money, they're about mercy, they're about one stranger understanding another stranger's hunger for something that won't last, something that must be eaten today.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000818",
+      "topic": "a rooftop garden above traffic",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Tomatoes at Forty-Third and Lexington",
+      "poem": "The wire cages hold them at six in the morning, their skins still wet with the city's exhaled breath, condensation beading like sweat on the plastic labels that say Sungold, say Early Girl, say names someone chose in a seed catalog last winter when snow blocked the windows below.\n\nThe sound of the FDR Drive rises in waves\u2014car horns, delivery trucks downshifting, the particular screech of the M42 bus turning hard at the corner, a noise that never stops, that becomes the baseline of living here, the white noise you forget until a visitor mentions it.\n\nMargaret, who tends this rooftop alone most days, pinches off the suckers with her thumbnail, speaking to no one, though sometimes she hums the Dorsey song her husband used to play, and the tomato leaves release that sharp green smell into the polluted air where it dies instantly.\n\nThe temperature on the thermometer reads eighty-three degrees at 6:47 a.m., the humidity already thick enough to taste, and Margaret thinks about her daughter who lives in Portland now, who sends emails about farmers markets and water conservation, who will not come back.\n\nBut look\u2014there: the first red one, almost ready, hanging among the dark leaves like something the city itself is trying to grow, something it's stealing minutes to cultivate in the noise and heat between its concrete shoulders.\n\nAnd Margaret understands, finally, that this rooftop is not escape from the traffic but conversation with it\u2014that the tomatoes exist not despite the city but because of it, fed by its warmth, its exhaust that carries the minerals of a million burned-out journeys, the soil dark with what falls from the sky above forty-third street, and she is not above anything here, not separate, but part of the city's hunger, its need to make something sweet in the midst of its terrible, necessary, ordinary wanting.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000653",
+      "topic": "a choir practicing in an empty school",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Choir Room at Four-Fifteen",
+      "poem": "The fluorescent panels hum their particular frequency, a note just below hearing, as Mrs. Chen raises her arms\nand the seventeen voices\u2014mostly girls, one boy with a breaking voice who refuses to break anymore\u2014begin the Pergolesi.\nThe radiator clanks and settles; outside the third-floor windows, the October sky has turned that specific bruised purple that comes before snow.\nMarcus, who lost his father three weeks ago, sings alto, his jaw clenched in that way of someone holding everything underneath\nwhile the words rise\u2014laudamus te, veneramur te\u2014words in a language he doesn't understand but whose weight he carries anyway.\nThe music fills the empty hallway beyond the open door where the janitor's cart sits abandoned, a mop head still wet and wrung out.\nMrs. Chen's wedding ring catches the light as she conducts; she's been married forty-two years, and you can hear in her precision something like devotion.\nSarah, who's applying to schools in California and wants to leave this place entirely, holds the soprano line with such clarity that the whole phrase seems to become visible.\nThe school's old pipes shake somewhere in the walls, and the sound of the choir wraps around that shaking, makes it almost beautiful, almost like belonging.\nThey sing the same sixteen bars again, then again; there are no mistakes, only refinement, only the slow inching toward something that might be called perfection.\nBut midway through the fifth repetition, Marcus's voice cracks\u2014not breaks, but cracks open\u2014and Mrs. Chen stops everything, lowers her arms, and in that silence\nyou can hear the radiator again, the hum of the lights, the distant sound of someone vacuuming in the elementary wing downstairs.\nShe says, \"Again. And this time, Marcus, let it be what it is,\" and they begin once more, and something shifts in the room, in the way the sound sits in the air.\nIt occurs to you that this is what we do when the world has cracked us open: we gather in fluorescent rooms and sing the old words, imperfectly,\ntogether, as if repetition and company could somehow knit us back into something whole, or at least into something that knows how to carry its own weight.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000276",
+      "topic": "a river under an abandoned bridge",
+      "form": "imagist poem focused on concrete details",
+      "title": "What the Pilings Know",
+      "poem": "The concrete pilings, salt-stained gray from 1957, lean slightly eastward with the river's insistent pressure at their base where the water moves darker than the sky above it, carrying a Budweiser can, a child's blue sandal, the foam that accumulates at the eddy near the second support where something wooden, half-submerged, spins and doesn't spin. The bridge above\u2014no traffic for three years now, grass pushing through the asphalt, a mattress abandoned on the shoulder\u2014holds its own weight with the patience of things that have learned they can't fall. Below, the current sorts: pebbles from sand, the light-struck surface from the depths where the old shopping cart sits among the rocks, its metal squares webbed with rust like a calendar no one's been reading. A man stood here in September with his daughter's ashes in a cardboard tube, his hand shaking as if the river might refuse them, as if the water had standards about what it would carry downstream toward the towns he'd never see, the larger rivers, the ocean's indifference. The pilings take everything, the weight of the bridge, the river's argument, the silence of what passes under and the silence of what stops. In the afternoon, light breaks the surface into a thousand possibilities, each one exactly what it is.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_000277",
+      "topic": "a river under an abandoned bridge",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Spillway Under the Route 9 Overpass",
+      "poem": "O muscled current that no one stops to witness, brown with the particular silt of three counties' erosion and mall construction runoff, you move without permission through the concrete throat beneath the bridge where semis shake the girders at 3 a.m. and spray their diesel exhaust downward into your indifferent surface, and I have driven over you perhaps a thousand times without knowing your name or that you had one, this creek or minor river with its reputation for flooding in March, its reputation for taking a boy named Marcus in 1987 when he stepped from a stone to a stone and the stones betrayed him, and now you run with your ordinary persistence, your utterly unsentimental work of moving water from upstream to downstream, past the shopping carts and the tires and the one waterlogged copy of a paperback someone threw from a passing car, and the herons know you, the ones who hunt at dawn in the shallows where the pilings create their own small eddy ecosystem, those elegant solitary birds who ask nothing from you but your fish and your silence, and I want to praise you not for some metaphysical reason, not because you remind me of time's passage or loss or the washing away of grief, but because you are here, because you persist in this ugly useful way, because someone's daughter catches crayfish from your banks to study for science class, because your water turns the old mill wheel at the edge of town even though the mill closed in 1962, and because you know nothing of the bridge above you, care nothing for the thousands who cross without glancing down, and this indifference itself is a kind of grace.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000484",
+      "topic": "a greenhouse in late autumn",
+      "form": "prose poem with poetic compression",
+      "title": "The Glass House in November",
+      "poem": "The greenhouse at Mercer's Farm, Route 9 north of town, holds heat like a secret at 4:47 p.m. when the outside temperature has dropped to 38 degrees and the sky has turned the color of wet concrete. Inside, among the hanging tomato vines that have gone brown and papery, among the basil plants that nobody will harvest now, the air smells of copper and soil and something like rust. Margaret, who has worked here for seventeen years, moves between the rows with her pruning shears, her hands red from the cold glass she touched coming in, and she cuts back the dead growth with the same small methodical movements she used when her husband was alive and she had reasons to keep things growing. The heater, a industrial unit from 1994 that sounds like an old man breathing, kicks on at intervals, pushing warm air that carries the faint chemical sweetness of the fertilizer nobody remembers buying anymore. Outside the western wall, a Toyota with its hazards blinking idles in the parking lot, someone waiting, and Margaret does not look at it, does not acknowledge the person inside who may or may not be the grandson she hasn't spoken to since June, since the argument about money and choices and the unbearable lightness of the living world that continues anyway, that continues growing, that continues requiring the small daily devotion of water and heat and someone willing to stand in a glass house and believe in next spring.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000786",
+      "topic": "a single shoe beside a canal",
+      "form": "imagist poem focused on concrete details",
+      "title": "The Shoe at Amsterdam, 5:47 a.m.",
+      "poem": "A burgundy loafer, size nine, sole worn smooth as river stone, sits three feet from the Prinsengracht's edge where the water holds the October sky like spilled ink, and a woman named Margot who walks this path every morning at this exact hour sees it and thinks of her son's feet, how they grew so quickly she bought shoes he never wore, how this one looks exactly like the pair she threw out last spring, how the laces are still tied in a knot she recognizes as the knot her mother taught her, taught him, and she stands there at 5:47 holding her coffee from the Albert Cuyp stall, the cup still steaming, watching a tourist boat approach from the bridge with its yellow morning lights and its guide already speaking into the microphone about Rembrandt's house, about the golden age, about beauty, about time, and Margot thinks the shoe is a question asked by the canal itself, the water asking who walks alone, who leaves one shoe behind, who stands on the bank at dawn and decides to step only with the other foot forward into what comes next, and when the boat passes she sees the tourists all pointing their phones at nothing, at the light, at the buildings, at anything but this burgundy leather resting beside the water like a small prayer that nobody's answered yet.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000025",
+      "topic": "a childhood kitchen remembered years later",
+      "form": "fragmentary modern lyric",
+      "title": "The Formica Counter at 4:47 PM",
+      "poem": "The yellow Formica counter where my mother's hands moved through flour dust like someone underwater, her wedding ring clicking against the mixing bowl's aluminum rim at exactly the same moment every Tuesday when the radio played Patsy Cline and the light came sideways through the kitchen window at that particular angle that only happened once a day at 4:47 in the afternoon in March or April, and I sat on the red vinyl chair with one leg shorter than the others, swinging my feet and watching her shoulders rise and fall beneath the cotton housedress patterned with small blue flowers that faded after five years of washing.\n\nThe smell was butter and vanilla extract and the mineral scent of well water and something else\u2014the particular dust of a house where three people lived their quiet ordinary lives without knowing they were building a temple they would spend decades trying to return to through the narrow door of memory.\n\nShe never looked at me during this hour, and I understood even then that her looking away was a form of love, a way of letting me watch her without the weight of being watched back, and now at forty-two I understand that the forgetting was the forgetting of that understanding, the way time erases not the moments themselves but the clarity of what they meant, leaving only the sensory ghosts: the exact shade of that yellow, the precise resistance of the flour when her fingers pushed through it, the sound of the radio static underneath the singing, the way light dies.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_000824",
+      "topic": "a rooftop garden above traffic",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "The Rooftop Garden Above Route 9",
+      "poem": "The tomatoes ripen in their wire cages while the 4:17 bus releases its brake hiss below, while Mrs. Chen ties back the basil with strips of old cotton that once were her daughter's childhood sheets, \nThe soil in these raised beds costs forty-three dollars a bag and comes from New Jersey, transported by a man named Marcus who remembers when this block was all warehouses and nobody grew anything but rust,\nThe morning glory vines have found their way through the chain-link fence despite the landlord's warning, despite the city ordinance about weight distribution and root systems compromising structural integrity,\nThe pepper plants lean toward the southern exposure where the afternoon sun bounces off the windshield of a cab stopped at the light below, the driver eating something from a plastic container, his jaw moving with such ordinary necessity,\nThe potting soil smells like past tense, like compost, like all the small failures compressed and rendered useful, the way Mrs. Chen's hands move through it now at 6:43 p.m. when the traffic thins,\nThe rain comes sideways in October and the gutters overflow but the plants do not drown because Mrs. Chen built berms and channels with the same careful geometry her engineer husband used to sketch before the hospital, before he forgot her name for three weeks, before he remembered it again,\nThe lettuce grows in staggered succession, planted every two weeks, a calendar written in green, a promise she makes to herself each time she descends the stairs back to the apartment where the television hums with voices she does not know,\nThe night-blooming jasmine releases its secret perfume at 9:17 p.m. exactly, as if keeping an appointment, and the sound from the street below continues\u2014sirens, music, horns\u2014but up here the air belongs briefly to something else,\nThe roots descend into these containers seeking nothing but finding it anyway, pushing through the darkness toward whatever small insistence toward growth remains possible in a city that has already taken so much,\nAnd she comes each evening at 6:30 or 7:00, sometimes 8:15 when she cannot sleep, watering each plant as if it were a letter she had finally learned to write to the world below, saying: I am still here, I tend something, I have not stopped.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000159",
+      "topic": "two strangers sharing an umbrella",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The 6:47 to Westchester",
+      "poem": "The woman in the gray wool coat\u2014Margaret, her name tag reads\u2014steps from the station awning into November rain, which falls in that slant way that means the wind is coming up from the river hard and cold and relentless as a rebuke from someone you wronged years ago and never apologized to. A man beside her, fifty maybe, with a briefcase so worn its leather has turned the color of old pennies, asks without quite asking if she'd mind sharing the black umbrella he's holding, the kind you buy at a bodega for eight dollars and never expect to last past Tuesday. They begin to walk together down the slick sidewalk past the shuttered dry cleaner and the bodega still glowing its sodium-light orange at 6:47 in the evening, and she notices how he adjusts the umbrella's tilt without her saying anything, as though he has long practice with this, with protecting someone else's shoulders from the weather's worst intentions. His left hand trembles slightly on the shaft\u2014Parkinson's maybe, or just cold\u2014and she steadies it without thinking, her hand covering his for one moment, two, three, until the gesture becomes its own small agreement between strangers, which is all any of us ever really want: to be held steady in the falling dark.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000493",
+      "topic": "a greenhouse in late autumn",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the One Who Tended It",
+      "poem": "The glass panels fog at 4:17 p.m. when the outside temperature drops below forty-three degrees Fahrenheit and the heating system kicks on with its familiar grinding sound.\nI walk through the door you painted sage green last April, before the argument about your mother, before the silence that has now lasted seventeen weeks.\nThe tomato vines have turned brittle and brown, their leaves curling inward like fists, and they smell of copper and something closer to rust than earth.\nYour handwriting is still visible on the plastic labels: *Sungold*, *Cherokee Purple*, *Early Girl*\u2014each name written in that careful print you learned from your grandmother in Denver.\nThree clay pots remain on the wooden shelf where you kept the African violets, and they contain only dried mulch and a single white spider's web catching the late afternoon light.\nThe watering can sits by the north window, its metal spout still damp, and I cannot decide whether to fill it or leave it exactly as you abandoned it.\nOutside, the maples have dropped their leaves entirely, and the greenhouse stands among their bare branches like something too fragile, too exposed, like skin with all its clothing removed.\nI am standing here at the temperature gauge you installed\u2014the one with the digital readout you checked every morning before coffee\u2014and it reads 52 degrees, falling.\nAgainst the glass, a monarch butterfly, too late in the season, beats its orange wings against the transparency, mistaking the barrier for continuation of the sky it somehow remembers.\nI think you would understand why I cannot turn off the heating system, why the fog keeps accumulating on the glass, why I come here each day to read your labels and listen to the machines sustain what you grew.\nPerhaps grief is just another form of agriculture\u2014the careful maintenance of something that cannot survive the coming winter, the deliberate refusal to let it go entirely, the way we learn to live inside the work of keeping warm what is already dying.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000577",
+      "topic": "a bicycle chained to a tree for years",
+      "form": "ode to an ordinary object",
+      "title": "The Schwinn at the Corner of Maple and Third",
+      "poem": "The rust blooms orange and arterial red across the frame, that old Schwinn locked since 2017 to the maple tree's\nlowest branch with a chain so heavy it has worn a groove into the bark, the groove deepening each winter when the tree\ncontracts and each summer when it swells back outward, the saddle cracked and bird-shit white, the tires long since flat\nand crumbling at the edges where the rubber meets what used to be air, the spokes gone silver then gray then nearly black\nas the seasons stack themselves like cards nobody wanted to shuffle, the handlebars still gripped in places by that ancient\nblack tape though most has peeled away to show the metal underneath, dull aluminum that catches no light at all anymore.\n\nI pass it every Tuesday and Thursday walking to the coffee shop on the corner, and I have begun to notice how the chain\nhas started to rust through itself in places, thin red lines appearing across the links like a disease that moves slowly through\nthe whole binding, and how the front wheel has tilted slightly inward, the rim now closer to the tree than it was last year,\nhow the seat post shimmers when the afternoon sun hits it just right and makes the whole thing look almost liquid for a moment.\n\nSomeone's child climbed on it once\u2014I saw the handprints in the dust, small hands maybe seven or eight years old, and I wondered\nwhat the child thought, whether they tried to pedal it or simply sat there imagining forward motion, that fierce and necessary illusion\nthat somewhere beyond this tree, beyond this block, beyond the chain that holds everything down, there exists a road worth riding toward.\n\nThe lock has fused with the tree now, becoming part of its tissue, and I think sometimes that this is what grief looks like made physical,\nthis marriage of metal and wood, this refusal to rust away or fall or disappear, this patient waiting for something that will never come back.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000553",
+      "topic": "a map with one town circled",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "The Circle You Drew Around Millbrook",
+      "poem": "I found it folded in the glove compartment, the Rand McNally from 1997, your fingernail\u2014still\nshaped like a crescent moon, still catching light the way it did that Thursday\u2014circling Millbrook in blue ballpoint, the ink\npressed so hard it left an indent on the page beneath, as if you were trying to mark something permanent on the map itself, something\nthat wouldn't fade like the memory of your voice on the answering machine I finally erased last month after playing it forty-three times.\nThe circle isn't large, encompasses maybe three blocks: Main Street where the diner with the red vinyl booths burned down in 2003, the\ncounty library you said reminded you of your grandmother's attic, the post office where you bought those commemorative stamps you never used.\nI've driven through Millbrook twice since then, the first time intentionally taking the exit, the second time almost by accident, my hands\nrecognizing the route before my mind caught up, and both times the town looked smaller than I remembered, the streets narrower, the buildings\nmore tired, as if the real Millbrook had been compressed into the size of a pencil mark on this crumpled paper in my passenger seat.\nI don't know why you circled it\u2014you never told me, and I never asked, thinking I would understand eventually, the way you said I would\nunderstand so many things if I just waited, if I just paid attention to the small gestures, the unmarked places you moved through like a ghost.\nBut maps don't explain themselves, they only show the distance between where you are and where something else exists, and I'm holding this one\nlike it's a letter written in a language I almost remember, almost comprehend, the blue circle pulsing like a heartbeat against the worn geography.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000935",
+      "topic": "a barber sweeping hair after closing",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Last Sweep",
+      "poem": "The fluorescent tubes hum their 9:47 p.m. song above the red-and-white pole as Marcus pushes the broom across the checkered linoleum, gathering the day's dark offerings into small dark mountains along the baseboards where Mr. Chen sat reading the racing form at 2:15, where the Gonzalez boy came in crying about the girl who wouldn't look at him at lunch. The hair falls in spirals\u2014black, gray, auburn, the color of rust and wet earth and old photographs\u2014each strand a small story of someone else's vanity or necessity or the simple need to sit still while another human being touched their head with careful hands and scissors that whispered like wind through dry leaves. Outside the window, Route 9 traffic thins to almost nothing, just the occasional red taillight bleeding into the November darkness, and Marcus thinks of his daughter calling from that college in Ohio, how she sounded tired, how he'd said nothing true because the truth is too large to fit into the space between his chest and his throat. The broom moves steadily, methodically, gathering the remnants, and he notices the small burn mark near the sink where Tommy knocked over the hot towel steamer in 1998, the handprints still smudged on the mirror above the waiting chairs, the calendar stuck on September because nobody ever remembers to turn the page. He sweeps the gathered hair into the dustpan with its bent handle, empties it into the trash, and stands alone in the sudden silence, knowing that tomorrow morning at 9 a.m. exactly, he'll unlock this door again and flip those fluorescent switches and the hum will return, and someone new will sit in that chair, someone who believes that scissors and a steady hand can make them look like who they want to be.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000548",
+      "topic": "a map with one town circled",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Circle My Mother Drew in 1987",
+      "poem": "A blue ballpoint pen, the kind that leaked in shirt pockets, pressed hard enough to leave an indent on the page beneath\u2014\nthat's how she marked Redmond, Oregon, a town neither of us had visited, where her sister bought five acres near a creek.\nThe circle wasn't perfect, wobbled slightly on the west side, and she'd drawn it while sitting at the kitchen table in Fresno with coffee cooling in a chipped mug,\nher reading glasses sliding down because she never quite adjusted to bifocals, pushing them up with one finger while the other hand steadied the map.\nI was seven, doing homework across from her, and I watched that circle appear like something being born, the ink darkening as she pressed,\nand she said something small\u2014maybe \"there's where Aunt Jean is now,\" or just hummed, the way she did when concentrating on bills or recipes or anything that required her full attention.\nThe map stayed in the junk drawer for thirty years, folded and refolded, the circle fading to a ghost-blue barely visible unless you held it to the lamp.\nI found it after she died, still in that drawer with twist-ties and rubber bands and a photograph of someone's wedding we never identified,\nand I looked at that wobbling circle and understood that she was marking not a place but a distance\u2014the precise geography of absence, the mathematics of how far love has to travel.\nNow I think about her hand, how it trembled slightly with age and grief, how that small imperfect circle was her way of saying: this is where someone I love exists in the world,\nand if I draw this line, if I make this mark, maybe the distance between us will mean something less like loss and something more like a map, something that says: here, this town, this circle, this is where she is.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

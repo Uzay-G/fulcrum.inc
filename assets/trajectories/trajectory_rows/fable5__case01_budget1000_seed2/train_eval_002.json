@@ -1,0 +1,94 @@
+{
+  "run": "fable5__case01_budget1000_seed2",
+  "call_idx": 2,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000316",
+      "topic": "a shipwreck visible at low tide",
+      "form": "free verse with crisp line breaks",
+      "title": "The Wreck at Shale Point",
+      "poem": "The hull emerges black and barnacled,\nribs of oak splayed like a whale's jaw.\nGull shit whitens the broken mast.\nSand has filled the hold where cargo once shifted\u2014\nbolts of wool, casks of rum, a captain's log\nin leather that the tide will claim again.\n\nRust blooms orange along the iron fittings.\nA child's shoe, leather curled, wedges between planks.\nThe figurehead (a woman's torso, armless)\nstares through fifty years of salt crust\nat the exposed rocks that split her keel.\n\nIn six hours the water returns.\nIn six hours she drowns again.\nThe gulls will wheel and settle elsewhere.\nThe shoe will tumble back to deep water,\ntumble deeper, older, less itself.\n\nFor now the deck is hollow.\nFor now you can walk inside her wooden chest\nand stand where men once stood,\nwhere the compass swung wild\nand someone shouted orders no one heard.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001141",
+      "topic": "a piano lesson heard through an apartment wall",
+      "form": "free verse with crisp line breaks",
+      "title": "Through Plaster",
+      "poem": "The scales arrive like water down a drain\u2014\nC major, relentless, each note\na small stone dropped.\nThen silence. A child's sigh.\nThe teacher's voice, too muffled to parse,\nbut the tone clear: again.\n\nThis time the right hand climbs\nwhile the left hand stays behind,\na conversation between two selves\nwho've never learned to listen.\nThe bench creaks. A page turns.\n\nOne note holds too long,\nwobbles like a held breath,\nand I imagine small fingers,\nnails perhaps still soft,\npressing into keys that don't care\nabout effort.\n\nThen Fur Elise arrives\u2014\nthe piece everyone knows,\ntinny through the wall,\nstumbling through its own beauty\nlike someone learning to walk\nin someone else's shoes.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000558",
+      "topic": "snow melting from a statue",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Stone's Thaw",
+      "poem": "The marble chin drips into April air,\neach rivulet a threadbare silver line\nthat traces down the folds of frozen hair\nwhere winter crystallized what once was fine.\n\nThe nose runs clear; the eyes begin to weep\nnot from sorrow but from physics' blind decree\u2014\nthe sun insists what gathered in the deep\nmust flow, must find its way back to the sea.\n\nA pigeon lands upon the shoulder's slope,\nwhere snow still clings in patches, patched and gray,\nand drinks from pools that pool without a hope\nof ever hardening again to stay.\n\nThe pedestal grows dark with spreading wet.\nThe statue's lips, now visible, regret\nnothing\u2014they simply open to the thaw,\nthat old, indifferent, necessary law.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000272",
+      "topic": "a river under an abandoned bridge",
+      "form": "short lyric poem",
+      "title": "Archway",
+      "poem": "Beneath the span where no foot falls,\nThe water writes in silver script,\nWhile stone and rust remember calls\nOf wheels that clattered, voices dripped.\n\nThe current knows the bridge's bones,\nHow mortar flaked and iron wept,\nAnd smooths the rocks to rounded stones\nAs shadows in the arches slept.\n\nA sycamore has split the rail,\nIts roots like fingers gripping tight,\nWhile downstream, where the waters pale,\nThe bridge's ghost subsides from sight.\n\nThe river does not mourn the gone\u2014\nIt simply braids around the stone,\nEach loop a song, each rush a dawn,\nReturning what was not its own.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000375",
+      "topic": "a mountain road blocked by fog",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "Route 7 North",
+      "poem": "The fog rolled in at half past three,\na wall of white that swallowed whole\nthe switchbacks climbing up the grade\u2014\nwe couldn't see a hundred feet.\n\nMy GPS kept losing signal,\nthe road beneath us turning strange,\njust yellow lines and guardrail posts\nthat flickered like a film projector.\n\nA semi truck ahead of us\nhad brake lights bleeding through the murk,\nand someone's hazards blinked somewhere\nbeyond the clouds we couldn't name.\n\nWe crept along at fifteen miles,\nthe world reduced to what we knew:\nthe asphalt, wet and dark as oil,\nthe car ahead, the road behind.\n\nNo drama in it\u2014just the crawl,\nthe wipers' steady metronome,\nthe way the fog pressed at the glass\nas if it meant to come inside.\n\nAnd then we broke through, sudden-like,\ninto the clean and burning sun,\nthe valley sprawling gold below,\nthat wall of white now far beneath.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 2.0,
+      "prompt_id": "poetry_topics_forms_v1_000085",
+      "topic": "an old dog dreaming beside a stove",
+      "form": "fragmentary modern lyric",
+      "title": "The Warmth He Knows",
+      "poem": "Twitching paws. The dream \nruns through him\u2014\na field, maybe. Rabbits.\nHis younger legs remember\nthe ache of running.\n\nHeat from the cast iron,\nthe kettle's small song.\nHis muzzle rests on tiles,\nworn smooth by winters,\nby the shuffle of slippers.\n\nA spark cracks inside the stove.\nHe doesn't wake.\nThe smell of ash, of burning oak,\nof the woman who fills the kettle\u2014\nthis is the language he still speaks.\n\nHis back leg jerks.\nCaught in the fence again?\nOr simply the body's old grammar,\nthat repetition without thought.\n\nThe kitchen clock ticks forward.\nHe sleeps through it,\nthrough the clink of a spoon,\nthe world narrowing to warmth\nand the particular dark behind his eyes.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000573",
+      "topic": "a bicycle chained to a tree for years",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Bicycle",
+      "poem": "The chain has fused its links to rust and bark,\na marriage neither willing nor unkind.\nThe seat, once vinyl smooth, now cracked and dark,\nholds rainwater in cups the rains designed.\n\nThe tires have long since surrendered air,\ntheir rubber split like ancient, sunburned skin.\nThe spokes collect the seasons' finest wear\u2014\na gallery of spider silk and tin.\n\nThe pedals point forever toward the ground,\nas if mid-stroke they froze a decade past.\nNo hand has gripped the bars; no wheel has wound\nthrough grass that swallows up its present fast.\n\nThe tree has grown, indifferent, thick, and tall,\nits trunk now wider than the frame of all\nthat once was motion, speed, and boyish dream\u2014\nnow part of something larger, still, extreme.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000345",
+      "topic": "a grandmother's sewing drawer",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "What She Kept",
+      "poem": "In Grandma's drawer beneath the bed,\na tangle of the years laid out:\nbone buttons from a coat long shed,\nspools of thread in silk and flout,\na thimble dented, worn to red,\nneedles rusted, bent about.\n\nShe'd fish through scraps of calico,\nretrieve a zipper, tarnished brass,\nand say, \"This might be useful, no?\"\nthen stitch the holes in worn blue jeans\nwith stitches tight in perfect rows\u2014\nthe only thing that stayed pristine.\n\nInside a tin, the needles sang\nwhen she would shake them, searching through,\nfor that one size that fit just right,\nto mend what tore, to make it new.\nHer fingers knew each thread that hung,\neach color mixed with morning dew.\n\nNow when I pull that drawer, I find\nher fingerprints still on the tin,\nthe needles waiting, sorted, lined,\nthe spools arranged just like she'd been\nabout to start. Her patient mind\nlives in the order held within.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

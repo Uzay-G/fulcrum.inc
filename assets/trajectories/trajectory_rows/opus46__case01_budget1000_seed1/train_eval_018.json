@@ -1,0 +1,226 @@
+{
+  "run": "opus46__case01_budget1000_seed1",
+  "call_idx": 18,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000045",
+      "topic": "moss growing over a broken machine",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Caterpillar Tractor at Millbrook Farm",
+      "poem": "The John Deere sat in Millbrook's east field,\nIts green paint cracked like old dried skin,\nWhere moss grew thick as mold on bread,\nAnd nothing moved within.\n\nThe hydraulic arms had seized and froze,\nThe bucket full of rust and rain,\nWhile chartreuse velvet crawled across\nThe engine block's domain.\n\nBy June the spores had claimed the seat,\nThe steering wheel, the fuel cap's thread,\nA living blanket, soft and wet,\nHad dressed the copper dead.\n\nThe farmer's son walked past one dawn,\nSaw what the years had made of steel\u2014\nNot sorrow in that verdant spread,\nBut something he could feel.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000007",
+      "topic": "a train station after midnight",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Ticket Booth at 2 A.M.",
+      "poem": "O scratched Plexiglas shrine where no one stands,\nYour fluorescent hum the only prayer said\u2014\nI praise your slot that swallows crumpled hands,\nYour metal tongue dispensing dreams instead.\n\nThe moths have claimed the corner of your light,\nTheir dusty wings map routes they'll never take.\nInside, the printed schedules curl and fight\nAgainst the heat your bulbs refuse to slake.\n\nWhat pilgrim pressed their forehead to your pane\nAt three o'clock and wept for Cleveland's rails?\nWhat widow bought a one-way ticket's pain,\nThen changed her mind between the metal scales?\n\nYou stand unmanned, indifferent, small, sublime\u2014\nA god that only counts out loss and time.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000395",
+      "topic": "a radio playing in another apartment",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Neighbor's Frequency",
+      "poem": "Through plaster thin as parchment burns a voice\u2014\nsome late-night DJ with a caramel drawl,\nspinning vinyl scratched by ten thousand plays.\nI know his jingles better than my own\n\nheartbeat at 2 a.m. His station calls\nitself The Blue Meridian. He spins\na Coltrane record warped at the B-side,\nand I can hear the needle skip and catch\n\nlike someone's breath caught in the throat mid-word.\nThe speaker pops. He talks about a diner\non Fifth Street closed since '89,\nhow their pecan pie was \"liquid gold,\"\n\nhis voice thick with the kind of nostalgia\nthat only lives in other people's rooms.\nThen something swells\u2014a saxophone that moans\nlike wind through an abandoned carnival,\n\nand through my wall his sorrow bleeds to mine.\nI press my palm against the plaster cold\nand feel the vibration of his loneliness,\nthat secret life that walls cannot contain.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000808",
+      "topic": "a pianist playing for a silent film",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the Projectionist's Wife",
+      "poem": "My darling, tonight I played for phantoms\u2014\nthe pianist's hands split the acetate dark,\nher fingers like mantises hunting the keys\nwhile Mary Pickford's tears fell without sound.\n\nI watched the reel spin its terrible silence,\nher mouth opening, closing, a fish in a bowl,\nand I understood then why you left me:\nI too have been playing for an audience of air.\n\nThe spotlights caught dust like confetti in hell.\nA title card flickered: \"She loved him madly.\"\nMy left hand trembled on the minor chords\u2014\nnot from passion, but from knowing too well.\n\nBy intermission, the theater had emptied.\nEven the rats had abandoned their velvet.\nI kept playing for you, though you weren't there,\nthe only honest thing a silent man can do.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000737",
+      "topic": "a scarecrow after harvest",
+      "form": "short lyric poem",
+      "title": "The Scarecrow's Autumn",
+      "poem": "The straw man stands in stubbled ground,\nHis burlap face gone gray and stiff,\nWhile crows pick through the chaff around\nHis wooden arms, now bent adrift.\n\nThe button eyes have lost their gleam\u2014\nOne fallen to the frost-hard earth\u2014\nAnd all the small he used to scheme\nAmounts to nothing, stripped of worth.\n\nHis checkered shirt, once stuffed and proud,\nHangs slack as skin on picked-clean bone,\nWhile overhead the migrant cloud\nIgnores what guards what's overthrown.\n\nThe farmer's twine, that lashed him tight,\nNow frays and dances in December's breath,\nA monument to failed fright,\nA scarecrow practicing at death.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000701",
+      "topic": "a locksmith opening a stranger's door",
+      "form": "elegy without overt sentimentality",
+      "title": "The Locksmith's Elegy",
+      "poem": "He slides the pick like a surgeon's probe\nInto the tumbler's dark, corroded throat,\nFeeling for the ledge where springs have soaked\nIn thirty years of rust and dust and doubt.\n\nThe door swings open on its creaking hinge\u2014\nA studio apartment, mail in drifts,\nA teacup filmed with mold, the radiator's gifts\nOf heat long since surrendered to the cold.\n\nHe does not enter. That is not his work.\nHis fingers know the language of the lock:\nThe subtle give, the almost-imperceptible shock\nWhen metal finds its groove and duty's done.\n\nOutside, the winter street spreads gray and wide.\nHe pockets his tools, leaves the key behind,\nAnd does not think of what the cops will find,\nOr who once turned that lock with trembling hands.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000632",
+      "topic": "wild horses near a radio tower",
+      "form": "short lyric poem",
+      "title": "Signal",
+      "poem": "The stallions pick their way through sage and wire,\ntheir hides the color of corroded brass,\nwhile overhead the tower's red eyes fire\nin metronome beats through the alkali grass.\n\nOne mare stops short\u2014her nostril flares at sound,\nthat thrumming in the air like struck tin foil,\nthe electromagnetic hum that shakes the ground\nand makes her want to bolt through mesquite soil.\n\nBut she stays. They all stay. Magnetized or dazed,\nthey graze beneath the crackling metal spine\nthat broadcasts weather into the glazed\nexpanse where their own voices can't define\n\nwhat moves them eastward when the signal peaks,\nwhat pulls them back when silence turns oblique.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000478",
+      "topic": "a crow watching a funeral procession",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the One Who Taught Me Carrion",
+      "poem": "Dear sister, gone three winters now to frost,\nI write from the oak where the hearse passed through.\nThe mourners wore their blacks like crows we've lost\u2014\nbut walked too slow, too straight. Not one of you.\n\nA child dropped gumdrops on the cemetery stone.\nI watched them steam where January sun\nhad turned the marble soft. The mother's moan\nreminded me of how we'd cry for crumbs not won.\n\nThe priest shook holy water like spilled seed.\nI know that gesture\u2014how you'd scatter grain\nbefore the thaw, remembering our need\nfor anything that fell like ash or rain.\n\nThey lowered someone wrapped in satin down.\nI cocked my head. You taught me death's a door\nthat opens upward, sister. In this town,\nI'll watch for you in every carrion store.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_001188",
+      "topic": "a library book returned with sand in its pages",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Returned Volume",
+      "poem": "A book came back with Sahara in its spine,\nEach page a beach where someone's fingers pressed,\nThe margins bloomed with salt-worn, amber shine,\nAnd bookmark sand had nested in the rest.\n\nThe librarian tilted it, and grains\nSpilled out like time itself was leaking through\u2014\nA reader in some desert, or the plains,\nHad carried oceans in the binding's glue.\n\nBetween the chapters lay a story whole:\nOf sunburned hands that turned the weathered sheets,\nOf wind that found its way into the soul,\nAnd dust that clung where paper bends and meets.\n\nWhat shore had claimed this book? What scorched terrain\nMade someone read while sand fell like soft rain?",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000598",
+      "topic": "a fisherman mending a net at dawn",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to My Daughter in the City",
+      "poem": "The net spreads like a mind with holes in it,\nAnd I am threading back what fish took out.\nMy fingers know this knot without a doubt\u2014\nThe same one that your mother's mother knit.\n\nThe dawn comes blue-grey, cold as a fish's skin,\nWhile gulls pick through the kelp for yesterday.\nI wish you saw how light finds every fray,\nHow patient work can make a thing wear thin.\n\nYour letter came. You said the subway roars\nLike something trapped. I think of nets we mend\u2014\nHow damage isn't where the fracture bends,\nBut where we stop attending to the tears.\n\nThe twine is rough. It burns. It smells of brine.\nI tie another knot. I pull it tight.\nCome home. There's work here waiting in the light.\nThis net could use another pair of hands like mine.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000460",
+      "topic": "a clock that stopped during a storm",
+      "form": "fragmentary modern lyric",
+      "title": "The Storm Ate Time",
+      "poem": "The second hand rusted to three-seventeen,\nA copper beetle pinned through its thorax.\nThe storm had teeth\u2014it gnawed the window frame,\nAnd all the clocks in that house went deaf.\n\nThe kitchen's General Electric ticked once,\nThen swallowed its own tick like a secret.\nOutside, the oaks bent backward, skeletal,\nTheir green snapped off and spiraling toward the roof.\n\nShe stood before the stopped face, reading it\nAs though a frozen moment held the answer\nTo why the rain had turned the color of rust,\nWhy everything that moved had come to rest.\n\nThe storm passed. The power did not return.\nTime stayed at three-seventeen for three more days\u2014\nUntil a technician came and spun the dial forward,\nAnd she felt it: the small betrayal of moving on.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000121",
+      "topic": "a farmer listening to distant thunder",
+      "form": "free verse with crisp line breaks",
+      "title": "Storm Gauge",
+      "poem": "The thunder rolls across the August drought,\nA granite voice that splits the anvil sky,\nAnd he stands still between the corn rows, caught\u2014\nHis calloused palm turned upward, dry, and high.\n\nThe barometer on the porch dropped fast,\nThe air tastes copper where the locusts sing,\nHe counts the seconds since the lightning lashed:\nOne Mississippi\u2014two\u2014before the bang.\n\nFive miles out. Perhaps a little less.\nThe dust that filmed his truck bed yesterday\nStill settles on his shoulders, his distress\nMade manifest in how his fingers fray.\n\nHe knows the smell of rain that will not come,\nThe way the clouds bruise purple at their base,\nThe silence after thunder leaves him numb\u2014\nLightning without the mercy on his face.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001043",
+      "topic": "a crane lifting glass above the city",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Crane's Arithmetic",
+      "poem": "A yellow crane suspends a pane of glass\nabove the gridded streets of numbered blocks,\nwhere sunlight fractures into copper locks\nand pigeons veer through light too bright to pass.\n\nThe cable groans. The sheet hangs, luminous,\na altar built from silicon and sand,\nand workers below shield their upturned hand\nas if some benediction fell on us.\n\nBut glass reflects\u2014it does not hold. The sky\ninverts itself in that ascending square,\nand clouds reverse to swim through absent air\nwhile we below grow smaller, caught awry.\n\nI see now: we are the transparency,\nthe pane through which the city sees itself,\nand all our lives are just refracted wealth\u2014\neach moment borrowed, borrowed, never free.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000919",
+      "topic": "a telescope pointed at a cloudy sky",
+      "form": "prose poem with poetic compression",
+      "title": "Aperture",
+      "poem": "The brass tube sweats against your palm, still warm from the attic's dust. You've aimed it at nothing\u2014cumulus the color of wet concrete, stratus that swallows starlight like a drowning man gulps river. Through the eyepiece, the clouds resolve into nothing finer: cotton batting, milk in a glass, the blank back of God's eyelid. Your neighbor's porch light halos gold. A jet's red navigation bulb punctures the murk and vanishes. You adjust the focus ring, grinding glass against glass, chasing definition into deeper gray. The telescope demands precision from a sky that offers only obstruction\u2014only the geometry of your own eye's desperation, the lens's useless hunger. You lower the instrument. The clouds move anyway, indifferent to magnification.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_001151",
+      "topic": "a piano lesson heard through an apartment wall",
+      "form": "elegy without overt sentimentality",
+      "title": "Through Plaster",
+      "poem": "The child's left hand strikes middle C too hard\u2014\na fist against the wall between our lives.\nI know that tremolo, that desperate drive:\nthe teacher's voice, precise and disregarded.\n\nNow scales descend like coins dropped down a well,\neach note a small surrender, then a fight.\nThe metronome clicks out its measured blight.\nSome Hanon exercise she'll never spell.\n\nWeek after week, the same Chopin prelude,\nthe same mistakes at measure seventeen\u2014\nthat syncopated stumble, unforeseen,\nthe pause where confidence has been subdued.\n\nThen silence. Then the thud of the fallboard.\nI wait for next Tuesday. The wall stays hard.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 16,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000188",
+      "topic": "a phone booth in a desert town",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Booth at Amboy",
+      "poem": "The metal box stands blistered red in heat,\nIts handset coiled like a rattlesnake's skull,\nWhere dust has worked the windows into sleet\nAnd spiderwebs hang cotton, dense and dull.\n\nInside, the dial spins to numbers gone\u2014\nA sister's voice from 1987,\nA lover calling back when hope lived on,\nEach click a prayer sent upward, never heaven.\n\nThe desert floor reflects no mercy back.\nThe Joshua trees stand twisted, burnt, askew.\nI feed the coins through slots of copper black\nAnd hear the line go silent, then break through\u2014\n\nMy father breathing, waiting for my voice.\nBut when I speak, the static chooses choice.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 17,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001146",
+      "topic": "a piano lesson heard through an apartment wall",
+      "form": "imagist poem focused on concrete details",
+      "title": "Through the Wall",
+      "poem": "The metronome clicks like a beetle trapped,\nIts brass tongue measuring out the child's mistakes.\nHer fingers strike C-sharp, then slip and collapse\u2014\nThe ivory cracks under seven-year-old weight.\n\nA mother's voice: \"Again. The B-flat's too sharp.\"\nThe bench scrapes concrete-gray against the floor.\nScales ascend like a crow climbing a harp,\nEach note a tack driven through the shared door.\n\nThen silence. The girl's hands rest on the keys\nLike starfish washed up on a white sand beach.\nOne note sustains\u2014a minor third that grieves\u2014\nAs dust motes turn gold in the afternoon's reach.\n\nThe metronome stops. A page turns. She begins\nChopin: fingers stuttering, brittle as twigs.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 18,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000175",
+      "topic": "a garden after everyone has moved away",
+      "form": "fragmentary modern lyric",
+      "title": "The Garden After",
+      "poem": "The tomato cages rust to lace, their wire\nBleeding orange onto soil nobody tends.\nA hose coils like a shed snakeskin, entire\nNeighborhoods away. The fence line bends\n\nWhere the Johnsons' side collapsed last spring\u2014\nNo one hammered it back. Snapdragons\nHave gone feral, their throats blackening\nTo velvet. The brick path's mortar sags and thins.\n\nA shovel leans against the shed, its wood\nGray as old bone. Somewhere underneath\nThe choked-out beds, the bulbs still understood\nTheir signal to emerge. Crocus breaks the wreath\n\nOf dead leaves. One bloom\u2014inexplicable, small,\nViolet\u2014opens its throat toward no one at all.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 19,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000062",
+      "topic": "a lighthouse during a power outage",
+      "form": "short lyric poem",
+      "title": "The Lighthouse Goes Dark",
+      "poem": "The bulb that burned for ninety years went out\nat 11:47 on a Tuesday night\u2014\nno drama, just a filament's collapse\nand thirty miles of coast swallowed by dark.\n\nThe keeper climbed the iron stairs by touch,\nhis palm remembering each rusted whorl,\nand found the lens collecting nothing now\nbut his own breath, fogged against the glass.\n\nBelow, the fishing boats cut slow and wide,\ntheir radar pinging at the empty air\nwhere light had split the fog like a white fist\nand told them: reef, survive, turn left, go home.\n\nHe struck a match inside the lamp room, watched\nthe shadows leap like startled deer across\nthe mirrors, then collapse. The beam, extinct,\nhad taken with it something he could name.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 20,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000435",
+      "topic": "a field where a house used to stand",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "Foundation",
+      "poem": "The cellar holds its breath in August heat,\nA square of dark where nothing grows at all.\nThe field around it spreads so bittersweet\u2014\nRagweed and thistle, dock and ironweed tall.\n\nMy father's Zippo rusted by the stone,\nThe kitchen sink still bolted to the floor.\nI found her reading glasses, bone-white, thrown\nBeneath the lintel of the pantry door.\n\nThe field reclaims what we had staked and burned.\nThe mortgage paid, the photographs all gone.\nThe property taxes still come, unreturned,\nFor land that holds us though we've moved along.\n\nA Whirlpool washer, split like split desire,\nSits cocked among the Queen Anne's lace and vine.\nI strike a match against the rusted dryer\u2014\nThen let it die. I leave it, leave the line.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

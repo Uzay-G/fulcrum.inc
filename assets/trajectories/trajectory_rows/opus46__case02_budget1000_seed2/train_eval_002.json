@@ -1,0 +1,61 @@
+{
+  "run": "opus46__case02_budget1000_seed2",
+  "call_idx": 2,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000833",
+      "topic": "a burned cookbook in a rented room",
+      "form": "meditative poem with a turn near the end",
+      "title": "What Remains",
+      "poem": "The spine splits like a mouth mid-scream,\npages curled into fists. Flour dust\nstill ghosts the margins where someone\n\u2014a woman, I imagine\u2014underlined\n*knead until the dough speaks back*.\nThe photo of beef bourguignon\nhas browned beyond recognition,\nthe meat now the color of the room itself.\n\nI found it wedged behind the radiator,\nspine-up like a bird. The landlord\nwon't say how it got there, only that\nthe last tenant left suddenly.\nI've been reading the burned parts anyway\u2014\nholding each page at an angle to catch the light,\ntrying to reconstruct the ruined recipes.\n*Reduce by half. Season to taste.*\n\nBut here's what stops me:\nin the back cover, a handwritten note,\nstill legible in blue ballpoint:\n*Make this for him on Tuesday.\nHe'll come back.*\n\nThe ink didn't burn.\nSome things refuse the fire.\nI close the book carefully,\nas if waking something.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000064",
+      "topic": "a lighthouse during a power outage",
+      "form": "prose poem with poetic compression",
+      "title": "The Lighthouse at 3 A.M.",
+      "poem": "The beam has gone dark. Not dead\u2014the Fresnel lens still turns, a great eye blinking nothing into the Atlantic. Below, in the keeper's cottage, the backup generator sits cold, its fuel line kinked like a severed artery. The rocks that the light once warned against are now simply rocks again, invisible, patient. A fishing boat passes without seeing. What were once promises\u2014the steady rotation, the measured intervals of brilliance\u2014have become the silence of a machine learning what it means to fail. The lighthouse keeper stands in the circular room, his flashlight small and inadequate, and watches the darkness crowd in from all sides, pressing against the glass like something trying to remember how to break through. Above, the cloud cover thickens. The Atlantic smells of rust and old rope. For the first time in forty years, the light does not refuse the night.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000834",
+      "topic": "a burned cookbook in a rented room",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "What Remains",
+      "poem": "The spine splits like a fish bone.\nPages curl at their edges, brown as old teeth.\nSaffron stains bloom darker now\u2014\ncharred aureoles around a recipe for bouillabaisse\nno one in this room will ever make.\n\nI open to a marked page: beef bourguignon.\nSomeone's pencil check mark, someone's intention.\nThe margin holds a question mark\nand a date: 2003.\n\nTwenty years of smoke and forgetting.\nThe landlord's cigarettes, maybe.\nOr the tenant before me, before the one before,\neach one passing through like weather.\n\nI should throw it out.\nInstead, I read the introduction,\nhow the author learned to cook\nfrom her grandmother's hands,\nhow technique is memory made edible.\n\nThe dedication page is nearly illegible.\nI can make out *To Margaret* and a year.\nNothing else survives the heat.\n\nI place it on the shelf beside the radiator\nwhere it will finish what it started\u2014\nslowly, without ceremony,\nthe way things return themselves to ash.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000316",
+      "topic": "a shipwreck visible at low tide",
+      "form": "free verse with crisp line breaks",
+      "title": "Exposed",
+      "poem": "The hull lists like a drunk's head,\nall green copper and splintered oak.\nBarnacles have written their small mathematics\nacross the wood\u2014thousands of calculations\nthat add up to nothing but weight.\n\nA child finds a brass button\nin the sand, still threaded,\nstill waiting for cloth that burned\ntwo centuries ago.\n\nThe sea drains back.\nEach tide leaves the wreck\na little more naked\u2014\nribs showing, cargo hold\nopening its black mouth.\n\nWhat was hidden becomes\na thing you can walk around,\ntouch with your bare foot,\ntaste the rust-salt of.\n\nThe gulls know something\nabout what belongs to air\nand what to water.\nThey pick at the margins\nwhere the ship stopped being\na vessel and started being\na grave that's forgotten\nit's supposed to be secret.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001141",
+      "topic": "a piano lesson heard through an apartment wall",
+      "form": "free verse with crisp line breaks",
+      "title": "Adjoining Walls",
+      "poem": "Through plaster thin as wafer,\na child's finger finds middle C\nagain, again\u2014a woodpecker\nthat hasn't learned\nthere's nothing there to eat.\n\nThe teacher's voice cuts through:\n*Slower. Listen.*\n\nSo the girl slows.\nA scale climbs like she's counting\nher own ribs.\n\nThen F\u00fcr Elise,\nfractured at the bridge,\na hand too small\nfor that particular longing.\n\nI stand with my coffee cooling,\nmy own apartment silent\nexcept for the refrigerator's\nlow argument with itself.\n\nThe girl stops.\nA door closes.\nHer mother's voice, muffled\u2014\n*You're getting it.*\n\nThe piano lid comes down\nlike a jaw.\n\nI wait in the thick quiet,\nmy cup half-raised,\nfor whatever comes next.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

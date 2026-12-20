@@ -1,0 +1,138 @@
+{
+  "run": "fable5__case01_budget1000_seed1",
+  "call_idx": 25,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000304",
+      "topic": "a museum guard at closing time",
+      "form": "prose poem with poetic compression",
+      "title": "The Last Round",
+      "poem": "The guard whose name is Henry, sixty-three, walks through the Impressionist wing at five forty-five, his rubber soles squeaking against the polished floor\u2014that sound he has learned to love because it means the visitors are gone. He checks that the Monet water lilies hang straight, though they never move. In the gift shop, a child's forgotten mitten lies near the postcard rack, small and brown as a sleeping bird. He passes the marble bench where his wife sat eleven years ago, before the aneurysm, studying a painting of wheat fields and saying nothing. He does not look at that bench anymore. Instead he counts the gallery lights, clicks them off in order, watching each room collapse into grey, into the security of being unwatched. By six o'clock he is alone with the paintings. He locks the north entrance, pockets his keys. Outside, the autumn rain begins. He walks home past the closed storefronts, his uniform collar still stiff, his hands still reaching for light switches that are not there.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000674",
+      "topic": "a city bus crossing a bridge at sunrise",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "The 6:47 AM to Downtown",
+      "poem": "The bus lurches forward past the all-night diner,\nPast Mrs. Chen who clutches a vinyl purse liner,\nPast the construction crew with their thermoses steaming,\nPast the boy whose eyes are half-shut, half-dreaming.\nThe bridge rises up like a gray steel intention,\nAnd no one aboard pays it the slightest attention\u2014\nNot the driver whose knuckles are white on the wheel,\nNot the nurse going home, whose scrubs smell of meal\nTrays and antiseptic and someone else's pain,\nNot the man with the briefcase who's missed the last train,\nNot the woman whose daughter forgot to call back,\nNot the child with the lunchbox, the zip-lock, the snack.\nThe sun breaks the rail-line in bars of pure gold,\nAnd the bridge holds them all, living, terrified, old.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000222",
+      "topic": "a cracked teacup on a windowsill",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Nurse's Break",
+      "poem": "I hold it like a relic, though it's chipped\u2014\nThis cup my mother gave me, glazed in blue.\nThe crack runs through the handle where I gripped\nIt thirty years ago. I'm holding true\n\nTo what she'd want, though wanting seems a sin\nWhen Mrs. Chen downstairs has lost her sight,\nWhen Martinez can't keep the morphine in,\nWhen I've been standing since the previous night.\n\nThe sun finds it just so at four o'clock,\nAnd for one minute, I am not their nurse.\nI'm not the one who has to watch the clock,\nWho bears their pain like some inherited curse.\n\nThe cup is broken. So am I. We sit\nTogether on this sill. And that is it.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000497",
+      "topic": "a notebook left on a bus",
+      "form": "short lyric poem",
+      "title": "The Blue Composition Book",
+      "poem": "A nurse named Sarah left it on the 42,\nHer shift notes scrawled in blue Bic\u2014vitals, too.\nThe seat still held the shape her body made;\nA coffee ring bloomed where her pen had laid.\n\nInside: a widow's name, the room, the date,\nTen days of watching Mrs. Chen await\nHer daughter's call from Singapore\u2014the fear\nThat every breath might be the final year.\n\nSome stranger picked it up at Fulton Street,\nRead Sarah's careful hand, the lines so neat,\nAnd saw the small star drawn beside a line\nWhere Mrs. Chen, at last, had seemed more fine.\n\nThat rider took it to the depot's Lost\nAnd Found, where Sarah claimed it\u2014and the cost\nOf knowing someone cared enough to try.\nShe never asked their name. They passed on by.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000635",
+      "topic": "wild horses near a radio tower",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Signal",
+      "poem": "The sorrel mare picked up her foreleg slow,\nThe tower's red light humming through the snow.\nSix others grazed where static crept and spread,\nTheir breath like small transmissions through the dead\nSage grass, while overhead the cables thrummed\nA frequency that made her teeth go numb.\nShe'd never known a world without that hum\u2014\nBorn here beside the metal, struck half-dumb.\nThe stallion moved upstream toward darker ground,\nBut she remained, attending to the sound,\nAs if the tower spoke a thing she knew,\nA word in steel and distance, strange but true.\nWhen spring comes, she will lead them all away,\nOr stay. The signal does not care or say.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000311",
+      "topic": "a museum guard at closing time",
+      "form": "elegy without overt sentimentality",
+      "title": "The Last Round",
+      "poem": "The guard moves through the galleries at dusk,\nHis footsteps hollow on the polished floor,\nAdjusting frames that no one views at dusk,\nThen locking up the Renaissance once more.\n\nA Vermeer girl pours milk into a bowl\u2014\nThe same blue pitcher, thirty years he's seen.\nHe knows the exact shadows on her shawl,\nThe angle of the light, the space between.\n\nHe checks the cases, counts the chairs, turns off\nThe spots that made the paintings burn so bright.\nTomorrow they'll return. Tonight he'll cough\nAlone, and drive through dark to his small night.\n\nHis wife had loved the Dutch. She's three years gone.\nHe locks the final door. The lights go on.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000090",
+      "topic": "an old dog dreaming beside a stove",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Radiator's Testament",
+      "poem": "The old dog twitches by the kitchen stove,\nHer paws twitch out a pattern born of love\u2014\nShe's running through the meadow near the creek\nWhere rabbits broke like coins around her cheek.\n\nHer owner, Mrs. Chen, sits in her chair,\nWatching the steam rise through the winter air.\nThe dog's gray muzzle trembles with a sound,\nA whimper soft as snow against the ground.\n\nThe stove ticks as it cools, a metronome\nOf all the mornings leading to this home.\nMrs. Chen reaches down to touch her head\nAnd thinks of all the fields where both have fled.\n\nThe dog will wake to find the fire's gone,\nBut in her dream she runs until the dawn.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000923",
+      "topic": "a telescope pointed at a cloudy sky",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Optometrist's Daughter",
+      "poem": "The brass tube aims at nothing but the gray,\nAnd Margaret, who ground these lenses here,\nAdjusts the eyepiece with a steady sway\nAs if precision mattered to the sphere.\n\nHer father's notes still paper up the desk\u2014\nEach focal length, each mirror's minute curve\u2014\nShe reads them like a woman at the brink,\nWhose fingertips remember how to serve.\n\nThe clouds roll past. She does not look away.\nThe scope accepts her eye's insistent need.\nWhat she has always known but could not say\nBlooms clear: the sky was never meant to read.\n\nShe sets the telescope down in the dust\nAnd closes up the shop at last for good.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000709",
+      "topic": "a vending machine glowing in a motel hallway",
+      "form": "prose poem with poetic compression",
+      "title": "The Fluorescent Vigil",
+      "poem": "The vending machine hums its small electricity at 2 a.m., casting a blue-white glow across the motel corridor where Mr. Chen has stopped on his way back from the ice machine, bucket sweating in his grip. Behind the glass: rows of salt, sugar, bright wrappers in perfect alignment\u2014a geometry of comfort he does not need but studies anyway, the way a man might study his own hands to confirm they are still there. His daughter is three doors down with her new husband, sleeping or not sleeping; his wife is gone five years this month. The machine's light catches the worn edge of his wedding band. He presses the button for peanuts\u2014a choice that requires no thought, requires nothing at all\u2014and watches the spiral turn with its small mechanical certainty, the package drop like a small surrender. The hallway smells of carpet cleaner and cigarettes from someone else's room. He stands there longer than necessary, the cold bucket numbing his fingers, letting the machine's hum replace the sound of his own breathing.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000276",
+      "topic": "a river under an abandoned bridge",
+      "form": "imagist poem focused on concrete details",
+      "title": "The Trestle",
+      "poem": "The river moves in pieces\u2014rust-red clay,\nA Sprite can tumbling through the shallows' gray.\nThe bridge's iron girders cast their shade\nIn bars across the current, slowly frayed.\nThe concrete pillar weeps its mineral stain\nWhere thirty years of seepage leaves its chain.\nA child's green bicycle lies in the weeds,\nIts chain as stiff as prayer; the river feeds\nAround it, brown and patient, taking time\nTo smooth what carelessness and rust sublime.\nThe water breaks against a shopping cart,\nAnd seems, for just a moment, to impart\nSome knowledge to the stones\u2014then flows away,\nForgetting what it carried yesterday.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000317",
+      "topic": "a shipwreck visible at low tide",
+      "form": "short lyric poem",
+      "title": "The Wreck at Neap Tide",
+      "poem": "The hull lies bare as ribs when flesh withdraws,\nIts copper sheets turned green as verdigris.\nA child picks through the splintered wooden straws\nAnd finds a boot\u2014one boot\u2014still holding his.\n\nThe timbers smell of brine and rust and tar,\nOf decades pressed between the sand and stone.\nAn anchor chain loops back from where they are,\nEach link inscribed with names of men long gone.\n\nA woman stands apart and does not touch\nThe wreckage that her father's ship became.\nShe knows the weight of not remembering much,\nThe mercy in forgetting someone's name.\n\nThe tide will come and cover it again\nBy evening, when the light turns cold and thin.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000871",
+      "topic": "a broken umbrella in a subway grate",
+      "form": "free verse with crisp line breaks",
+      "title": "Descent",
+      "poem": "The umbrella's skeleton catches the rain\nit meant to stop. One spoke has snapped clean\u2014\na bone that will not mend. Below the grate,\nthe metal teeth hold it like something caught\nmid-swallow. A woman's umbrella, maybe.\nRed fabric still clinging to three ribs.\nThe fourth rib naked, honest, pointing nowhere.\n\nRush hour crowds step over. No one stops\nto fish it out. The grate was never meant\nto keep things. It was meant to let them through\u2014\nwater, leaves, the small breakable objects\nwe drop without looking back.\nTomorrow the rain will fill its dome again,\nand no one will be underneath it.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

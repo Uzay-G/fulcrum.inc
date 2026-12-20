@@ -1,0 +1,226 @@
+{
+  "run": "opus46__case00_budget1000_seed2",
+  "call_idx": 18,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000452",
+      "topic": "a clock that stopped during a storm",
+      "form": "short lyric poem",
+      "title": "The Storm's Arithmetic",
+      "poem": "The clock stopped at 3:47,\nthe second hand caught mid-twitch\nlike a bird against glass.\nOutside, rain hammered the pane\nin its own broken rhythm\u2014\nno seconds, no mercy of increments.\n\nThe power flickered. Once. Twice.\nThen the house went quiet\nin a way it never had before,\nthe low hum that lives in walls\nsuddenly absent as a held breath.\n\nMy daughter asked what time it was.\nI said the clock didn't know.\nShe stared at the frozen numbers,\nthen at her wrist, at the light\nstill coming through the clouds,\nand seemed to understand\n\nthat some things stop\nand don't resume,\nthat we keep moving anyway,\nthat 3:47 is permanent now,\npreserved like a fly in amber,\nlike the moment before the power returned.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000586",
+      "topic": "a fisherman mending a net at dawn",
+      "form": "free verse with crisp line breaks",
+      "title": "Knots Before Light",
+      "poem": "His fingers know the work before thought arrives\u2014\neach frayed edge threaded through the needle's eye,\nthe knot pulled tight, released. The net spreads\nacross the wooden frame like something caught\nmid-escape. Salt has stiffened the mesh.\nA herring scale catches his thumb, draws blood\nhe doesn't acknowledge. The sky moves from black\nto the color of wet concrete. Somewhere\na buoy clangs. He ties another knot,\nthen another, his hands moving in the grammar\nthey learned forty years ago\u2014no thought, no prayer,\njust the body's argument with damage,\nthe small insistence that what tears\ncan be gathered back together,\nat least once more, at least for today.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_001098",
+      "topic": "a language class practicing apologies",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "Remedial Sorry",
+      "poem": "The teacher writes on the board in chalk dust:\n*I am sorry for* \u2014 and leaves it blank.\nTwenty tongues, borrowed from other countries,\nstumble through apologies like shoes\nthat don't quite fit. One girl says *I am sorry\nfor the rain* by accident, and no one laughs.\nA boy repeats *I am sorry for the words*\nthree times, each time his accent shifts,\nas if sorry lives in a different mouth\ndepending on how you shape the *o*.\nThe teacher nods. They conjugate regret\nacross the tenses \u2014 past perfect, conditional\u2014\nas if tense could matter when you've broken\nsomething you don't know the word for yet.\nOutside the window, a crow hits the glass.\nThe boy who spoke keeps saying *I am sorry,*\nstill practicing, still getting it wrong,\nthe only phrase he'll master without notes.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000567",
+      "topic": "snow melting from a statue",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Pigeon Keeper Speaks",
+      "poem": "I've watched her face the whole cold season\u2014\nmarble chin, that blind marble stare.\nNow the drip starts. Each afternoon\nanother rivulet finds the seam\nwhere her neck meets stone shoulder.\nI bring breadcrumbs. The pigeons don't care\nabout her weeping. They care about\nthe salt I've scattered, the warmth\nrising from the grates beneath the square.\nBut I know what she's losing:\nthe weight of winter that held her\ndignified, untouched. By April\nshe'll be just another woman\nturning her face away, water\nfinding every crack, every place\nthe sculptor's chisel couldn't seal.\nI'll still come. I always do.\nEven gods need someone to watch them fall apart.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000971",
+      "topic": "a supermarket aisle during a blackout",
+      "form": "elegy without overt sentimentality",
+      "title": "Aisle Seven",
+      "poem": "The freezer hums its last note, then stops.\nA woman's hand still grips a carton of milk\nas if the cold might hold. Around her,\nother shoppers pause\u2014not panic,\nsomething quieter: the surrender\nof small plans. A jar of olives catches\nwhat light falls through the skylights,\neach one a tiny green eye closing.\n\nSomeone's child asks why the lights went.\nNo one answers. They move deeper in,\ndrawn to the back where coolers\nrelease their inventory like a sigh\u2014\nmeat wrapped in plastic, ice cream\nbeginning its slow return to nothing.\nA man picks up a package, reads\nthe sell-by date as if it matters now.\n\nThe fluorescents flicker once, twice,\nthen accept their temporary death.\nIn this new dusk, the aisles look like\na museum no one paid to enter,\neach product a small monument\nto someone's hunger, someone's hunger.\nThe woman sets the milk back down,\nand no one reaches for it after.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000671",
+      "topic": "a city bus crossing a bridge at sunrise",
+      "form": "elegy without overt sentimentality",
+      "title": "The 6:47 to Downtown",
+      "poem": "The bus climbs the bridge's spine as light breaks,\nmetal groaning against its own weight.\nInside, a woman grips her purse like evidence,\na man's forehead pressed to glass that holds\nonly what's already gone\u2014the dark water,\nthe dark sky bleeding into it. The driver\ndoesn't slow. He knows this crossing,\nknows the exact moment the city appears,\nknows someone always looks away.\n\nA child counts the cables strung like ligatures.\nThe fluorescent hum won't stop.\nBelow, a barge moves through the channel\nwith no cargo, returning. The sun\ndoesn't care who's watching. It rises anyway\u2014\nindifferent, necessary, the way\na city continues without you,\nthe way a bridge holds everyone equally,\nthe way you reach the other side\nstill thinking about what you left.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000319",
+      "topic": "a shipwreck visible at low tide",
+      "form": "prose poem with poetic compression",
+      "title": "What the Tide Returns",
+      "poem": "The hull lists starboard where it has for seventy years, ribs of oak still holding their geometry against the sand. Barnacles have claimed the wheelhouse. A child finds a brass porthole in the wrack, polishes it against her shirt until her face multiplies in the curved reflection\u2014two of her, then none. The captain's quarters are open to air now, bunk frame rusted to lace, a ledger whose ink has returned to ocean. She pockets a nail. Her father calls from the rocks: the tide remembers. It always comes back. But he means the water, not what the water leaves behind\u2014not this architecture of abandonment, not the way wood, given enough time and salt, learns to become bone.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000112",
+      "topic": "rain on a hospital window",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Hospital Window",
+      "poem": "Praise the glass that holds the rain,\neach drop a small percussion on the sill,\nthe ones that race, the ones that cling and stain\nthe view of the parking lot below\u2014\npraise the ones that blur the streetlamp's glow\ninto something almost bearable to see.\nPraise the condensation that collects\nlike breath against your palm,\nthe way a child can draw a heart there,\nerase it with their sleeve.\nPraise the frame that doesn't open,\nsealed against the world outside\u2014\npraise this small refusal,\nthis mercy of a barrier\nthat lets the storm arrive\nbut not enter,\nlets the sound of breaking weather\nreach you safely,\nas if grief itself could be kept\nat a distance,\njust far enough away\nto watch it fall\nand fall\nand mean nothing\nbut the falling.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000278",
+      "topic": "a river under an abandoned bridge",
+      "form": "meditative poem with a turn near the end",
+      "title": "Underpass",
+      "poem": "The river reads itself in rings and rust,\nthe bridge above a broken spine\nwhere cars once drummed their small gods\ndown to the valley. Now the water\nkeeps its own time, indifferent to the silence,\nthe way it always has\u2014beneath us,\nmoving through the dark with purpose\nwe mistook for ours.\n\nA Coke can tumbles in the shallows.\nGraffiti blooms on concrete like a rash.\nEverything abandoned here continues,\nthe silt rebuilding what we thought\nwe'd left behind, the current pulling\nsmall stones smooth, patient as forgetting,\n\nuntil you realize: nothing waits.\nThe bridge doesn't miss the weight.\nThe river never looked back\nat the sky we've stopped looking at.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001100",
+      "topic": "a language class practicing apologies",
+      "form": "narrative poem in compact stanzas",
+      "title": "Conjugation",
+      "poem": "The teacher writes on the board: I am sorry.\nEach student repeats it back\u2014a chorus\nof voices stumbling over the soft vowels,\nthe way your mouth must shape itself\nto mean it. Mar\u00eda practices her r's,\nrolling them like stones in her throat.\nA boy in the back row whispers the phrase\nto his desk. The teacher corrects him gently:\nNot just the words. The eyes must say it too.\n\nSo they try again. Watching each other now.\nSome look away. Some hold the gaze\na moment too long. One girl's voice cracks\non sorry\u2014the real thing, unrehearsed,\nan apology for something the textbook\nnever mentioned. The teacher nods,\ndoesn't ask her to repeat it.\nWrites on the board: I was wrong.\n\nAnd suddenly the room is full of people\nlearning how to break.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000570",
+      "topic": "snow melting from a statue",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Thaw",
+      "poem": "The statue's bronze face runs with melt,\nwater pooling in its open mouth\nlike it's finally learning how to drink.\nA kid throws a stone at the collected grief,\nwatches the ripples scatter.\n\nFebruary, and the city's tired\nof holding its breath. The plaque\nbeneath\u2014some general's name, some war\u2014\ndisappears under slush and salt.\n\nA woman stops on her jog, breathes hard,\nsees her own reflection fracturing\nin the pooled water at its base.\nShe thinks about the things we build\nto last, then leave to rot.\n\nThe snow slides from its shoulders\nin sheets. By tomorrow,\nthe statue will be just bronze again,\nhard and certain, while she'll still be\nrunning toward something\nshe can't name.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000248",
+      "topic": "a child learning the names of clouds",
+      "form": "meditative poem with a turn near the end",
+      "title": "Nomenclature",
+      "poem": "My daughter points at cumulus\u2014\nthose cotton bundles stacked like fists\u2014\nand names them. The sky becomes\na catalog she's memorizing,\neach formation a word\nshe can finally hold.\n\nStratus. Cirrus. Altocumulus.\nHer tongue practices the Latin\nlike a prayer. I watch her\nwatching, the way her eyes\nnarrow to track a shape\nbefore it scatters.\n\nThen she goes quiet. A cloud\nshe doesn't have a word for\nmoves across the sun,\nand she stands there, mouth open,\nthe way you stand when\nsomething dissolves before you can say it.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000252",
+      "topic": "a child learning the names of clouds",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Field Guide",
+      "poem": "My mother said cumulus like cauliflower,\nand I believed her\u2014that clouds were food\nthe sky was eating. I'd point and name them\nthe way she named birds: cardinal, jay.\nBut the man at the library, he had a book\nwith photographs, Latin names printed\nin italics like secrets. Stratus. Cirrus.\nHe said I was old enough now to know\nthe real names, that what we call things\nmatters. I traced the pictures with one finger,\nmemorized altitudes like a catechism.\nWhen I got home, my mother was hanging laundry,\nand I stood in the yard calling up\nthe names I'd learned\u2014telling her\nshe was wrong, that what she'd taught me\nwas child's talk. She didn't look down.\nThe sheets snapped in the wind like sails.\nShe said: You're right. Now you know what they are.\nYou'll never see them the same way again.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001062",
+      "topic": "a moth trapped inside a lampshade",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Moth's Testimony",
+      "poem": "I've worn this pleated prison seven hours now,\nand still the bulb won't die. My wings have learned\nthe heat's geometry\u2014each frantic turn\nbrings me closer to the filament's vow.\n\nYou think I chose this. All my life I've flown\ntoward light as if it were a lover's call,\nand now I'm here, and it is all\nI ever wanted, and I'm still alone.\n\nThe fabric walls won't let me touch it.\nMy body casts a shadow on the glow\u2014\nI make the light less bright. I know\nwhat I'm supposed to do, but I can't clutch it.\n\nThis is the terrible irony, you see:\nI have become the thing blocking the thing\nI died to reach. My wings are singeing.\nThe light I love has set a trap for me.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000438",
+      "topic": "the last peach at a roadside stand",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "August Remainder",
+      "poem": "The peach sits alone in the wooden crate,\nskin blushed dark as a bruise, soft at the seam.\nThe vendor has stopped arranging, stopped\ncalling out prices to the slowing cars.\nIt's late afternoon. The stand's awning\nflaps in a hot wind that carries nothing\u2014\nno customers, no reason to stay open.\n\nOne woman stops. She picks it up\nthe way you'd lift something that might break,\nsomething that has already started\nits small collapse into sweetness.\nShe doesn't haggle. Doesn't ask\nif there are fresher ones in back.\nShe holds it to her nose, closes her eyes,\nand buys it for whatever he asks.\n\nIn her car, she won't eat it today.\nShe'll wrap it in paper, place it\non her passenger seat like evidence,\nlike something she's been sent to find,\nknowing already it will rot,\nknowing that's the point\u2014\nto carry home what's almost gone.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 16,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000997",
+      "topic": "a storm drain carrying cherry blossoms",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Storm Drain",
+      "poem": "O iron mouth that swallows spring,\ngrate-tongue clicking shut on silk\u2014\nyou take what we cannot keep,\nthe petals stippled wet and pink,\nthe torn stamens, the small\ndeaths we scatter without thinking.\n\nYou are honest at least, dark throat\nthat asks no permission, digests\nthe season's overflow: blossoms\nmatted to your mesh like letters\nno one will answer, like prayers\nthat found the wrong address.\n\nI have watched you work,\nseen how you hollow the street,\nhow nothing lovely stays\non the surface for long.\nEven the cherry's brief glory\nmust feed you eventually\u2014\n\nyou, practical and terrible,\nteaching us that beauty\nhas a destination,\nthat even petals know the way\ndown, down into the dark\nwhere sweetness becomes soil.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 17,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000436",
+      "topic": "the last peach at a roadside stand",
+      "form": "free verse with crisp line breaks",
+      "title": "August, Closing Time",
+      "poem": "The last peach sits in its cardboard nest,\nskin already softening to bruise.\nA woman stops her car, engine running,\nreaches past the sign that says\n$1.50 or 3 for $4\u2014\nthe mathematics of surplus, of mercy.\n\nShe holds it like something that might break,\nwhich it will. The fuzz catches light,\neach hair a small filament\ndeciding what it means to ripen\nwhen no one's watching anymore.\n\nShe doesn't buy it.\nShe sets it back exactly where it was,\nengine still running,\nand drives toward the interstate\nwhere exits blur into the next town,\nthe next hunger,\nthe next thing we almost took\nbut left for someone braver,\nor hungrier,\nor late enough to need\nwhat's already dying.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 18,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000289",
+      "topic": "a small fire kept alive through the night",
+      "form": "prose poem with poetic compression",
+      "title": "The Vigil",
+      "poem": "He feeds the fire with split maple, watches the bark curl black at the edges. Three a.m. and the house settles around him like a sleeping animal. His daughter is upstairs, fever breaking, and he tends this small heat the way his father taught him\u2014not frantically, but with a patient hand, knowing that a fire neglected dies to ash, but a fire smothered never learns to breathe again. The embers glow orange, then gold, then almost white at their centers. He does not sleep. He does not need to. There is a rightness in this\u2014the poker in his hand, the warmth holding back the particular cold of a winter night when someone you love is learning how to be well again. By dawn the fire will have burned down to nothing but memory, and he will be standing here still, his shadow huge against the far wall, feeding it one more piece of wood.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 19,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000304",
+      "topic": "a museum guard at closing time",
+      "form": "prose poem with poetic compression",
+      "title": "The Last Room",
+      "poem": "She locks the Dutch still life and knows the apples will sit in their bowl all night, the knife beside them catching no light. The gallery empties of footsteps. She's pushed the same velvet rope across the same threshold for seven years\u2014the rope that keeps people at the correct distance from canvas, from gilt frame, from the painter's actual hand pressed into impasto three centuries ago. Tonight she lingers at the Vermeer, that woman with the letter, forever about to open it or forever having just closed her eyes against bad news. The guard's radio crackles. She doesn't answer. In the west wing, the motion sensors blink themselves to sleep. She thinks of her daughter asking what she does all day, and how she'd tried to explain: I keep watch. I keep things. But really she stands in rooms full of people looking at longing\u2014the longing in a face, in the tilt of a head, in the way light falls on skin that hasn't aged in four hundred years\u2014and she lets it teach her something about standing still, about witness, about how a closed museum at dusk holds more silence than anywhere else on earth.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 20,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000919",
+      "topic": "a telescope pointed at a cloudy sky",
+      "form": "prose poem with poetic compression",
+      "title": "Obstruction",
+      "poem": "The lens collects nothing but gray, the same gray that fills the kitchen window, the parking lot, the space between what you wanted to see and what the atmosphere permits. You've adjusted the focus ring until your thumb ached, until the glass sweated with your breathing. The manual promised Andromeda, the Horsehead Nebula, something worth the drive to this dark-sky site where even the darkness is clouded, where even the sky has closed its face. Your daughter asked once if clouds were sad and you said no, they're just water, just physics, just the ordinary mechanics of air and temperature. But she was right in the way children are\u2014clouds *are* a kind of sorrow, a refusal to let you see what's burning two million years behind them. You leave the telescope pointing upward anyway, as if stubbornness might wear through, as if looking long enough at nothing might teach you something about longing itself.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

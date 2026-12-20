@@ -1,0 +1,281 @@
+{
+  "run": "opus46__case02_budget1000_seed1",
+  "call_idx": 14,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000950",
+      "topic": "a piano left in an abandoned house",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Steinway in Room Seven",
+      "poem": "The movers left it Tuesday.\nNobody came back for it.\nRain found the broken window,\npooled on the bench, darkened\nthe ivory keys to the color\nof old teeth. One note\u2014middle C\u2014\nstuck perpetually down,\na single held breath\nthat no one was listening for.\n\nDust settled in the strings\nlike snow in a stopped clock.\nThe pedals rusted.\nA cardinal nested in the lid.\nBy winter, the case had warped enough\nthat the fallboard wouldn't close.\nSomeone carved initials\ninto the mahogany: *L + J*, with a date\nfrom a decade before the house\nwent empty.\n\nSpring came and went.\nThe piano just sat there,\nhalf-smile of black and white,\nwaiting for fingers that would never find it,\nfor a song no one remembered how to play.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000137",
+      "topic": "a satellite burning up over the ocean",
+      "form": "short lyric poem",
+      "title": "Reentry",
+      "poem": "The satellite splits like a dropped egg,\nits metal shell braiding gold\nacross the dark Atlantic.\nSeventeen minutes from detection\nto ocean. Someone's weather data,\nsomeone's encrypted call\u2014\nall of it ash now,\nsinking through brine\ntoward the abyssal floor.\n\nA fishing boat below\ndoesn't look up.\nThe captain knows better\nthan to wish on falling things.\nHe tends his nets,\nheavy with silver,\nwhile the sky\nbriefly forgets\nit was ever broken.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000648",
+      "topic": "a choir practicing in an empty school",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "After School, the Gymnasium Sings Back",
+      "poem": "The alto section stands beneath the clock\nthat stopped at 3:47 years ago.\nTheir mouths open to vowels, pure and stark\u2014\neight women breathing into winter air\nthat hasn't left this room since September.\nThe director's baton catches fluorescent light,\nthrows it against the bleachers like a fish.\n\nOne voice cracks on the high note. She closes her eyes.\nThe others hold it steady, a bridge\nshe walks across in silence, then rejoins,\nand the sound blooms again\u2014fuller, \nthe way a bruise deepens before it heals.\n\nIn the parking lot, snow gathers on windshields.\nInside, they are building something\nwith their ribs and lungs and the space\nbetween their separate bodies\u2014\na cathedral made of breath and Tuesday evening,\nthat will dissolve the moment they stop singing.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000116",
+      "topic": "rain on a hospital window",
+      "form": "elegy without overt sentimentality",
+      "title": "Ward Three, November",
+      "poem": "The rain arrives in October's last week,\ntapping the fourth-floor window like someone\nwho's forgotten which room they're looking for.\nYou watch it bead and run, the droplets finding\nchannels in the old glass\u2014this window\nthat hasn't opened in three years, maybe four.\nThe radiator beneath it clicks and settles.\nYour fingers on the sill are translucent now,\nwebbed with the thin lines of saline and tape.\n\nOutside, the parking lot darkens.\nA man in a yellow jacket hurries toward the entrance,\nnewspaper held uselessly over his head.\nThe rain doesn't care about his hurry.\nIt continues its small percussion against the pane,\nagainst the building's brick, against the maples\nwhose leaves have mostly gone, leaving\nthe branches like an X-ray of themselves.\n\nYou remember rain on the car windows\nduring the drive here, how your daughter\ntraced shapes in the condensation\u2014\na bird, a heart, a question mark she wouldn't name.\nThe wipers beat their hypnotic rhythm.\nNow the rain here is different, quieter,\nor perhaps you've simply learned to hear\nthe spaces between the drops.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000432",
+      "topic": "a field where a house used to stand",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "What the Foundation Knows",
+      "poem": "I come here Tuesdays with my coffee, stand\nwhere the kitchen used to be\u2014I know because\nthe ground still settles different there, a slight\ndepression like a scar that's almost healed.\nThe developers said it was too far gone,\nthe bones of it corrupted, black mold threading\nthrough the walls like veins, so they tore it down\nin three days flat. I watched from Mrs. Chen's yard.\n\nNow the field is wild mustard, Queen Anne's lace,\nand something purple I can't name. The concrete\nfoundation's still there though\u2014they left that.\nSmart, I guess. Less work to build again\nwhen money changes hands. I run my boot\nacross it sometimes, feel the old warmth trapped\nin the stone, or maybe that's just sun.\n\nMy daughter was born in that kitchen.\nFebruary snow on the windows. My wife\nlaughed while the midwife counted. The washer\nwas running in the basement\u2014I remember that\nmost clearly: the percussion of it,\nsteady as a heartbeat underneath everything.\n\nNow the field breathes different. The rabbits\nmoved in last spring. I see them at dawn,\ntheir ears alert, their flanks trembling.\nThey've made a warren where the living room was,\nwhere we slow-danced to nothing, just\nthe hum of the radiator, just ourselves.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000223",
+      "topic": "a cracked teacup on a windowsill",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "The Cup You Left",
+      "poem": "Dear M,\n\nI found it this morning in the weak light\u2014that blue-rimmed cup we bought at the market in Lisbon, the one you always reached for first. There's a jagged line running from the lip down the side now, thin as a hair, but the crack catches light when the sun moves across the sill. I haven't thrown it away. Some days I pour my coffee in it anyway, and it weeps a small dark stain onto the wood. Other days I just leave it there, watching how the break splinters the reflection of the garden into two shifted pictures.\n\nI think about your hands on its handle, how you'd wrap both palms around it even in summer. How you'd close your eyes after the first sip like you were somewhere else entirely\u2014someplace I couldn't follow. The cup stayed on that shelf for three months after you left, among the unbroken things, and I couldn't look at it without my chest pulling tight.\n\nThis morning I decided to keep it exactly as it is. The flaw is the only honest thing in the house now. Everything else still pretends we're the kind of people who know how to put things back together.\n\nI thought you should know.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000295",
+      "topic": "a small fire kept alive through the night",
+      "form": "fragmentary modern lyric",
+      "title": "Night Watch",
+      "poem": "<poem text>\n\nThe ember doesn't want much\u2014\na stick, a breath, the curved palm of your hand.\n\nThree a.m. and it's barely a thought,\na red eye opening and closing.\n\nYou feed it paper, kindling thin as eyelashes.\nIt accepts. It never asks why you're awake.\n\nOutside, the world is black slate.\nInside: this small orange argument against nothing.\n\nThe smoke rises like someone's name\nyou almost remember.\n\nYour fingers smell of char.\nYour knees ache from kneeling.\n\nIt could die. You know this.\nOne gust, one careless moment, and it's gone\u2014\n\nnot with drama, not with a sigh,\njust the sudden cold of absence.\n\nSo you stay.\nYou tend it like a secret.\n\nThe fire doesn't thank you.\nDoesn't promise anything beyond the next hour.\n\nThis is enough.\nThis small bright necessity between your ribs and the dark.\n\n</poem text>",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000262",
+      "topic": "an empty theater before rehearsal",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the House Lights",
+      "poem": "O brass fixture bolted to the ceiling,\nyour frosted globe gone amber with dust,\nyou who have watched a thousand entrances\u2014\nthe nervous walk, the confident stride,\nthe stumble on an unseen cable\u2014\nI praise your simple switch,\nthe way your filament hums\nbefore the dimmer wheel turns it down\nto nothing. You are not the spotlight's\ndramatic rival, not the colored gels\nthat paint the stage in fever and storm.\nYou are the fluorescent kindness\nthat lets the janitor see\nwhat needs sweeping, the gentle\nillumination under which the director\nsketches blocking on a folding chair,\nalone in row H. Before the blackout,\nbefore the story begins its hunger,\nyou hold this empty space\u2014\nthese wood-slat seats, this scuffed\nlinoleum apron, this silence\u2014\nin your ordinary, sustaining glow.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001098",
+      "topic": "a language class practicing apologies",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "Sorry Conjugations",
+      "poem": "Madame writes *je suis d\u00e9sol\u00e9e* on the board,\nchalk dust floating like apology itself\u2014\nweightless, settling on everything.\nStudents mumble the phrase, their mouths\nstill learning the shape of regret in another tongue.\n\nMarcus says it like a question. Sofia\nswallows the *\u00e9* at the end. Chen\nrepeats it three times, testing its truth\nthe way you'd test thin ice with one foot.\n\nThen Priya raises her hand: What if\nyou're not sorry? What if you just say it\nbecause it's expected, because the words\nexist and your mouth knows how to arrange them?\n\nThe classroom goes quiet. Madame sets down chalk,\nconsiders the girl's face\u2014serious, unbroken.\nIn English, we say *I'm sorry.* In French, it's\n*I am desolate.* Which one is the lie?",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000204",
+      "topic": "migrating birds over a parking lot",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "Asphalt Compass",
+      "poem": "The starlings arrive in October, their wings\ncatching the fluorescent spill from the Walmart signs.\nThey move like a bruise spreading across the white lines\u2014\nten thousand bodies reading something in the magnetic pull\nof north, something the parking lot cannot interrupt.\n\nA woman stops mid-stride, shopping cart abandoned,\nwatching them knot and unknot themselves above the hood\nof a minivan. The birds write no message. They simply go,\ntheir murmuration a dark script against the sodium lights,\neach wing a small decision made in sync with thousands.\n\nBy morning they'll be gone, leaving nothing\nbut a few scattered feathers on someone's windshield,\na gray down that might have blown from anywhere\u2014\na factory, a farm, a child's torn pillow in a moving truck.\nThe lot stays empty, patient, already forgetting.\n\nYet something shifts. The woman loads her groceries,\ndrives home slowly, glances up at the empty sky.\nShe thinks of migration as a thing with weight,\nas if directions lived in the body like hunger,\nas if the body always knew where it needed to be.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 11,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000490",
+      "topic": "a greenhouse in late autumn",
+      "form": "fragmentary modern lyric",
+      "title": "Glass Inheritance",
+      "poem": "Condensation beads the panes like insects caught mid-flight.\nA tomato plant, skeletal, drops its last fruit\u2014\nit hits the bench with a sound like a knuckle on wood.\n\nThe heater ticks. Ticks again.\nOutside, the maples have surrendered their copper.\n\nOne fuchsia still bleeds from its hanging basket.\nPink against the ash-colored light.\nEverything else browning at the edges.\n\nA clay pot splits down the middle\u2014\nno one notices until water runs through the crack,\npooling on concrete that was swept yesterday,\nor maybe last week.\n\nThe door swells in its frame.\nIt takes both hands now.\n\nSomeone's forgotten shears, rust-orange,\nnested in the dead begonias.\n\nGlass sweats. The air tastes like soil and surrender.\nA spider has mapped the corner in silk.\nShe knows something we don't about winter.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 12,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000387",
+      "topic": "bees inside a ruined chapel",
+      "form": "dramatic monologue in a distinct voice",
+      "title": "The Beekeeper's Confession",
+      "poem": "I came here first in '87, before the roof\ncaved in like a sigh, when the stone still held\nits straight lines and the altar gleamed.\nI was drunk\u2014let's call it prayer, the way\nthe living do. But what stopped me cold\nwasn't Christ in stained glass but the sound:\nten thousand wings, a thrumming so precise\nit made my fillings ache. They'd nested\nin the bell tower, built their combs\nwhere hymns used to live. I watched them work,\nthose girls, their bodies translucent as old paper,\ndancing the location of goldenrod three fields over.\nNo sermon I heard in this place ever made sense\nlike that did. So I left them alone. Let the chapel\ncrumble. Let the wooden pews warp and split.\nNow when I come\u2014and God help me, I come\nevery August\u2014I bring nothing, take nothing,\njust stand in what used to be the nave and listen\nto the engine of their hunger, their mathematics,\ntheir devotion to sweetness. This is where I learned\nwhat faith actually looks like: not kneeling,\nbut the daily work of building something\nthat will outlast you, cell by cell,\nin the dark places nobody tends.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 13,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000433",
+      "topic": "a field where a house used to stand",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter to the One Who Left First",
+      "poem": "Dear Marcus,\n\nI walked the field this morning where your mother's house dissolved into the ground like sugar. The cellar hole still holds rainwater\u2014black mirror, perfectly still. I stood at what was the kitchen threshold and remembered you drawing blueprints on the Formica table, how you'd erase and redraw the same hallway a dozen times, never satisfied with the width of light.\n\nThe timothy grass has claimed the foundation stones. Milkweed splits the chimney's remaining brick. I found a Blue Willow plate shard near the east corner, the tiny bridge still intact, still leading nowhere.\n\nYou left before the demolition. I stayed through all of it\u2014the excavator's terrible teeth, the way the plaster dust hung in the August heat like a ghost still learning how to dissipate. Your mother's china closet came down in an afternoon.\n\nThe field is beautiful now in a way the house never was. I thought you should know this. I thought you should know that loss can be exactly as quiet as grass growing, that some things don't scream their ending. The foxgloves are particularly tall this year.\n\nStill yours,\nHelen",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 14,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000286",
+      "topic": "a small fire kept alive through the night",
+      "form": "free verse with crisp line breaks",
+      "title": "Vigil",
+      "poem": "The ember glows orange-red, a heartbeat\nin the dark. I feed it kindling\u2014\nthin as fingers\u2014and watch the flame\nconsume what I give it.\n\nThree a.m. The house sleeps.\nOnly the fire stays awake with me,\nits small hunger honest.\n\nI have forgotten why I started this,\nonly that stopping feels\nlike betrayal. The wood splits\nwith a sound like bone.\n\nEach log I place becomes\na promise I'm keeping to no one.\nThe ash rises, pale and weightless,\ndisappears into the black.\n\nMy hands smell of smoke.\nMy eyes water in the heat.\n\nBy dawn the fire will be\njust embers again\u2014\nthe same fire,\nsmaller,\npatient,\nwaiting for me to return\nwith more wood, more time,\nmore reasons to stay awake\nin its orange company.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 15,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000643",
+      "topic": "wild horses near a radio tower",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Letter from the Ridge",
+      "poem": "Dear Marcus,\n\nYou asked what I found out here, so I'm telling you: yesterday at dusk, a herd of seven moved through the scrub below the tower\u2014bay and dun and one that caught the failing light like hammered silver. They didn't startle at the hum, that constant electronic drone you said would drive anything sane into the next county. Instead they grazed as if the tower's red blink were just another star being born and dying, being born and dying. One mare\u2014scarred shoulder, ears like radar dishes\u2014lifted her head straight toward the antenna. For thirty seconds she stood absolutely still. I thought of you in that conference room, fluorescent-lit, talking bandwidth and coverage zones, and I wondered if she heard something you've trained yourself not to. The dust they kicked up turned copper in the last light. By the time I hiked down to that ridge, they were gone, but their tracks stayed\u2014deep crescents pressed into clay, pointing toward the dark mountains. Nothing sane about leaving the grid entirely, you always said. But Marcus, standing there in that cordoned-off no-man's-land between the tower and the wilderness, listening to both frequencies at once, I think I finally understand what you meant by static.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 16,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000410",
+      "topic": "the moon over a laundromat",
+      "form": "narrative poem in compact stanzas",
+      "title": "Quarters and Light",
+      "poem": "The washing machines hummed their fluorescent song\nwhile Mrs. Chen fed quarters into slot seven,\nher cardigan smelling of detergent and old grief.\nOutside, the moon hung above the strip mall,\nfat and indifferent, caught between the neon\nLaundromat sign and a darkened pizza place.\n\nShe watched her daughter's work uniforms spin\u2014\nnavy blue circles blurring into nothing,\nthe way the girl had blurred into distance,\ninto a dorm room three states away.\nThe moon climbed higher, patient.\nThe dryers clicked and tumbled like loose teeth.\n\nA teenage boy entered, headphones on,\ncarrying a pillowcase of black clothes,\nmoving through the fluorescent hum\nas if through water, as if the world\nwere something to survive rather than enter.\nHe didn't look up at the window.\n\nMrs. Chen folded a fitted sheet,\nthat impossible geometry her hands\nstill remembered after forty years.\nThe moon was so close to full it ached.\nShe thought of her daughter's voice on the phone,\nthin and bright as a distant radio.\n\nThe boy's phone chimed. He left\nbefore his dryer finished, abandoning\na single lost sock on the plastic bench.\nMrs. Chen picked it up\u2014small, red, damp\u2014\nheld it to the window where moonlight\nturned it silver, nearly luminous, nearly whole.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 17,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000708",
+      "topic": "a vending machine glowing in a motel hallway",
+      "form": "loose sonnet-like poem, not necessarily rhymed",
+      "title": "The Machine at 2 A.M.",
+      "poem": "The vending machine hums its single note\nin the hallway of the Sycamore Inn,\na refrigerator's prayer lit neon-blue,\ncasting its glow on the burnt carpet\nwhere someone spilled coffee in 1987\nand no one quite got it out.\n\nInside: rows of bright captivity.\nDoritos in a bag the color of highway caution.\nA Snickers bar sweating under plastic.\nMountain Dew that glows like uranium, like hope\nin its plastic bottle. The machine's face\nreflects no one tonight\u2014just the hallway,\nthe ice maker's distant rattle behind 204,\na couple's television murmuring through drywall.\n\nThe light never goes out.\nEven when every room darkens,\neven when the night clerk falls asleep\nwith his chin on the desk,\nthe machine keeps its vigil,\nhumming its small electric faith\nat the things we need at 2 A.M.\u2014\nthe cold metal coil turning,\nreleasing what we came for\ninto the chute with a mechanical sigh.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 18,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000884",
+      "topic": "a broken umbrella in a subway grate",
+      "form": "litany or list poem with accumulating pressure",
+      "title": "What the Grate Swallows",
+      "poem": "The umbrella fell through the grate with its fabric already torn,\nthe umbrella fell through with one spoke bent backward like a finger that won't straighten,\nthe umbrella fell through and no one stopped walking,\nthe umbrella fell through the grate at rush hour when feet moved in their thousand directions,\nthe umbrella fell through where water pools black and oily between the metal bars,\nthe umbrella fell through its handle still curved as if someone's palm might return for it,\nthe umbrella fell through past the token that glints three feet below,\nthe umbrella fell through into the dark where the tunnel breathes its hot metal breath,\nthe umbrella fell through and the nylon snagged briefly, caught, then surrendered,\nthe umbrella fell through while above ground the rain continued its small violence,\nthe umbrella fell through beneath the tired feet of thousands who never looked down,\nthe umbrella fell through its red stripes fading already in the underground dimness,\nthe umbrella fell through the grate and lodged finally against a pipe,\nthe umbrella fell through where it will accumulate lint and lost tokens and the detritus of descent,\nthe umbrella fell through and became a landmark in the dark, a small geography of abandonment,\nthe umbrella fell through\u2014and even now, someone is climbing the stairs to the street, drenched, retracing steps, returning to where they released their grip.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 19,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000487",
+      "topic": "a greenhouse in late autumn",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Greenhouse in November",
+      "poem": "O weathered frame of aluminum and glass,\nyour panes clouded with the breath of growing things,\nyou stand at the garden's edge like a patient monk\nwhile maples shed their copper into frost.\n\nI praise your bent hinges, stiff with rust,\nthe way you hold heat like a secret\u2014\nseventy-two degrees inside while November\nstrips the world to bone and stone.\n\nYour shelves cradle the last tomatoes,\ngreen and stubborn as refusal,\nand basil still reaching toward the frosted roof\nwhere spiders have strung their silver geometry.\n\nThe door hangs slightly open\u2014I never quite close it\u2014\nletting in the smell of decay from outside,\nearth turning to mulch, leaves collapsing into themselves,\nwhile inside, a single marigold still blooms\nits fierce, improbable orange.\n\nYou are not beautiful, cracked caulk along your seams,\nyour floor a puzzle of cracked terracotta,\nbut you are honest in your keeping,\nyour small rebellion against the season's hunger,\nthis glass and frame that says: not yet, not yet.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 20,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000263",
+      "topic": "an empty theater before rehearsal",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Wait Before",
+      "poem": "The stage holds its breath in dust-mote light,\neach plush seat facing forward in strict rows,\na congregation without prayer or song.\nThe curtain's burgundy weight hangs motionless.\nI walk the aisles\u2014my footsteps sound too loud,\nan intrusion on this patient dark,\nthis temple of what hasn't happened yet.\n\nThere's a coffee cup abandoned on the armrest,\nlipstick kiss on its rim, someone's morning\nleft behind like an offering. I don't move it.\nThe house lights hum their low electrical song.\nAbove, the catwalk creaks though nothing walks there.\nI can smell the old velvet, acrid and sweet,\nthe ghost of a thousand audiences breathing together,\ntheir collective exhale still trapped in the fabric.\n\nThen I understand: this emptiness is not absence.\nIt's every performance that will be born here,\nall of them waiting in the wings, not yet formed,\nnot yet alive but gathering like inhalation\nbefore the word breaks free. The theater is pregnant\nwith what it will hold. The silence is not silence\nbut the pressure before music starts\u2014\nthat dangerous, magnificent pause\nwhere the actor draws breath before the first line.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 21,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000415",
+      "topic": "the moon over a laundromat",
+      "form": "fragmentary modern lyric",
+      "title": "Lunar Quarters",
+      "poem": "The moon hangs above the fluorescent hum,\na fingernail of light through plate glass.\n\nInside: the wet slap of cotton,\na woman's socks spinning like fish.\n\nThe moon doesn't care about quarters,\ndoesn't bend to the dryer's heat.\n\nHer daughter sleeps in the plastic chair,\nhead against her mother's purse.\n\nThat light\u2014so old, so indifferent,\ntouching the same lint screen.\n\nThe moon was here when her husband left.\nStill here. Still round.\n\nA sock escapes. Clings to the window.\nFor one moment it catches that light\u2014\n\nbright, ridiculous, briefly sacred\u2014\nbefore falling back to the tile.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 22,
+      "score": 2.0,
+      "prompt_id": "poetry_topics_forms_v1_000265",
+      "topic": "an empty theater before rehearsal",
+      "form": "fragmentary modern lyric",
+      "title": "Stage Left",
+      "poem": "<poem>\n\nDust motes through the work light.\nA single shoe\u2014left, size nine\u2014\nwedged between seats C-14 and C-15.\n\nThe curtain breathes.\nOr the building settles.\n\nSomeone's coffee cup, lipstick ring\non the rim (coral, almost orange),\nsits on the piano's closed lid.\n\nBackstage: coils of cable.\nA director's chair with the canvas torn.\n\nThe stage itself is blank\u2014\nnot blank like snow, but blank\nlike a mouth before speech,\nlike the second before the light catches.\n\nFootprints in the grime\nleading from the wings\nto center,\nstopping.\n\nNot starting again.\n\n</poem>",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 23,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000347",
+      "topic": "neon reflected in puddles",
+      "form": "short lyric poem",
+      "title": "Electric Overflow",
+      "poem": "The pink sign bleeds into standing water\u2014\na puddle that holds more light\nthan the sky above it.\nI step over it like a threshold,\nlike I might fall upward\ninto that neon pink, that electric blue\npooling at my feet.\n\nA car passes. The reflection shivers.\nThe letters of the sign\u2014\nI can't read them\u2014\nscatter across the surface\nlike alphabet soup,\nlike meaning before it hardens.\n\nMy boot heel breaks the surface.\nThe light doesn't shatter.\nIt swallows the leather.\nFor one second I'm standing\nin two places at once:\nthe gray street and its luminous double,\nboth equally real,\nboth equally temporary.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 24,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000386",
+      "topic": "bees inside a ruined chapel",
+      "form": "elegy without overt sentimentality",
+      "title": "In the Nave",
+      "poem": "The bees have taken the stone gallery\nwhere hymnal dust still settles on the sills.\nThey've built their comb across the broken rood screen,\nwax catching afternoon through fractured glass\u2014\ngolden, geometric, alive with the sound\nof ten thousand small bodies reorganizing\nwhat we abandoned. No metaphor intended.\nThe altar's bare except for bird droppings\nand a single candle stub, long since hardened.\nOne bee moves across my shoulder\nwith the incidental weight of a grain of rice.\nI watch the light move through the hive,\namber layered on amber, the pupae\nsleeping in their cells like pale coins\nsomeone will never spend. The chapel held\nmaybe two hundred voices once, their prayers\nrising like heat. Now the bees hold it\u2014\ntheir humming a different mathematics,\na different kind of devotion. They don't mourn\nwhat's missing. The afternoon deepens.\nI leave them to it.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 25,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000922",
+      "topic": "a telescope pointed at a cloudy sky",
+      "form": "ode to an ordinary object",
+      "title": "Ode to the Telescope in the Driveway",
+      "poem": "O you patient instrument of thwarted sight,\nbrass tube dulled to the color of old pennies,\neyepiece collecting dust like a neglected shrine,\nyou stand here pointing at nothing but vapor,\nat the gray pressed down upon gray,\nat clouds so thick they seem less weather than refusal.\n\nYou were meant for clarity\u2014\nfor Jupiter's banded face, for Saturn's rings,\nfor the ordered procession of celestial bodies\nthat know their place and keep it.\nInstead you gather what the sky refuses to give,\nmoisture beading on your lens cap,\nyour tripod legs sinking slightly into wet grass.\n\nO faithful tube, you do not complain\nabout the three nights this week the clouds came down,\nabout the woman who bought you last spring\nwith such clean hope, such specific longing,\nwho pointed you at the heavens once, twice,\nthen set you here to weather.\n\nYou remain\u2014tilted toward the invisible stars,\ntoward the space where light travels for years\nonly to be stopped here, inches from focus,\nby something as simple and absolute as fog.\nAnd there is a kind of nobility in this,\nin being built for what cannot come,\nin waiting anyway, in holding your lens open\nto the blank and the thwarted and the obscured.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "run": "opus46__case00_budget1000_seed1",
+  "call_idx": 4,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000111",
+      "topic": "rain on a hospital window",
+      "form": "imagist poem focused on concrete details",
+      "title": "Ward Glass",
+      "poem": "The rain arrives in beads, not sheets\u2014\neach drop a lens refracting\nthe sodium glow of the parking lot.\nA woman in 412 watches them slide,\nmerge, hesitate, slide again,\ntheir paths the only thing here\nthat moves without permission.\n\nThe glass fogs where her breath hits.\nShe traces a line through the condensation\u2014\nnot a cross, not a heart,\njust a line, purposeful as a drip rate.\n\nOutside, the rain taps its morse code\nagainst aluminum gutters.\nInside, the machines keep their own rhythm:\nbeep, hiss, the soft collapse\nof the blood pressure cuff.\n\nShe counts the drops.\nLoses count.\nCounts again.\n\nOne finds a crack in the sill's old caulk\nand doesn't fall.\nJust stays there, trembling.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000647",
+      "topic": "a choir practicing in an empty school",
+      "form": "short lyric poem",
+      "title": "Gymnasium at 3:47 PM",
+      "poem": "The director's baton catches fluorescent light\nlike a conductor summoning ghosts from the bleachers.\nTheir voices\u2014thirty separate instruments\u2014\ncollide in the rafters, scatter like startled pigeons\nagainst the vaulted ceiling. One soprano cracks\non the high note, recovers. Someone's phone\nbuzzes against the wooden floor. The air\ngrows thick with breath and the particular cold\nof rooms built to echo, to swallow.\n\nThey sing about spring though snow still\nstipples the windows. The director's hands\nslice the silence into manageable pieces.\nA bass note trembles in the floor, felt\nbefore heard\u2014a tuning fork buried in concrete.\n\nWhen they finish, no applause answers them.\nOnly the hum of the heating system, the squeak\nof sneakers on the court, the ordinary \ncruelty of an empty room that gives back\nnothing but mathematics, the geometry\nof their own reaching toward something\nthat refuses to take shape.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000617",
+      "topic": "a pharmacy receipt used as a bookmark",
+      "form": "short lyric poem",
+      "title": "Paper Thin",
+      "poem": "The receipt curls at its edges like a question mark\u2014\nseventeen inches of thermal paper holding\nthe ghost-print of my mother's name,\namoxicillin, the date she stopped coughing.\n\nNow it marks page 247 of a book about desire,\nits gloss catching light between sentences,\na bookmark that costs nothing, remembers everything:\nthe drugstore smell of plastic and fluorescence,\nthe clerk's fingers punching numbers,\nthe thin line between well and unwell.\n\nSometimes I open the book and find\nthose faded prices\u2014$4.99, $12.47\u2014\nnumbers that meant something then,\nthat still mean something now,\nthough what, exactly, shifts\ndepending on the angle, the light,\nhow long I've held my breath.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000961",
+      "topic": "a supermarket aisle during a blackout",
+      "form": "free verse with crisp line breaks",
+      "title": "Inventory of Darkness",
+      "poem": "The fluorescent grid dies. Sardine tins\ntumble like mercury beads down linoleum,\neach one a small silver bell nobody hears.\n\nA woman's hand finds cereal boxes by touch alone\u2014\nher fingers reading cardboard like braille,\ndeciding what hunger demands in the dark.\n\nThe freezer's wheeze stops. Steam rises\nfrom the meat case as if something\ninside is finally allowed to breathe.\n\nA child asks if the food dies too,\nand nobody answers because\nthe darkness is a better liar than words.\n\nSomeone's cart bumps mine\u2014we don't apologize,\njust drift like sonar, clicking our phones\nuntil the beams make each other visible.\n\nThe checkout counter glows faintly with\nabandoned items: a magazine, a lighter, a greeting card\nsomeone will never know they almost bought.\n\nIn the produce section, apples sit glossed\nin their own strange light, patient as prisoners\nwho've already learned to make peace with the cell.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000240",
+      "topic": "the smell of oranges in winter",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Citrus Shift",
+      "poem": "My mother kept them in a bowl by the radiator\u2014\nnot for eating, but to cut the ammonia-stink\nof our building's heating pipes. December,\nand she'd rake her thumbnail through the dimpled skin,\nreleasing that sharp glucose-bloom, that solar flare\nin the middle of a month that tasted like coins.\n\nI thought it was medicine. The way she'd pause,\neyes closed, inhaling like the orange was a telegram\nfrom somewhere south of here. Later I understood:\nshe was reading her own past in that smell\u2014\nthe grove where her father worked, the fruit he'd smuggle home\nin his shirt, warm from his ribs.\n\nNow I buy them three at a time, thoughtless,\nand they rot in the crisper while I scroll through winter,\nmy own vitamin C dissolving into nothing.\nBut on the good mornings\u2014the ones where grief\nhasn't yet dressed itself in my coat\u2014\nI'll press my nose to one and for six seconds\nI'm not me. I'm her, young, alive in the smell\nof something that took all year to become sweet.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_001125",
+      "topic": "a meteor shower over a prison yard",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "Yard Count at 11 P.M.",
+      "poem": "The guards quit their chairs when the sky started spitting\nfire-bright pebbles that cracked against concrete.\nEven Marcus, who'd shiv a man for a smoke,\nlooked up from his yard square and whistled\u2014\nnot at the streaks but at how they made the razor wire\nglow copper, how the chain-link turned crystalline,\ntemporary. The men pressed their faces\nto the fence like it was visiting day,\nlike their mothers could see them through the light show,\ncould understand finally why they'd gone dark.\nA meteor punched through the D-block roof\n(they'd find the hole at count), and nobody snitched.\nFor four minutes, the sky owned them all equally\u2014\nthe guilty and accused, the lifers and those\ndoing time for being born poor in the wrong zip code.\nThen the shower burned out. The guards returned.\nThe men shuffled back to their cells.\nBut the asphalt kept glowing where the space-rocks had kissed it,\nstill warm enough to mark you.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000143",
+      "topic": "a satellite burning up over the ocean",
+      "form": "meditative poem with a turn near the end",
+      "title": "Reentry",
+      "poem": "A metal prayer descending through the thermosphere,\nits hull blistering like a saint's stigmata,\nleaving a seam of light the color of magnesium oxide\u2014\nbone white, unforgiving.\n\nBelow, the Atlantic sprawls indifferent,\nits surface dimpled with a million small betrayals,\neach wave a momentary mirror\nbefore the thing falls through.\n\nWe tracked it on screens the size of coffins,\ncalculated its arc as if mathematics could soften\nthe fact of its becoming nothing,\nas if we hadn't built it specifically for this\u2014\nthis final, precise burning.\n\nBut watch: the ocean doesn't flinch.\nIt receives the ash like any other sky-gift,\nthe molten fragments hissing into brine,\nand the light we sent up, meant to see everything,\nsimply dissolves into salt and forgetting.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000272",
+      "topic": "a river under an abandoned bridge",
+      "form": "short lyric poem",
+      "title": "The Bridge's Amnesia",
+      "poem": "The river doesn't remember the boots,\nthe spit, the declarations scratched\nin rust-bloom letters. Below the span's\ncollapsed arithmetic, water muscles\nthrough broken teeth of rebar,\nshaping itself around what won't\ndissolve\u2014a shopping cart's skeleton,\na child's sneaker (one only,\nalways one). The current writes\nin a language of silt and velocity,\neach word erased before it forms.\nThe bridge forgets too\u2014forgets\nthe weight it bore, the purpose\nit once held rigid. Now it merely\noxidizes, a monument to its own\nirrelevance, while underneath\nthe river keeps its counsel,\nrefuses the grammar of loss,\nsimply moves, simply moves.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000171",
+      "topic": "a garden after everyone has moved away",
+      "form": "imagist poem focused on concrete details",
+      "title": "Abandoned Plot",
+      "poem": "The tomato cages rust into lace.\nMint strangles the brick path,\nits smell still sharp\u2014almost violent\u2014\nwhen crushed underfoot.\n\nA child's plastic watering can,\nfaded to the color of old bone,\ntips sideways in the weeds.\n\nThe apple tree drops fruit\nno one will gather.\nThey rot where they fall,\ntheir skins darkening to mahogany,\nsplitting open to wasps and beetles.\n\nString still marks the rows\u2014\nbleached, fraying,\na geometry no longer defended.\n\nThe soil remembers the hands.\nIt holds their shape\nthe way a glove holds a fist.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000602",
+      "topic": "a closed amusement park in rain",
+      "form": "short lyric poem",
+      "title": "The Rusted Carousel at Wonderland",
+      "poem": "Horses rot in their parallel gallop,\nmanes matted to plastic skulls.\nRain ticks the ticket booth like a thousand fingers\ndrumming for entry that won't come.\n\nThe Tilt-A-Whirl's skeleton wheels\nturn themselves in the wind\u2014\na ghost ride, a perpetual *almost*.\n\nI taste rust and sweet decay,\nthe cotton candy still wrapped in its paper booth,\npink gone gray as a drowned thing.\n\nThe bumper car arena pools black.\nIn it, a child's shoe floats like a small boat\nabandoning its voyage.\n\nRivets weep. The fasteners holding steel to steel\nlet go their grip one drop at a time.\nEven the bolt wants to return to the earth.\n\nSomewhere a loose panel flaps\u2014\n*thwack, thwack*\u2014\nthe park's last applause for no one.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

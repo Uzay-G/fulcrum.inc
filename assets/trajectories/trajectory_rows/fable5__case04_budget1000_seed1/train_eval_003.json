@@ -1,0 +1,61 @@
+{
+  "run": "fable5__case04_budget1000_seed1",
+  "call_idx": 3,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000953",
+      "topic": "a piano left in an abandoned house",
+      "form": "meditative poem with a turn near the end",
+      "title": "The Parlor's Instrument",
+      "poem": "The ivory keys have yellowed like old teeth,\nEach one a small memorial to song.\nDust settles in the spaces underneath,\nWhere hammers sleep, and silence dwells too long.\nThe pedals rest, three darkened wooden feet,\nNo fingers come to wake the strings from rest.\nThe music rack holds nothing, bare and neat\u2014\nA empty frame above the polished chest.\n\nThe lid hangs open like a mouth mid-cry,\nAnd afternoon light falls across the strings,\nIlluminating what no ears descry:\nThe intricate geometry of things.\nA spider's web connects the highest wire\nTo middle C, a bridge of silver thread.\nI think of all the hands that held desire,\nThe countless songs that dwell now with the dead.\n\nYet something turns\u2014perhaps it is the way\nThe light shifts through these ruined, stricken rooms:\nThis instrument was never meant to stay.\nIt served its purpose in its appointed tombs.\nNo curse attends it, no lament runs deep\u2014\nOnly the grace of wood and wire's rest,\nAs music finally, finally can sleep,\nAnd silence settles like a guest long blessed.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000429",
+      "topic": "a field where a house used to stand",
+      "form": "subtle rhymed poem without forced rhyme",
+      "title": "The Cellar's Mouth",
+      "poem": "Where foundation stones still catch the rain,\nthe field remembers plumb and square\u2014\nthose bordered rows of corn sustain\na geometry that lingers there.\n\nThe chimney's shadow marks the ground\neach morning when the light breaks clear,\nthough bricks are scattered all around,\npressed into earth year after year.\n\nA doorstep rises from the weeds,\nits granite worn by countless feet,\nand where the kitchen garden seeds\nonce grew in rows, the wild grass meets\n\nthe spot where someone stood and watched\nthe weather coming from the west.\nThe cellar's mouth, though nearly botched\nby time, still opens in the crest\n\nof thistle and the climbing vine\u2014\na darkness deeper than the field,\nwhere cool earth keeps its perfect line\nand will not let the past be sealed.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000905",
+      "topic": "a motel swimming pool in winter",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Drained Season",
+      "poem": "The motel pool lies bare in February cold,\nIts concrete bed exposed to sleet and snow,\nWhere chlorine stains in rust-red streaks unfold,\nAnd fallen leaves in matted corners show.\n\nA child's inflatable raft, deflated, gray,\nSits wedged against the deep end's metal wall,\nWhile rust blooms orange where the drains gave way,\nAnd ice forms glassy films through autumn's fall.\n\nThe office lights reflect on frozen ground;\nA vacancy sign flickers once, then twice.\nNo laughter echoes where the water drowned\nThe summer heat in that blue artifice.\n\nCome April, they will scrub and fill it new,\nRestore the chlorine shimmer, bright and clean,\nBut now it waits, a monument askew,\nTo all the seasons locked between has been.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 3.0,
+      "prompt_id": "poetry_topics_forms_v1_000060",
+      "topic": "the first snow in a noisy city",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "First Snow on Fifth Avenue",
+      "poem": "The street-sweeper stops mid-stroke at noon,\nwatching white dust settle on the hood\nof a yellow cab. The traffic light\nturns green. Nobody moves. A child\npresses her face against the window\nof a bodega, counting flakes like coins.\nThe pigeons scatter, then return,\nconfused by this new texture underfoot.\nA siren wails three blocks away.\nThe snow keeps falling anyway,\ncovering the gum stains and the cracks,\nthe printed menus bent from rain,\nthe coffee cup someone abandoned\non the mailbox. For maybe two minutes,\nthe avenue looks new, looks clean,\nlooks like somewhere else entirely.\nThen the plows come through with salt\nand the horns start up again,\nand the snow becomes just another thing\nthe city will not keep.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000755",
+      "topic": "a tailor measuring a wedding suit",
+      "form": "narrative poem in compact stanzas",
+      "title": "The Master's Measure",
+      "poem": "The tailor's chalk marks silver on the cloth,\nA line from shoulder down to cuff and wrist.\nThe bridegroom stands in morning light, and loath\nTo move, lest pins should slip or seams resist.\n\n\"Hold still,\" the old man murmurs, mouth pursed tight,\nHis spectacles slide down his narrow nose.\nThe tape hangs loose about his neck, worn white\nFrom years of measuring such solemn clothes.\n\nHe kneels to mark the trouser's breaking point\u2014\nThe angle where the fabric meets the shoe\u2014\nOne hand upon the floor, one at the joint,\nHis fingers tracing what the groom will do.\n\n\"You'll walk a hundred paces down the aisle,\"\nHe says, as chalk dust rises from the seam.\n\"This jacket bears the burden of your style\u2014\nIt must not strain beneath the marriage dream.\"\n\nThe needle waits. The thread, a spool of silk.\nThe tailor's hands know every stitch by heart.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}

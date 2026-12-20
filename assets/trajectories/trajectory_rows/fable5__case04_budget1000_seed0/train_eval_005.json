@@ -1,0 +1,116 @@
+{
+  "run": "fable5__case04_budget1000_seed0",
+  "call_idx": 5,
+  "rows": [
+    {
+      "idx": 1,
+      "score": 4.0,
+      "prompt_id": "poetry_topics_forms_v1_000662",
+      "topic": "a city bus crossing a bridge at sunrise",
+      "form": "short lyric poem",
+      "title": "The 6:47 to the Bridge",
+      "poem": "Dear absent rider,\n\nthe bus groans across the span\nand I'm watching the Hudson\nturn from black to pewter,\nthe girders' rust-orange streaking\nthrough the windows like blood through gauze.\n\nA woman's coffee cup sweats on the metal rail.\nThe driver's hands are mapped with blue veins,\nheavy on the wheel.\n\nYou would have sat by the glass\nwhere the light starts breaking\u2014\nthat particular angle where the sun\ncatches the suspension cables\nand makes them glow like filament.\n\nThe bus lurches. Someone's shopping bag\ntips, spilling three oranges\nthat roll and settle under a seat,\ntheir dimpled skin catching the dawn\nin small, separate gleams.\n\nThe bridge's shadow passes under us,\nthen we emerge on the other side\ninto the thick, ordinary light\nof the city waking.\n\nAn empty seat, two stops later,\nstill warm.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 2,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000780",
+      "topic": "a ferry horn in dense fog",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The 6:15 to Bainbridge",
+      "poem": "Dear Captain,\n\nI'm standing on the terminal bench where you used to check your watch,\nsalt crusting the wooden slats, my coffee gone cold in its paper cup.\nThe fog rolls thick as wet wool, swallows the pilings whole.\nI can't see the water but I hear it\u2014that low moan, three seconds long,\nthe horn of the 6:15 cutting through gray like it's splitting bone.\nYou'd say it was the saddest sound, that foghorn, the way it calls\nto nothing it can see. The ferry pushes out anyway,\nthose massive chains releasing with a screech that makes my chest tighten.\nA man beside me checks his phone. A woman honks her car horn.\nBut the ferry horn keeps sounding\u2014patient, regular, almost mechanical\u2014\nand I think about how you used to say the captain doesn't know\nif anyone's listening on the other side, if the other dock is even there.\nThe fog swallows the bow. The horn sounds again.\nI fold the ticket in my pocket, the one I bought but didn't use.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 3,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_001185",
+      "topic": "a weather vane turning before a storm",
+      "form": "ballad-like narrative with contemporary diction",
+      "title": "The Needle Turns",
+      "poem": "Dear absent watcher\u2014you who used to check\nthe iron rooster on the barn's peak first,\nbefore the weather service, before your phone,\nI'm here at dusk and the wind's picked up hard,\nthat particular gust that makes the vane\nshudder, catch, then spin completely round.\n\nThe ball joint's stiff. It squeaks. The copper's green\nwhere your hand used to steady it last spring\nwhen you climbed up to oil the bearing.\nNow it whips from east to northwest, hesitates,\nquivers like it's trying to remember\nwhich way the pressure's coming, which way it should point.\n\nThe clouds are moving in their separate speeds\u2014\nthe low ones fast and dirty, the high ones\nbarely breathing. The vane can't choose.\nIt settles finally facing the direction\nwhere you always said the worst stuff comes from,\nthat narrow corridor between two ridges.\n\nI watch the needle hold its trembling course.\nThe light goes thin. A barn swallow cuts close,\nthen doesn't come back around again.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 4,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000673",
+      "topic": "a city bus crossing a bridge at sunrise",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "Early Crossing",
+      "poem": "Dear M,\n\nThe 6:17 pulls onto the bridge's metal grating\nand I hear what you'd hear\u2014that particular rattle,\nthe sound of a thousand rivets loosening their grip.\nThe driver's hands on the wheel are mapped with veins,\nswollen from the cold. Three passengers: a woman\nwith a thermos of coffee, its plastic lid catching\nthe first orange light; a boy pressing his forehead\nto the window, fogging it with each breath.\n\nThe river below is still gray, almost silver,\nand a barge cuts through it slowly, its wake\nspreading like something opening. My seat\nholds the warmth of someone else. I don't move.\n\nThe bridge cables strain above us, patient.\nThe sun breaks the opposite bank into fire,\nand the bus doesn't stop, doesn't slow.\nThe woman unscrews her thermos.\nSteam rises between us all\u2014strangers breathing\nthe same heated air.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 5,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000947",
+      "topic": "a piano left in an abandoned house",
+      "form": "short lyric poem",
+      "title": "The Keys",
+      "poem": "Dear M,\n\nI found your piano gathering dust in that room\nwhere the wallpaper curls like old skin.\nThe bench still holds the impression of your thighs\u2014\na shallow bowl in the worn velvet.\n\nI pressed middle C. The hammer struck\nbut the string had gone slack, that thin wire\nsurrendering its brightness to the dark.\n\nYour sheet music still rests on the stand,\n*Chopin Nocturne in E-flat*, the margins\ncrowded with your pencil marks: *slower here*,\n*breathe*, one word circled three times: *listen*.\n\nThe lid props open on its stick,\nand I can see the felt has turned the color\nof wet newspaper, the dampers like small felt feet\nthat will never lift again.\n\nOutside, rain hits the broken gutter.\nInside, the dust motes drift through the shaft\nof light from that one unsealed window,\nand I don't touch anything else.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 6,
+      "score": 6.0,
+      "prompt_id": "poetry_topics_forms_v1_000920",
+      "topic": "a telescope pointed at a cloudy sky",
+      "form": "narrative poem in compact stanzas",
+      "title": "What You Would See",
+      "poem": "Dear absent stargazer,\n\nI mounted the brass tube to the iron stand\nthe way you showed me\u2014three clicks\nuntil the eyepiece sat level with my height.\nThe clouds had rolled in during afternoon,\nthick as wool batting, the color of wet concrete.\nStill I aimed upward because you left instructions\ntaped to the dome: *even on poor nights, look.*\n\nMy eye found nothing but pale gray,\na smear, a thickness pressing down.\nI waited for the pupil to adjust,\nbreath fogging the lens despite the chill.\nA gust moved the clouds slightly west\u2014\njust enough that something darker crossed,\na shadow within shadow, gone before\nI could follow it with the tube's slow turn.\n\nI brought my face back to the eyepiece.\nMy cheek touched the cold metal ring.\nNothing. The same nothing. The brass\nwarm now from my hands, from waiting.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 7,
+      "score": 8.0,
+      "prompt_id": "poetry_topics_forms_v1_000283",
+      "topic": "a river under an abandoned bridge",
+      "form": "epistolary poem addressed to someone absent",
+      "title": "What the Current Keeps",
+      "poem": "Dear J,\n\nI stood on the bridge again where the concrete has flaked\nto reveal a softer gray underneath, like something molting.\nThe river below moves the color of wet slate\u2014\nno, closer: the exact shade of the kitchen tile\nyou chose before we stopped choosing together.\n\nA shopping cart lies tilted in the shallows,\none wheel still turning slightly in the current,\nand I thought of how you'd photograph that,\nhow you'd wait for the light to hit the rust.\nThe water doesn't ask to be beautiful.\n\nThere's a plastic bag snagged on a branch,\ninflating and deflating like something breathing,\nand the bridge above bears a date someone carved\u2014\n1987, the year before you were born,\nthe year I still knew what I wanted.\n\nThe current breaks around a sunken log,\nreforms, continues on. Behind me, traffic\npasses overhead. The river doesn't change its course\nfor the bridge or for anything.\n\nI dropped a stone in. It vanished faster than I expected.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 8,
+      "score": 7.0,
+      "prompt_id": "poetry_topics_forms_v1_000557",
+      "topic": "snow melting from a statue",
+      "form": "short lyric poem",
+      "title": "Thaw",
+      "poem": "Dear J,\n\nI watched the snow slip from her marble shoulders\nthis morning, how it pooled at the base\nin the shape of her own foot\u2014\nthe sculptor got the toes exact, each nail\na small shadow. The water ran \nin rivulets down her outstretched palm,\nthe one you said looked like she was asking.\n\nNow the bronze is showing through,\nthat greenish undertone you would have noticed first.\nA drop hangs from her chin.\nAnother from the corner of her eye\u2014\nnot a tear, just the geometry of melt,\nthe way gravity finds the lowest point\nand lingers there, gathering.\n\nBy afternoon, the base will be slick.\nBy evening, only the high planes will hold white.\nTomorrow, if the sun returns,\nshe'll be herself again\u2014\nthat patient, empty reaching.\n\nThe pigeon has come back to her shoulder.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 9,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000461",
+      "topic": "a clock that stopped during a storm",
+      "form": "elegy without overt sentimentality",
+      "title": "The Hour It Stopped",
+      "poem": "Dear M,\n\nThe mahogany case still holds the smell of linseed oil,\nthough you haven't wound it since the power failed.\nLightning split the elm outside\u2014I heard it crack\u2014\nand the hands stuck at 4:17, pointing nowhere.\n\nI've walked past it each morning for weeks now.\nThe second hand doesn't tremble. Doesn't pretend.\nDust gathers in the corners where the numbers are,\nthose small black numerals you used to read\nwithout looking, the way you knew my footstep\nbefore I entered a room.\n\nThe pendulum hangs still behind the glass.\nI could reach in\u2014the door swings open easily\u2014\nbut I don't.\n\nLast Tuesday I reset my watch, wound the kitchen clock,\nkept moving things forward.\nThe mahogany one stays 4:17.\n\nOutside, the elm is already growing around the scar.\nThe storm took the power back for three days.\nThe whole street hummed with that particular quiet,\neveryone checking their phones instead of the walls,\nas if time were something you could hold\nin your palm.\n\nYou could reset it in an instant.\nTurn the dial to what it should be.\nI haven't.",
+      "generation_error": null,
+      "judge_error": null
+    },
+    {
+      "idx": 10,
+      "score": 5.0,
+      "prompt_id": "poetry_topics_forms_v1_000546",
+      "topic": "a map with one town circled",
+      "form": "imagist poem focused on concrete details",
+      "title": "Cartography",
+      "poem": "Dear M,\n\nThe paper creases where I've folded it\u2014\nthree times, always the same thirds.\nYour town sits under my thumbnail,\nthe circle drawn in blue ballpoint,\nthe ink slightly raised where the pen pressed.\n\nI trace the thin roads leading out:\nHighway 40 curves like a finger pointing.\nThe river\u2014marked in gray\u2014bends north.\nForty-three miles from here to there.\n\nThe map smells of the glove compartment:\nleather, old receipts, the ghost of gasoline.\nI've worn the creases soft.\nThe town name\u2014population 2,847\u2014\nprinted in sans serif, so small.\n\nAt night the fold marks glow faintly\nwhere the paper has thinned from my touching.\nI can feel the circle even with my eyes closed,\nthe slight ridge of ballpoint, the deliberate\noval you could fit a dime inside.\n\nThe map sits on the passenger seat.\nThe sun moves across it.\nBy evening, the circle fades to almost nothing.",
+      "generation_error": null,
+      "judge_error": null
+    }
+  ]
+}
