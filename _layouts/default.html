@@ -135,41 +135,36 @@
             font-size: 0.95rem;
         }
 
-        .signup-form {
+        /* Site-wide notice strip above every page */
+        .site-notice {
+            font-size: 0.88rem;
+            line-height: 1.55;
+            padding: 0.8rem 1.5rem;
+            background-color: #d3c9ae;
+            color: #3a3329;
+            border-bottom: 1px solid rgba(51, 51, 51, 0.15);
+        }
+
+        .site-notice p {
+            max-width: 46rem;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .site-notice a {
+            color: #3a3329;
+            border-bottom-color: #3a3329;
+        }
+
+        /* Keep the homepage to one screen, whatever height the notice wraps to */
+        body:has(> .home-minimal) {
             display: flex;
-            gap: 0.4rem;
-            margin-top: 1.5rem;
-            max-width: 300px;
+            flex-direction: column;
         }
 
-        .signup-form input {
-            flex: 1;
-            padding: 0.3rem 0.5rem;
-            font-family: "Source Serif 4", Georgia, serif;
-            font-size: 0.8rem;
-            border: 1px solid #999;
-            background-color: transparent;
-            color: #333;
-        }
-
-        .signup-form input::placeholder {
-            color: #aaa;
-        }
-
-        .signup-form button {
-            padding: 0.3rem 1rem;
-            font-family: "Source Serif 4", Georgia, serif;
-            font-size: 0.8rem;
-            background-color: #555;
-            color: #ded5bd;
-            border: 1px solid #555;
-            cursor: pointer;
-            transition: all 0.2s;
-        }
-
-        .signup-form button:hover {
-            background-color: transparent;
-            color: #555;
+        body:has(> .home-minimal) > .home-minimal {
+            min-height: 0;
+            flex: 1 0 auto;
         }
 
         .page-home {
@@ -450,6 +445,7 @@
     {% seo %}
 </head>
 <body>
+    <div class="site-notice"><p>Fulcrum is shutting down. The Fulcrum team is joining <a href="https://metr.org">METR</a> to work on alignment measurement. We feel the world is very unprepared for AI capabilities acceleration. We decided the best thing we could do is work on open science that informs the public.</p></div>
     {{ content }}
 
     {% if page.charts %}

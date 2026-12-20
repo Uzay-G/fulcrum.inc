@@ -22,11 +22,6 @@ layout: default
                 <a href="{{ '/blog' | relative_url }}">writing</a>
                 <a href="https://x.com/fulcrum_inc">x</a>
             </div>
-
-            <form action="https://fulcruminc.substack.com/subscribe" method="get" class="signup-form" target="_blank" rel="noopener">
-                <input type="email" name="email" required placeholder="your@email.com">
-                <button type="submit">Get updates</button>
-            </form> 
         </div>
 
         <aside class="home-highlight">
