@@ -9,7 +9,7 @@ authors:
   - Leni Shor
   - Rowan Huang
 primary_author: Uzay Girit
-author_note: '*Primary author. Correspondence: <a href="mailto:uzay@fulcrum.inc">uzay@fulcrum.inc</a>'
+author_note: '*Primary author.'
 charts: true
 research: true
 ---

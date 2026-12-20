@@ -6,7 +6,7 @@ authors:
   - Rowan Huang*
   - Uzay Girit
   - Leni Shor
-author_note: '*Equal contribution. Correspondence: <a href="mailto:team@fulcrum.inc">team@fulcrum.inc</a>'
+author_note: '*Equal contribution.'
 research: true
 ---
 

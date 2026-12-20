@@ -10,7 +10,7 @@ authors:
   - Kaivalya Hariharan
   - Rowan Huang
 primary_author: Leni Shor
-author_note: '*Primary author. Correspondence: <a href="mailto:leni@fulcrum.inc">leni@fulcrum.inc</a>'
+author_note: '*Primary author.'
 research: true
 charts: true
 math: true

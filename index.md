@@ -20,7 +20,6 @@ layout: default
             <div class="home-links">
                 <a href="{{ '/research' | relative_url }}">research</a>
                 <a href="{{ '/blog' | relative_url }}">writing</a>
-                <a href="mailto:team@fulcrum.inc">contact</a>
                 <a href="https://x.com/fulcrum_inc">x</a>
             </div>
 
